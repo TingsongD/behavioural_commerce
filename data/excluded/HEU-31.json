@@ -1,0 +1,8 @@
+{
+ "id": "HEU-31",
+ "term": "Bandwagon effect",
+ "decision": "merged",
+ "merged_into": "SOC-06",
+ "reason": "Duplicate/near-duplicate of SOC-06; becomes an alias there",
+ "checked": "2026-11-10"
+}

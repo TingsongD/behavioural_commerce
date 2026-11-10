@@ -1,0 +1,2970 @@
+[
+ {
+  "id": "INF-01",
+  "v01_name": "Reciprocity",
+  "v01_mechanism": "People feel obliged to repay what they receive",
+  "v01_sources": "Regan (1971) unsolicited Coke; Strohmetz et al. (2002) mints raise tips; Cialdini (1984)",
+  "v01_commerce_application": "Free samples, free gift with purchase, free tools or content, unexpected extras in the box",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "INF-02",
+  "v01_name": "Commitment & Consistency",
+  "v01_mechanism": "People act to stay consistent with prior public or active commitments",
+  "v01_sources": "Freedman & Fraser (1966); Burger (1999) meta (small effect)",
+  "v01_commerce_application": "Micro-commitments (quiz → recommendation → cart), wishlists, \"save your size\", public pledges",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "INF-03",
+  "v01_name": "Social Proof",
+  "v01_mechanism": "Under uncertainty we copy what similar others do",
+  "v01_sources": "Asch (1951); Cialdini, Reno & Kallgren (1990); Goldstein, Cialdini & Griskevicius (2008) hotel towels (later replications mixed)",
+  "v01_commerce_application": "Reviews, ratings, \"1,200 bought this week\", bestseller badges, UGC",
+  "v01_grade": "A (general) / B (specific scripts)",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "INF-04",
+  "v01_name": "Authority",
+  "v01_mechanism": "We defer to credible experts and authority symbols",
+  "v01_sources": "Milgram (1963); Bickman (1974) uniforms; Hovland & Weiss (1951) source credibility",
+  "v01_commerce_application": "Expert endorsements, certifications, \"dermatologist-tested\", press logos",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "INF-05",
+  "v01_name": "Liking",
+  "v01_mechanism": "We say yes to people we like: similarity, compliments, attractiveness, cooperation",
+  "v01_sources": "Byrne (1971); Burger et al. (2004) incidental similarity; Dion, Berscheid & Walster (1972)",
+  "v01_commerce_application": "Brand personality, relatable founders and creators, personalisation",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "INF-06",
+  "v01_name": "Scarcity",
+  "v01_mechanism": "Things seem more valuable when they are rare or getting rarer",
+  "v01_sources": "Worchel, Lee & Adewole (1975) cookie jars; Brehm (1966) reactance; Lynn (1991) meta",
+  "v01_commerce_application": "Limited editions, low-stock indicators, drops, member-only access",
+  "v01_grade": "B (real scarcity) / unlawful if fake",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "INF-07",
+  "v01_name": "Unity",
+  "v01_mechanism": "Shared identity (\"one of us\")",
+  "v01_sources": "Cialdini, *Pre-Suasion* (2016)",
+  "v01_commerce_application": "Community, co-creation, \"made by runners for runners\", tribe language",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "INF-08",
+  "v01_name": "Contrast principle",
+  "v01_mechanism": "Judgments depend on what was seen just before",
+  "v01_sources": "Cialdini (1984); Sherif & Hovland (1961)",
+  "v01_commerce_application": "Show premium first, then mid-tier; upsell accessories after the big purchase",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "INF-09",
+  "v01_name": "Pre-suasion / attentional priming",
+  "v01_mechanism": "What is made salient just before a message shapes the response",
+  "v01_sources": "Cialdini (2016); Mandel & Johnson (2002) website backgrounds (clouds → comfort, coins → price)",
+  "v01_commerce_application": "Landing-page context, hero imagery, question framing before the offer",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "VAL-01",
+  "v01_name": "Loss aversion",
+  "v01_mechanism": "Losses loom larger than equivalent gains (λ ≈ 2)",
+  "v01_sources": "Kahneman & Tversky (1979); Brown et al. (2024) meta λ ≈ 1.96; debated by Gal & Rucker (2018)",
+  "v01_commerce_application": "\"Don't lose your points\", \"you'll miss out on…\", loss framing for retention",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "VAL-02",
+  "v01_name": "Reference dependence",
+  "v01_mechanism": "Outcomes are judged relative to a reference point, not in absolute terms",
+  "v01_sources": "Kahneman & Tversky (1979); Kőszegi & Rabin (2006)",
+  "v01_commerce_application": "Was/now prices, MSRP, \"compared with\"",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "VAL-03",
+  "v01_name": "Endowment effect",
+  "v01_mechanism": "We value things more once we own them (or feel we do)",
+  "v01_sources": "Kahneman, Knetsch & Thaler (1990) mugs; Plott & Zeiler (2005) critique",
+  "v01_commerce_application": "Free trials, \"your cart\", customisers, try-before-you-buy",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "VAL-04",
+  "v01_name": "Psychological ownership",
+  "v01_mechanism": "Touch, control and investment create a feeling of \"mine\"",
+  "v01_sources": "Peck & Shu (2009); Brasel & Gips (2014) touchscreens; Pierce et al. (2001)",
+  "v01_commerce_application": "Product configurators, AR try-on, naming your plan",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "VAL-05",
+  "v01_name": "Status quo bias",
+  "v01_mechanism": "Preference for the current state of affairs",
+  "v01_sources": "Samuelson & Zeckhauser (1988)",
+  "v01_commerce_application": "Auto-renewal, keeping current plan as default on upgrade screens",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "VAL-06",
+  "v01_name": "Certainty effect",
+  "v01_mechanism": "Overweighting of outcomes that are certain over merely probable ones",
+  "v01_sources": "Kahneman & Tversky (1979)",
+  "v01_commerce_application": "\"Guaranteed\" delivery dates, sure discounts vs. sweepstakes",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "VAL-07",
+  "v01_name": "Probability weighting",
+  "v01_mechanism": "Small probabilities are overweighted and large ones underweighted",
+  "v01_sources": "Tversky & Kahneman (1992)",
+  "v01_commerce_application": "Lotteries, \"1 in 10 orders free\", insurance and extended warranties",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "VAL-08",
+  "v01_name": "Framing effect",
+  "v01_mechanism": "Logically equivalent descriptions lead to different choices",
+  "v01_sources": "Tversky & Kahneman (1981); Levin, Schneider & Gaeth (1998) \"75% lean\" vs \"25% fat\"",
+  "v01_commerce_application": "\"Save $20\" vs \"avoid $20 fee\"; \"95% fat-free\"",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "VAL-09",
+  "v01_name": "Gain/loss framing of messages",
+  "v01_mechanism": "Prevention behaviours respond more to loss frames, promotion behaviours to gain frames (moderated)",
+  "v01_sources": "Rothman & Salovey (1997); O'Keefe & Jensen meta-analyses (small effects)",
+  "v01_commerce_application": "Retention vs acquisition copy",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "VAL-10",
+  "v01_name": "Zero-risk bias",
+  "v01_mechanism": "Preference for eliminating a small risk completely over reducing a large one",
+  "v01_sources": "Baron, Gowda & Kunreuther (1993)",
+  "v01_commerce_application": "\"100% money-back\", \"zero fraud liability\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "VAL-11",
+  "v01_name": "Ambiguity aversion",
+  "v01_mechanism": "Preference for known over unknown probabilities",
+  "v01_sources": "Ellsberg (1961)",
+  "v01_commerce_application": "Transparent delivery estimates, clear return terms, fixed prices over \"from\" prices",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "VAL-12",
+  "v01_name": "Regret aversion / anticipated regret",
+  "v01_mechanism": "Choices made to avoid future regret",
+  "v01_sources": "Loomes & Sugden (1982); Zeelenberg (1999)",
+  "v01_commerce_application": "Price-match guarantees, \"lowest price\" promises, easy exchanges",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "VAL-13",
+  "v01_name": "Omission bias",
+  "v01_mechanism": "Harm caused by acting is judged worse than harm caused by not acting",
+  "v01_sources": "Ritov & Baron (1990)",
+  "v01_commerce_application": "Explains inertia and why opt-out defaults stick",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "VAL-14",
+  "v01_name": "Disposition effect",
+  "v01_mechanism": "Selling winners too early and holding losers too long",
+  "v01_sources": "Shefrin & Statman (1985); Odean (1998)",
+  "v01_commerce_application": "Fintech and investing apps; resale marketplaces",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Personal finance"
+ },
+ {
+  "id": "VAL-15",
+  "v01_name": "House-money effect",
+  "v01_mechanism": "Willingness to take risks after gains, or to spend \"found\" money",
+  "v01_sources": "Thaler & Johnson (1990)",
+  "v01_commerce_application": "Store credit, gift cards, cashback wallets spend more freely",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Personal finance"
+ },
+ {
+  "id": "HEU-01",
+  "v01_name": "Anchoring",
+  "v01_mechanism": "An initial number biases later estimates",
+  "v01_sources": "Tversky & Kahneman (1974); Ariely, Loewenstein & Prelec (2003); Many Labs (2014) replicated",
+  "v01_commerce_application": "Show high price first, MSRP, \"most customers spend $X\", suggested donation amounts",
+  "v01_grade": "A (anchoring in general) / C (arbitrary anchors such as SSNs, Maniadis et al. 2014)",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-02",
+  "v01_name": "Availability heuristic",
+  "v01_mechanism": "Things that come to mind easily are judged more likely or common",
+  "v01_sources": "Tversky & Kahneman (1973)",
+  "v01_commerce_application": "Vivid testimonials, recency of reviews, \"just sold\" feeds",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-03",
+  "v01_name": "Representativeness",
+  "v01_mechanism": "Judging by resemblance to a prototype",
+  "v01_sources": "Kahneman & Tversky (1972)",
+  "v01_commerce_application": "Packaging that looks \"premium\" or \"natural\"; category cues",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-04",
+  "v01_name": "Affect heuristic",
+  "v01_mechanism": "Feelings stand in for risk/benefit analysis",
+  "v01_sources": "Finucane et al. (2000); Slovic et al. (2002)",
+  "v01_commerce_application": "Emotional brand imagery reduces perceived risk",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-05",
+  "v01_name": "Halo effect",
+  "v01_mechanism": "One positive trait spreads to judgments of other traits",
+  "v01_sources": "Thorndike (1920); Nisbett & Wilson (1977)",
+  "v01_commerce_application": "Beautiful design → perceived quality; star product lifts the brand",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing",
+  "merged_from": [
+   "HEU-06"
+  ]
+ },
+ {
+  "id": "HEU-06",
+  "v01_name": "Horn effect",
+  "v01_mechanism": "The negative counterpart of the halo effect",
+  "v01_sources": "Thorndike (1920)",
+  "v01_commerce_application": "One bad review or bug damages perception of the whole store",
+  "v01_grade": "B",
+  "decision": "merge",
+  "merge_into": "HEU-05",
+  "reason": "Duplicate/near-duplicate of HEU-05; becomes an alias there"
+ },
+ {
+  "id": "HEU-07",
+  "v01_name": "Decoy / asymmetric dominance effect",
+  "v01_mechanism": "An inferior third option makes its target look better",
+  "v01_sources": "Huber, Payne & Puto (1982); Ariely (2008) *Economist* subscription; Frederick, Lee & Baskin (2014) weak with real stimuli",
+  "v01_commerce_application": "Three-tier pricing with a deliberately dominated tier",
+  "v01_grade": "C (field) / B (lab)",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-08",
+  "v01_name": "Compromise effect",
+  "v01_mechanism": "Middle options gain share when they are positioned as middle",
+  "v01_sources": "Simonson (1989)",
+  "v01_commerce_application": "Good/Better/Best; \"most popular\" middle plan",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing",
+  "merged_from": [
+   "HEU-10"
+  ]
+ },
+ {
+  "id": "HEU-09",
+  "v01_name": "Choice overload",
+  "v01_mechanism": "Too many options can reduce choosing and satisfaction",
+  "v01_sources": "Iyengar & Lepper (2000) jam study; Scheibehenne et al. (2010) meta ≈ 0; Chernev et al. (2015) finds moderators",
+  "v01_commerce_application": "Curated collections, filters, \"our pick\"",
+  "v01_grade": "C (depends on choice complexity, preference uncertainty and time pressure)",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-10",
+  "v01_name": "Attraction to extremes / extremeness aversion",
+  "v01_mechanism": "Avoiding extreme options in a set",
+  "v01_sources": "Simonson & Tversky (1992)",
+  "v01_commerce_application": "Same as the compromise effect; size and pack ranges",
+  "v01_grade": "B",
+  "decision": "merge",
+  "merge_into": "HEU-08",
+  "reason": "Duplicate/near-duplicate of HEU-08; becomes an alias there"
+ },
+ {
+  "id": "HEU-11",
+  "v01_name": "Less-is-better effect",
+  "v01_mechanism": "In separate evaluation, a smaller but \"full\" option beats a larger but \"partial\" one",
+  "v01_sources": "Hsee (1998) overfilled ice cream cup",
+  "v01_commerce_application": "Gift sets, full small packaging, \"complete kit\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-12",
+  "v01_name": "Evaluability / joint vs separate evaluation",
+  "v01_mechanism": "Attributes that are hard to evaluate on their own matter more in side-by-side comparison",
+  "v01_sources": "Hsee (1996); Hsee & Zhang (2004) distinction bias",
+  "v01_commerce_application": "Comparison tables surface specs; single-product pages lean on emotion",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-13",
+  "v01_name": "Distinction bias",
+  "v01_mechanism": "Overweighting small differences when comparing options side by side",
+  "v01_sources": "Hsee & Zhang (2004)",
+  "v01_commerce_application": "Customers over-pay for small spec differences in comparison tables",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-14",
+  "v01_name": "Diversification bias",
+  "v01_mechanism": "Choosing more variety when choosing for the future than when choosing in the moment",
+  "v01_sources": "Simonson (1990); Read & Loewenstein (1995)",
+  "v01_commerce_application": "Variety packs, sample boxes, subscription \"build your box\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-15",
+  "v01_name": "Mere exposure effect",
+  "v01_mechanism": "Repeated exposure increases liking",
+  "v01_sources": "Zajonc (1968); Bornstein (1989) meta",
+  "v01_commerce_application": "Retargeting, repeated brand cues (with wear-out)",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-16",
+  "v01_name": "Illusory truth effect",
+  "v01_mechanism": "Repeated claims are judged more true",
+  "v01_sources": "Hasher, Goldstein & Toppino (1977); Dechêne et al. (2010) meta",
+  "v01_commerce_application": "Repeated claims in ads; also a misinformation risk",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-17",
+  "v01_name": "Processing fluency",
+  "v01_mechanism": "Things that are easy to process feel truer, more likeable and more familiar",
+  "v01_sources": "Reber, Schwarz & Winkielman (2004); Alter & Oppenheimer (2006, 2009)",
+  "v01_commerce_application": "Readable fonts, simple names, clean layout",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-18",
+  "v01_name": "Preference fluency",
+  "v01_mechanism": "Difficulty in forming a preference increases deferral",
+  "v01_sources": "Novemsky et al. (2007)",
+  "v01_commerce_application": "Reduce choice friction; recommendation engines",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-19",
+  "v01_name": "Rhyme-as-reason effect",
+  "v01_mechanism": "Rhyming statements seem more accurate",
+  "v01_sources": "McGlone & Tofighbakhsh (2000)",
+  "v01_commerce_application": "Slogans and taglines",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-20",
+  "v01_name": "Reason-giving (\"because\")",
+  "v01_mechanism": "A request with a reason, even a weak one, increases compliance",
+  "v01_sources": "Langer, Blank & Chanowitz (1978) copier study",
+  "v01_commerce_application": "\"Order now because stock ships Monday\"",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-21",
+  "v01_name": "Confirmation bias",
+  "v01_mechanism": "Seeking out information that confirms existing beliefs",
+  "v01_sources": "Wason (1960); Nickerson (1998)",
+  "v01_commerce_application": "Shoppers read reviews that confirm their first choice; personalised messaging",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-22",
+  "v01_name": "Overconfidence / optimism bias",
+  "v01_mechanism": "Overestimating one's own future behaviour and outcomes",
+  "v01_sources": "Weinstein (1980); Sharot (2011)",
+  "v01_commerce_application": "Subscription and gym-membership over-purchase; breakage on gift cards",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-23",
+  "v01_name": "Planning fallacy",
+  "v01_mechanism": "Underestimating time and cost",
+  "v01_sources": "Buehler, Griffin & Ross (1994)",
+  "v01_commerce_application": "\"I'll use this subscription\"; delivery-time expectations",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-24",
+  "v01_name": "Projection bias",
+  "v01_mechanism": "Assuming future preferences will match current ones",
+  "v01_sources": "Loewenstein, O'Donoghue & Rabin (2003); Conlin, O'Donoghue & Vogelsang (2007) cold-weather catalogue returns; Busse et al. (2015) convertibles on sunny days",
+  "v01_commerce_application": "Weather- and moment-triggered marketing; higher return rates",
+  "v01_grade": "A/B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-25",
+  "v01_name": "Hot–cold empathy gap",
+  "v01_mechanism": "Underestimating the influence of future visceral states",
+  "v01_sources": "Loewenstein (2005); Read & van Leeuwen (1998) snack choices",
+  "v01_commerce_application": "Hungry shoppers, late-night ordering, impulse purchases",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-26",
+  "v01_name": "Focusing illusion",
+  "v01_mechanism": "Overweighting the attribute currently in focus",
+  "v01_sources": "Schkade & Kahneman (1998)",
+  "v01_commerce_application": "Feature-led ads (\"the camera!\")",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-27",
+  "v01_name": "Scope insensitivity",
+  "v01_mechanism": "Willingness to pay doesn't scale with quantity",
+  "v01_sources": "Desvousges et al. (1993); Kahneman & Knetsch (1992)",
+  "v01_commerce_application": "Bulk deals perceived as less exciting than they are; cause-marketing framing",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "HEU-28",
+  "v01_name": "Identifiable victim effect",
+  "v01_mechanism": "A specific individual moves people more than statistics do",
+  "v01_sources": "Small, Loewenstein & Slovic (2007)",
+  "v01_commerce_application": "Cause marketing, single customer stories",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "HEU-29",
+  "v01_name": "Curse of knowledge",
+  "v01_mechanism": "Experts can't imagine not knowing",
+  "v01_sources": "Camerer, Loewenstein & Weber (1989)",
+  "v01_commerce_application": "Jargon in product copy; onboarding gaps",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-30",
+  "v01_name": "Choice blindness",
+  "v01_mechanism": "People defend choices they never made",
+  "v01_sources": "Johansson et al. (2005); Hall et al. (2010) jam and tea",
+  "v01_commerce_application": "Preferences are malleable; post-choice justification",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-31",
+  "v01_name": "Bandwagon effect",
+  "v01_mechanism": "Adopting something because many others do",
+  "v01_sources": "Leibenstein (1950)",
+  "v01_commerce_application": "Trending, \"most popular\", waitlist counts",
+  "v01_grade": "B",
+  "decision": "merge",
+  "merge_into": "SOC-06",
+  "reason": "Duplicate/near-duplicate of SOC-06; becomes an alias there"
+ },
+ {
+  "id": "HEU-32",
+  "v01_name": "Snob effect",
+  "v01_mechanism": "Demand *falls* as popularity rises, for status goods",
+  "v01_sources": "Leibenstein (1950)",
+  "v01_commerce_application": "Luxury: exclusivity over popularity",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-33",
+  "v01_name": "Veblen effect",
+  "v01_mechanism": "Demand rises with price for status goods",
+  "v01_sources": "Veblen (1899); Leibenstein (1950)",
+  "v01_commerce_application": "Luxury pricing, visible price signalling",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-35",
+  "v01_name": "Ostrich effect",
+  "v01_mechanism": "Avoiding information that might be unpleasant",
+  "v01_sources": "Karlsson, Loewenstein & Seppi (2009)",
+  "v01_commerce_application": "Users don't check bills or portfolios, so subscriptions persist",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-36",
+  "v01_name": "Negativity bias",
+  "v01_mechanism": "Negative information is weighted more than positive",
+  "v01_sources": "Baumeister et al. (2001); Rozin & Royzman (2001)",
+  "v01_commerce_application": "One-star reviews hurt more than five-star reviews help",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-37",
+  "v01_name": "Hindsight bias / choice-supportive bias",
+  "v01_mechanism": "Remembering one's choices as better than they were",
+  "v01_sources": "Fischhoff (1975); Mather & Johnson (2000)",
+  "v01_commerce_application": "Post-purchase reassurance emails reinforce satisfaction",
+  "v01_grade": "A",
+  "decision": "split",
+  "split_into": [
+   "HEU-37 Hindsight bias",
+   "HEU-45 Choice-supportive bias"
+  ],
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-38",
+  "v01_name": "Ben Franklin effect",
+  "v01_mechanism": "Doing someone a favour increases liking for them",
+  "v01_sources": "Jecker & Landy (1969)",
+  "v01_commerce_application": "Ask customers for feedback or help (\"help us name it\")",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-39",
+  "v01_name": "Pratfall effect",
+  "v01_mechanism": "A small flaw makes a competent party more likeable",
+  "v01_sources": "Aronson, Willerman & Floyd (1966)",
+  "v01_commerce_application": "Honest \"what it's not great at\" copy; mixed reviews increase trust",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "HEU-40",
+  "v01_name": "Blemishing effect",
+  "v01_mechanism": "A small dose of negative information increases persuasion when processing is low",
+  "v01_sources": "Ein-Gar, Shiv & Tormala (2012)",
+  "v01_commerce_application": "Showing a minor drawback alongside strong positives",
+  "v01_grade": "B/C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-41",
+  "v01_name": "Uniqueness / need for uniqueness",
+  "v01_mechanism": "Desire for differentiation",
+  "v01_sources": "Snyder & Fromkin (1977); Tian, Bearden & Hunter (2001)",
+  "v01_commerce_application": "Personalisation, limited runs, monograms",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-42",
+  "v01_name": "Default to familiar / familiarity bias",
+  "v01_mechanism": "Preference for the known",
+  "v01_sources": "Huberman (2001)",
+  "v01_commerce_application": "Known brands, Jakob's law in UX",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Personal finance"
+ },
+ {
+  "id": "HEU-43",
+  "v01_name": "Country-of-origin effect",
+  "v01_mechanism": "Origin cues influence quality perceptions",
+  "v01_sources": "Verlegh & Steenkamp (1999) meta",
+  "v01_commerce_application": "\"Swiss made\", \"Italian leather\"",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "HEU-44",
+  "v01_name": "Brand as heuristic / brand equity",
+  "v01_mechanism": "Brands act as quality shortcuts",
+  "v01_sources": "Keller (1993); Erdem & Swait (1998) brand signalling",
+  "v01_commerce_application": "Brand building, consistency",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-01",
+  "v01_name": "Charm pricing / left-digit bias",
+  "v01_mechanism": "$X.99 is encoded by its left digit",
+  "v01_sources": "Thomas & Morwitz (2005); Anderson & Simester (2003) field experiment; Lacetera, Pope & Sydnor (2012) used-car odometers",
+  "v01_commerce_application": "$19.99 vs $20; value positioning",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-02",
+  "v01_name": "Round vs. precise prices",
+  "v01_mechanism": "Round prices feel right for emotional purchases and are processed fluently; precise prices seem considered and anchor negotiations",
+  "v01_sources": "Wadhwa & Zhang (2015); Thomas, Simon & Kadiyali (2010); Janiszewski & Uy (2008)",
+  "v01_commerce_application": "$200 for a luxury gift; $1,987 for B2B quotes",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-03",
+  "v01_name": "Price–quality inference",
+  "v01_mechanism": "Higher price → higher expected quality",
+  "v01_sources": "Rao & Monroe (1989) meta; Plassmann et al. (2008) wine fMRI; Shiv, Carmon & Ariely (2005) placebo effects of price",
+  "v01_commerce_application": "Don't under-price premium products; discounts can reduce efficacy perception",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-04",
+  "v01_name": "Reference price",
+  "v01_mechanism": "Internal or external benchmark prices drive perceived deals",
+  "v01_sources": "Winer (1986); Mazumdar, Raj & Sinha (2005) review",
+  "v01_commerce_application": "Was/now, compare-at prices (must be genuine)",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-05",
+  "v01_name": "Transaction utility",
+  "v01_mechanism": "Pleasure from \"the deal itself\", not the product",
+  "v01_sources": "Thaler (1985) beer on the beach",
+  "v01_commerce_application": "Sale events, \"you saved $X\" in the cart and on receipts",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-06",
+  "v01_name": "Mental accounting",
+  "v01_mechanism": "Money is treated differently depending on its source and its budget category",
+  "v01_sources": "Thaler (1985, 1999); Heath & Soll (1996)",
+  "v01_commerce_application": "Gift cards, \"fun money\" positioning, holiday budgets",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-07",
+  "v01_name": "Pain of paying",
+  "v01_mechanism": "Paying hurts; the hurt is reduced by decoupling payment from consumption",
+  "v01_sources": "Prelec & Loewenstein (1998); Knutson et al. (2007) insula; Zellermayer (1996)",
+  "v01_commerce_application": "One-click checkout, stored cards, subscriptions, credits/tokens",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-08",
+  "v01_name": "Payment-method effects (credit card premium)",
+  "v01_mechanism": "Cards and digital payment raise willingness to pay compared with cash",
+  "v01_sources": "Prelec & Simester (2001) up to ~2× WTP (later replications show smaller effects); Feinberg (1986)",
+  "v01_commerce_application": "Card, wallet and BNPL options at checkout",
+  "v01_grade": "B/C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-09",
+  "v01_name": "Payment depreciation / coupling",
+  "v01_mechanism": "Sunk prepayment feels \"used up\" over time; tight coupling raises usage",
+  "v01_sources": "Gourville & Soman (1998); Soman & Gourville (2001)",
+  "v01_commerce_application": "Annual vs monthly billing; usage reminders",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-10",
+  "v01_name": "Denomination effect",
+  "v01_mechanism": "Large bills are spent less readily than the same amount in small change",
+  "v01_sources": "Raghubir & Srivastava (2009)",
+  "v01_commerce_application": "Points and credits in small units; top-up amounts",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-11",
+  "v01_name": "Medium maximization",
+  "v01_mechanism": "People maximise an intermediate currency (points, miles)",
+  "v01_sources": "Hsee et al. (2003)",
+  "v01_commerce_application": "Loyalty points, in-app currencies",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-12",
+  "v01_name": "Pennies-a-day / temporal reframing",
+  "v01_mechanism": "Expressing a price per small time unit makes it feel smaller",
+  "v01_sources": "Gourville (1998)",
+  "v01_commerce_application": "\"Just $1/day\", per-month prices for annual plans",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-13",
+  "v01_name": "Price partitioning",
+  "v01_mechanism": "Splitting the price into base + surcharges lowers perceived total",
+  "v01_sources": "Morwitz, Greenleaf & Johnson (1998)",
+  "v01_commerce_application": "Shipping shown separately (regulated; see drip pricing)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-14",
+  "v01_name": "Drip pricing",
+  "v01_mechanism": "Fees revealed late in the funnel; people are anchored and the sunk effort keeps them buying",
+  "v01_sources": "Blake et al. (2021) StubHub field experiment (≈21% more spend, fewer comparisons)",
+  "v01_commerce_application": "Now restricted in the EU, UK and US. Show all-in prices",
+  "v01_grade": "A (effect) / legal risk",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-15",
+  "v01_name": "Shrouded attributes",
+  "v01_mechanism": "Add-on prices are hidden from myopic consumers",
+  "v01_sources": "Gabaix & Laibson (2006)",
+  "v01_commerce_application": "Printer ink, hotel resort fees (regulatory risk)",
+  "v01_grade": "A (theory) / B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-16",
+  "v01_name": "Zero-price effect",
+  "v01_mechanism": "\"Free\" is valued disproportionately, beyond the actual price drop",
+  "v01_sources": "Shampanier, Mazar & Ariely (2007)",
+  "v01_commerce_application": "Free shipping, free tier, free gift thresholds",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-17",
+  "v01_name": "Free-shipping threshold",
+  "v01_mechanism": "A goal plus the zero-price effect drives basket building",
+  "v01_sources": "Lewis, Singh & Fay (2006); industry data",
+  "v01_commerce_application": "\"Spend $15 more for free shipping\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-18",
+  "v01_name": "Bundling",
+  "v01_mechanism": "Bundles obscure component prices and lower the pain of paying",
+  "v01_sources": "Stremersch & Tellis (2002); Soman & Gourville (2001)",
+  "v01_commerce_application": "Kits, mixed bundling, \"complete the look\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-19",
+  "v01_name": "Relative vs absolute savings (Weber–Fechner)",
+  "v01_mechanism": "A discount is judged relative to the price, not as an absolute amount",
+  "v01_sources": "Tversky & Kahneman (1981) jacket/calculator; Azar (2007)",
+  "v01_commerce_application": "\"Rule of 100\": % off under $100, $ off over $100 (Berger, *Contagious*, 2013)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-20",
+  "v01_name": "Bonus packs vs. price discounts",
+  "v01_mechanism": "\"More for the same\" can beat \"same for less\"",
+  "v01_sources": "Chen, Monroe & Lou (1998); Mishra & Mishra (2011) virtue vs vice",
+  "v01_commerce_application": "50% more free vs 33% off",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-21",
+  "v01_name": "Tensile price claims",
+  "v01_mechanism": "\"Up to 70% off\" vs \"40% off everything\"",
+  "v01_sources": "Biswas & Burton (1993)",
+  "v01_commerce_application": "Sale banners (accuracy rules apply)",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-22",
+  "v01_name": "Price presentation cues",
+  "v01_mechanism": "Removing commas or currency symbols, smaller font, etc. lower perceived magnitude",
+  "v01_sources": "Coulter, Choi & Monroe (2012); Coulter & Coulter (2005); Yang, Kimes & Sessarego (2009) menu \"$\"",
+  "v01_commerce_application": "Menu and price-tag design",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-23",
+  "v01_name": "Flat-rate bias",
+  "v01_mechanism": "Preference for flat fees even when pay-per-use is cheaper",
+  "v01_sources": "Lambrecht & Skiera (2006); Train et al. (1987)",
+  "v01_commerce_application": "Unlimited plans, subscription boxes",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-24",
+  "v01_name": "Paying not to go to the gym",
+  "v01_mechanism": "Over-estimating future usage when choosing contracts",
+  "v01_sources": "DellaVigna & Malmendier (2006)",
+  "v01_commerce_application": "Annual memberships, breakage in subscription revenue",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-25",
+  "v01_name": "Coupon / promo-code effects",
+  "v01_mechanism": "Codes create effort justification and smart-shopper feelings, but code boxes cause leakage",
+  "v01_sources": "Schindler (1998) smart-shopper feelings; Inman & McAlister (1994) coupon expiry",
+  "v01_commerce_application": "Auto-applied promos vs. code fields",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-26",
+  "v01_name": "Price anchoring through tiers",
+  "v01_mechanism": "A premium tier anchors and makes the middle tier look reasonable",
+  "v01_sources": "Combines HEU-01 and HEU-08",
+  "v01_commerce_application": "Enterprise tier at the top of SaaS pricing pages",
+  "v01_grade": "B",
+  "decision": "not-a-term",
+  "reason": "Combination of HEU-01 and HEU-08, not a separate term"
+ },
+ {
+  "id": "PRC-27",
+  "v01_name": "Pay-what-you-want / reciprocity pricing",
+  "v01_mechanism": "Fairness and image concerns produce non-zero payments",
+  "v01_sources": "Kim, Natter & Spann (2009); Gneezy et al. (2010)",
+  "v01_commerce_application": "Name-your-price, \"pay it forward\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-28",
+  "v01_name": "Price fairness",
+  "v01_mechanism": "Perceived fairness drives acceptance more than the level of the price",
+  "v01_sources": "Kahneman, Knetsch & Thaler (1986); Xia, Monroe & Cox (2004)",
+  "v01_commerce_application": "Explain price increases; avoid \"surge\" optics",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-29",
+  "v01_name": "Dynamic/surge pricing aversion",
+  "v01_mechanism": "People dislike being charged differently for the same product",
+  "v01_sources": "Haws & Bearden (2006); Kahneman, Knetsch & Thaler (1986)",
+  "v01_commerce_application": "Personalised pricing backlash risk",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-30",
+  "v01_name": "Buy now, pay later (BNPL) liquidity effect",
+  "v01_mechanism": "Instalments raise spending and conversion",
+  "v01_sources": "Di Maggio, Katz & Williams (2022)",
+  "v01_commerce_application": "Instalment messaging on product pages",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-31",
+  "v01_name": "Discount depth vs. frequency (reference-price erosion)",
+  "v01_mechanism": "Frequent promotions lower reference prices and train customers to wait",
+  "v01_sources": "Kalwani & Yim (1992); Mela, Gupta & Lehmann (1997)",
+  "v01_commerce_application": "Promotion calendar strategy",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PRC-32",
+  "v01_name": "Price ending signals",
+  "v01_mechanism": ".99 signals \"a discount\"; .00 signals quality",
+  "v01_sources": "Schindler & Kibarian (1996); Stiving (2000)",
+  "v01_commerce_application": "Luxury vs value positioning",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-01",
+  "v01_name": "Default effect",
+  "v01_mechanism": "People stick with pre-selected options",
+  "v01_sources": "Johnson & Goldstein (2003) organ donation; Madrian & Shea (2001) 401(k); Jachimowicz et al. (2019) meta d ≈ 0.68",
+  "v01_commerce_application": "Pre-selected shipping speed, recommended plan, eco-options (pre-ticked *paid* add-ons are unlawful in the EU)",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-02",
+  "v01_name": "Smart / personalised defaults",
+  "v01_mechanism": "Defaults tailored to the user",
+  "v01_sources": "Smith, Goldstein & Johnson (2013)",
+  "v01_commerce_application": "Size memory, reorder defaults",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-03",
+  "v01_name": "Active / mandated choice",
+  "v01_mechanism": "Forcing an explicit choice instead of a default",
+  "v01_sources": "Carroll et al. (2009)",
+  "v01_commerce_application": "Plan selection, consent",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "CHO-04",
+  "v01_name": "Friction (adding/removing)",
+  "v01_mechanism": "Small effort costs have large effects",
+  "v01_sources": "Thaler & Sunstein (2008); Bettinger et al. (2012) FAFSA",
+  "v01_commerce_application": "One-click reorder (remove friction); add friction to cancellations? → dark pattern (§19)",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "CHO-05",
+  "v01_name": "Sludge",
+  "v01_mechanism": "Excessive friction that works against the user's interests",
+  "v01_sources": "Sunstein (2019, 2020); Thaler (2018)",
+  "v01_commerce_application": "Audit your checkout and cancellation flows",
+  "v01_grade": "P",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-06",
+  "v01_name": "Salience",
+  "v01_mechanism": "Visible attributes get attention and weight",
+  "v01_sources": "Chetty, Looney & Kroft (2009) tax-inclusive price tags cut demand ~8%; Bordalo, Gennaioli & Shleifer (2013)",
+  "v01_commerce_application": "Highlight the attribute you win on",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-07",
+  "v01_name": "Ordering / position effects",
+  "v01_mechanism": "First and last positions get chosen more",
+  "v01_sources": "Dayan & Bar-Hillel (2011) menus; Miller & Krosnick (1998) ballots; Ursu (2018) Expedia rankings",
+  "v01_commerce_application": "Search ranking, category ordering, menu engineering",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-08",
+  "v01_name": "Serial position (primacy/recency)",
+  "v01_mechanism": "Recall is best for the first and last items",
+  "v01_sources": "Ebbinghaus (1885); Murdock (1962)",
+  "v01_commerce_application": "Key benefits at the start and end of copy and of carousels",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-09",
+  "v01_name": "Partitioning / categorisation",
+  "v01_mechanism": "How options are grouped changes the allocation",
+  "v01_sources": "Fox, Ratner & Lieb (2005)",
+  "v01_commerce_application": "Category structure, navigation, \"1/n\" allocation in builder tools",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-10",
+  "v01_name": "Simplification",
+  "v01_mechanism": "Reducing complexity increases take-up",
+  "v01_sources": "Bhargava & Manoli (2015) IRS EITC",
+  "v01_commerce_application": "Shorter forms, plain-language terms",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "CHO-11",
+  "v01_name": "Chunking / progressive disclosure",
+  "v01_mechanism": "Breaking tasks into steps reduces perceived load",
+  "v01_sources": "Miller (1956); Cowan (2001) 4±1; NN/g",
+  "v01_commerce_application": "Multi-step checkout with a progress bar",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CHO-12",
+  "v01_name": "Reminders / prompts",
+  "v01_mechanism": "Timely cues overcome inattention",
+  "v01_sources": "Karlan et al. (2016); Altmann & Traxler (2014)",
+  "v01_commerce_application": "Cart abandonment emails, replenishment reminders, back-in-stock alerts",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Personal finance"
+ },
+ {
+  "id": "CHO-13",
+  "v01_name": "Implementation intentions",
+  "v01_mechanism": "\"When/where/how\" plans increase follow-through",
+  "v01_sources": "Gollwitzer (1999); Gollwitzer & Sheeran (2006) meta; Milkman et al. (2011) flu shots",
+  "v01_commerce_application": "\"Pick your delivery day\", \"schedule your first session\"",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Health"
+ },
+ {
+  "id": "CHO-14",
+  "v01_name": "Commitment devices",
+  "v01_mechanism": "Voluntary self-binding",
+  "v01_sources": "Ariely & Wertenbroch (2002); Ashraf, Karlan & Yin (2006) SEED savings",
+  "v01_commerce_application": "Prepaid plans, savings goals, lock-in pricing",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Personal finance"
+ },
+ {
+  "id": "CHO-15",
+  "v01_name": "Temptation bundling",
+  "v01_mechanism": "Pairing a \"want\" with a \"should\"",
+  "v01_sources": "Milkman, Minson & Volpp (2014); Kirgios et al. (2020)",
+  "v01_commerce_application": "Bundle a virtue product with an indulgence",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Health"
+ },
+ {
+  "id": "CHO-16",
+  "v01_name": "Feedback",
+  "v01_mechanism": "Information about one's own behaviour changes it",
+  "v01_sources": "Allcott (2011) Opower ≈ 2% energy reduction",
+  "v01_commerce_application": "Usage dashboards, \"you've saved $X this year\"",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "CHO-17",
+  "v01_name": "Social comparison feedback",
+  "v01_mechanism": "Comparing with peers changes behaviour",
+  "v01_sources": "Allcott (2011); Schultz et al. (2007)",
+  "v01_commerce_application": "\"Top 10% of runners\", leaderboards",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "CHO-18",
+  "v01_name": "Availability / proximity",
+  "v01_mechanism": "Making options more available and nearer increases selection",
+  "v01_sources": "Hollands et al. (2019) Cochrane review; Bucher et al. (2016) meta",
+  "v01_commerce_application": "Checkout-lane placement, cross-sells near the CTA",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Health"
+ },
+ {
+  "id": "CHO-19",
+  "v01_name": "Expect error / forgiving design",
+  "v01_mechanism": "Designing for mistakes",
+  "v01_sources": "Thaler & Sunstein (2008); Norman (1988)",
+  "v01_commerce_application": "Undo, edit order, easy returns",
+  "v01_grade": "P",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "Expect error: design principle (Norman 1988 book), no Tier 1 empirical test"
+ },
+ {
+  "id": "CHO-20",
+  "v01_name": "Nudge average effect size",
+  "v01_mechanism": "Real-world nudges work, but less than papers suggest",
+  "v01_sources": "DellaVigna & Linos (2022) 1.4 pp vs 8.7 pp; Mertens et al. (2022) d = 0.43 but Maier et al. (2022) find no evidence after correcting for publication bias",
+  "v01_commerce_application": "Always A/B test; treat published effect sizes as upper bounds",
+  "v01_grade": "—",
+  "decision": "not-a-term",
+  "reason": "Meta-note on nudge effect sizes, not a term; content moves to the guide/intro"
+ },
+ {
+  "id": "SOC-01",
+  "v01_name": "Descriptive norms",
+  "v01_mechanism": "\"What most people do\"",
+  "v01_sources": "Cialdini, Reno & Kallgren (1990)",
+  "v01_commerce_application": "\"Most customers choose…\"",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "SOC-02",
+  "v01_name": "Injunctive norms",
+  "v01_mechanism": "\"What people approve of\"",
+  "v01_sources": "Cialdini, Reno & Kallgren (1990); Schultz et al. (2007)",
+  "v01_commerce_application": "\"Recommended by\", approval signals",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "SOC-03",
+  "v01_name": "Boomerang effect",
+  "v01_mechanism": "Norm messages pull above-average performers *down* toward the average",
+  "v01_sources": "Schultz et al. (2007)",
+  "v01_commerce_application": "Pair descriptive norms with approval ☺",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "SOC-04",
+  "v01_name": "Dynamic norms",
+  "v01_mechanism": "\"More and more people are doing X\" works even when X is a minority behaviour",
+  "v01_sources": "Sparkman & Walton (2017)",
+  "v01_commerce_application": "\"Growing fast: 3× more people switched this year\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "SOC-05",
+  "v01_name": "Conformity",
+  "v01_mechanism": "Yielding to group pressure",
+  "v01_sources": "Asch (1951); Bond & Smith (1996) meta",
+  "v01_commerce_application": "Group buying, live shopping chats",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "SOC-06",
+  "v01_name": "Herding / information cascades",
+  "v01_mechanism": "Following others' choices, rationally or not",
+  "v01_sources": "Banerjee (1992); Bikhchandani, Hirshleifer & Welch (1992); Salganik, Dodds & Watts (2006) MusicLab",
+  "v01_commerce_application": "Bestseller ranks are self-reinforcing; seed early reviews",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing",
+  "merged_from": [
+   "HEU-31"
+  ]
+ },
+ {
+  "id": "SOC-07",
+  "v01_name": "Reviews and ratings effects",
+  "v01_mechanism": "Ratings causally drive sales",
+  "v01_sources": "Chevalier & Mayzlin (2006); Luca (2016) Yelp, 1 star ≈ 5–9% revenue",
+  "v01_commerce_application": "Review collection, display, response",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-08",
+  "v01_name": "Review volume vs valence",
+  "v01_mechanism": "Volume signals popularity; near-perfect scores seem fake",
+  "v01_sources": "Maslowska, Malthouse & Viswanathan (2017); Spiegel Research Center (2017) 4.2–4.5 stars as the sweet spot",
+  "v01_commerce_application": "Don't hide negatives; show the distribution",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-09",
+  "v01_name": "J-shaped review distributions / self-selection",
+  "v01_mechanism": "Extreme experiences are over-represented in reviews",
+  "v01_sources": "Hu, Pavlou & Zhang (2009)",
+  "v01_commerce_application": "Prompt all buyers to review (and never incentivise only positive ones)",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-10",
+  "v01_name": "Wisdom of crowds",
+  "v01_mechanism": "Aggregated judgments are accurate under independence",
+  "v01_sources": "Galton (1907); Surowiecki (2004); Lorenz et al. (2011) social influence undermines it",
+  "v01_commerce_application": "Q&A, aggregated sizing feedback (\"runs small\")",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-11",
+  "v01_name": "Social identity / in-group favouritism",
+  "v01_mechanism": "Preference for one's own group",
+  "v01_sources": "Tajfel & Turner (1979)",
+  "v01_commerce_application": "Community brands, identity marketing",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "SOC-12",
+  "v01_name": "Identity-based motivation / self-congruity",
+  "v01_mechanism": "People buy what fits their self-concept",
+  "v01_sources": "Sirgy (1982); Oyserman (2009); Reed et al. (2012)",
+  "v01_commerce_application": "\"For people who…\", identity segmentation",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-13",
+  "v01_name": "Noun vs. verb labelling (\"be a voter\")",
+  "v01_mechanism": "Identity labels increase behaviour",
+  "v01_sources": "Bryan et al. (2011); Gerber et al. (2016) failed to replicate",
+  "v01_commerce_application": "\"Be a member\" vs \"join\"",
+  "v01_grade": "C/D",
+  "decision": "watchlist",
+  "section_hint": "Replication watchlist"
+ },
+ {
+  "id": "SOC-14",
+  "v01_name": "Signalling / conspicuous consumption",
+  "v01_mechanism": "Purchases communicate status and identity",
+  "v01_sources": "Veblen (1899); Berger & Ward (2010) subtle signals; Han, Nunes & Drèze (2010) brand prominence",
+  "v01_commerce_application": "Logo size strategy; shareable purchases",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-15",
+  "v01_name": "Social currency / word of mouth",
+  "v01_mechanism": "People share what makes them look good",
+  "v01_sources": "Berger (2013) STEPPS; Berger & Milkman (2012) high-arousal content goes viral",
+  "v01_commerce_application": "Referral programmes, shareable moments",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-16",
+  "v01_name": "Referral effects",
+  "v01_mechanism": "Referred customers are more valuable and loyal",
+  "v01_sources": "Schmitt, Skiera & Van den Bulte (2011)",
+  "v01_commerce_application": "Two-sided referral rewards",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-17",
+  "v01_name": "Parasocial relationships",
+  "v01_mechanism": "One-sided intimacy with media figures",
+  "v01_sources": "Horton & Wohl (1956)",
+  "v01_commerce_application": "Influencer and creator commerce, live shopping",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-18",
+  "v01_name": "Source credibility (expertise + trustworthiness)",
+  "v01_mechanism": "Credible sources persuade more",
+  "v01_sources": "Hovland & Weiss (1951); Pornpitakpan (2004) review",
+  "v01_commerce_application": "Expert reviews, verified badges",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-19",
+  "v01_name": "Celebrity endorsement & match-up",
+  "v01_mechanism": "Endorser–product fit drives effectiveness",
+  "v01_sources": "Kamins (1990); Knoll & Matthes (2017) meta",
+  "v01_commerce_application": "Choose endorsers by fit, not fame",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-20",
+  "v01_name": "Sleeper effect",
+  "v01_mechanism": "A discounted message becomes more persuasive over time as its source is forgotten",
+  "v01_sources": "Hovland & Weiss (1951); Kumkale & Albarracín (2004) meta",
+  "v01_commerce_application": "Long-term ad effects",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "SOC-21",
+  "v01_name": "Similarity & mimicry (chameleon effect)",
+  "v01_mechanism": "Mimicry increases liking and generosity",
+  "v01_sources": "Chartrand & Bargh (1999); van Baaren et al. (2003) tips",
+  "v01_commerce_application": "Mirroring customer language in support and sales",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-22",
+  "v01_name": "Physical attractiveness halo",
+  "v01_mechanism": "Attractive people are rated as having other good qualities",
+  "v01_sources": "Dion, Berscheid & Walster (1972); Langlois et al. (2000) meta",
+  "v01_commerce_application": "Models, spokespeople",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "SOC-23",
+  "v01_name": "Social facilitation / audience effects",
+  "v01_mechanism": "Being watched changes behaviour",
+  "v01_sources": "Zajonc (1965); Bateson, Nettle & Roberts (2006) \"watching eyes\" (later replications weak)",
+  "v01_commerce_application": "Live counters; \"watching eyes\" itself is C",
+  "v01_grade": "B / C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "SOC-24",
+  "v01_name": "Gift-giving & social obligations",
+  "v01_mechanism": "Gifts carry social meaning and obligation",
+  "v01_sources": "Mauss (1925); Belk (1979)",
+  "v01_commerce_application": "Gifting flows, wish lists",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SOC-25",
+  "v01_name": "Social reward (neural)",
+  "v01_mechanism": "Approval activates the reward system like money does",
+  "v01_sources": "Izuma, Saito & Sadato (2008)",
+  "v01_commerce_application": "Likes, badges, public reviews",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "SOC-26",
+  "v01_name": "Social conformity (neural)",
+  "v01_mechanism": "Conflict with the group generates an error-like signal",
+  "v01_sources": "Klucharev et al. (2009)",
+  "v01_commerce_application": "Explains the pull of social proof",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "CMP-01",
+  "v01_name": "Foot-in-the-door",
+  "v01_mechanism": "A small yes leads to a bigger yes",
+  "v01_sources": "Freedman & Fraser (1966); Burger (1999) meta",
+  "v01_commerce_application": "Email sign-up → first purchase → subscription",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CMP-02",
+  "v01_name": "Door-in-the-face",
+  "v01_mechanism": "A big rejected request, followed by a smaller \"concession\"",
+  "v01_sources": "Cialdini et al. (1975); O'Keefe & Hale (1998) meta",
+  "v01_commerce_application": "Show the premium plan, then the \"downgrade\" offer on exit",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CMP-03",
+  "v01_name": "Low-ball",
+  "v01_mechanism": "Commit at a low price, then terms change",
+  "v01_sources": "Cialdini et al. (1978); Burger & Petty (1981)",
+  "v01_commerce_application": "Unethical and often unlawful (bait-and-switch)",
+  "v01_grade": "B (effect) / avoid",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CMP-04",
+  "v01_name": "That's-not-all",
+  "v01_mechanism": "Adding bonuses before the customer responds",
+  "v01_sources": "Burger (1986)",
+  "v01_commerce_application": "\"…and we'll include a free case\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CMP-05",
+  "v01_name": "Even-a-penny-helps / legitimising paltry contributions",
+  "v01_mechanism": "Lowering the minimum increases participation",
+  "v01_sources": "Cialdini & Schroeder (1976); Andrews et al. (2008) meta",
+  "v01_commerce_application": "\"Round up for charity\", \"from $1\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "CMP-06",
+  "v01_name": "But-you-are-free",
+  "v01_mechanism": "Affirming freedom of choice increases compliance",
+  "v01_sources": "Guéguen & Pascual (2000); Carpenter (2013) meta",
+  "v01_commerce_application": "\"No pressure, cancel anytime\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CMP-07",
+  "v01_name": "Disrupt-then-reframe",
+  "v01_mechanism": "A small oddity disrupts resistance, then a reframe",
+  "v01_sources": "Davis & Knowles (1999); Carpenter & Boster (2009) meta",
+  "v01_commerce_application": "Unusual price expressions (\"300 pennies\")",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CMP-08",
+  "v01_name": "Labelling technique",
+  "v01_mechanism": "Assigning a trait leads to trait-consistent behaviour",
+  "v01_sources": "Kraut (1973); Tybout & Yalch (1980)",
+  "v01_commerce_application": "\"As one of our most loyal customers…\"",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "CMP-09",
+  "v01_name": "Question-behaviour effect / mere measurement",
+  "v01_mechanism": "Asking about intentions increases the behaviour",
+  "v01_sources": "Sherman (1980); Morwitz, Johnson & Schmittlein (1993); Spangenberg et al. (2016) meta",
+  "v01_commerce_application": "\"Will you be ordering for the holidays?\" surveys",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "CMP-10",
+  "v01_name": "Fear-then-relief",
+  "v01_mechanism": "Relief after anxiety lowers resistance",
+  "v01_sources": "Dolinski & Nawrat (1998)",
+  "v01_commerce_application": "Mostly unethical in commerce",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "MOT-01",
+  "v01_name": "Goal-gradient effect",
+  "v01_mechanism": "Effort accelerates as the goal gets closer",
+  "v01_sources": "Hull (1932); Kivetz, Urminsky & Zheng (2006) coffee cards",
+  "v01_commerce_application": "Punch cards, progress to the next tier",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-02",
+  "v01_name": "Endowed progress effect",
+  "v01_mechanism": "Artificial head-starts increase completion",
+  "v01_sources": "Nunes & Drèze (2006) car wash: 2/10 stamped beats 0/8",
+  "v01_commerce_application": "Pre-filled loyalty progress, profile completeness",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-03",
+  "v01_name": "Small-area hypothesis",
+  "v01_mechanism": "Focusing on whichever is smaller, progress made or progress remaining, increases motivation",
+  "v01_sources": "Koo & Fishbach (2012)",
+  "v01_commerce_application": "Show \"2 done\" early, \"1 to go\" late",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-04",
+  "v01_name": "Fresh start effect",
+  "v01_mechanism": "Temporal landmarks spur aspirational behaviour",
+  "v01_sources": "Dai, Milkman & Riis (2014)",
+  "v01_commerce_application": "New Year, birthday and Monday campaigns",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Health"
+ },
+ {
+  "id": "MOT-05",
+  "v01_name": "Zeigarnik effect",
+  "v01_mechanism": "Unfinished tasks stay on the mind",
+  "v01_sources": "Zeigarnik (1927); Ghibellini & Meier (2023) meta: no general memory advantage",
+  "v01_commerce_application": "Incomplete profiles and checklists; \"pick up where you left off\"",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "MOT-06",
+  "v01_name": "Curiosity / information gap",
+  "v01_mechanism": "A gap in knowledge creates the urge to close it",
+  "v01_sources": "Loewenstein (1994); Kang et al. (2009)",
+  "v01_commerce_application": "Mystery boxes, teasers, \"reveal\" mechanics",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "MOT-07",
+  "v01_name": "Variable-ratio reinforcement",
+  "v01_mechanism": "Unpredictable rewards produce persistent behaviour",
+  "v01_sources": "Ferster & Skinner (1957)",
+  "v01_commerce_application": "Surprise rewards, loot boxes (regulated in some places), feeds",
+  "v01_grade": "A (lab) / ethical risk",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "MOT-08",
+  "v01_name": "Reward prediction error",
+  "v01_mechanism": "Dopamine signals *better-than-expected*, not reward itself",
+  "v01_sources": "Schultz, Dayan & Montague (1997)",
+  "v01_commerce_application": "Surprise and delight; under-promise and over-deliver",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "MOT-09",
+  "v01_name": "Wanting vs. liking",
+  "v01_mechanism": "Dopamine drives desire (\"wanting\"), separate from pleasure (\"liking\")",
+  "v01_sources": "Berridge & Robinson (1998); Berridge (2009)",
+  "v01_commerce_application": "Anticipation marketing; cravings can be engineered without satisfaction",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "MOT-10",
+  "v01_name": "Anticipatory utility / savouring",
+  "v01_mechanism": "Pleasure from waiting for an experience",
+  "v01_sources": "Loewenstein (1987); Kumar, Killingsworth & Gilovich (2014)",
+  "v01_commerce_application": "Pre-order excitement, countdown to launch, \"your trip is in 10 days\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-11",
+  "v01_name": "Self-determination theory",
+  "v01_mechanism": "Autonomy, competence and relatedness drive intrinsic motivation",
+  "v01_sources": "Deci & Ryan (1985, 2000)",
+  "v01_commerce_application": "Customisation, mastery content, community",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "MOT-12",
+  "v01_name": "Overjustification effect",
+  "v01_mechanism": "External rewards can crowd out intrinsic motivation",
+  "v01_sources": "Lepper, Greene & Nisbett (1973); Deci, Koestner & Ryan (1999) meta",
+  "v01_commerce_application": "Don't pay people for things they already love doing (e.g. reviews)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "MOT-13",
+  "v01_name": "Goal-setting theory",
+  "v01_mechanism": "Specific, challenging goals improve performance",
+  "v01_sources": "Locke & Latham (2002)",
+  "v01_commerce_application": "Savings goals, fitness targets, spend-to-unlock",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "MOT-14",
+  "v01_name": "Habit formation",
+  "v01_mechanism": "Context-cued, repeated behaviours become automatic",
+  "v01_sources": "Wood & Neal (2007); Lally et al. (2010) median 66 days",
+  "v01_commerce_application": "Replenishment cadence, daily rituals",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Health"
+ },
+ {
+  "id": "MOT-15",
+  "v01_name": "Fogg Behavior Model (B = MAP)",
+  "v01_mechanism": "Behaviour happens when motivation, ability and a prompt converge",
+  "v01_sources": "Fogg (2009)",
+  "v01_commerce_application": "Lower ability barriers, time prompts",
+  "v01_grade": "P",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "Fogg Behavior Model: conference paper with little empirical testing (re-check; admit only if Tier 1 empirical tests exist)"
+ },
+ {
+  "id": "MOT-16",
+  "v01_name": "Hook model",
+  "v01_mechanism": "Trigger → action → variable reward → investment",
+  "v01_sources": "Eyal (2014)",
+  "v01_commerce_application": "Engagement loops",
+  "v01_grade": "P",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "Hook model: trade book (Eyal 2014), no Tier 1 empirical test; components covered by MOT-07/MOT-08"
+ },
+ {
+  "id": "MOT-17",
+  "v01_name": "IKEA effect / effort heuristic",
+  "v01_mechanism": "We value what we helped make, and effort signals quality",
+  "v01_sources": "Norton, Mochon & Ariely (2012); Kruger et al. (2004)",
+  "v01_commerce_application": "DIY kits, configurators, co-creation",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-18",
+  "v01_name": "Labour illusion / operational transparency",
+  "v01_mechanism": "Visible effort increases perceived value",
+  "v01_sources": "Buell & Norton (2011); Buell, Kim & Tsay (2017)",
+  "v01_commerce_application": "\"Searching 400 airlines…\", order tracking timelines",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-19",
+  "v01_name": "Gamification",
+  "v01_mechanism": "Game elements increase engagement (context-dependent)",
+  "v01_sources": "Hamari, Koivisto & Sarsa (2014) review; Sailer & Homner (2020) meta",
+  "v01_commerce_application": "Badges, levels, quests, streaks",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-20",
+  "v01_name": "Streaks",
+  "v01_mechanism": "Breaking a streak feels like a loss",
+  "v01_sources": "Silverman & Barasch (2023)",
+  "v01_commerce_application": "Daily check-ins, learning apps",
+  "v01_grade": "B/C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-21",
+  "v01_name": "Status & tiers",
+  "v01_mechanism": "Elite status motivates, and losing status hurts",
+  "v01_sources": "Drèze & Nunes (2009)",
+  "v01_commerce_application": "Tiered loyalty (Gold/Platinum)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-22",
+  "v01_name": "Scarcity mindset",
+  "v01_mechanism": "Lack of resources narrows attention",
+  "v01_sources": "Mullainathan & Shafir (2013); Mani et al. (2013); O'Donnell et al. (2021) failed replication",
+  "v01_commerce_application": "Design for financially stressed users",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "MOT-23",
+  "v01_name": "Self-control & temptation",
+  "v01_mechanism": "Present-biased choices of vices",
+  "v01_sources": "Hoch & Loewenstein (1991); Baumeister (2002)",
+  "v01_commerce_application": "Impulse buys and healthy-choice nudges",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Health"
+ },
+ {
+  "id": "MOT-24",
+  "v01_name": "Licensing effect",
+  "v01_mechanism": "A virtuous act licenses a later indulgence",
+  "v01_sources": "Khan & Dhar (2006); Blanken, van de Ven & Zeelenberg (2015) meta (small)",
+  "v01_commerce_application": "\"You've been good, treat yourself\"",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "MOT-25",
+  "v01_name": "Autonomy & reactance",
+  "v01_mechanism": "Pressure triggers resistance",
+  "v01_sources": "Brehm (1966); Rains (2013) meta",
+  "v01_commerce_application": "Avoid hard sell; offer choices",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology",
+  "merged_from": [
+   "PER-04"
+  ]
+ },
+ {
+  "id": "TIM-01",
+  "v01_name": "Present bias / hyperbolic discounting",
+  "v01_mechanism": "Immediate rewards are disproportionately preferred",
+  "v01_sources": "Laibson (1997); O'Donoghue & Rabin (1999); Frederick, Loewenstein & O'Donoghue (2002) review",
+  "v01_commerce_application": "Instant gratification: same-day delivery, \"use it today\"; BNPL",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TIM-02",
+  "v01_name": "β–δ neural systems",
+  "v01_mechanism": "Limbic areas respond to immediate rewards, prefrontal areas to all",
+  "v01_sources": "McClure, Laibson, Loewenstein & Cohen (2004)",
+  "v01_commerce_application": "Neural basis of impulse buying",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "TIM-03",
+  "v01_name": "Deadline / urgency effect",
+  "v01_mechanism": "Deadlines increase action, but long deadlines reduce completion",
+  "v01_sources": "Ariely & Wertenbroch (2002); Shu & Gneezy (2010) gift certificates; Inman & McAlister (1994)",
+  "v01_commerce_application": "Real deadlines for offers; short redemption windows",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TIM-04",
+  "v01_name": "Temporal construal (construal level theory)",
+  "v01_mechanism": "Distant events are thought of abstractly (why), near events concretely (how)",
+  "v01_sources": "Trope & Liberman (2003, 2010)",
+  "v01_commerce_application": "Desirability messaging for later purchases, feasibility messaging for now",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "TIM-05",
+  "v01_name": "Time vs. money framing",
+  "v01_mechanism": "Focusing on time evokes emotional connection; money evokes value-seeking",
+  "v01_sources": "Mogilner & Aaker (2009)",
+  "v01_commerce_application": "\"Make time for…\" vs \"save $\"",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TIM-06",
+  "v01_name": "Waiting & queue psychology",
+  "v01_mechanism": "Unoccupied, unexplained or uncertain waits feel longer",
+  "v01_sources": "Maister (1985); Larson (1987)",
+  "v01_commerce_application": "Progress indicators, delivery ETAs, skeleton screens",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TIM-07",
+  "v01_name": "Doherty threshold / response-time effects",
+  "v01_mechanism": "Productivity and engagement rise when response time is under ~400 ms",
+  "v01_sources": "Doherty & Thadani (1982); industry speed studies (e.g. Deloitte/Google 2020)",
+  "v01_commerce_application": "Page speed is conversion",
+  "v01_grade": "B / P",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TIM-08",
+  "v01_name": "Seasonality & payday effects",
+  "v01_mechanism": "Spending spikes when liquidity arrives",
+  "v01_sources": "Stephens (2003); Shapiro (2005)",
+  "v01_commerce_application": "Time campaigns to paydays and benefit dates",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TIM-09",
+  "v01_name": "Decision deferral",
+  "v01_mechanism": "Hard choices get postponed",
+  "v01_sources": "Tversky & Shafir (1992); Dhar (1997)",
+  "v01_commerce_application": "Reduce conflict; recommend; \"save for later\" with a reminder",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-01",
+  "v01_name": "Von Restorff (isolation) effect",
+  "v01_mechanism": "Distinct items are remembered",
+  "v01_sources": "von Restorff (1933); Hunt (1995)",
+  "v01_commerce_application": "Highlight the recommended plan or CTA",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-02",
+  "v01_name": "Picture superiority effect",
+  "v01_mechanism": "Images are remembered better than words",
+  "v01_sources": "Paivio (1971); Shepard (1967)",
+  "v01_commerce_application": "Visual-first product pages",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-03",
+  "v01_name": "Peak–end rule",
+  "v01_mechanism": "Experiences are judged by their peak and their end",
+  "v01_sources": "Kahneman et al. (1993); Redelmeier & Kahneman (1996); Fredrickson & Kahneman (1993)",
+  "v01_commerce_application": "Delightful unboxing; a good end to checkout and returns",
+  "v01_grade": "A/B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "ATT-04",
+  "v01_name": "Duration neglect",
+  "v01_mechanism": "The length of an experience barely affects how it's remembered",
+  "v01_sources": "Fredrickson & Kahneman (1993)",
+  "v01_commerce_application": "Focus on high points, not length",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-05",
+  "v01_name": "Cognitive load",
+  "v01_mechanism": "Working memory is limited, so extra load impairs decisions",
+  "v01_sources": "Sweller (1988); Shiv & Fedorikhin (1999) load → cake over fruit",
+  "v01_commerce_application": "Simplify; under load people choose affectively",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "ATT-06",
+  "v01_name": "Working-memory limits (7±2 → 4±1)",
+  "v01_mechanism": "About 4 chunks fit in working memory",
+  "v01_sources": "Miller (1956); Cowan (2001)",
+  "v01_commerce_application": "Fewer comparison attributes, chunked numbers",
+  "v01_grade": "A (Cowan)",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-07",
+  "v01_name": "Hick–Hyman law",
+  "v01_mechanism": "Decision time grows with the log of the number of options",
+  "v01_sources": "Hick (1952); Hyman (1953)",
+  "v01_commerce_application": "Short menus, focused navigation",
+  "v01_grade": "A (simple RT) / P (complex UI)",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-08",
+  "v01_name": "Fitts's law",
+  "v01_mechanism": "Time to hit a target depends on its distance and size",
+  "v01_sources": "Fitts (1954)",
+  "v01_commerce_application": "Big, close CTAs; thumb zones on mobile",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-09",
+  "v01_name": "Jakob's law",
+  "v01_mechanism": "Users expect your site to work like the others they use",
+  "v01_sources": "Nielsen (2000)",
+  "v01_commerce_application": "Follow checkout conventions",
+  "v01_grade": "P",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "Jakob's law: NN/g practitioner heuristic"
+ },
+ {
+  "id": "ATT-10",
+  "v01_name": "Aesthetic–usability effect",
+  "v01_mechanism": "Attractive designs are perceived as easier to use",
+  "v01_sources": "Kurosu & Kashimura (1995); Tractinsky et al. (2000)",
+  "v01_commerce_application": "Visual polish raises trust",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "ATT-11",
+  "v01_name": "Banner blindness",
+  "v01_mechanism": "Users ignore ad-like areas",
+  "v01_sources": "Benway & Lane (1998); Hervet et al. (2011)",
+  "v01_commerce_application": "Don't make key info look like an ad",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "ATT-12",
+  "v01_name": "Scanning patterns (F-pattern, etc.)",
+  "v01_mechanism": "Users scan text-heavy pages in predictable patterns",
+  "v01_sources": "Nielsen (2006) eye-tracking",
+  "v01_commerce_application": "Front-load headings and bullet starts",
+  "v01_grade": "P",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "F-pattern: NN/g eye-tracking, not peer-reviewed (re-check for Tier 1 eye-tracking evidence; admit only if found)"
+ },
+ {
+  "id": "ATT-13",
+  "v01_name": "Gaze cueing",
+  "v01_mechanism": "We follow where faces look",
+  "v01_sources": "Driver et al. (1999); Friesen & Kingstone (1998)",
+  "v01_commerce_application": "Models looking toward the product or CTA",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-14",
+  "v01_name": "Visual salience bias in choice",
+  "v01_mechanism": "Under time pressure, visually salient items are chosen more",
+  "v01_sources": "Milosavljevic et al. (2012)",
+  "v01_commerce_application": "Packaging contrast, highlighted options",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "ATT-15",
+  "v01_name": "Attentional drift-diffusion",
+  "v01_mechanism": "Items looked at longer are chosen more",
+  "v01_sources": "Krajbich, Armel & Rangel (2010)",
+  "v01_commerce_application": "Hero placement, dwell-time design",
+  "v01_grade": "A/B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "ATT-16",
+  "v01_name": "Eye-level / shelf position",
+  "v01_mechanism": "Vertical position drives attention and sales",
+  "v01_sources": "Chandon et al. (2009); Drèze, Hoch & Purk (1994)",
+  "v01_commerce_application": "\"Eye level is buy level\"; slotting fees",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "ATT-17",
+  "v01_name": "Gestalt principles",
+  "v01_mechanism": "Proximity, similarity, closure and common region group elements",
+  "v01_sources": "Wertheimer (1923); Palmer (1992)",
+  "v01_commerce_application": "Layout grouping of price, options and CTA",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-18",
+  "v01_name": "Inattentional & change blindness",
+  "v01_mechanism": "Unattended changes go unnoticed",
+  "v01_sources": "Simons & Chabris (1999)",
+  "v01_commerce_application": "Don't rely on users noticing changes (prices, terms)",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-19",
+  "v01_name": "Cocktail-party effect / personal relevance",
+  "v01_mechanism": "Personally relevant cues (e.g. your own name) grab attention",
+  "v01_sources": "Cherry (1953); Moray (1959)",
+  "v01_commerce_application": "Name in subject lines (modest effect)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-20",
+  "v01_name": "Self-reference effect",
+  "v01_mechanism": "Self-relevant information is remembered better",
+  "v01_sources": "Rogers, Kuiper & Kirker (1977); Symons & Johnson (1997) meta",
+  "v01_commerce_application": "\"Imagine yourself…\" copy; personalised recommendations",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "ATT-21",
+  "v01_name": "Mental simulation / imagery",
+  "v01_mechanism": "Imagining use increases intent",
+  "v01_sources": "Escalas (2004); Elder & Krishna (2012) product orientation toward the dominant hand",
+  "v01_commerce_application": "Lifestyle imagery, AR, handle facing the right",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "ATT-22",
+  "v01_name": "Concreteness effect",
+  "v01_mechanism": "Concrete language is better remembered and more persuasive",
+  "v01_sources": "Paivio (1971); Packard & Berger (2021) concrete language in service",
+  "v01_commerce_application": "Specific benefits (\"fits 3 laptops\")",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-01",
+  "v01_name": "Dual-process (System 1 / System 2)",
+  "v01_mechanism": "Fast intuitive processes vs slow deliberate ones",
+  "v01_sources": "Kahneman (2011); Evans & Stanovich (2013)",
+  "v01_commerce_application": "Design for System 1 at impulse moments and System 2 for considered purchases",
+  "v01_grade": "P/A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "EMO-02",
+  "v01_name": "Somatic marker hypothesis",
+  "v01_mechanism": "Bodily emotional signals guide decisions",
+  "v01_sources": "Damasio (1994); Bechara et al. (1997); Dunn, Dalgleish & Lawrence (2006) critique",
+  "v01_commerce_application": "Emotion is an input to choice, not noise",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "EMO-03",
+  "v01_name": "Appraisal-tendency framework",
+  "v01_mechanism": "Specific emotions carry specific decision tendencies (fear → caution, anger → risk-taking)",
+  "v01_sources": "Lerner & Keltner (2000, 2001)",
+  "v01_commerce_application": "Match emotion in creative to the action you want",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "EMO-04",
+  "v01_name": "Incidental emotion carryover",
+  "v01_mechanism": "Unrelated feelings alter prices and choices",
+  "v01_sources": "Lerner, Small & Loewenstein (2004) sadness raises buying price; Cryder et al. (2008)",
+  "v01_commerce_application": "Context (news, ads, weather) influences spending",
+  "v01_grade": "B/C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-05",
+  "v01_name": "Mood-congruence",
+  "v01_mechanism": "Mood biases evaluation in the same direction",
+  "v01_sources": "Isen et al. (1978); Schwarz & Clore (1983)",
+  "v01_commerce_application": "Positive environments raise product evaluations",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "EMO-06",
+  "v01_name": "Arousal effects",
+  "v01_mechanism": "High arousal intensifies responses and sharing",
+  "v01_sources": "Berger & Milkman (2012); Ariely & Loewenstein (2006)",
+  "v01_commerce_application": "High-arousal creative for virality",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-07",
+  "v01_name": "Retail therapy",
+  "v01_mechanism": "Shopping repairs sad mood",
+  "v01_sources": "Atalay & Meloy (2011); Rick, Pereira & Burson (2014)",
+  "v01_commerce_application": "Self-gifting campaigns (with responsible design)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-08",
+  "v01_name": "Hedonic adaptation",
+  "v01_mechanism": "Pleasure from purchases fades",
+  "v01_sources": "Brickman, Coates & Janoff-Bulman (1978); Frederick & Loewenstein (1999)",
+  "v01_commerce_application": "Refresh experiences; subscriptions with novelty",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "EMO-09",
+  "v01_name": "Experiential vs. material purchases",
+  "v01_mechanism": "Experiences make people happier for longer",
+  "v01_sources": "Van Boven & Gilovich (2003); Gilovich, Kumar & Jampol (2015)",
+  "v01_commerce_application": "Frame products as experiences",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-10",
+  "v01_name": "Hedonic vs utilitarian goods",
+  "v01_mechanism": "Hedonic purchases need justification; discounts and effort help",
+  "v01_sources": "Dhar & Wertenbroch (2000); Okada (2005)",
+  "v01_commerce_application": "\"You deserve it\"; justification messaging; discounts work better on hedonic items",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-11",
+  "v01_name": "Guilt & justification",
+  "v01_mechanism": "Guilt reduces hedonic buying; a licence restores it",
+  "v01_sources": "Kivetz & Simonson (2002); Kivetz & Zheng (2006)",
+  "v01_commerce_application": "\"Earn\" rewards; charity tie-ins with indulgences (Strahilevitz & Myers 1998)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-12",
+  "v01_name": "Fear appeals",
+  "v01_mechanism": "Fear plus an efficacy message changes behaviour",
+  "v01_sources": "Witte (1992); Tannenbaum et al. (2015) meta",
+  "v01_commerce_application": "Security and insurance products; must include a solution",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Health"
+ },
+ {
+  "id": "EMO-13",
+  "v01_name": "Humour",
+  "v01_mechanism": "Humour gains attention; its effect on persuasion is mixed",
+  "v01_sources": "Eisend (2009) meta",
+  "v01_commerce_application": "Brand likeability",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-14",
+  "v01_name": "Nostalgia",
+  "v01_mechanism": "Nostalgia raises willingness to pay and social connectedness",
+  "v01_sources": "Lasaleta, Sedikides & Vohs (2014)",
+  "v01_commerce_application": "Retro product lines, anniversaries",
+  "v01_grade": "B/C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-15",
+  "v01_name": "FOMO",
+  "v01_mechanism": "Anxiety about missing rewarding experiences",
+  "v01_sources": "Przybylski et al. (2013)",
+  "v01_commerce_application": "Social commerce, drops (ethical limits)",
+  "v01_grade": "B (construct) / C (sales effect)",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "EMO-16",
+  "v01_name": "Hunger & visceral states",
+  "v01_mechanism": "Hunger increases acquisition, even of non-food items",
+  "v01_sources": "Xu, Schwarz & Wyer (2015); Nisbett & Kanouse (1969)",
+  "v01_commerce_application": "Food delivery timing",
+  "v01_grade": "B/C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-01",
+  "v01_name": "Elaboration Likelihood Model",
+  "v01_mechanism": "Central route (arguments) vs peripheral route (cues), depending on motivation and ability",
+  "v01_sources": "Petty & Cacioppo (1986); Petty, Cacioppo & Schumann (1983)",
+  "v01_commerce_application": "Rich specs for high-involvement purchases; cues for low-involvement ones",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-02",
+  "v01_name": "Heuristic–Systematic Model",
+  "v01_mechanism": "Similar to ELM, with parallel processing",
+  "v01_sources": "Chaiken (1980)",
+  "v01_commerce_application": "Same as above",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "PER-03",
+  "v01_name": "Persuasion Knowledge Model",
+  "v01_mechanism": "Recognising a tactic triggers resistance",
+  "v01_sources": "Friestad & Wright (1994)",
+  "v01_commerce_application": "Overt tactics backfire; disclosed ads are discounted",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-04",
+  "v01_name": "Psychological reactance",
+  "v01_mechanism": "Threats to freedom provoke opposition",
+  "v01_sources": "Brehm (1966); Rains (2013) meta",
+  "v01_commerce_application": "Soft CTAs; avoid \"you must\"",
+  "v01_grade": "A",
+  "decision": "merge",
+  "merge_into": "MOT-25",
+  "reason": "Duplicate/near-duplicate of MOT-25; becomes an alias there"
+ },
+ {
+  "id": "PER-05",
+  "v01_name": "Inoculation theory",
+  "v01_mechanism": "Pre-exposure to weak counter-arguments builds resistance",
+  "v01_sources": "McGuire (1961); Banas & Rains (2010) meta",
+  "v01_commerce_application": "Pre-empt competitor claims and objections (\"you might hear…\")",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "PER-06",
+  "v01_name": "Two-sided messages",
+  "v01_mechanism": "Acknowledging downsides raises credibility",
+  "v01_sources": "Allen (1991); Eisend (2006) meta",
+  "v01_commerce_application": "FAQ honesty, \"who this is not for\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-07",
+  "v01_name": "Narrative transportation",
+  "v01_mechanism": "Being absorbed in a story reduces counter-arguing",
+  "v01_sources": "Green & Brock (2000); van Laer et al. (2014) meta",
+  "v01_commerce_application": "Brand stories, customer journeys",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-08",
+  "v01_name": "Regulatory focus",
+  "v01_mechanism": "Promotion focus (gains) vs prevention focus (safety)",
+  "v01_sources": "Higgins (1997)",
+  "v01_commerce_application": "Segment copy by goal orientation",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "PER-09",
+  "v01_name": "Regulatory fit",
+  "v01_mechanism": "Messages that fit a person's orientation \"feel right\"",
+  "v01_sources": "Higgins (2000); Cesario, Grant & Higgins (2004); Motyka et al. (2014) meta",
+  "v01_commerce_application": "Eager vs vigilant framing",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-10",
+  "v01_name": "Theory of Planned Behaviour",
+  "v01_mechanism": "Attitudes, norms and perceived control predict intention",
+  "v01_sources": "Ajzen (1991); Armitage & Conner (2001) meta",
+  "v01_commerce_application": "Surveys for purchase intent; remove control barriers",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Public policy & prosocial"
+ },
+ {
+  "id": "PER-11",
+  "v01_name": "Technology Acceptance Model",
+  "v01_mechanism": "Perceived usefulness and ease of use drive adoption",
+  "v01_sources": "Davis (1989); Venkatesh & Davis (2000)",
+  "v01_commerce_application": "App and feature adoption",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-12",
+  "v01_name": "Cognitive dissonance",
+  "v01_mechanism": "Discomfort from inconsistency drives attitude change",
+  "v01_sources": "Festinger (1957); Festinger & Carlsmith (1959)",
+  "v01_commerce_application": "Post-purchase reassurance; commitment reinforcement",
+  "v01_grade": "A/B",
+  "decision": "research",
+  "section_hint": "General / lab psychology",
+  "merged_from": [
+   "RET-01"
+  ]
+ },
+ {
+  "id": "PER-13",
+  "v01_name": "Effort justification",
+  "v01_mechanism": "We value what cost us effort",
+  "v01_sources": "Aronson & Mills (1959)",
+  "v01_commerce_application": "Exclusive application processes, waitlists",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "PER-14",
+  "v01_name": "Repetition & wear-out",
+  "v01_mechanism": "Repetition helps up to a point, then hurts",
+  "v01_sources": "Cacioppo & Petty (1979); Pechmann & Stewart (1988)",
+  "v01_commerce_application": "Frequency caps in ads",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-15",
+  "v01_name": "Message specificity & numbers",
+  "v01_mechanism": "Specific claims are more credible",
+  "v01_sources": "Xie & Kronrod (2012); Schindler & Yalch (2006)",
+  "v01_commerce_application": "\"Lasts 47 hours\" vs \"long-lasting\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-16",
+  "v01_name": "Vividness effect",
+  "v01_mechanism": "Vivid information is overweighted (effect weaker than assumed)",
+  "v01_sources": "Nisbett & Ross (1980); Taylor & Thompson (1982) review",
+  "v01_commerce_application": "Testimonials vs statistics",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "PER-17",
+  "v01_name": "Question framing / rhetorical questions",
+  "v01_mechanism": "Questions increase processing",
+  "v01_sources": "Burnkrant & Howard (1984)",
+  "v01_commerce_application": "Headline testing",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "PER-18",
+  "v01_name": "Personalisation & tailoring",
+  "v01_mechanism": "Tailored messages outperform generic ones",
+  "v01_sources": "Noar, Benac & Harris (2007) meta; Matz et al. (2017) psychological targeting",
+  "v01_commerce_application": "Recommendations, segmentation (privacy limits)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "PER-19",
+  "v01_name": "Personalisation–privacy paradox",
+  "v01_mechanism": "Personalisation helps until it feels creepy",
+  "v01_sources": "Aguirre et al. (2015); Awad & Krishnan (2006)",
+  "v01_commerce_application": "Explain why you're recommending something; keep data transparent",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-01",
+  "v01_name": "Atmospherics / servicescape",
+  "v01_mechanism": "The environment shapes affect and behaviour",
+  "v01_sources": "Kotler (1973); Bitner (1992); Mehrabian & Russell (1974) PAD model",
+  "v01_commerce_application": "Store design, website ambience",
+  "v01_grade": "A (framework)",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-02",
+  "v01_name": "Music tempo",
+  "v01_mechanism": "Slower music → slower shopping and more spending",
+  "v01_sources": "Milliman (1982, 1986)",
+  "v01_commerce_application": "In-store playlists",
+  "v01_grade": "B/C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-03",
+  "v01_name": "Music congruence",
+  "v01_mechanism": "Congruent music primes related choices",
+  "v01_sources": "North, Hargreaves & McKendrick (1997, 1999) French/German wine; Areni & Kim (1993) classical music",
+  "v01_commerce_application": "Thematic music",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-04",
+  "v01_name": "Ambient scent",
+  "v01_mechanism": "Congruent scent improves evaluations and dwell time",
+  "v01_sources": "Spangenberg, Crowley & Henderson (1996); Bosmans (2006); Roschk, Loureiro & Breitsohl (2017) meta",
+  "v01_commerce_application": "Scent branding",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-05",
+  "v01_name": "Touch / haptics",
+  "v01_mechanism": "Touch increases ownership, confidence and willingness to pay",
+  "v01_sources": "Peck & Childers (2003) need for touch; Peck & Shu (2009)",
+  "v01_commerce_application": "Free returns, AR, sampling, in-store trials",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-06",
+  "v01_name": "Colour",
+  "v01_mechanism": "Colour affects brand perception and attention; red signals savings to some",
+  "v01_sources": "Labrecque & Milne (2012); Puccinelli et al. (2013)",
+  "v01_commerce_application": "Brand palettes, sale tags",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-07",
+  "v01_name": "Crossmodal correspondences",
+  "v01_mechanism": "Senses inform one another (e.g. sound → taste)",
+  "v01_sources": "Spence (2011)",
+  "v01_commerce_application": "Packaging sounds, sonic branding",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-08",
+  "v01_name": "Lighting & temperature",
+  "v01_mechanism": "Ambient conditions shift mood and preferences",
+  "v01_sources": "Areni & Kim (1994); Huang et al. (2014) warmth/conformity (contested)",
+  "v01_commerce_application": "Store lighting",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-09",
+  "v01_name": "Crowding",
+  "v01_mechanism": "Perceived crowding lowers satisfaction, although \"buzz\" can attract",
+  "v01_sources": "Machleit, Eroglu & Mantel (2000)",
+  "v01_commerce_application": "Store layout; \"busy\" indicators",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-10",
+  "v01_name": "Store layout & flow",
+  "v01_mechanism": "Decompression zone, racetrack layout, right-turn bias",
+  "v01_sources": "Underhill, *Why We Buy* (1999); Hui et al. (2009) path data",
+  "v01_commerce_application": "Store and digital navigation design",
+  "v01_grade": "P",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-11",
+  "v01_name": "Gruen transfer",
+  "v01_mechanism": "Disorienting layouts shift shoppers from goal-directed to impulse mode",
+  "v01_sources": "Gruen (attributed); Underhill (1999)",
+  "v01_commerce_application": "Ethical concern; IKEA-style paths",
+  "v01_grade": "P",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "Gruen transfer: attributed term with no empirical source"
+ },
+ {
+  "id": "SEN-12",
+  "v01_name": "Packaging & product size cues",
+  "v01_mechanism": "Pack size and shape alter perceived quantity and consumption",
+  "v01_sources": "Wansink (1996) (see §18 caveats); Raghubir & Krishna (1999) elongation",
+  "v01_commerce_application": "Package design",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-13",
+  "v01_name": "Product imagery & orientation",
+  "v01_mechanism": "Images oriented for the dominant hand raise mental simulation",
+  "v01_sources": "Elder & Krishna (2012)",
+  "v01_commerce_application": "Product photography",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "SEN-14",
+  "v01_name": "Food & visual appetite",
+  "v01_mechanism": "Food images activate reward regions",
+  "v01_sources": "Killgore et al. (2003); van der Laan et al. (2011) meta",
+  "v01_commerce_application": "Food delivery imagery",
+  "v01_grade": "A/B",
+  "decision": "research",
+  "section_hint": "Health"
+ },
+ {
+  "id": "NEU-01",
+  "v01_name": "Neural predictors of purchase",
+  "v01_mechanism": "Nucleus accumbens tracks product preference, insula tracks excessive price, mPFC tracks net value; each predicts buying",
+  "v01_sources": "Knutson et al. (2007)",
+  "v01_commerce_application": "Explains why showing the product before the price may matter",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "NEU-02",
+  "v01_name": "Brand effects on reward valuation",
+  "v01_mechanism": "Brand knowledge changes neural responses to the same product",
+  "v01_sources": "McClure et al. (2004) Coke/Pepsi",
+  "v01_commerce_application": "Brand equity is a physiological reality",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "NEU-03",
+  "v01_name": "Price modulates experienced pleasure",
+  "v01_mechanism": "Higher stated price → more mOFC activity and reported pleasantness",
+  "v01_sources": "Plassmann et al. (2008)",
+  "v01_commerce_application": "Supports price–quality positioning",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "NEU-04",
+  "v01_name": "Neural forecasting of population choices",
+  "v01_mechanism": "Small-sample brain responses predict market outcomes better than self-reports do",
+  "v01_sources": "Berns & Moore (2012); Falk, Berkman & Lieberman (2012); Venkatraman et al. (2015); Knutson & Genevsky (2018) review",
+  "v01_commerce_application": "Neuromarketing pre-testing (an expensive niche)",
+  "v01_grade": "B/C",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "NEU-05",
+  "v01_name": "Neural loss aversion",
+  "v01_mechanism": "Gains and losses are encoded asymmetrically; amygdala involvement",
+  "v01_sources": "Tom et al. (2007); De Martino, Camerer & Adolphs (2010)",
+  "v01_commerce_application": "Mechanistic support for loss framing",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "NEU-06",
+  "v01_name": "Value comparison in vmPFC",
+  "v01_mechanism": "A common neural \"currency\" for valuation",
+  "v01_sources": "Rangel, Camerer & Montague (2008); Bartra, McGuire & Kable (2013) meta",
+  "v01_commerce_application": "Theory foundation",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "NEU-07",
+  "v01_name": "Choice-set size inverted-U",
+  "v01_mechanism": "Striatal and ACC activity peaks at moderate set sizes (~8–15)",
+  "v01_sources": "Reutskaja et al. (2018)",
+  "v01_commerce_application": "Moderate assortment sizes",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Neuroscience"
+ },
+ {
+  "id": "NEU-08",
+  "v01_name": "Social reward & conformity",
+  "v01_mechanism": "See SOC-25 and SOC-26",
+  "v01_sources": "Izuma et al. (2008); Klucharev et al. (2009)",
+  "v01_commerce_application": "—",
+  "v01_grade": "B",
+  "decision": "not-a-term",
+  "reason": "Pointer duplicate of SOC-25/SOC-26"
+ },
+ {
+  "id": "NEU-09",
+  "v01_name": "Oxytocin & trust",
+  "v01_mechanism": "Claimed to raise trust",
+  "v01_sources": "Kosfeld et al. (2005); Nave, Camerer & McCullough (2015) review: weak and unreliable",
+  "v01_commerce_application": "Don't build strategy on it",
+  "v01_grade": "D",
+  "decision": "watchlist",
+  "section_hint": "Replication watchlist"
+ },
+ {
+  "id": "NEU-10",
+  "v01_name": "Mirror neurons in marketing",
+  "v01_mechanism": "Claimed basis of empathy-driven buying",
+  "v01_sources": "Rizzolatti & Craighero (2004) for the neuroscience; Hickok (2014) critique",
+  "v01_commerce_application": "Over-hyped in marketing",
+  "v01_grade": "C/D",
+  "decision": "watchlist",
+  "section_hint": "Replication watchlist"
+ },
+ {
+  "id": "NEU-11",
+  "v01_name": "\"Buy button\" in the brain",
+  "v01_mechanism": "Popular neuromarketing claim",
+  "v01_sources": "Lindstrom, *Buyology* (2008)",
+  "v01_commerce_application": "No scientific support",
+  "v01_grade": "D",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "\"Buy button\": pop-science claim (Lindstrom 2008), no scientific support; mention as a myth in the neuroscience intro"
+ },
+ {
+  "id": "NEU-12",
+  "v01_name": "Reverse-inference caveat",
+  "v01_mechanism": "Activity in a region ≠ a specific mental state",
+  "v01_sources": "Poldrack (2006)",
+  "v01_commerce_application": "Be sceptical of neuromarketing vendors",
+  "v01_grade": "—",
+  "decision": "not-a-term",
+  "reason": "Methodological caveat (reverse inference), not a term; content moves to the neuroscience section intro"
+ },
+ {
+  "id": "TRU-01",
+  "v01_name": "Signalling theory",
+  "v01_mechanism": "Costly signals credibly communicate quality",
+  "v01_sources": "Spence (1973); Kirmani & Rao (2000)",
+  "v01_commerce_application": "Warranties, guarantees, high ad spend, certifications",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TRU-02",
+  "v01_name": "Risk reversal / guarantees",
+  "v01_mechanism": "Shifting risk onto the seller increases conversion",
+  "v01_sources": "Shimp & Bearden (1982); Wood (2001) lenient returns",
+  "v01_commerce_application": "Money-back guarantees, free returns",
+  "v01_grade": "B",
+  "decision": "merge",
+  "merge_into": "TRU-03",
+  "reason": "Duplicate/near-duplicate of TRU-03; becomes an alias there"
+ },
+ {
+  "id": "TRU-03",
+  "v01_name": "Return-policy leniency",
+  "v01_mechanism": "Lenient policies raise purchases more than returns",
+  "v01_sources": "Janakiraman, Syrdal & Freling (2016) meta",
+  "v01_commerce_application": "Longer return windows",
+  "v01_grade": "A/B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing",
+  "merged_from": [
+   "TRU-02"
+  ]
+ },
+ {
+  "id": "TRU-04",
+  "v01_name": "Trust seals & third-party assurance",
+  "v01_mechanism": "Badges reduce perceived risk (strongest for unknown merchants)",
+  "v01_sources": "Kimery & McCord (2002); Özpolat et al. (2013) field",
+  "v01_commerce_application": "Payment logos, security badges",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TRU-05",
+  "v01_name": "Initial trust formation online",
+  "v01_mechanism": "Site quality, reputation and assurances build first-time trust",
+  "v01_sources": "McKnight, Choudhury & Kacmar (2002); Gefen, Karahanna & Straub (2003)",
+  "v01_commerce_application": "Design quality, reviews, About pages",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TRU-06",
+  "v01_name": "Uncertainty reduction",
+  "v01_mechanism": "Information reduces risk perceptions",
+  "v01_sources": "Berger & Calabrese (1975); Bauer (1960) perceived risk",
+  "v01_commerce_application": "Sizing guides, video, detailed FAQ, delivery ETAs",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TRU-07",
+  "v01_name": "Transparency effects",
+  "v01_mechanism": "Revealing costs or processes increases trust and willingness to pay",
+  "v01_sources": "Mohan, Buell & John (2020) cost transparency",
+  "v01_commerce_application": "\"Our cost breakdown\" (e.g. radical-transparency brands)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TRU-08",
+  "v01_name": "Service recovery paradox",
+  "v01_mechanism": "A well-recovered failure can beat no failure",
+  "v01_sources": "McCollough & Bharadwaj (1992); de Matos, Henrique & Rossi (2007) meta: affects satisfaction, not loyalty",
+  "v01_commerce_application": "Excellent complaint handling (don't engineer failures)",
+  "v01_grade": "C",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TRU-09",
+  "v01_name": "Fairness & procedural justice",
+  "v01_mechanism": "Fair processes increase acceptance of outcomes",
+  "v01_sources": "Tax, Brown & Chandrashekaran (1998)",
+  "v01_commerce_application": "Clear policies, consistent enforcement",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "TRU-10",
+  "v01_name": "Risk-as-feelings",
+  "v01_mechanism": "Emotional reactions to risk diverge from cognitive assessments",
+  "v01_sources": "Loewenstein et al. (2001)",
+  "v01_commerce_application": "Reassurance copy at payment",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "TRU-11",
+  "v01_name": "Algorithm aversion / appreciation",
+  "v01_mechanism": "People distrust algorithms after seeing errors, but sometimes prefer algorithmic advice",
+  "v01_sources": "Dietvorst, Simmons & Massey (2015); Logg, Minson & Moore (2019)",
+  "v01_commerce_application": "AI recommendations and shopping assistants: explain and allow control",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "General / lab psychology"
+ },
+ {
+  "id": "RET-01",
+  "v01_name": "Post-purchase dissonance (buyer's remorse)",
+  "v01_mechanism": "Doubt after commitment",
+  "v01_sources": "Festinger (1957); Sweeney, Hausknecht & Soutar (2000)",
+  "v01_commerce_application": "Confirmation emails that reinforce the choice",
+  "v01_grade": "B",
+  "decision": "merge",
+  "merge_into": "PER-12",
+  "reason": "Duplicate/near-duplicate of PER-12; becomes an alias there"
+ },
+ {
+  "id": "RET-02",
+  "v01_name": "Sunk cost fallacy",
+  "v01_mechanism": "Continuing because of past investment",
+  "v01_sources": "Arkes & Blumer (1985); Roth et al. (2015) meta",
+  "v01_commerce_application": "Membership usage; \"you've already earned…\" (use ethically)",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "RET-03",
+  "v01_name": "Switching costs & inertia",
+  "v01_mechanism": "Effort and loss of benefits keep customers",
+  "v01_sources": "Burnham, Frels & Mahajan (2003)",
+  "v01_commerce_application": "Data portability, earned status",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "RET-04",
+  "v01_name": "Loyalty programme design",
+  "v01_mechanism": "Points pressure and rewarded behaviour",
+  "v01_sources": "Taylor & Neslin (2005); Kivetz, Urminsky & Zheng (2006)",
+  "v01_commerce_application": "Rewards curves, thresholds",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "RET-05",
+  "v01_name": "Breakage",
+  "v01_mechanism": "Unredeemed value (gift cards, points)",
+  "v01_sources": "Industry accounting; Shu & Gneezy (2010)",
+  "v01_commerce_application": "Revenue effect (regulated in some jurisdictions)",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "RET-06",
+  "v01_name": "Surprise & delight",
+  "v01_mechanism": "Unexpected rewards trigger positive prediction errors (MOT-08)",
+  "v01_sources": "Oliver, Rust & Varki (1997) customer delight",
+  "v01_commerce_application": "Random upgrades, handwritten notes",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "RET-07",
+  "v01_name": "Customer effort",
+  "v01_mechanism": "Lower effort predicts loyalty better than delight does",
+  "v01_sources": "Dixon, Freeman & Toman (2010) HBR (practitioner)",
+  "v01_commerce_application": "Frictionless support",
+  "v01_grade": "C",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "Customer effort: HBR practitioner article (re-check for Tier 1 support; admit only if found)"
+ },
+ {
+  "id": "RET-08",
+  "v01_name": "Expectation–disconfirmation",
+  "v01_mechanism": "Satisfaction = performance vs expectations",
+  "v01_sources": "Oliver (1980)",
+  "v01_commerce_application": "Don't over-promise in ads",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "RET-09",
+  "v01_name": "Auto-renewal inertia",
+  "v01_mechanism": "Renewals continue through inattention",
+  "v01_sources": "Einav et al. (2023, auto-renewal & newspaper subscriptions); Miller, Sahni & Strulov-Shlain (2023)",
+  "v01_commerce_application": "Big revenue lever; heavily regulated (§19)",
+  "v01_grade": "A",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ },
+ {
+  "id": "RET-10",
+  "v01_name": "Pause instead of cancel",
+  "v01_mechanism": "Offering an intermediate option reduces churn (compromise effect)",
+  "v01_sources": "Industry practice",
+  "v01_commerce_application": "Pause plans, downgrade options",
+  "v01_grade": "P",
+  "decision": "exclude-unless-tier1-found",
+  "reason": "Pause instead of cancel: industry practice only"
+ },
+ {
+  "id": "RET-11",
+  "v01_name": "Consumption reminders",
+  "v01_mechanism": "Usage prompts raise satisfaction and renewal",
+  "v01_sources": "Soman & Gourville (2001)",
+  "v01_commerce_application": "\"You haven't used X yet\"",
+  "v01_grade": "B",
+  "decision": "research",
+  "section_hint": "Commerce & marketing"
+ }
+]

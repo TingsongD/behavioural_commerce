@@ -1,6 +1,6 @@
 # Test Run: PRC-01 Left-Digit Bias (Charm Pricing)
 
-A single-term trial of the [curation plan](curation-plan.md) pipeline, for review. The full record is in [`data/test-run/PRC-01.json`](../data/test-run/PRC-01.json).
+A single-term trial of the [curation plan](curation-plan.md) pipeline, for review. The full record is in [`data/principles/PRC-01.json`](../data/principles/PRC-01.json).
 
 **Run date:** 2026-11-10 · **Sources queried:** Crossref API, OpenAlex API
 

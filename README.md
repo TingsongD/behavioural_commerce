@@ -1,18 +1,40 @@
 # Behavioural Commerce
 
-A knowledge base of the behavioural science principles behind commerce: persuasion, pricing, choice architecture, social influence, motivation, neuroscience, and the ethical and regulatory limits on using them.
+A verified knowledge base of behavioural-science principles behind commerce, built to support writing a consumer book. Every term is backed by peer-reviewed research or scholarly books, every reference has been checked against Crossref and OpenAlex, and every fact carries a note on how it was verified.
 
-## Contents
+## Start here
 
-- [`docs/curation-plan.md`](docs/curation-plan.md): the plan for restricting the catalog to terms with credible scholarly sources (peer-reviewed journals and scholarly books): source tiers, inclusion rule, grading rubric and verification workflow.
-- [`docs/principles-catalog.md`](docs/principles-catalog.md): a de-duplicated catalog of ~290 principles in 16 families. Each entry has its mechanism, key source(s), commerce application and an evidence grade (A–D). It also includes a replication watchlist and a dark-patterns and regulation section.
+- **[The catalog](docs/catalog/README.md)**: all admitted terms, grouped by domain section, with evidence grades. Each term has its own page with the classic study, key studies, quotable numbers, myths, reader tips and full references.
+- [Excluded terms](docs/catalog/excluded.md) · [Replication watchlist](docs/catalog/watchlist.md) · [Ethics & regulation](docs/catalog/ethics.md) · [Fact-check queue](docs/catalog/fact-check-queue.md)
+- [`data/catalog.csv`](data/catalog.csv): a one-row-per-term spreadsheet view.
+
+## How it's built
+
+| Path | What |
+|---|---|
+| `data/principles/*.json` | One research record per term (the source of truth) |
+| `data/excluded/*.json` | Rejected, merged and not-a-term entries, each with a reason |
+| `data/triage.json` | The triage decision for every term in the v0.1 catalog |
+| `data/watchlist.json`, `data/ethics.json` | Replication watchlist and dark-pattern/regulation data |
+| `docs/curation-plan.md` | Source policy, inclusion gate, grading rubric |
+| `docs/research-guide.md` | How to research and write a record |
+| `scripts/oa.py` | Crossref/OpenAlex lookup: DOI resolution, retraction notices, abstracts, meta-analysis search |
+| `scripts/validate.py` | Schema and rule checks (`--audit-numbers` checks quoted numbers against abstracts) |
+| `scripts/build_catalog.py` | Generates `docs/catalog/` and `data/catalog.csv` from the JSON |
+| `docs/archive/principles-catalog-v0.1.md` | The original unverified v0.1 list |
+
+After editing any record:
+
+```bash
+python3 scripts/validate.py --audit-numbers
+python3 scripts/build_catalog.py
+```
 
 ## Evidence grades
 
 | Grade | Meaning |
 |---|---|
-| A | Robust: replicated, meta-analytic or large-field support |
+| A | Strong: a meta-analysis that survives bias correction plus field evidence, or ≥2 large consistent field studies |
 | B | Solid but context-dependent |
 | C | Mixed or contested |
-| D | Failed replication or retracted |
-| P | Practitioner framework or heuristic |
+| D | Failed replication or retracted (replication watchlist) |

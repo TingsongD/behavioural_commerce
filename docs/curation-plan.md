@@ -68,7 +68,7 @@ Grade **P** (practitioner) is **removed**. Those items either qualify under §2 
 
 ## 4. Per-entry record (data schema)
 
-The catalog will be used to write a **consumer book**, so each record is a research dossier for a short chapter or section, not just a citation list. The reference template is [`data/test-run/PRC-01.json`](../data/test-run/PRC-01.json) (schema v0.2). Its blocks are:
+The catalog will be used to write a **consumer book**, so each record is a research dossier for a short chapter or section, not just a citation list. The reference template is [`data/principles/PRC-01.json`](../data/principles/PRC-01.json) (schema v0.2). Its blocks are:
 
 | Block | Contents |
 |---|---|

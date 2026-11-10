@@ -1,0 +1,8 @@
+{
+ "id": "PER-04",
+ "term": "Psychological reactance",
+ "decision": "merged",
+ "merged_into": "MOT-25",
+ "reason": "Duplicate/near-duplicate of MOT-25; becomes an alias there",
+ "checked": "2026-11-10"
+}
