@@ -1,77 +1,231 @@
 {
   "id": "PRC-01",
-  "term": "Left-digit bias",
-  "aliases": ["left-digit effect", "charm pricing", "just-below pricing", "9-ending prices", "99-cent pricing"],
-  "family": "pricing",
-  "section": "Commerce & marketing",
-  "definition": "Multi-digit prices (and other numbers) are judged disproportionately by their leftmost digit, so a just-below price such as $2.99 is perceived as meaningfully lower than $3.00 when the left digit changes.",
-  "origin": {
-    "citation": "Thomas, M., & Morwitz, V. (2005). Penny wise and pound foolish: The left-digit effect in price cognition. Journal of Consumer Research, 32(1), 54–64.",
-    "doi": "10.1086/429600",
-    "type": "journal",
-    "source_tier": 1,
-    "verified": {"doi_resolves": true, "metadata_match": true, "retracted": false, "venue": "Journal of Consumer Research", "openalex_core_source": true},
-    "claim_check": "Abstract confirms: five experiments; 9-ending prices are perceived as smaller only when the leftmost digit differs; the effect extends to other multi-digit numbers."
+  "schema_version": "0.2",
+  "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+
+  "naming": {
+    "display_name": "Charm Pricing",
+    "display_subtitle": "Why $9.99 feels so much cheaper than $10",
+    "scientific_name": "Left-digit bias",
+    "aliases": ["left-digit effect", "just-below pricing", "99-cent pricing", "9-ending prices", "odd pricing"],
+    "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
   },
-  "best_evidence": [
+
+  "classification": {
+    "section": "Commerce & marketing",
+    "family": "Pricing psychology",
+    "commerce_tag": "commerce-tested",
+    "related_terms": [
+      {"id": "HEU-01", "name": "Anchoring", "relationship": "The left digit acts as an anchor for the whole number."},
+      {"id": "PRC-02", "name": "Round vs. precise prices", "relationship": "The flip side: when round prices work better."},
+      {"id": "PRC-32", "name": "Price ending signals", "relationship": "Popular claim that .99 cheapens a product; the meta-analysis below does not support it."},
+      {"id": "PRC-04", "name": "Reference price", "relationship": "Left-digit effects are strongest when a comparison price is nearby."}
+    ]
+  },
+
+  "summary": {
+    "one_liner": "We read prices left to right and give the first digit far too much weight, so $9.99 registers as 'nine-something' rather than 'basically ten'.",
+    "plain_definition": "When we glance at a price, our brain grabs the first digit and partly ignores the rest. A price that drops just below a round number, like $2.99 instead of $3.00, feels like a much bigger saving than one cent, because the first digit changed.",
+    "technical_definition": "A tendency to evaluate multi-digit numbers disproportionately by their leftmost digit, so that a change in the leftmost digit (e.g. $3.00 to $2.99) is perceived as larger than an equal numerical change that leaves the leftmost digit intact (e.g. $3.60 to $3.59).",
+    "word_count_target": 1500
+  },
+
+  "why_it_happens": {
+    "explanation": "We read numbers from left to right and start forming an impression of their size before we finish reading. The first digit dominates that quick impression. Thomas & Morwitz (2005) showed the effect appears only when the leftmost digit differs between two prices, and that it isn't special to prices: it also happens with other multi-digit numbers. Economists describe it as a form of limited attention: people partly ignore the digits to the right.",
+    "sources": ["10.1086/429600", "10.1257/aer.102.5.2206"],
+    "provenance": "verified-abstract"
+  },
+
+  "classic_study": {
+    "citation_doi": "10.1086/429600",
+    "headline": "The study that named the effect",
+    "who_when": "Manoj Thomas and Vicki Morwitz, Journal of Consumer Research, 2005",
+    "what_they_did": "Five experiments testing when nine-ending prices are judged as smaller than a price one cent higher.",
+    "what_they_found": [
+      "The effect occurs only when the leftmost digits differ ($2.99 vs $3.00, but not $3.59 vs $3.60).",
+      "It depends on how close the two prices being compared are: the closer they are, the more likely the effect.",
+      "It extends beyond prices to other multi-digit numbers."
+    ],
+    "provenance": "verified-abstract",
+    "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes for each experiment, if the book describes them."
+  },
+
+  "key_studies": [
     {
-      "citation": "Troll, E. S., Frankenbach, J., Friese, M., & Loschelder, D. D. (2023). A meta-analysis on the effects of just-below versus round prices. Journal of Consumer Psychology, 34(2), 299–325.",
-      "doi": "10.1002/jcpy.1353",
-      "design": "preregistered meta-analysis (k = 69 studies, 362 effect sizes, N = 40,541)",
-      "result": "mixed",
-      "verified": {"doi_resolves": true, "retracted": false, "venue": "Journal of Consumer Psychology"},
-      "claim_check": "Purchase decisions g = 0.13 [0.01, 0.25]; price image g = 0.28 [0.09, 0.48]; price underestimation g = 0.67 [0.04, 1.30]; perceived quality g = 0.00 (no effect). Effects are small and highly heterogeneous; publication-bias corrections suggest smaller and at times non-significant true effects."
-    },
-    {
-      "citation": "List, J. A., Muir, I., Pope, D., & Sun, G. (2023). Left-digit bias at Lyft. Review of Economic Studies, 90(6), 3186–3237.",
       "doi": "10.1093/restud/rdad014",
-      "design": "observational data (600M sessions) + field experiment (21M passengers)",
-      "result": "replicated",
-      "verified": {"doi_resolves": true, "retracted": false, "venue": "Review of Economic Studies"},
-      "claim_check": "About half of the downward slope of the demand curve occurs discontinuously when a price drops below a dollar value (e.g. $14.00 to $13.99)."
+      "short_name": "The Lyft experiment",
+      "who_when": "List, Muir, Pope & Sun, Review of Economic Studies, 2023",
+      "setting": "Rideshare pricing in the United States",
+      "design": "Observational data from over 600 million Lyft sessions, followed by a field experiment with 21 million passengers",
+      "finding": "Demand jumps when a fare drops below a whole-dollar value (e.g. $14.00 to $13.99). Roughly half of the entire downward slope of the demand curve happens at these dollar thresholds. Lyft had not been using 99-cent pricing before the study.",
+      "quotable_numbers": [
+        {"fact": "21 million passengers in the field experiment", "provenance": "verified-abstract"},
+        {"fact": "If the short-run effects persisted, Lyft could raise profits by roughly $160 million a year with left-digit pricing", "provenance": "verified-abstract"}
+      ],
+      "why_it_matters_for_readers": "Shows the effect is alive in a modern, data-driven company and a competitive market, not just in old catalogues or lab studies."
     },
     {
-      "citation": "Strulov-Shlain, A. (2023). More than a penny's worth: Left-digit bias and firm pricing. Review of Economic Studies, 90(5), 2612–2645.",
       "doi": "10.1093/restud/rdac082",
-      "design": "retail scanner data, 3,500 products, 25 US chains; structural estimation",
-      "result": "replicated",
-      "verified": {"doi_resolves": true, "retracted": false, "venue": "Review of Economic Studies"},
-      "claim_check": "Consumers respond to a one-cent increase from a 99-ending price as if it were a >20-cent increase; retailers under-estimate the bias."
+      "short_name": "Supermarket scanner data",
+      "who_when": "Avner Strulov-Shlain, Review of Economic Studies, 2023",
+      "setting": "3,500 products sold by 25 US retail chains",
+      "design": "Analysis of retail scanner data with a structural demand model",
+      "finding": "Shoppers react to a one-cent rise from a 99-ending price as if it were a rise of more than 20 cents. Retailers use 99-endings, but price as if the bias were much smaller than it really is.",
+      "quotable_numbers": [
+        {"fact": "A 1-cent increase from $x.99 acts like a 20+ cent increase", "provenance": "verified-abstract"},
+        {"fact": "Retailers forgo an estimated 1–4% of potential gross profits by under-reacting to the bias", "provenance": "verified-abstract"}
+      ],
+      "why_it_matters_for_readers": "Even the shops underestimate how strongly their customers are affected."
     },
     {
-      "citation": "Lacetera, N., Pope, D. G., & Sydnor, J. R. (2012). Heuristic thinking and limited attention in the car market. American Economic Review, 102(5), 2206–2236.",
       "doi": "10.1257/aer.102.5.2206",
-      "design": "field data, 22M wholesale used-car transactions",
-      "result": "replicated",
-      "verified": {"doi_resolves": true, "retracted": false, "venue": "American Economic Review", "openalex_core_source": true},
-      "claim_check": "Discontinuous price drops at 10,000-mile (and smaller at 1,000-mile) odometer thresholds; consistent with left-digit inattention by final customers."
+      "short_name": "Used cars and the odometer",
+      "who_when": "Lacetera, Pope & Sydnor, American Economic Review, 2012",
+      "setting": "US wholesale used-car auctions",
+      "design": "Analysis of over 22 million transactions",
+      "finding": "Sale prices drop sharply as mileage crosses each 10,000-mile mark (e.g. 79,900 to 80,000), with smaller drops at 1,000-mile marks. The evidence points mainly to final customers, not dealers, being inattentive.",
+      "quotable_numbers": [
+        {"fact": "22 million transactions analysed", "provenance": "verified-abstract"}
+      ],
+      "why_it_matters_for_readers": "It isn't only about prices: big-ticket buyers make the same error with other numbers.",
+      "note": "The '79,900 to 80,000' example is illustrative; the abstract states 10,000-mile thresholds."
     },
     {
-      "citation": "Anderson, E. T., & Simester, D. I. (2003). Effects of $9 price endings on retail sales: Evidence from field experiments. Quantitative Marketing and Economics, 1, 93–110.",
       "doi": "10.1023/a:1023581927405",
-      "design": "field experiments (mail-order catalogue)",
-      "result": "replicated (not confirmed from abstract)",
-      "verified": {"doi_resolves": true, "retracted": false, "venue": "Quantitative Marketing and Economics", "openalex_core_source": true},
-      "claim_check": "NOT YET CHECKED: no abstract in Crossref or OpenAlex. Title confirms field experiments; the finding needs a full-text read."
+      "short_name": "Mail-order catalogue experiments",
+      "who_when": "Anderson & Simester, Quantitative Marketing and Economics, 2003",
+      "setting": "Mail-order clothing catalogue",
+      "design": "Field experiments varying price endings across catalogue versions",
+      "finding": "UNVERIFIED (no abstract available). Often reported as: items sold more at $39 than at $34 or $44.",
+      "provenance": "unverified-memory",
+      "action": "Full-text read required before any use in the book."
     }
   ],
-  "replications": [
+
+  "by_the_numbers": [
+    {"fact": "About half of the demand curve's slope occurs at dollar thresholds (Lyft)", "doi": "10.1093/restud/rdad014", "provenance": "verified-abstract"},
+    {"fact": "A one-cent rise from .99 feels like 20+ cents to shoppers", "doi": "10.1093/restud/rdac082", "provenance": "verified-abstract"},
+    {"fact": "Across 69 studies (40,541 people), just-below prices modestly increase purchases (g = 0.13) and make prices seem lower (g = 0.67 for underestimation)", "doi": "10.1002/jcpy.1353", "provenance": "verified-abstract"},
+    {"fact": "Just-below prices have no measurable effect on perceived quality (g = 0.00)", "doi": "10.1002/jcpy.1353", "provenance": "verified-abstract"}
+  ],
+
+  "when_it_works_and_when_it_doesnt": {
+    "stronger_when": [
+      {"condition": "The leftmost digit actually changes ($2.99 vs $3.00)", "doi": "10.1086/429600", "provenance": "verified-abstract"},
+      {"condition": "A competing price is close by, so the comparison is fine-grained", "doi": "10.1086/429600", "provenance": "verified-abstract"},
+      {"condition": "People have fewer resources: the related left-digit effect on spending intentions was stronger among low-income participants", "doi": "10.1007/s11002-025-09808-z", "provenance": "verified-abstract"}
+    ],
+    "weaker_or_absent_when": [
+      {"condition": "In many controlled experiments the effect on purchases is small and varies widely; publication-bias corrections make it smaller and sometimes non-significant", "doi": "10.1002/jcpy.1353", "provenance": "verified-abstract"},
+      {"condition": "Effect size depends on participant, study, price and product characteristics (specific moderators need the full text)", "doi": "10.1002/jcpy.1353", "provenance": "verified-abstract"}
+    ]
+  },
+
+  "myths_and_misconceptions": [
     {
-      "citation": "Park, N. H., & Lee, C. J. (2025). The left-digit defending effect: A replication with extension of the left-digit effect to spending intentions based on resources. Marketing Letters.",
-      "doi": "10.1007/s11002-025-09808-z",
-      "result": "replicated",
-      "note": "Replicates Thomas & Morwitz (2005) and extends it to spending intentions; stronger among low-income participants."
+      "myth": "Prices ending in .99 make a product look cheap or low-quality.",
+      "reality": "A preregistered meta-analysis of 69 studies found no effect of just-below versus round prices on perceived quality (g = 0.00).",
+      "doi": "10.1002/jcpy.1353",
+      "provenance": "verified-abstract"
+    },
+    {
+      "myth": "Charm pricing is a huge, universal effect in every experiment.",
+      "reality": "In controlled studies the average effect on purchase decisions is small (g = 0.13) and varies a lot. The very large effects come from field data on fast, everyday decisions such as rides and groceries.",
+      "doi": "10.1002/jcpy.1353",
+      "provenance": "verified-abstract"
+    },
+    {
+      "myth": "Businesses have fully optimised this.",
+      "reality": "Supermarket chains under-react to the bias, and Lyft wasn't using it at all before the study.",
+      "doi": ["10.1093/restud/rdac082", "10.1093/restud/rdad014"],
+      "provenance": "verified-abstract"
     }
   ],
-  "commerce_tag": "commerce-tested",
-  "grade": "B",
-  "grade_rationale": "Rubric §3: an A requires a meta-analysis with a significant effect AFTER bias correction plus a field study. Troll et al. (2023) report that bias-corrected effects are smaller and at times non-significant, so the strict rubric gives B, despite very large field studies (Lyft, scanner data, used cars). See review question 1.",
-  "grade_change": "A → B (v0.1 catalog had A)",
-  "cross_entry_impacts": [
-    "PRC-32 'Price ending signals' (.00 signals quality): the meta-analysis finds no effect of just-below vs round prices on perceived quality (g = 0.00). Downgrade or narrow to luxury contexts."
+
+  "in_everyday_life": {
+    "type": "illustrative examples (not empirical claims)",
+    "examples": [
+      "Supermarket shelf labels: $4.99 rather than $5.00",
+      "Petrol and gas prices quoted to a tenth of a cent",
+      "Subscription plans at $9.99/month",
+      "House listings at $499,000 rather than $500,000",
+      "Used cars listed just under a mileage milestone"
+    ]
+  },
+
+  "how_businesses_use_it": {
+    "type": "descriptive practice, backed by the field studies above",
+    "points": [
+      "Setting prices just below whole-dollar (or whole-hundred, whole-thousand) thresholds",
+      "Pricing promotions so the leftmost digit drops ($20.00 becomes $19.99, not $19.50)",
+      "Data-driven firms can test threshold pricing directly, as Lyft did"
+    ]
+  },
+
+  "how_to_protect_yourself": {
+    "type": "author guidance: practical advice, not tested interventions",
+    "tips": [
+      "Round prices up in your head: $19.99 is $20.",
+      "When comparing two prices, look at the full number, especially when they sit either side of a round figure.",
+      "Be extra careful with large purchases (cars, homes), where a 'just under' figure can hide a meaningful total."
+    ],
+    "evidence_note": "No study in this record tests whether these tips reduce the bias. Search for a debiasing study before presenting any tip as proven."
+  },
+
+  "ethics_and_regulation": {
+    "risk_level": "low",
+    "note": "Charm pricing is lawful and transparent: the price shown is the price paid. It is not a dark pattern. Related tactics that ARE regulated, such as fake 'was' prices and hidden fees, are covered under PRC-04 and PRC-14.",
+    "provenance": "editorial"
+  },
+
+  "evidence": {
+    "grade": "A",
+    "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Lyft field experiment, 21M passengers; scanner data from 25 chains; 22M used-car transactions)",
+    "grade_for_readers": "Strong evidence in the real world. In lab studies the average effect is small and varies.",
+    "grade_history": [
+      {"version": "0.1", "grade": "A", "basis": "from memory"},
+      {"version": "test-run 1", "grade": "B", "basis": "strict rubric; meta-analysis weak after bias correction"},
+      {"version": "test-run 2", "grade": "A", "basis": "rubric amended: field-experiment route to A approved by owner"}
+    ],
+    "meta_analyses": ["10.1002/jcpy.1353"],
+    "replications": ["10.1007/s11002-025-09808-z"],
+    "open_questions": [
+      "Does the effect shrink as cashless and digital payment makes exact amounts more salient?",
+      "Long-run persistence: the Lyft profit estimate assumes short-run effects persist."
+    ]
+  },
+
+  "references": [
+    {"doi": "10.1086/429600", "apa": "Thomas, M., & Morwitz, V. (2005). Penny wise and pound foolish: The left-digit effect in price cognition. Journal of Consumer Research, 32(1), 54–64.", "tier": 1, "role": "origin", "retracted": false, "open_access": false},
+    {"doi": "10.1002/jcpy.1353", "apa": "Troll, E. S., Frankenbach, J., Friese, M., & Loschelder, D. D. (2024). A meta-analysis on the effects of just-below versus round prices. Journal of Consumer Psychology, 34(2), 299–325.", "tier": 1, "role": "meta-analysis", "retracted": false, "open_access": true},
+    {"doi": "10.1093/restud/rdad014", "apa": "List, J. A., Muir, I., Pope, D., & Sun, G. (2023). Left-digit bias at Lyft. Review of Economic Studies, 90(6), 3186–3237.", "tier": 1, "role": "field experiment", "retracted": false, "open_access": false},
+    {"doi": "10.1093/restud/rdac082", "apa": "Strulov-Shlain, A. (2023). More than a penny's worth: Left-digit bias and firm pricing. Review of Economic Studies, 90(5), 2612–2645.", "tier": 1, "role": "field evidence", "retracted": false, "open_access": false},
+    {"doi": "10.1257/aer.102.5.2206", "apa": "Lacetera, N., Pope, D. G., & Sydnor, J. R. (2012). Heuristic thinking and limited attention in the car market. American Economic Review, 102(5), 2206–2236.", "tier": 1, "role": "field evidence", "retracted": false, "open_access": false},
+    {"doi": "10.1023/a:1023581927405", "apa": "Anderson, E. T., & Simester, D. I. (2003). Effects of $9 price endings on retail sales: Evidence from field experiments. Quantitative Marketing and Economics, 1(1), 93–110.", "tier": 1, "role": "field experiment", "retracted": false, "open_access": false, "status": "finding unverified"},
+    {"doi": "10.1007/s11002-025-09808-z", "apa": "Park, N. H., & Lee, C. J. (2025). The left-digit defending effect: A replication with extension of the left-digit effect to spending intentions based on resources. Marketing Letters.", "tier": 1, "role": "replication", "retracted": false, "open_access": null}
   ],
-  "retraction_checked": "2026-11-10",
-  "sources_queried": ["api.crossref.org", "api.openalex.org (until shared rate limit hit)"],
-  "reviewer": null,
-  "notes": "Citation added to v0.1: Troll et al. 2023 (meta-analysis), List et al. 2023, Strulov-Shlain 2023. Bray & Harris (2006, J. Marketing Management, 10.1362/026725706777978631) UK field study found in search; direction of result not checked (no abstract)."
+
+  "further_reading_for_readers": [
+    {"doi": "10.1002/jcpy.1353", "why": "Open-access meta-analysis: the best single overview"},
+    {"doi": "10.1093/restud/rdad014", "why": "The Lyft study: a vivid modern example"}
+  ],
+
+  "verification": {
+    "retraction_checked": "2026-11-10",
+    "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+    "provenance_legend": {
+      "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+      "verified-fulltext": "Checked against the full paper",
+      "unverified-memory": "From memory; must not be published until verified",
+      "editorial": "Author's framing or judgment, not a factual research claim"
+    },
+    "outstanding": [
+      "Read the Anderson & Simester (2003) full text: confirm the $34/$39/$44 finding or remove it",
+      "Read the Troll et al. (2024) full text (open access): extract the named moderators for 'when it works'",
+      "Check Bray & Harris (2006), a UK field study (10.1362/026725706777978631): its direction of result is unknown and may be a counter-example",
+      "Search for debiasing studies to support or qualify 'how to protect yourself'"
+    ],
+    "fact_checker": null,
+    "approved_by": null
+  }
 }

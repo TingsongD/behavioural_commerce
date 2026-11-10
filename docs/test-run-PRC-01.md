@@ -69,3 +69,18 @@ The search found evidence that wasn't in v0.1:
 2. **The term's name:** "Left-digit bias" is now the main name, with "charm pricing" as an alias, since that's the term the scientific literature uses. Do you agree?
 3. **Venue check:** OpenAlex's "core source" flag stands in for Web of Science or Scopus indexing, which isn't freely queryable. Is that acceptable, or should the venue lists be checked manually?
 4. **Is the level of detail in the JSON record right**, too much, or too little?
+
+---
+
+## Update after owner review (2026-11-10)
+
+| Question | Decision | Effect on PRC-01 |
+|---|---|---|
+| 1. Field route to A | Approved: "≥2 independent large-scale field studies with consistent results" is now Route 2 in §3 | Grade back to **A** (via Route 2) |
+| 2. Naming | Reader-friendly name first, because the catalog will feed a consumer book | `display_name` "Charm Pricing"; `scientific_name` "Left-digit bias" |
+| 3. Venue check | The OpenAlex core-source flag is accepted | No change |
+| 4. Detail | Make each entry richer for book writing | Record rebuilt as schema v0.2: study stories, quotable numbers, myths, boundary conditions, reader tips, and a provenance flag on every fact |
+
+**OpenAlex key:** saved on the `behavioural_commerce` environment; it was tested and works.
+
+**Full-text access:** of the 7 references, only the meta-analysis is open access, and its host isn't on the network allowlist. So the richer fields are currently verified from **abstracts only**. Four checks are outstanding; they're listed in the record's `verification.outstanding`, and the most important is the unverified Anderson & Simester "$39 vs $34/$44" story.

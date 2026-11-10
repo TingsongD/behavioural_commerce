@@ -57,7 +57,7 @@ A term that passes the gate but whose replications have failed stays visible in 
 
 | Grade | Criteria (all must hold) |
 |---|---|
-| **A** | ≥1 meta-analysis or multi-lab replication with a significant effect after bias correction, **and** ≥1 field or commerce study |
+| **A** | **Route 1:** ≥1 meta-analysis or multi-lab replication with a significant effect after bias correction, **and** ≥1 field or commerce study. **Route 2:** ≥2 independent large-scale field studies or field experiments with consistent results (approved by the owner on 2026-11-10) |
 | **B** | ≥2 independent peer-reviewed studies (or 1 meta-analysis) supporting it; known moderators or smaller field effects are allowed |
 | **C** | Supporting peer-reviewed evidence exists, but replications are mixed, or the meta-analytic effect becomes unclear after bias correction |
 | **D** | A large preregistered replication or RRR failed, **or** the key paper is retracted |
@@ -68,7 +68,29 @@ Grade **P** (practitioner) is **removed**. Those items either qualify under §2 
 
 ## 4. Per-entry record (data schema)
 
-Each term becomes one record in `data/principles.json`, and the Markdown catalog is generated from that file.
+The catalog will be used to write a **consumer book**, so each record is a research dossier for a short chapter or section, not just a citation list. The reference template is [`data/test-run/PRC-01.json`](../data/test-run/PRC-01.json) (schema v0.2). Its blocks are:
+
+| Block | Contents |
+|---|---|
+| `naming` | **Reader-friendly `display_name` first** (e.g. "Charm Pricing") plus a subtitle; the `scientific_name` (e.g. "Left-digit bias") and aliases are kept for citations and search |
+| `classification` | Domain section, family, commerce tag, related terms with how they relate |
+| `summary` | One-liner hook, plain-language definition, technical definition, target word count |
+| `why_it_happens` | The mechanism, in plain language |
+| `classic_study` | The founding study as a story: who, when, what they did, what they found |
+| `key_studies` | 3–5 studies, each with setting, design, finding, quotable numbers and why it matters for readers |
+| `by_the_numbers` | Quotable statistics, each with a DOI |
+| `when_it_works_and_when_it_doesnt` | Boundary conditions and moderators |
+| `myths_and_misconceptions` | Popular claims checked against the evidence |
+| `in_everyday_life`, `how_businesses_use_it`, `how_to_protect_yourself` | Reader-facing material, labelled as illustrative or advice where it isn't an empirical claim |
+| `ethics_and_regulation` | Risk level; links to dark-pattern entries |
+| `evidence` | Grade, the rubric route used, a plain-language grade, grade history, meta-analyses, replications, open questions |
+| `references` | APA references with DOI, tier, role, retraction status and open-access status |
+| `further_reading_for_readers` | Accessible sources, open access preferred |
+| `verification` | Retraction-check date, outstanding checks, fact-checker and approval |
+
+**Provenance rule (for publishing):** every factual statement carries a `provenance` value: `verified-fulltext`, `verified-abstract`, `unverified-memory` or `editorial`. Nothing marked `unverified-memory` may appear in the book. Numbers quoted in the book should be `verified-fulltext` before final print.
+
+The simplified example below shows only the core research fields.
 
 ```json
 {
