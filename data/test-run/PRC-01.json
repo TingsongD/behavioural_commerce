@@ -1,0 +1,77 @@
+{
+  "id": "PRC-01",
+  "term": "Left-digit bias",
+  "aliases": ["left-digit effect", "charm pricing", "just-below pricing", "9-ending prices", "99-cent pricing"],
+  "family": "pricing",
+  "section": "Commerce & marketing",
+  "definition": "Multi-digit prices (and other numbers) are judged disproportionately by their leftmost digit, so a just-below price such as $2.99 is perceived as meaningfully lower than $3.00 when the left digit changes.",
+  "origin": {
+    "citation": "Thomas, M., & Morwitz, V. (2005). Penny wise and pound foolish: The left-digit effect in price cognition. Journal of Consumer Research, 32(1), 54–64.",
+    "doi": "10.1086/429600",
+    "type": "journal",
+    "source_tier": 1,
+    "verified": {"doi_resolves": true, "metadata_match": true, "retracted": false, "venue": "Journal of Consumer Research", "openalex_core_source": true},
+    "claim_check": "Abstract confirms: five experiments; 9-ending prices are perceived as smaller only when the leftmost digit differs; the effect extends to other multi-digit numbers."
+  },
+  "best_evidence": [
+    {
+      "citation": "Troll, E. S., Frankenbach, J., Friese, M., & Loschelder, D. D. (2023). A meta-analysis on the effects of just-below versus round prices. Journal of Consumer Psychology, 34(2), 299–325.",
+      "doi": "10.1002/jcpy.1353",
+      "design": "preregistered meta-analysis (k = 69 studies, 362 effect sizes, N = 40,541)",
+      "result": "mixed",
+      "verified": {"doi_resolves": true, "retracted": false, "venue": "Journal of Consumer Psychology"},
+      "claim_check": "Purchase decisions g = 0.13 [0.01, 0.25]; price image g = 0.28 [0.09, 0.48]; price underestimation g = 0.67 [0.04, 1.30]; perceived quality g = 0.00 (no effect). Effects are small and highly heterogeneous; publication-bias corrections suggest smaller and at times non-significant true effects."
+    },
+    {
+      "citation": "List, J. A., Muir, I., Pope, D., & Sun, G. (2023). Left-digit bias at Lyft. Review of Economic Studies, 90(6), 3186–3237.",
+      "doi": "10.1093/restud/rdad014",
+      "design": "observational data (600M sessions) + field experiment (21M passengers)",
+      "result": "replicated",
+      "verified": {"doi_resolves": true, "retracted": false, "venue": "Review of Economic Studies"},
+      "claim_check": "About half of the downward slope of the demand curve occurs discontinuously when a price drops below a dollar value (e.g. $14.00 to $13.99)."
+    },
+    {
+      "citation": "Strulov-Shlain, A. (2023). More than a penny's worth: Left-digit bias and firm pricing. Review of Economic Studies, 90(5), 2612–2645.",
+      "doi": "10.1093/restud/rdac082",
+      "design": "retail scanner data, 3,500 products, 25 US chains; structural estimation",
+      "result": "replicated",
+      "verified": {"doi_resolves": true, "retracted": false, "venue": "Review of Economic Studies"},
+      "claim_check": "Consumers respond to a one-cent increase from a 99-ending price as if it were a >20-cent increase; retailers under-estimate the bias."
+    },
+    {
+      "citation": "Lacetera, N., Pope, D. G., & Sydnor, J. R. (2012). Heuristic thinking and limited attention in the car market. American Economic Review, 102(5), 2206–2236.",
+      "doi": "10.1257/aer.102.5.2206",
+      "design": "field data, 22M wholesale used-car transactions",
+      "result": "replicated",
+      "verified": {"doi_resolves": true, "retracted": false, "venue": "American Economic Review", "openalex_core_source": true},
+      "claim_check": "Discontinuous price drops at 10,000-mile (and smaller at 1,000-mile) odometer thresholds; consistent with left-digit inattention by final customers."
+    },
+    {
+      "citation": "Anderson, E. T., & Simester, D. I. (2003). Effects of $9 price endings on retail sales: Evidence from field experiments. Quantitative Marketing and Economics, 1, 93–110.",
+      "doi": "10.1023/a:1023581927405",
+      "design": "field experiments (mail-order catalogue)",
+      "result": "replicated (not confirmed from abstract)",
+      "verified": {"doi_resolves": true, "retracted": false, "venue": "Quantitative Marketing and Economics", "openalex_core_source": true},
+      "claim_check": "NOT YET CHECKED: no abstract in Crossref or OpenAlex. Title confirms field experiments; the finding needs a full-text read."
+    }
+  ],
+  "replications": [
+    {
+      "citation": "Park, N. H., & Lee, C. J. (2025). The left-digit defending effect: A replication with extension of the left-digit effect to spending intentions based on resources. Marketing Letters.",
+      "doi": "10.1007/s11002-025-09808-z",
+      "result": "replicated",
+      "note": "Replicates Thomas & Morwitz (2005) and extends it to spending intentions; stronger among low-income participants."
+    }
+  ],
+  "commerce_tag": "commerce-tested",
+  "grade": "B",
+  "grade_rationale": "Rubric §3: an A requires a meta-analysis with a significant effect AFTER bias correction plus a field study. Troll et al. (2023) report that bias-corrected effects are smaller and at times non-significant, so the strict rubric gives B, despite very large field studies (Lyft, scanner data, used cars). See review question 1.",
+  "grade_change": "A → B (v0.1 catalog had A)",
+  "cross_entry_impacts": [
+    "PRC-32 'Price ending signals' (.00 signals quality): the meta-analysis finds no effect of just-below vs round prices on perceived quality (g = 0.00). Downgrade or narrow to luxury contexts."
+  ],
+  "retraction_checked": "2026-11-10",
+  "sources_queried": ["api.crossref.org", "api.openalex.org (until shared rate limit hit)"],
+  "reviewer": null,
+  "notes": "Citation added to v0.1: Troll et al. 2023 (meta-analysis), List et al. 2023, Strulov-Shlain 2023. Bray & Harris (2006, J. Marketing Management, 10.1362/026725706777978631) UK field study found in search; direction of result not checked (no abstract)."
+}
