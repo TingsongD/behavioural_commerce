@@ -2,7 +2,7 @@
 
 **Goal:** rebuild `principles-catalog.md` so that it lists only terms whose existence and evidence trace back to credible scholarly sources: peer-reviewed journals and scholarly books. Every inclusion decision should be checkable by someone else.
 
-**Status:** plan (v1). Nothing in the catalog has been changed yet.
+**Status:** plan (v1.1), with the owner's decisions recorded in §8. Nothing in the catalog has been changed yet. A single-term trial is in [`test-run-PRC-01.md`](test-run-PRC-01.md).
 
 ---
 
@@ -138,7 +138,7 @@ For each citation:
 
 Steps 1–3 can be scripted (`scripts/verify_citations.py`). Steps 4–5 need a human, or an agent with a human spot-checking.
 
-> **Environment note:** `api.crossref.org` and `api.openalex.org` are currently blocked by this session's network policy. Running Phase 2 automatically needs those two hosts added to the environment's allowlist. Otherwise verification falls back to slower web search.
+> **Environment note:** `api.crossref.org` and `api.openalex.org` are allowed in the `behavioural_commerce` cloud environment. OpenAlex's keyless budget is shared per IP address and runs out, so a full run needs a free OpenAlex API key, saved as an environment secret.
 
 ### Phase 3: Fill gaps with a systematic sweep
 
@@ -182,9 +182,9 @@ Wikipedia's bias list and the Cognitive Bias Codex can be used **only** as check
 - Every grade can be reproduced from the recorded citations using the §3 rubric
 - Every term removed from v0.1 appears in `excluded.md` with a reason
 
-## 8. Open decisions for the owner
+## 8. Decisions (confirmed by the owner, 2026-11-10)
 
-1. **Excluded terms:** move them to `excluded.md` for transparency (recommended), or delete them entirely?
-2. **Adjacent evidence:** should terms tested only outside commerce (`adjacent`) stay in the main catalog, or go in a separate section?
-3. **Researcher trade books:** count Cialdini, Kahneman, Thaler and Ariely as Tier 2 (recommended), or require a Tier 1 source for the *origin* citation as well?
-4. **Network access:** allow `api.crossref.org` and `api.openalex.org` so Phase 2 can be automated?
+1. **Excluded terms** go to `docs/excluded.md`, each with the reason it was rejected.
+2. **Terms tested only outside commerce** stay in the main catalog, grouped into **domain sections** by where the evidence comes from: Commerce & marketing, Personal finance, Health, Public policy & prosocial, Neuroscience, and General / lab psychology. A term with any commerce evidence goes under Commerce & marketing; otherwise it goes in the domain of its best evidence. Each record has a `section` field.
+3. **Trade books by researchers** (Cialdini, Kahneman, Thaler & Sunstein, etc.) count as **Tier 2**.
+4. **Network access:** `api.crossref.org` and `api.openalex.org` are allowed in the `behavioural_commerce` cloud environment.
