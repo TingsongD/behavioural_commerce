@@ -54,7 +54,7 @@
   {
    "doi": "10.3389/fpsyg.2012.00372",
    "short_name": "A small fMRI replication",
-   "who_when": "Lehmann & Reimann, Frontiers in Psychology, 2012",
+   "who_when": "Lehmann and colleagues, Frontiers in Psychology, 2012",
    "setting": "fMRI laboratory",
    "design": "Time vs money primes before product evaluation",
    "finding": "Replicated the behavioural finding that mentioning \"time\" rather than \"money\" led to more positive product evaluations, and linked it to insula activation.",
@@ -64,7 +64,7 @@
   {
    "doi": "10.1016/j.ijresmar.2013.01.002",
    "short_name": "A conceptual replication",
-   "who_when": "Müller, International Journal of Research in Marketing, 2013",
+   "who_when": "Müller, Lehmann & Sarstedt, International Journal of Research in Marketing, 2013",
    "setting": "Replication",
    "design": "Conceptual replication",
    "finding": "UNVERIFIED (no abstract). Result not known.",
@@ -154,7 +154,7 @@
  },
  "evidence": {
   "grade": "C",
-  "grade_route": "C: one Tier 1 multi-study paper (Mogilner & Aaker 2009) plus one small independent replication (Lehmann & Reimann 2012); a conceptual replication could not be checked. The related money-priming literature shows likely publication bias and a failed multi-lab replication of currency priming.",
+  "grade_route": "C: one Tier 1 multi-study paper (Mogilner & Aaker 2009) plus one small fMRI replication (Lehmann et al. 2012); a conceptual replication could not be checked. The related money-priming literature shows likely publication bias and a failed multi-lab replication of currency priming.",
   "grade_for_readers": "Interesting but fragile: a small evidence base in a research area known for replication problems.",
   "grade_history": [
    {
@@ -192,7 +192,7 @@
   },
   {
    "doi": "10.3389/fpsyg.2012.00372",
-   "apa": "Lehmann (2012). Neural correlates of time versus money in product evaluation. Frontiers in Psychology.",
+   "apa": "Lehmann [full author list missing from Crossref record] (2012). Neural correlates of time versus money in product evaluation. Frontiers in Psychology.",
    "tier": 1,
    "role": "replication",
    "retracted": false,
@@ -246,7 +246,7 @@
   "outstanding": [
    "Read Müller (2013) IJRM conceptual replication (no abstract): its outcome decides between C and D",
    "Read Mogilner & Aaker (2009) for the field study details",
-   "Confirm Lehmann & Reimann (2012) author list from the reference"
+   "Complete the author list, volume and article number for the 2012 Frontiers fMRI paper (Crossref record lists only \"Lehmann\")"
   ],
   "fact_checker": null,
   "approved_by": null

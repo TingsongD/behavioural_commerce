@@ -1,0 +1,298 @@
+{
+ "id": "TIM-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Psychology of Waiting",
+  "display_subtitle": "Why an unexplained wait feels longer than a busy one",
+  "scientific_name": "Waiting-time perception and service evaluation",
+  "aliases": [
+   "queue psychology",
+   "perceived waiting time",
+   "filled vs unfilled waits",
+   "labor illusion (related)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Service experience",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TIM-07",
+    "name": "Response-time effects",
+    "relationship": "The digital version: waiting for a page or app."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "How a wait feels depends less on the minutes and more on whether we know why, how long, and what to do meanwhile.",
+  "plain_definition": "Waiting is unpleasant, but some waits are worse than others. Delays we can't explain, that seem under the company's control, or that leave us with nothing to do make us angrier and lower our opinion of the service. Information and occupation can help, and sometimes visibly \"working hard\" even makes a wait feel worth it.",
+  "technical_definition": "The effects of wait duration, delay attribution, filled versus unfilled time and waiting information on affective responses (uncertainty, anger), perceived wait acceptability and service evaluation (Taylor, 1994; Hui & Tse, 1996; Lin et al., 2026).",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "During a wait, the felt passage of time drives psychological costs such as anxiety and anger. After the wait, what matters is whether it felt acceptable, which depends on expectations and information. Blaming the provider and having nothing to do both make the negative feelings stronger.",
+  "sources": [
+   "10.1177/10946705261453760",
+   "10.1177/002224299405800205"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224299405800205",
+  "headline": "Delayed airline passengers",
+  "who_when": "Shirley Taylor, Journal of Marketing, 1994",
+  "what_they_did": "Tested a model of the wait experience with delayed airline passengers, measuring delay duration, attribution of control and how filled their time was.",
+  "what_they_found": [
+   "Delays lowered service evaluations, but the impact was mediated by negative feelings about the delay.",
+   "Perceived provider control over the delay and how filled the customer's time was affected evaluations indirectly, through uncertainty and anger."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample size and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/10946705261453760",
+   "short_name": "Meta-analysis of 129 studies",
+   "who_when": "Lin and colleagues, Journal of Service Research, 2026",
+   "setting": "129 studies from 103 articles (672 effect sizes; N = 38,967)",
+   "design": "Structural-equation-modelling meta-analysis",
+   "finding": "During a wait, subjective time drives psychological cost (anxiety, anger), especially with regret. After the wait, subjective time shapes how acceptable the wait felt. Clear information strengthens expectations; for important waits, acceptability is the main predictor of satisfaction.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Pulls together decades of waiting research."
+  },
+  {
+   "doi": "10.1177/002224299606000206",
+   "short_name": "What to tell people who are waiting",
+   "who_when": "Hui & Tse, Journal of Marketing, 1996",
+   "setting": "Experiment",
+   "design": "Waiting-duration vs queue-position information across short, medium and long waits",
+   "finding": "Neither type of information mattered for short waits; duration information helped more than queue information for intermediate waits, and less for long waits. Information worked through acceptability and feelings, not perceived duration.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "\"Your wait is about 10 minutes\" helps most for medium waits."
+  },
+  {
+   "doi": "10.1287/mnsc.1110.1376",
+   "short_name": "The labor illusion",
+   "who_when": "Buell & Norton, Management Science, 2011",
+   "setting": "Simulated online travel and dating sites",
+   "design": "Five experiments",
+   "finding": "When websites signalled the effort they were making, people could prefer sites with longer waits to sites that returned identical results instantly, via perceived effort and reciprocity.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Showing the work can make a wait feel worthwhile."
+  },
+  {
+   "doi": "10.1016/j.jbusres.2025.115216",
+   "short_name": "Active vs passive waiting",
+   "who_when": "Böddeker and colleagues, Journal of Business Research, 2025",
+   "setting": "Scenario and simulated-service experiments",
+   "design": "Two experiments",
+   "finding": "Actively occupied waits (e.g. completing forms) increased flow, wait satisfaction and intention to return more than passively occupied ones, though longer actual waits weakened the benefit.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Giving people something useful to do beats a TV in the corner."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis pooled 129 studies with 38,967 participants on how customers perceive waits",
+   "doi": "10.1177/10946705261453760",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The provider seems to control the delay and the customer's time is unfilled",
+    "doi": "10.1177/002224299405800205",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The wait is important and regret is present",
+    "doi": "10.1177/10946705261453760",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Short waits: waiting information made no significant difference",
+    "doi": "10.1177/002224299606000206",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Occupation helps less as actual waits get longer",
+    "doi": "10.1016/j.jbusres.2025.115216",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Faster is always better.",
+   "reality": "In experiments, people sometimes preferred a website with a longer, visibly effortful wait over an instant one with identical results.",
+   "doi": "10.1287/mnsc.1110.1376",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Telling people how long they'll wait always helps.",
+   "reality": "Waiting information had no significant impact on short waits and its value varied with wait length.",
+   "doi": "10.1177/002224299606000206",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Mirrors near lifts",
+   "Delivery-tracking maps",
+   "Flight-search sites showing \"searching 400 airlines...\""
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (partly supported above)",
+  "points": [
+   "Wait-time estimates and queue positions",
+   "Progress indicators and skeleton screens",
+   "Giving customers forms to complete while they wait",
+   "Showing behind-the-scenes effort"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance",
+  "tips": [
+   "A visible \"working hard\" animation is not proof of better results; compare outcomes, not effort displays."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Artificially lengthening waits to create a labor illusion could be misleading.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: a large meta-analysis (Lin et al. 2026; 129 studies, N = 38,967) plus independent field and experimental studies (Taylor 1994 airline passengers; Hui & Tse 1996; Buell & Norton 2011). Not A: bias correction in the meta-analysis was not verified, and most studies are scenario or lab experiments.",
+  "grade_for_readers": "Well-supported in many studies; specific tactics vary in how well they work.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory (Maister 1985; Larson 1987)"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "meta-analysis and field study verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/10946705261453760"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does the labor illusion hold in real (not simulated) online services?",
+   "Which tactics most reduce perceived waits in field settings?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/opre.35.6.895",
+   "apa": "Larson, R. C. (1987). OR Forum—Perspectives on Queues: Social Justice and the Psychology of Queueing. Operations Research, 35(6), 895–905.",
+   "tier": 1,
+   "role": "origin (essay)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224299405800205",
+   "apa": "Taylor, S. (1994). Waiting for Service: The Relationship between Delays and Evaluations of Service. Journal of Marketing, 58(2), 56–69.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0092070395231005",
+   "apa": "Taylor, S. (1994). The Effects of Filled Waiting Time and Service Provider Control over the Delay on Evaluations of Service. Journal of the Academy of Marketing Science, 23(1), 38–48.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  },
+  {
+   "doi": "10.1177/002224299606000206",
+   "apa": "Hui, M. K., & Tse, D. K. (1996). What to Tell Consumers in Waits of Different Lengths: An Integrative Model of Service Evaluation. Journal of Marketing, 60(2), 81–90.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/10946705261453760",
+   "apa": "Lin, Y., & Agarwal, J. (2026). Dual Perspectives of Customer Wait Time Perception: A Conceptual Framework and Meta-Analysis. Journal of Service Research.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.1110.1376",
+   "apa": "Buell, R. W., & Norton, M. I. (2011). The Labor Illusion: How Operational Transparency Increases Perceived Value. Management Science, 57(9), 1564–1579.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jbusres.2025.115216",
+   "apa": "Böddeker, S., Rothert-Schnell, C., Walsh, G., & Groth, M. (2025). Keep them busy, keep them flowing? The effects of actively versus passively occupied wait time. Journal of Business Research, 189, 115216.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.16.4.295",
+   "apa": "Kumar, P., Kalwani, M. U., & Dada, M. (1997). The Impact of Waiting Time Guarantees on Customers' Waiting Experiences. Marketing Science, 16(4), 295–314.",
+   "tier": 1,
+   "role": "model",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jbusres.2025.115216",
+   "why": "Open-access recent study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Maister (1985) \"The psychology of waiting lines\" is a book chapter with no DOI; its famous \"eight principles\" (e.g. \"unoccupied time feels longer\") are unverified-memory and need an ISBN-checked edition before use",
+   "Larson (1987) is a speculative essay (per its abstract); do not present it as empirical evidence",
+   "Read the Lin et al. (2026) meta-analysis for publication-bias checks",
+   "Confirm author lists for Lin et al. (2026) and Böddeker et al. (2025) before naming co-authors"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
