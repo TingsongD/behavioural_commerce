@@ -4,11 +4,11 @@ It has been a long Thursday. A meeting went badly, the train home was late, and 
 
 At home, you open a shopping app "just to look." The headphones are still there, and a banner says "Only 3 left." You tell yourself you have earned something after a day like this. You add them to your basket, along with a bag of chocolate buttons from the grocery order you meant to keep to vegetables. You feel a small lift as you tap "Buy." By the weekend, when the box arrives, the lift has mostly gone.
 
-Every step of that evening was colored by a feeling: tiredness, sadness, nostalgia, a jab of fear about missing out, the sense of having earned a treat, plain hunger. Most of us like to think we decide with our heads and only occasionally get carried away. The research in this chapter suggests that feelings are part of almost every purchase, not an occasional interruption.
+Every step of that evening was colored by a feeling: tiredness, sadness, nostalgia, a jab of fear about missing out, the sense of having earned a treat, plain hunger. We like to think we decide with our heads and only occasionally get carried away. The research in this chapter suggests feelings are part of almost every purchase.
 
 That is not always bad. Feelings carry useful information, and sometimes shopping really does help. But feelings also travel from one decision to the next, and the people who design ads and checkouts know it.
 
-Here is the route through the chapter. We start with how feelings get into decisions at all: the fast and slow modes of thinking, why fear and anger push in opposite directions, and how a sad film or a good mood can follow you to the checkout. Then we look at shopping to feel better, from retail therapy to buying status when we feel small, and the curious "lipstick effect" in recessions. Next we follow the joy of buying, and why it fades, and ask what kinds of spending make it last. After that come treats and guilt, and the excuses we use to indulge. Then we turn to feelings used on purpose in marketing: fear, humor, high-energy content, nostalgia and the fear of missing out. We finish with the oldest shopping advice of all: never shop hungry.
+Here is the route. We start with how feelings get into decisions: fast and slow thinking, fear versus anger, and moods that follow you to the checkout. Then we look at shopping to feel better, from retail therapy to buying status, and the "lipstick effect" in recessions. Next comes the joy of buying, why it fades and what makes it last, followed by treats, guilt and the excuses we use to indulge. Then we turn to feelings that marketers create on purpose: fear, humor, high-energy content, nostalgia and the fear of missing out. We finish with the oldest shopping advice of all: never shop hungry.
 
 As in every chapter, we tell you how strong the evidence is. This is a field where some famous findings have held up well and others have quietly failed when researchers tried them again. We will point out which is which.
 
@@ -97,7 +97,7 @@ If moods can follow us to the till, can the till change our moods in return? The
 
 After a hard week you buy yourself something small: a candle, a book, a nice lunch. Is that a weakness, or does it actually help?
 
-People often cheer themselves up with a little purchase. The popular picture is of mindless splurging followed by regret. The research paints a kinder, more complicated picture. Bad moods do lead to more unplanned treats, but people can be strategic about it, and making shopping choices can reduce lingering sadness. *Researchers call this retail therapy*, or mood-repair consumption.
+People often cheer themselves up with a little purchase. The popular picture is mindless splurging followed by regret; the research is kinder. Bad moods do lead to more unplanned treats, but people can be strategic about it, and making shopping choices can reduce lingering sadness. *Researchers call this retail therapy*, or mood-repair consumption.
 
 Selin Atalay and Margaret Meloy studied whether bad moods lead to impulsive treat-buying and how people feel afterwards.[^ch10-29] A bad mood did lead people to buy and consume more unplanned treats for themselves.[^ch10-29] But the treat-buying could be strategic: people who indulged could also hold back when holding back would improve their mood.[^ch10-29] Retail therapy had lasting positive effects on mood, and was not associated with regret or guilt.[^ch10-29]
 
@@ -158,7 +158,7 @@ Remember the first week with your new phone? You kept picking it up just to look
 
 We get used to things, good and bad. The pleasure of a new purchase shrinks as it becomes normal, and we rarely see that coming when we buy. *Researchers call this hedonic adaptation*, from "hedonic," meaning to do with pleasure.
 
-The classic study is famous, and often misquoted. In 1978 Philip Brickman, Dan Coates and Ronnie Janoff-Bulman compared 22 major lottery winners with 22 people who hadn't won and 29 people paralyzed in accidents.[^ch10-30] The lottery winners were not happier than the comparison group, and they took significantly less pleasure from a series of everyday events.[^ch10-30] The idea was that after a huge high, ordinary pleasures feel smaller, and new pleasures fade as they become routine.[^ch10-30]
+The classic study is famous, and often misquoted. In 1978 Philip Brickman, Dan Coates and Ronnie Janoff-Bulman compared 22 major lottery winners with 22 people who hadn't won and 29 people paralyzed in accidents.[^ch10-30] The lottery winners were not happier than the comparison group, and they took significantly less pleasure from a series of everyday events.[^ch10-30] The idea was that after a huge high, ordinary pleasures feel smaller.[^ch10-30]
 
 Later work showed that adaptation is real but not universal. A far bigger study, by Lindqvist, Östling and Cesarini, surveyed Swedish lottery winners 5 to 22 years after their wins, with the analysis planned in advance.[^ch10-32] Large-prize winners showed sustained increases in life satisfaction that lasted more than a decade, with no sign of fading; the effects on happiness and mental health were smaller.[^ch10-32] A meta-analysis of 188 publications, covering 313 samples and 65,911 people, found that life events affect well-being in very different ways and that people adapt at different speeds to different events.[^ch10-33] And some major events, such as unemployment and disability, are associated with lasting changes.[^ch10-35]
 
@@ -236,7 +236,7 @@ You'll see this in "you deserve it" messages, charity tie-ins on indulgent treat
 
 Choosing a luxury over a necessity can make people feel guilty. Hard work, a strong performance or a charitable tie-in eases that guilt and tips choices toward indulgence. *Researchers call this guilt and justification in indulgence.*
 
-The classic study is the loyalty-program work by Ran Kivetz and Itamar Simonson that we met in the last section, which gave this one its name.[^ch10-45] Across studies with approximately 3,100 consumers, programs that demanded more effort shifted preferences from necessity rewards toward luxury rewards, and the proposed reason was that effort reduces the guilt of choosing a luxury.[^ch10-45]
+The classic study is the loyalty-program work by Ran Kivetz and Itamar Simonson, which gave this section its name.[^ch10-45] Across studies with approximately 3,100 consumers, programs that demanded more effort shifted preferences from necessity rewards toward luxury rewards, and the proposed reason was that effort reduces the guilt of choosing a luxury.[^ch10-45]
 
 Kivetz and Zheng pushed further. In their experiments, people who put in more effort, or who were told (falsely) that they had done excellently on a task, were more likely to prefer "vice" rewards, the indulgent kind.[^ch10-46] The effects were stronger among people prone to guilt, which suggests guilt is the brake that justification releases.[^ch10-46] They also found that the effect weakened when effort and income were implied to be interchangeable.[^ch10-46] Charity works in the same way: promised donations were more effective for frivolous luxuries than for practical necessities.[^ch10-44]
 
@@ -278,7 +278,7 @@ Advertisers love humor. It grabs attention and makes people like an ad, and the 
 
 The standard review, by Marc Weinberger and Charles Gulas, looked back over the research on humor in ads.[^ch10-54] It found that the evidence only partly supported earlier conclusions.[^ch10-54] Humor, they concluded, is by no means a guarantee of a better ad.[^ch10-54] Its effect depends on the advertiser's goals, the audience, the situation and the type of humor.[^ch10-54]
 
-Where humor clearly helps is in getting ads passed around. Tellis, MacInnis, Tirunillai and Zhang ran two independent field studies of online video ads, tracking 11 emotions and more than 60 ad characteristics.[^ch10-26] Amusement was one of the positive emotions that increased sharing, alongside excitement, inspiration and warmth.[^ch10-26] Ads focused on information were shared less, except in risky contexts, and prominent brand placement hurt sharing.[^ch10-26] That last finding is a reminder that the goal of a funny ad, being shared, can pull against the goal of a seller, being remembered.
+Where humor does help is in getting ads passed around. Tellis, MacInnis, Tirunillai and Zhang ran two independent field studies of online video ads, tracking 11 emotions and more than 60 ad characteristics.[^ch10-26] Amusement was one of the positive emotions that increased sharing, alongside excitement, inspiration and warmth.[^ch10-26] Ads focused on information were shared less, except in risky contexts, and prominent brand placement hurt sharing.[^ch10-26]
 
 Whether humor changes what people buy is much less certain.
 
@@ -316,7 +316,7 @@ Nostalgia is a sentimental longing for the past, usually involving people we lov
 
 You might think of nostalgia as a sad, backward-looking emotion. Work by Wildschut, Sedikides, Arndt and Routledge suggests otherwise.[^ch10-55] Nostalgic memories featured the self with close others, contained more positive than negative feeling, and were often triggered by low mood and loneliness.[^ch10-55] Nostalgia bolstered social bonds and positive self-regard.[^ch10-55] Its benefits also seem to hold across personalities: a meta-analysis of 19 studies with 3,556 people found they were not significantly weaker among more anxious, emotionally reactive people.[^ch10-58]
 
-The shopping study came in 2014. In six experiments, Jannine Lasaleta, Constantine Sedikides and Kathleen Vohs made some people feel nostalgic and others neutral, then measured how much they wanted money.[^ch10-56] Nostalgic participants were willing to pay more for products.[^ch10-56] They parted with more money, though not more time, valued money less, and even drew coins smaller.[^ch10-56] Feeling socially connected explained the effect: nostalgia reminds us of the people in our lives, and money matters a little less.[^ch10-56]
+The shopping study came in 2014. In six experiments, Jannine Lasaleta, Constantine Sedikides and Kathleen Vohs made some people feel nostalgic and others neutral, then measured how much they wanted money.[^ch10-56] Nostalgic participants were willing to pay more for products.[^ch10-56] They parted with more money, though not more time, valued money less, and even drew coins smaller.[^ch10-56] Feeling socially connected explained the effect.[^ch10-56]
 
 A meta-analysis in marketing pooled 22 experimental studies with 9,757 participants.[^ch10-57] Compared with control groups, nostalgia improved how pleasant people felt, their sense of continuity with their past self, their attitudes and their intentions to act.[^ch10-57] But the effects depended on what triggered the nostalgia, on culture and on individual characteristics.[^ch10-57] What hasn't been tested, in the sources checked here, is whether nostalgia moves actual sales.
 
@@ -337,7 +337,7 @@ As a personality trait, FOMO is well measured, and it is strongly tied to the in
 
 As a sales tactic, the evidence is much thinner. The verified commerce evidence is a single experiment by Good and Hyman, in which people read short scenarios with or without FOMO-laden appeals for a fun service or experience.[^ch10-59] The appeals could raise purchase intentions, by boosting the elation people expected to feel and their sense of looking good.[^ch10-59] But they could also lower intentions, by making people anticipate regret over the expense.[^ch10-59] The tactic cuts both ways.
 
-That's one study, on intentions rather than real purchases. The tested evidence on related tactics lives elsewhere in this book: scarcity in Chapter 6 and deadlines in Chapter 9. False scarcity and fake urgency are treated as dark patterns, design tricks that push people into choices they wouldn't otherwise make, by several consumer regulators.
+That's one study, on intentions rather than purchases. The tested evidence on related tactics lives elsewhere in this book: scarcity in Chapter 6 and deadlines in Chapter 9. False scarcity and fake urgency are treated as dark patterns, design tricks that push people into choices they wouldn't otherwise make, by several consumer regulators.
 
 You'll see FOMO in "only a few left" notices, countdown timers, "people are viewing this now" messages and limited-edition drops announced on social media.
 
@@ -358,7 +358,7 @@ The classic study suggests hunger does more than make you want food. In five lab
 
 But a recent study looked at what people actually put in their baskets. Durgun, Çetinkaya and Koç coded real grocery receipts from 323 shoppers, covering 3,819 items.[^ch10-62] Hunger showed no meaningful link to unplanned purchasing across the whole basket.[^ch10-62] It did show a specific effect in snacks and confectionery, mainly among younger shoppers.[^ch10-62] The biggest predictor of unplanned buying wasn't hunger at all. It was the purpose of the trip.[^ch10-62] Browsing trips were the strongest predictor of unplanned buying.
 
-So the old rule isn't wrong, but it is narrower than we thought. Hunger may nudge you toward the sweets, but whether you came with a list matters more.
+So the old rule is narrower than we thought. Hunger may nudge you toward the sweets, but having a plan matters more.
 
 You'll see this in the snacks placed at checkouts, in food-delivery promotions timed around mealtimes, and in the oversized order you place when you're starving.
 
