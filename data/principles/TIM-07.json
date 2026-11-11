@@ -196,7 +196,7 @@
   },
   {
    "doi": "10.17705/1jais.00044",
-   "apa": ", Galletta, D., Henry, R., , McCoy, S., , Polak, P., &  (2004). Web Site Delays: How Tolerant are Users? Journal of the Association for Information Systems, 5(1), 1–28.",
+   "apa": "Galletta, D., Henry, R., McCoy, S., & Polak, P. (2004). Web site delays: How tolerant are users? Journal of the Association for Information Systems, 5(1), 1–28.",
    "tier": 1,
    "role": "experiment",
    "retracted": false,
@@ -249,9 +249,10 @@
   },
   "outstanding": [
    "Doherty & Thadani (1982) IBM technical report: not peer-reviewed; mention only as the source of a practitioner rule",
+   "Number-audit warning on myths[0]: \"1982\" is the year of the IBM report, not an abstract figure",
    "Trace the \"0.1 s = 8% conversion\" figure to its industry source and label it as such, or drop it",
    "Search for a peer-reviewed field experiment on page speed and sales (\"website speed page load time conversion sales field experiment\" found none)",
-   "Confirm Barber & Lucas (1983) co-author from the reference (check output)"
+   "Crossref author list for Galletta et al. (2004) contains blank entries; APA built from the non-blank names - confirm against the publisher page"
   ],
   "fact_checker": null,
   "approved_by": null

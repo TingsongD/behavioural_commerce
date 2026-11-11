@@ -1,0 +1,277 @@
+{
+ "id": "INF-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Liking Effect",
+  "display_subtitle": "We say yes to people we like, and to people like us",
+  "scientific_name": "Liking (similarity–attraction and physical attractiveness effects on compliance)",
+  "aliases": [
+   "liking principle",
+   "similarity-attraction",
+   "incidental similarity",
+   "halo of attractiveness",
+   "what is beautiful is good"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence (Cialdini principles)",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-04",
+    "name": "Authority",
+    "relationship": "Another source characteristic that drives persuasion."
+   },
+   {
+    "id": "INF-07",
+    "name": "Unity",
+    "relationship": "Shared identity goes beyond liking to 'one of us'."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We find it hard to say no to people we like, and we like people who seem similar to us, even in trivial ways.",
+  "plain_definition": "Liking makes us more agreeable. We tend to like people who are similar to us, attractive or friendly, and we are more likely to agree to their requests. Even a coincidence such as a shared birthday can make a request more persuasive.",
+  "technical_definition": "Increased compliance with, and more favourable evaluation of, requesters who are liked, with liking driven by perceived similarity (including incidental similarity), physical attractiveness, compliments and cooperation.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Burger and colleagues linked the effect to Heider's 'unit relations': a perceived similarity creates a sense of connection and positive feeling. In a sales context, Jiang and colleagues found the need for connectedness explains why incidental similarity persuades.",
+  "sources": [
+   "10.1177/0146167203258838",
+   "10.1086/605364"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0033731",
+  "headline": "What is beautiful is good",
+  "who_when": "Karen Dion, Ellen Berscheid and Elaine Walster, JPSP, 1972",
+  "what_they_did": "Asked participants to judge people from photographs varying in physical attractiveness.",
+  "what_they_found": [
+   "Attractive people were assumed to have more socially desirable personalities and to lead better lives."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample size and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0146167203258838",
+   "short_name": "What a coincidence!",
+   "who_when": "Burger, Messian, Patel, del Prado & Anderson, PSPB, 2004",
+   "setting": "University students",
+   "design": "Four experiments manipulating incidental similarity (shared birthday, first name, fingerprints)",
+   "finding": "People who believed they shared a trivial feature with the requester complied more, but not when the shared feature was common or belonged to someone else.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Even meaningless similarities make us more agreeable."
+  },
+  {
+   "doi": "10.1086/605364",
+   "short_name": "The salesperson's birthday",
+   "who_when": "Jiang, Hoegg, Dahl & Chattopadhyay, Journal of Consumer Research, 2010",
+   "setting": "Sales context",
+   "design": "Experiments on incidental similarity between salesperson and customer",
+   "finding": "A shared birthday or birthplace led to more favourable attitudes and higher purchase intention, but the effect could be lost or reversed when the need for connectedness was reduced, and depended on the salesperson's behaviour.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Direct commerce evidence, with its limits."
+  },
+  {
+   "doi": "10.1177/0265407508096700",
+   "short_name": "Similarity meta-analysis",
+   "who_when": "Montoya, Horton & Kirchner, Journal of Social and Personal Relationships, 2008",
+   "setting": "Lab and field",
+   "design": "Meta-analysis of 460 effect sizes from 313 studies",
+   "finding": "Both actual (r = .47) and perceived (r = .39) similarity were strongly associated with attraction, but actual similarity mattered little in existing relationships.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "460 effect sizes from 313 studies",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Strong evidence that similarity drives liking."
+  },
+  {
+   "doi": "10.1037/0033-2909.126.3.390",
+   "short_name": "Beauty meta-analyses",
+   "who_when": "Langlois et al., Psychological Bulletin, 2000",
+   "setting": "Children and adults",
+   "design": "11 meta-analyses",
+   "finding": "Attractive people are judged and treated more positively, even by people who know them.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The attractiveness halo is robust across many studies."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 313 studies, perceived similarity correlated r = .39 with attraction, actual similarity r = .47",
+   "doi": "10.1177/0265407508096700",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "11 meta-analyses found attractive people are judged and treated more positively",
+   "doi": "10.1037/0033-2909.126.3.390",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The shared feature seems rare (not common)",
+    "doi": "10.1177/0146167203258838",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Short or no prior interaction (actual similarity matters most then)",
+    "doi": "10.1177/0265407508096700",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A longer service relationship is possible and the salesperson behaves well",
+    "doi": "10.1086/605364",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The need for connectedness is reduced: the effect can vanish or reverse",
+    "doi": "10.1086/605364",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In existing relationships, actual similarity is not significant",
+    "doi": "10.1177/0265407508096700",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any similarity, however generic, will win a customer over.",
+   "reality": "Compliance rose only when the shared feature seemed uncommon and belonged to the requester.",
+   "doi": "10.1177/0146167203258838",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Warming to a salesperson who supports the same team",
+   "Trusting a friendly, attractive presenter more"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Relatable founders, creators and brand personalities",
+   "Sales scripts that look for common ground",
+   "Using attractive models and friendly service staff"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When you notice you like the seller, ask whether you'd still buy from someone neutral.",
+   "Be wary of coincidences that are mentioned in a sales pitch."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; becomes deceptive when similarity is fabricated (e.g. fake shared hometowns or personas).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analyses support similarity–attraction (Montoya et al. 2008) and the attractiveness halo (Langlois et al. 2000), and independent experiments link incidental similarity to compliance (Burger et al. 2004) and purchase intention (Jiang et al. 2010). Not A: no large field study of liking on purchases found; compliance effects rest on lab experiments.",
+  "grade_for_readers": "Good evidence; the strongest findings are about attraction rather than buying.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/0265407508096700",
+   "10.1037/0033-2909.126.3.390"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does incidental similarity raise actual purchases, not just intentions?",
+   "Do similarity effects survive with influencers and AI agents?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0033731",
+   "apa": "Dion, K., Berscheid, E., & Walster, E. (1972). What is beautiful is good. Journal of Personality and Social Psychology, 24(3), 285–290.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0146167203258838",
+   "apa": "Burger, J. M., Messian, N., Patel, S., del Prado, A., & Anderson, C. (2004). What a Coincidence! The Effects of Incidental Similarity on Compliance. Personality and Social Psychology Bulletin, 30(1), 35–43.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/605364",
+   "apa": "Jiang, L., Hoegg, J., Dahl, D. W., & Chattopadhyay, A. (2010). The Persuasive Role of Incidental Similarity on Attitudes and Purchase Intentions in a Sales Context. Journal of Consumer Research, 36(5), 778–791.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0265407508096700",
+   "apa": "Montoya, R. M., Horton, R. S., & Kirchner, J. (2008). Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity. Journal of Social and Personal Relationships, 25(6), 889–922.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.126.3.390",
+   "apa": "Langlois, J. H., Kalakanis, L., Rubenstein, A. J., Larson, A., Hallam, M., & Smoot, M. (2000). Maxims or myths of beauty? A meta-analytic and theoretical review. Psychological Bulletin, 126(3), 390–423.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Byrne (1971) similarity–attraction book not added: find an ISBN if the book cites it",
+   "Search for a preregistered replication of the incidental-similarity compliance effect"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

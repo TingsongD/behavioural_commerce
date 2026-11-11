@@ -1,0 +1,363 @@
+{
+ "id": "INF-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Social Proof",
+  "display_subtitle": "When in doubt, we copy the crowd",
+  "scientific_name": "Social proof (descriptive social norms)",
+  "aliases": [
+   "descriptive norms",
+   "herd behaviour",
+   "bandwagon effect in choice",
+   "popularity cues",
+   "social norms marketing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence (Cialdini principles)",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-02",
+    "name": "Commitment and consistency",
+    "relationship": "Another Cialdini principle; norms and commitments are often combined in field interventions."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we're unsure what to do, we look at what other people are doing and follow them.",
+  "plain_definition": "Social proof is our habit of treating other people's choices as information. Bestseller badges, star ratings, '1,200 bought this week' and 'most guests reuse their towels' all work by telling us what others do. The general effect is strong; specific scripts work less reliably than their fame suggests.",
+  "technical_definition": "The tendency to infer the correct or appropriate action from the observed or reported behaviour of others (descriptive norms), especially under uncertainty and when the reference group is similar or proximal.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Copying others is a shortcut: if many people chose something, it's probably a reasonable choice. Cialdini, Reno and Kallgren's focus theory adds that norms guide behaviour mainly when they are made salient at the moment of choice.",
+  "sources": [
+   "10.1037/0022-3514.58.6.1015"
+  ],
+  "provenance": "unverified-memory"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.1121066",
+  "headline": "The music market experiment",
+  "who_when": "Matthew Salganik, Peter Dodds and Duncan Watts, Science, 2006",
+  "what_they_did": "Built an artificial online 'music market' in which 14,341 participants downloaded unknown songs, either seeing or not seeing what earlier participants had chosen.",
+  "what_they_found": [
+   "Stronger social influence made success both more unequal and more unpredictable.",
+   "Quality mattered only partly: the best songs rarely did poorly and the worst rarely did well, but anything else was possible."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Download-share figures for specific songs, if quoted."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/00222429211029199",
+   "short_name": "Social norms meta-analysis",
+   "who_when": "Melnyk, Carrillat & Melnyk, Journal of Marketing, 2022",
+   "setting": "Consumer purchase, consumption and disposal behaviours in 22 countries",
+   "design": "Meta-analysis of 250 effect sizes (1978–2019; 112,478 respondents)",
+   "finding": "Social norms shape consumer behaviour; the effect on approved behaviour is stable across time and cultures, and norms naming specific organisations or close group members work better.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "250 effect sizes from 112,478 respondents in 22 countries",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The best single summary for consumer settings."
+  },
+  {
+   "doi": "10.1509/jmkr.43.3.345",
+   "short_name": "Amazon book reviews",
+   "who_when": "Chevalier & Mayzlin, Journal of Marketing Research, 2006",
+   "setting": "Amazon.com and Barnesandnoble.com",
+   "design": "Analysis of reviews and relative sales rankings across the two sites",
+   "finding": "Better reviews led to higher relative sales at that site; one-star reviews had a bigger impact than five-star reviews, and customers appeared to read review text.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows other shoppers' opinions move real sales."
+  },
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "short_name": "eWOM meta-analysis",
+   "who_when": "Babić Rosario, Sotgiu, De Valck & Bijmolt, Journal of Marketing Research, 2016",
+   "setting": "Online reviews and word of mouth",
+   "design": "Meta-analysis of 1,532 effect sizes across 96 studies, 40 platforms and 26 product categories",
+   "finding": "Online word of mouth is positively correlated with sales (.091 on average); volume matters more than valence, and high variability hurts.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Average correlation of .091 between eWOM and sales",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "1,532 effect sizes from 96 studies",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Puts a realistic size on the effect of reviews."
+  },
+  {
+   "doi": "10.1086/586910",
+   "short_name": "The hotel towel sign",
+   "who_when": "Goldstein, Cialdini & Griskevicius, Journal of Consumer Research, 2008",
+   "setting": "Hotels",
+   "design": "Two field experiments comparing towel-reuse signs",
+   "finding": "Signs saying most guests reuse their towels beat a standard environmental appeal, and were most effective when describing guests 'in this room' (provincial norms).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The most famous social-proof field study."
+  },
+  {
+   "doi": "10.1371/journal.pone.0104086",
+   "short_name": "The towel study revisited",
+   "who_when": "Bohner & Schlüter, PLoS ONE, 2014",
+   "setting": "Two German hotels (N = 724 and N = 204)",
+   "design": "Replication and extension of the hotel-towel field experiments",
+   "finding": "Both standard and descriptive-norm messages increased reuse compared with no message, but the norm message was not more effective than the standard message, and proximity effects were inconsistent.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A specific social-proof script did not replicate cleanly."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "14,341 people took part in an online music market where seeing others' choices made hits bigger and less predictable",
+   "doi": "10.1126/science.1121066",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 96 studies, online word of mouth correlated .091 with sales on average",
+   "doi": "10.1509/jmr.14.0380",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 250 effects (112,478 respondents) finds social norms reliably shape consumer behaviour",
+   "doi": "10.1177/00222429211029199",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The reference group is specific or close (a named organisation, close group members)",
+    "doi": "10.1177/00222429211029199",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The norm describes people in the same situation ('guests in this room')",
+    "doi": "10.1086/586910",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "For reviews: on social-media platforms when receivers can judge their similarity to the sender",
+    "doi": "10.1509/jmr.14.0380",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "In a German replication, norm messages were no better than a standard environmental message",
+    "doi": "10.1371/journal.pone.0104086",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Review volume matters more than average rating; high variability in ratings reduces sales",
+    "doi": "10.1509/jmr.14.0380",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The 'most guests reuse their towels' sign is a proven, reliable script.",
+   "reality": "A two-hotel German replication found norm messages were no better than a standard message.",
+   "doi": "10.1371/journal.pone.0104086",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Better ratings always mean more sales.",
+   "reality": "Volume of online word of mouth has a stronger effect than its valence, and negative reviews do not always hurt sales.",
+   "doi": "10.1509/jmr.14.0380",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Choosing the busier restaurant",
+   "Bestseller lists and 'most popular' badges",
+   "Picking the product with the most reviews"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Ratings, review counts and 'X people bought this'",
+   "Bestseller and trending badges",
+   "Norm-based messages in sustainability and payment reminders"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether the crowd is like you and had better information than you.",
+   "Look at the number and spread of reviews, not just the average star rating.",
+   "Remember that popularity counters can be selected or faked."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Genuine popularity information is lawful. Fake reviews, invented 'people viewing now' counters and false scarcity are deceptive practices regulated in many jurisdictions (e.g. FTC rules on fake reviews; EU UCPD).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Salganik et al. 2006, 14,341-person web experiment; Chevalier & Mayzlin 2006, Amazon/BN sales data), backed by two marketing meta-analyses (Melnyk et al. 2022; Babić Rosario et al. 2016). Specific scripts (hotel-towel norms) are mixed (Bohner & Schlüter 2014).",
+  "grade_for_readers": "Strong evidence that others' choices move our own; specific message scripts are less reliable.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A (general) / B (specific scripts)",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/00222429211029199",
+   "10.1509/jmr.14.0380",
+   "10.1073/pnas.2107346118"
+  ],
+  "replications": [
+   "10.1371/journal.pone.0104086"
+  ],
+  "open_questions": [
+   "How much do norm-based nudges survive publication-bias correction? A re-analysis of the nudging literature found no overall evidence after correction (Maier et al. 2022).",
+   "How do consumers discount popularity cues they suspect are manipulated?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.1121066",
+   "apa": "Salganik, M. J., Dodds, P. S., & Watts, D. J. (2006). Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market. Science, 311(5762), 854–856.",
+   "tier": 1,
+   "role": "classic field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222429211029199",
+   "apa": "Melnyk, V., Carrillat, F. A., & Melnyk, V. (2022). The Influence of Social Norms on Consumer Behavior: A Meta-Analysis. Journal of Marketing, 86(3), 98–120.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "apa": "Babić Rosario, A., Sotgiu, F., De Valck, K., & Bijmolt, T. H. A. (2016). The effect of electronic word of mouth on sales: A meta-analytic review of platform, product, and metric factors. Journal of Marketing Research, 53(3), 297–318.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.43.3.345",
+   "apa": "Chevalier, J. A., & Mayzlin, D. (2006). The Effect of Word of Mouth on Sales: Online Book Reviews. Journal of Marketing Research, 43(3), 345–354.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/586910",
+   "apa": "Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A Room with a Viewpoint: Using Social Norms to Motivate Environmental Conservation in Hotels. Journal of Consumer Research, 35(3), 472–482.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0104086",
+   "apa": "Bohner, G., & Schlüter, L. E. (2014). A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests' Towel Reuse Behavior. PLoS ONE, 9(8), e104086.",
+   "tier": 1,
+   "role": "replication (mixed)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.58.6.1015",
+   "apa": "Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places. Journal of Personality and Social Psychology, 58(6), 1015–1026.",
+   "tier": 1,
+   "role": "origin (focus theory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2107346118",
+   "apa": "Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T. (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(1).",
+   "tier": 1,
+   "role": "meta-analysis (nudging)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2200300119",
+   "apa": "Maier, M., Bartoš, F., Stanley, T. D., Shanks, D. R., Harris, A. J. L., & Wagenmakers, E.-J. (2022). No evidence for nudging after adjusting for publication bias. Proceedings of the National Academy of Sciences, 119(31).",
+   "tier": 1,
+   "role": "critique (bias correction)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jpubeco.2011.03.003",
+   "apa": "Allcott, H. (2011). Social norms and energy conservation. Journal of Public Economics, 95(9-10), 1082–1095.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/00222429211029199",
+   "why": "Open access meta-analysis on social norms and consumers"
+  },
+  {
+   "doi": "10.1371/journal.pone.0104086",
+   "why": "Open access replication of the hotel-towel study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Cialdini, Reno & Kallgren (1990) and Allcott (2011) have no abstract in the tool: verify the focus-theory littering studies and the Opower energy effect from full text before citing specifics",
+   "Maier et al. (2022) abstract unavailable: confirm from full text how much of the nudging meta-analysis's 'decision information' (incl. social norms) effect remains after bias correction",
+   "Melnyk et al. (2022): extract the pooled effect size and any publication-bias analysis"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

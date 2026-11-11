@@ -1,0 +1,250 @@
+{
+ "id": "TIM-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Payday Effect",
+  "display_subtitle": "Why spending jumps when the money arrives",
+  "scientific_name": "Excess sensitivity of spending to anticipated income (payday / first-of-the-month effect)",
+  "aliases": [
+   "payday effect",
+   "first-of-the-month effect",
+   "benefit-cycle spending",
+   "paycheck cycle"
+  ],
+  "naming_note": "v0.1 grouped this with seasonality; this record covers payday and benefit-cycle effects only."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Time & money",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "One proposed explanation for spending that tracks income arrival."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Even when people know exactly when their pay or benefits will arrive, their spending rises when the money lands and falls before the next payment.",
+  "plain_definition": "Standard economics says that if you know your income is coming, your spending shouldn't depend on which day it arrives. In practice, spending jumps on payday and food spending among benefit recipients falls through the month.",
+  "technical_definition": "Excess sensitivity of consumption or spending to the arrival of anticipated income, contrary to the prediction that cash management, saving and borrowing make the timing of income irrelevant to the timing of spending (Gelman et al., 2014).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Part of the pattern is mechanical: bills and regular purchases are often scheduled around payday. The rest is concentrated among people with little spare cash, consistent with liquidity constraints, and possibly impatience. One large study found responses were consistent with standard models in which liquidity constraints rarely bind, so the psychological interpretation is debated.",
+  "sources": [
+   "10.1126/science.1247727",
+   "10.1093/rfs/hhy055"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1257/000282803321455386",
+  "headline": "The 3rd of the month",
+  "who_when": "Melvin Stephens Jr., American Economic Review, 2003",
+  "what_they_did": "UNVERIFIED (abstract is bibliographic only). Tested whether US Social Security recipients, paid on the 3rd of the month, smoothed consumption between checks.",
+  "what_they_found": [
+   "UNVERIFIED: commonly cited as finding that spending rises after the check arrives."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All findings."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1257/pol.2.2.142",
+   "short_name": "Grocery scanner data on benefit recipients",
+   "who_when": "Hastings & Washington, American Economic Journal: Economic Policy, 2010",
+   "setting": "Grocery store scanner data",
+   "design": "Analysis of within-month purchases and prices",
+   "finding": "Benefit households' falling food spending through the month was driven mainly by buying less, not cheaper. Prices for foods these households bought moved with demand, so they could save money by delaying purchases to later in the month.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Stores price for the payday rush."
+  },
+  {
+   "doi": "10.1126/science.1247727",
+   "short_name": "Transaction data from a finance app",
+   "who_when": "Gelman, Kariv, Shapiro, Silverman & Tadelis, Science, 2014",
+   "setting": "Account and transaction data from a personal finance app",
+   "design": "Measurement of spending around anticipated income",
+   "finding": "Spending responds to the arrival of anticipated income, but this largely reflects regular bills and purchases timed with regular income; the remaining excess sensitivity is concentrated among people with less liquidity.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Much of the payday spike is scheduled bills, not splurging."
+  },
+  {
+   "doi": "10.1093/rfs/hhy055",
+   "short_name": "The liquid hand-to-mouth",
+   "who_when": "Olafsson & Pagel, Review of Financial Studies, 2018",
+   "setting": "Panel from personal finance software (Iceland)",
+   "design": "Spending responses to regular and irregular income",
+   "finding": "Payday responses were robust and homogeneous across income and spending categories and the income distribution, even though few people held little or no liquidity; responses were consistent with standard models in which liquidity constraints rarely bind.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Payday spending is not only a problem of people with no money."
+  },
+  {
+   "doi": "10.1016/j.jpubeco.2004.05.003",
+   "short_name": "The food stamp cycle",
+   "who_when": "Shapiro, Journal of Public Economics, 2005",
+   "setting": "Food stamp recipients",
+   "design": "Calorie intake over the benefit month",
+   "finding": "UNVERIFIED (no abstract). Commonly cited as finding caloric intake declines through the food-stamp month, consistent with a high daily discount rate.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read (open access) required."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People have less liquidity",
+    "doi": "10.1126/science.1247727",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Regular bills and purchases are timed to regular income",
+    "doi": "10.1126/science.1247727",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Not clearly weaker for any group: one large panel found payday responses homogeneous across the income distribution",
+    "doi": "10.1093/rfs/hhy055",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The payday spending spike shows people blow their money as soon as it arrives.",
+   "reality": "Much of the spike reflects bills and regular purchases timed to payday; the remaining excess is concentrated among people with less liquidity.",
+   "doi": "10.1126/science.1247727",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A bigger grocery shop on payday",
+   "Treating yourself the weekend after pay arrives"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (pricing response supported by Hastings & Washington, 2010)",
+  "points": [
+   "Prices that move with first-of-the-month demand",
+   "Timing promotions and emails to common paydays"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance, partly based on Hastings & Washington (2010)",
+  "tips": [
+   "If you can, shop for staples later in the month, when prices for commonly bought items may be lower.",
+   "Move savings out automatically on payday before spending begins."
+  ],
+  "evidence_note": "The first tip follows from the verified pricing finding; neither tip is tested as an intervention."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Raising prices when low-income benefit households shop raises fairness concerns; payday lending targets the end-of-cycle squeeze.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field datasets show consistent spending responses to anticipated income (grocery scanner data, Hastings & Washington 2010; app transaction data, Gelman et al. 2014; personal-finance panel, Olafsson & Pagel 2018). Caveat: the existence of the effect is solid, but whether it reflects a behavioural bias is debated.",
+  "grade_for_readers": "Strong real-world evidence that spending follows paydays; why it happens is still argued over.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2, three independent field datasets"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1126/science.1247727",
+   "10.1093/rfs/hhy055"
+  ],
+  "open_questions": [
+   "How much of the excess sensitivity is present bias versus liquidity constraints?",
+   "Does seasonality (v0.1 grouping) merit its own record?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1257/000282803321455386",
+   "apa": "Stephens, M. (2003). “3rd of tha Month”: Do Social Security Recipients Smooth Consumption Between Checks? American Economic Review, 93(1), 406–422.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified; abstract bibliographic only"
+  },
+  {
+   "doi": "10.1016/j.jpubeco.2004.05.003",
+   "apa": "Shapiro, J. M. (2005). Is there a daily discount rate? Evidence from the food stamp nutrition cycle. Journal of Public Economics, 89(2-3), 303–325.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1257/pol.2.2.142",
+   "apa": "Hastings, J., & Washington, E. (2010). The First of the Month Effect: Consumer Behavior and Store Responses. American Economic Journal: Economic Policy, 2(2), 142–162.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.1247727",
+   "apa": "Gelman, M., Kariv, S., Shapiro, M. D., Silverman, D., & Tadelis, S. (2014). Harnessing naturally occurring data to measure the response of spending to income. Science, 345(6193), 212–215.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/rfs/hhy055",
+   "apa": "Olafsson, A., & Pagel, M. (2018). The Liquid Hand-to-Mouth: Evidence from Personal Finance Management Software. The Review of Financial Studies, 31(11), 4398–4446.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1126/science.1247727",
+   "why": "Open-access Science paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Stephens (2003) and Shapiro (2005) full texts (classic findings unverified)",
+   "Seasonality part of the v0.1 entry was not researched; decide whether to add a separate record"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
