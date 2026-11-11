@@ -322,7 +322,8 @@
   "outstanding": [
    "Shiv & Fedorikhin (1999): load manipulation and choice shares need the full text",
    "Kahneman (2011) ISBN is from memory (unverified-memory); verify before citing",
-   "Aydinli et al. (2014): extract field-data effect sizes from the full text (open access)"
+   "Aydinli et al. (2014): extract field-data effect sizes from the full text (open access)",
+   "Kruglanski & Gigerenzer (2011) has a correction notice (10.1037/a0023709): read before quoting"
   ],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",

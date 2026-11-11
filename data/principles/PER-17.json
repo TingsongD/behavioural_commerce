@@ -1,0 +1,247 @@
+{
+ "id": "PER-17",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Asking Instead of Telling",
+  "display_subtitle": "Can a question in a headline make you think harder?",
+  "scientific_name": "Rhetorical questions in persuasion",
+  "aliases": [
+   "rhetorical questions",
+   "question headlines",
+   "question framing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-01",
+    "name": "Elaboration Likelihood Model",
+    "relationship": "Questions are thought to change how much people elaborate."
+   },
+   {
+    "id": "PER-03",
+    "name": "Persuasion Knowledge Model",
+    "relationship": "Obvious rhetorical questions can trigger suspicion."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Putting a claim as a question ('Isn't it time you switched?') can prompt people to think about the arguments, but if the device is too obvious it makes them think about the advertiser instead.",
+  "plain_definition": "Rhetorical questions may lead people to process a message more carefully. Whether that helps depends on argument strength and on whether the question format is noticeable. When it's salient, people may focus on the persuader's motives. Field experiments found question headlines attracted more readers than statements.",
+  "technical_definition": "The use of questions (rather than statements) in persuasive messages, proposed to increase message processing; effects depend on the salience of the rhetorical format, which can redirect attention to the persuasion agent (Ahluwalia & Burnkrant, 2004).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "When the rhetorical form is subtle, it can enhance elaboration of the arguments; when salient, it directs attention to the source and its motives (Ahluwalia & Burnkrant, 2004).",
+  "sources": [
+   "10.1086/383421"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/383421",
+  "headline": "Questions about questions",
+  "who_when": "Rohini Ahluwalia and Robert Burnkrant, Journal of Consumer Research, 2004",
+  "what_they_did": "Two experiments testing when rhetorical questions in ads increase argument processing versus attention to the source.",
+  "what_they_found": [
+   "Rhetorical questions enhanced argument elaboration when the rhetorical format was low in salience.",
+   "When the format was highly salient, attention shifted to the message source.",
+   "Salience influenced the effectiveness of ad executions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Earlier JPSP studies (Petty et al. 1981; Burnkrant & Howard 1984) had no abstracts in the tool."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/15534510.2013.847859",
+   "short_name": "Question headlines get clicks",
+   "who_when": "Lai & Farbrot, Social Influence, 2014",
+   "setting": "Online communication",
+   "design": "Two field experiments",
+   "finding": "Question headlines generated more readership than declarative headlines; self-referencing question headlines did best; effects varied by topic.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Field evidence on attention, not persuasion."
+  },
+  {
+   "doi": "10.1037/0022-3514.40.3.432",
+   "short_name": "Cognitive response analysis",
+   "who_when": "Petty, Cacioppo & Heesacker, Journal of Personality and Social Psychology, 1981",
+   "setting": "Lab",
+   "design": "Experiment on rhetorical questions",
+   "finding": "UNVERIFIED (no abstract available): often summarised as rhetorical questions increasing processing, helping strong and hurting weak arguments.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1037/0022-3514.47.6.1218",
+   "short_name": "Questions vs statements",
+   "who_when": "Burnkrant & Howard, Journal of Personality and Social Psychology, 1984",
+   "setting": "Lab",
+   "design": "Introductory rhetorical questions vs statements",
+   "finding": "UNVERIFIED (no abstract available).",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Two field experiments found question headlines generated more readership than statements",
+   "doi": "10.1080/15534510.2013.847859",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The rhetorical format is subtle (low salience)",
+    "doi": "10.1086/383421",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Question headlines include self-referencing cues",
+    "doi": "10.1080/15534510.2013.847859",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The rhetorical format is highly salient, shifting attention to the source",
+    "doi": "10.1086/383421",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Effects of question headlines vary across topics",
+    "doi": "10.1080/15534510.2013.847859",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Asking a question in your ad always makes it more persuasive.",
+   "reality": "Effects depend on how salient the device is; salient rhetorical questions direct attention to the persuader.",
+   "doi": "10.1086/383421",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Tired of high energy bills?' headlines",
+   "Clickbait-style question headlines"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Question headlines in email subject lines and ads (illustrative; Lai & Farbrot tested readership only)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When an ad asks you a question, answer it honestly in your head; it may not be the answer they expect."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; clickbait that misrepresents content can be misleading.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: Tier 1 support exists (Ahluwalia & Burnkrant 2004; Lai & Farbrot 2014 field experiments on readership), but effects are conditional, the classic JPSP findings could not be verified from abstracts, and no meta-analysis was found.",
+  "grade_for_readers": "Limited and conditional evidence.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is there a meta-analysis of rhetorical-question effects?",
+   "Do question headlines change purchases, not just clicks?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/383421",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Ahluwalia, R., & Burnkrant, R. E. (2004). Answering Questions about Questions: A Persuasion Knowledge Perspective for Understanding the Effects of Rhetorical Questions. Journal of Consumer Research, 31(1), 26–42.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/15534510.2013.847859",
+   "tier": 1,
+   "role": "field experiments",
+   "apa": "Lai, L., & Farbrot, A. (2014). What makes you click? The effect of question headlines on readership in computer-mediated communication. Social Influence, 9(4), 289–299.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.40.3.432",
+   "tier": 1,
+   "role": "origin",
+   "status": "finding unverified",
+   "apa": "Petty, R. E., Cacioppo, J. T., & Heesacker, M. (1981). Effects of rhetorical questions on persuasion: A cognitive response analysis. Journal of Personality and Social Psychology, 40(3), 432–440.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.47.6.1218",
+   "tier": 1,
+   "role": "origin",
+   "status": "finding unverified",
+   "apa": "Burnkrant, R. E., & Howard, D. J. (1984). Effects of the use of introductory rhetorical questions versus statements on information processing. Journal of Personality and Social Psychology, 47(6), 1218–1230.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/15534510.2013.847859",
+   "why": "Open-access field experiments"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Petty et al. (1981) and Burnkrant & Howard (1984) full texts",
+   "Search for a meta-analysis of rhetorical questions"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

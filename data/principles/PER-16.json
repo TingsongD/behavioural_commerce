@@ -1,0 +1,254 @@
+{
+ "id": "PER-16",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Vivid Beats Dull, Sometimes",
+  "display_subtitle": "Do colourful stories and images really persuade better than plain facts?",
+  "scientific_name": "Vividness effect",
+  "aliases": [
+   "vivid information",
+   "vividness",
+   "concrete vs abstract information",
+   "testimonials vs statistics"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Persuasion",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "PER-07",
+    "name": "Narrative transportation",
+    "relationship": "Stories persuade through absorption, not vividness alone."
+   },
+   {
+    "id": "HEU-04",
+    "name": "Affect heuristic",
+    "relationship": "Vivid information is often emotional."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We're told vivid, concrete examples persuade more than dry facts. A meta-analysis finds a small-to-medium advantage, but vividness can also distract from the point.",
+  "plain_definition": "Vivid information, emotionally interesting, concrete and imagery-provoking, is assumed to be more persuasive than pallid information. Early reviews found surprisingly little evidence. A later meta-analysis found a modest effect on attitudes and intentions, while experiments show vividness helps when it highlights the central point and hurts when it decorates side issues.",
+  "technical_definition": "The hypothesis that vivid (emotionally interesting, concrete, imagery-provoking) information has greater impact on judgments and persuasion than pallid information of equal informational value (Taylor & Thompson, 1982).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Vividness may increase supportive thinking about a message when it illustrates the core claim (Guadagno et al., 2011), but vivid elements that are off-point can interfere with understanding (Frey & Eagly, 1993).",
+  "sources": [
+   "10.1177/0146167211399585",
+   "10.1037/0022-3514.65.1.32"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0033-295x.89.2.155",
+  "headline": "Stalking the elusive vividness effect",
+  "who_when": "Shelley Taylor and Suzanne Thompson, Psychological Review, 1982",
+  "what_they_did": "Reviewed the empirical evidence for vividness effects.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): widely cited as concluding that evidence for the vividness effect was weak despite the strong intuition."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Full text needed."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/15534510.2016.1157096",
+   "short_name": "The meta-analysis",
+   "who_when": "Blondé & Girandola, Social Influence, 2016",
+   "setting": "Meta-analysis",
+   "design": "27 articles, k = 43, N = 7,575",
+   "finding": "Vividness had a small-to-medium effect on attitudes (d = .31) and behavioural intention (d = .39), moderated by memory recall, cognitive elaboration and topic valence.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Suggests the effect is real but modest."
+  },
+  {
+   "doi": "10.1037/0022-3514.65.1.32",
+   "short_name": "Vividness can backfire",
+   "who_when": "Frey & Eagly, Journal of Personality and Social Psychology, 1993",
+   "setting": "Lab",
+   "design": "Messages on two social issues under low vs high attentional constraint",
+   "finding": "When messages were encountered incidentally, vivid messages were less memorable and less persuasive than pallid ones; when attention was required, vividness had no impact.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Colourful language can get in the way."
+  },
+  {
+   "doi": "10.1177/0146167211399585",
+   "short_name": "Vivid where it counts",
+   "who_when": "Guadagno, Rhoads & Sagarin, Personality and Social Psychology Bulletin, 2011",
+   "setting": "Lab",
+   "design": "Two experiments vivifying central vs non-central features",
+   "finding": "Superior persuasion appeared only when the central thesis was vivified, mediated by supportive elaboration; off-thesis vividness undercut persuasion.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Practical guidance: make the main point vivid, not the decoration."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 43 effects (N = 7,575), vivid messages had a small-to-medium persuasive advantage (d = .31 for attitudes)",
+   "doi": "10.1080/15534510.2016.1157096",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Vividness illustrates the central thesis",
+    "doi": "10.1177/0146167211399585",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Messages are encountered incidentally and vivid elements distract",
+    "doi": "10.1037/0022-3514.65.1.32",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Vividness is applied to non-central features",
+    "doi": "10.1177/0146167211399585",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A vivid testimonial always beats statistics.",
+   "reality": "Vividness helped only when it targeted the central point, and could reduce persuasion when off-point.",
+   "doi": [
+    "10.1177/0146167211399585",
+    "10.1037/0022-3514.65.1.32"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A single dramatic customer story in an ad",
+   "Graphic images on warning labels"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Testimonials and vivid product imagery (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether a vivid story is typical, or just memorable."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Atypical testimonials must be labelled under many advertising codes.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Blondé & Girandola 2016) finds a significant small-to-medium effect, with boundary conditions shown in independent experiments. Not A: no bias-corrected estimate or field study, and the early literature was mixed (Taylor & Thompson 1982).",
+  "grade_for_readers": "A modest effect that depends on what's made vivid.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/15534510.2016.1157096"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does the meta-analytic effect survive publication-bias correction?",
+   "Are there field tests of vivid vs pallid ads?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0033-295x.89.2.155",
+   "tier": 1,
+   "role": "origin / review",
+   "status": "finding unverified",
+   "apa": "Taylor, S. E., & Thompson, S. C. (1982). Stalking the elusive \"vividness\" effect. Psychological Review, 89(2), 155–181.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0022-1031(88)90041-8",
+   "tier": 1,
+   "role": "follow-up",
+   "status": "no abstract; not used for claims",
+   "apa": "Collins, R. L., Taylor, S. E., Wood, J. V., & Thompson, S. C. (1988). The vividness effect: Elusive or illusory?. Journal of Experimental Social Psychology, 24(1), 1–18.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/15534510.2016.1157096",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Blondé, J., & Girandola, F. (2016). Revealing the elusive effects of vividness: a meta-analysis of empirical evidences assessing the effect of vividness on persuasion. Social Influence, 11(2), 111–129.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.65.1.32",
+   "tier": 1,
+   "role": "boundary condition",
+   "apa": "Frey, K. P., & Eagly, A. H. (1993). Vividness can undermine the persuasiveness of messages. Journal of Personality and Social Psychology, 65(1), 32–44.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0146167211399585",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Guadagno, R. E., Rhoads, K. v. L., & Sagarin, B. J. (2011). Figural Vividness and Persuasion: Capturing the “Elusive” Vividness Effect. Personality and Social Psychology Bulletin, 37(5), 626–638.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/15534510.2016.1157096",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Taylor & Thompson (1982) and Collins et al. (1988) full texts",
+   "Check Blondé & Girandola (2016) for publication-bias analyses"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
