@@ -1,0 +1,225 @@
+{
+ "id": "HEU-29",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Curse of Knowledge",
+  "display_subtitle": "Once you know something, you can't imagine not knowing it",
+  "scientific_name": "Curse of knowledge",
+  "aliases": [
+   "epistemic egocentrism"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Social cognition",
+  "commerce_tag": "adjacent",
+  "commerce_note": "Originally tested in economic market experiments in the lab; no field commerce test found.",
+  "related_terms": [
+   {
+    "id": "HEU-37",
+    "name": "Hindsight bias",
+    "relationship": "Close cousin: knowing the outcome distorts what we think we (or others) could have known."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Experts can't \"unknow\" what they know, so they misjudge what beginners understand.",
+  "plain_definition": "When we know something, we find it hard to put ourselves in the shoes of someone who doesn't. That is why instructions written by experts are so often confusing to everyone else.",
+  "technical_definition": "The inability of better-informed agents to ignore private information when predicting the judgments of less-informed agents, even when it is in their interest to do so (Camerer, Loewenstein & Weber, 1989).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Our own knowledge colours how plausible and obvious things seem to us, and we use that feeling when we guess what others know. Correcting for it takes effort, and we rarely correct enough.",
+  "sources": [
+   "10.1086/261651",
+   "10.1111/j.1467-9280.2007.01909.x"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/261651",
+  "headline": "When more information is not better",
+  "who_when": "Colin Camerer, George Loewenstein and Martin Weber, Journal of Political Economy, 1989",
+  "what_they_did": "Compared judgments by better-informed participants trying to predict the judgments of less-informed people, both individually and in experimental markets.",
+  "what_they_found": [
+   "Better-informed agents could not ignore their private information even when it was in their interest to do so.",
+   "Market forces reduced the curse by approximately 50 percent but did not eliminate it."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The specific task (e.g. predicting company earnings) and incentive scheme."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1467-9280.2007.01909.x",
+   "short_name": "Adults fail a children's false-belief test",
+   "who_when": "Birch & Bloom, Psychological Science, 2007",
+   "setting": "Laboratory",
+   "design": "Sensitive false-belief task with adults",
+   "finding": "Adults' knowledge of an outcome compromised their ability to reason about another person's beliefs, and the bias depended on how plausible the outcome seemed.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Even adults struggle to set aside what they know."
+  },
+  {
+   "doi": "10.1371/journal.pone.0092406",
+   "short_name": "A large-sample re-estimate",
+   "who_when": "Ryskin & Brown-Schmidt, PLoS ONE, 2014",
+   "setting": "Laboratory, seven large-sample experiments",
+   "design": "Replication aimed at a robust effect-size estimate",
+   "finding": "Effects were in the same direction as the original Birch & Bloom study but less than half the original size; the original study would have had less than 33% power to detect an effect this large.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The bias is real but in this paradigm smaller than first reported."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Experimental markets cut the curse of knowledge by about 50 percent but did not remove it",
+   "doi": "10.1086/261651",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A large-sample replication estimated the false-belief curse-of-knowledge effect at less than half its originally reported size",
+   "doi": "10.1371/journal.pone.0092406",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The known outcome seems plausible",
+    "doi": "10.1111/j.1467-9280.2007.01909.x",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Market feedback and incentives are present (reduced but not eliminated)",
+    "doi": "10.1086/261651",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The curse of knowledge is a huge effect in every task.",
+   "reality": "In the adult false-belief paradigm, a seven-experiment re-estimate found the effect was less than half as large as first reported.",
+   "doi": "10.1371/journal.pone.0092406",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Product manuals full of jargon",
+   "Tech support assuming you know where a setting is",
+   "Teachers who skip \"obvious\" steps"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested in these studies)",
+  "points": [
+   "User testing with real beginners to catch expert blind spots in product copy and onboarding"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When explaining, ask a beginner to repeat it back.",
+   "When a product's instructions confuse you, assume the writer has the curse, not that you are slow."
+  ],
+  "evidence_note": "Not tested as interventions."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Relevant to disclosure design: terms written by experts may be unreadable to consumers.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 studies (Camerer et al. 1989; Birch & Bloom 2007), with a large-sample replication confirming the direction but finding a much smaller effect (Ryskin & Brown-Schmidt 2014).",
+  "grade_for_readers": "Well supported, though some versions are smaller than first claimed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "two independent studies plus large-sample replication (smaller effect)"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1371/journal.pone.0092406"
+  ],
+  "open_questions": [
+   "No meta-analysis found for the curse of knowledge across paradigms.",
+   "Is there field evidence, e.g. that expert-written product information reduces comprehension or sales?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/261651",
+   "apa": "Camerer, C., Loewenstein, G., & Weber, M. (1989). The Curse of Knowledge in Economic Settings: An Experimental Analysis. Journal of Political Economy, 97(5), 1232–1254.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2007.01909.x",
+   "apa": "Birch, S. A., & Bloom, P. (2007). The Curse of Knowledge in Reasoning About False Beliefs. Psychological Science, 18(5), 382–386.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0092406",
+   "apa": "Ryskin, R. A., & Brown-Schmidt, S. (2014). Do Adults Show a Curse of Knowledge in False-Belief Reasoning? A Robust Estimate of the True Effect Size. PLoS ONE, 9(3), e92406.",
+   "tier": 1,
+   "role": "replication (smaller effect)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/s13421-022-01382-3",
+   "apa": "Tullis, J. G., & Feder, B. (2023). The “curse of knowledge” when predicting others’ knowledge. Memory &amp; Cognition, 51(5), 1214–1234.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1371/journal.pone.0092406",
+   "why": "Open-access replication"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Camerer et al. (1989) full text for the task used",
+   "Read Tullis & Feder (2023) (open access) on predicting others' knowledge",
+   "The popular \"tappers and listeners\" song-tapping study (Newton, 1990 dissertation) has no DOI and was not verified; do not use without a source"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

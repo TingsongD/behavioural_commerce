@@ -1,0 +1,260 @@
+{
+ "id": "PRC-15",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Hidden Add-On Prices",
+  "display_subtitle": "Cheap printer, expensive ink",
+  "scientific_name": "Shrouded attributes",
+  "aliases": [
+   "shrouded add-ons",
+   "add-on pricing",
+   "information suppression",
+   "price obfuscation"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing tactics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-14",
+    "name": "Drip pricing",
+    "relationship": "A consumer-facing form of shrouding."
+   },
+   {
+    "id": "PRC-13",
+    "name": "Partitioned pricing",
+    "relationship": "Splitting prices into components."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Firms can profit by keeping the costly extras out of sight, and competition alone doesn't necessarily fix it.",
+  "plain_definition": "Many products have a cheap headline price and expensive add-ons: ink for printers, minibar prices, account fees. Economists Xavier Gabaix and David Laibson showed that if some customers don't think about the add-ons, firms can keep them hidden, even in competitive markets. Field experiments confirm that people under-react to costs that aren't shown up front.",
+  "technical_definition": "Shrouded attributes are product attributes, typically add-on prices, that firms can hide from consumers. In equilibrium with some myopic consumers, firms may shroud high-priced add-ons even in competitive markets, because unshrouding does not pay ('curse of debiasing').",
+  "word_count_target": 1300
+ },
+ "why_it_happens": {
+  "explanation": "Some consumers are myopic or unaware of add-on costs. Educating them would push them toward cheaper substitutes, and sophisticated consumers already avoid the add-ons, so no firm gains by revealing them. Field evidence shows consumers react less to costs that are hidden or not in the posted price.",
+  "sources": [
+   "10.1162/qjec.2006.121.2.505",
+   "10.1162/qjec.2010.125.2.859"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1162/qjec.2006.121.2.505",
+  "headline": "The shrouded-attributes model",
+  "who_when": "Xavier Gabaix and David Laibson, Quarterly Journal of Economics, 2006",
+  "what_they_did": "A theoretical model of markets with myopic and sophisticated consumers and hidden add-on prices (e.g. printer ink).",
+  "what_they_found": [
+   "If all consumers were rational, firms would not shroud information.",
+   "With some myopic consumers, shrouding high-priced add-ons can persist even in highly competitive markets with costless advertising.",
+   "A 'curse of debiasing' can stop firms profiting from revealing competitors' add-on prices."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Theory paper; the book should present it as a model, not as an empirical finding."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1162/qjec.2010.125.2.859",
+   "short_name": "Hidden shipping in online auctions",
+   "who_when": "Brown, Hossain & Morgan, Quarterly Journal of Economics, 2010",
+   "setting": "Online auctions",
+   "design": "Field and natural experiments varying shipping charges and their disclosure",
+   "finding": "Raising shipping charges boosted revenues when the charges were hidden; disclosure affected revenues.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A direct field test of shrouding."
+  },
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "short_name": "Non-salient taxes",
+   "who_when": "Chetty, Looney & Kroft, American Economic Review, 2009",
+   "setting": "Grocery store and alcohol tax data",
+   "design": "Field experiment plus natural variation in tax salience",
+   "finding": "Tax-inclusive price tags reduced demand by 8 percent, and taxes in posted prices reduced alcohol consumption more than taxes added at the register.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "8 percent fall in demand with tax-inclusive tags",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Costs that aren't in the posted price are partly ignored."
+  },
+  {
+   "doi": "10.1257/jep.20241409",
+   "short_name": "Junk fees review",
+   "who_when": "Mahoney, Journal of Economic Perspectives, 2025",
+   "setting": "Review essay",
+   "design": "Review of evidence and regulation",
+   "finding": "Hidden add-on charges and back-end fees increase search costs and equilibrium prices; competition and disclosure alone are often insufficient.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Connects the theory to current policy."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Grocery demand fell 8 percent when shelf prices included tax",
+   "doi": "10.1257/aer.99.4.1145",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Some consumers are myopic about add-on costs (theory)",
+    "doi": "10.1162/qjec.2006.121.2.505",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Add-on charges are hidden rather than disclosed",
+    "doi": "10.1162/qjec.2010.125.2.859",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Low add-on charges: disclosure was better for sellers",
+    "doi": "10.1162/qjec.2010.125.2.859",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "If all consumers are rational (Bayesian), the model predicts no shrouding",
+    "doi": "10.1162/qjec.2006.121.2.505",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Competition always drives hidden fees out of the market.",
+   "reality": "The model shows shrouding can persist in highly competitive markets, and a recent review finds competition and disclosure often insufficient.",
+   "doi": [
+    "10.1162/qjec.2006.121.2.505",
+    "10.1257/jep.20241409"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Printer ink and razor blades",
+   "Hotel minibars and resort fees",
+   "Bank account and overdraft fees"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Low headline price with high-margin add-ons (legal and reputational risk where add-ons are mandatory or hidden)",
+   "Bundling add-ons transparently as a trust signal"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before buying, look up the price of consumables and add-ons over a year.",
+   "Ask 'what else will I have to pay?' before committing."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Shrouding optional add-ons is common; hiding mandatory charges, or making total cost hard to find, carries legal risk under consumer-protection and fee-disclosure rules in several jurisdictions (see Mahoney 2025 for a US overview). Note for the author: describe the direction of regulation in general terms only; do not state which specific laws currently apply in which country unless a legal source is added and checked.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent field studies with consistent results showing consumers under-react to hidden or non-salient price components (Brown et al. 2010, field and natural experiments in online auctions; Chetty et al. 2009, grocery field experiment plus alcohol-tax data), with the defining theory in Gabaix & Laibson (2006).",
+  "grade_for_readers": "Strong real-world evidence that hidden costs change behaviour; the market-level theory is well established.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A (theory) / B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "A",
+    "basis": "Route 2 field evidence"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How much do consumers learn about add-on costs over repeated purchases?",
+   "Does mandatory disclosure fully undo the effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1162/qjec.2006.121.2.505",
+   "apa": "Gabaix, X., & Laibson, D. (2006). Shrouded Attributes, Consumer Myopia, and Information Suppression in Competitive Markets. The Quarterly Journal of Economics, 121(2), 505–540.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.859",
+   "apa": "Brown, J., Hossain, T., & Morgan, J. (2010). Shrouded Attributes and Information Suppression: Evidence from the Field. Quarterly Journal of Economics, 125(2), 859–876.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "apa": "Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. American Economic Review, 99(4), 1145–1177.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/jep.20241409",
+   "apa": "Mahoney, N. (2025). Why Regulate Junk Fees? Journal of Economic Perspectives, 39(4), 203–220.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1162/qjec.2006.121.2.505",
+   "why": "Open-access original model"
+  },
+  {
+   "doi": "10.1257/jep.20241409",
+   "why": "Open-access policy overview"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Ellison & Ellison (2009, Econometrica, 10.3982/ecta5708) on price obfuscation online was checked but Crossref lists no authors; add as a reference only after confirming metadata manually",
+   "Have fee-disclosure rules checked against a legal source before publication"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

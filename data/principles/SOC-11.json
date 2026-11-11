@@ -1,0 +1,297 @@
+{
+ "id": "SOC-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Us and Them",
+  "display_subtitle": "How belonging to a group, even a meaningless one, shapes what we favour",
+  "scientific_name": "Social identity and in-group favouritism",
+  "aliases": [
+   "in-group bias",
+   "ingroup favoritism",
+   "minimal group effect",
+   "social identity theory",
+   "intergroup bias"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Identity and belonging",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-12",
+    "name": "Identity-based motivation / self-congruity",
+    "relationship": "Applies identity to individual product choice."
+   },
+   {
+    "id": "SOC-14",
+    "name": "Signalling",
+    "relationship": "Purchases can signal which group we belong to."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Split people into groups on the flimsiest basis and they start favouring their own side.",
+  "plain_definition": "Part of who we are comes from the groups we belong to: our team, town, profession, or even a group we were randomly assigned to five minutes ago. We tend to treat members of our own group better, trust them more and prefer things associated with them. Brands tap into this by inviting us to see them as \"ours\".",
+  "technical_definition": "The tendency to evaluate and allocate resources more favourably to members of one's ingroup than to outgroup members, explained by social identity theory as a motive to achieve positive distinctiveness for groups that form part of the self-concept.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Social identity theory proposes that group memberships are part of the self, so making our group look good makes us feel good. Tajfel's experiments showed that even trivial classification led people to favour their own group and to seek a maximum difference between groups. A cooperation meta-analysis also found stronger favouritism where group members depend on one another, consistent with expectations of reciprocity within the group.",
+  "sources": [
+   "10.1002/ejsp.2420010202",
+   "10.1037/a0037737"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1002/ejsp.2420010202",
+  "headline": "The minimal group experiments",
+  "who_when": "Henri Tajfel, Michael Billig, Robert Bundy and Claude Flament, European Journal of Social Psychology, 1971",
+  "what_they_did": "Boys were classified into groups on a fairly irrelevant basis and then asked to divide real rewards and penalties between anonymous members of their own group and the other group.",
+  "what_they_found": [
+   "Participants favoured their own group even though nothing but a trivial classification separated the groups.",
+   "Maximising joint profit did not significantly shape how they divided money.",
+   "The clearest effect was an attempt to maximise the difference between ingroup and outgroup, even at some cost to their own group's absolute gain."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The classification method (memory: dot-estimation and Klee/Kandinsky preferences; unverified) and participant details."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/ejsp.2420220202",
+   "short_name": "Ingroup bias meta-analysis",
+   "who_when": "Mullen, Brown & Smith, European Journal of Social Psychology, 1992",
+   "setting": "137 tests of the ingroup bias hypothesis",
+   "design": "Meta-analysis",
+   "finding": "The ingroup bias effect was highly significant and of moderate magnitude, stronger when the ingroup was salient.",
+   "why_it_matters_for_readers": "A large body of evidence confirms the basic effect."
+  },
+  {
+   "doi": "10.1037/a0037737",
+   "short_name": "Ingroup favouritism in cooperation",
+   "who_when": "Balliet, Wu & De Dreu, Psychological Bulletin, 2014",
+   "setting": "Economic games on cooperation",
+   "design": "Meta-analysis",
+   "finding": "People are more cooperative with ingroup than outgroup members (d = 0.32). The effect is small with mere categorisation (d = 0.19) and stronger with interdependence (d = 0.42).",
+   "quotable_numbers": [
+    {
+     "fact": "d = 0.32 overall; 0.19 with mere categorisation; 0.42 with interdependence",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Favouritism is real but small to medium, and grows when people depend on each other."
+  },
+  {
+   "doi": "10.1257/aer.99.1.431",
+   "short_name": "Group identity in the economics lab",
+   "who_when": "Chen & Li, American Economic Review, 2009",
+   "setting": "Lab experiment with induced groups",
+   "design": "Experiment measuring social preferences toward ingroup vs outgroup matches",
+   "finding": "With an ingroup match, charity concerns rose 47 percent and envy fell 93 percent; people were 19 percent more likely to reward and 13 percent less likely to punish an ingroup member.",
+   "why_it_matters_for_readers": "Even artificial group labels change how generous and forgiving we are."
+  },
+  {
+   "doi": "10.1086/497549",
+   "short_name": "Brands and reference groups",
+   "who_when": "Escalas & Bettman, Journal of Consumer Research, 2005",
+   "setting": "Consumer brand perceptions",
+   "design": "Two studies",
+   "finding": "Brands with images consistent with an ingroup strengthened self-brand connections for all consumers; brands linked to an outgroup had a stronger negative effect for independent-minded consumers. Effects were greater for more symbolic brands.",
+   "why_it_matters_for_readers": "We like brands our group uses and avoid brands \"they\" use."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 137 tests found the ingroup bias effect highly significant and of moderate magnitude",
+   "doi": "10.1002/ejsp.2420220202",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "People cooperate more with ingroup members (d = 0.32), more so when they are interdependent (d = 0.42)",
+   "doi": "10.1037/a0037737",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Being matched with an ingroup member raised charity concerns by 47 percent and cut envy by 93 percent",
+   "doi": "10.1257/aer.99.1.431",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The ingroup is made salient",
+    "doi": "10.1002/ejsp.2420220202",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Group members depend on one another (social dilemmas vs dictator games)",
+    "doi": "10.1037/a0037737",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Brands are more symbolic",
+    "doi": "10.1086/497549",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Mere categorisation with no interdependence produces only a slight effect (d = 0.19)",
+    "doi": "10.1037/a0037737",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "In-group favouritism is mostly about hostility to outsiders.",
+   "reality": "In the minimal group studies, favouritism arose with no prior hostility, and cooperation research finds it mainly as greater generosity toward the ingroup.",
+   "doi": [
+    "10.1002/ejsp.2420010202",
+    "10.1037/a0037737"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Preferring a local brand or a home-town team's sponsor",
+   "Trusting a review more when the reviewer seems \"like us\"",
+   "Brand communities and fan clubs"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Building brand communities and member identities",
+   "Using \"people like you\" and in-group spokespeople",
+   "Avoiding associations with groups the target audience rejects"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether you like the product or the group it stands for.",
+   "Notice when a brand calls you part of its \"family\" or \"tribe\"."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Identity appeals are lawful, but marketing that stokes hostility to outgroups, or targets vulnerable identities, raises ethical concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (Mullen et al. 1992, 137 tests; Balliet et al. 2014) plus independent experiments (Chen & Li 2009) and a commerce application (Escalas & Bettman 2005). Not A: no bias-corrected meta-analysis confirmed and no field or large-scale commerce study located.",
+  "grade_for_readers": "Well established in the lab; good but thinner evidence for how it drives brand choice.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; no field/commerce study at scale"
+   }
+  ],
+  "meta_analyses": [
+   "10.1002/ejsp.2420220202",
+   "10.1037/a0037737"
+  ],
+  "replications": [
+   "10.1257/aer.99.1.431"
+  ],
+  "open_questions": [
+   "How much does in-group favouritism drive real purchases, outside the lab?",
+   "Do minimal-group effects partly reflect demand characteristics? (A child study raised this; not checked.)"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1002/ejsp.2420010202",
+   "apa": "Tajfel, H., Billig, M. G., Bundy, R. P., & Flament, C. (1971). Social categorization and intergroup behaviour. European Journal of Social Psychology, 1(2), 149–178.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/ejsp.2420220202",
+   "apa": "Mullen, B., Brown, R., & Smith, C. (1992). Ingroup bias as a function of salience, relevance, and status: An integration. European Journal of Social Psychology, 22(2), 103–122.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0037737",
+   "apa": "Balliet, D., Wu, J., & De Dreu, C. K. W. (2014). Ingroup favoritism in cooperation: A meta-analysis. Psychological Bulletin, 140(6), 1556–1581.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.99.1.431",
+   "apa": "Chen, Y., & Li, S. X. (2009). Group Identity and Social Preferences. American Economic Review, 99(1), 431–457.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/497549",
+   "apa": "Escalas, J. E., & Bettman, J. R. (2005). Self‐Construal, Reference Groups, and Brand Meaning. Journal of Consumer Research, 32(3), 378–389.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.67.2.76.18609",
+   "apa": "Bhattacharya, C., & Sen, S. (2003). Consumer–Company Identification: A Framework for Understanding Consumers’ Relationships with Companies. Journal of Marketing, 67(2), 76–88.",
+   "tier": 1,
+   "role": "commerce framework (conceptual)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/a0037737",
+   "why": "Comprehensive meta-analysis of ingroup cooperation"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Tajfel & Turner (1979) \"An integrative theory of intergroup conflict\" is a book chapter (no DOI/ISBN checked): add ISBN as Tier 2 if needed",
+   "Check whether Balliet et al. (2014) report publication-bias-corrected estimates",
+   "White & Dahl (dissociative reference groups, JCP 2006/2007): DOI tried from memory resolved to a different paper; re-resolve before use",
+   "Search for a field or sales study of ingroup favouritism in purchases (e.g. home-bias in brand choice)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

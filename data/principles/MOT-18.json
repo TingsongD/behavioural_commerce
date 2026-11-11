@@ -1,0 +1,261 @@
+{
+ "id": "MOT-18",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Show Your Work",
+  "display_subtitle": "Why 'Searching 400 airlines…' makes us like the results more",
+  "scientific_name": "Labor illusion / operational transparency",
+  "aliases": [
+   "labour illusion",
+   "operational transparency",
+   "process transparency",
+   "visible effort"
+  ],
+  "naming_note": "Reader-facing name first; both scientific terms come from the same research programme."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Effort and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-17",
+    "name": "IKEA effect",
+    "relationship": "The IKEA effect is about your own effort; the labour illusion is about seeing the provider's effort."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Seeing a company work for you makes you value what you get, even if it takes longer.",
+  "plain_definition": "When a website or service shows us the work being done on our behalf, such as a progress screen listing the airlines being searched or a kitchen we can see into, we tend to value the result more and appreciate the people providing it, even when we have to wait longer.",
+  "technical_definition": "The labor illusion: when service providers engage in operational transparency by signalling effort, people can prefer services with longer waits to those returning instantaneous, identical results, because perceived effort induces reciprocity and increases perceived value (Buell & Norton, 2011).",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "When we see effort being made on our behalf, we feel a sense of reciprocity towards the provider, and that feeling, together with the perceived effort, makes the service seem more valuable. Field experiments in restaurants suggest transparency can work both ways: when cooks could see the customers they were serving, they felt their work was more appreciated and were more willing to put in effort.",
+  "sources": [
+   "10.1287/mnsc.1110.1376",
+   "10.1287/mnsc.2015.2411"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mnsc.1110.1376",
+  "headline": "The slow website that people preferred",
+  "who_when": "Ryan Buell and Michael Norton, Management Science, 2011",
+  "what_they_did": "Five experiments simulating online travel search and online dating websites, varying whether the site showed the work it was doing while users waited.",
+  "what_they_found": [
+   "People could prefer websites with longer waits that signalled effort over websites returning identical results instantly.",
+   "Perceived provider effort and feelings of reciprocity together explained the higher valuation."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Wait lengths, sample sizes and the boundary conditions (e.g. when waits become too long)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.2015.2411",
+   "short_name": "Open kitchens",
+   "who_when": "Buell, Kim & Tsay, Management Science, 2017",
+   "setting": "Food service",
+   "design": "Two field experiments and two laboratory experiments",
+   "finding": "Letting customers see the cooks, and cooks see the customers, improved customer perceptions and also increased service quality and efficiency.",
+   "quotable_numbers": [
+    {
+     "fact": "22.2% increase in customer-reported quality",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "19.2% reduction in throughput times",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Transparency isn't only a trick: it can make the service genuinely better."
+  },
+  {
+   "doi": "10.1287/msom.2020.0877",
+   "short_name": "Photos of fixed potholes",
+   "who_when": "Buell, Porter & Norton, Manufacturing & Service Operations Management, 2021",
+   "setting": "City of Boston service-request app",
+   "design": "Field data plus lab studies",
+   "finding": "Users who received photos of the city addressing their requests submitted 60% more requests, in 38% more categories, over the next 13 months.",
+   "why_it_matters_for_readers": "Showing the work builds trust and engagement beyond shopping."
+  },
+  {
+   "doi": "10.1287/mnsc.2024.4985",
+   "short_name": "Transparent trade-offs at a bank",
+   "who_when": "Buell & Choi, Management Science, 2025",
+   "setting": "Credit-card offers at a nationwide retail bank",
+   "design": "Large-scale field experiment with 393,036 customers",
+   "finding": "Showing each card's trade-offs did not change acquisition rates, but customers who then opened accounts spent 9.9% more per month and cancelled 20.5% less often.",
+   "why_it_matters_for_readers": "A related form of transparency (about trade-offs, not effort) can improve long-run customer relationships."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Opening up the kitchen raised customer-reported quality by 22.2% and cut throughput times by 19.2%",
+   "doi": "10.1287/mnsc.2015.2411",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Residents who got photos of their reported problems being fixed submitted 60% more requests over the following 13 months",
+   "doi": "10.1287/msom.2020.0877",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a field experiment with 393,036 bank customers, transparency about trade-offs led to 9.9% higher monthly spending and 20.5% lower cancellation",
+   "doi": "10.1287/mnsc.2024.4985",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Transparency runs both ways (customers see the work and workers see the customers)",
+    "doi": "10.1287/mnsc.2015.2411",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Users have previously found the provider at least moderately responsive",
+    "doi": "10.1287/msom.2020.0877",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Boundary conditions were explored in the original experiments; details require the full text",
+    "doi": "10.1287/mnsc.1110.1376",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Trade-off transparency did not change how many customers signed up",
+    "doi": "10.1287/mnsc.2024.4985",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Faster is always better for customers.",
+   "reality": "People sometimes preferred a slower website that showed its work over one that returned identical results instantly.",
+   "doi": "10.1287/mnsc.1110.1376",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Travel sites listing the airlines being searched",
+   "Pizza trackers showing each step",
+   "Open kitchens in restaurants"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; backed by the studies above",
+  "points": [
+   "Progress screens that narrate work in progress",
+   "Order-tracking timelines",
+   "Glass-walled or open kitchens",
+   "Photos confirming a job is done"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Judge the result, not the animation: a progress screen may be theatre rather than real work."
+  ],
+  "evidence_note": "No study in this record tests whether this reduces the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Genuine transparency benefits both sides; artificial delays with fake 'working' messages are a mild form of deception.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 peer-reviewed studies including field experiments (Buell & Norton 2011; Buell, Kim & Tsay 2017, two field experiments; Buell, Porter & Norton 2021, field data). Not A: all studies come from one research group (Buell), so the Route 2 requirement of independent field studies is not met, and no meta-analysis exists.",
+  "grade_for_readers": "Good evidence, including real-world tests, but mostly from one research team.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; field evidence but not independent"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1287/mnsc.2015.2411",
+   "10.1287/msom.2020.0877"
+  ],
+  "open_questions": [
+   "Has an independent research team replicated the labour illusion?",
+   "At what point does a longer wait outweigh the benefit of visible effort?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mnsc.1110.1376",
+   "apa": "Buell, R. W., & Norton, M. I. (2011). The Labor Illusion: How Operational Transparency Increases Perceived Value. Management Science, 57(9), 1564–1579.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2411",
+   "apa": "Buell, R. W., Kim, T., & Tsay, C.-J. (2017). Creating Reciprocal Value Through Operational Transparency. Management Science, 63(6), 1673–1695.",
+   "tier": 1,
+   "role": "field and lab experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/msom.2020.0877",
+   "apa": "Buell, R. W., Porter, E., & Norton, M. I. (2021). Surfacing the Submerged State: Operational Transparency Increases Trust in and Engagement with Government. Manufacturing & Service Operations Management, 23(4), 781–802.",
+   "tier": 1,
+   "role": "field evidence (government services)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2024.4985",
+   "apa": "Buell, R. W., & Choi, M. (2025). Improving Customer Compatibility with Tradeoff Transparency. Management Science, 71(2), 1335–1355.",
+   "tier": 1,
+   "role": "related field experiment (trade-off transparency)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mnsc.2015.2411",
+   "why": "Open-access restaurant field experiments"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for independent replications of the labour illusion (none found via oa.py search)",
+   "Read Buell & Norton (2011) full text for boundary conditions (e.g. when waits are too long) before writing 'when it doesn't work'",
+   "Buell & Choi (2025) is about trade-off transparency, not effort; keep it clearly labelled as related"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

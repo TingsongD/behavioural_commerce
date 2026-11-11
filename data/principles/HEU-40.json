@@ -1,0 +1,210 @@
+{
+ "id": "HEU-40",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Blemishing Effect",
+  "display_subtitle": "When a small drawback makes a product more appealing",
+  "scientific_name": "Blemishing effect",
+  "aliases": [
+   "positive effect of negative information",
+   "two-sided messages (related)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion & messaging",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-36",
+    "name": "Negativity bias",
+    "relationship": "A boundary case where a little negativity helps."
+   },
+   {
+    "id": "HEU-39",
+    "name": "Pratfall effect",
+    "relationship": "The interpersonal analogue."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Adding one small negative to an otherwise glowing product description can make people like the product more, when they are not thinking too hard.",
+  "plain_definition": "If you skim a product description that is all good news, plus one minor drawback at the end, the drawback can make the product seem more appealing. This only happens when people process the information quickly and the negative comes after the positives.",
+  "technical_definition": "An increase in favourable disposition toward a product when a small dose of negative information is added to an otherwise positive description, moderated by low processing effort and by the negative information following, rather than preceding, the positive (Ein-Gar, Shiv & Tormala, 2012).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "When people are not processing carefully, a small weakness that follows lots of strengths can make the strengths stand out more by contrast. When people think hard, the negative is weighed for what it is and no longer helps.",
+  "sources": [
+   "10.1086/660807"
+  ],
+  "provenance": "verified-abstract",
+  "note": "The contrast mechanism is paraphrased; the abstract says the studies \"explore the proposed mechanism\" without naming it. Confirm in full text."
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/660807",
+  "headline": "A small blemish, a better impression",
+  "who_when": "Danit Ein-Gar, Baba Shiv and Zakary Tormala, Journal of Consumer Research, 2012",
+  "what_they_did": "Four studies, in the lab and in the field, added a small piece of negative information to otherwise positive product descriptions and varied processing effort and the order of information.",
+  "what_they_found": [
+   "People were more favourably disposed to a product when a small dose of negative information was added.",
+   "This happened when information was processed effortlessly rather than effortfully.",
+   "It happened when the negative followed, rather than preceded, the positive information."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The field setting, products used and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/mar.20628",
+   "short_name": "Two-sided ads and involvement",
+   "who_when": "Eisend, Psychology & Marketing, 2013",
+   "setting": "Advertising",
+   "design": "Meta-analytic results plus two experiments",
+   "finding": "High-involvement consumers were influenced by the negativity of a two-sided message; low-involvement consumers were influenced by the amount of information, and varying negativity did not affect them.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Related evidence that how much people are paying attention changes how negatives in ads work."
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2005.11.001",
+   "short_name": "Two-sided advertising meta-analysis",
+   "who_when": "Eisend, International Journal of Research in Marketing, 2006",
+   "setting": "Advertising studies",
+   "design": "Meta-analysis",
+   "finding": "UNVERIFIED (no abstract). Meta-analysis of two-sided (pros and cons) advertising effects.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required for pooled effects on credibility and attitudes."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Information is processed quickly and effortlessly",
+    "doi": "10.1086/660807",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The negative comes after the positives",
+    "doi": "10.1086/660807",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People process carefully, or the negative comes first",
+    "doi": "10.1086/660807",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Adding drawbacks to your product copy always builds trust and sales.",
+   "reality": "The blemishing effect appeared only under low processing effort and when the negative followed the positives.",
+   "doi": "10.1086/660807",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A product page listing many benefits and then \"only available in two colours\"",
+   "A friend's recommendation: \"it's great, the only downside is the app\""
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested beyond the studies above)",
+  "points": [
+   "Placing a minor, honest caveat at the end of a positive description",
+   "Showing a few mixed reviews among positive ones"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If a minor flaw makes you trust a product more, ask whether there are bigger flaws not mentioned."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Honest disclosure of drawbacks is benign; selectively disclosing a trivial flaw to hide a serious one could mislead.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: one Tier 1 paper with four studies including a field study (Ein-Gar et al. 2012); no independent replication of the blemishing effect itself was found. Related two-sided-advertising work (Eisend 2006, 2013) supports the idea that involvement moderates how negatives work, but does not directly replicate the effect.",
+  "grade_for_readers": "A clever finding from a single research team, not yet independently confirmed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B/C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "single source; no independent replication found"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.ijresmar.2005.11.001"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Has any independent team replicated the blemishing effect?",
+   "How does it interact with online review displays?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/660807",
+   "apa": "Ein-Gar, D., Shiv, B., & Tormala, Z. L. (2012). When Blemishing Leads to Blossoming: The Positive Effect of Negative Information. Journal of Consumer Research, 38(5), 846–859.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.20628",
+   "apa": "Eisend, M. (2013). The Moderating Influence of Involvement on Two-Sided Advertising Effects. Psychology &amp; Marketing, 30(7), 566–575.",
+   "tier": 1,
+   "role": "related experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2005.11.001",
+   "apa": "Eisend, M. (2006). Two-sided advertising: A meta-analysis. International Journal of Research in Marketing, 23(2), 187–198.",
+   "tier": 1,
+   "role": "meta-analysis (two-sided advertising)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Ein-Gar et al. (2012) full text: field-study details, products, effect sizes and the named mechanism",
+   "Read Eisend (2006) meta-analysis (no abstract)",
+   "Searched: \"blemishing effect negative information replication\", \"blemishing effect\"; no independent replication found"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

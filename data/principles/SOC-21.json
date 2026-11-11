@@ -1,0 +1,292 @@
+{
+ "id": "SOC-21",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Chameleon Effect",
+  "display_subtitle": "Why being subtly copied makes us like people, and the products they offer",
+  "scientific_name": "Behavioural mimicry (chameleon effect)",
+  "aliases": [
+   "mimicry",
+   "chameleon effect",
+   "behavioural mirroring",
+   "being mimicked",
+   "verbal mimicry"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Messengers and credibility",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-22",
+    "name": "Physical attractiveness halo",
+    "relationship": "Another route by which liking a person spills over into how we judge them and what they sell."
+   },
+   {
+    "id": "SOC-18",
+    "name": "Source credibility",
+    "relationship": "Liking and rapport feed into perceived trustworthiness."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We unconsciously copy each other's gestures, and when someone subtly copies us we like them more, unless we notice.",
+  "plain_definition": "People naturally mirror the posture, gestures and words of those they are with, without realising it. Being mirrored makes an interaction feel smoother and makes us like the other person more. That warmth can extend to products the person offers. But obvious copying backfires.",
+  "technical_definition": "Nonconscious matching of an interaction partner's postures, mannerisms, expressions and speech, attributed to a perception-behaviour link; being mimicked increases liking, rapport and prosocial behaviour, with consequences for product preferences.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Chartrand and Bargh proposed that merely perceiving someone's behaviour makes us more likely to do it ourselves. Being mimicked signals similarity and rapport, which increases liking and prosocial feelings; these then colour how we feel about products presented to us. Awareness of the copying removes the benefit and can damage trust.",
+  "sources": [
+   "10.1037/0022-3514.76.6.893",
+   "10.1086/522322",
+   "10.1007/s10919-023-00446-5"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.76.6.893",
+  "headline": "The chameleon effect",
+  "who_when": "Tanya Chartrand and John Bargh, Journal of Personality and Social Psychology, 1999",
+  "what_they_did": "Three experiments: participants worked with strangers who displayed particular mannerisms; confederates mimicked or did not mimic participants' posture and movements; and empathy was measured.",
+  "what_they_found": [
+   "Participants unintentionally matched the motor behaviour of strangers.",
+   "Being mimicked made interactions smoother and increased liking.",
+   "More empathic people showed more mimicry."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The specific mannerisms (e.g. face-rubbing, foot-shaking) and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s10919-026-00528-0",
+   "short_name": "Mimicry-liking meta-analysis",
+   "who_when": "Trzmielewska & Rak, Journal of Nonverbal Behavior, 2026",
+   "setting": "Being-mimicked experiments with human confederates",
+   "design": "Reconstructed meta-analysis of 26 contrasts",
+   "finding": "Mimicry showed a robust positive effect on liking (d = 0.75), but the size depends on the control condition: d = 0.98 when the confederate stays motionless in the control, d = 0.36 when the control confederate moves naturally. Motionless controls may inflate the apparent effect.",
+   "quotable_numbers": [
+    {
+     "fact": "Overall d = 0.75; 0.36 with naturally moving controls",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The effect is real, but probably smaller than many studies suggest."
+  },
+  {
+   "doi": "10.1086/522322",
+   "short_name": "Of chameleons and consumption",
+   "who_when": "Tanner, Ferraro, Chartrand, Bettman & van Baaren, Journal of Consumer Research, 2008",
+   "setting": "Product consumption and appraisal",
+   "design": "Three studies",
+   "finding": "People automatically mimic others' consumption behaviour, which shapes their preferences; being mimicked increases prosociality, which raises preferences for products presented in the interaction.",
+   "why_it_matters_for_readers": "Mimicry can make a sales pitch, and the product, more appealing."
+  },
+  {
+   "doi": "10.1007/s10919-023-00446-5",
+   "short_name": "The too-much-mimicry effect",
+   "who_when": "Wessler, Loschelder, Fendel & Friese, Journal of Nonverbal Behavior, 2024",
+   "setting": "Negotiations",
+   "design": "Two lab experiments (N = 71; N = 149) and an online experiment (N = 180)",
+   "finding": "Subtle mimicry increased liking; strong mimicry reduced liking and trust; once participants became aware of mimicry, it harmed liking and trust.",
+   "why_it_matters_for_readers": "Obvious mirroring is a turn-off."
+  },
+  {
+   "doi": "10.1016/s0022-1031(03)00014-3",
+   "short_name": "Mimicry for money",
+   "who_when": "van Baaren, Holland, Steenaert & van Knippenberg, Journal of Experimental Social Psychology, 2003",
+   "setting": "Restaurant tipping",
+   "design": "Field experiments (abstract not available)",
+   "finding": "UNVERIFIED (no abstract): reported that waitresses who repeated customers' orders verbatim received larger tips.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required before use."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 26 contrasts, being mimicked increased liking (d = 0.75), but only d = 0.36 against controls where the confederate moved naturally",
+   "doi": "10.1007/s10919-026-00528-0",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Mimicry is subtle",
+    "doi": "10.1007/s10919-023-00446-5",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The mimicker is dispositionally empathic (for spontaneous mimicry)",
+    "doi": "10.1037/0022-3514.76.6.893",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Mimicry is strong or noticed: liking and trust fall",
+    "doi": "10.1007/s10919-023-00446-5",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Compared with a naturally moving (rather than motionless) control, effects are smaller",
+    "doi": "10.1007/s10919-026-00528-0",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Mirroring a customer is a reliable sales trick.",
+   "reality": "Subtle mimicry increases liking, but strong or noticed mimicry reduces liking and trust, and the average lab effect is inflated by how control conditions were designed.",
+   "doi": [
+    "10.1007/s10919-023-00446-5",
+    "10.1007/s10919-026-00528-0"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Unconsciously crossing your arms when a friend does",
+   "Picking up a colleague's turns of phrase",
+   "A waiter repeating your order back to you"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Sales and support staff trained to mirror customers' language",
+   "Chat scripts that echo customers' words"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you feel unusually in tune with a salesperson, separate that feeling from the product's merits.",
+   "Noticing deliberate mirroring is itself protective: research suggests awareness cancels the effect."
+  ],
+  "evidence_note": "The awareness point rests on Wessler et al. (2024); the first tip is untested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mirroring is a normal social behaviour; deliberate scripted mimicry in high-pressure sales raises manipulation concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: 1 meta-analysis (Trzmielewska & Rak 2026, robust positive effect, inflated by control design) plus independent supporting studies (Chartrand & Bargh 1999; Tanner et al. 2008; Wessler et al. 2024). Not A: no large field study verified (van Baaren et al. 2003 and Jacob et al. 2011 lack abstracts).",
+  "grade_for_readers": "Good evidence that subtle mimicry increases liking; real-world sales effects are less well verified.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "meta-analysis and experiments verified from abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s10919-026-00528-0"
+  ],
+  "replications": [
+   "10.1007/s10919-023-00446-5"
+  ],
+  "open_questions": [
+   "Do mimicry effects on purchases hold in large preregistered field studies?",
+   "How much of the classic effect is due to unnatural control conditions?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.76.6.893",
+   "apa": "Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: The perception–behavior link and social interaction. Journal of Personality and Social Psychology, 76(6), 893–910.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s10919-026-00528-0",
+   "apa": "Trzmielewska, W., & Rak, T. (2026). Confederate Motor Behavior in Control Conditions and Liking Effects of Being Mimicked: A Meta-analysis of Human Confederate Paradigms. Journal of Nonverbal Behavior.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/522322",
+   "apa": "Tanner, R. J., Ferraro, R., Chartrand, T. L., Bettman, J. R., & Baaren, R. V. (2008). Of Chameleons and Consumption: The Impact of Mimicry on Choice and Preferences. Journal of Consumer Research, 34(6), 754–766.",
+   "tier": 1,
+   "role": "commerce experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s10919-023-00446-5",
+   "apa": "Wessler, J., Loschelder, D. D., Fendel, J. C., & Friese, M. (2024). The Too-Much-Mimicry Effect: Strong (vs. Subtle) Mimicry Impairs Liking and Trust in Distributive Negotiations. Journal of Nonverbal Behavior, 48(2), 253–276.",
+   "tier": 1,
+   "role": "experiments (boundary)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0022-1031(03)00014-3",
+   "apa": "van Baaren, R. B., Holland, R. W., Steenaert, B., & van Knippenberg, A. (2003). Mimicry for money: Behavioral consequences of imitation. Journal of Experimental Social Psychology, 39(4), 393–398.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; finding unverified"
+  },
+  {
+   "doi": "10.1016/j.jretconser.2010.11.006",
+   "apa": "Jacob, C., Guéguen, N., Martin, A., & Boulbry, G. (2011). Retail salespeople's mimicry of customers: Effects on consumer behavior. Journal of Retailing and Consumer Services, 18(5), 381–388.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/522322",
+   "why": "Open-access consumer study"
+  },
+  {
+   "doi": "10.1007/s10919-023-00446-5",
+   "why": "Open-access study of when mimicry backfires"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "van Baaren et al. (2003) tipping study: no abstract; confirm the verbatim-repetition tipping result and size from full text",
+   "Jacob, Guéguen, Martin & Boulbry (2011): no abstract. Memory (unverified): several of N. Guéguen's papers have been retracted or questioned for data problems; check his record before using any Guéguen study, and do not rely on it as sole support",
+   "Trzmielewska & Rak (2026): confirm volume/pages; check whether publication bias was assessed"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

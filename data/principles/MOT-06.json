@@ -1,0 +1,296 @@
+{
+ "id": "MOT-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Curiosity Gap",
+  "display_subtitle": "Why 'you won't believe what happened next' is so hard to resist",
+  "scientific_name": "Information-gap theory of curiosity",
+  "aliases": [
+   "curiosity",
+   "information gap",
+   "epistemic curiosity",
+   "Pandora effect",
+   "teasers"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-05",
+    "name": "Zeigarnik effect",
+    "relationship": "Another 'open loop' account of why unresolved things pull at us."
+   },
+   {
+    "id": "MOT-07",
+    "name": "Variable-ratio reinforcement",
+    "relationship": "Mystery boxes and loot boxes combine curiosity with unpredictable reward."
+   },
+   {
+    "id": "MOT-08",
+    "name": "Reward prediction error",
+    "relationship": "Curiosity activates brain regions linked to anticipated reward."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Point out a gap in what someone knows and you create an itch they'll pay, wait, or even accept a shock, to scratch.",
+  "plain_definition": "Curiosity is the uncomfortable feeling of noticing a gap in our knowledge. That feeling pushes us to close the gap, sometimes even when the answer is useless or unpleasant.",
+  "technical_definition": "Loewenstein's (1994) information-gap account interprets curiosity as a form of cognitively induced deprivation that arises from the perception of a gap in knowledge or understanding, motivating information seeking.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Loewenstein argued that curiosity is a kind of deprivation: once we notice that we're missing a piece of information, we feel a pull to get it, much like hunger. This explains why curiosity is intense, short-lived, linked to impulsiveness, and often disappointing once satisfied. Brain-imaging work found that feeling curious about a trivia answer activated regions previously linked to anticipated reward, and people were willing to spend scarce tokens or waiting time to learn answers they were curious about.",
+  "sources": [
+   "10.1037/0033-2909.116.1.75",
+   "10.1111/j.1467-9280.2009.02402.x"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0033-2909.116.1.75",
+  "headline": "Curiosity as an itch",
+  "who_when": "George Loewenstein, Psychological Bulletin, 1994",
+  "what_they_did": "Reviewed two waves of curiosity research from the 1960s to the 1980s and proposed a new account.",
+  "what_they_found": [
+   "Earlier theories failed to explain why people voluntarily seek out curiosity and did not identify the situations that trigger it.",
+   "Loewenstein proposed that curiosity arises from perceiving a gap in knowledge or understanding, explaining its intensity, transience, link to impulsivity and tendency to disappoint when satisfied."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Not needed for the core claim; this is a theoretical review, not an experiment."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1467-9280.2009.02402.x",
+   "short_name": "Curiosity lights up the reward system",
+   "who_when": "Kang et al., Psychological Science, 2009",
+   "setting": "Laboratory, fMRI and behavioural studies with trivia questions",
+   "design": "Brain scanning while reading trivia questions, followed by behavioural studies",
+   "finding": "Curiosity correlated with activity in caudate regions linked to anticipated reward; more curious participants spent more scarce resources (tokens or waiting time) to learn answers, and higher curiosity predicted better recall of surprising answers 1 to 2 weeks later.",
+   "why_it_matters_for_readers": "Shows that curiosity behaves like wanting a reward, and that people will pay for it."
+  },
+  {
+   "doi": "10.1177/0956797616631733",
+   "short_name": "The Pandora effect",
+   "who_when": "Hsee & Ruan, Psychological Science, 2016",
+   "setting": "Laboratory",
+   "design": "Four controlled experiments",
+   "finding": "Curiosity led people to expose themselves to aversive stimuli, even electric shocks, with no apparent benefit, in order to resolve uncertainty.",
+   "why_it_matters_for_readers": "Curiosity can work against our own interests."
+  },
+  {
+   "doi": "10.1002/mar.22098",
+   "short_name": "Unfinished teasers can backfire",
+   "who_when": "Mandler et al., Psychology & Marketing, 2024",
+   "setting": "Teasers for digital content",
+   "design": "A qualitative pilot study and five experiments",
+   "finding": "Unfinished teasers ('This article is…') reduced purchases of paid content but increased consumption of free content; payment requirements activated persuasion knowledge and suppressed the curiosity effect.",
+   "why_it_matters_for_readers": "Clickbait-style teasers work for free content, but can put people off when money is involved."
+  },
+  {
+   "doi": "10.1002/jcpy.1369",
+   "short_name": "Curiosity reduces scepticism toward ads",
+   "who_when": "Hüttl-Maack, Sedghi & Daume, Journal of Consumer Psychology, 2024",
+   "setting": "Advertising",
+   "design": "Four studies",
+   "finding": "Creating an information gap and then resolving it made consumers less sceptical of the advertised product, improving attitudes and purchase intentions, via positive affect.",
+   "why_it_matters_for_readers": "The 'tease then reveal' format can lower our guard."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Curious participants recalled surprising trivia answers better 1 to 2 weeks later",
+   "doi": "10.1111/j.1467-9280.2009.02402.x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In four experiments, curiosity led people to expose themselves to electric shocks with no apparent benefit",
+   "doi": "10.1177/0956797616631733",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across seven studies (n = 2835), mystery products increased consumers' desire to talk about them",
+   "doi": "10.1002/jcpy.1388",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The content is free: unfinished teasers increased consumption of free content",
+    "doi": "10.1002/mar.22098",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The gap is created and then resolved, producing positive affect",
+    "doi": "10.1002/jcpy.1369",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The content must be paid for: unfinished teasers reduced purchases because persuasion knowledge was activated",
+    "doi": "10.1002/mar.22098",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Consumers are closed-minded: the conversation-boosting effect of mystery products was attenuated",
+    "doi": "10.1002/jcpy.1388",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Curiosity-bait always boosts sales.",
+   "reality": "Unfinished teasers reduced purchases of paid digital content while increasing consumption of free content.",
+   "doi": "10.1002/mar.22098",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Clickbait headlines",
+   "TV cliffhangers",
+   "Mystery boxes and blind-box toys",
+   "Teaser trailers"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; partly tested in the commerce studies above",
+  "points": [
+   "Teaser ad campaigns and countdown reveals",
+   "Mystery products and blind boxes",
+   "Truncated headlines and 'read more' links"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice the itch and name it: 'they want me curious'.",
+   "Before paying to resolve a mystery, ask whether you'd want the item if you already knew what it was."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Teasers are mostly harmless; mystery boxes and loot boxes that combine curiosity with paid, unpredictable rewards attract regulatory attention in some countries (see MOT-07).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 studies support the information-gap account and its behavioural consequences (Kang et al. 2009; Hsee & Ruan 2016), plus several commerce experiments (Mandler et al. 2024; Hüttl-Maack et al. 2024; Kovacheva & Wiener 2024) with known moderators. No meta-analysis found (only a systematic literature review, Strzelecki et al. 2024).",
+  "grade_for_readers": "Good evidence that curiosity drives behaviour; how it plays out in marketing depends on context.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; multiple independent studies, no meta-analysis"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does curiosity-based marketing raise purchases in field settings, not just experiments?",
+   "How large is the effect of curiosity on information seeking across studies (no meta-analysis yet)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0033-2909.116.1.75",
+   "apa": "Loewenstein, G. (1994). The psychology of curiosity: A review and reinterpretation. Psychological Bulletin, 116(1), 75–98.",
+   "tier": 1,
+   "role": "origin (theory review)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2009.02402.x",
+   "apa": "Kang, M. J., Hsu, M., Krajbich, I. M., Loewenstein, G., McClure, S. M., Wang, J. T.-y., & Camerer, C. F. (2009). The Wick in the Candle of Learning. Psychological Science, 20(8), 963–973.",
+   "tier": 1,
+   "role": "experiment (neural and behavioural)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797616631733",
+   "apa": "Hsee, C. K., & Ruan, B. (2016). The Pandora Effect. Psychological Science, 27(5), 659–666.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.22098",
+   "apa": "Mandler, T., Cziehso, G. P., Schaefers, T., Kupfer, A., & Mafael, A. (2024). This article is… Consumer reactions to unfinished teasers for digital content. Psychology & Marketing, 41(12), 2977–2991.",
+   "tier": 1,
+   "role": "commerce experiment (boundary condition)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1369",
+   "apa": "Hüttl‐Maack, V., Sedghi, T. M., & Daume, J. M. (2024). Through rose‐tinted glasses: How inducing and resolving curiosity makes consumers less skeptical and improves their product evaluations. Journal of Consumer Psychology, 34(1), 92–100.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1388",
+   "apa": "Kovacheva, A., & Wiener, H. J. D. (2024). Let's speculate about it: When and why consumers want to discuss mystery products. Journal of Consumer Psychology, 34(3), 492–501.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/ijcs.70001",
+   "apa": "Strzelecki, A., Jaciow, M., & Wolny, R. (2024). Curiosity in Consumer Behavior: A Systematic Literature Review and Research Agenda. International Journal of Consumer Studies, 48(6).",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1111/ijcs.70001",
+   "why": "Open-access review of curiosity in consumer behaviour"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "No meta-analysis of curiosity/information-gap effects found; search again (e.g. 'curiosity information seeking meta-analysis')",
+   "Read Kang et al. (2009) for sample sizes before quoting any figure",
+   "No field study of curiosity marketing verified; check whether any exist before claiming real-world sales effects"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

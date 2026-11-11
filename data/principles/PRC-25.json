@@ -1,0 +1,206 @@
+{
+ "id": "PRC-25",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Coupons and Promo Codes",
+  "display_subtitle": "The pride of the 'smart shopper' and the pull of an expiry date",
+  "scientific_name": "Coupon effects (smart-shopper feelings; coupon expiration effects)",
+  "aliases": [
+   "smart-shopper feelings",
+   "coupon proneness",
+   "promo-code effects",
+   "coupon expiration"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Promotion framing",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-05",
+    "name": "Transaction utility",
+    "relationship": "Deal pleasure beyond the money saved."
+   },
+   {
+    "id": "PRC-04",
+    "name": "Reference price",
+    "relationship": "Coupons are evaluated against the regular price."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Getting a discount feels better when we think we earned it, and coupons get a last-minute rush just before they expire.",
+  "plain_definition": "A discount you hunted down feels better than the same discount handed to you: people feel like smart shoppers, and they're more likely to buy again and tell others. Coupons also show a burst of use just before they expire.",
+  "technical_definition": "Smart-shopper feelings are the positive, ego-related feelings consumers experience when they perceive themselves as responsible for obtaining a discount, beyond its economic value. Coupon-expiration effects are the rise in redemptions just before a coupon's expiry date.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Feeling responsible for a deal adds a non-economic reward: pride and a sense of competence. Approaching expiry dates may trigger anticipated regret, prompting last-minute use.",
+  "sources": [
+   "10.1207/s15327663jcp0704_04",
+   "10.1177/002224379403100310"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1207/s15327663jcp0704_04",
+  "headline": "Smart-shopper feelings",
+  "who_when": "Robert Schindler, Journal of Consumer Psychology, 1998",
+  "what_they_did": "Two studies using different methods, holding discount size constant while varying perceived responsibility for obtaining it.",
+  "what_they_found": [
+   "Feeling responsible for obtaining a discount increased positive feelings.",
+   "It also increased repurchase likelihood and word of mouth."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/002224379403100310",
+   "short_name": "Coupon expiry dates",
+   "who_when": "Inman & McAlister, Journal of Marketing Research, 1994",
+   "setting": "A.C. Nielsen panel data, spaghetti sauce, two cities",
+   "design": "Coupon-redemption model with an expiration effect",
+   "finding": "Redemptions showed a second peak just before the expiration date, consistent with regret theory.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Expiry dates don't just limit costs; they create a last-minute rush."
+  },
+  {
+   "doi": "10.1177/002224299005400305",
+   "short_name": "Coupon proneness",
+   "who_when": "Lichtenstein, Netemeyer & Burton, Journal of Marketing, 1990",
+   "setting": "Consumer survey",
+   "design": "Construct development and hypothesis tests",
+   "finding": "Coupon-responsive behaviour reflects both value consciousness and a distinct psychological trait of coupon proneness.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Some shoppers enjoy coupons for their own sake."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The shopper feels responsible for getting the discount",
+    "doi": "10.1207/s15327663jcp0704_04",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The coupon is about to expire",
+    "doi": "10.1177/002224379403100310",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": []
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Promo-code boxes at checkout make customers leave to hunt for codes.",
+   "reality": "Plausible and widely claimed by practitioners, but no Tier 1 study was found in this search; treat as unverified.",
+   "doi": "10.1207/s15327663jcp0704_04",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Hunting for a promo code before checking out",
+   "Using a coupon on its last day",
+   "Loyalty-app 'clip' coupons"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Codes that customers must find or enter (smart-shopper feelings)",
+   "Expiry dates on coupons",
+   "Auto-applied promotions"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether you'd buy without the coupon.",
+   "Ignore expiry pressure for things you don't need."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies: Schindler (1998, two studies) for smart-shopper feelings and Inman & McAlister (1994, scanner field data) for expiry effects, plus Lichtenstein et al. (1990). The v0.1 'code boxes cause leakage' claim has no Tier 1 support and is excluded from the evidence.",
+  "grade_for_readers": "Good evidence for the core coupon effects; the promo-code leakage claim is unproven.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; leakage claim unsupported"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Do visible promo-code fields reduce conversion? A Tier 1 test is needed.",
+   "Do smart-shopper feelings persist with auto-applied discounts?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1207/s15327663jcp0704_04",
+   "apa": "Schindler, R. M. (1998). Consequences of Perceiving Oneself as Responsible for Obtaining a Discount: Evidence for Smart‐Shopper Feelings. Journal of Consumer Psychology, 7(4), 371–392.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224379403100310",
+   "apa": "Inman, J. J., & McAlister, L. (1994). Do Coupon Expiration Dates Affect Consumer Behavior? Journal of Marketing Research, 31(3), 423–428.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224299005400305",
+   "apa": "Lichtenstein, D. R., Netemeyer, R. G., & Burton, S. (1990). Distinguishing Coupon Proneness from Value Consciousness: An Acquisition-Transaction Utility Theory Perspective. Journal of Marketing, 54(3), 54–67.",
+   "tier": 1,
+   "role": "survey study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for Tier 1 evidence on promo-code field leakage at online checkout before including it in the book",
+   "Search for replications of Schindler (1998)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

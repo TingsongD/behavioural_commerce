@@ -1,0 +1,275 @@
+{
+ "id": "HEU-35",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Ostrich Effect",
+  "display_subtitle": "Why we don't open the bank statement when we fear bad news",
+  "scientific_name": "Ostrich effect",
+  "aliases": [
+   "selective attention to information",
+   "information avoidance",
+   "ostrich problem"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Personal finance",
+  "family": "Attention & information",
+  "commerce_tag": "adjacent",
+  "commerce_note": "Best evidence is investor account logins (personal finance). The v0.1 subscription example is not tested.",
+  "related_terms": [
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "Avoiding unpleasant information now at a cost later."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When news might be bad, many of us simply stop looking.",
+  "plain_definition": "People often avoid information that could be unpleasant, even when it is free and useful. Investors, for example, log in to check their portfolios less often after the market falls.",
+  "technical_definition": "Selective attention to, or avoidance of, information depending on its expected hedonic value; e.g. investors monitoring portfolios less after market declines (Karlsson, Loewenstein & Seppi, 2009). Information avoidance more broadly is behaviour designed to prevent or delay acquiring available but potentially unwanted information (Sweeny et al., 2010).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Information is not just useful; it makes us feel things. Looking at a loss hurts, and looking at a gain feels good, so we are drawn to good news and steer clear of bad news, sometimes against our own interests.",
+  "sources": [
+   "10.1257/jel.20151245",
+   "10.1093/restud/rdaf028"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1007/s11166-009-9060-6",
+  "headline": "Investors who stopped looking",
+  "who_when": "Niklas Karlsson, George Loewenstein and Duane Seppi, Journal of Risk and Uncertainty, 2009",
+  "what_they_did": "Studied how often investors looked up their accounts depending on market movements.",
+  "what_they_found": [
+   "Following market downswings, investors were less likely to log in to monitor their retirement portfolios (as summarised in the abstract of Gherzi et al., 2014)."
+  ],
+  "provenance": "verified-abstract",
+  "doi": "10.1016/j.jebo.2014.07.013",
+  "full_text_needed_for": "Data source and size of the effect (the paper itself has no abstract available)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/rfs/hhv073",
+   "short_name": "Daily account logins",
+   "who_when": "Sicherman, Loewenstein, Seppi & Utkus, Review of Financial Studies, 2016",
+   "setting": "Investor online account logins",
+   "design": "Panel data on daily logins",
+   "finding": "Support for selective attention: account logins fell by 9.5% after market declines, and investors paid less attention when volatility (VIX) was high.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Real money, real behaviour: we look less when it might hurt."
+  },
+  {
+   "doi": "10.1093/restud/rdaf028",
+   "short_name": "The pleasure of looking at winners",
+   "who_when": "Quispe-Torreblanca, Gathergood, Loewenstein & Stewart, Review of Economic Studies, 2026",
+   "setting": "Brokerage account logins plus three experiments",
+   "design": "Field data and experiments",
+   "finding": "Investors paid disproportionate attention to already-known positive information about their stocks, and this affected trading. Attention had value independent of information.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The flip side: we keep looking at good news."
+  },
+  {
+   "doi": "10.1016/j.jebo.2014.07.013",
+   "short_name": "The meerkat effect",
+   "who_when": "Gherzi, Egan, Stewart, Haisley & Ayton, Journal of Economic Behavior & Organization, 2014",
+   "setting": "Active online investors",
+   "design": "Individual-level login models",
+   "finding": "In this sample, investors increased portfolio monitoring after both positive and daily negative returns, behaving more like hyper-vigilant meerkats than ostriches.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The ostrich effect is not universal; active traders may watch more closely when things go wrong."
+  },
+  {
+   "doi": "10.1111/spc3.12071",
+   "short_name": "The ostrich problem in everyday goals",
+   "who_when": "Webb, Chang & Benn, Social and Personality Psychology Compass, 2013",
+   "setting": "Review across health, energy, money",
+   "design": "Narrative review",
+   "finding": "People often intentionally avoid or reject information about goal progress, for example not checking bank balances, blood glucose or energy use.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains why we don't check accounts and statements."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Investor account logins fell by 9.5% after market declines",
+   "doi": "10.1093/rfs/hhv073",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Market volatility is high",
+    "doi": "10.1093/rfs/hhv073",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "It depends on investor demographics and financial position",
+    "doi": "10.1093/rfs/hhv073",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Active online traders, who monitored more after negative daily returns",
+    "doi": "10.1016/j.jebo.2014.07.013",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Everyone buries their head in the sand when markets fall.",
+   "reality": "In a sample of active online investors, monitoring rose after negative daily returns (the \"meerkat effect\").",
+   "doi": "10.1016/j.jebo.2014.07.013",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Not opening a credit-card bill after a holiday",
+   "Avoiding the bathroom scales",
+   "Not checking which subscriptions you still pay for"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested in these studies)",
+  "points": [
+   "Auto-renewing subscriptions persist partly because customers don't review statements",
+   "Some services send reassuring \"good news\" summaries to keep users engaged"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Schedule a fixed monthly \"money check\" so looking doesn't depend on mood.",
+   "Set automatic alerts for large or recurring charges."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Subscription rules in several jurisdictions (e.g. renewal reminders) partly address consumers' failure to monitor charges.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 field studies support selective attention (Sicherman et al. 2016; Quispe-Torreblanca et al. 2026), plus reviews (Golman et al. 2017; Webb et al. 2013). Not A because an independent sample found the opposite pattern (Gherzi et al. 2014).",
+  "grade_for_readers": "Good real-world evidence, but not everyone behaves like an ostrich.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "field studies support; one contrary sample"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1093/rfs/hhv073",
+   "10.1016/j.jebo.2014.07.013"
+  ],
+  "open_questions": [
+   "Does the ostrich effect apply to bills and subscriptions (not tested in Tier 1 here)?",
+   "Who is an ostrich and who is a meerkat?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1007/s11166-009-9060-6",
+   "apa": "Karlsson, N., Loewenstein, G., & Seppi, D. (2009). The ostrich effect: Selective attention to information. Journal of Risk and Uncertainty, 38(2), 95–115.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; finding taken from Gherzi et al. 2014 summary"
+  },
+  {
+   "doi": "10.1093/rfs/hhv073",
+   "apa": "Sicherman, N., Loewenstein, G., Seppi, D. J., & Utkus, S. P. (2016). Financial Attention. Review of Financial Studies, 29(4), 863–897.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/restud/rdaf028",
+   "apa": "Quispe-Torreblanca, E., Gathergood, J., Loewenstein, G., & Stewart, N. (2026). Attention Utility: Evidence from Individual Investors. Review of Economic Studies, 93(1), 664–696.",
+   "tier": 1,
+   "role": "field evidence and experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jebo.2014.07.013",
+   "apa": "Gherzi, S., Egan, D., Stewart, N., Haisley, E., & Ayton, P. (2014). The meerkat effect: Personality and market returns affect investors’ portfolio monitoring behaviour. Journal of Economic Behavior &amp; Organization, 107, 512–526.",
+   "tier": 1,
+   "role": "conflicting field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/spc3.12071",
+   "apa": "Webb, T. L., Chang, B. P. I., & Benn, Y. (2013). ‘The Ostrich Problem’: Motivated Avoidance or Rejection of Information About Goal Progress. Social and Personality Psychology Compass, 7(11), 794–807.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/jel.20151245",
+   "apa": "Golman, R., Hagmann, D., & Loewenstein, G. (2017). Information Avoidance. Journal of Economic Literature, 55(1), 96–135.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0021288",
+   "apa": "Sweeny, K., Melnyk, D., Miller, W., & Shepperd, J. A. (2010). Information Avoidance: Who, What, When, and Why. Review of General Psychology, 14(4), 340–353.",
+   "tier": 1,
+   "role": "review (definition)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/jel.20151245",
+   "why": "Open-access review of information avoidance"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Karlsson et al. (2009) full text for data and effect size",
+   "Search for Tier 1 tests of the ostrich effect on bills or subscriptions"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

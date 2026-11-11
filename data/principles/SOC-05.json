@@ -1,0 +1,321 @@
+{
+ "id": "SOC-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Going Along with the Group",
+  "display_subtitle": "Why we sometimes say what the room says, even when our eyes disagree",
+  "scientific_name": "Conformity",
+  "aliases": [
+   "Asch effect",
+   "group pressure",
+   "majority influence",
+   "normative social influence",
+   "informational social influence"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence and norms",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-01",
+    "name": "Descriptive norms",
+    "relationship": "Norm messages report the group; conformity is the response."
+   },
+   {
+    "id": "SOC-06",
+    "name": "Herding",
+    "relationship": "Following the crowd when others' choices carry information."
+   },
+   {
+    "id": "SOC-26",
+    "name": "Social conformity (neural)",
+    "relationship": "Brain-imaging work on what happens when we disagree with the group."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Faced with a unanimous group, about a third of answers follow the group even when the group is plainly wrong.",
+  "plain_definition": "Conformity means changing what we say, think or do to match a group. Sometimes we go along because we think the group knows better; sometimes because we don't want to stand out. In shopping it shows up as following other buyers' opinions, especially when we are unsure.",
+  "technical_definition": "Change in an individual's judgments or behaviour toward those of a group, through normative influence (desire for acceptance) or informational influence (taking others' responses as evidence about reality).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Reviews describe people as motivated to form accurate views of reality, to maintain social relationships and to keep a favourable self-concept. Others' opinions serve the first goal (informational influence) and agreeing with them serves the second (normative influence). In an early consumer study of coffee evaluations, the data supported informational influence: people used others' ratings as evidence.",
+  "sources": [
+   "10.1146/annurev.psych.55.090902.142015",
+   "10.1086/208633"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0093718",
+  "headline": "The line-judgment experiments",
+  "who_when": "Solomon Asch, Psychological Monographs, 1956 (building on studies from 1951)",
+  "what_they_did": "A real participant sat with a group of confederates who, on some trials, unanimously gave an obviously wrong answer about which of three lines matched a reference line.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract in the tool): the commonly reported result is that participants conformed on roughly a third of critical trials. A 2023 replication found the same rate (see key studies)."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Every detail of the original study; the monograph abstract is unavailable."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1371/journal.pone.0294325",
+   "short_name": "Asch replicated in 2023",
+   "who_when": "Franzen & Mader, PLOS ONE, 2023",
+   "setting": "Lab, with five confederates and one naive participant per group",
+   "design": "Replication (N = 210) plus a randomised incentive condition and political-opinion items",
+   "finding": "Error rate of 33% on the standard line task, replicating Asch; 25% when incentivised; 38% conformity for political opinions.",
+   "why_it_matters_for_readers": "The classic result still holds 70 years later."
+  },
+  {
+   "doi": "10.1037/0033-2909.119.1.111",
+   "short_name": "Culture and conformity meta-analysis",
+   "who_when": "Bond & Smith, Psychological Bulletin, 1996",
+   "setting": "133 Asch-type studies from 17 countries",
+   "design": "Meta-analysis",
+   "finding": "US conformity has declined since the 1950s; collectivist countries show higher conformity than individualist ones.",
+   "why_it_matters_for_readers": "Conformity depends on culture and era; it is not a fixed human constant."
+  },
+  {
+   "doi": "10.1177/002224376600300407",
+   "short_name": "Conformity in consumer choice",
+   "who_when": "Venkatesan, Journal of Marketing Research, 1966",
+   "setting": "Lab consumer decision",
+   "design": "Experiment",
+   "finding": "Without an objective standard, people conformed to the group norm; when pressure meant restricting their choices, they resisted.",
+   "why_it_matters_for_readers": "The earliest marketing demonstration, with a built-in limit: push too hard and people push back."
+  },
+  {
+   "doi": "10.1086/208633",
+   "short_name": "Tasting coffee with others' ratings",
+   "who_when": "Burnkrant & Cousineau, Journal of Consumer Research, 1975",
+   "setting": "Coffee evaluations",
+   "design": "Experiment varying source similarity, uniformity of others' evaluations and anonymity",
+   "finding": "The data supported informational social influence: people used others' evaluations as evidence about the product.",
+   "why_it_matters_for_readers": "Much shopping conformity is about learning, not fitting in."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A modern replication of Asch's experiment (N = 210) found an error rate of 33%, matching the original findings",
+   "doi": "10.1371/journal.pone.0294325",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Paying people for correct answers lowered the conformity error rate to 25%, but did not eliminate it",
+   "doi": "10.1371/journal.pone.0294325",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "For political statements, the conformity rate was 38%",
+   "doi": "10.1371/journal.pone.0294325",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 133 Asch-type studies from 17 countries found conformity higher in collectivist countries and declining in the US since the 1950s",
+   "doi": "10.1037/0033-2909.119.1.111",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The culture is more collectivist",
+    "doi": "10.1037/0033-2909.119.1.111",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "There is no objective standard for the judgment (e.g. choosing between near-identical products)",
+    "doi": "10.1177/002224376600300407",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Answers are incentivised: error rates fell from 33% to 25%",
+    "doi": "10.1371/journal.pone.0294325",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Group pressure is felt as an attempt to restrict one's choices: consumers tended to resist",
+    "doi": "10.1177/002224376600300407",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Over historical time in the US: conformity in Asch-type studies has declined since the 1950s",
+    "doi": "10.1037/0033-2909.119.1.111",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "In Asch's experiments almost everyone caved in to the group.",
+   "reality": "The replicated figure is about a third of answers (33% errors in a modern replication), meaning most answers were independent. Conformity is real but far from total.",
+   "doi": "10.1371/journal.pone.0294325",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Personality type predicts who conforms.",
+   "reality": "In a modern replication, besides openness, none of the traits tested (intelligence, self-esteem, need for approval, Big Five) were convincingly related to conformity.",
+   "doi": "10.1371/journal.pone.0294325",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Agreeing with a group's restaurant choice you don't prefer",
+   "Reconsidering a product after friends criticise it",
+   "Live-shopping chats where viewers pile into the same item"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Group buying and visible group decisions",
+   "Live-stream shopping with visible comments and purchases",
+   "Showing what \"people like you\" chose"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before checking what others think, write down your own first judgment.",
+   "When the group is unanimous and you disagree, ask whether you have information they lack, or they have information you lack.",
+   "Slow down: a decision you must justify to yourself is less prone to pressure."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Manufactured group pressure (fake live-chat activity, planted buyers) is deceptive; see dark-pattern entries on fake social proof.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: 1 meta-analysis (Bond & Smith 1996, 133 studies) plus independent replications (Franzen & Mader 2023) and consumer experiments (Venkatesan 1966; Burnkrant & Cousineau 1975). Not A: no bias-corrected meta-analysis or large field studies located.",
+  "grade_for_readers": "Solid, repeatedly replicated lab evidence; real-world shopping evidence is thinner.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; no bias-corrected meta or field study"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.119.1.111",
+   "10.5334/irsp.874"
+  ],
+  "replications": [
+   "10.1371/journal.pone.0294325"
+  ],
+  "open_questions": [
+   "How much do Asch-type lab effects carry over to online shopping decisions?",
+   "Is the US decline in conformity continuing, and does it hold elsewhere?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0093718",
+   "apa": "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied, 70(9), 1–70.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; details unverified"
+  },
+  {
+   "doi": "10.1037/0033-2909.119.1.111",
+   "apa": "Bond, R., & Smith, P. B. (1996). Culture and conformity: A meta-analysis of studies using Asch's (1952b, 1956) line judgment task. Psychological Bulletin, 119(1), 111–137.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.5334/irsp.874",
+   "apa": "Capuano, C., & Chekroun, P. (2024). A Systematic Review of Research on Conformity. International Review of Social Psychology, 37(1).",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0294325",
+   "apa": "Franzen, A., & Mader, S. (2023). The power of social influence: A replication and extension of the Asch experiment. PLOS ONE, 18(11), e0294325.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224376600300407",
+   "apa": "Venkatesan, M. (1966). Experimental Study of Consumer Behavior Conformity and Independence. Journal of Marketing Research, 3(4), 384–387.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/208633",
+   "apa": "Burnkrant, R. E., & Cousineau, A. (1975). Informational and Normative Social Influence in Buyer Behavior. Journal of Consumer Research, 2(3), 206.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1146/annurev.psych.55.090902.142015",
+   "apa": "Cialdini, R. B., & Goldstein, N. J. (2004). Social Influence: Compliance and Conformity. Annual Review of Psychology, 55(1), 591–621.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1371/journal.pone.0294325",
+   "why": "Open-access modern replication of Asch"
+  },
+  {
+   "doi": "10.5334/irsp.874",
+   "why": "Open-access review of recent conformity research"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Asch (1956) monograph: no abstract; verify the ~one-third conformity figure, number of confederates and trials from full text (all classic_study details are unverified-memory)",
+   "Bond & Smith (1996): extract the overall effect size from full text",
+   "Search for a field study of conformity in real purchases (e.g. live-stream shopping) to strengthen the commerce evidence"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

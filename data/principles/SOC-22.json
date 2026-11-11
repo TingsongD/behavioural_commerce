@@ -1,0 +1,276 @@
+{
+ "id": "SOC-22",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Beautiful Is Good",
+  "display_subtitle": "Why we credit attractive people, and the things they sell, with qualities they may not have",
+  "scientific_name": "Physical attractiveness halo (attractiveness stereotype)",
+  "aliases": [
+   "halo effect (attractiveness)",
+   "what is beautiful is good",
+   "beauty premium",
+   "physical attractiveness stereotype"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Messengers and credibility",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-19",
+    "name": "Celebrity endorsement & match-up",
+    "relationship": "Attractive endorsers help mainly when attractiveness fits the product."
+   },
+   {
+    "id": "SOC-18",
+    "name": "Source credibility",
+    "relationship": "Attractiveness is one of the three measured dimensions of endorser credibility."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We assume good-looking people are also more sociable and successful, a moderate bias that is strongest for social skills and near zero for honesty.",
+  "plain_definition": "People tend to judge attractive people as having other good qualities too: being more sociable, competent or happy. This \"halo\" also extends to how attractive people are treated. In advertising, an attractive model can make a product seem more appealing, especially if the product is about looks.",
+  "technical_definition": "The tendency to infer more favourable traits and life outcomes for physically attractive individuals and to treat them more favourably, varying by the content of the inference (largest for social competence).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Eagly and colleagues explain the stereotype as an implicit personality theory: people assume attractiveness goes with certain traits, especially social competence. Langlois and colleagues add evolutionary and socialisation explanations, and show attractive people are actually treated better and may develop some more positive behaviours as a result.",
+  "sources": [
+   "10.1037/0033-2909.110.1.109",
+   "10.1037/0033-2909.126.3.390"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0033731",
+  "headline": "What is beautiful is good",
+  "who_when": "Karen Dion, Ellen Berscheid and Elaine Walster, Journal of Personality and Social Psychology, 1972",
+  "what_they_did": "Participants judged photographs of physically attractive and unattractive men and women on personality traits and expected life outcomes, such as marital competence and occupational success.",
+  "what_they_found": [
+   "Attractive people were assumed to have more socially desirable personalities and to lead better lives: a \"what is beautiful is good\" stereotype.",
+   "There was no interaction between the sex of the judge and the sex of the person judged."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample size and magnitude of the differences."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0033-2909.110.1.109",
+   "short_name": "\"What is beautiful is good, but...\"",
+   "who_when": "Eagly, Ashmore, Makhijani & Longo, Psychological Bulletin, 1991",
+   "setting": "Person-perception studies",
+   "design": "Meta-analysis",
+   "finding": "The beauty-is-good effect was moderate on average and varied greatly between studies: largest for social competence, intermediate for potency, adjustment and intellectual competence, and near zero for integrity and concern for others.",
+   "why_it_matters_for_readers": "Good looks make people seem sociable, not honest."
+  },
+  {
+   "doi": "10.1037/0033-2909.126.3.390",
+   "short_name": "Maxims or myths of beauty?",
+   "who_when": "Langlois, Kalakanis, Rubenstein, Larson, Hallam & Smoot, Psychological Bulletin, 2000",
+   "setting": "Children and adults",
+   "design": "11 meta-analyses",
+   "finding": "Raters agree on who is attractive within and across cultures; attractive children and adults are judged and treated more positively, even by people who know them, and exhibit more positive behaviours and traits.",
+   "why_it_matters_for_readers": "The halo isn't only a first impression: it shapes how people are treated."
+  },
+  {
+   "doi": "10.1086/209029",
+   "short_name": "Attractive celebrities and razors",
+   "who_when": "Kahle & Homer, Journal of Consumer Research, 1985",
+   "setting": "An advertisement for disposable razors",
+   "design": "Experiment manipulating celebrity attractiveness, likability and product involvement",
+   "finding": "Attitudes and purchase intentions changed with the celebrity's physical attractiveness.",
+   "why_it_matters_for_readers": "The halo transfers to what attractive people advertise."
+  },
+  {
+   "doi": "10.1080/00913367.1990.10673175",
+   "short_name": "Beauty may be only skin deep",
+   "who_when": "Kamins, Journal of Advertising, 1990",
+   "setting": "Celebrity advertising",
+   "design": "Experiment",
+   "finding": "An attractive celebrity enhanced spokesperson credibility and ad attitudes for an attractiveness-related product, but had no effect for an unrelated product.",
+   "why_it_matters_for_readers": "The halo in advertising has limits: it depends on the product."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 11 meta-analyses, attractive children and adults were judged and treated more positively, even by people who knew them",
+   "doi": "10.1037/0033-2909.126.3.390",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Judgments concern social competence",
+    "doi": "10.1037/0033-2909.110.1.109",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In advertising, the product is related to attractiveness",
+    "doi": "10.1080/00913367.1990.10673175",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Judgments concern integrity or concern for others (near zero)",
+    "doi": "10.1037/0033-2909.110.1.109",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Individuating information about the person is available",
+    "doi": "10.1037/0033-2909.110.1.109",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The advertised product is unrelated to attractiveness",
+    "doi": "10.1080/00913367.1990.10673175",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "We think attractive people are better in every way.",
+   "reality": "The effect is moderate and varies; it is largest for social competence and near zero for integrity and concern for others.",
+   "doi": "10.1037/0033-2909.110.1.109",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Beauty is entirely in the eye of the beholder.",
+   "reality": "Meta-analyses find raters agree about who is attractive, both within and across cultures.",
+   "doi": "10.1037/0033-2909.126.3.390",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Assuming an attractive stranger is friendly and confident",
+   "Models in fashion and beauty advertising",
+   "Attractive profile photos on marketplaces and dating apps"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Attractive models and spokespeople, especially for beauty-related products",
+   "Choosing attractive imagery for product pages"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask what the person's appearance actually tells you about the product.",
+   "Look for the same product with plain imagery, or read specs before viewing the model shots."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low to medium",
+  "note": "Using attractive models is lawful; concerns include unrealistic body images and appearance-based discrimination in hiring and service.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (Eagly et al. 1991; Langlois et al. 2000) plus independent commerce experiments (Kahle & Homer 1985; Kamins 1990). Not A: bias-corrected estimates not confirmed and no verified field or sales study.",
+  "grade_for_readers": "Well established that attractiveness colours judgments, though less broadly than the slogan suggests.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; no field/commerce study at scale verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.110.1.109",
+   "10.1037/0033-2909.126.3.390"
+  ],
+  "replications": [
+   "10.1086/209029"
+  ],
+  "open_questions": [
+   "How large is the attractiveness effect on actual sales (e.g. product photos with vs without models)?",
+   "Do the meta-analytic effects survive publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0033731",
+   "apa": "Dion, K., Berscheid, E., & Walster, E. (1972). What is beautiful is good. Journal of Personality and Social Psychology, 24(3), 285–290.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.110.1.109",
+   "apa": "Eagly, A. H., Ashmore, R. D., Makhijani, M. G., & Longo, L. C. (1991). What is beautiful is good, but…: A meta-analytic review of research on the physical attractiveness stereotype. Psychological Bulletin, 110(1), 109–128.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.126.3.390",
+   "apa": "Langlois, J. H., Kalakanis, L., Rubenstein, A. J., Larson, A., Hallam, M., & Smoot, M. (2000). Maxims or myths of beauty? A meta-analytic and theoretical review. Psychological Bulletin, 126(3), 390–423.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209029",
+   "apa": "Kahle, L. R., & Homer, P. M. (1985). Physical Attractiveness of the Celebrity Endorser: A Social Adaptation Perspective. Journal of Consumer Research, 11(4), 954.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00913367.1990.10673175",
+   "apa": "Kamins, M. A. (1990). An Investigation into the “Match-up” Hypothesis in Celebrity Advertising: When Beauty May Be Only Skin Deep. Journal of Advertising, 19(1), 4–13.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0033-2909.110.1.109",
+   "why": "The meta-analysis that put limits on \"beautiful is good\""
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Hamermesh & Biddle (1994) beauty premium in the labour market: only an NBER working paper DOI found; resolve the AER version before citing",
+   "Ahearne, Gruen & Jarvis (1999) salesperson attractiveness: DOI tried did not resolve; re-resolve",
+   "Search for a large cross-cultural replication of the halo effect (e.g. Psychological Science Accelerator) and a field study of attractive models and sales"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

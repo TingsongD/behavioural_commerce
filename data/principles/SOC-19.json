@@ -1,0 +1,263 @@
+{
+ "id": "SOC-19",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Right Famous Face",
+  "display_subtitle": "Why celebrity endorsements work best when the star fits the product",
+  "scientific_name": "Celebrity endorsement and the match-up hypothesis",
+  "aliases": [
+   "celebrity endorsement",
+   "match-up hypothesis",
+   "endorser-product fit",
+   "celebrity-brand congruence"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Messengers and credibility",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-18",
+    "name": "Source credibility",
+    "relationship": "Celebrities persuade through perceived expertise, trustworthiness and attractiveness."
+   },
+   {
+    "id": "SOC-22",
+    "name": "Physical attractiveness halo",
+    "relationship": "Attractiveness helps only when it fits the product."
+   },
+   {
+    "id": "SOC-17",
+    "name": "Parasocial relationships",
+    "relationship": "The influencer-era version of celebrity endorsement."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A famous face sells best when it matches the product; a mismatched star can actively hurt.",
+  "plain_definition": "Paying a celebrity to endorse a product can raise sales and even a company's share price. But fame alone isn't enough: the effect depends on whether the star fits what is being sold. An attractive actor helps sell a beauty product, but does little for an unrelated one.",
+  "technical_definition": "The effect of celebrity endorsers on attitudes, purchase intentions, sales and firm value, conditional on congruence (\"match-up\") between the endorser's image and the product's characteristics.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Celebrities bring attention and associations. When their image matches the product, those associations transfer and the celebrity seems a credible spokesperson for it. When they don't, the attractive or famous endorser adds nothing, or even backfires.",
+  "sources": [
+   "10.1080/00913367.1990.10673175",
+   "10.1007/s11747-016-0503-8"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/00913367.1990.10673175",
+  "headline": "Tom Selleck versus Telly Savalas",
+  "who_when": "Michael Kamins, Journal of Advertising, 1990",
+  "what_they_did": "Tested ads using a physically attractive celebrity (Tom Selleck) or a physically unattractive one (Telly Savalas) for a product related to attractiveness or an unrelated product.",
+  "what_they_found": [
+   "For the attractiveness-related product, the attractive celebrity enhanced spokesperson credibility and attitudes toward the ad.",
+   "For the unrelated product, the attractive celebrity had no effect relative to the unattractive one."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Products used (memory: a luxury car and a home computer; unverified) and sample size."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s11747-016-0503-8",
+   "short_name": "Celebrity endorsement meta-analysis",
+   "who_when": "Knoll & Matthes, Journal of the Academy of Marketing Science, 2017",
+   "setting": "46 studies, 10,357 participants, for-profit and non-profit marketing",
+   "design": "Multilevel meta-analysis",
+   "finding": "Strong positive and negative effects once moderators are included: the most positive effect for male actors who match well with an implicitly endorsed object (d = .90), the most negative for female models poorly matched with an explicitly endorsed object (d = −.96). Celebrities did worse than quality seals, awards or endorser brands. No publication bias was detected.",
+   "why_it_matters_for_readers": "Fit can make the difference between a big gain and a big loss."
+  },
+  {
+   "doi": "10.2501/jar-52-2-149-165",
+   "short_name": "Athlete endorsements and sales",
+   "who_when": "Elberse & Verleun, Journal of Advertising Research, 2012",
+   "setting": "Athlete endorsements",
+   "design": "Analysis of sales and stock returns",
+   "finding": "Signing an endorser is associated with increasing sales, absolutely and relative to competitors; sales and stock returns jump with each major achievement by the athlete, but sales effects show decreasing returns over time.",
+   "why_it_matters_for_readers": "Endorsements can move real sales, especially when the star is winning."
+  },
+  {
+   "doi": "10.1177/002224299505900305",
+   "short_name": "Endorsement announcements and stock prices",
+   "who_when": "Agrawal & Kamakura, Journal of Marketing, 1995",
+   "setting": "110 celebrity endorsement contract announcements",
+   "design": "Event study",
+   "finding": "On average, announcements of celebrity endorsement contracts had a positive impact on stock returns.",
+   "why_it_matters_for_readers": "Investors treat celebrity contracts as worthwhile investments."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 46 studies (10,357 participants), well-matched male actors produced the most positive effect (d = .90) and poorly matched female models the most negative (d = −.96)",
+   "doi": "10.1007/s11747-016-0503-8",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Announcements of 110 celebrity endorsement contracts had, on average, a positive impact on stock returns",
+   "doi": "10.1177/002224299505900305",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The celebrity's image matches the product (e.g. attractiveness for an attractiveness-related product)",
+    "doi": [
+     "10.1080/00913367.1990.10673175",
+     "10.1007/s11747-016-0503-8"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The athlete achieves a major success during the endorsement",
+    "doi": "10.2501/jar-52-2-149-165",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The celebrity poorly matches an explicitly endorsed object (effect can turn negative)",
+    "doi": "10.1007/s11747-016-0503-8",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Compared with quality seals, awards or endorser brands, which outperformed celebrities",
+    "doi": "10.1007/s11747-016-0503-8",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Over time: sales effects show decreasing returns",
+    "doi": "10.2501/jar-52-2-149-165",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any celebrity endorsement helps.",
+   "reality": "A meta-analysis found strongly negative effects for poorly matched endorsers, and quality seals or awards beat celebrities.",
+   "doi": "10.1007/s11747-016-0503-8",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Athletes advertising sports drinks",
+   "Actors fronting fragrances",
+   "Celebrity chefs endorsing cookware"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Choosing endorsers by fit, not just fame",
+   "Timing campaigns around an athlete's big events",
+   "Using quality seals and awards as alternatives to celebrities"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask what the celebrity actually knows about the product.",
+   "Look for independent test results rather than famous faces."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low to medium",
+  "note": "Endorsements must reflect the endorser's honest opinion and paid relationships must be disclosed under advertising rules in many jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: 1 meta-analysis with no publication bias detected (Knoll & Matthes 2017) plus independent studies, including sales and event-study evidence (Elberse & Verleun 2012; Agrawal & Kamakura 1995). Not A: the field studies test endorsement value, not match-up specifically, and the meta-analysis's overall effect is not stated in the abstract.",
+  "grade_for_readers": "Good evidence that endorsements can pay off, and that fit matters a lot.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "verified from abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s11747-016-0503-8"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Is there a field test of match-up (fit) on actual sales?",
+   "How do endorser scandals interact with fit?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/00913367.1990.10673175",
+   "apa": "Kamins, M. A. (1990). An Investigation into the “Match-up” Hypothesis in Celebrity Advertising: When Beauty May Be Only Skin Deep. Journal of Advertising, 19(1), 4–13.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-016-0503-8",
+   "apa": "Knoll, J., & Matthes, J. (2017). The effectiveness of celebrity endorsements: a meta-analysis. Journal of the Academy of Marketing Science, 45(1), 55–75.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2501/jar-52-2-149-165",
+   "apa": "Elberse, A., & Verleun, J. (2012). The Economic Value of Celebrity Endorsements. Journal of Advertising Research, 52(2), 149–165.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224299505900305",
+   "apa": "Agrawal, J., & Kamakura, W. A. (1995). The Economic Worth of Celebrity Endorsers: An Event Study Analysis. Journal of Marketing, 59(3), 56–62.",
+   "tier": 1,
+   "role": "field evidence (event study)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1007/s11747-016-0503-8",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Knoll & Matthes (2017): extract the overall (unmoderated) effect from full text; it may support upgrading to A via Route 1",
+   "Kahle & Homer (1985, JCR) match-up origin not checked; add if cited",
+   "Kamins (1990) product details from full text"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

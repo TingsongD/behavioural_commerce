@@ -1,0 +1,272 @@
+{
+ "id": "SOC-20",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Sleeper Effect",
+  "display_subtitle": "How a message we doubted can win us over weeks later",
+  "scientific_name": "Sleeper effect in persuasion",
+  "aliases": [
+   "sleeper effect",
+   "delayed persuasion",
+   "discounting-cue effect",
+   "differential decay"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Messengers and credibility",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-18",
+    "name": "Source credibility",
+    "relationship": "The sleeper effect is the fading of a credibility discount over time."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We may forget where we heard something before we forget what we heard, so a doubtful message can grow more persuasive with time, but only under specific conditions.",
+  "plain_definition": "If we hear a claim from a source we don't trust, we discount it at first. Later, the memory of the source can fade faster than the message itself, and the claim starts to seem more believable. It's a real effect, but it shows up reliably only when the message was strong to begin with and the warning came after it.",
+  "technical_definition": "A delayed increase in the persuasive impact of a message accompanied by a discounting cue (e.g. a non-credible source), explained by dissociation of message and cue in memory or by faster decay of the cue's impact than the message's (differential decay).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Pratkanis and colleagues proposed \"differential decay\": the message and the discounting cue initially pull in opposite directions with similar force, but if they are not well integrated in memory, the cue's impact fades faster than the message's, so persuasion rises over time.",
+  "sources": [
+   "10.1037/0022-3514.54.2.203",
+   "10.1086/266350"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/266350",
+  "headline": "Forgetting the source",
+  "who_when": "Carl Hovland and Walter Weiss, Public Opinion Quarterly, 1951",
+  "what_they_did": "Presented material attributed to trustworthy or untrustworthy sources and tested acceptance immediately and after a delay.",
+  "what_they_found": [
+   "At first, people discounted material from untrustworthy sources.",
+   "Over time they dissociated content from source, the scepticism faded and the untrustworthy material was accepted."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Delay length (memory: four weeks; unverified) and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0033-2909.130.1.143",
+   "short_name": "Sleeper effect meta-analysis",
+   "who_when": "Kumkale & Albarracín, Psychological Bulletin, 2004",
+   "setting": "Judgment and memory data on the sleeper effect",
+   "design": "Meta-analysis",
+   "finding": "People receiving discounting cues became more persuaded over time when the message arguments and the cue both had a strong initial impact, when they had more ability or motivation to think, and when the cue came after the message.",
+   "why_it_matters_for_readers": "The effect exists, but only under particular conditions."
+  },
+  {
+   "doi": "10.1037/h0035744",
+   "short_name": "Seven failed replications",
+   "who_when": "Gillig & Greenwald, Journal of Personality and Social Psychology, 1974",
+   "setting": "Lab persuasion experiments",
+   "design": "Seven replications (total N = 656)",
+   "finding": "The sleeper effect failed to appear. Instead, persuasion from high-credibility sources decreased over time, which could explain earlier findings.",
+   "why_it_matters_for_readers": "For decades the effect was hard to reproduce."
+  },
+  {
+   "doi": "10.1037/0022-3514.54.2.203",
+   "short_name": "\"The sleeper effect is dead: long live the sleeper effect\"",
+   "who_when": "Pratkanis, Greenwald, Leippe & Baumgardner, Journal of Personality and Social Psychology, 1988",
+   "setting": "Lab experiments",
+   "design": "16 computer-controlled experiments plus a replication of Gruder et al. (1978)",
+   "finding": "The effect had been notoriously difficult to obtain, but appeared reliably when people noted the key arguments, received the discounting cue after the message, and rated the communicator's trustworthiness right away.",
+   "why_it_matters_for_readers": "Pins down the recipe needed to see the effect."
+  },
+  {
+   "doi": "10.1080/00913367.2015.1085820",
+   "short_name": "Sleeper effect in modern advertising",
+   "who_when": "Foos, Keeling & Keeling, Journal of Advertising, 2016",
+   "setting": "Contemporary advertising with discounting online information",
+   "design": "Experiment",
+   "finding": "Supported the existence of the sleeper effect in a contemporary advertising context.",
+   "why_it_matters_for_readers": "Negative information about an ad may not stop it working in the long run."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Seven replications with a total of 656 participants failed to find a sleeper effect",
+   "doi": "10.1037/h0035744",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A series of 16 experiments found the sleeper effect reliably only under specific conditions",
+   "doi": "10.1037/0022-3514.54.2.203",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The message arguments and the discounting cue both have a strong initial impact",
+    "doi": "10.1037/0033-2909.130.1.143",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The discounting cue comes after the message",
+    "doi": [
+     "10.1037/0033-2909.130.1.143",
+     "10.1037/0022-3514.54.2.203"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People have higher ability or motivation to think about the message",
+    "doi": "10.1037/0033-2909.130.1.143",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Standard designs without these conditions: seven replications failed",
+    "doi": "10.1037/h0035744",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any message from a bad source will become persuasive with time.",
+   "reality": "The effect appears reliably only under specific conditions (strong arguments, cue after the message); several replications failed.",
+   "doi": [
+    "10.1037/0033-2909.130.1.143",
+    "10.1037/h0035744"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Remembering a \"fact\" but not that it came from a dubious website",
+   "An attack ad that seemed unfair at the time but sticks",
+   "A product claim you dismissed that later seems plausible"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Long-run effects of advertising after initial scepticism",
+   "Comparative or attack advertising"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When you recall a claim, ask where you first heard it.",
+   "Note sources at the time (e.g. save links) for claims you might rely on later."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Relevant to misinformation: discredited claims can regain influence. Corrections work better when they are memorable and linked to the claim.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: a supporting meta-analysis exists (Kumkale & Albarracín 2004), but replications are mixed: seven failed replications (Gillig & Greenwald 1974), and the effect is described as notoriously difficult to obtain outside specific conditions (Pratkanis et al. 1988).",
+  "grade_for_readers": "Real, but fragile: it appears only under particular conditions.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "mixed replication record verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.130.1.143"
+  ],
+  "replications": [
+   "10.1037/h0035744",
+   "10.1037/0022-3514.54.2.203",
+   "10.1080/00913367.2015.1085820"
+  ],
+  "open_questions": [
+   "Does the sleeper effect drive long-run advertising effects in field data?",
+   "Has the effect been tested in preregistered replications?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/266350",
+   "apa": "Hovland, C. I., & Weiss, W. (1951). The Influence of Source Credibility on Communication Effectiveness. Public Opinion Quarterly, 15(4), 635.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.130.1.143",
+   "apa": "Kumkale, G. T., & Albarracín, D. (2004). The Sleeper Effect in Persuasion: A Meta-Analytic Review. Psychological Bulletin, 130(1), 143–172.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/h0035744",
+   "apa": "Gillig, P. M., & Greenwald, A. G. (1974). Is it time to lay the sleeper effect to rest?. Journal of Personality and Social Psychology, 29(1), 132–139.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.54.2.203",
+   "apa": "Pratkanis, A. R., Greenwald, A. G., Leippe, M. R., & Baumgardner, M. H. (1988). In search of reliable persuasion effects: III. The sleeper effect is dead: Long live the sleeper effect. Journal of Personality and Social Psychology, 54(2), 203–218.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00913367.2015.1085820",
+   "apa": "Foos, A. E., Keeling, K., & Keeling, D. (2016). Redressing the Sleeper Effect: Evidence for the Favorable Persuasive Impact of Discounting Information Over Time in a Contemporary Advertising Context. Journal of Advertising, 45(1), 19–25.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0033-2909.130.1.143",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Hovland & Weiss (1951) delay length and effect sizes from full text",
+   "Kumkale & Albarracín (2004): extract the overall effect and whether an absolute sleeper effect was found",
+   "Search for a preregistered replication of the sleeper effect"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

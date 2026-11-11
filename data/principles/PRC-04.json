@@ -1,0 +1,324 @@
+{
+ "id": "PRC-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Price in Your Head",
+  "display_subtitle": "How 'was' prices and remembered prices decide whether something feels like a deal",
+  "scientific_name": "Reference price",
+  "aliases": [
+   "internal reference price",
+   "external reference price",
+   "advertised reference price",
+   "was/now pricing",
+   "compare-at price"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "An advertised 'was' price works like an anchor."
+   },
+   {
+    "id": "PRC-31",
+    "name": "Discount depth vs. frequency",
+    "relationship": "Frequent promotions lower the reference price."
+   },
+   {
+    "id": "PRC-05",
+    "name": "Transaction utility",
+    "relationship": "The pleasure of a deal is measured against the reference price."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We don't judge a price on its own: we compare it with a price in our head, and that comparison decides whether it feels cheap or expensive.",
+  "plain_definition": "Shoppers carry a sense of what something 'should' cost, built from past prices they've seen. Shops can also supply a comparison, like a 'was $80' tag. A price below the reference feels like a gain, one above it like a loss, and losses tend to sting more.",
+  "technical_definition": "A reference price is the standard against which an observed price is compared. Internal reference prices are memory-based (largely formed from a brand's own price history); external reference prices are supplied in the purchase environment (e.g. advertised regular prices). Deviations from the reference price affect brand choice and perceived value.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "People judge prices relative to a reference point rather than in absolute terms. Scanner-data studies show that the best predictor of that reference point is usually the brand's own past prices. Advertised 'regular' prices can raise people's estimate of the normal price and the perceived value of an offer, even when the claim is exaggerated.",
+  "sources": [
+   "10.1287/mksc.14.3.g161",
+   "10.1086/209505",
+   "10.1086/209148"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209064",
+  "headline": "Coffee, scanners and the price in your head",
+  "who_when": "Russell Winer, Journal of Consumer Research, 1986",
+  "what_they_did": "Proposed a brand-choice model that includes both a reference price and the observed price, and tested it on coffee scanner panel data.",
+  "what_they_found": [
+   "For two of three coffee brands, the reference-price model predicted purchase probability better than standard demand models using only current prices."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mksc.14.3.g161",
+   "short_name": "Empirical generalisations",
+   "who_when": "Kalyanaram & Winer, Marketing Science, 1995",
+   "setting": "Review of marketing literature",
+   "design": "Review proposing empirical generalisations",
+   "finding": "Ample evidence that consumers use reference prices in brand choice; reference prices are formed partly from past prices; and consumers are more sensitive to prices above the reference (losses) than below it (gains).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The core pattern had been seen often enough by the mid-1990s to be called a generalisation."
+  },
+  {
+   "doi": "10.1086/209505",
+   "short_name": "Which reference price model fits best?",
+   "who_when": "Briesch, Krishnamurthi, Mazumdar & Raj, Journal of Consumer Research, 1997",
+   "setting": "Scanner panel data in four grocery categories",
+   "design": "Compared five reference-price models on peanut butter, liquid detergent, ground coffee and tissue",
+   "finding": "In all four categories the best model was memory-based: the reference price was built from the brand's own price history.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Your sense of a 'normal' price comes mostly from the prices you've seen for that brand before."
+  },
+  {
+   "doi": "10.1086/209148",
+   "short_name": "Exaggerated 'was' prices still work",
+   "who_when": "Urbany, Bearden & Weilbaker, Journal of Consumer Research, 1988",
+   "setting": "Simulated shopping experiments",
+   "design": "Compared ads with no reference price, a plausible one or an exaggerated one",
+   "finding": "A plausible reference price raised estimates of the regular price and perceived value. An exaggerated one had generally the same positive effects, even for more sceptical subjects, and it increased purchasing without checking other stores.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Why fake 'was' prices are a consumer-protection issue."
+  },
+  {
+   "doi": "10.1177/074391569801700209",
+   "short_name": "Meta-analysis of comparative price ads",
+   "who_when": "Compeau & Grewal, Journal of Public Policy & Marketing, 1998",
+   "setting": "Review and meta-analysis of comparative price advertising research",
+   "design": "Meta-analytic procedures across studies of advertised reference prices",
+   "finding": "Comparative price advertising is a powerful tool with a strong opportunity for deception that requires careful management and monitoring.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The evidence base is large enough to have been meta-analysed, with an explicit warning about deception."
+  },
+  {
+   "doi": "10.1287/mksc.19.2.185.11802",
+   "short_name": "Is loss aversion in prices overstated?",
+   "who_when": "Bell & Lattin, Marketing Science, 2000",
+   "setting": "Scanner data, orange juice and 11 more categories",
+   "design": "Re-estimated reference-price models while accounting for differences in price sensitivity between shoppers",
+   "finding": "Accounting for heterogeneity in price responsiveness led to lower and frequently non-significant estimates of loss aversion, although the effect did not disappear in some categories.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The reference-price effect is real, but the claim that price 'losses' always hurt more than 'gains' is weaker than once thought."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In four grocery categories (peanut butter, detergent, coffee, tissue), the best reference-price model was based on the brand's own price history",
+   "doi": "10.1086/209505",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Exaggerated 'was' prices raised perceived value about as much as plausible ones, even among sceptical shoppers",
+   "doi": "10.1086/209148",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Correcting for differences between shoppers made loss-aversion estimates lower and frequently non-significant (orange juice plus 11 additional categories)",
+   "doi": "10.1287/mksc.19.2.185.11802",
+   "provenance": "verified-abstract",
+   "note": "Abstract says 'orange juice' plus '11 additional product categories'."
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumers have a price history for the brand to draw on (memory-based reference prices fit best)",
+    "doi": "10.1086/209505",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "An advertised reference price accompanies a sale price above the lowest expected price: exaggerated reference prices increased purchasing without search",
+    "doi": "10.1086/209148",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The apparent extra sensitivity to price 'losses' shrinks once differences between shoppers are modelled",
+    "doi": "10.1287/mksc.19.2.185.11802",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In one of three coffee brands the reference-price model did not outperform standard models",
+    "doi": "10.1086/209064",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Shoppers see through inflated 'was' prices.",
+   "reality": "In experiments, exaggerated reference prices had generally the same positive effects as plausible ones, even for sceptical subjects.",
+   "doi": "10.1086/209148",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Price increases above the reference price always hurt twice as much as equal decreases help.",
+   "reality": "Once shopper heterogeneity is controlled, loss-aversion estimates in scanner data are lower and often non-significant.",
+   "doi": "10.1287/mksc.19.2.185.11802",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Was $80, now $49' tags",
+   "'Compare at' prices on outlet goods",
+   "The price you remember paying for your usual coffee"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Showing a regular or 'compare at' price next to the sale price",
+   "Keeping regular prices stable so the internal reference stays high"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ignore the 'was' price and ask whether you'd pay the current price if no comparison were shown.",
+   "Check the price history (many browser tools and price trackers show it)."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Genuine reference prices are lawful. Fictitious or inflated 'was' prices are a long-standing consumer-protection concern, and the research above explicitly flags the potential for deception. Do not assert specific current laws without a legal source (editorial).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field (scanner-panel) studies with consistent results (Winer 1986; Briesch et al. 1997), supported by a meta-analysis of comparative price advertising (Compeau & Grewal 1998) and an empirical-generalisation review (Kalyanaram & Winer 1995). The loss-aversion sub-claim is weaker (Bell & Lattin 2000).",
+  "grade_for_readers": "Strong real-world evidence that a comparison price shapes what we buy; the 'losses hurt more' part is less certain.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "A",
+    "basis": "Route 2; loss-aversion sub-claim qualified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/074391569801700209"
+  ],
+  "replications": [
+   "10.1287/mksc.19.2.185.11802"
+  ],
+  "open_questions": [
+   "How do online price-history tools change reference-price effects?",
+   "How large are the effects of fake 'was' prices in real retail sales data?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/209064",
+   "apa": "Winer, R. S. (1986). A Reference Price Model of Brand Choice for Frequently Purchased Products. Journal of Consumer Research, 13(2), 250–256.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.14.3.g161",
+   "apa": "Kalyanaram, G., & Winer, R. S. (1995). Empirical Generalizations from Reference Price Research. Marketing Science, 14(3_supplement), G161–G169.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209505",
+   "apa": "Briesch, R. A., Krishnamurthi, L., Mazumdar, T., & Raj, S. P. (1997). A Comparative Analysis of Reference Price Models. Journal of Consumer Research, 24(2), 202–214.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209148",
+   "apa": "Urbany, J. E., Bearden, W. O., & Weilbaker, D. C. (1988). The Effect of Plausible and Exaggerated Reference Prices on Consumer Perceptions and Price Search. Journal of Consumer Research, 15(1), 95.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/074391569801700209",
+   "apa": "Compeau, L. D., & Grewal, D. (1998). Comparative Price Advertising: An Integrative Review. Journal of Public Policy & Marketing, 17(2), 257–273.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.19.2.185.11802",
+   "apa": "Bell, D. R., & Lattin, J. M. (2000). Looking for Loss Aversion in Scanner Panel Data: The Confounding Effect of Price Response Heterogeneity. Marketing Science, 19(2), 185–200.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.2005.69.4.84",
+   "apa": "Mazumdar, T., Raj, S. P., & Sinha, I. (2005). Reference Price Research: Review and Propositions. Journal of Marketing, 69(4), 84–102.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkg.2005.69.4.84",
+   "why": "Comprehensive review of reference-price research (Mazumdar, Raj & Sinha 2005)"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Compeau & Grewal (1998) full text for meta-analytic effect sizes before quoting numbers",
+   "Mazumdar, Raj & Sinha (2005) review: extract the main boundary conditions from full text",
+   "Search for recent field evidence on fictitious reference pricing (e.g. outlet stores) before writing the ethics section"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

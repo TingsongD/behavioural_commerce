@@ -1,0 +1,209 @@
+{
+ "id": "PRC-12",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Pennies a Day",
+  "display_subtitle": "Why '$1 a day' sounds cheaper than '$365 a year'",
+  "scientific_name": "Temporal reframing (pennies-a-day / periodic pricing)",
+  "aliases": [
+   "pennies-a-day",
+   "periodic pricing",
+   "temporal price framing",
+   "per-day pricing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-06",
+    "name": "Mental accounting",
+    "relationship": "Small amounts are compared with small everyday expenses."
+   },
+   {
+    "id": "PRC-30",
+    "name": "BNPL",
+    "relationship": "Instalment prices use a similar framing."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Break a big price into tiny daily amounts and it suddenly feels affordable.",
+  "plain_definition": "'Just $1 a day' feels very different from '$365 a year', even though it's the same money. A daily figure reminds us of small everyday purchases like a coffee, and makes us think about the many small benefits we'll get, which makes a commitment feel easier.",
+  "technical_definition": "Temporal reframing expresses an aggregate price as an equivalent series of small periodic amounts (e.g. per day), which changes how the transaction is evaluated and can increase compliance or purchase intentions.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "A per-day amount leads people to imagine the many small benefits they'll get over time, rather than one large outlay against one benefit. For goods where the first few uses are especially valuable, this can make the deal feel better.",
+  "sources": [
+   "10.1093/jcr/ucx127"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209517",
+  "headline": "Pennies-a-day",
+  "who_when": "John Gourville, Journal of Consumer Research, 1998",
+  "what_they_did": "UNVERIFIED (no abstract available). Usually described as experiments showing that charity requests framed as a small daily amount produce more compliance than the equivalent yearly amount.",
+  "what_they_found": [
+   "UNVERIFIED: read full text before use."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/jcr/ucx127",
+   "short_name": "Periodic pricing and benefits",
+   "who_when": "Atlas & Bartels, Journal of Consumer Research, 2018",
+   "setting": "Lab experiments and a field test",
+   "design": "Eight lab experiments and a field test",
+   "finding": "Framing a contract's cost as many small payments led people to consider many smaller benefits, increasing perceived benefits and purchase likelihood, especially when the first units of a product are valued most.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the per-day trick works by changing how we picture the benefits."
+  },
+  {
+   "doi": "10.1016/j.jretai.2025.01.003",
+   "short_name": "Instalment prices and BNPL",
+   "who_when": "Ashby, Sharifi, Yao & Ang, Journal of Retailing, 2025",
+   "setting": "Transaction data and experiments",
+   "design": "Studied instalment price displays (e.g. '4 payments of $25')",
+   "finding": "Showing instalment prices with buy-now-pay-later lowered perceived expensiveness and increased spending; it did not affect spending with other payment modes.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A modern relative of pennies-a-day framing at checkout."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The first few units of a product are valued much more than additional units",
+    "doi": "10.1093/jcr/ucx127",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The instalment price is presented with a BNPL payment option",
+    "doi": "10.1016/j.jretai.2025.01.003",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Instalment framing did not change spending when paying by other modes",
+    "doi": "10.1016/j.jretai.2025.01.003",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Just $1 a day' charity appeals",
+   "Gym memberships quoted per week",
+   "Phone plans quoted per month instead of per contract"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Per-day or per-month framing for annual plans",
+   "Instalment displays on product pages"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Multiply it out: per day × 365, per month × 12, over the full contract.",
+   "Compare annual totals, not periodic amounts."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Per-period prices are lawful if the full price is clear. Hiding the total contract cost behind a small periodic figure is a consumer-protection concern. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies: Atlas & Bartels (2018; eight experiments plus a field test) and related instalment-framing evidence (Ashby et al. 2025). The origin study (Gourville 1998) could not be verified from an abstract.",
+  "grade_for_readers": "Good evidence that small periodic prices make purchases feel easier.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; origin study unverified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1093/jcr/ucx127"
+  ],
+  "open_questions": [
+   "When does per-day framing backfire (e.g. for products used rarely)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/209517",
+   "apa": "Gourville, J. T. (1998). Pennies‐a‐Day: The Effect of Temporal Reframing on Transaction Evaluation. Journal of Consumer Research, 24(4), 395–403.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1093/jcr/ucx127",
+   "apa": "Atlas, S. A., & Bartels, D. M. (2018). Periodic Pricing and Perceived Contract Benefits. Journal of Consumer Research.",
+   "tier": 1,
+   "role": "lab and field experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2025.01.003",
+   "apa": "Ashby, R., Sharifi, S., Yao, J., & Ang, L. (2025). The influence of the buy-now-pay-later payment mode on consumer spending decisions. Journal of Retailing, 101(1), 103–119.",
+   "tier": 1,
+   "role": "field and lab evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/jcr/ucx127",
+   "why": "Open-access study of periodic pricing"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Gourville (1998) full text (no abstract) before telling the classic study",
+   "Read Atlas & Bartels (2018) for the field-test details"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "id": "SOC-14",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Showing Off",
+  "display_subtitle": "How what we buy tells others who we are, loudly or quietly",
+  "scientific_name": "Status signalling and conspicuous consumption",
+  "aliases": [
+   "conspicuous consumption",
+   "Veblen effect",
+   "status goods",
+   "brand prominence",
+   "inconspicuous consumption",
+   "costly signalling"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Identity and belonging",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-12",
+    "name": "Identity-based motivation / self-congruity",
+    "relationship": "Signalling is the outward-facing side of buying who we are."
+   },
+   {
+    "id": "SOC-11",
+    "name": "Social identity",
+    "relationship": "Signals mark membership of a group and distance from others."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "People pay extra for goods others can see, and the richest often prefer logos only insiders recognise.",
+  "plain_definition": "Some purchases are messages. A visible watch, car or credit card can tell others how well off or how \"in the know\" we are. People spend relatively more on visible goods when status matters to them, but the signal can be loud (big logos for the mainstream) or quiet (subtle markers only insiders recognise).",
+  "technical_definition": "Consumption chosen partly for what it communicates to observers about the consumer's wealth, status or group membership, predicting higher demand and income elasticities for visible goods and strategic choice of brand prominence according to the intended audience.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "In the economists' model, visible spending is a costly, hard-to-fake indicator of economic position, so status-seekers spend more on visible goods when those around them are poorer. Marketing research adds that signals are aimed at specific audiences: people who want to stand out from the less affluent choose loud brands, while insiders choose subtle markers to communicate with others in the know.",
+  "sources": [
+   "10.1162/qjec.2009.124.2.425",
+   "10.1509/jmkg.74.4.015",
+   "10.1086/655445"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1162/rest_a_00116",
+  "headline": "Testing Veblen with visibility",
+  "who_when": "Ori Heffetz, Review of Economics and Statistics, 2011 (testing Thorstein Veblen's 1899 idea)",
+  "what_they_did": "Built a survey-based measure of how noticeable different kinds of spending are to others, then tested whether visibility predicts how strongly spending on each category rises with income.",
+  "what_they_found": [
+   "Consistent with a Veblen-style signalling model, the visibility measure predicted up to one-third of the variation in income elasticities across consumption categories in US data."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Which categories are most visible."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/qje/qjx048",
+   "short_name": "Platinum credit cards",
+   "who_when": "Bursztyn, Ferman, Fiorin, Kanz & Rao, Quarterly Journal of Economics, 2018",
+   "setting": "An Indonesian bank marketing cards to high-income customers",
+   "design": "Three field experiments plus transaction data",
+   "finding": "Demand for a platinum card exceeded demand for an identical-benefit plain card; platinum cards were used more in social settings. Increasing self-esteem reduced demand for status goods (suggestive).",
+   "why_it_matters_for_readers": "Real customers pay for pure status, and use status goods where others can see."
+  },
+  {
+   "doi": "10.1162/qjec.2009.124.2.425",
+   "short_name": "Visible spending and reference groups",
+   "who_when": "Charles, Hurst & Roussanov, Quarterly Journal of Economics, 2009",
+   "setting": "Nationally representative US consumption data",
+   "design": "Analysis of expenditure shares on visible goods (clothing, jewellery, cars)",
+   "finding": "Visible consumption declines as the income of one's reference group rises, as a status-signalling model predicts; reference-group income explains most racial differences in visible consumption.",
+   "why_it_matters_for_readers": "How much we spend on show depends on who we are comparing ourselves with."
+  },
+  {
+   "doi": "10.1509/jmkg.74.4.015",
+   "short_name": "Loud and quiet luxury",
+   "who_when": "Han, Nunes & Drèze, Journal of Marketing, 2010",
+   "setting": "Luxury handbags and counterfeits",
+   "design": "Field experiments and market data",
+   "finding": "Wealthy consumers low in need for status pay a premium for quiet goods; wealthy consumers high in need for status use loud logos; status-seekers who can't afford luxury buy loud counterfeits.",
+   "why_it_matters_for_readers": "The size of the logo is a choice about who you are signalling to."
+  },
+  {
+   "doi": "10.1086/655445",
+   "short_name": "Subtle signals",
+   "who_when": "Berger & Ward, Journal of Consumer Research, 2010",
+   "setting": "Multiple product categories plus experiments",
+   "design": "Market analysis and experiments",
+   "finding": "An inverted-U relationship between price and visible logos: high-end products are less likely to carry clear brand markers. Subtle markers are harder for outsiders to recognise and help insiders communicate with each other.",
+   "why_it_matters_for_readers": "The most expensive items often whisper rather than shout."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Expenditure visibility predicts up to one-third of the variation in income elasticities across US consumption categories",
+   "doi": "10.1162/rest_a_00116",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The good is visible to others",
+    "doi": "10.1162/rest_a_00116",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The consumer's reference group is poorer",
+    "doi": "10.1162/qjec.2009.124.2.425",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The consumer has a high need for status",
+    "doi": "10.1509/jmkg.74.4.015",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Self-esteem has been boosted (suggestive evidence)",
+    "doi": "10.1093/qje/qjx048",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The audience is insiders: high-end products use subtle rather than conspicuous markers",
+    "doi": "10.1086/655445",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The richer the buyer, the bigger the logo.",
+   "reality": "High-end products are actually less likely to carry clear brand markers, and wealthy consumers low in need for status prefer quiet goods.",
+   "doi": [
+    "10.1086/655445",
+    "10.1509/jmkg.74.4.015"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Premium credit cards in metal or special colours",
+   "Logo-heavy streetwear versus \"quiet luxury\"",
+   "Electric cars and visible \"green\" purchases"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Tiered cards and memberships with visible status markers",
+   "Choosing logo size by target segment",
+   "Making purchases shareable or visible (packaging, social posts)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask who the purchase is for: you, or the people who will see it.",
+   "Price the \"status\" part separately: what would the plain equivalent cost?"
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low to medium",
+  "note": "Selling status is lawful; concerns arise with debt-financed status spending and with counterfeits.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Bursztyn et al. 2018 bank field experiments; Charles et al. 2009 nationally representative consumption data; Heffetz 2011 US expenditure data), supported by Han et al. (2010) field experiments.",
+  "grade_for_readers": "Strong real-world evidence that people pay for status and adjust their signals to their audience.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1093/qje/qjx048",
+   "10.1162/qjec.2009.124.2.425"
+  ],
+  "open_questions": [
+   "How has social media changed which goods count as \"visible\"?",
+   "Does the self-esteem effect on status demand replicate?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1162/rest_a_00116",
+   "apa": "Heffetz, O. (2011). A Test of Conspicuous Consumption: Visibility and Income Elasticities. Review of Economics and Statistics, 93(4), 1101–1117.",
+   "tier": 1,
+   "role": "test of theory",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qjx048",
+   "apa": "Bursztyn, L., Ferman, B., Fiorin, S., Kanz, M., & Rao, G. (2018). Status Goods: Experimental Evidence from Platinum Credit Cards*. The Quarterly Journal of Economics, 133(3), 1561–1595.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.2009.124.2.425",
+   "apa": "Charles, K. K., Hurst, E., & Roussanov, N. (2009). Conspicuous Consumption and Race<sup>*</sup>. Quarterly Journal of Economics, 124(2), 425–467.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.74.4.015",
+   "apa": "Han, Y. J., Nunes, J. C., & Drèze, X. (2010). Signaling Status with Luxury Goods: The Role of Brand Prominence. Journal of Marketing, 74(4), 15–30.",
+   "tier": 1,
+   "role": "field experiments and market data",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/655445",
+   "apa": "Berger, J., & Ward, M. (2010). Subtle Signals of Inconspicuous Consumption. Journal of Consumer Research, 37(4), 555–569.",
+   "tier": 1,
+   "role": "market data and experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/qje/qjx048",
+   "why": "Open-access field experiment on status goods"
+  },
+  {
+   "doi": "10.1086/655445",
+   "why": "Open-access study of subtle signals"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Veblen (1899) The Theory of the Leisure Class: add an edition ISBN as Tier 2 origin if the book cites it",
+   "No meta-analysis of conspicuous consumption located; search further"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

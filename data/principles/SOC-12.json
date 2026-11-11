@@ -1,0 +1,293 @@
+{
+ "id": "SOC-12",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Buying Who We Are",
+  "display_subtitle": "Why products that fit our self-image feel right",
+  "scientific_name": "Identity-based motivation and self-congruity",
+  "aliases": [
+   "self-congruity",
+   "self-image congruence",
+   "identity-based consumption",
+   "identity marketing",
+   "self-brand connection"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Identity and belonging",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-11",
+    "name": "Social identity / in-group favouritism",
+    "relationship": "Group identities are one source of the self-image products must fit."
+   },
+   {
+    "id": "SOC-14",
+    "name": "Signalling",
+    "relationship": "Identity-consistent products also tell others who we are."
+   },
+   {
+    "id": "SOC-13",
+    "name": "Noun vs verb labelling",
+    "relationship": "A specific identity tactic, now on the replication watchlist."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We prefer products and messages that match who we think we are, especially when that identity has just been brought to mind.",
+  "plain_definition": "People buy things partly to express and build their sense of self. A brand that feels like \"someone like me\" is more appealing, and an advert that reminds you of one of your identities (as a parent, a runner, a member of a community) can change how you respond, often without you noticing.",
+  "technical_definition": "Self-congruity: the match between a product or brand image and the consumer's self-concept (actual, ideal, social) as a predictor of preference. Identity-based motivation: situationally cued identities carry readiness to act and to use identity-congruent procedures, shaping choice.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Oyserman argues that identities feel stable but are highly sensitive to situational cues, and once cued they bring a readiness to act in identity-consistent ways, sometimes without conscious awareness. Consumers also buy brands partly to construct their self-concepts, forming self-brand connections with brands whose images fit their ingroups.",
+  "sources": [
+   "10.1016/j.jcps.2009.05.008",
+   "10.1086/497549"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/208924",
+  "headline": "Taking stock of the self in consumer behaviour",
+  "who_when": "M. Joseph Sirgy, Journal of Consumer Research, 1982",
+  "what_they_did": "A critical review of self-concept theory and research in consumer behaviour.",
+  "what_they_found": [
+   "The literature was fragmented, incoherent and highly diffuse; the review set out recommendations for future research."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sirgy's self-congruity framework (actual, ideal and social self-images); the abstract does not describe it."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0021-9010.87.6.1086",
+   "short_name": "Identity primes in advertising",
+   "who_when": "Forehand, Deshpandé & Reed, Journal of Applied Psychology, 2002",
+   "setting": "Responses to targeted advertising",
+   "design": "Two experiments manipulating identity primes and social distinctiveness",
+   "finding": "Asian (Caucasian) participants responded most positively (negatively) to Asian spokespeople and Asian-targeted ads when they were both primed and socially distinctive. No main effects of primes or distinctiveness alone.",
+   "why_it_matters_for_readers": "Identity targeting works only when the identity is switched on, and can backfire with people outside the target."
+  },
+  {
+   "doi": "10.1086/497549",
+   "short_name": "Brands and reference groups",
+   "who_when": "Escalas & Bettman, Journal of Consumer Research, 2005",
+   "setting": "Consumer brand perceptions",
+   "design": "Two studies",
+   "finding": "Brands consistent with an ingroup image enhanced self-brand connections; outgroup brands had stronger negative effects for independent consumers, and effects were greater for symbolic brands.",
+   "why_it_matters_for_readers": "The brands we feel close to are the ones that fit who we are and who we belong with."
+  },
+  {
+   "doi": "10.1016/j.jbusres.2011.07.031",
+   "short_name": "Self-congruity meta-analysis",
+   "who_when": "Aguirre-Rodriguez, Bosnjak & Sirgy, Journal of Business Research, 2012",
+   "setting": "Self-congruity studies in consumer decision-making",
+   "design": "Meta-analysis (abstract not available)",
+   "finding": "UNVERIFIED (no abstract): reported to find an overall positive self-congruity effect with moderators.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required before use."
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2012.08.002",
+   "short_name": "Identity-based consumer behaviour review",
+   "who_when": "Reed, Forehand, Puntoni & Warlop, International Journal of Research in Marketing, 2012",
+   "setting": "Review",
+   "design": "Review article (abstract not available)",
+   "finding": "UNVERIFIED (no abstract): a review of identity-based consumer behaviour.",
+   "provenance": "unverified-memory",
+   "action": "Read full text (OA)."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The identity has been primed and the person feels socially distinctive",
+    "doi": "10.1037/0021-9010.87.6.1086",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Brands are more symbolic",
+    "doi": "10.1086/497549",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Identities are cued subtly by the situation; their meaning is constructed in context",
+    "doi": "10.1016/j.jcps.2009.05.008",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Without both an identity prime and social distinctiveness, targeted ads showed no effect",
+    "doi": "10.1037/0021-9010.87.6.1086",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Identity targeting always helps.",
+   "reality": "In one set of experiments, targeted ads were evaluated more negatively by people outside the targeted group when identities were primed.",
+   "doi": "10.1037/0021-9010.87.6.1086",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Buying running gear that marks you as \"a runner\"",
+   "Choosing a brand because \"it's so me\"",
+   "Responding to an advert that addresses you as a parent"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "\"For people who…\" positioning and identity segmentation",
+   "Spokespeople who match the target audience",
+   "Brand communities that reinforce a customer identity"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether you want the product, or the version of yourself it promises.",
+   "Notice ads that address you by an identity (\"as a mum…\", \"real gamers…\")."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Identity targeting is lawful but can exploit insecurities or stereotype groups; targeting based on sensitive identities is regulated in some jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: 1 meta-analysis (Aguirre-Rodriguez et al. 2012; findings unverified from abstract) plus ≥2 independent supporting experiments (Forehand et al. 2002; Escalas & Bettman 2005). Not A: no field or sales study verified.",
+  "grade_for_readers": "Consistent lab evidence that identity fit shapes preferences; real-world sales evidence still needs checking.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "experiments verified from abstracts; meta-analysis abstract unavailable"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jbusres.2011.07.031"
+  ],
+  "replications": [
+   "10.1007/bf02726512"
+  ],
+  "open_questions": [
+   "How large is the self-congruity effect on actual purchases, as opposed to attitudes?",
+   "Can identity cues backfire on consumers who reject the identity?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/208924",
+   "apa": "Sirgy, M. J. (1982). Self-Concept in Consumer Behavior: A Critical Review. Journal of Consumer Research, 9(3), 287.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2009.05.008",
+   "apa": "Oyserman, D. (2009). Identity‐based motivation: Implications for action‐readiness, procedural‐readiness, and consumer behavior. Journal of Consumer Psychology, 19(3), 250–260.",
+   "tier": 1,
+   "role": "origin (identity-based motivation)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2012.08.002",
+   "apa": "Reed, A., Forehand, M. R., Puntoni, S., & Warlop, L. (2012). Identity-based consumer behavior. International Journal of Research in Marketing, 29(4), 310–321.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract returned; content unverified"
+  },
+  {
+   "doi": "10.1016/j.jbusres.2011.07.031",
+   "apa": "Aguirre-Rodriguez, A., Bosnjak, M., & Sirgy, M. J. (2012). Moderators of the self-congruity effect on consumer decision-making: A meta-analysis. Journal of Business Research, 65(8), 1179–1188.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings unverified"
+  },
+  {
+   "doi": "10.1007/bf02726512",
+   "apa": "Sirgy, M. J., Johar, J. S., Samli, A. C., & Claiborne, C. B. (1991). Self-congruity versus functional congruity: Predictors of consumer behavior. Journal of the Academy of Marketing Science, 19(4), 363–375.",
+   "tier": 1,
+   "role": "empirical study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  },
+  {
+   "doi": "10.1037/0021-9010.87.6.1086",
+   "apa": "Forehand, M. R., Deshpandé, R., & Reed, A. (2002). Identity salience and the influence of differential activation of the social self-schema on advertising response. Journal of Applied Psychology, 87(6), 1086–1099.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/497549",
+   "apa": "Escalas, J. E., & Bettman, J. R. (2005). Self‐Construal, Reference Groups, and Brand Meaning. Journal of Consumer Research, 32(3), 378–389.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jcps.2009.05.008",
+   "why": "Open-access overview of identity-based motivation"
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2012.08.002",
+   "why": "Open-access review of identity-based consumer behaviour"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Aguirre-Rodriguez et al. (2012) meta-analysis: no abstract; read full text for overall effect size and moderators (currently unverified-memory)",
+   "Reed et al. (2012) review: no abstract; read OA full text",
+   "Sirgy et al. (1991) JAMS: no abstract; confirm self- vs functional-congruity findings",
+   "by_the_numbers is empty: no quotable number verified from an abstract",
+   "Search for a field or sales study of self-congruity or identity-based targeting"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

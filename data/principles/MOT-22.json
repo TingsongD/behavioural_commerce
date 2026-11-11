@@ -1,0 +1,324 @@
+{
+ "id": "MOT-22",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Scarcity Mindset",
+  "display_subtitle": "Does being short of money really tax the mind?",
+  "scientific_name": "Scarcity mindset (psychological consequences of scarcity)",
+  "aliases": [
+   "scarcity",
+   "bandwidth tax",
+   "poverty and cognitive function",
+   "tunnelling"
+  ],
+  "naming_note": "Popularised by Mullainathan & Shafir's book 'Scarcity' (2013); not to be confused with scarcity marketing ('only 3 left')."
+ },
+ "classification": {
+  "section": "Personal finance",
+  "family": "Habits and self-control",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "MOT-23",
+    "name": "Self-control & temptation",
+    "relationship": "Scarcity is proposed to make present-biased choices more likely."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Worrying about money may crowd out other thinking, but the evidence is more mixed than the headlines suggested.",
+  "plain_definition": "The scarcity idea is that having too little (money, time, food) captures our attention. We focus intensely on the pressing shortage, but neglect other things and have less mental capacity left over. Some famous studies support this; several large replication efforts found mixed results.",
+  "technical_definition": "The hypothesis that scarcity changes how people allocate attention, leading them to engage more deeply in some problems while neglecting others (Shah, Mullainathan & Shafir, 2012), and that poverty-related concerns consume mental resources, reducing cognitive capacity (Mani et al., 2013).",
+  "word_count_target": 1400
+ },
+ "why_it_happens": {
+  "explanation": "The proposed mechanism is attention. When something is scarce, it grabs our focus: we engage more deeply with the immediate shortage, which can help in the moment but leads us to neglect other problems, such as the cost of borrowing. Mani and colleagues proposed that poverty-related worries use up mental resources, leaving less for other tasks. Whether this effect is robust is debated.",
+  "sources": [
+   "10.1126/science.1222426",
+   "10.1126/science.1238041"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.1238041",
+  "headline": "Farmers before and after the harvest",
+  "who_when": "Anandi Mani, Sendhil Mullainathan, Eldar Shafir and Jiaying Zhao, Science, 2013",
+  "what_they_did": "Two studies. In one, shoppers were prompted to think about finances before doing cognitive tests. In the other, the same farmers were tested before harvest (when poor) and after harvest (when better off).",
+  "what_they_found": [
+   "Thinking about finances reduced cognitive performance among poorer but not better-off participants.",
+   "The same farmers performed worse before harvest than after; the authors argued this was not explained by time, nutrition, work effort or stress."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Setting of the first study (often described as a New Jersey shopping mall, from memory), sample sizes and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1126/science.1246680",
+   "short_name": "Reanalysis challenge",
+   "who_when": "Wicherts & Zand Scholten, Science, 2013 (comment)",
+   "setting": "Reanalysis of Mani et al.'s lab experiments",
+   "design": "Reanalysis without dichotomising income",
+   "finding": "The reanalysis failed to corroborate the findings and pointed to spurious interactions due to ceiling effects from short, easy tests; the authors of the original replied that their results held with continuous income.",
+   "why_it_matters_for_readers": "The flagship result was contested from the start."
+  },
+  {
+   "doi": "10.1257/aer.20140481",
+   "short_name": "Payday experiment",
+   "who_when": "Carvalho, Meier & Wang, American Economic Review, 2016",
+   "setting": "Low-income US households",
+   "design": "Random assignment to an online survey before or after payday",
+   "finding": "Before payday, people were more present-biased about money, but there were no differences in cognitive function, risk-taking, decision quality or heuristic judgments.",
+   "why_it_matters_for_readers": "A careful field test did not find the cognitive drop the scarcity theory predicts."
+  },
+  {
+   "doi": "10.1073/pnas.2103313118",
+   "short_name": "Replicating 20 scarcity studies",
+   "who_when": "O'Donnell et al., PNAS, 2021",
+   "setting": "Studies citing a seminal scarcity paper",
+   "design": "Empirical audit: replications of 20 studies of scarcity priming",
+   "finding": "Replicability varied considerably, with some strong successes and other undeniable failures.",
+   "why_it_matters_for_readers": "Some scarcity effects hold up; others don't. Treat sweeping claims with caution."
+  },
+  {
+   "doi": "10.15626/mp.2019.2162",
+   "short_name": "Four preregistered failures",
+   "who_when": "Antonoplis & Chen, Meta-Psychology, 2022",
+   "setting": "Preference for familiar things",
+   "design": "Four preregistered studies (three experiments and one survey)",
+   "finding": "Researchers consistently failed to show that scarcity increased the preference for familiar over unfamiliar things.",
+   "why_it_matters_for_readers": "Another scarcity prediction that didn't replicate."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "An audit replicating 20 scarcity studies found 'some strong successes and other undeniable failures'",
+   "doi": "10.1073/pnas.2103313118",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Low-income households surveyed just before payday showed no drop in cognitive function compared with those surveyed after",
+   "doi": "10.1257/aer.20140481",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Comparing the same people across natural cycles of income, as with farmers before vs after harvest (original study)",
+    "doi": "10.1126/science.1238041",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Comparing low-income households just before vs just after payday (no cognitive differences)",
+    "doi": "10.1257/aer.20140481",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Income is treated as continuous in reanalysis; ceiling effects in easy tests may produce spurious interactions (disputed by the original authors)",
+    "doi": [
+     "10.1126/science.1246680",
+     "10.1126/science.1246799"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Predictions about scarcity polarising preferences for the familiar",
+    "doi": "10.15626/mp.2019.2162",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "It's proven that poverty lowers IQ by a fixed number of points.",
+   "reality": "The original findings were contested in reanalysis, a payday field experiment found no cognitive differences, and an audit of 20 replications found mixed results.",
+   "doi": [
+    "10.1126/science.1246680",
+    "10.1257/aer.20140481",
+    "10.1073/pnas.2103313118"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Juggling bills and forgetting an appointment",
+   "Taking a payday loan to cover an urgent cost",
+   "Being so busy with a deadline you neglect everything else"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; not tested in a commerce study in this record",
+  "points": [
+   "Designing simpler forms and fewer steps for financially stressed customers",
+   "High-cost short-term lending marketed at moments of shortage"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When money is tight, avoid making big financial decisions in a hurry; sleep on borrowing decisions."
+  ],
+  "evidence_note": "Payday-timed present bias in monetary choices (Carvalho et al., 2016) is consistent with this tip, but it has not been tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Products that target people at moments of financial shortage (payday loans, buy-now-pay-later) are regulated in many jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence exists (Shah et al. 2012; Mani et al. 2013), but replications are mixed (O'Donnell et al. 2021 audit of 20 studies: some successes, some failures; Antonoplis & Chen 2022: four preregistered failures), the flagship cognitive finding was contested in reanalysis (Wicherts & Zand Scholten 2013), and a payday field experiment found no cognitive effect (Carvalho et al. 2016). Not D: no single RRR of the core claim failed outright.",
+  "grade_for_readers": "Contested: an influential idea with mixed replication results.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "strict rubric; mixed replications verified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1073/pnas.2103313118",
+   "10.15626/mp.2019.2162",
+   "10.1016/j.joep.2018.12.001",
+   "10.1257/aer.20140481"
+  ],
+  "open_questions": [
+   "Which specific scarcity effects are robust? The O'Donnell et al. audit gives study-level answers.",
+   "Do natural income fluctuations affect cognition, and under what conditions?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.1222426",
+   "apa": "Shah, A. K., Mullainathan, S., & Shafir, E. (2012). Some Consequences of Having Too Little. Science, 338(6107), 682–685.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.1238041",
+   "apa": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty Impedes Cognitive Function. Science, 341(6149), 976–980.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.1246680",
+   "apa": "Wicherts, J. M., & Scholten, A. Z. (2013). Comment on “Poverty Impedes Cognitive Function”. Science, 342(6163), 1169–1169.",
+   "tier": 1,
+   "role": "critique (reanalysis)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.1246799",
+   "apa": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Response to Comment on “Poverty Impedes Cognitive Function”. Science, 342(6163), 1169–1169.",
+   "tier": 1,
+   "role": "reply to critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/709885",
+   "apa": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2020). Scarcity and Cognitive Function around Payday: A Conceptual and Empirical Analysis. Journal of the Association for Consumer Research, 5(4), 365–376.",
+   "tier": 1,
+   "role": "follow-up (payday)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.20140481",
+   "apa": "Carvalho, L. S., Meier, S., & Wang, S. W. (2016). Poverty and Economic Decision-Making: Evidence from Changes in Financial Resources at Payday. American Economic Review, 106(2), 260–284.",
+   "tier": 1,
+   "role": "field experiment (null on cognition)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2103313118",
+   "apa": "O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., ... Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44).",
+   "tier": 1,
+   "role": "replication audit",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "note": "Has a published correction (10.1073/pnas.2217321119), not a retraction"
+  },
+  {
+   "doi": "10.1073/pnas.2217321119",
+   "apa": "Correction for O'Donnell et al., Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. (2022). Proceedings of the National Academy of Sciences, 119(48).",
+   "tier": 1,
+   "role": "correction notice",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.15626/mp.2019.2162",
+   "apa": "Antonoplis, S., & Chen, S. (2022). Four Failures to Demonstrate that Scarcity Magnifies Preference for Familiarity. Meta-Psychology, 6.",
+   "tier": 1,
+   "role": "failed replications (preregistered)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.joep.2018.12.001",
+   "apa": "Shah, A. K., Mullainathan, S., & Shafir, E. (2019). An exercise in self-replication: Replicating Shah, Mullainathan, and Shafir (2012). Journal of Economic Psychology, 75, 102127.",
+   "tier": 1,
+   "role": "self-replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.2103313118",
+   "why": "Open-access audit of 20 scarcity replications"
+  },
+  {
+   "doi": "10.1257/aer.20140481",
+   "why": "Open-access payday field experiment"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read O'Donnell et al. (2021) full text and its 2022 correction: which of the 20 studies replicated (including Shah et al. 2012 and Mani et al. 2013 paradigms, if included)",
+   "Shah, Mullainathan & Shafir (2019) self-replication has no abstract: read before citing",
+   "From memory (unverified): Shah et al. (2012) was among studies replicated in Camerer et al. (2018, Nature Human Behaviour, 10.1038/s41562-018-0399-z, metadata checked; abstract does not list the studies); check before citing",
+   "Mani et al. (2020, JACR) on payday is by the original authors; read to see how they reconcile it with Carvalho et al. (2016)",
+   "Triage listed O'Donnell et al. (2021) as a 'failed replication'; the verified abstract describes mixed results (some successes, some failures)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

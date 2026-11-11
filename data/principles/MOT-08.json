@@ -1,0 +1,292 @@
+{
+ "id": "MOT-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Better Than Expected",
+  "display_subtitle": "The brain's surprise signal, and why happiness tracks expectations",
+  "scientific_name": "Reward prediction error",
+  "aliases": [
+   "RPE",
+   "dopamine prediction error",
+   "temporal-difference error"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "MOT-09",
+    "name": "Wanting vs. liking",
+    "relationship": "A competing account of what dopamine does (incentive salience rather than learning)."
+   },
+   {
+    "id": "MOT-07",
+    "name": "Variable-ratio reinforcement",
+    "relationship": "Unpredictable rewards keep generating prediction errors."
+   },
+   {
+    "id": "MOT-10",
+    "name": "Anticipatory utility",
+    "relationship": "Expectations shape both anticipation and how outcomes feel."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Your brain doesn't just respond to rewards; it responds to rewards that beat (or miss) what you expected.",
+  "plain_definition": "A reward prediction error is the gap between what we expected and what we actually got. Dopamine neurons appear to signal this gap, and it helps us learn which actions pay off. In people, moment-to-moment happiness also tracks expectations and these surprises, not just how much we've earned.",
+  "technical_definition": "The difference between the value of an obtained outcome and its expected value. Schultz, Dayan & Montague (1997) linked the phasic output of primate midbrain dopamine neurons to errors in the prediction of future rewarding events, formalised in temporal-difference learning models.",
+  "word_count_target": 1300
+ },
+ "why_it_happens": {
+  "explanation": "Learning works by correcting mistakes. If something turns out better than expected, it's worth doing again; if it disappoints, adjust. Schultz, Dayan and Montague brought together evidence that dopamine neurons in primates fire in a way that signals these errors in prediction, matching mathematical models of learning. Human brain-imaging meta-analyses suggest the brain may encode two parts of the signal, whether an outcome was good or bad and how surprising it was, in partly separate networks.",
+  "sources": [
+   "10.1126/science.275.5306.1593",
+   "10.1002/hbm.24047"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.275.5306.1593",
+  "headline": "Neurons that keep score of expectations",
+  "who_when": "Wolfram Schultz, Peter Dayan and P. Read Montague, Science, 1997",
+  "what_they_did": "Brought together recordings from dopamine neurons in primates with computational theories of learning.",
+  "what_they_found": [
+   "The fluctuating output of dopamine neurons apparently signals changes or errors in the predictions of future rewarding events.",
+   "These findings fit quantitative theories of adaptive control (temporal-difference learning)."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The famous monkey-and-juice description (firing shifting from reward to cue, and dipping when an expected reward is omitted) is from memory and needs the full text."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/bul0000006",
+   "short_name": "Meta-analysis of brainwave studies",
+   "who_when": "Sambrook & Goslin, Psychological Bulletin, 2015",
+   "setting": "Human EEG/ERP studies",
+   "design": "Meta-analysis measuring published waveforms directly ('great grand averages')",
+   "finding": "The feedback-related negativity responded strongly to both reward magnitude and likelihood, consistent with it encoding a reward prediction error.",
+   "why_it_matters_for_readers": "Evidence that humans show the same kind of prediction-error signal."
+  },
+  {
+   "doi": "10.1002/hbm.24047",
+   "short_name": "Good-or-bad versus surprise",
+   "who_when": "Fouragnan, Retzler & Philiastides, Human Brain Mapping, 2018",
+   "setting": "Human fMRI studies",
+   "design": "Several meta-analyses of fMRI studies of reward prediction error",
+   "finding": "Positive-versus-negative outcomes engaged reward circuitry (ventral striatum, ventromedial prefrontal cortex); surprise was encoded in a largely distinct network.",
+   "why_it_matters_for_readers": "A 'surprise' and a 'pleasant surprise' are not quite the same thing in the brain."
+  },
+  {
+   "doi": "10.1073/pnas.1407535111",
+   "short_name": "Happiness tracks expectations",
+   "who_when": "Rutledge, Skandali, Dayan & Dolan, PNAS, 2014",
+   "setting": "Probabilistic reward task, lab fMRI plus a large-scale replication",
+   "design": "Computational modelling of momentary happiness, with a large-scale replication",
+   "finding": "Momentary happiness was explained not by current earnings but by recent reward expectations and the prediction errors arising from them; the same influences accounted for striatal activity.",
+   "why_it_matters_for_readers": "Suggests why managing expectations matters for how good an outcome feels."
+  },
+  {
+   "doi": "10.1002/jcpy.1419",
+   "short_name": "Labelling something a 'surprise' can backfire",
+   "who_when": "Schumacher, Goukens, Geyskens & Nielsen, Journal of Consumer Psychology, 2025",
+   "setting": "Consumption experiences",
+   "design": "10 studies",
+   "finding": "Surprise labels boosted choice but could reduce actual consumption when the experience was not really different from usual, through a label–experience mismatch.",
+   "why_it_matters_for_readers": "Promising a surprise and failing to deliver one may be worse than saying nothing."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A large-scale replication with 18,420 participants confirmed that happiness tracks recent expectations and prediction errors, not current earnings",
+   "doi": "10.1073/pnas.1407535111",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 10 studies, labelling an ordinary experience a 'surprise' increased choice of it but could reduce how much people actually consumed",
+   "doi": "10.1002/jcpy.1419",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Outcomes differ from expectations in both magnitude and likelihood",
+    "doi": "10.1037/bul0000006",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "A promised surprise doesn't match the actual experience (label–experience mismatch), which can curtail consumption",
+    "doi": "10.1002/jcpy.1419",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Dopamine is the brain's 'pleasure chemical'.",
+   "reality": "The classic evidence links dopamine neuron firing to errors in predicting rewards, not to pleasure itself; see also the entry on wanting vs. liking.",
+   "doi": "10.1126/science.275.5306.1593",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "'Surprise and delight' always pays.",
+   "reality": "No commerce study in this record tests 'over-delivering'; one set of 10 studies found that labelling an ordinary experience a surprise can reduce consumption.",
+   "doi": "10.1002/jcpy.1419",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "An unexpected upgrade feels better than a booked one",
+   "A pay rise that's smaller than you hoped feels like a loss",
+   "A restaurant that over-hypes itself disappoints"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; not tested in a commerce field study in this record",
+  "points": [
+   "Surprise gifts and upgrades",
+   "Under-promising delivery times",
+   "'Surprise me' features in streaming apps"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when hype is setting your expectations: the gap, not the product, may drive how you feel."
+  ],
+  "evidence_note": "No study in this record tests this tip."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "The concept is descriptive neuroscience; ethical issues arise in applications such as engineered unpredictable rewards (MOT-07).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: multiple meta-analyses of human neural prediction-error signals (Sambrook & Goslin 2015; Fouragnan et al. 2018) plus a large-scale replication (Rutledge et al. 2014, N = 18,420). Not A: Route 1 needs a field/commerce study and none tests prediction errors in purchasing; the meta-analyses were not checked for bias correction.",
+  "grade_for_readers": "Strong neuroscience; the jump to marketing advice is mostly untested.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; no field/commerce study for Route 1"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/bul0000006",
+   "10.1002/hbm.24047",
+   "10.1016/j.neubiorev.2013.03.023",
+   "10.1038/s41386-021-01264-3"
+  ],
+  "replications": [
+   "10.1073/pnas.1407535111"
+  ],
+  "open_questions": [
+   "Do prediction errors explain real-world customer satisfaction and repeat purchase?",
+   "How do the learning (prediction-error) and wanting (incentive-salience) accounts of dopamine fit together?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.275.5306.1593",
+   "apa": "Schultz, W., Dayan, P., & Montague, P. R. (1997). A Neural Substrate of Prediction and Reward. Science, 275(5306), 1593–1599.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000006",
+   "apa": "Sambrook, T. D., & Goslin, J. (2015). A neural reward prediction error revealed by a meta-analysis of ERPs using great grand averages. Psychological Bulletin, 141(1), 213–235.",
+   "tier": 1,
+   "role": "meta-analysis (ERP)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/hbm.24047",
+   "apa": "Fouragnan, E., Retzler, C., & Philiastides, M. G. (2018). Separate neural representations of prediction error valence and surprise: Evidence from an fMRI meta‐analysis. Human Brain Mapping, 39(7), 2887–2906.",
+   "tier": 1,
+   "role": "meta-analysis (fMRI)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.neubiorev.2013.03.023",
+   "apa": "Garrison, J., Erdeniz, B., & Done, J. (2013). Prediction error in reinforcement learning: A meta-analysis of neuroimaging studies. Neuroscience & Biobehavioral Reviews, 37(7), 1297–1310.",
+   "tier": 1,
+   "role": "meta-analysis (neuroimaging)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1038/s41386-021-01264-3",
+   "apa": "Corlett, P. R., Mollick, J. A., & Kober, H. (2022). Meta-analysis of human prediction error for incentives, perception, cognition, and action. Neuropsychopharmacology, 47(7), 1339–1349.",
+   "tier": 1,
+   "role": "meta-analysis (human prediction error)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1073/pnas.1407535111",
+   "apa": "Rutledge, R. B., Skandali, N., Dayan, P., & Dolan, R. J. (2014). A computational and neural model of momentary subjective well-being. Proceedings of the National Academy of Sciences, 111(33), 12252–12257.",
+   "tier": 1,
+   "role": "large-scale replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1419",
+   "apa": "Schumacher, A., Goukens, C., Geyskens, K., & Nielsen, J. H. (2025). Revisiting surprise appeals: How surprise labeling curtails consumption. Journal of Consumer Psychology, 35(2), 238–259.",
+   "tier": 1,
+   "role": "commerce experiments (surprise labelling)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.1407535111",
+   "why": "Open-access paper linking happiness to expectations"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Schultz et al. (1997) classic monkey/juice description is from memory: verify against the full text before narrating it",
+   "Garrison et al. (2013) and Corlett et al. (2022) meta-analyses have no abstract: read to confirm they support the RPE account",
+   "Check whether the Rutledge et al. (2014) replication was via a smartphone app (recalled from memory)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

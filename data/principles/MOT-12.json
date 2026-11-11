@@ -1,0 +1,324 @@
+{
+ "id": "MOT-12",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "When Rewards Backfire",
+  "display_subtitle": "How paying for something people enjoy can make them enjoy it less",
+  "scientific_name": "Overjustification effect",
+  "aliases": [
+   "undermining effect",
+   "crowding out",
+   "hidden cost of reward",
+   "motivation crowding"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Intrinsic motivation and autonomy",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-11",
+    "name": "Self-determination theory",
+    "relationship": "SDT's cognitive evaluation theory is the main account of when rewards undermine motivation."
+   },
+   {
+    "id": "MOT-19",
+    "name": "Gamification",
+    "relationship": "Points and badges are extrinsic rewards that could, in principle, crowd out interest."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Reward people for doing something they already enjoy and, once the reward stops, they may do it less than before.",
+  "plain_definition": "When people get an expected, tangible reward for an activity they already find interesting, they can come to see the activity as 'work for pay'. When the reward is taken away, their interest can drop below where it started. Praise, by contrast, tends to boost interest.",
+  "technical_definition": "A decrease in intrinsic interest in an activity after a person is induced to engage in it as an explicit means to an extrinsic goal (Lepper, Greene & Nisbett, 1973). Meta-analytically, expected tangible rewards contingent on engagement, completion or performance undermine free-choice intrinsic motivation (Deci, Koestner & Ryan, 1999), although the size and generality of the effect are disputed.",
+  "word_count_target": 1400
+ },
+ "why_it_happens": {
+  "explanation": "One explanation, from self-perception theory, is that we infer our own motives from our behaviour: 'I did it for the reward, so I must not really like it'. Self-determination theory adds that rewards can feel controlling, which undermines our sense of autonomy. Positive feedback, which signals competence rather than control, tends to have the opposite effect.",
+  "sources": [
+   "10.1037/h0035519",
+   "10.1037/0033-2909.125.6.627"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0035519",
+  "headline": "The Good Player Award",
+  "who_when": "Mark Lepper, David Greene and Richard Nisbett, Journal of Personality and Social Psychology, 1973",
+  "what_they_did": "A field experiment with children who already showed interest in a drawing activity. Some agreed to draw in order to get an award (expected award); some got the award as a surprise (unexpected award); some got nothing.",
+  "what_they_found": [
+   "Children in the expected-award condition later showed less intrinsic interest in the activity than children in the unexpected-award or no-award conditions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The activity (felt-tip drawing), the 'Good Player' certificate and the preschool setting are from memory; the abstract says only 'target activity' and 'extrinsic reward'."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0033-2909.125.6.627",
+   "short_name": "The 128-study meta-analysis",
+   "who_when": "Deci, Koestner & Ryan, Psychological Bulletin, 1999",
+   "setting": "Laboratory experiments",
+   "design": "Meta-analysis of 128 studies",
+   "finding": "Engagement-, completion- and performance-contingent rewards significantly undermined free-choice intrinsic motivation (d = -0.40, -0.36, -0.28); positive feedback enhanced it (d = 0.33).",
+   "why_it_matters_for_readers": "The strongest case that tangible, expected rewards can undermine interest."
+  },
+  {
+   "doi": "10.3102/00346543064003363",
+   "short_name": "The sceptical meta-analysis",
+   "who_when": "Cameron & Pierce, Review of Educational Research, 1994",
+   "setting": "Experimental studies",
+   "design": "Meta-analysis of 96 between-groups experiments",
+   "finding": "Overall, reward did not decrease intrinsic motivation; verbal praise increased it; the only negative effect was a minimal one when expected tangible rewards were given simply for doing a task.",
+   "why_it_matters_for_readers": "The debate is real: the effect is narrower than pop psychology suggests."
+  },
+  {
+   "doi": "10.1287/isre.2017.0750",
+   "short_name": "Paying for online reviews",
+   "who_when": "Khern-am-nuai, Kannan & Ghasemkhani, Information Systems Research, 2018",
+   "setting": "Online review platform vs Amazon.com",
+   "design": "Natural experiment (difference-in-differences) when a platform suddenly began paying for reviews",
+   "finding": "Reviews became more positive but lower in quality; existing reviewers participated less after monetary incentives were introduced.",
+   "why_it_matters_for_readers": "A real-world case consistent with crowding out among people who were already contributing for free."
+  },
+  {
+   "doi": "10.1162/003355300554917",
+   "short_name": "Pay enough or don't pay at all",
+   "who_when": "Gneezy & Rustichini, Quarterly Journal of Economics, 2000",
+   "setting": "Experiments on performance",
+   "design": "Experiments comparing no pay with small and larger payments",
+   "finding": "Offering money did not always help: participants offered monetary incentives sometimes performed worse than those offered nothing, although larger amounts beat smaller ones.",
+   "why_it_matters_for_readers": "Small rewards can be worse than none."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 128 studies, expected tangible rewards undermined free-choice interest (d = -0.40 for engagement-contingent rewards), while positive feedback increased it (d = 0.33)",
+   "doi": "10.1037/0033-2909.125.6.627",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 96 experiments concluded that, overall, reward does not decrease intrinsic motivation",
+   "doi": "10.3102/00346543064003363",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 183 samples (N = 212,468), intrinsic motivation still predicted performance when incentives were present",
+   "doi": "10.1037/a0035661",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Rewards are tangible and expected, especially for simply engaging in or completing a task",
+    "doi": [
+     "10.1037/0033-2909.125.6.627",
+     "10.3102/00346543064003363"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The people rewarded are children rather than college students",
+    "doi": "10.1037/0033-2909.125.6.627",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Incentives are directly tied to performance ('crowding out' of intrinsic motivation's role)",
+    "doi": "10.1037/a0035661",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The reward is unexpected",
+    "doi": "10.1037/h0035519",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The reward is verbal praise or positive feedback, which increases interest",
+    "doi": [
+     "10.1037/0033-2909.125.6.627",
+     "10.3102/00346543064003363"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Rewards always kill motivation.",
+   "reality": "The undermining effect is specific to expected tangible rewards; positive feedback increases interest, and one meta-analysis found no overall decrease from reward.",
+   "doi": [
+    "10.1037/0033-2909.125.6.627",
+    "10.3102/00346543064003363"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The question is settled.",
+   "reality": "Meta-analyses have reached 'dramatically opposed' conclusions; commentators disagree on which review is right.",
+   "doi": "10.1037/0033-2909.125.6.669",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Paying children to read",
+   "Volunteers who lose interest once a small stipend is introduced",
+   "Paid online reviews"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; the review-platform case is from Khern-am-nuai et al. (2018)",
+  "points": [
+   "Deciding whether to pay for reviews or user content",
+   "Using recognition and feedback rather than cash for community contributors",
+   "Designing loyalty perks that don't feel like payment for something customers already enjoy"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you use rewards to motivate yourself or your children, prefer praise and unexpected treats over 'do X, get Y' deals for things already enjoyed."
+  ],
+  "evidence_note": "Consistent with the meta-analyses above, but not tested as advice."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Paid reviews raise separate disclosure issues (incentivised reviews must be disclosed in many jurisdictions).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: 1 large meta-analysis supporting the effect (Deci, Koestner & Ryan 1999, 128 studies) plus an original field experiment (Lepper et al. 1973) and a commerce natural experiment (Khern-am-nuai et al. 2018). Not A: a competing meta-analysis (Cameron & Pierce 1994) and comment (Eisenberger, Pierce & Cameron 1999) dispute the effect's generality, and no bias-corrected estimate was verified. Not C: the disagreement concerns scope; both meta-analyses find a negative effect for expected tangible rewards.",
+  "grade_for_readers": "Good evidence that expected, tangible rewards can undermine interest, but the effect is narrower than often claimed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analysis plus commerce field evidence, with a published counter-meta-analysis"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.125.6.627",
+   "10.3102/00346543064003363",
+   "10.1037/a0035661"
+  ],
+  "replications": [
+   "10.1287/isre.2017.0750"
+  ],
+  "open_questions": [
+   "Do the meta-analytic effects survive modern publication-bias correction?",
+   "How common is crowding out in commerce settings such as paid reviews or loyalty schemes?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0035519",
+   "apa": "Lepper, M. R., Greene, D., & Nisbett, R. E. (1973). Undermining children's intrinsic interest with extrinsic reward: A test of the \"overjustification\" hypothesis. Journal of Personality and Social Psychology, 28(1), 129–137.",
+   "tier": 1,
+   "role": "origin (field experiment)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.125.6.627",
+   "apa": "Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychological Bulletin, 125(6), 627–668.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3102/00346543064003363",
+   "apa": "Cameron, J., & Pierce, W. D. (1994). Reinforcement, Reward, and Intrinsic Motivation: A Meta-Analysis. Review of Educational Research, 64(3), 363–423.",
+   "tier": 1,
+   "role": "meta-analysis (critique)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.125.6.677",
+   "apa": "Eisenberger, R., Pierce, W. D., & Cameron, J. (1999). Effects of reward on intrinsic motivation—Negative, neutral, and positive: Comment on Deci, Koestner, and Ryan (1999). Psychological Bulletin, 125(6), 677–691.",
+   "tier": 1,
+   "role": "critique (comment)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1037/0033-2909.125.6.669",
+   "apa": "Lepper, M. R., Henderlong, J., & Gingras, I. (1999). Understanding the effects of extrinsic rewards on intrinsic motivation—Uses and abuses of meta-anlysis: Comment on Deci, Koestner, and Ryan (1999). Psychological Bulletin, 125(6), 669–676.",
+   "tier": 1,
+   "role": "comment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0035661",
+   "apa": "Cerasoli, C. P., Nicklin, J. M., & Ford, M. T. (2014). Intrinsic motivation and extrinsic incentives jointly predict performance: A 40-year meta-analysis. Psychological Bulletin, 140(4), 980–1008.",
+   "tier": 1,
+   "role": "meta-analysis (incentives and performance)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/003355300554917",
+   "apa": "Gneezy, U., & Rustichini, A. (2000). Pay Enough or Don't Pay at All*. Quarterly Journal of Economics, 115(3), 791–810.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/isre.2017.0750",
+   "apa": "Khern-am-nuai, W., Kannan, K., & Ghasemkhani, H. (2018). Extrinsic versus Intrinsic Rewards for Contributing Reviews in an Online Platform. Information Systems Research, 29(4), 871–892.",
+   "tier": 1,
+   "role": "commerce natural experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1162/003355300554917",
+   "why": "Open-access, short and readable economics experiments"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Classic-study details (felt-tip markers, 'Good Player Award', preschool) are unverified-memory: check Lepper et al. (1973) full text",
+   "Eisenberger, Pierce & Cameron (1999) comment has no abstract: read to summarise the critique accurately",
+   "Read Gneezy & Rustichini (2000) full text (open access) for the exact tasks before describing them",
+   "Search for a recent bias-corrected meta-analysis of the undermining effect"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

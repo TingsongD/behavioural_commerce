@@ -1,0 +1,330 @@
+{
+ "id": "MOT-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Slot-Machine Pull",
+  "display_subtitle": "Why unpredictable rewards keep us coming back",
+  "scientific_name": "Variable-ratio reinforcement",
+  "aliases": [
+   "intermittent reinforcement",
+   "variable reward",
+   "partial reinforcement",
+   "motivating-uncertainty effect",
+   "reinforcing-uncertainty effect"
+  ],
+  "naming_note": "The behaviourist term comes from animal research; the consumer evidence is mostly on 'uncertain incentives'."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-08",
+    "name": "Reward prediction error",
+    "relationship": "The neural learning signal that makes unexpected rewards so potent."
+   },
+   {
+    "id": "MOT-06",
+    "name": "Curiosity / information gap",
+    "relationship": "Not knowing what you'll get creates a curiosity itch."
+   },
+   {
+    "id": "MOT-16",
+    "name": "Hook model (excluded)",
+    "relationship": "The 'variable reward' step of the Hook model rests on this research."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A reward you might get can be more motivating than one you're sure to get, even when the sure thing is worth more.",
+  "plain_definition": "When rewards arrive unpredictably, rather than every time, people (and animals) can keep going longer and try harder. Consumer studies find people will put in more effort, and repeat purchases more, for an uncertain reward than for a certain one of higher value.",
+  "technical_definition": "In operant conditioning, a variable-ratio schedule delivers reinforcement after an unpredictable number of responses (Ferster & Skinner, 1957). In consumer research, the motivating-uncertainty effect (Shen, Fishbach & Hsee, 2015) and the reinforcing-uncertainty effect (Shen, Hsee & Talloen, 2019) describe greater effort and repetition for uncertain than for certain incentives.",
+  "word_count_target": 1300
+ },
+ "why_it_happens": {
+  "explanation": "In consumer studies, the uncertainty itself seems to be part of the fun. Shen and colleagues found that when people focus on the process of chasing a reward, uncertainty produces excitement, which boosts motivation. A follow-up found that finding out what you got works like a reward in its own right: the extra repetition happened only when the uncertainty was resolved straight away.",
+  "sources": [
+   "10.1086/679418",
+   "10.1093/jcr/ucy062"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/10627-000",
+  "headline": "Pigeons, levers and schedules",
+  "who_when": "Charles Ferster and B. F. Skinner, Schedules of Reinforcement (book), 1957",
+  "what_they_did": "UNVERIFIED (book; no abstract): systematically compared how animals respond under different reward schedules, including fixed and variable ratio schedules.",
+  "what_they_found": [
+   "UNVERIFIED: variable-ratio schedules produced high, steady response rates. This is the textbook summary and must be checked against the book or a scholarly secondary source."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything in this block."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/679418",
+   "short_name": "Uncertain rewards motivate more",
+   "who_when": "Shen, Fishbach & Hsee, Journal of Consumer Research, 2015",
+   "setting": "Experiments with real rewards",
+   "design": "Four studies comparing an uncertain reward (50% chance of $2, 50% chance of $1) with a certain, higher-value reward ($2)",
+   "finding": "People invested more effort, time and money to qualify for the uncertain reward, but only when focused on the process of pursuing the reward rather than on the reward itself.",
+   "why_it_matters_for_readers": "Explains why 'mystery discounts' can beat a guaranteed better deal."
+  },
+  {
+   "doi": "10.1093/jcr/ucy062",
+   "short_name": "Uncertain discounts bring people back",
+   "who_when": "Shen, Hsee & Talloen, Journal of Consumer Research, 2019",
+   "setting": "Lab and field settings with real consequences",
+   "design": "Four experiments on repeating a behaviour (e.g. a purchase) after an incentive",
+   "finding": "People repeated a behaviour more when its incentive was uncertain than when it was certain, even when the certain incentive was financially better; the effect required immediate resolution of the uncertainty.",
+   "why_it_matters_for_readers": "Directly relevant to scratch-card discounts and 'spin to win' offers."
+  },
+  {
+   "doi": "10.1080/14459795.2021.1914705",
+   "short_name": "Loot boxes and problem gambling",
+   "who_when": "Garea et al., International Gambling Studies, 2021",
+   "setting": "Video-game loot boxes (paid randomised rewards)",
+   "design": "Meta-analysis of 15 studies (problem gambling) and 7 studies (excessive gaming)",
+   "finding": "Loot-box spending correlated with problem-gambling symptoms (r = 0.26) and excessive gaming (r = 0.25); trim-and-fill increased the gambling association to r = 0.37.",
+   "why_it_matters_for_readers": "Randomised paid rewards are linked to gambling problems, though the studies are correlational."
+  },
+  {
+   "doi": "10.1037/bne0000121",
+   "short_name": "Partial reinforcement isn't always stronger",
+   "who_when": "Grady et al., Behavioral Neuroscience, 2016",
+   "setting": "Human fear conditioning (skin conductance)",
+   "design": "Four groups with continuous or partial pairings during acquisition",
+   "finding": "Partial pairing alone did not produce a strong conditioned response by the end of acquisition; partial followed by continuous pairing gave both strong conditioning and slower extinction.",
+   "why_it_matters_for_readers": "Unpredictable reinforcement is not a magic bullet: in humans the details of the schedule matter."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "People worked harder for a 50% chance of $2 (otherwise $1) than for a guaranteed $2, when focused on the chase",
+   "doi": "10.1086/679418",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 15 studies, loot-box spending correlated with problem-gambling symptoms at r = 0.26 (r = 0.37 after trim-and-fill)",
+   "doi": "10.1080/14459795.2021.1914705",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a survey of 1155 adolescents, the link between loot-box spending and problem gambling was more than twice as strong as in adults",
+   "doi": "10.1098/rsos.190049",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People focus on the process of pursuing the reward rather than the reward itself",
+    "doi": "10.1086/679418",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The uncertainty is resolved immediately, and only after people have started repeating the behaviour",
+    "doi": "10.1093/jcr/ucy062",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People focus on the outcome (the reward itself)",
+    "doi": "10.1086/679418",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Resolution of the uncertainty is delayed",
+    "doi": "10.1093/jcr/ucy062",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In human fear conditioning, purely partial pairing weakened acquisition",
+    "doi": "10.1037/bne0000121",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Loot boxes have been proven to cause gambling problems.",
+   "reality": "The meta-analytic evidence shows a reliable correlation, not proof of cause; the authors of a large adolescent survey note that loot boxes either cause problem gambling or let companies profit from it.",
+   "doi": [
+    "10.1080/14459795.2021.1914705",
+    "10.1098/rsos.190049"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Unpredictable rewards always beat predictable ones.",
+   "reality": "The consumer effect appears only under specific conditions: focus on the process, and immediate resolution of the uncertainty.",
+   "doi": [
+    "10.1086/679418",
+    "10.1093/jcr/ucy062"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Slot machines and scratch cards",
+   "Refreshing a social feed for new likes",
+   "Mystery discounts and 'spin the wheel' pop-ups",
+   "Loot boxes and gacha games"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; uncertain incentives are tested in the consumer studies above",
+  "points": [
+   "Randomised discounts or prize draws at checkout",
+   "Surprise rewards in loyalty apps",
+   "Paid loot boxes in games"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare the expected value: a guaranteed $2 off beats a coin-flip between $1 and $2.",
+   "Set a spending cap before opening paid randomised rewards, and keep track of the total."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Paid randomised rewards (loot boxes) are regulated or restricted in some jurisdictions because of links with problem gambling, especially among young people. See dark-pattern entries for engagement loops.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent-ish peer-reviewed consumer studies (Shen, Fishbach & Hsee 2015; Shen, Hsee & Talloen 2019, including a field setting) supporting greater motivation from uncertain incentives, with known moderators. Not A: both share an author; the loot-box meta-analysis (Garea et al. 2021) is correlational and about harms, not the reinforcement effect; human partial-reinforcement evidence is mixed (Grady et al. 2016). The v0.1 'A (lab)' rested on animal work in a book (Ferster & Skinner 1957, Tier 2).",
+  "grade_for_readers": "Good evidence that uncertain rewards can motivate people more than certain ones, under specific conditions.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory (animal lab work)"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; human/consumer Tier 1 evidence only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/14459795.2021.1914705"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Has the motivating-uncertainty effect been replicated by independent labs?",
+   "Do loot boxes cause gambling problems, or attract people who already have them?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/10627-000",
+   "apa": "Ferster, C. B., & Skinner, B. F. (1957). Schedules of reinforcement. .",
+   "tier": 2,
+   "role": "origin (book)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/679418",
+   "apa": "Shen, L., Fishbach, A., & Hsee, C. K. (2015). The Motivating-Uncertainty Effect: Uncertainty Increases Resource Investment in the Process of Reward Pursuit. Journal of Consumer Research, 41(5), 1301–1315.",
+   "tier": 1,
+   "role": "consumer experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucy062",
+   "apa": "Shen, L., Hsee, C. K., & Talloen, J. H. (2019). The Fun and Function of Uncertainty: Uncertain Incentives Reinforce Repetition Decisions. Journal of Consumer Research, 46(1), 69–81.",
+   "tier": 1,
+   "role": "consumer experiments (lab and field)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/14459795.2021.1914705",
+   "apa": "Garea, S. S., Drummond, A., Sauer, J. D., Hall, L. C., & Williams, M. N. (2021). Meta-analysis of the relationship between problem gambling, excessive gaming and loot box spending. International Gambling Studies, 21(3), 460–479.",
+   "tier": 1,
+   "role": "meta-analysis (loot boxes and problem gambling)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1098/rsos.190049",
+   "apa": "Zendle, D., Meyer, R., & Over, H. (2019). Adolescents and loot boxes: links with problem gambling and motivations for purchase. Royal Society Open Science, 6(6), 190049.",
+   "tier": 1,
+   "role": "large survey",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bne0000121",
+   "apa": "Grady, A. K., Bowen, K. H., Hyde, A. T., Totsch, S. K., & Knight, D. C. (2016). Effect of continuous and partial reinforcement on the acquisition and extinction of human conditioned fear. Behavioral Neuroscience, 130(1), 36–43.",
+   "tier": 1,
+   "role": "boundary condition (human partial reinforcement)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jebo.2014.01.006",
+   "apa": "Hogarth, R. M., & Villeval, M. C. (2014). Ambiguous incentives and the persistence of effort: Experimental evidence. Journal of Economic Behavior & Organization, 100, 1–19.",
+   "tier": 1,
+   "role": "related experiment (intermittent incentives)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified; no abstract"
+  },
+  {
+   "doi": "10.2307/1423085",
+   "apa": "Pittenger, D. J., Pavlik, W. B., Flora, S. R., & Kontos, J. (1988). Analysis of the Partial Reinforcement Extinction Effect in Humans as a Function of Sequence of Reinforcement Schedules. The American Journal of Psychology, 101(3), 371.",
+   "tier": 1,
+   "role": "related experiment (human partial-reinforcement extinction effect)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/679418",
+   "why": "Open-access paper on why uncertain rewards motivate"
+  },
+  {
+   "doi": "10.1080/14459795.2021.1914705",
+   "why": "Open-access meta-analysis on loot boxes"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Ferster & Skinner (1957) is a book (APA PsycBooks DOI): the classic-study description is unverified-memory; check against the book or a scholarly review",
+   "Hogarth & Villeval (2014) and Pittenger et al. (1988) have no usable abstract: read to see whether human intermittent-reinforcement persistence findings support or qualify the record",
+   "Search for an independent replication of Shen, Fishbach & Hsee (2015)",
+   "Confirm from Shen, Hsee & Talloen (2019) full text what the field setting was"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

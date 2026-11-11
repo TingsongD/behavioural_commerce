@@ -1,0 +1,245 @@
+{
+ "id": "TIM-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The \"Two Systems\" Brain Story of Impatience",
+  "display_subtitle": "Is there a \"now\" circuit and a \"later\" circuit in the brain?",
+  "scientific_name": "β–δ neural systems (dual-system account of intertemporal choice)",
+  "aliases": [
+   "beta-delta neural systems",
+   "limbic vs prefrontal valuation"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Time & self-control",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "The behaviour this neural account tries to explain."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A famous brain-scan study suggested an emotional \"now\" system battles a patient \"later\" system; later work found a single valuation system instead.",
+  "plain_definition": "In 2004, researchers reported that brain areas linked to emotion and reward light up for rewards available right now, while planning areas respond to all choices. Other researchers then found the same reward areas tracked the value of both immediate and delayed rewards, challenging the \"two systems\" story.",
+  "technical_definition": "The hypothesis that the β (immediacy) and δ (exponential) components of quasi-hyperbolic discounting map onto separate neural systems: limbic/paralimbic areas preferentially activated by immediately available rewards and lateral prefrontal/parietal areas engaged by all intertemporal choices (McClure et al., 2004).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "On the two-systems view, impatience comes from a reward system that reacts strongly to \"now\", competing with a deliberative system. On the rival view, one valuation network computes how much each option is worth to you, near or far, and impatience is just how steeply that value falls with delay.",
+  "sources": [
+   "10.1126/science.1100907",
+   "10.1152/jn.00177.2009"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.1100907",
+  "headline": "Separate neural systems for now and later",
+  "who_when": "Samuel McClure, David Laibson, George Loewenstein and Jonathan Cohen, Science, 2004",
+  "what_they_did": "Used fMRI while participants chose between monetary rewards available at different delays.",
+  "what_they_found": [
+   "Limbic areas linked to the midbrain dopamine system were preferentially activated by choices involving immediately available rewards.",
+   "Lateral prefrontal and posterior parietal cortex were engaged by all intertemporal choices regardless of delay.",
+   "Greater relative fronto-parietal activity went with choosing the longer-term option."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample size and statistics."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1523/jneurosci.4246-06.2007",
+   "short_name": "Juice now or juice later",
+   "who_when": "McClure, Ericson, Laibson, Loewenstein & Cohen, Journal of Neuroscience, 2007",
+   "setting": "fMRI with thirsty participants",
+   "design": "Choices between small drinks delivered minutes apart",
+   "finding": "Extended the 2004 pattern to primary rewards: limbic activation was greater for choices involving an immediate reward, and relative activation predicted choice.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Same team, same pattern with drinks instead of money."
+  },
+  {
+   "doi": "10.1152/jn.00177.2009",
+   "short_name": "The challenge: a single valuation system",
+   "who_when": "Kable & Glimcher, Journal of Neurophysiology, 2010",
+   "setting": "Behavioural and fMRI experiments",
+   "design": "Tests of the separate-systems hypothesis",
+   "finding": "Results were inconsistent with the separate-systems hypothesis: activity in ventral striatum, medial prefrontal and posterior cingulate cortex did not track whether an immediate reward was present, but correlated with the subjective value of both immediate and delayed rewards. Subjects did not necessarily show the predicted preference reversals.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The tidy \"impulsive brain vs rational brain\" story is contested."
+  },
+  {
+   "doi": "10.1523/jneurosci.3489-09.2009",
+   "short_name": "A common currency of value",
+   "who_when": "Peters & Büchel, Journal of Neuroscience, 2009",
+   "setting": "fMRI of delayed and risky choices",
+   "design": "Comparison of valuation for delayed vs probabilistic rewards",
+   "finding": "Ventral striatum and orbitofrontal cortex coded subjective value regardless of whether rewards were delayed or risky, alongside some domain-specific regions.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Supports a shared valuation network rather than a dedicated \"now\" system."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Comparing choices that include an immediate reward with choices between two delayed rewards (the McClure design)",
+    "doi": [
+     "10.1126/science.1100907",
+     "10.1523/jneurosci.4246-06.2007"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Analyses that model each option's subjective value: reward-area activity tracks value for both immediate and delayed options",
+    "doi": "10.1152/jn.00177.2009",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Impulse buying is your \"limbic brain\" overpowering your \"rational brain\".",
+   "reality": "The two-systems account is contested: other fMRI work found the same regions encode the value of both immediate and delayed rewards.",
+   "doi": [
+    "10.1152/jn.00177.2009",
+    "10.1523/jneurosci.3489-09.2009"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "The pull of an \"available today\" banner"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative (neuromarketing claims based on this work are not supported by these studies)",
+  "points": [
+   "Neuromarketing pitches that cite \"limbic\" responses to instant offers"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance",
+  "tips": [
+   "Be sceptical of brain-based sales claims; the science is unsettled."
+  ],
+  "evidence_note": "Editorial."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Overstated neuroscience claims in marketing are a reader-protection issue, not a regulatory one.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: Tier 1 support from one research group (McClure et al. 2004, 2007), directly contested by independent fMRI evidence for a single valuation system (Kable & Glimcher 2010; Peters & Büchel 2009). No meta-analysis verified.",
+  "grade_for_readers": "An influential but disputed account of how the brain handles \"now vs later\".",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "independent evidence contradicts the separate-systems hypothesis"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1523/jneurosci.4246-06.2007"
+  ],
+  "open_questions": [
+   "Is there a neuroimaging meta-analysis that adjudicates the two accounts?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.1100907",
+   "apa": "McClure, S. M., Laibson, D. I., Loewenstein, G., & Cohen, J. D. (2004). Separate Neural Systems Value Immediate and Delayed Monetary Rewards. Science, 306(5695), 503–507.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1523/jneurosci.4246-06.2007",
+   "apa": "McClure, S. M., Ericson, K. M., Laibson, D. I., Loewenstein, G., & Cohen, J. D. (2007). Time Discounting for Primary Rewards. The Journal of Neuroscience, 27(21), 5796–5804.",
+   "tier": 1,
+   "role": "extension (same group)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1152/jn.00177.2009",
+   "apa": "Kable, J. W., & Glimcher, P. W. (2010). An “As Soon As Possible” Effect in Human Intertemporal Decision Making: Behavioral Evidence and Neural Mechanisms. Journal of Neurophysiology, 103(5), 2513–2531.",
+   "tier": 1,
+   "role": "critique / conflicting evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1523/jneurosci.3489-09.2009",
+   "apa": "Peters, J., & Büchel, C. (2009). Overlapping and Distinct Neural Systems Code for Subjective Value during Intertemporal and Risky Decision Making. The Journal of Neuroscience, 29(50), 15727–15734.",
+   "tier": 1,
+   "role": "conflicting evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/nn2007",
+   "apa": "Kable, J. W., & Glimcher, P. W. (2007). The neural correlates of subjective value during intertemporal choice. Nature Neuroscience, 10(12), 1625–1633.",
+   "tier": 1,
+   "role": "conflicting evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  },
+  {
+   "doi": "10.1257/aer.97.2.142",
+   "apa": "Glimcher, P. W., Kable, J., & Louie, K. (2007). Neuroeconomic Studies of Impulsivity: Now or Just as Soon as Possible? American Economic Review, 97(2), 142–147.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not used for claims; abstract is bibliographic only"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1152/jn.00177.2009",
+   "why": "Open-access paper presenting the alternative view"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Kable & Glimcher (2007) Nature Neuroscience (open access) for the original single-system evidence",
+   "Search for a coordinate-based neuroimaging meta-analysis of intertemporal choice (\"neuroimaging meta-analysis delay discounting intertemporal choice\" found none suitable)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

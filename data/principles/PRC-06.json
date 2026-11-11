@@ -1,0 +1,339 @@
+{
+ "id": "PRC-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Mental Accounting",
+  "display_subtitle": "Why a dollar of 'fun money' isn't the same as a dollar of rent money",
+  "scientific_name": "Mental accounting",
+  "aliases": [
+   "mental budgeting",
+   "non-fungibility of money",
+   "earmarking",
+   "labelling effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-05",
+    "name": "Transaction utility",
+    "relationship": "One component of the mental-accounting model."
+   },
+   {
+    "id": "PRC-07",
+    "name": "Pain of paying",
+    "relationship": "Double-entry mental accounting links payments to consumption."
+   },
+   {
+    "id": "PRC-11",
+    "name": "Medium maximization",
+    "relationship": "Points and currencies create their own accounts."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We sort money into mental jars (rent, treats, gas, gifts) and treat each jar differently, even though a dollar is a dollar.",
+  "plain_definition": "Economics assumes money is interchangeable. People don't behave that way. We set budgets for categories, label money by where it came from, and spend it according to the label. That's why a windfall gets splurged and why people buy cheaper gasoline when gas prices rise even if they're no poorer overall.",
+  "technical_definition": "Mental accounting is the set of cognitive operations people use to organise, evaluate and track financial activities, including coding gains and losses, assigning expenditures to budget categories, and treating money as non-fungible across accounts.",
+  "word_count_target": 1600
+ },
+ "why_it_happens": {
+  "explanation": "Keeping mental budgets is a simple way to control spending without tracking everything. But it makes money non-fungible: funds labelled for one purpose aren't freely moved to another, so spending in a category depends on that category's budget rather than on total wealth.",
+  "sources": [
+   "10.1287/mksc.4.3.199",
+   "10.1086/209465"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mksc.4.3.199",
+  "headline": "Thaler's mental accounting",
+  "who_when": "Richard Thaler, Marketing Science, 1985",
+  "what_they_did": "Built a model of consumer choice combining the prospect-theory value function, transaction utility and household budgeting.",
+  "what_they_found": [
+   "Characterised mental accounting as the coding of gains and losses, the evaluation of purchases, and household budgeting.",
+   "Derived implications for marketing and pricing."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/jcr/ucag022",
+   "short_name": "21-country replication",
+   "who_when": "Priolo, Stablum, … Rubaltelli, Journal of Consumer Research, 2026",
+   "setting": "Participants in 21 countries",
+   "design": "Large-scale multi-country test of classic mental-accounting scenarios with hierarchical Bayesian meta-analyses",
+   "finding": "Mental-accounting effects were replicable, robust and generalisable: a 100% replication rate in pooled analyses and 90.5% (133/147 effects) in unpooled analyses. Effects were weaker in lower-income countries.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "5,589 participants from 21 countries",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "90.5% of 147 country-level effects replicated (133/147)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "One of the strongest replication records of any behavioural-economics idea."
+  },
+  {
+   "doi": "10.1093/qje/qjt018",
+   "short_name": "Gas money",
+   "who_when": "Hastings & Shapiro, Quarterly Journal of Economics, 2013",
+   "setting": "US gasoline purchases",
+   "design": "Panel microdata on gasoline purchases",
+   "finding": "When gasoline prices rose, consumers switched to lower-octane gasoline far more than income effects can explain, rejecting the idea that 'gas money' is fungible with other income. A simple category-budgeting model fit the data well.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Real-world, real-money evidence that people budget by category."
+  },
+  {
+   "doi": "10.1093/jeea/jvw007",
+   "short_name": "Labels change spending",
+   "who_when": "Abeler & Marklein, Journal of the European Economic Association, 2017",
+   "setting": "Field evidence plus incentivised lab experiment",
+   "design": "Attached a label to part of subjects' budgets",
+   "finding": "Many subjects did not treat money as fungible: when part of a budget was labelled, they changed consumption according to the label. Subjects with lower cognitive ability were more likely to violate fungibility.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why labelled benefits and gift cards change what people buy."
+  },
+  {
+   "doi": "10.1086/209465",
+   "short_name": "Mental budgets",
+   "who_when": "Heath & Soll, Journal of Consumer Research, 1996",
+   "setting": "Consumer studies",
+   "design": "Three studies",
+   "finding": "Consumers set budgets and track expenses against them, which can lead to under-consumption; purchases typical of a category reduce spending in that category.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Budgets help control spending but can also stop you buying things you'd value."
+  },
+  {
+   "doi": "10.1098/rsos.250979",
+   "short_name": "Registered replication of Thaler (1999)",
+   "who_when": "Li & Feldman, Royal Society Open Science, 2025",
+   "setting": "Online US sample",
+   "design": "Registered Report replicating 17 classic problems",
+   "finding": "Mostly successful: 11 of 17 problems supported, three mixed, three not supported.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "11 of 17 problems supported",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Not every classic example holds, even if the overall idea does."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 5,589 participants in 21 countries, 133 of 147 mental-accounting effects replicated (90.5%)",
+   "doi": "10.1093/jcr/ucag022",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A registered replication supported 11 of 17 classic mental-accounting problems",
+   "doi": "10.1098/rsos.250979",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Purchases are highly typical of a budget category",
+    "doi": "10.1086/209465",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Money carries an explicit label",
+    "doi": "10.1093/jeea/jvw007",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People have lower cognitive ability (more likely to violate fungibility)",
+    "doi": "10.1093/jeea/jvw007",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Higher-income countries (effects were weaker in lower-income countries)",
+    "doi": "10.1093/jcr/ucag022",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Some individual textbook scenarios did not replicate",
+    "doi": "10.1098/rsos.250979",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Lower-income countries showed weaker effects",
+    "doi": "10.1093/jcr/ucag022",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Mental accounting is just a quirky lab finding.",
+   "reality": "It replicated across 21 countries and shows up in real gasoline purchases.",
+   "doi": [
+    "10.1093/jcr/ucag022",
+    "10.1093/qje/qjt018"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Mental budgets are always irrational.",
+   "reality": "Budgeting is a self-control tool; its cost is that it can cause over- or under-consumption in a category.",
+   "doi": "10.1086/209465",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Spending a tax refund on a treat",
+   "Keeping a 'holiday fund' while carrying credit-card debt",
+   "Gift cards that get spent on things you'd never buy with cash"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Gift cards and store credit",
+   "Positioning products as 'fun money' or 'treat yourself' purchases",
+   "Holiday budgets and savings pots in banking apps"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before spending a windfall, ask what you'd do with the same amount from your salary.",
+   "Check whether a 'savings pot' is costing you interest on debt elsewhere."
+  ],
+  "evidence_note": "No study in this record tests these tips; budgeting itself can be a useful self-control tool."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mental-accounting framing is lawful. It becomes a concern only when combined with misleading claims. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 1: a large multi-country replication with near-universal replication of effects (Priolo et al. 2026, 21 countries) plus real-money field evidence (Hastings & Shapiro 2013; Abeler & Marklein 2017). A registered replication of Thaler (1999) was mostly, not fully, successful (Li & Feldman 2025).",
+  "grade_for_readers": "Strong, well-replicated evidence, including real purchases.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "A",
+    "basis": "Route 1: multi-country replication + field evidence"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1093/jcr/ucag022",
+   "10.1098/rsos.250979"
+  ],
+  "open_questions": [
+   "Why are effects weaker in lower-income countries?",
+   "Which specific scenarios fail to replicate, and why?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mksc.4.3.199",
+   "apa": "Thaler, R. (1985). Mental Accounting and Consumer Choice. Marketing Science, 4(3), 199–214.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209465",
+   "apa": "Heath, C., & Soll, J. B. (1996). Mental Budgeting and Consumer Decisions. Journal of Consumer Research, 23(1), 40.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucag022",
+   "apa": "Priolo, G., Stablum, F., Vacondio, M., D’Ambrogio, S., Caserotti, M., Conte, B., De Roni, P., du Plooy, H., Grillo, V. D., Mastromatteo, L. Y., Tedaldi, E., Toscano, F., Aguilar-Armijo, J., Ghomroudi, P. A., Alexa, L., Andersen, M. H., Andersson, P. A., Barakat, K. A., Barros, C., ... Rubaltelli, E. (2026). The Robustness of Mental Accounting Across 21 Countries. Journal of Consumer Research.",
+   "tier": 1,
+   "role": "multi-lab replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qjt018",
+   "apa": "Hastings, J. S., & Shapiro, J. M. (2013). Fungibility and Consumer Choice: Evidence from Commodity Price Shocks. The Quarterly Journal of Economics, 128(4), 1449–1498.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jeea/jvw007",
+   "apa": "Abeler, J., & Marklein, F. (2017). Fungibility, Labels, and Consumption. Journal of the European Economic Association, 15(1), 99–127.",
+   "tier": 1,
+   "role": "field and lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1098/rsos.250979",
+   "apa": "Li, M., & Feldman, G. (2025). Revisiting mental accounting classic paradigms: Replication Registered Report of the problems reviewed in Thaler (1999). Royal Society Open Science, 12(9).",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/jcr/ucag022",
+   "why": "Open-access 21-country replication"
+  },
+  {
+   "doi": "10.1093/qje/qjt018",
+   "why": "Open-access 'gas money' field study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Li & Feldman (2025) full text to list which three problems failed",
+   "Milkman & Beshears (2009) online-grocer windfall study (10.1016/j.jebo.2009.04.007) has no abstract in the databases; check full text if the book uses a windfall example",
+   "Thaler (1999) 'Mental accounting matters' (JBDM) could not be checked with oa.py (DOI with special characters returned an error); verify manually before citing"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

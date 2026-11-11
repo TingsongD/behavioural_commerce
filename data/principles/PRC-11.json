@@ -1,0 +1,230 @@
+{
+ "id": "PRC-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Points Illusion",
+  "display_subtitle": "Why we chase points and miles as if they were the goal",
+  "scientific_name": "Medium maximization",
+  "aliases": [
+   "medium effect",
+   "points overvaluation",
+   "loyalty currency effects"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Payment psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-06",
+    "name": "Mental accounting",
+    "relationship": "Points form their own mental account."
+   },
+   {
+    "id": "PRC-10",
+    "name": "Denomination effect",
+    "relationship": "The size of units changes how money and points feel."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Give people points for their effort and they start chasing points, even when the points lead to a worse final reward.",
+  "plain_definition": "Points, miles and stars are only worth what they can buy. But when choices come with points attached, people often pick the option with more points, even if it ends in a worse reward. The points create an illusion of advantage.",
+  "technical_definition": "Medium maximization is the tendency, when a medium (e.g. points) is received as the immediate reward of effort and can be traded for outcomes, to choose the option that maximises the medium rather than the final outcome.",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "A medium is easy to compare: 500 points looks better than 400. That simple comparison can create an illusion of advantage, certainty or linearity that the real outcomes don't have.",
+  "sources": [
+   "10.1086/374702"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/374702",
+  "headline": "Medium maximization",
+  "who_when": "Christopher Hsee, Fang Yu, Jiao Zhang and Yan Zhang, Journal of Consumer Research, 2003",
+  "what_they_did": "Experiments in which options led to outcomes either directly or via an intermediate medium such as points.",
+  "what_they_found": [
+   "The presence of a medium changed which option people chose.",
+   "The medium created illusions of advantage, certainty or linearity."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1207/s15327663jcp1403_7",
+   "short_name": "Irrelevant loyalty points",
+   "who_when": "van Osselaer, Alba & Manchanda, Journal of Consumer Psychology, 2004",
+   "setting": "Lab experiments",
+   "design": "Four experiments",
+   "finding": "Loyalty-programme points were overvalued: irrelevant point trends influenced choice even when price and other truly discriminating information was available.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An independent team found points sway choices even when they shouldn't."
+  },
+  {
+   "doi": "10.1086/656392",
+   "short_name": "Big numbers, illusory progress",
+   "who_when": "Bagchi & Li, Journal of Consumer Research, 2011",
+   "setting": "Loyalty-programme studies",
+   "design": "Varied programme magnitude (e.g. 1,000 vs. 100 points needed)",
+   "finding": "When step sizes were ambiguous, only the reward distance affected inferences of progress; when less ambiguous, consumers combined step size and distance in a biased way.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The way points are scaled changes how close you feel to a reward."
+  },
+  {
+   "doi": "10.1509/jmkr.41.1.59.25085",
+   "short_name": "Paying with money plus miles",
+   "who_when": "Drèze & Nunes, Journal of Marketing Research, 2004",
+   "setting": "Lab and empirical studies",
+   "design": "Formal model and three studies",
+   "finding": "Combined-currency prices (e.g. cash plus miles) can lower the perceived cost of a purchase compared with a single-currency price.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why 'cash + points' offers are common."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Points accompany choices even when other, truly discriminating information is present",
+    "doi": "10.1207/s15327663jcp1403_7",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Step size in a loyalty programme is ambiguous",
+    "doi": "10.1086/656392",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": []
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Points are just a neutral way of counting rewards.",
+   "reality": "Points are overvalued and can sway choices even when irrelevant.",
+   "doi": "10.1207/s15327663jcp1403_7",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Choosing a flight for the miles",
+   "Booking a pricier hotel to reach a status tier",
+   "In-app currencies in games"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Loyalty points and tiers",
+   "Cash-plus-points pricing",
+   "Large-number point schemes (1,000 points = $6 off)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Convert points back to money before deciding.",
+   "Ignore the points and ask which option you'd pick without them."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Points schemes are lawful; in-game and in-app currencies that obscure real-money prices raise consumer-protection concerns, especially for children. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Hsee et al. 2003; van Osselaer et al. 2004), with related loyalty-currency findings (Bagchi & Li 2011; Drèze & Nunes 2004). No meta-analysis, field study or direct replication found.",
+  "grade_for_readers": "Consistent lab evidence; real-world size unknown.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; lab-only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1207/s15327663jcp1403_7"
+  ],
+  "open_questions": [
+   "How strong is medium maximization in real loyalty-programme data?",
+   "Has the original effect been directly replicated?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/374702",
+   "apa": "Hsee, C. K., Yu, F., Zhang, J., & Zhang, Y. (2003). Medium Maximization. Journal of Consumer Research, 30(1), 1–14.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1207/s15327663jcp1403_7",
+   "apa": "van Osselaer, S. M. J., Alba, J. W., & Manchanda, P. (2004). Irrelevant Information and Mediated Intertemporal Choice. Journal of Consumer Psychology, 14(3), 257–270.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/656392",
+   "apa": "Bagchi, R., & Li, X. (2011). Illusionary Progress in Loyalty Programs: Magnitudes, Reward Distances, and Step-Size Ambiguity. Journal of Consumer Research, 37(5), 888–901.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.41.1.59.25085",
+   "apa": "Drèze, X., & Nunes, J. C. (2004). Using Combined-Currency Prices to Lower Consumers’ Perceived Cost. Journal of Marketing Research, 41(1), 59–72.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/374702",
+   "why": "Open-access original paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for field evidence or a direct replication of Hsee et al. (2003)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

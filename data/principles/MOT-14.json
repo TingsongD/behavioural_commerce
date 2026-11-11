@@ -1,0 +1,366 @@
+{
+ "id": "MOT-14",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Creatures of Habit",
+  "display_subtitle": "How repeated actions become automatic, and why there's no magic number of days",
+  "scientific_name": "Habit formation",
+  "aliases": [
+   "habit",
+   "automaticity",
+   "context-cued behaviour",
+   "66 days (popular claim)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Habits and self-control",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-08",
+    "name": "Reward prediction error",
+    "relationship": "One model proposes habits take over when prediction errors are small."
+   },
+   {
+    "id": "MOT-04",
+    "name": "Fresh start effect",
+    "relationship": "Fresh starts can launch a behaviour; repetition in context makes it a habit."
+   },
+   {
+    "id": "MOT-20",
+    "name": "Streaks",
+    "relationship": "Streak mechanics encourage the daily repetition that builds habits."
+   },
+   {
+    "id": "MOT-23",
+    "name": "Self-control & temptation",
+    "relationship": "Breaking habits requires effortful self-control."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Do the same thing in the same place often enough and it starts to happen on its own, but it can take weeks or many months, not a fixed 21 or 66 days.",
+  "plain_definition": "A habit is a behaviour that has become automatic because we've repeated it in the same situation. The situation itself (a place, a time, a preceding action) starts to trigger the behaviour without us having to decide. How long this takes varies enormously between people and behaviours.",
+  "technical_definition": "Habits are learned associations between responses and features of performance contexts that have historically covaried with them; once formed, perception of the context triggers the response without a mediating goal (Wood & Neal, 2007). Automaticity increases with repetition in a consistent context following an asymptotic curve (Lally et al., 2010).",
+  "word_count_target": 1400
+ },
+ "why_it_happens": {
+  "explanation": "When we repeat an action in the same context, our brain gradually links the context to the action. After enough repetitions, seeing the context is enough to trigger the behaviour, even without a conscious goal. These links build slowly and don't shift much with our current goals or the occasional slip, which is why habits are both useful and hard to break. Everyday pressures such as time pressure, distraction and tiredness make us fall back on habits even more.",
+  "sources": [
+   "10.1037/0033-295x.114.4.843",
+   "10.1016/j.jcps.2009.08.003"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1002/ejsp.674",
+  "headline": "How long does it take to form a habit?",
+  "who_when": "Phillippa Lally, Cornelia van Jaarsveld, Henry Potts and Jane Wardle, European Journal of Social Psychology, 2010",
+  "what_they_did": "96 volunteers chose an eating, drinking or exercise behaviour to do daily in the same context (e.g. 'after breakfast') for 12 weeks, and rated how automatic it felt every day.",
+  "what_they_found": [
+   "Automaticity rose along a curve that levelled off over time.",
+   "The time to reach 95% of each person's plateau ranged from 18 to 254 days.",
+   "Missing one opportunity did not materially affect habit formation; doing the behaviour more consistently was associated with a better fit."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The often-quoted median of 66 days is not in the abstract; check the full text (open access) before quoting it."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.2216115120",
+   "short_name": "Gym-goers and hospital handwashing",
+   "who_when": "Buyalskaya, Ho, Milkman, Li, Duckworth & Camerer, PNAS, 2023 (corrected 2023)",
+   "setting": "Gym attendance (over 12 million observations) and hospital handwashing (over 40 million observations)",
+   "design": "Machine-learning analysis of large panel data sets",
+   "finding": "It typically took months to form a gym habit but weeks to form a handwashing habit; more predictable gym-goers responded less to an intervention to boost attendance.",
+   "quotable_numbers": [
+    {
+     "fact": "Corrected estimate: about 68 to 78 days (2 to 3 months) to reach the 95% asymptote for gym-goers well fit by the model",
+     "provenance": "verified-abstract",
+     "doi_note": "From the published correction notice 10.1073/pnas.2312763120"
+    }
+   ],
+   "why_it_matters_for_readers": "Huge real-world data reject a single 'magic number' of days."
+  },
+  {
+   "doi": "10.3390/healthcare12232488",
+   "short_name": "Meta-analysis of habit-formation interventions",
+   "who_when": "Singh, Murphy, Maher & Smith, Healthcare, 2024",
+   "setting": "Health-behaviour intervention studies",
+   "design": "Systematic review and meta-analysis: 20 studies, 2601 participants",
+   "finding": "Interventions significantly increased habit scores (SMD 0.69); four studies reporting time to habit gave medians of 59–66 days and means of 106–154 days, with individual variation from 4 to 335 days. Most studies had a high risk of bias.",
+   "why_it_matters_for_readers": "Two months is a typical median, but averages are longer and individuals vary hugely."
+  },
+  {
+   "doi": "10.1002/jeab.897",
+   "short_name": "Habitual tuna buyers",
+   "who_when": "Camerer, Xin & Zhao, Journal of the Experimental Analysis of Behavior, 2024",
+   "setting": "Field data on canned tuna purchases and Weibo posting",
+   "design": "Structural 'neural autopilot' model fitted to field data",
+   "finding": "Support for a model in which people repeat past choices when reward prediction errors are small, more strongly for tuna purchases than for Weibo posting.",
+   "why_it_matters_for_readers": "Supermarket choices show the hallmarks of autopilot."
+  },
+  {
+   "doi": "10.1007/s12160-011-9282-0",
+   "short_name": "Habit predicts eating and exercise",
+   "who_when": "Gardner, de Bruijn & Lally, Annals of Behavioral Medicine, 2011",
+   "setting": "Diet, physical activity and active travel",
+   "design": "Systematic review and meta-analysis of studies using the Self-Report Habit Index (21 datasets)",
+   "finding": "Habit-behaviour correlations were medium-to-strong (r = 0.44 to 0.46), and habit moderated the intention-behaviour relation in eight tests.",
+   "why_it_matters_for_readers": "Habits, not just intentions, drive what we eat and how much we move."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In the classic study, the time to reach 95% of habit automaticity ranged from 18 to 254 days",
+   "doi": "10.1002/ejsp.674",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across four studies, median time to habit formation was 59–66 days, but means were 106–154 days and individuals ranged from 4 to 335 days",
+   "doi": "10.3390/healthcare12232488",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Gym habits took months to form, handwashing habits weeks, in data covering over 12 million gym visits and 40 million handwashing opportunities",
+   "doi": "10.1073/pnas.2216115120",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Corrected estimate: about 68 to 78 days for gym-goers to reach the 95% asymptote",
+   "doi": "10.1073/pnas.2312763120",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The behaviour is repeated consistently in the same context",
+    "doi": "10.1002/ejsp.674",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People are under time pressure, distracted or depleted, so habits dominate",
+    "doi": "10.1016/j.jcps.2009.08.003",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Formation is slower for complex behaviours like going to the gym (months) than for simpler ones like handwashing (weeks)",
+    "doi": "10.1073/pnas.2216115120",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Strongly habitual gym-goers responded less to an intervention designed to increase attendance",
+    "doi": "10.1073/pnas.2216115120",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "It takes 21 days to form a habit.",
+   "reality": "In the classic study it took between 18 and 254 days; large-scale data found months for gym habits.",
+   "doi": [
+    "10.1002/ejsp.674",
+    "10.1073/pnas.2216115120"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "It takes exactly 66 days to form a habit.",
+   "reality": "Around two months is a typical median (59–66 days across four studies), but means were 106–154 days and individuals varied from 4 to 335 days. There is no magic number.",
+   "doi": "10.3390/healthcare12232488",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Missing a day ruins a new habit.",
+   "reality": "In the classic study, missing one opportunity did not materially affect habit formation.",
+   "doi": "10.1002/ejsp.674",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Reaching for your phone on waking",
+   "Buying the same brand of tuna every week",
+   "Flossing after brushing"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; repeat-purchase habits are supported by Camerer et al. (2024)",
+  "points": [
+   "Subscriptions and replenishment reminders timed to usage",
+   "Stable shelf placement and packaging so habitual shoppers find the usual item",
+   "Daily-use app rituals"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance; partly based on the studies above",
+  "tips": [
+   "To build a habit, tie it to a consistent cue ('after breakfast') and don't panic over a missed day.",
+   "To break one, change the context that cues it; habits are triggered by context.",
+   "Review automatic purchases (subscriptions, the usual brand) now and then."
+  ],
+  "evidence_note": "The first tip follows Lally et al. (2010); the others follow from the theory but are not tested here."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Helping people build healthy habits is benign; engineering compulsive app-checking habits raises concerns (see MOT-20, streaks, and dark-pattern entries).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: 1 meta-analysis of habit-formation interventions (Singh et al. 2024, SMD 0.69) plus large field data (Buyalskaya et al. 2023; Camerer et al. 2024 purchase data). Not A: the meta-analysis has mostly high risk-of-bias studies and no bias-corrected estimate was verified (Route 1); the two large field analyses share an author (Camerer), so Route 2's 'independent' requirement is doubtful.",
+  "grade_for_readers": "Good evidence that repetition in a stable context builds habits; timing varies hugely.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analysis high risk of bias; field studies not clearly independent"
+   }
+  ],
+  "meta_analyses": [
+   "10.3390/healthcare12232488",
+   "10.1007/s12160-011-9282-0"
+  ],
+  "replications": [
+   "10.1073/pnas.2216115120"
+  ],
+  "open_questions": [
+   "What determines how long a habit takes to form for a given person and behaviour?",
+   "How much of everyday purchasing is habitual, and how do price changes break habits?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1002/ejsp.674",
+   "apa": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998–1009.",
+   "tier": 1,
+   "role": "origin (habit-formation timing)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-295x.114.4.843",
+   "apa": "Wood, W., & Neal, D. T. (2007). A new look at habits and the habit-goal interface. Psychological Review, 114(4), 843–863.",
+   "tier": 1,
+   "role": "theory",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2009.08.003",
+   "apa": "Wood, W., & Neal, D. T. (2009). The habitual consumer. Journal of Consumer Psychology, 19(4), 579–592.",
+   "tier": 1,
+   "role": "theory (consumer)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2216115120",
+   "apa": "Buyalskaya, A., Ho, H., Milkman, K. L., Li, X., Duckworth, A. L., & Camerer, C. (2023). What can machine learning teach us about habit formation? Evidence from exercise and hygiene. Proceedings of the National Academy of Sciences, 120(17).",
+   "tier": 1,
+   "role": "large-scale field data",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2312763120",
+   "apa": "Correction for Buyalskaya et al., What can machine learning teach us about habit formation? Evidence from exercise and hygiene. (2023). Proceedings of the National Academy of Sciences, 120(34).",
+   "tier": 1,
+   "role": "correction notice",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "note": "Correction, not retraction: revises the gym-habit timing estimate"
+  },
+  {
+   "doi": "10.3390/healthcare12232488",
+   "apa": "Singh, B., Murphy, A., Maher, C., & Smith, A. E. (2024). Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants. Healthcare, 12(23), 2488.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jeab.897",
+   "apa": "Camerer, C., Xin, Y., & Zhao, C. (2024). A neural autopilot theory of habit: Evidence from consumer purchases and social media use. Journal of the Experimental Analysis of Behavior, 121(1), 108–122.",
+   "tier": 1,
+   "role": "commerce field data",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s12160-011-9282-0",
+   "apa": "Gardner, B., de Bruijn, G.-J., & Lally, P. (2011). A Systematic Review and Meta-analysis of Applications of the Self-Report Habit Index to Nutrition and Physical Activity Behaviours. Annals of Behavioral Medicine, 42(2), 174–187.",
+   "tier": 1,
+   "role": "meta-analysis (habit-behaviour)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17437199.2013.876238",
+   "apa": "Gardner, B. (2015). A review and analysis of the use of ‘habit’ in understanding, predicting and influencing health-related behaviour. Health Psychology Review, 9(3), 277–295.",
+   "tier": 1,
+   "role": "review (definition)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/23311908.2022.2041277",
+   "apa": "Gardner, B., Rebar, A. L., & Lally, P. (2022). How does habit form? Guidelines for tracking real-world habit formation. Cogent Psychology, 9(1).",
+   "tier": 1,
+   "role": "methodological review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/ejsp.674",
+   "why": "Open-access classic study"
+  },
+  {
+   "doi": "10.1073/pnas.2216115120",
+   "why": "Open-access big-data study (read with its correction)"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "The 'median 66 days' from Lally et al. (2010) is not in the abstract: confirm in the full text (open access) before quoting; the 59–66-day median range is verified from Singh et al. (2024)",
+   "Buyalskaya et al. (2023) has a published correction (10.1073/pnas.2312763120) changing the gym estimate from 4–7 months to about 2–3 months (68–78 days); the original abstract still says 'months'. Use the corrected figure and check the corrected full text",
+   "Singh et al. (2024) is in MDPI Healthcare: confirm venue indexing and read the risk-of-bias assessment",
+   "Lally et al. (2010) print year: Crossref gives print 2010, issued 2009"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "id": "MOT-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Focus on the Smaller Number",
+  "display_subtitle": "'2 done' at the start, '1 to go' at the end",
+  "scientific_name": "Small-area hypothesis",
+  "aliases": [
+   "progress framing",
+   "to-date vs. to-go framing",
+   "accumulated vs. remaining progress"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-01",
+    "name": "Goal-gradient effect",
+    "relationship": "The small-area hypothesis offers one account of why the gradient changes shape."
+   },
+   {
+    "id": "MOT-02",
+    "name": "Endowed progress effect",
+    "relationship": "Both are about how progress is presented rather than how much remains."
+   },
+   {
+    "id": "MOT-19",
+    "name": "Gamification",
+    "relationship": "Progress framing has been tested inside gamified loyalty programmes."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "'20% done' motivates more than '80% to go' at the start, but '20% to go' beats '80% done' near the end.",
+  "plain_definition": "People seem more motivated when their attention is drawn to whichever number is smaller: the progress already made early on, or the progress still needed near the end.",
+  "technical_definition": "The hypothesis that individuals striving toward a goal end state exhibit greater motivation when attention is directed to whichever is smaller in size, accumulated or remaining progress, because focusing on a small area creates an illusion of fast progress (Koo & Fishbach, 2012).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Each new step looks bigger when it's compared with a small number. Going from 2 to 3 stamps is a 50% jump in 'stamps collected'; going from 3 left to 2 left is a third of what remains. Koo and Fishbach propose that focusing on the smaller area creates an illusion of fast progress, and the feeling of moving quickly keeps us going.",
+  "sources": [
+   "10.1086/663827"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/663827",
+  "headline": "Which number should the progress bar show?",
+  "who_when": "Minjung Koo and Ayelet Fishbach, Journal of Consumer Research, 2012",
+  "what_they_did": "Four studies that directed people's attention either to the progress they had made or to the progress still remaining, at early or late stages of a goal.",
+  "what_they_found": [
+   "Early on, focusing on accumulated progress (e.g. 20% completed) increased goal adherence more than focusing on what was left (80% remaining).",
+   "Near the goal, focusing on what was left (20% remaining) worked better than focusing on what was done (80% completed).",
+   "The small focus worked by creating an illusion of fast progress; people who wanted to prolong a goal slowed down when shown small areas."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Study settings (a restaurant loyalty-card field study is often mentioned) and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/663827",
+   "short_name": "The original small-area studies",
+   "who_when": "Koo & Fishbach, Journal of Consumer Research, 2012",
+   "setting": "Goal pursuit (settings need full text)",
+   "design": "Four studies manipulating attention to accumulated vs remaining progress",
+   "finding": "Motivation was higher when attention was directed to the smaller of accumulated or remaining progress, via an illusion of fast progress.",
+   "why_it_matters_for_readers": "The source of the 'show the smaller number' design rule."
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.06.002",
+   "short_name": "A complicating result",
+   "who_when": "Wiebenga & Fennis, Journal of Consumer Psychology, 2014",
+   "setting": "Consumer goal pursuit",
+   "design": "Three experiments crossing progress framing (to-date vs to-go) with construal level",
+   "finding": "Framing mattered mainly when people were halfway to the goal, and only for those in an abstract mindset (to-date framing helped); it was less consequential at the start or end.",
+   "why_it_matters_for_readers": "Suggests the small-area rule does not hold everywhere: mindset and stage both matter."
+  },
+  {
+   "doi": "10.1016/j.jretconser.2026.104773",
+   "short_name": "Gamified loyalty programmes",
+   "who_when": "Hwang & Choi, Journal of Retailing and Consumer Services, 2026",
+   "setting": "Gamified versus conventional loyalty programmes",
+   "design": "Four experiments",
+   "finding": "Gamified programmes produced non-monotonic motivation across progress stages; progress framing (to-go vs to-date) enhanced motivation at advanced stages in gamified programmes.",
+   "why_it_matters_for_readers": "A commerce test showing progress framing still matters in modern loyalty apps."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Early in a goal, '20% completed' was more motivating than '80% remaining'; near the end, '20% remaining' was more motivating than '80% completed'",
+   "doi": "10.1086/663827",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People want to reach the goal end state; those who wished to prolong the goal slowed down under small-area focus",
+    "doi": "10.1086/663827",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "In one set of experiments, framing mattered mainly at the halfway point and only for people in an abstract mindset, not at the start or end",
+    "doi": "10.1016/j.jcps.2013.06.002",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "There is one best way to show progress.",
+   "reality": "The evidence points the other way: the more motivating frame depends on how far along people are, and possibly on their mindset.",
+   "doi": [
+    "10.1086/663827",
+    "10.1016/j.jcps.2013.06.002"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A fitness app that says '2 workouts done' in week one and '1 workout to go' at the end of the month",
+   "A course platform that switches from 'lessons completed' to 'lessons left'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice, partly supported by the studies above",
+  "points": [
+   "Switching progress messages from 'done' to 'to go' as customers approach a reward",
+   "Progress bars in loyalty and onboarding flows"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Translate both frames into the same fact: 'how many more purchases until the reward, and do I need them?'"
+  ],
+  "evidence_note": "No study in this record tests whether this reduces the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Reframing true progress is transparent; the same tool can be used to support people's own goals (savings, exercise).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence exists (Koo & Fishbach 2012; consistent commerce evidence in Hwang & Choi 2026), but an independent test (Wiebenga & Fennis 2014) found framing effects mainly at the midpoint and only under abstract construal, which conflicts with the start/end predictions. No meta-analysis or direct replication found.",
+  "grade_for_readers": "Promising but mixed: the 'show the smaller number' rule has support, but other experiments found it only works in some situations.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "strict rubric; independent test only partly consistent"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1016/j.jcps.2013.06.002",
+   "10.1016/j.jretconser.2026.104773"
+  ],
+  "open_questions": [
+   "Has the small-area effect been directly replicated with preregistration?",
+   "How do the small-area effect and construal level interact?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/663827",
+   "apa": "Koo, M., & Fishbach, A. (2012). The Small-Area Hypothesis: Effects of Progress Monitoring on Goal Adherence. Journal of Consumer Research, 39(3), 493–509.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.06.002",
+   "apa": "Wiebenga, J. H., & Fennis, B. M. (2014). The road traveled, the road ahead, or simply on the road? When progress framing affects motivation in goal pursuit. Journal of Consumer Psychology, 24(1), 49–62.",
+   "tier": 1,
+   "role": "independent test (partly conflicting)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretconser.2026.104773",
+   "apa": "Hwang, J., & Choi, L. (2026). Is gamification always beneficial? Exploring non-monotonic consumer motivation and progress framing in gamified loyalty programs. Journal of Retailing and Consumer Services, 92, 104773.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797611404899",
+   "apa": "Bonezzi, A., Brendl, C. M., & De Angelis, M. (2011). Stuck in the Middle. Psychological Science, 22(5), 607–612.",
+   "tier": 1,
+   "role": "related (non-monotonic goal gradient)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.paid.2022.111513",
+   "apa": "Toyama, M. (2022). Which motivates an individual more: The to-date frame or the to-go frame? A regulatory focus perspective. Personality and Individual Differences, 189, 111513.",
+   "tier": 1,
+   "role": "related test (regulatory focus)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified; no abstract"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Koo & Fishbach (2012) full text: confirm study settings (a sushi-restaurant loyalty card field study is recalled from memory, unverified) and effect sizes",
+   "Toyama (2022, Personality and Individual Differences) has no abstract available: read it to see whether it supports or conflicts with the small-area hypothesis",
+   "Hwang & Choi (2026): confirm from full text which frame (to-go or to-date) helped at advanced stages",
+   "Search for a direct preregistered replication of the small-area hypothesis"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

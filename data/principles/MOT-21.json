@@ -1,0 +1,293 @@
+{
+ "id": "MOT-21",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Gold, Silver and the Fear of Falling",
+  "display_subtitle": "How loyalty tiers make us feel special, and why losing status stings",
+  "scientific_name": "Status in hierarchical loyalty programmes",
+  "aliases": [
+   "status tiers",
+   "elite status",
+   "tiered loyalty programmes",
+   "customer demotion"
+  ],
+  "naming_note": "Reader-facing name first; the literature uses 'hierarchical loyalty programs' and 'customer demotion'."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Engagement mechanics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-01",
+    "name": "Goal-gradient effect",
+    "relationship": "Tier thresholds create goals that customers accelerate towards."
+   },
+   {
+    "id": "MOT-19",
+    "name": "Gamification",
+    "relationship": "Levels and tiers are a game-like element."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Being 'Gold' feels better when there's a 'Silver' below you, and losing Gold can make you less loyal than if you'd never had it.",
+  "plain_definition": "Tiered loyalty programmes give customers status. That status feels more exclusive when the top tier is small and there are tiers beneath it. But when customers are demoted, their loyalty can fall below that of customers who never had status at all.",
+  "technical_definition": "In hierarchical loyalty programmes, perceived status depends on the number and size of tiers (Drèze & Nunes, 2009); status changes have asymmetric effects, with demotion reducing loyalty intentions more than promotion increases them (Wagner, Hennig-Thurau & Rudolph, 2009).",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "Status is relative: it depends on who's above and below you. Adding a lower tier makes people at the top feel more elite, while letting more people into the top tier dilutes the feeling. Losing status is felt as a loss, and, consistent with prospect theory, losses weigh more than equivalent gains, so a demotion hurts loyalty more than a promotion helps it.",
+  "sources": [
+   "10.1086/593946",
+   "10.1509/jmkg.73.3.069"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/593946",
+  "headline": "Feeling superior",
+  "who_when": "Xavier Drèze and Joseph Nunes, Journal of Consumer Research, 2009",
+  "what_they_did": "Studied how the number and size of tiers in a loyalty programme affect how much status customers feel.",
+  "what_they_found": [
+   "Increasing the number of people in the top tier diluted perceptions of status, while adding a lower tier enhanced it.",
+   "Tiers further down don't affect those at the top, but make the tier immediately above them feel more elite.",
+   "People who don't qualify for status prefer programmes with multiple tiers; labels like 'gold' and 'silver' alone signal a selective hierarchy."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Study designs and samples."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkg.73.3.069",
+   "short_name": "Does demotion jeopardise loyalty?",
+   "who_when": "Wagner, Hennig-Thurau & Rudolph, Journal of Marketing, 2009",
+   "setting": "Experimental scenarios plus a field study with proprietary sales data",
+   "design": "Two scenario experiments, a field study and an analytical model",
+   "finding": "Demoted customers had lower loyalty intentions than customers who had never been given preferred status; the field data confirmed the negative impact of demotion.",
+   "why_it_matters_for_readers": "Status programmes can push otherwise loyal customers away."
+  },
+  {
+   "doi": "10.1108/jsm-11-2016-0377",
+   "short_name": "Demotion hurts the elite most",
+   "who_when": "Ramaseshan & Ouschan, Journal of Services Marketing, 2017",
+   "setting": "Airline travellers in Australian airport terminals",
+   "design": "Cross-sectional survey with multi-group structural equation modelling",
+   "finding": "The damaging effects of demotion on loyalty intentions and share of wallet were stronger for high-status than low-status customers.",
+   "why_it_matters_for_readers": "The higher you climb, the harder the fall."
+  },
+  {
+   "doi": "10.1016/j.jretai.2026.07.006",
+   "short_name": "Do loyalty programmes work?",
+   "who_when": "Chen, Evanschitzky & Blut, Journal of Retailing, 2026",
+   "setting": "Loyalty programmes across industries",
+   "design": "Meta-analysis of 434 effect sizes from 78 independent samples comparing members and non-members",
+   "finding": "Membership was positively associated with outcomes at every stage of the customer journey, most strongly at the purchase stage; effectiveness depended on programme design and product type.",
+   "why_it_matters_for_readers": "Loyalty programmes are linked to more buying, though member/non-member comparisons can't fully separate cause from self-selection."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 434 effect sizes from 78 samples, loyalty programme members showed better outcomes than non-members, most strongly at the purchase stage",
+   "doi": "10.1016/j.jretai.2026.07.006",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Demoted customers were less loyal than customers who had never had preferred status",
+   "doi": "10.1509/jmkg.73.3.069",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The top tier is small and there is a tier below it",
+    "doi": "10.1086/593946",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Tiers carry status-laden labels such as gold and silver",
+    "doi": "10.1086/593946",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Too many customers are admitted to the top tier, diluting status",
+    "doi": "10.1086/593946",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Customers are demoted, especially high-status ones",
+    "doi": [
+     "10.1509/jmkg.73.3.069",
+     "10.1108/jsm-11-2016-0377"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Some programme design variables can attenuate the negative consequences of demotion (details need full text)",
+    "doi": "10.1509/jmkg.73.3.069",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Status tiers can only add loyalty.",
+   "reality": "Demotion can leave customers less loyal than if they had never been given status.",
+   "doi": "10.1509/jmkg.73.3.069",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Airline frequent-flyer tiers",
+   "Hotel elite status",
+   "Coffee-shop 'gold' levels",
+   "Booking an unnecessary flight to keep status (a 'mileage run')"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; backed by the studies above",
+  "points": [
+   "Gold/Platinum tiers with visible perks",
+   "Annual requalification thresholds",
+   "Soft landings that demote customers one tier at a time"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before spending to keep a status level, add up what the perks are actually worth to you over the next year."
+  ],
+  "evidence_note": "No study in this record tests this tip."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Status programmes are transparent; concerns arise when requalification rules change after customers have invested.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Drèze & Nunes 2009 on tier structure; Wagner, Hennig-Thurau & Rudolph 2009 with a field study on demotion; Ramaseshan & Ouschan 2017), plus a meta-analysis of loyalty-programme effectiveness (Chen et al. 2026) that is not specific to status. Not A: no meta-analysis of status effects and only one field study verified.",
+  "grade_for_readers": "Good evidence that tier structure shapes how special customers feel and that demotion hurts loyalty.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; independent studies verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2026.07.006",
+   "10.1007/s11747-021-00804-z"
+  ],
+  "replications": [
+   "10.1016/j.jretconser.2013.03.002",
+   "10.1108/jsm-11-2016-0377"
+  ],
+  "open_questions": [
+   "How much extra spending does status itself cause, separate from tier perks?",
+   "Which demotion designs (grace periods, one-tier drops) protect loyalty best?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/593946",
+   "apa": "Drèze, X., & Nunes, J. C. (2009). Feeling Superior: The Impact of Loyalty Program Structure on Consumers' Perceptions of Status. Journal of Consumer Research, 35(6), 890–905.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.73.3.069",
+   "apa": "Wagner, T., Hennig-Thurau, T., & Rudolph, T. (2009). Does Customer Demotion Jeopardize Loyalty?. Journal of Marketing, 73(3), 69–85.",
+   "tier": 1,
+   "role": "experiments and field study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/jsm-11-2016-0377",
+   "apa": "Ramaseshan, B., & Ouschan, R. (2017). Investigating status demotion in hierarchical loyalty programs. Journal of Services Marketing, 31(6), 650–661.",
+   "tier": 1,
+   "role": "survey (airlines)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretconser.2013.03.002",
+   "apa": "Arbore, A., & Estes, Z. (2013). Loyalty program structure and consumers' perceptions of status: Feeling special in a grocery store?. Journal of Retailing and Consumer Services, 20(5), 439–444.",
+   "tier": 1,
+   "role": "extension (grocery)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1016/j.indmarman.2022.04.020",
+   "apa": "Viswanathan, V., Koetterheinrich, K., Bijmolt, T., Krafft, M., & Sese, F. J. (2022). Quantifying the effect of status in a multi-tier loyalty program. Industrial Marketing Management, 104, 376–383.",
+   "tier": 1,
+   "role": "field evidence (status effect)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1016/j.jretai.2026.07.006",
+   "apa": "Chen, R., Evanschitzky, H., & Blut, M. (2026). Understanding Loyalty Program Effectiveness across the Customer Journey: A Meta-Analysis. Journal of Retailing.",
+   "tier": 1,
+   "role": "meta-analysis (loyalty programmes)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-021-00804-z",
+   "apa": "Belli, A., O’Rourke, A.-M., Carrillat, F. A., Pupovac, L., Melnyk, V., & Napolova, E. (2022). 40 years of loyalty programs: how effective are they? Generalizations from a meta-analysis. Journal of the Academy of Marketing Science, 50(1), 147–173.",
+   "tier": 1,
+   "role": "meta-analysis (loyalty programmes)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jretai.2026.07.006",
+   "why": "Open-access meta-analysis of loyalty programme effectiveness"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Arbore & Estes (2013, grocery), Viswanathan et al. (2022, status effect in a multi-tier programme) and Belli et al. (2022, meta-analysis) have no abstract: read (two are open access) and add findings",
+   "Chen et al. (2026) Journal of Retailing has no volume/pages yet in Crossref; update the reference when assigned",
+   "Read Wagner et al. (2009) for the field study's industry and effect size"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

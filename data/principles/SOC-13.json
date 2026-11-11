@@ -1,0 +1,308 @@
+{
+ "id": "SOC-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "\"Be a Voter\", Not \"Vote\"",
+  "display_subtitle": "The famous one-word identity nudge, and why its biggest claims didn't hold up",
+  "scientific_name": "Noun versus verb identity labelling",
+  "aliases": [
+   "noun-verb effect",
+   "identity labelling",
+   "invoking the self",
+   "\"be a voter\" effect",
+   "\"don't be a cheater\" effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Replication watchlist",
+  "family": "Identity and belonging",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-12",
+    "name": "Identity-based motivation / self-congruity",
+    "relationship": "The broader theory this tactic draws on."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Asking people to \"be a voter\" instead of \"vote\" was reported to raise turnout by 11–14 points; large field replications found no effect.",
+  "plain_definition": "The idea is that wording a request as an identity (\"be a helper\", \"be a voter\") instead of an action (\"help\", \"vote\") makes people act, because they want to claim or protect a positive self-image. Early experiments found big effects, but larger field replications on voting found none, so the tactic is on the watchlist.",
+  "technical_definition": "The hypothesis that framing a behaviour with a predicate noun (identity) rather than a verb (action) increases (or, for undesirable identities, decreases) the behaviour by implicating the self-concept.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "The proposed mechanism is that people are continually managing their self-concepts, seeking to claim valued identities (being a voter) and avoid undesirable ones (being a cheater). A noun makes the behaviour seem diagnostic of who you are.",
+  "sources": [
+   "10.1073/pnas.1103343108",
+   "10.1037/a0030655"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1073/pnas.1103343108",
+  "headline": "Being a voter",
+  "who_when": "Christopher Bryan, Gregory Walton, Todd Rogers and Carol Dweck, PNAS, 2011",
+  "what_they_did": "Three randomised experiments varied survey wording to frame voting as an identity (\"being a voter\") or as a behaviour (\"voting\"), and two measured turnout in US statewide elections using official records.",
+  "what_they_found": [
+   "The identity phrasing significantly increased interest in registering to vote (experiment 1).",
+   "It increased turnout in two statewide elections (experiments 2 and 3), by 11–14 percentage points according to later replicators' summary."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample sizes of the original experiments (memory: small, around 100–200 people each; unverified)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.1513727113",
+   "short_name": "Large field replication",
+   "who_when": "Gerber, Huber, Biggers & Hendry, PNAS, 2016",
+   "setting": "US elections",
+   "design": "Large-scale field experiment replicating and extending the original design",
+   "finding": "No statistically significant difference in turnout between noun and verb wording (point estimate about zero), versus the 11 to 14 point gain reported originally. Both were less effective than a short standard get-out-the-vote message.",
+   "why_it_matters_for_readers": "The headline effect vanished in a far larger test."
+  },
+  {
+   "doi": "10.1111/pops.12446",
+   "short_name": "Second replication in a competitive election",
+   "who_when": "Gerber, Huber & Fang, Political Psychology, 2018",
+   "setting": "A more competitive electoral context, addressing critiques of the first replication",
+   "design": "Large-scale replication field experiment",
+   "finding": "No evidence that the wording change increases turnout; invoking the self does not appear to consistently increase turnout.",
+   "why_it_matters_for_readers": "A second large failure, designed to answer the original authors' objections."
+  },
+  {
+   "doi": "10.1073/pnas.1910951116",
+   "short_name": "The original authors' critique of replications",
+   "who_when": "Bryan, Yeager & O'Brien, PNAS, 2019",
+   "setting": "Methodological critique using data from this debate",
+   "design": "Re-analysis",
+   "finding": "Argues that flexibility in replication design and analysis (\"replicator degrees of freedom\") can make a finding appear not to replicate when it did.",
+   "why_it_matters_for_readers": "The debate is not fully closed, but the burden of proof now lies with the effect."
+  },
+  {
+   "doi": "10.1037/a0030655",
+   "short_name": "\"Don't be a cheater\"",
+   "who_when": "Bryan, Adams & Monin, Journal of Experimental Psychology: General, 2013",
+   "setting": "Lab and online experiments with opportunities to claim unearned money",
+   "design": "Three experiments",
+   "finding": "People told \"please don't be a cheater\" showed no evidence of cheating, while those told \"please don't cheat\" claimed significantly more money.",
+   "why_it_matters_for_readers": "The negative-identity version, which a registered replication in Japan reported reproducing (see below)."
+  },
+  {
+   "doi": "10.12688/f1000research.25573.2",
+   "short_name": "Registered replication in Japan",
+   "who_when": "Guo, Liu, Yang, Mo, Zhong & Yamada, F1000Research, 2020",
+   "setting": "Online coin-toss reporting task in Japan",
+   "design": "Registered report; Experiment 1 with 768 participants in three conditions",
+   "finding": "Reported a successful replication of the \"cheater\" versus \"cheat\" result in Experiment 1.",
+   "why_it_matters_for_readers": "The cheating version may be more robust than the voting version; it needs further independent tests."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Original studies reported 11 to 14 percentage points higher turnout with \"voter\" wording; a large field replication found a difference of about zero",
+   "doi": "10.1073/pnas.1513727113",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A registered replication of the \"don't be a cheater\" effect in Japan tested 768 participants",
+   "doi": "10.12688/f1000research.25573.2",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Possibly for avoiding a negative identity (cheating) rather than claiming a positive one (voting); one registered replication supports the cheater effect",
+    "doi": "10.12688/f1000research.25573.2",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "In large-scale voter-turnout field experiments, including a competitive election",
+    "doi": [
+     "10.1073/pnas.1513727113",
+     "10.1111/pops.12446"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Changing \"vote\" to \"be a voter\" boosts turnout by over 10 points.",
+   "reality": "Two large field replications found no effect; a standard short get-out-the-vote message did better.",
+   "doi": [
+    "10.1073/pnas.1513727113",
+    "10.1111/pops.12446"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "\"Be a member\" instead of \"join\" will lift sign-ups.",
+   "reality": "No Tier 1 commerce test of noun-versus-verb wording was found for this record; the voting evidence that inspired the idea did not replicate.",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"Be a donor\" campaigns",
+   "\"Be a hero: give blood\"",
+   "\"Don't be a litterbug\" signs"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; NOT supported by the evidence in this record",
+  "points": [
+   "\"Be a member\" calls to action",
+   "Identity-style taglines (\"Be a Pepper\")"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat one-word \"identity\" wording as a style choice, not a proven persuasion trick."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Harmless wording, but presenting it to clients or readers as a proven large effect would be misleading.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "D",
+  "grade_route": "D: large preregistered-style field replications of the flagship voting result failed (Gerber et al. 2016; Gerber, Huber & Fang 2018). The original authors dispute the replications (Bryan et al. 2019). The \"cheater\" variant has one successful registered replication (Guo et al. 2020), which is not enough to lift the record.",
+  "grade_for_readers": "On the watchlist: the headline voting result did not replicate in big field tests.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C/D",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "D",
+    "basis": "two failed large-scale field replications verified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1073/pnas.1513727113",
+   "10.1111/pops.12446",
+   "10.12688/f1000research.25573.2"
+  ],
+  "open_questions": [
+   "Is the \"don't be a cheater\" effect robust across cultures and paradigms?",
+   "Was the original voting result context-specific, as its authors argue?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1073/pnas.1103343108",
+   "apa": "Bryan, C. J., Walton, G. M., Rogers, T., & Dweck, C. S. (2011). Motivating voter turnout by invoking the self. Proceedings of the National Academy of Sciences, 108(31), 12653–12656.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0030655",
+   "apa": "Bryan, C. J., Adams, G. S., & Monin, B. (2013). When cheating would make you a cheater: Implicating the self prevents unethical behavior. Journal of Experimental Psychology: General, 142(4), 1001–1005.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1513727113",
+   "apa": "Gerber, A. S., Huber, G. A., Biggers, D. R., & Hendry, D. J. (2016). A field experiment shows that subtle linguistic cues might not affect voter behavior. Proceedings of the National Academy of Sciences, 113(26), 7112–7117.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1610539113",
+   "apa": "Gerber, A. S., Huber, G. A., Biggers, D. R., & Hendry, D. J. (2016). Reply to Bryan et al.: Variation in context unlikely explanation of nonrobustness of noun versus verb results. Proceedings of the National Academy of Sciences, 113(43).",
+   "tier": 1,
+   "role": "reply",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1609625113",
+   "apa": "Bryan, C. J., Walton, G. M., & Dweck, C. S. (2016). Psychologically authentic versus inauthentic replication attempts. Proceedings of the National Academy of Sciences, 113(43).",
+   "tier": 1,
+   "role": "critique of replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/pops.12446",
+   "apa": "Gerber, A., Huber, G., & Fang, A. (2018). Do Subtle Linguistic Interventions Priming a Social Identity as a Voter Have Outsized Effects on Voter Turnout? Evidence From a New Replication Experiment. Political Psychology, 39(4), 925–938.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "note": "A correction notice exists (10.1111/pops.12931); content not checked."
+  },
+  {
+   "doi": "10.1073/pnas.1910951116",
+   "apa": "Bryan, C. J., Yeager, D. S., & O’Brien, J. M. (2019). Replicator degrees of freedom allow publication of misleading failures to replicate. Proceedings of the National Academy of Sciences, 116(51), 25535–25545.",
+   "tier": 1,
+   "role": "critique of replications",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "note": "A correction notice exists (10.1073/pnas.2111799118); content not checked."
+  },
+  {
+   "doi": "10.12688/f1000research.25573.2",
+   "apa": "Guo, W., Liu, H., Yang, J., Mo, Y., Zhong, C., & Yamada, Y. (2020). Stage 2 Registered Report: How subtle linguistic cues prevent unethical behaviors. F1000Research, 9, 996.",
+   "tier": 1,
+   "role": "registered replication (cheater variant)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.1513727113",
+   "why": "Open-access failed replication"
+  },
+  {
+   "doi": "10.1073/pnas.1103343108",
+   "why": "Open-access original study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check correction notices for Gerber, Huber & Fang (10.1111/pops.12931) and Bryan, Yeager & O'Brien (10.1073/pnas.2111799118)",
+   "Confirm F1000Research (post-publication peer review) counts as Tier 1 under the curation plan",
+   "Original Bryan et al. (2011) sample sizes from full text",
+   "Search for any commerce test of noun vs verb wording (\"be a member\" vs \"join\")"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

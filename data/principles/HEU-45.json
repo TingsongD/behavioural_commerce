@@ -1,0 +1,221 @@
+{
+ "id": "HEU-45",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Choice-Supportive Bias",
+  "display_subtitle": "Why the thing we chose seems better every time we remember it",
+  "scientific_name": "Choice-supportive memory distortion",
+  "aliases": [
+   "choice-supportive bias",
+   "choice-supportive misremembering",
+   "post-purchase rationalisation"
+  ],
+  "naming_note": "Split from v0.1 HEU-37 \"Hindsight bias / choice-supportive bias\"."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Memory & judgment",
+  "commerce_tag": "adjacent",
+  "commerce_note": "Tested with hypothetical two-option choices in the lab; no Tier 1 test with real purchases found.",
+  "related_terms": [
+   {
+    "id": "HEU-37",
+    "name": "Hindsight bias",
+    "relationship": "Split from the same v0.1 entry."
+   },
+   {
+    "id": "HEU-30",
+    "name": "Choice blindness",
+    "relationship": "Both show how we construct reasons after choosing."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "After choosing, we remember more good things about our pick and more bad things about the option we passed up.",
+  "plain_definition": "When we look back on a decision, memory quietly tilts in favour of what we chose: we credit it with good features it never had and pin flaws on the alternative.",
+  "technical_definition": "Choice-supportive misremembering: misremembering choice-related information so that it boosts the chosen option and/or demotes foregone options, most robustly shown as source-misattribution errors in recognition tests (Mather, Shafir & Johnson, 2000; Lind et al., 2017).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "When we try to remember which option had which feature, we fill gaps using what we believe: \"I chose it, so it must have had the good features.\" This may protect well-being by reducing regret, at the cost of accurate memory and learning.",
+  "sources": [
+   "10.1111/1467-9280.00228"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/1467-9280.00228",
+  "headline": "Misremembering the options",
+  "who_when": "Mara Mather, Eldar Shafir and Marcia Johnson, Psychological Science, 2000",
+  "what_they_did": "Participants made choices between options with positive and negative features, then later attributed features to the options from memory.",
+  "what_they_found": [
+   "People attributed more positive features, correctly and incorrectly, to the option they had chosen.",
+   "They sometimes attributed more negative features to the option they rejected.",
+   "The authors suggest this reduces regret but harms memory accuracy and learning."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Types of choices used and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0882-7974.15.4.596",
+   "short_name": "Our decisions look better as we age",
+   "who_when": "Mather & Johnson, Psychology and Aging, 2000",
+   "setting": "Laboratory, older (64–83) and younger (18–22) adults",
+   "design": "Two-option choices followed by different review conditions and memory tests",
+   "finding": "Older adults were consistently choice-supportive; younger adults were as choice-supportive only when they reviewed how they felt about their decisions.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Dwelling on how we feel about a choice makes memory more flattering."
+  },
+  {
+   "doi": "10.3389/fpsyg.2017.02062",
+   "short_name": "How solid is the evidence?",
+   "who_when": "Lind, Visentini, Mäntylä & Del Missier, Frontiers in Psychology, 2017",
+   "setting": "Review",
+   "design": "Taxonomy and critical review",
+   "finding": "Evidence is solid for misattribution errors when recognition memory is tested, but significantly weaker for fact distortion, false memory and selective forgetting, and when other memory tests are used.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The effect is real but narrower than \"we always remember our choices as better\"."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Older adults, and younger adults who review how they feel about the decision",
+    "doi": "10.1037/0882-7974.15.4.596",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Memory is tested by attributing features to options (recognition/source tests)",
+    "doi": "10.3389/fpsyg.2017.02062",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Other memory tests and other types of misremembering (fact distortion, false memory, selective forgetting)",
+    "doi": "10.3389/fpsyg.2017.02062",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People always remember their purchases as better than they were.",
+   "reality": "The best-supported form is a specific source-misattribution error in the lab; other forms have weaker support, and real purchases have not been tested in this record.",
+   "doi": "10.3389/fpsyg.2017.02062",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Defending a car you bought to friends",
+   "Remembering the flat you didn't rent as darker and noisier than it was"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested in these studies)",
+  "points": [
+   "Post-purchase \"great choice\" emails and owner communities that encourage people to reflect on their decision"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Keep notes on the options you compared, so you can review the real trade-offs before the next purchase."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mostly harmless, but can lock in repeat purchases of poor choices.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 Tier 1 studies support it (Mather, Shafir & Johnson 2000; Mather & Johnson 2000), and a critical review concludes support is solid for the misattribution form (Lind et al. 2017). Studies come mainly from one research group; no meta-analysis found.",
+  "grade_for_readers": "A real but specific memory effect, mostly studied in the lab.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory (combined with hindsight bias)"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "split; lab evidence, narrow scope per 2017 review"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does choice-supportive memory occur for real purchases and shape repeat buying?",
+   "Independent replications outside the original lab group?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/1467-9280.00228",
+   "apa": "Mather, M., Shafir, E., & Johnson, M. K. (2000). Misremembrance of Options Past: Source Monitoring and Choice. Psychological Science, 11(2), 132–138.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0882-7974.15.4.596",
+   "apa": "Mather, M., & Johnson, M. K. (2000). Choice-supportive source monitoring: Do our decisions seem better to us as we age? Psychology and Aging, 15(4), 596–606.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2017.02062",
+   "apa": "Lind, M., Visentini, M., Mäntylä, T., & Missier, F. D. (2017). Choice-Supportive Misremembering: A New Taxonomy and Review. Frontiers in Psychology, 8.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jml.2006.08.012",
+   "apa": "HENKEL, L., & MATHER, M. (2007). Memory attributions for choices: How beliefs shape our memories☆. Journal of Memory and Language, 57(2), 163–176.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3389/fpsyg.2017.02062",
+   "why": "Open-access review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Henkel & Mather (2007) full text (no abstract)",
+   "Search for a direct, independent preregistered replication of Mather, Shafir & Johnson (2000) (a 2019 dissertation by Lind asks \"a robust phenomenon?\"; not peer reviewed)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

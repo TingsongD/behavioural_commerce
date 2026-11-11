@@ -1,0 +1,299 @@
+{
+ "id": "SOC-15",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Why We Share",
+  "display_subtitle": "What makes people talk about products and pass content on",
+  "scientific_name": "Word of mouth and social transmission (social currency)",
+  "aliases": [
+   "word of mouth",
+   "WOM",
+   "social currency",
+   "virality",
+   "social transmission",
+   "STEPPS"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social proof and reviews",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-16",
+    "name": "Referral effects",
+    "relationship": "Paid referral programmes formalise word of mouth."
+   },
+   {
+    "id": "SOC-07",
+    "name": "Reviews and ratings effects",
+    "relationship": "Online reviews are written word of mouth."
+   },
+   {
+    "id": "SOC-14",
+    "name": "Signalling",
+    "relationship": "Sharing, like buying, can be a way to look good."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We mostly share things that make us look good, and talk most about what our surroundings keep reminding us of.",
+  "plain_definition": "Word of mouth is people telling each other about products, places and ideas. It isn't random: we share what makes us look smart or in the know, what we're reminded of by our surroundings, and content that stirs strong emotions. Much of this serves ourselves more than the listener.",
+  "technical_definition": "Interpersonal communication about products and content, driven by functions such as impression management, emotion regulation, information acquisition, social bonding and persuasion, and shaped by product cues, visibility and content emotionality.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Berger's review argues that word of mouth is goal driven and mainly self-serving: people share to manage impressions, regulate emotions, get information, bond and persuade, often without realising it. A self-enhancement motive leads people to share their own positive experiences but pass on others' negative ones.",
+  "sources": [
+   "10.1016/j.jcps.2014.05.002",
+   "10.1509/jmr.11.0136"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmr.10.0353",
+  "headline": "What makes the New York Times most-emailed list?",
+  "who_when": "Jonah Berger and Katherine Milkman, Journal of Marketing Research, 2012",
+  "what_they_did": "They analysed all New York Times articles over three months to see which got shared, coding their emotional content, and ran experiments to test causality.",
+  "what_they_found": [
+   "Positive content was more viral than negative content.",
+   "Content evoking high-arousal emotions (awe, anger, anxiety) was more viral; low-arousal sadness was less viral.",
+   "Surprising, interesting and practically useful content was also more viral."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes and the experimental designs."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkr.48.5.869",
+   "short_name": "Immediate vs ongoing word of mouth",
+   "who_when": "Berger & Schwartz, Journal of Marketing Research, 2011",
+   "setting": "Everyday conversations about more than 300 products",
+   "design": "Conversation data, a large field experiment across cities, and a lab experiment",
+   "finding": "Interesting products got more immediate word of mouth but not more over the following months; products cued by the environment or publicly visible got more word of mouth both right away and over time.",
+   "why_it_matters_for_readers": "Being reminded matters more than being remarkable."
+  },
+  {
+   "doi": "10.1509/jmr.11.0136",
+   "short_name": "Braggarts and gossips",
+   "who_when": "De Angelis, Bonezzi, Peluso, Rucker & Costabile, Journal of Marketing Research, 2012",
+   "setting": "Consumer word of mouth",
+   "design": "Experiments",
+   "finding": "Self-enhancement leads people to generate positive word of mouth about their own experiences but transmit negative stories about others' experiences.",
+   "why_it_matters_for_readers": "Explains why we brag about our good buys and gossip about others' bad ones."
+  },
+  {
+   "doi": "10.1126/sciadv.ade9231",
+   "short_name": "Emotions and Facebook sharing",
+   "who_when": "Paletz et al., Science Advances, 2023",
+   "setting": "More than 4,000 Polish and Lithuanian Facebook posts",
+   "design": "Annotation for over 20 emotions and models of sharing",
+   "finding": "Discrete emotions predicted sharing better than valence or arousal; both low- and high-arousal emotions (including amusement, anger and sadness) were associated with sharing.",
+   "why_it_matters_for_readers": "The \"high-arousal content goes viral\" rule doesn't hold neatly everywhere."
+  },
+  {
+   "doi": "10.1163/15685373-12340018",
+   "short_name": "Choosing what to pass on",
+   "who_when": "van Leeuwen, Parren, Miton & Boyer, Journal of Cognition and Culture, 2018",
+   "setting": "US online participants",
+   "design": "Six online studies",
+   "finding": "Participants more often chose to transmit positive, low-arousal vignettes than negative, high-arousal ones.",
+   "why_it_matters_for_readers": "Another result at odds with a simple arousal rule."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Analysis of everyday conversations about more than 300 products found publicly visible and environmentally cued products got more word of mouth, immediately and over time",
+   "doi": "10.1509/jmkr.48.5.869",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In more than 4,000 Facebook posts, discrete emotions (including low-arousal sadness) predicted sharing better than arousal",
+   "doi": "10.1126/sciadv.ade9231",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Products are publicly visible or frequently cued by the environment",
+    "doi": "10.1509/jmkr.48.5.869",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Content is surprising, interesting or practically useful",
+    "doi": "10.1509/jmr.10.0353",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Sharing one's own positive experiences or others' negative experiences (self-enhancement)",
+    "doi": "10.1509/jmr.11.0136",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Interest alone does not sustain ongoing word of mouth over months",
+    "doi": "10.1509/jmkr.48.5.869",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "High-arousal content always goes viral; sad content never does.",
+   "reality": "The New York Times study found that pattern, but a Facebook study found discrete emotions, including sadness, predicted sharing, and an online experiment series found people preferred to pass on positive, low-arousal stories.",
+   "doi": [
+    "10.1509/jmr.10.0353",
+    "10.1126/sciadv.ade9231",
+    "10.1163/15685373-12340018"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The more interesting a product, the more people will keep talking about it.",
+   "reality": "Interesting products got more immediate but not more ongoing word of mouth.",
+   "doi": "10.1509/jmkr.48.5.869",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Telling friends about a bargain you found",
+   "Forwarding an outrageous news story",
+   "Talking about a brand you see every day"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Designing products and packaging to be visible in use",
+   "Linking products to frequent everyday cues",
+   "Creating \"insider\" information customers can share to look good"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when you recommend something mainly because it makes you look good.",
+   "Recommendations from friends are sincere, but they are not independent tests."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low to medium",
+  "note": "Undisclosed paid word of mouth (e.g. influencer posts without disclosure) is regulated as advertising in many jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting peer-reviewed studies (Berger & Schwartz 2011 field experiment; De Angelis et al. 2012; Berger & Milkman 2012) and a review (Berger 2014). The specific arousal claim is mixed (Paletz et al. 2023; van Leeuwen et al. 2018).",
+  "grade_for_readers": "Good evidence on why people share; the \"high-arousal goes viral\" rule is less settled.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "verified; arousal claim qualified by conflicting studies"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1126/sciadv.ade9231",
+   "10.1163/15685373-12340018"
+  ],
+  "open_questions": [
+   "Does the arousal-virality link depend on platform and culture?",
+   "How well do the STEPPS principles from Berger's trade book hold up as a set?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmr.10.0353",
+   "apa": "Berger, J., & Milkman, K. L. (2012). What Makes Online Content Viral?. Journal of Marketing Research, 49(2), 192–205.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2014.05.002",
+   "apa": "Berger, J. (2014). Word of mouth and interpersonal communication: A review and directions for future research. Journal of Consumer Psychology, 24(4), 586–607.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.48.5.869",
+   "apa": "Berger, J., & Schwartz, E. M. (2011). What Drives Immediate and Ongoing Word of Mouth?. Journal of Marketing Research, 48(5), 869–880.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.11.0136",
+   "apa": "De Angelis, M., Bonezzi, A., Peluso, A. M., Rucker, D. D., & Costabile, M. (2012). On Braggarts and Gossips: A Self-Enhancement Account of Word-of-Mouth Generation and Transmission. Journal of Marketing Research, 49(4), 551–563.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/sciadv.ade9231",
+   "apa": "Paletz, S. B. F., Johns, M. A., Murauskaite, E. E., Golonka, E. M., Pandža, N. B., Rytting, C. A., Buntain, C., & Ellis, D. (2023). Emotional content and sharing on Facebook: A theory cage match. Science Advances, 9(39).",
+   "tier": 1,
+   "role": "disconfirming evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1163/15685373-12340018",
+   "apa": "van Leeuwen, F., Parren, N., Miton, H., & Boyer, P. (2018). Individual Choose-to-Transmit Decisions Reveal Little Preference for Transmitting Negative or High-Arousal Content. Journal of Cognition and Culture, 18(1-2), 124–153.",
+   "tier": 1,
+   "role": "disconfirming evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.48.5.869",
+   "why": "Open-access study of what drives word of mouth"
+  },
+  {
+   "doi": "10.1126/sciadv.ade9231",
+   "why": "Open-access test of emotion theories of sharing"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Berger (2013) Contagious (STEPPS) is a Tier 2 trade book by a researcher: ISBN not checked; STEPPS as a framework is not tested as a whole in any source here",
+   "Search for a meta-analysis of emotion and content sharing"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

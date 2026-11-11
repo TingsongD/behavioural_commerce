@@ -1,0 +1,295 @@
+{
+ "id": "MOT-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Fresh Start Effect",
+  "display_subtitle": "Why Mondays, birthdays and New Year feel like the moment to change",
+  "scientific_name": "Fresh start effect",
+  "aliases": [
+   "temporal landmarks",
+   "new-beginnings effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "MOT-13",
+    "name": "Goal-setting theory",
+    "relationship": "Fresh starts are moments when people are more willing to set goals."
+   },
+   {
+    "id": "MOT-14",
+    "name": "Habit formation",
+    "relationship": "A fresh start can trigger a new behaviour; turning it into a habit is a separate process."
+   },
+   {
+    "id": "MOT-23",
+    "name": "Self-control & temptation",
+    "relationship": "Fresh starts help people overcome willpower problems, at least briefly."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A new week, month or year draws a line under our past failures, so we feel freer to start again.",
+  "plain_definition": "People are more likely to start working towards their goals just after a date that feels like a new beginning, such as a Monday, the first of the month, New Year or a birthday.",
+  "technical_definition": "An increase in aspirational behaviours (e.g. goal initiation, exercise) following salient temporal landmarks, proposed to occur because landmarks open new mental accounting periods that relegate past imperfections to a previous period and prompt a big-picture view of one's life (Dai, Milkman & Riis, 2014).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Landmark dates break time into chapters. Dai, Milkman and Riis propose that each new chapter lets us file our past slip-ups under 'the old me', step back and look at the bigger picture of our lives. Their lab experiments found that emphasising the start of a new period made people feel more distant from their past, imperfect selves, and that this helped explain their extra motivation.",
+  "sources": [
+   "10.1287/mnsc.2014.1901",
+   "10.1177/0956797615605818"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mnsc.2014.1901",
+  "headline": "Diet searches, gym visits and goal pledges",
+  "who_when": "Hengchen Dai, Katherine Milkman and Jason Riis, Management Science, 2014",
+  "what_they_did": "Three archival field studies looking at when people try to improve themselves: Google searches for 'diet', visits to a university gym, and commitments made on a goal-setting website.",
+  "what_they_found": [
+   "All three increased after temporal landmarks: the start of a new week, month, year or semester, a birthday, or a holiday.",
+   "The authors coined the term 'fresh start effect' for this pattern."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The size of the increases (e.g. how much gym visits rose at the start of a week or after a birthday)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0956797615605818",
+   "short_name": "Lab experiments on new beginnings",
+   "who_when": "Dai, Milkman & Riis, Psychological Science, 2015",
+   "setting": "Laboratory",
+   "design": "Five experiments emphasising (or not) a temporal landmark that marks a new period",
+   "finding": "Emphasising the start of a new time period increased intentions to start pursuing goals, partly through psychological distance from a past, imperfect self.",
+   "why_it_matters_for_readers": "Moves from correlation to cause: framing a date as a new beginning can itself increase motivation."
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.107747",
+   "short_name": "Meta-analysis of temporal landmarks",
+   "who_when": "Wang, Sheng & Zhu, Acta Psychologica, 2026",
+   "setting": "Consumption and decision-making contexts",
+   "design": "Three-level meta-analysis of 31 studies, 83 effect sizes, N = 13,765",
+   "finding": "A small positive average effect of temporal landmarks (g = 0.332) with very high heterogeneity; beginning and special-event landmarks had positive averages, while the effect of ending landmarks was uncertain.",
+   "quotable_numbers": [
+    {
+     "fact": "31 studies, 83 effect sizes, 13,765 participants",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Average effect g = 0.332 (95% CI 0.050 to 0.614); heterogeneity I² = 90.8%",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The effect is real on average but varies a lot from setting to setting."
+  },
+  {
+   "doi": "10.1186/s12966-025-01785-w",
+   "short_name": "Monday cyclists",
+   "who_when": "Fast et al., International Journal of Behavioral Nutrition and Physical Activity, 2025",
+   "setting": "Urban cycling, gym attendance and other city data in Canada",
+   "design": "Observational real-world data from five sources, including 563,290 fitness-centre visit counts",
+   "finding": "Commuter cycling fell about 22% over the work week, a decline nearly identical to the fall in gym attendance (about 21%), which the authors describe as replicating the original fresh start effect.",
+   "why_it_matters_for_readers": "An independent team finds the same 'Monday high' in everyday behaviour."
+  },
+  {
+   "doi": "10.1016/j.obhdp.2021.06.005",
+   "short_name": "Fresh starts and retirement saving",
+   "who_when": "Beshears, Dai, Milkman & Benartzi, Organizational Behavior and Human Decision Processes, 2021",
+   "setting": "Retirement savings",
+   "design": "UNVERIFIED (no abstract available); recalled as a field experiment with mailings framed around a fresh start",
+   "finding": "UNVERIFIED (no abstract available). Recalled as: framing a savings increase around a fresh-start date raised commitments to save more.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required before any use in the book."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 31 studies (N = 13,765), temporal landmarks had a small positive average effect (g = 0.332), with very high heterogeneity (I² = 90.8%)",
+   "doi": "10.1016/j.actpsy.2026.107747",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Gym attendance fell about 21% over the work week, close to the 22% decline in commuter cycling",
+   "doi": "10.1186/s12966-025-01785-w",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The landmark marks a beginning (new week, month, year) or a special event",
+    "doi": "10.1016/j.actpsy.2026.107747",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The date is framed as the start of a new period, creating distance from a past, imperfect self",
+    "doi": "10.1177/0956797615605818",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The landmark marks an ending; the meta-analysis found this effect uncertain",
+    "doi": "10.1016/j.actpsy.2026.107747",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Effects vary widely across settings (I² = 90.8%), so the average is a context-dependent tendency rather than a stable effect",
+    "doi": "10.1016/j.actpsy.2026.107747",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "New Year is the only date that matters.",
+   "reality": "The original studies found boosts after many landmarks: new weeks, months and semesters, birthdays and holidays.",
+   "doi": "10.1287/mnsc.2014.1901",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "A fresh start reliably produces big changes.",
+   "reality": "The meta-analytic average is small (g = 0.332) and varies hugely between studies.",
+   "doi": "10.1016/j.actpsy.2026.107747",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "New Year's resolutions",
+   "Starting a diet 'on Monday'",
+   "Joining a gym after a birthday"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; not tested in a commerce study in this record",
+  "points": [
+   "January gym and diet promotions",
+   "'New month, new you' emails",
+   "Birthday-timed offers"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Use fresh starts for your own goals: pick a landmark date and plan the first step.",
+   "Treat fresh-start sales pitches (January memberships) with the same scrutiny as any other offer: will you still use it in March?"
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mostly used to time messages. Concern arises when fresh-start motivation is used to sell long, hard-to-cancel contracts.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: 1 meta-analysis (Wang et al. 2026, g = 0.332, significant) plus independent field evidence (Dai et al. 2014 archival studies; Fast et al. 2025). Not A: the meta-analysis abstract reports no publication-bias correction and very high heterogeneity (Route 1 not met); the Beshears et al. 2021 field experiment is unverified, so Route 2 is not yet secured.",
+  "grade_for_readers": "Good evidence that new beginnings nudge motivation, but the effect is usually small and varies a lot.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analysis plus field data, bias correction not confirmed"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.actpsy.2026.107747"
+  ],
+  "replications": [
+   "10.1186/s12966-025-01785-w"
+  ],
+  "open_questions": [
+   "Is the meta-analytic effect robust to publication-bias correction?",
+   "How long does the fresh-start boost last?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mnsc.2014.1901",
+   "apa": "Dai, H., Milkman, K. L., & Riis, J. (2014). The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science, 60(10), 2563–2582.",
+   "tier": 1,
+   "role": "origin (archival field studies)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797615605818",
+   "apa": "Dai, H., Milkman, K. L., & Riis, J. (2015). Put Your Imperfections Behind You. Psychological Science, 26(12), 1927–1936.",
+   "tier": 1,
+   "role": "experimental evidence and mechanism",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.107747",
+   "apa": "Wang, X., Sheng, G., & Zhu, Y. (2026). Psychological effects of temporal landmarks: A meta-analysis of affective, cognitive, and self-regulatory processes. Acta Psychologica, 270, 107747.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1186/s12966-025-01785-w",
+   "apa": "Fast, I., Sobhan, S., Klaprat, N., George, T., Vik, N., Prowse, D., Collett, J., & McGavock, J. (2025). Urban cycling-specific active transportation behaviour is sensitive to the fresh start effect: triangulating observational evidence from real world data. International Journal of Behavioral Nutrition and Physical Activity, 22(1).",
+   "tier": 1,
+   "role": "independent field replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.obhdp.2021.06.005",
+   "apa": "Beshears, J., Dai, H., Milkman, K. L., & Benartzi, S. (2021). Using fresh starts to nudge increased retirement savings. Organizational Behavior and Human Decision Processes, 167, 72–87.",
+   "tier": 1,
+   "role": "field experiment (personal finance)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mnsc.2014.1901",
+   "why": "Open-access original paper"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.107747",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Beshears et al. (2021) has no abstract: read the full text (open access) to confirm the retirement-savings field experiment; if confirmed, consider Route 2 to grade A and a Personal finance angle",
+   "Read Wang et al. (2026) full text: check for publication-bias correction and whether any included studies are commerce purchases (which would move the section to Commerce & marketing)",
+   "Read Dai et al. (2014) full text for the size of the gym-visit increases before quoting any figure"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

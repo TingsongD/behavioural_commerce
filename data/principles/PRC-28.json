@@ -1,0 +1,300 @@
+{
+ "id": "PRC-28",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Price Fairness",
+  "display_subtitle": "Why the reason for a price rise matters as much as its size",
+  "scientific_name": "Perceived price fairness",
+  "aliases": [
+   "price fairness",
+   "dual entitlement",
+   "fair pricing",
+   "customer antagonism"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-29",
+    "name": "Dynamic/surge pricing aversion",
+    "relationship": "A specific case of perceived unfairness."
+   },
+   {
+    "id": "PRC-04",
+    "name": "Reference price",
+    "relationship": "Fairness is judged against reference transactions."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "People don't just ask 'is this cheap?'; they ask 'is this fair?', and unfair prices can cost a seller customers.",
+  "plain_definition": "Customers judge whether a price is fair, often by comparing it with past prices, other customers' prices and the seller's costs. Raising prices to cover higher costs is usually accepted; raising them to exploit a shortage often isn't. In a large catalogue field test, charging more for larger clothing sizes led customers to buy less, and the premium lost the firm money.",
+  "technical_definition": "Perceived price fairness is a consumer's judgment of whether a seller's price, or a difference between prices, is reasonable, acceptable or just, typically relative to reference transactions, costs and the prices paid by others.",
+  "word_count_target": 1400
+ },
+ "why_it_happens": {
+  "explanation": "People hold norms about what sellers are entitled to: a reference price and a reference profit. Prices seen as exploiting buyers, or as treating similar customers differently without good reason, are judged unfair and trigger anger and reduced purchasing. A recent account frames fairness as a moral judgment about potential harm.",
+  "sources": [
+   "10.1509/jmkg.68.4.1.42733",
+   "10.1093/jcr/ucaf045"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/296367",
+  "headline": "Fairness and economics",
+  "who_when": "Daniel Kahneman, Jack Knetsch and Richard Thaler, Journal of Business, 1986",
+  "what_they_did": "UNVERIFIED (no abstract available). The KKT fairness surveys (e.g. a hardware store raising snow-shovel prices after a storm) are usually cited from their 1986 American Economic Review paper, which could not be found in Crossref; this Journal of Business paper is a companion piece.",
+  "what_they_found": [
+   "UNVERIFIED: read full text and locate the AER paper before telling the snow-shovel story."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mksc.1070.0323",
+   "short_name": "Plus-size premium pricing",
+   "who_when": "Anderson & Simester, Marketing Science, 2008",
+   "setting": "Mail-order catalogue, women's apparel",
+   "design": "Large-scale field test of premium prices for larger sizes",
+   "finding": "Customers buying large sizes reacted unfavourably to paying more than customers for small sizes, perceived the premium as unfair, and premium pricing led to a 6% to 8% decrease in gross profits.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Premium pricing cut gross profits by 6% to 8%",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Perceived unfairness costs real money."
+  },
+  {
+   "doi": "10.1509/jmkg.68.4.1.42733",
+   "short_name": "A framework for price fairness",
+   "who_when": "Xia, Monroe & Cox, Journal of Marketing, 2004",
+   "setting": "Review",
+   "design": "Conceptual integration",
+   "finding": "Integrated the theoretical foundations of fairness perceptions and summarised empirical findings, identifying gaps and managerial guidelines.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The standard map of the field."
+  },
+  {
+   "doi": "10.1093/jcr/ucaf045",
+   "short_name": "Painful prices: the moral harm model",
+   "who_when": "Campbell, Pomerance & Carter, Journal of Consumer Research, 2026",
+   "setting": "Eight studies",
+   "design": "Tested a model of price fairness as moral judgment",
+   "finding": "Price fairness perceptions arise from inferred harm and depend on consumer vulnerability, product welfare impact and firm price strategy; results show when unchanged prices, increases and decreases are seen as unfair, and when differential prices are seen as fairer than equal ones.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why the same price change can feel fair in one context and unfair in another."
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.729",
+   "short_name": "Price stickiness and customer antagonism",
+   "who_when": "Anderson & Simester, Quarterly Journal of Economics, 2010",
+   "setting": "Field evidence",
+   "design": "No abstract available",
+   "finding": "UNVERIFIED (no abstract available). Title indicates evidence that customer antagonism to price changes contributes to price stickiness.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Read before use."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Charging more for larger clothing sizes reduced the catalogue firm's gross profits by 6% to 8%",
+   "doi": "10.1287/mksc.1070.0323",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Customers pay more than others for what they see as the same product",
+    "doi": "10.1287/mksc.1070.0323",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Consumers are vulnerable or the product affects their welfare (higher inferred harm)",
+    "doi": "10.1093/jcr/ucaf045",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Differential prices can be seen as fairer than equal prices in some contexts",
+    "doi": "10.1093/jcr/ucaf045",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Customers only care about the price level, not about fairness.",
+   "reality": "In a large field test, a premium seen as unfair reduced demand and cut gross profits by 6% to 8%.",
+   "doi": "10.1287/mksc.1070.0323",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Equal prices for everyone are always seen as fairest.",
+   "reality": "A recent eight-study model finds differential prices are sometimes perceived as fairer than equal prices.",
+   "doi": "10.1093/jcr/ucaf045",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Price rises after a storm or shortage",
+   "Different prices for different sizes",
+   "Explaining a price increase by rising costs"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Explaining price increases with cost reasons",
+   "Avoiding visibly differential prices for similar customers"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask for the reason behind a price rise; it's legitimate information.",
+   "Compare prices across sellers before assuming a rise is fair or unfair."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Fairness itself is not a legal standard in most retail contexts, but price gouging in emergencies and some discriminatory pricing can be regulated. Do not assert specific laws without a legal source. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Anderson & Simester 2008 large field test; Campbell et al. 2026, eight studies; Haws & Bearden 2006), with a review (Xia et al. 2004) and a meta-analysis on price-change fairness (Tarrahi et al. 2016, abstract unavailable). Not A: only one large field study verified; the classic KKT origin study is unverified here.",
+  "grade_for_readers": "Good evidence that fairness shapes buying; the famous classic surveys need checking.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "one large field study verified; origin unverified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.ijresmar.2015.10.004"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How do algorithmic and personalised prices change fairness norms?",
+   "How large are fairness effects on repeat purchase in field data?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/296367",
+   "apa": "Kahneman, D., Knetsch, J. L., & Thaler, R. H. (1986). Fairness and the Assumptions of Economics. The Journal of Business, 59(S4), S285.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1287/mksc.1070.0323",
+   "apa": "Anderson, E. T., & Simester, D. I. (2008). Research Note—Does Demand Fall When Customers Perceive That Prices Are Unfair? The Case of Premium Pricing for Large Sizes. Marketing Science, 27(3), 492–500.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.68.4.1.42733",
+   "apa": "Xia, L., Monroe, K. B., & Cox, J. L. (2004). The Price is Unfair! A Conceptual Framework of Price Fairness Perceptions. Journal of Marketing, 68(4), 1–15.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucaf045",
+   "apa": "Campbell, M. C., Pomerance, J., & Carter, E. L. P. (2026). Painful Prices: The Moral Harm Model of Price Fairness. Journal of Consumer Research, 53(3), 444–466.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.729",
+   "apa": "Anderson, E. T., & Simester, D. I. (2010). Price Stickiness and Customer Antagonism. Quarterly Journal of Economics, 125(2), 729–765.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2015.10.004",
+   "apa": "Tarrahi, F., Eisend, M., & Dost, F. (2016). A meta-analysis of price change fairness perceptions. International Journal of Research in Marketing, 33(1), 199–203.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "abstract unavailable"
+  },
+  {
+   "doi": "10.1086/508435",
+   "apa": "Haws, K. L., & Bearden, W. O. (2006). Dynamic Pricing and Consumer Fairness Perceptions. Journal of Consumer Research, 33(3), 304–311.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/jcr/ucaf045",
+   "why": "Open-access recent model of price fairness"
+  },
+  {
+   "doi": "10.1509/jmkg.68.4.1.42733",
+   "why": "Open-access review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Locate and check Kahneman, Knetsch & Thaler (1986, American Economic Review 76(4)) 'Fairness as a constraint on profit seeking'; Crossref did not return it",
+   "Read Tarrahi, Eisend & Dost (2016) meta-analysis full text (no abstract) for effect sizes",
+   "Read Anderson & Simester (2010, QJE) full text (no abstract)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

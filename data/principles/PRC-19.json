@@ -1,0 +1,306 @@
+{
+ "id": "PRC-19",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Relative Savings",
+  "display_subtitle": "Why $10 off feels huge on a $20 item and trivial on a $500 one",
+  "scientific_name": "Relative thinking (relative vs. absolute savings; Weber–Fechner in prices)",
+  "aliases": [
+   "relative thinking",
+   "Weber–Fechner pricing",
+   "percentage vs. absolute discount",
+   "jacket–calculator problem",
+   "Rule of 100"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-04",
+    "name": "Reference price",
+    "relationship": "Relative thinking can reverse when prices deviate from expectations."
+   },
+   {
+    "id": "PRC-20",
+    "name": "Bonus packs vs. discounts",
+    "relationship": "Percentages and base values are misjudged."
+   },
+   {
+    "id": "PRC-06",
+    "name": "Mental accounting",
+    "relationship": "Savings are judged within the account of the purchase."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We judge a saving by how big it is compared with the price, not by how much money it actually is.",
+  "plain_definition": "Saving $10 on a $20 item feels exciting; saving $10 on a $500 item feels like nothing, yet it's the same $10. This 'relative thinking' affects whether people bother to shop around and how discounts are best presented. A popular rule of thumb says to show percentage-off for cheap items and dollars-off for expensive ones; research on discount framing points the same way, but the specific $100 cut-off is a trade-book heuristic, not a tested rule.",
+  "technical_definition": "Relative thinking is the tendency to evaluate price differences relative to the price level, so that equal absolute savings are valued more when the base price is lower, even when only absolute differences are economically relevant.",
+  "word_count_target": 1300
+ },
+ "why_it_happens": {
+  "explanation": "Like perceiving brightness or loudness, we sense differences in proportion to the starting level (the Weber–Fechner idea). A saving is coded as a gain relative to the price of the item in the same mental account.",
+  "sources": [
+   "10.1017/s1930297500004125",
+   "10.1509/jmkg.74.1.34"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.7455683",
+  "headline": "The jacket and the calculator",
+  "who_when": "Amos Tversky and Daniel Kahneman, Science, 1981",
+  "what_they_did": "A set of decision problems showing that preferences shift predictably when the same problem is framed differently, including choices about money.",
+  "what_they_found": [
+   "Reversals of preference were demonstrated in choices about monetary outcomes and about human lives.",
+   "The paper compares the effects of frames on preferences with perspective effects in perception."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The specific 'jacket and calculator' problem (driving across town to save $5) and its percentages are in the full text, not the abstract; verify before telling it."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1017/s1930297500004125",
+   "short_name": "Relative thinking across categories",
+   "who_when": "Azar, Judgment and Decision Making, 2011",
+   "setting": "Hypothetical choices in four consumption categories",
+   "design": "Experiments with differentiated goods and services",
+   "finding": "People were affected by relative price differences even when theory says only absolute differences matter; sometimes only relative differences mattered ('full relative thinking').",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the bias across several product categories."
+  },
+  {
+   "doi": "10.1111/j.1465-7295.2009.00285.x",
+   "short_name": "A real-money test: bagels and cream cheese",
+   "who_when": "Azar, Economic Inquiry, 2011",
+   "setting": "Field experiment with real purchases",
+   "design": "Held the cream-cheese add-on price constant while varying the bagel price",
+   "finding": "With real purchases, no relative thinking was found (the difference was not statistically significant); a hypothetical-scenario version did show relative thinking, suggesting financial incentives may reduce the bias.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An important caution: the effect may be weaker when real money is at stake."
+  },
+  {
+   "doi": "10.1509/jmkg.74.1.34",
+   "short_name": "When relative thinking reverses",
+   "who_when": "Saini, Rao & Monga, Journal of Marketing, 2010",
+   "setting": "Lab experiments",
+   "design": "Formal model and four experiments",
+   "finding": "Relative thinking held when the actual price matched expectations, reversed when it deviated from the expected price, and re-emerged when the deviation was extreme.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Whether a $10 discount feels big also depends on what you expected to pay."
+  },
+  {
+   "doi": "10.1002/mar.21572",
+   "short_name": "Meta-analysis of amount-off vs. percentage-off",
+   "who_when": "Yuan, Li, Jiang & Liu, Psychology & Marketing, 2021",
+   "setting": "Meta-analysis",
+   "design": "19 studies, 86 effect sizes",
+   "finding": "Amount-off discounts tended to be more effective than percentage-off discounts when the price is high, when the product is material, and when the promotion is a discount.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "19 studies, 86 effect sizes, N = 12,003",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Supports the direction of the 'Rule of 100', but not a specific cut-off."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 19 studies (N = 12,003) found amount-off discounts work better than percentage-off when the price is high",
+   "doi": "10.1002/mar.21572",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a real-money field test, relative thinking did not appear; it did appear in the hypothetical version",
+   "doi": "10.1111/j.1465-7295.2009.00285.x",
+   "provenance": "verified-abstract",
+   "note": "No numerical results in abstract beyond price levels."
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Decisions are hypothetical or low-stakes",
+    "doi": "10.1111/j.1465-7295.2009.00285.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The actual price matches what the buyer expected",
+    "doi": "10.1509/jmkg.74.1.34",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "High-priced products: amount-off framing tends to beat percentage-off",
+    "doi": "10.1002/mar.21572",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Real purchases with financial incentives: a field test found no significant relative thinking",
+    "doi": "10.1111/j.1465-7295.2009.00285.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The price deviates moderately from expectations: the effect reverses",
+    "doi": "10.1509/jmkg.74.1.34",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The 'Rule of 100' (percent off under $100, dollars off over $100) is a proven law.",
+   "reality": "It is a trade-book heuristic (Berger, Contagious, 2013). A meta-analysis supports the direction (amount-off works better at high prices) but no study tests a $100 cut-off.",
+   "doi": "10.1002/mar.21572",
+   "provenance": "editorial"
+  },
+  {
+   "myth": "Relative thinking always shows up in real shopping.",
+   "reality": "In one real-money field experiment it did not; it appeared only in the hypothetical version.",
+   "doi": "10.1111/j.1465-7295.2009.00285.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Driving across town to save $10 on headphones but not on a TV",
+   "Not haggling over $200 on a car while clipping coupons",
+   "Add-ons at checkout that seem small next to a large purchase"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Percentage-off framing for low-priced items, amount-off framing for high-priced items (the 'Rule of 100' heuristic; editorial)",
+   "Selling add-ons next to big-ticket purchases"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask: 'Would I make the same effort to save this many dollars on something cheap?'",
+   "Judge add-ons on their own price, not relative to the main purchase."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "1 meta-analysis on discount framing (Yuan et al. 2021) plus ≥2 supporting studies of relative thinking (Azar 2011 JDM; Saini et al. 2010); disconfirming real-money field evidence (Azar 2011, Economic Inquiry) keeps it from A. The 'Rule of 100' sub-claim is editorial (trade book) and is not graded.",
+  "grade_for_readers": "Good evidence in surveys and experiments; weaker when real money is at stake.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; real-money null result and meta-analysis added; Rule of 100 labelled editorial"
+   }
+  ],
+  "meta_analyses": [
+   "10.1002/mar.21572"
+  ],
+  "replications": [
+   "10.1111/j.1465-7295.2009.00285.x"
+  ],
+  "open_questions": [
+   "Does relative thinking survive in incentivised, real-purchase settings at scale?",
+   "Is there an empirical cut-off at which amount-off framing overtakes percentage-off?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.7455683",
+   "apa": "Tversky, A., & Kahneman, D. (1981). The Framing of Decisions and the Psychology of Choice. Science, 211(4481), 453–458.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s1930297500004125",
+   "apa": "Azar, O. H. (2011). Relative thinking in consumer choice between differentiated goods and services and its implications for business strategy. Judgment and Decision Making, 6(2), 176–185.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1465-7295.2009.00285.x",
+   "apa": "AZAR, O. H. (2011). DOES RELATIVE THINKING EXIST IN REAL‐WORLD SITUATIONS? A FIELD EXPERIMENT WITH BAGELS AND CREAM CHEESE. Economic Inquiry, 49(2), 564–572.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.74.1.34",
+   "apa": "Saini, R., Rao, R. S., & Monga, A. (2010). Is that Deal Worth my Time? The Interactive Effect of Relative and Referent Thinking on Willingness to Seek a Bargain. Journal of Marketing, 74(1), 34–48.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.21572",
+   "apa": "Yuan, Q., Li, J., Jiang, Y., & Liu, C. (2021). When do amount‐off discounts result in more positive consumer responses? Meta‐analytic evidence. Psychology & Marketing.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1017/s1930297500004125",
+   "why": "Open-access relative-thinking experiments"
+  },
+  {
+   "doi": "10.1111/j.1465-7295.2009.00285.x",
+   "why": "Open-access real-money field test"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Tversky & Kahneman (1981) full text before telling the jacket–calculator story",
+   "Berger (2013) 'Rule of 100' cited in v0.1: trade book, not checked; keep labelled editorial",
+   "Azar (2007) 'Relative thinking theory' (10.1016/j.socec.2005.12.014) has no abstract; read before citing as a definition",
+   "González et al. (2016, 10.1016/j.jbusres.2015.08.014) 'Amount off versus percentage off' has no abstract; read full text",
+   "Search for a Many Labs replication of the jacket–calculator problem (not found with oa.py)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

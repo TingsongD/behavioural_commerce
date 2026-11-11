@@ -1,0 +1,267 @@
+{
+ "id": "PRC-23",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Flat-Rate Bias",
+  "display_subtitle": "Why we pick 'unlimited' even when pay-as-you-go is cheaper",
+  "scientific_name": "Flat-rate bias (tariff-choice bias)",
+  "aliases": [
+   "flat-rate preference",
+   "tariff-choice bias",
+   "taxi-meter effect",
+   "insurance effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing tactics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-24",
+    "name": "Paying not to go to the gym",
+    "relationship": "Overestimating future use when choosing contracts."
+   },
+   {
+    "id": "PRC-07",
+    "name": "Pain of paying",
+    "relationship": "The 'taxi-meter effect' is pain of paying per use."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Many people choose a flat-rate plan even when they'd pay less per use, and they're often happy about it.",
+  "plain_definition": "Given the choice between 'unlimited for a fixed fee' and 'pay for what you use', many people choose unlimited even when their actual usage would cost less on the pay-as-you-go plan. Reasons include wanting insurance against a big bill, disliking watching a meter tick, convenience, and overestimating how much they'll use.",
+  "technical_definition": "The flat-rate bias is the preference for a flat-rate tariff even when a pay-per-use tariff would result in a lower bill for the consumer's actual usage.",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "Lambrecht and Skiera identified an insurance effect (avoiding variable bills), a taxi-meter effect (the pain of paying per use), and an overestimation effect (expecting to use more). An alternative account says flat-rate choices can come from rational learning plus switching costs, not misjudgment.",
+  "sources": [
+   "10.1509/jmkr.43.2.212",
+   "10.1509/jmkr.48.4.633"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.43.2.212",
+  "headline": "Paying too much and being happy about it",
+  "who_when": "Anja Lambrecht and Bernd Skiera, Journal of Marketing Research, 2006",
+  "what_they_did": "Four empirical analyses based on three data sets of consumers' tariff choices.",
+  "what_they_found": [
+   "The flat-rate bias was more important, regular and persistent than the opposite pay-per-use bias.",
+   "Insurance, taxi-meter and overestimation effects led to the flat-rate bias.",
+   "The flat-rate bias did not significantly increase churn, so it raised short- and long-term profit."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkr.48.4.633",
+   "short_name": "A rational explanation?",
+   "who_when": "Goettler & Clay, Journal of Marketing Research, 2011",
+   "setting": "Online grocer",
+   "design": "Bayesian learning model estimated on tariff and usage data",
+   "finding": "Consumers choosing flat-rate contracts tended to under-use them, but a learning model with switching costs explained this without behavioural misjudgment. Predicted revenues increased by 20% when the per-use tariff was dropped.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Revenues predicted to rise 20% when the per-use tariff was dropped",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The pattern is real; whether it is a 'bias' is debated."
+  },
+  {
+   "doi": "10.1509/jmkr.37.4.397.18788",
+   "short_name": "Usage estimations",
+   "who_when": "Nunes, Journal of Marketing Research, 2000",
+   "setting": "Consumer studies",
+   "design": "Descriptive model of usage estimation",
+   "finding": "Consumers habitually overestimate the likelihood of using enough to justify a flat fee, and the misperception depends on the perceived range of usage.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Overestimating future use pushes people to flat rates."
+  },
+  {
+   "doi": "10.2307/2555538",
+   "short_name": "Local telephone service",
+   "who_when": "Train, McFadden & Ben-Akiva, RAND Journal of Economics, 1987",
+   "setting": "US households' telephone service choices",
+   "design": "Nested logit model of calling patterns and service choice",
+   "finding": "Raising usage charges had a negligible effect on revenues because enough households subscribed to, or switched to, flat-rate service.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Early field evidence of the pull of flat-rate plans."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "At an online grocer, dropping the pay-per-use option was predicted to raise revenue by 20% as more customers chose and stayed on the flat rate",
+   "doi": "10.1509/jmkr.48.4.633",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Bills are variable and consumers want insurance against high bills",
+    "doi": "10.1509/jmkr.43.2.212",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Paying per use triggers a 'taxi-meter' feeling",
+    "doi": "10.1509/jmkr.43.2.212",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Consumers overestimate their usage",
+    "doi": "10.1509/jmkr.37.4.397.18788",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The product is new, so consumers are uncertain about their own utility",
+    "doi": "10.1509/jmkr.48.4.633",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "When switching costs are low, learning lets consumers correct over-optimistic flat-rate choices",
+    "doi": "10.1509/jmkr.48.4.633",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Choosing a flat rate is always irrational.",
+   "reality": "The flat-rate bias can be explained by learning and switching costs, and consumers who show it are often satisfied and don't churn.",
+   "doi": [
+    "10.1509/jmkr.48.4.633",
+    "10.1509/jmkr.43.2.212"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Unlimited data plans",
+   "All-you-can-eat buffets",
+   "Streaming subscriptions",
+   "Unlimited public-transport passes"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Offering unlimited plans priced above typical usage",
+   "Removing per-use options"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check last few months' actual usage before choosing a plan.",
+   "Value the 'peace of mind' explicitly: how much is it worth to you?"
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field datasets with consistent results showing consumers choose flat rates that cost them more (Lambrecht & Skiera 2006, three data sets; Goettler & Clay 2011, online grocer data), with earlier telephone-demand field evidence (Train et al. 1987). The mechanism is contested (behavioural vs. learning/switching costs), but the behavioural pattern is consistent.",
+  "grade_for_readers": "Strong real-world evidence that people pick flat rates even when they cost more; why is debated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "A",
+    "basis": "Route 2; mechanism contested"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1509/jmkr.48.4.633"
+  ],
+  "open_questions": [
+   "How much of the flat-rate bias is a bias vs. a rational preference for insurance?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.43.2.212",
+   "apa": "Lambrecht, A., & Skiera, B. (2006). Paying Too Much and Being Happy about It: Existence, Causes, and Consequences of Tariff-Choice Biases. Journal of Marketing Research, 43(2), 212–223.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.48.4.633",
+   "apa": "Goettler, R. L., & Clay, K. (2011). Tariff Choice with Consumer Learning and Switching Costs. Journal of Marketing Research, 48(4), 633–652.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.37.4.397.18788",
+   "apa": "Nunes, J. C. (2000). A Cognitive Model of People's Usage Estimations. Journal of Marketing Research, 37(4), 397–409.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/2555538",
+   "apa": "Train, K. E., McFadden, D. L., & Ben-Akiva, M. (1987). The Demand for Local Telephone Service: A Fully Discrete Model of Residential Calling Patterns and Service Choices. The RAND Journal of Economics, 18(1), 109.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.43.2.212",
+   "why": "Open-access original study"
+  },
+  {
+   "doi": "10.1509/jmkr.48.4.633",
+   "why": "Open-access alternative explanation"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Lambrecht & Skiera (2006) for the size of the overpayment before quoting numbers",
+   "Krämer & Wiewiorra (2012) and Gerpott (2009) on tariff-choice biases have no abstracts; not used"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

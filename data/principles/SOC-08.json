@@ -1,0 +1,307 @@
+{
+ "id": "SOC-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Too Good to Be True",
+  "display_subtitle": "Why the number of reviews can matter as much as the score, and perfect scores can backfire",
+  "scientific_name": "Review volume versus valence effects",
+  "aliases": [
+   "review volume",
+   "review valence",
+   "rating count vs average rating",
+   "popularity bias in reviews",
+   "4.2–4.5 star sweet spot"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social proof and reviews",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-07",
+    "name": "Reviews and ratings effects",
+    "relationship": "The parent effect: reviews drive sales."
+   },
+   {
+    "id": "SOC-09",
+    "name": "J-shaped review distributions",
+    "relationship": "Explains why most products have high averages."
+   },
+   {
+    "id": "SOC-06",
+    "name": "Herding",
+    "relationship": "A large review count signals that many others chose it."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A product with lots of reviews can beat a better-rated one with few, and a near-perfect score may sell less than a very good one.",
+  "plain_definition": "Reviews give two signals: how many there are (volume) and how good they are (valence). Shoppers lean on both, and often over-weight the count, picking a lower-rated product just because more people reviewed it. One sales study also found purchase probability peaking at around 4.2–4.5 stars and dipping for higher averages.",
+  "technical_definition": "The relative and interactive effects of the number of reviews and the average rating on choice and sales, including non-linear (inverted-U) effects of average rating and consumers' failure to treat review counts as indicators of statistical precision.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "A large number of reviews signals popularity, and shoppers treat it as social evidence. People are poor \"intuitive statisticians\": they don't properly weigh how much a few reviews can be trusted. And when ratings look too good, shoppers may suspect manipulation (an explanation that has not been directly tested in the studies cited here).",
+  "sources": [
+   "10.1177/0956797617711291",
+   "10.1177/0022242918805468"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/02650487.2016.1195622",
+  "headline": "Too good to be true",
+  "who_when": "Ewa Maslowska, Edward Malthouse and Stefan Bernritter, International Journal of Advertising, 2017",
+  "what_they_did": "They analysed actual sales data from three e-commerce websites selling light bulbs, women's athletic shoes, natural hair care products and herbal vitamins, testing how review valence and volume related to purchase.",
+  "what_they_found": [
+   "More positive ratings did not simply lead to higher sales.",
+   "The probability of purchase rose with rating up to about 4.2–4.5 stars, then decreased.",
+   "A larger number of reviews was not always associated with better outcomes."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes, whether the inverted U holds in every category, and how purchase probability was measured."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0956797617711291",
+   "short_name": "The love of large numbers",
+   "who_when": "Powell, Yu, DeWolf & Holyoak, Psychological Science, 2017",
+   "setting": "Experiments with Amazon-style review scores, modelled using millions of Amazon reviews",
+   "design": "Experiments compared with an \"intuitive statistician\" model",
+   "finding": "Under some conditions people preferred a product with more reviews even when the statistical model indicated the one with fewer reviews was likely better. Participants failed to make meaningful statistical inferences.",
+   "why_it_matters_for_readers": "Review counts can mislead us into choosing the worse option."
+  },
+  {
+   "doi": "10.1177/0022242918805468",
+   "short_name": "Swayed by the numbers",
+   "who_when": "Watson, Ghosh & Trusov, Journal of Marketing, 2018",
+   "setting": "Online product choice",
+   "design": "Seven studies",
+   "finding": "The number of reviews matters more relative to the average rating when ratings are neutral or negative and when review counts in the choice set are low; shoppers shift toward lower-rated options with more reviews.",
+   "why_it_matters_for_readers": "Explains when the count beats the score."
+  },
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "short_name": "eWOM meta-analysis (volume wins)",
+   "who_when": "Babić Rosario, Sotgiu, De Valck & Bijmolt, Journal of Marketing Research, 2016",
+   "setting": "96 studies, 40 platforms, 26 categories",
+   "design": "Meta-analysis of 1,532 effect sizes",
+   "finding": "eWOM volume has a stronger impact on sales than valence; high variability hurts sales.",
+   "why_it_matters_for_readers": "Across many studies, the count is the more reliable driver."
+  },
+  {
+   "doi": "10.1509/jm.14.0169",
+   "short_name": "eWOM elasticity meta-analysis (valence wins)",
+   "who_when": "You, Vadakkepatt & Joshi, Journal of Marketing, 2015",
+   "setting": "51 studies",
+   "design": "Meta-analysis of 339 volume and 271 valence elasticities",
+   "finding": "Volume elasticity .236; valence elasticity .417. Valence elasticities are often insignificant in individual studies.",
+   "why_it_matters_for_readers": "The two big meta-analyses disagree on which matters more, depending on how effects are measured."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In sales data from three e-commerce sites, purchase probability rose with rating up to about 4.2–4.5 stars and then decreased",
+   "doi": "10.1080/02650487.2016.1195622",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 51 studies, sales elasticity was .236 for review volume and .417 for review valence",
+   "doi": "10.1509/jm.14.0169",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 1,532 effect sizes found review volume has a stronger impact on sales than valence",
+   "doi": "10.1509/jmr.14.0380",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Review count matters more when average ratings are neutral or negative and when counts in the choice set are low",
+    "doi": "10.1177/0022242918805468",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "More reviews do not always bring better outcomes",
+    "doi": "10.1080/02650487.2016.1195622",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The purchase is an experience rather than a material object: an analysis of more than six million Amazon reviews and four experiments found people rely less on reviews for experiences",
+    "doi": "10.1093/jcr/ucz042",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Spiegel Research Center showed 4.2–4.5 stars is the universal \"sweet spot\".",
+   "reality": "Industry reports are not used in this catalog. A peer-reviewed study with sales data from three e-commerce sites did find purchase probability peaking at about 4.2–4.5 stars, but it is one study of four product categories, so treat it as a finding to test, not a law.",
+   "doi": "10.1080/02650487.2016.1195622",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Volume or valence: one clearly matters more.",
+   "reality": "Two meta-analyses disagree: one finds volume has a stronger effect on sales, the other finds a larger elasticity for valence.",
+   "doi": [
+    "10.1509/jmr.14.0380",
+    "10.1509/jm.14.0169"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Choosing a 4.4-star phone case with 3,000 reviews over a 4.8 with 40",
+   "Feeling suspicious of a flawless 5.0 rating",
+   "Sorting by \"most reviewed\""
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Collecting many reviews, not only good ones",
+   "Showing the full rating distribution rather than only the average",
+   "Not suppressing negative reviews (suppression can be deceptive and is regulated in some places)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "A high count isn't a quality score: compare products with similar numbers of reviews where possible.",
+   "A small number of reviews makes the average unreliable, in either direction.",
+   "A rating slightly below perfect is not a red flag; look at the content of negative reviews."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Hiding negative reviews, review gating or inflating counts are deceptive; see dark-pattern entries on fake reviews.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies on volume vs valence (Powell et al. 2017; Watson et al. 2018) and two meta-analyses (Babić Rosario et al. 2016; You et al. 2015), which disagree on relative importance. The 4.2–4.5 star inverted-U rests on a single Tier 1 sales study (Maslowska et al. 2017) and is not yet replicated.",
+  "grade_for_readers": "Good evidence that review counts sway us, sometimes too much. The \"perfect scores backfire\" finding comes from one study.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory; Spiegel industry figure"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Spiegel report removed as a source; 4.2–4.5 claim re-sourced to peer-reviewed Maslowska et al. (2017, IJA)"
+   }
+  ],
+  "meta_analyses": [
+   "10.1509/jmr.14.0380",
+   "10.1509/jm.14.0169"
+  ],
+  "replications": [
+   "10.1177/0022242918805468"
+  ],
+  "open_questions": [
+   "Does the 4.2–4.5 inverted U replicate across categories and sites?",
+   "Why do the two meta-analyses disagree about volume and valence?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/02650487.2016.1195622",
+   "apa": "Maslowska, E., Malthouse, E. C., & Bernritter, S. F. (2017). Too good to be true: the role of online reviews’ features in probability to buy. International Journal of Advertising, 36(1), 142–163.",
+   "tier": 1,
+   "role": "origin (sales data)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.dss.2017.03.010",
+   "apa": "Maslowska, E., Malthouse, E. C., & Viswanathan, V. (2017). Do customer reviews drive purchase decisions? The moderating roles of review exposure and price. Decision Support Systems, 98, 1–9.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  },
+  {
+   "doi": "10.1177/0956797617711291",
+   "apa": "Powell, D., Yu, J., DeWolf, M., & Holyoak, K. J. (2017). The Love of Large Numbers: A Popularity Bias in Consumer Choice. Psychological Science, 28(10), 1432–1442.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022242918805468",
+   "apa": "Watson, J., Ghosh, A. P., & Trusov, M. (2018). Swayed by the Numbers: The Consequences of Displaying Product Review Attributes. Journal of Marketing, 82(6), 109–131.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "apa": "Babić Rosario, A., Sotgiu, F., De Valck, K., & Bijmolt, T. H. (2016). The Effect of Electronic Word of Mouth on Sales: A Meta-Analytic Review of Platform, Product, and Metric Factors. Journal of Marketing Research, 53(3), 297–318.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.14.0169",
+   "apa": "You, Y., Vadakkepatt, G. G., & Joshi, A. M. (2015). A Meta-Analysis of Electronic Word-of-Mouth Elasticity. Journal of Marketing, 79(2), 19–39.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucz042",
+   "apa": "Dai, H., Chan, C., & Mogilner, C. (2020). People Rely Less on Consumer Reviews for Experiential than Material Purchases. Journal of Consumer Research, 46(6), 1052–1075.",
+   "tier": 1,
+   "role": "field data and experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Spiegel Research Center (2017) industry report removed as a source; the 4.2–4.5 claim is now cited to Maslowska, Malthouse & Bernritter (2017) only. Read full text to confirm the claim and check whether the inverted U appears in all four categories",
+   "Maslowska, Malthouse & Viswanathan (2017, DSS; the v0.1 source) has no abstract in the tool: read full text for its review-exposure and price moderators",
+   "\"Near-perfect scores seem fake\" as a mechanism is untested in these sources; search for a Tier 1 test of perceived manipulation"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

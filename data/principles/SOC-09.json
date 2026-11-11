@@ -1,0 +1,281 @@
+{
+ "id": "SOC-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Loud Ones Write Reviews",
+  "display_subtitle": "Why online ratings pile up at five stars and one star",
+  "scientific_name": "J-shaped review distributions (self-selection and polarity in online reviews)",
+  "aliases": [
+   "J-shaped distribution",
+   "review polarity",
+   "extremity bias",
+   "underreporting bias",
+   "acquisition bias",
+   "self-selection bias in reviews"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social proof and reviews",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-07",
+    "name": "Reviews and ratings effects",
+    "relationship": "Reviews drive sales even though they are a biased sample."
+   },
+   {
+    "id": "SOC-08",
+    "name": "Review volume vs valence",
+    "relationship": "Polarity makes the average rating less informative."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Most people with a so-so experience never write a review, so ratings are dominated by delighted and furious customers.",
+  "plain_definition": "If you look at the star ratings for almost any product, you'll see lots of fives, some ones, and few in between: a \"J\" shape. That's not because products are either great or terrible. It's because the people who bought are already likely to like it, and people with extreme experiences are much more likely to bother writing a review.",
+  "technical_definition": "The positively skewed, bimodal distribution of online product ratings, explained by acquisition bias (buyers are pre-disposed to like the product), underreporting bias (extreme experiences are more likely to be reported), differential utility of reviewing, and differential attrition of moderate reviewers.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Two self-selection biases combine. First, the people who buy a product are mostly those who expected to like it (acquisition bias). Second, among buyers, those with extreme views are more likely to write a review (underreporting bias). Reviewers with moderate experiences also tend to drop out of the pool of active reviewers over time (differential attrition).",
+  "sources": [
+   "10.25300/misq/2017/41.2.06",
+   "10.1177/00222437211073579"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1145/1562764.1562800",
+  "headline": "Naming the J",
+  "who_when": "Nan Hu, Jie Zhang and Paul Pavlou, Communications of the ACM, 2009",
+  "what_they_did": "They plotted product review distributions and asked why they are overwhelmingly positive yet also contain many one-star ratings.",
+  "what_they_found": [
+   "Review distributions are J-shaped: mostly 5-star ratings, some 1-star ratings and hardly any in between.",
+   "This undermines the common assumption that the average rating is a sufficient proxy for product quality."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The data behind their figure and the proposed explanations."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0022243720941832",
+   "short_name": "280 million reviews",
+   "who_when": "Schoenmueller, Netzer & Stahl, Journal of Marketing Research, 2020",
+   "setting": "25 major online platforms",
+   "design": "Cross-platform analysis of over 280 million reviews, plus experiments and surveys",
+   "finding": "Most reviews on most platforms are highly polar. Platforms differ according to how selective customers are about reviewing. Polarity self-selection is an important driver, and it reduces how informative reviews are.",
+   "quotable_numbers": [
+    {
+     "fact": "Over 280 million reviews from 25 platforms",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The J-shape is near-universal, and it makes reviews less useful."
+  },
+  {
+   "doi": "10.1177/00222437211073579",
+   "short_name": "Asking everyone reduces extremity",
+   "who_when": "Brandes, Godes & Mayzlin, Journal of Marketing Research, 2022",
+   "setting": "An online travel platform",
+   "design": "Analytical model plus a large-scale field experiment",
+   "finding": "An unincentivised email asking customers for a review reduced review extremity. Moderate reviewers are more likely to drop out of the reviewing pool (differential attrition).",
+   "why_it_matters_for_readers": "A simple, non-incentivised request to all customers gives a fairer picture."
+  },
+  {
+   "doi": "10.25300/misq/2017/41.2.06",
+   "short_name": "Two self-selection biases",
+   "who_when": "Hu, Pavlou & Zhang, MIS Quarterly, 2017",
+   "setting": "Online product reviews",
+   "design": "Analytical model and empirical analysis",
+   "finding": "Acquisition bias and underreporting bias make the mean rating a biased estimate of quality. Consumers partly correct using other features of the distribution, but cannot fully do so; firms adjust pricing in response.",
+   "why_it_matters_for_readers": "Shoppers sense the bias but can't fully undo it."
+  },
+  {
+   "doi": "10.1287/isre.1070.0154",
+   "short_name": "Early buyers are different",
+   "who_when": "Li & Hitt, Information Systems Research, 2008",
+   "setting": "Book reviews on Amazon.com",
+   "design": "Model plus empirical test on rating time series",
+   "finding": "Early buyers have different preferences from later buyers; readers don't fully correct for this, and uncorrected self-selection decreases consumer surplus.",
+   "why_it_matters_for_readers": "Early reviews of a new product come from fans, so they may overstate how much you will like it."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across over 280 million reviews from 25 major platforms, most reviews on most platforms are highly polar",
+   "doi": "10.1177/0022243720941832",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Customers on the platform are more selective about which products they review",
+    "doi": "10.1177/0022243720941832",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Ratings come from early buyers, whose preferences differ from later buyers",
+    "doi": "10.1287/isre.1070.0154",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The platform sends an unincentivised review request to customers",
+    "doi": "10.1177/00222437211073579",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A product's average star rating tells you its quality.",
+   "reality": "Self-selection makes the mean rating a biased estimator of quality, and polarity reduces the informativeness of reviews.",
+   "doi": [
+    "10.25300/misq/2017/41.2.06",
+    "10.1177/0022243720941832"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Lots of one-star reviews means the product is often defective.",
+   "reality": "One-star reviews are over-represented because people with extreme experiences are more likely to write reviews; the many silent buyers with moderate experiences are missing.",
+   "doi": "10.25300/misq/2017/41.2.06",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A hotel with many 5s and a cluster of 1s",
+   "New gadgets whose early reviews are glowing, then drift down",
+   "Reviewing only after a terrible or wonderful experience"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Asking all customers for a review, not just happy ones",
+   "Showing the full distribution of ratings",
+   "Paying only for positive reviews (\"review gating\") is deceptive and widely prohibited"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Read the 3-star reviews: they are rare and often the most balanced.",
+   "Treat early ratings of a new product as fans' opinions.",
+   "Look at the shape of the distribution, not only the average."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Soliciting reviews only from satisfied customers exploits self-selection; regulators treat review gating and incentivised positive reviews as deceptive.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Schoenmueller et al. 2020, 280M reviews across 25 platforms; Brandes et al. 2022, large-scale field experiment), supported by Hu et al. (2017) and Li & Hitt (2008).",
+  "grade_for_readers": "Very strong evidence: almost every review platform shows this pattern.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/0022243720941832",
+   "10.1177/00222437211073579"
+  ],
+  "open_questions": [
+   "How much do AI-generated review summaries amplify or correct polarity?",
+   "Which solicitation designs best recover the silent majority's views?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1145/1562764.1562800",
+   "apa": "Hu, N., Zhang, J., & Pavlou, P. A. (2009). Overcoming the J-shaped distribution of product reviews. Communications of the ACM, 52(10), 144–147.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.25300/misq/2017/41.2.06",
+   "apa": "Hu, N., Pavlou, P. A., & Zhang, J. (2017). On Self-Selection Biases in Online Product Reviews1. MIS Quarterly, 41(2), 449–471.",
+   "tier": 1,
+   "role": "model and empirical evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/isre.1070.0154",
+   "apa": "Li, X., & Hitt, L. M. (2008). Self-Selection and Information Role of Online Product Reviews. Information Systems Research, 19(4), 456–474.",
+   "tier": 1,
+   "role": "model and empirical evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022243720941832",
+   "apa": "Schoenmueller, V., Netzer, O., & Stahl, F. (2020). The Polarity of Online Reviews: Prevalence, Drivers and Implications. Journal of Marketing Research, 57(5), 853–877.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222437211073579",
+   "apa": "Brandes, L., Godes, D., & Mayzlin, D. (2022). Extremity Bias in Online Reviews: The Role of Attrition. Journal of Marketing Research, 59(4), 675–695.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1145/1562764.1562800",
+   "why": "Short, open-access introduction to the J-shape"
+  },
+  {
+   "doi": "10.1177/0022243720941832",
+   "why": "Open-access large-scale analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Communications of the ACM is a peer-reviewed ACM magazine section (\"Viewpoints/Contributed articles\"); confirm its Tier 1 status or rely on Hu et al. (2017, MISQ) as the origin",
+   "Brandes et al. (2022): extract size of the reduction in extremity from full text (OA)",
+   "v0.1 cited Hu, Pavlou & Zhang (2009) with author order Hu, Pavlou, Zhang; Crossref order is Hu, Zhang, Pavlou"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

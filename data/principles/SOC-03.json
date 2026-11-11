@@ -1,0 +1,309 @@
+{
+ "id": "SOC-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Backfire of \"Average\"",
+  "display_subtitle": "How telling people the norm can make the good performers worse",
+  "scientific_name": "Boomerang effect of normative feedback",
+  "aliases": [
+   "boomerang effect",
+   "backfire effect of descriptive norms",
+   "regression to the norm"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence and norms",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-01",
+    "name": "Descriptive norms",
+    "relationship": "The boomerang is a side effect of descriptive-norm messages."
+   },
+   {
+    "id": "SOC-02",
+    "name": "Injunctive norms",
+    "relationship": "Adding approval cues was proposed as the fix."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Tell people the average, and those already doing better than average may drift back toward it.",
+  "plain_definition": "When people learn what is typical, they move toward it from both sides. Heavy energy users cut back, but light users can start using more. A message intended to improve behaviour can therefore make some people worse, and a message that says a bad behaviour is common can spread it.",
+  "technical_definition": "An unintended shift toward a communicated descriptive norm by individuals whose behaviour was already more desirable than the norm, or an increase in an undesirable behaviour after messages that depict it as prevalent.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "A descriptive norm tells people what is normal, and normal is a target in both directions. Cialdini warned that campaigns which stress how common a problem is (\"many people do this bad thing\") also carry the message \"many people do this\". Peer-comparison feedback can also correct people's wrong beliefs about their own position: households that overestimated their relative use responded by consuming more.",
+  "sources": [
+   "10.1111/1467-8721.01242",
+   "10.1162/rest_a_00695"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/j.1467-9280.2007.01917.x",
+  "headline": "Energy bills and the smiley face",
+  "who_when": "P. Wesley Schultz, Jessica Nolan, Robert Cialdini, Noah Goldstein and Vladas Griskevicius, Psychological Science, 2007",
+  "what_they_did": "In a field experiment, households received feedback on their energy use together with their neighbourhood average. Some also received an injunctive cue conveying approval or disapproval.",
+  "what_they_found": [
+   "The average-usage message produced savings among high-consuming households but a boomerang (more consumption) among low-consuming households.",
+   "Adding an injunctive message of approval eliminated the boomerang effect."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample size (memory: ~290 households in San Marcos, CA) and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1162/rest_a_00695",
+   "short_name": "Retail electricity feedback",
+   "who_when": "Byrne, La Nauze & Martin, Review of Economics and Statistics, 2018",
+   "setting": "Retail electricity customers",
+   "design": "Field experiment with personalised high-frequency feedback and peer comparisons",
+   "finding": "Low users, and households that had overestimated their relative use, responded by consuming more. Boomerang effects appeared even with normative comparisons added.",
+   "why_it_matters_for_readers": "Shows the boomerang in a large economic field experiment, and that the \"smiley face\" fix isn't guaranteed."
+  },
+  {
+   "doi": "10.3390/su10082848",
+   "short_name": "Supermarket seafood signs",
+   "who_when": "Richter, Thøgersen & Klöckner, Sustainability, 2018",
+   "setting": "Supermarkets in Norway and Germany",
+   "design": "Field study of sales before, during and after signs about other shoppers' sustainable seafood choices",
+   "finding": "In Germany, norm messages led to a decline in sustainable choices compared with baseline; in Norway the norm information neutralised a gain from a simple prompt.",
+   "why_it_matters_for_readers": "A boomerang in real shopping: norm signs can reduce the very purchases they promote."
+  },
+  {
+   "doi": "10.3389/fpsyg.2024.1415529",
+   "short_name": "Review of minority-norm appeals",
+   "who_when": "Schorn, Frontiers in Psychology, 2024",
+   "setting": "Sustainable behaviours that only a minority performs",
+   "design": "Systematic review of 36 articles (54 studies)",
+   "finding": "Static descriptive norm appeals about minority behaviour might not be effective; injunctive and dynamic norm appeals seem less prone to undesirable effects.",
+   "why_it_matters_for_readers": "If few people do the good thing, saying so is risky."
+  },
+  {
+   "doi": "10.1111/1467-8721.01242",
+   "short_name": "Crafting normative messages",
+   "who_when": "Cialdini, Current Directions in Psychological Science, 2003",
+   "setting": "Public-information campaigns",
+   "design": "Review and argument",
+   "finding": "Campaigns that depict a problem as regrettably frequent carry the undercutting message that many people do it; descriptive and injunctive norms should be aligned.",
+   "why_it_matters_for_readers": "Explains why \"Look how many people litter!\" campaigns can backfire."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A systematic review of 36 articles (54 studies) found static \"minority\" norm appeals might not be effective for sustainable behaviour",
+   "doi": "10.3389/fpsyg.2024.1415529",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People were already doing better than the communicated average",
+    "doi": "10.1111/j.1467-9280.2007.01917.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People had overestimated their own relative consumption before feedback",
+    "doi": "10.1162/rest_a_00695",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The message describes a desirable behaviour as done by only a minority, or a bad behaviour as common",
+    "doi": [
+     "10.3389/fpsyg.2024.1415529",
+     "10.1111/1467-8721.01242"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "An injunctive approval cue accompanies the comparison (in the original study)",
+    "doi": "10.1111/j.1467-9280.2007.01917.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Adding a smiley face reliably cancels the boomerang.",
+   "reality": "It did in the original field experiment, but a later retail-electricity field experiment found boomerang effects even when peer comparisons were coupled with normative comparisons.",
+   "doi": [
+    "10.1111/j.1467-9280.2007.01917.x",
+    "10.1162/rest_a_00695"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Highlighting how widespread a problem is motivates people to fix it.",
+   "reality": "It can normalise the problem: \"many people are doing this\" is part of the message.",
+   "doi": "10.1111/1467-8721.01242",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "An energy report that tells a frugal household it uses less than its neighbours",
+   "Campaigns that say \"too many people still don't recycle\"",
+   "Workplace dashboards showing the average performance of a team"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Pairing comparisons with praise for above-average customers",
+   "Avoiding \"only 10% of customers do X\" when trying to promote X"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you learn you are \"better than average\", that is not a licence to relax: the average is not a target.",
+   "Ask whether a statistic about how common a problem is should change what you do."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mainly a design risk for well-intentioned campaigns; organisations testing norm messages should check effects on every subgroup, not just the average.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed field studies show boomerang effects (Schultz et al. 2007; Byrne et al. 2018; Richter et al. 2018), supported by a systematic review (Schorn 2024). Whether injunctive cues fix it is mixed.",
+  "grade_for_readers": "Well-documented in field studies: norm messages can make some people worse. The standard fix is less certain.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "field studies verified from abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.3389/fpsyg.2024.1415529"
+  ],
+  "replications": [
+   "10.1162/rest_a_00695",
+   "10.3390/su10082848",
+   "10.1177/1745691617693325"
+  ],
+  "open_questions": [
+   "How large and common are boomerang effects across large field programmes? (A systematic review was registered by Kuang et al. 2020.)",
+   "Which add-on (approval cue, personal goals, pledges) prevents it most reliably?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.1467-9280.2007.01917.x",
+   "apa": "Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2007). The Constructive, Destructive, and Reconstructive Power of Social Norms. Psychological Science, 18(5), 429–434.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1745691617693325",
+   "apa": "Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2018). The Constructive, Destructive, and Reconstructive Power of Social Norms: Reprise. Perspectives on Psychological Science, 13(2), 249–254.",
+   "tier": 1,
+   "role": "retrospective",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/1467-8721.01242",
+   "apa": "Cialdini, R. B. (2003). Crafting Normative Messages to Protect the Environment. Current Directions in Psychological Science, 12(4), 105–109.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/rest_a_00695",
+   "apa": "Byrne, D. P., Nauze, A. L., & Martin, L. A. (2018). Tell Me Something I Don’t Already Know: Informedness and the Impact of Information Programs. The Review of Economics and Statistics, 100(3), 510–527.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3390/su10082848",
+   "apa": "Richter, I., Thøgersen, J., & Klöckner, C. A. (2018). A Social Norms Intervention Going Wrong: Boomerang Effects from Descriptive Norms Information. Sustainability, 10(8), 2848.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2024.1415529",
+   "apa": "Schorn, A. (2024). Why should I when no one else does? A review of social norm appeals to promote sustainable minority behavior. Frontiers in Psychology, 15.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1186/s13643-020-01533-0",
+   "apa": "Kuang, J., Delea, M. G., Thulin, E., & Bicchieri, C. (2020). Do descriptive norms messaging interventions backfire? Protocol for a systematic review of the boomerang effect. Systematic Reviews, 9(1).",
+   "tier": 1,
+   "role": "systematic review protocol",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jpubeco.2011.03.003",
+   "apa": "Allcott, H. (2011). Social norms and energy conservation. Journal of Public Economics, 95(9-10), 1082–1095.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1111/j.1467-9280.2007.01917.x",
+   "why": "Open-access original study"
+  },
+  {
+   "doi": "10.3390/su10082848",
+   "why": "Open-access supermarket example of a boomerang"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check whether Kuang, Delea, Thulin & Bicchieri published the systematic review registered in 2020 (10.1186/s13643-020-01533-0) and add its findings",
+   "Allcott (2011) full text: memory says low users in Opower did not boomerang much; unverified-memory, not used",
+   "Schultz et al. (2007) full text: sample size and effect sizes"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
