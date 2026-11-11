@@ -1,0 +1,180 @@
+{
+ "id": "CMP-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Living Up to a Label",
+  "display_subtitle": "'You're such a generous person…'",
+  "scientific_name": "Labelling technique (social labelling)",
+  "aliases": [
+   "labeling technique",
+   "social labeling",
+   "altercasting",
+   "trait labelling"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Compliance techniques",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-13",
+    "name": "Noun vs. verb labelling",
+    "relationship": "A newer, watchlisted variant ('be a voter')."
+   },
+   {
+    "id": "INF-02",
+    "name": "Commitment and consistency",
+    "relationship": "People act consistently with a label they accept."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Tell someone they're a certain kind of person, and they may start acting like one.",
+  "plain_definition": "The labelling technique assigns a trait ('you're clearly someone who cares about the environment') to encourage matching behaviour. Classic studies found labelled people behaved in line with the label, but only when it fitted how they already saw themselves. Evidence is old and thin.",
+  "technical_definition": "A compliance technique in which attributing a trait or identity to a person increases subsequent label-consistent behaviour, typically explained by self-perception.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Tybout and Yalch interpret labelling through an extended self-perception account: labelled people perceive themselves, and behave, consistently with the label, depending on whether it fits their existing self-schema and on other available cues.",
+  "sources": [
+   "10.1086/208783"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/0022-1031(73)90037-1",
+  "headline": "Labelled as charitable",
+  "who_when": "Robert Kraut, Journal of Experimental Social Psychology, 1973",
+  "what_they_did": "UNVERIFIED (no abstract): people were labelled as charitable (or not) after an initial donation request and later asked to give again.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract): those labelled charitable reportedly gave more later."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything; no abstract is available."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/208783",
+   "short_name": "Labelling voters",
+   "who_when": "Tybout & Yalch, Journal of Consumer Research, 1980",
+   "setting": "Voting behaviour",
+   "design": "Field-style labelling experiment",
+   "finding": "Labelled individuals behaved and saw themselves consistently with the label, but effects depended on the label fitting their initial self-schema and on other cues.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows labels work only when they're believable."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The label is consistent with the person's existing self-image",
+    "doi": "10.1086/208783",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Other relevant cues are available",
+    "doi": "10.1086/208783",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any flattering label changes behaviour.",
+   "reality": "Effects depended on the label fitting the person's initial self-schema.",
+   "doi": "10.1086/208783",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'You're such a good helper' to a child",
+   "'As one of our most loyal customers…'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Loyalty-status labels in marketing emails (illustrative; not tested)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when a compliment is followed by a request."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; manipulative when labels are insincere and used to pressure.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence exists (Tybout & Yalch 1980; Kraut 1973, unverified details) but is old and thin, with strong moderators; no meta-analysis or modern replication found. The related noun-labelling ('be a voter') effect is on the replication watchlist (SOC-13).",
+  "grade_for_readers": "Plausible, but thin and dated evidence.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is there a modern, preregistered test of trait labelling on purchases or donations?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/0022-1031(73)90037-1",
+   "apa": "Kraut, R. E. (1973). Effects of social labeling on giving to charity. Journal of Experimental Social Psychology, 9(6), 551–562.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/208783",
+   "apa": "Tybout, A. M., & Yalch, R. F. (1980). The Effect of Experience: A Matter of Salience?. Journal of Consumer Research, 6(4), 406.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Kraut (1973): no abstract; verify the study before describing it",
+   "Search for a meta-analysis of labelling/altercasting effects",
+   "Coordinate with SOC-13 (noun labelling) on overlapping replication evidence"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
