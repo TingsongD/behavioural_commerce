@@ -31,11 +31,11 @@ Manoj Thomas and Vicki Morwitz, Journal of Consumer Research, 2005[^ch05-1]. Fiv
 
 ### What the research shows
 
-**The Lyft experiment.** List, Muir, Pope & Sun, Review of Economic Studies, 2023[^ch05-3] ‡. Observational data from over 600 million Lyft sessions, followed by a field experiment with 21 million passengers. Demand jumps when a fare drops below a whole-dollar value (e.g. $14.00 to $13.99). Roughly half of the entire downward slope of the demand curve happens at these dollar thresholds. Lyft had not been using 99-cent pricing before the study. *Why it matters:* Shows the effect is alive in a modern, data-driven company and a competitive market, not just in old catalogues or lab studies.
+**The Lyft experiment.** List, Muir, Pope & Sun, Review of Economic Studies, 2023[^ch05-3]. Observational data from over 600 million Lyft sessions, followed by a field experiment with 21 million passengers. Demand jumps when a fare drops below a whole-dollar value (e.g. $14.00 to $13.99). Roughly half of the entire downward slope of the demand curve happens at these dollar thresholds. Lyft had not been using 99-cent pricing before the study. *Why it matters:* Shows the effect is alive in a modern, data-driven company and a competitive market, not just in old catalogues or lab studies.
 
-**Supermarket scanner data.** Avner Strulov-Shlain, Review of Economic Studies, 2023[^ch05-4] ‡. Analysis of retail scanner data with a structural demand model. Shoppers react to a one-cent rise from a 99-ending price as if it were a rise of more than 20 cents. Retailers use 99-endings, but price as if the bias were much smaller than it really is. *Why it matters:* Even the shops underestimate how strongly their customers are affected.
+**Supermarket scanner data.** Avner Strulov-Shlain, Review of Economic Studies, 2023[^ch05-4]. Analysis of retail scanner data with a structural demand model. Shoppers react to a one-cent rise from a 99-ending price as if it were a rise of more than 20 cents. Retailers use 99-endings, but price as if the bias were much smaller than it really is. *Why it matters:* Even the shops underestimate how strongly their customers are affected.
 
-**Used cars and the odometer.** Lacetera, Pope & Sydnor, American Economic Review, 2012[^ch05-2] ‡. Analysis of over 22 million transactions. Sale prices drop sharply as mileage crosses each 10,000-mile mark (e.g. 79,900 to 80,000), with smaller drops at 1,000-mile marks. The evidence points mainly to final customers, not dealers, being inattentive. *Why it matters:* It isn't only about prices: big-ticket buyers make the same error with other numbers.
+**Used cars and the odometer.** Lacetera, Pope & Sydnor, American Economic Review, 2012[^ch05-2]. Analysis of over 22 million transactions. Sale prices drop sharply as mileage crosses each 10,000-mile mark (e.g. 79,900 to 80,000), with smaller drops at 1,000-mile marks. The evidence points mainly to final customers, not dealers, being inattentive. *Why it matters:* It isn't only about prices: big-ticket buyers make the same error with other numbers.
 
 ### By the numbers
 
@@ -58,7 +58,7 @@ Manoj Thomas and Vicki Morwitz, Journal of Consumer Research, 2005[^ch05-1]. Fiv
 ### Myth vs. reality
 
 - **Myth:** Prices ending in .99 make a product look cheap or low-quality. **Reality:** A preregistered meta-analysis of 69 studies found no effect of just-below versus round prices on perceived quality (g = 0.00).[^ch05-5]
-- **Myth:** Charm pricing is a huge, universal effect in every experiment. **Reality:** In controlled studies the average effect on purchase decisions is small (g = 0.13) and varies a lot. The very large effects come from field data on fast, everyday decisions such as rides and groceries.[^ch05-5]
+- **Myth:** Charm pricing is a huge, universal effect in every experiment. **Reality:** In controlled studies the average effect on purchase decisions is small (g = 0.13) and varies a lot. The very large effects come from field data on fast, everyday decisions such as rides and groceries.[^ch05-5][^ch05-3][^ch05-4]
 - **Myth:** Businesses have fully optimised this. **Reality:** Supermarket chains under-react to the bias, and Lyft wasn't using it at all before the study.[^ch05-4][^ch05-3]
 
 ### Where you'll see it

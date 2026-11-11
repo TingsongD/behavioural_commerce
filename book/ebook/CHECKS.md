@@ -2,7 +2,7 @@
 
 # Fact-Check List for *The Price in Your Head*
 
-The book uses **0 entries**. Before publishing as the final edition, clear the **0 CHECK notes** written into the drafts and the **0 open research items** on the entries used.
+The book uses **33 entries**. Before publishing as the final edition, clear the **0 CHECK notes** written into the drafts and the **89 open research items** on the entries used.
 
 ## Not yet written
 
@@ -11,7 +11,6 @@ The book uses **0 entries**. Before publishing as the final edition, clear the *
 - Chapter 2: Blind Spots About Ourselves and the Future (ch02)
 - Chapter 3: Gains, Losses and Risk (ch03)
 - Chapter 4: Attention and Memory (ch04)
-- Chapter 5: How Prices Get Inside Our Heads (ch05)
 - Chapter 6: The Classic Levers of Influence (ch06)
 - Chapter 7: The Crowd in Your Head (ch07)
 - Chapter 8: Choice Architecture (ch08)
@@ -27,4 +26,192 @@ The book uses **0 entries**. Before publishing as the final edition, clear the *
 - Conclusion (book/drafts/99-conclusion.md)
 
 ## Open research items on the entries used
+
+### Charm Pricing (PRC-01)
+
+- [ ] Read the Anderson & Simester (2003) full text: confirm the $34/$39/$44 finding or remove it
+- [ ] Read the Troll et al. (2024) full text (open access): extract the named moderators for 'when it works'
+- [ ] Check Bray & Harris (2006), a UK field study (10.1362/026725706777978631): its direction of result is unknown and may be a counter-example
+- [ ] Search for debiasing studies to support or qualify 'how to protect yourself'
+
+### What Price Endings Signal (PRC-32)
+
+- [ ] Read Troll et al. (2024) full text to see whether quality effects appear for specific moderators (e.g. luxury, high-quality retailers)
+- [ ] Read Schindler & Kibarian (1996) full text for the size of the sales increase before quoting
+
+### Round vs. Precise Prices (PRC-02)
+
+- [ ] Search for an independent replication of Wadhwa & Zhang (2015)
+- [ ] Read Thomas et al. (2010) full text for the size of the real-estate effect before quoting it
+- [ ] Leib, Kee, Loschelder & Roskes (2022) found the precision effect was driven by scale granularity rather than perceived competence; reconcile with Loschelder et al. (2016) if the book discusses mechanism
+
+### How Prices Look (PRC-22)
+
+- [ ] Read Yang, Kimes & Sessarego (2009, IJHM) full text before any 'no $ sign' claim; the Cornell Center for Hospitality Research report version is not Tier 1
+- [ ] Search for independent replications of Coulter et al. (2012) and Coulter & Coulter (2007)
+
+### The Money Illusion (PRC-60)
+
+- [ ] Read Shafir, Diamond & Tversky (1997) full text for the survey scenarios and percentages before quoting any
+- [ ] Read Raghubir, Morwitz & Santana (2012) (no abstract) on how tourists convert currencies
+- [ ] Search for a field test of face-value effects in actual tourist spending
+
+### The Price in Your Head (PRC-04)
+
+- [ ] Read Compeau & Grewal (1998) full text for meta-analytic effect sizes before quoting numbers
+- [ ] Mazumdar, Raj & Sinha (2005) review: extract the main boundary conditions from full text
+- [ ] Search for recent field evidence on fictitious reference pricing (e.g. outlet stores) before writing the ethics section
+
+### Training Customers to Wait (PRC-31)
+
+- [ ] Read DelVecchio et al. (2006) meta-analysis full text (no abstract)
+- [ ] Mela et al. (1997) and Jedidi et al. (1999) share authors and data type; treat as one line of evidence when writing
+
+### You Get What You Pay For (PRC-03)
+
+- [ ] Völckner & Hofmann (2007) meta-analysis: no abstract available; read full text for the effect size and moderators before quoting
+- [ ] Rao & Monroe (1989) integrative review: abstract unavailable; confirm findings from full text
+- [ ] Shiv, Carmon & Ariely (2005): co-author Ariely has had unrelated work questioned for data integrity; check for any expression of concern and do not use as sole support
+- [ ] Waber et al. (2008, JAMA) on price and placebo pain relief is often cited; not checked here (no Crossref author metadata). Verify before use
+
+### Relative Savings (PRC-19)
+
+- [ ] Read Tversky & Kahneman (1981) full text before telling the jacket–calculator story
+- [ ] Berger (2013) 'Rule of 100' cited in v0.1: trade book, not checked; keep labelled editorial
+- [ ] Azar (2007) 'Relative thinking theory' (10.1016/j.socec.2005.12.014) has no abstract; read before citing as a definition
+- [ ] González et al. (2016, 10.1016/j.jbusres.2015.08.014) 'Amount off versus percentage off' has no abstract; read full text
+- [ ] Search for a Many Labs replication of the jacket–calculator problem (not found with oa.py)
+
+### More for the Same (PRC-20)
+
+- [ ] The myth example (50% vs 33%) is the author's arithmetic illustration; confirm Chen et al. (2012) used comparable stimuli before attributing it
+- [ ] Read Chen, Monroe & Lou (1998) full text (no abstract)
+
+### 'Up To 70% Off' (PRC-21)
+
+- [ ] Read Biswas & Burton (1993, 1994) full texts: all core findings are currently unverified
+- [ ] Search for recent independent tests of tensile claims (e.g. online sale banners)
+
+### The Thrill of the Deal (PRC-05)
+
+- [ ] Read Li & Feldman (2025) full text: identify whether the 'beer on the beach' / transaction-utility problems replicated
+- [ ] Read Grewal, Monroe & Krishnan (1998) full text (no abstract) before using it
+- [ ] Read Thaler (1985) full text before quoting the beer-on-the-beach scenario
+
+### Coupons and Promo Codes (PRC-25)
+
+- [ ] Search for Tier 1 evidence on promo-code field leakage at online checkout before including it in the book
+- [ ] Search for replications of Schindler (1998)
+
+### The Power of Free (PRC-16)
+
+- [ ] Search for a preregistered direct replication of Shampanier et al. (2007)
+- [ ] Baumbach (2016, 10.1016/j.ijresmar.2016.01.009) and Hossain & Saini (2015, 10.1016/j.ijresmar.2015.10.001) test the zero-price effect but have no abstract; read full texts
+- [ ] Nicolau (2012, Marketing Letters, 10.1007/s11002-012-9169-2) compares zero-price vs relative thinking; no abstract
+- [ ] Check whether any expression of concern affects Shampanier, Mazar & Ariely (2007); none found in Crossref notices
+
+### The Free-Shipping Threshold (PRC-17)
+
+- [ ] v0.1 'industry data' claim removed; do not reintroduce without a Tier 1 source
+- [ ] Read Lewis (2006, J. Retailing) full text (no abstract)
+- [ ] Read Lewis et al. (2006) for the size of the threshold effect on basket size
+
+### Split Prices (PRC-13)
+
+- [ ] Read Abraham & Hamilton (2018) full text: confirm whether a publication-bias-corrected main effect is reported; if so, the record may qualify for A via Route 1
+- [ ] Greenleaf, Johnson, Morwitz & Shalev review (SSRN) is a preprint; not used as support
+
+### Drip Pricing (PRC-14)
+
+- [ ] Read Blake et al. (2021) full text: confirm sample size and the size of the spending effect (v0.1 quoted ≈21% more spend and fewer comparisons; unverified)
+- [ ] Read Santana, Dallas & Morwitz (2020) full text for results on choice and satisfaction
+- [ ] Dertwinkel-Kalt, Köster & Sutter (2020, 10.1016/j.euroecorev.2020.103593) online price-salience field experiment: no abstract; read full text
+- [ ] Before publication, have current fee-disclosure rules in the book's markets checked by someone with a legal source
+
+### Hidden Add-On Prices (PRC-15)
+
+- [ ] Ellison & Ellison (2009, Econometrica, 10.3982/ecta5708) on price obfuscation online was checked but Crossref lists no authors; add as a reference only after confirming metadata manually
+- [ ] Have fee-disclosure rules checked against a legal source before publication
+
+### Mental Accounting (PRC-06)
+
+- [ ] Read Li & Feldman (2025) full text to list which three problems failed
+- [ ] Milkman & Beshears (2009) online-grocer windfall study (10.1016/j.jebo.2009.04.007) has no abstract in the databases; check full text if the book uses a windfall example
+- [ ] Thaler (1999) 'Mental accounting matters' (JBDM) could not be checked with oa.py (DOI with special characters returned an error); verify manually before citing
+
+### The Denomination Effect (PRC-10)
+
+- [ ] Read Raghubir & Srivastava (2009) full text for field-study sizes before quoting
+- [ ] Search for a large preregistered replication of the denomination effect
+
+### The Points Illusion (PRC-11)
+
+- [ ] Search for field evidence or a direct replication of Hsee et al. (2003)
+
+### The Pain of Paying (PRC-07)
+
+- [ ] Read Knutson et al. (2007) full text (open access) before using the insula / 'pain' brain claim
+- [ ] Zellermayer (1996) dissertation cited in v0.1 is not a Tier 1 source; not used
+- [ ] Search for a meta-analysis on payment pain or payment transparency
+
+### The Credit Card Effect (PRC-08)
+
+- [ ] Read Prelec & Simester (2001) full text: confirm design and the size of the premium before any use
+- [ ] Read Liu & Dewitte (2021) full text (open access): determine whether it replicated the credit-card effect
+- [ ] Read Feinberg (1986) full text (no abstract)
+- [ ] Runnemark, Hedman & Xiao (2015, 10.1016/j.elerap.2015.03.002) tests debit cards vs cash; no abstract available, read full text
+- [ ] Search again for a meta-analysis of payment-method effects on spending
+
+### Pennies a Day (PRC-12)
+
+- [ ] Read Gourville (1998) full text (no abstract) before telling the classic study
+- [ ] Read Atlas & Bartels (2018) for the field-test details
+
+### Buy Now, Pay Later (PRC-30)
+
+- [ ] Di Maggio, Katz & Williams (2022) is NBER working paper w30508 (checked; not peer-reviewed); check whether a journal version has since been published before citing
+- [ ] Read Berg et al. (2025, JFE) full text (no abstract)
+
+### The Minimum Payment Trap (PRC-61)
+
+- [ ] Read Keys & Wang (2019) full text (no abstract) before using any US figures
+- [ ] Disconfirming evidence on remedies: Guttman-Kenney, Adams, Hunt, Laibson, Stewart & Leary, 'The Semblance of Success in Nudging Consumers to Pay Down Credit Card Debt' (NBER working paper 10.3386/w31926; not Tier 1) reports an active-choice nudge cut minimum-autopay enrolment from 36.9% to 9.6% without reducing debt after seven cycles; check for a peer-reviewed version
+- [ ] Read Stewart (2009) full text for the experimental effect size
+
+### Bundling (PRC-18)
+
+- [ ] Search for a meta-analysis of bundle presentation effects
+- [ ] Read Stremersch & Tellis (2002) for legality rules if the book discusses them
+
+### Use It or Lose It (Payment Depreciation) (PRC-09)
+
+- [ ] Read Soman (2003) full text (no abstract)
+- [ ] Search for independent replications of payment depreciation (e.g. subscription or gym usage data)
+- [ ] Gourville & Soman's gym attendance and billing-frequency findings are often cited from an HBR article; HBR is not Tier 1, do not use
+
+### The Flat-Rate Bias (PRC-23)
+
+- [ ] Read Lambrecht & Skiera (2006) for the size of the overpayment before quoting numbers
+- [ ] Krämer & Wiewiorra (2012) and Gerpott (2009) on tariff-choice biases have no abstracts; not used
+
+### Paying Not to Go to the Gym (PRC-24)
+
+- [ ] Read Carrera et al. (2018) full text (open access): check whether it also documents over-prediction
+- [ ] Search for large-scale replications in subscription data outside gyms; would support an upgrade to A via Route 2
+
+### Price Fairness (PRC-28)
+
+- [ ] Locate and check Kahneman, Knetsch & Thaler (1986, American Economic Review 76(4)) 'Fairness as a constraint on profit seeking'; Crossref did not return it
+- [ ] Read Tarrahi, Eisend & Dost (2016) meta-analysis full text (no abstract) for effect sizes
+- [ ] Read Anderson & Simester (2010, QJE) full text (no abstract)
+
+### Surge Pricing Backlash (PRC-29)
+
+- [ ] Read Richards et al. (2016) full text (no abstract)
+- [ ] Search for field evidence on surge-pricing backlash (e.g. ride-hailing)
+- [ ] Kahneman, Knetsch & Thaler (1986) cited in v0.1: see PRC-28 outstanding item
+
+### Pay What You Want (PRC-27)
+
+- [ ] A multilevel meta-analysis of PWYW (Costers et al., 2017) appears in OpenAlex without a DOI; locate a published version before citing
 
