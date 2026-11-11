@@ -228,7 +228,7 @@
  },
  "evidence": {
   "grade": "A",
-  "grade_route": "Route 1: two meta-analyses (Babić Rosario et al. 2016, 96 studies; You et al. 2015, 51 studies) plus commerce field studies (Chevalier & Mayzlin 2006; Anderson & Magruder 2012 regression discontinuity). Note: bias-corrected estimates not confirmed from abstracts; Route 2 also arguably met by the two field studies.",
+  "grade_route": "Route 2: ≥2 independent large-scale commerce field studies with consistent results (Chevalier & Mayzlin 2006, Amazon/Barnes & Noble sales; Anderson & Magruder 2012, Yelp regression discontinuity), supported by two meta-analyses (Babić Rosario et al. 2016; You et al. 2015). Route 1 is not claimed because bias-corrected meta-analytic estimates are not confirmed from the abstracts.",
   "grade_for_readers": "Strong evidence that reviews change sales; much weaker evidence that ratings reflect real quality.",
   "grade_history": [
    {
@@ -240,6 +240,11 @@
     "version": "0.2",
     "grade": "A",
     "basis": "meta-analyses and field studies verified; Luca (2016) working-paper figure dropped"
+   },
+   {
+    "version": "0.2 (audit 2026-11)",
+    "grade": "A",
+    "basis": "audit 2026-11: route corrected from Route 1 (bias correction unverified) to Route 2; grade unchanged"
    }
   ],
   "meta_analyses": [

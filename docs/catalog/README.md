@@ -5,7 +5,7 @@
 
 Every term below passed the [curation plan](../curation-plan.md) gate: defined in a peer-reviewed journal or scholarly book, tested in at least one peer-reviewed study, and not resting on retracted work. Each reference was checked against Crossref/OpenAlex.
 
-**249 terms** · **1195 unique references** · grades: A = 29, B = 167, C = 47, D = 6 · **715 fact-check items outstanding** ([queue](fact-check-queue.md))
+**299 terms** · **1407 unique references** · grades: A = 32, B = 203, C = 57, D = 7 · **856 fact-check items outstanding** ([queue](fact-check-queue.md))
 
 Grades: **A** strong · **B** solid but context-dependent · **C** mixed or contested · **D** failed replication or retracted.
 
@@ -13,13 +13,13 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 
 ## Sections
 
-- [Commerce & marketing](#commerce--marketing) (187)
-- [Personal finance](#personal-finance) (6)
+- [Commerce & marketing](#commerce--marketing) (222)
+- [Personal finance](#personal-finance) (8)
 - [Health](#health) (8)
-- [Public policy & prosocial](#public-policy--prosocial) (7)
+- [Public policy & prosocial](#public-policy--prosocial) (9)
 - [Neuroscience](#neuroscience) (7)
-- [General / lab psychology](#general--lab-psychology) (28)
-- [Replication watchlist](#replication-watchlist) (6)
+- [General / lab psychology](#general--lab-psychology) (38)
+- [Replication watchlist](#replication-watchlist) (7)
 
 ## Commerce & marketing
 
@@ -27,8 +27,10 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 |---|---|---|---|
 | ['Up To 70% Off'](entries/PRC-21.md) | Tensile price claims | C | 'Up to 70% off' promises a big saving without saying how many items actually get it. |
 | [A Picture Is Worth a Thousand Words](entries/ATT-02.md) | Picture superiority effect | B | We remember pictures far better than words, so images tend to stick when text slips away. |
+| [Admitting the Downside](entries/PER-06.md) | Two-sided messages | B | Mentioning a product's weaknesses can make you more believable, but it only boosts persuasion when you also answer the objection. |
 | [Anchoring](entries/HEU-01.md) | Anchoring effect (anchoring and adjustment) | A | Show someone a number, any number, and their next estimate drifts towards it. |
 | [Asking Changes Doing](entries/CMP-09.md) | Question-behaviour effect (mere-measurement effect) | B | Asking people whether they intend to do something nudges them to actually do it. |
+| [Asking Instead of Telling](entries/PER-17.md) | Rhetorical questions in persuasion | C | Putting a claim as a question ('Isn't it time you switched?') can prompt people to think about the arguments, but if the device is too obvious it makes them think about the advertiser instead. |
 | [Avoiding Regret](entries/VAL-12.md) | Regret aversion / anticipated regret | B | We often choose not what's best, but what we'll least regret if it goes wrong. |
 | [Banner Blindness](entries/ATT-11.md) | Banner blindness | B | When we are on a mission online, we learn to skip anything that looks like an ad, even useful information. |
 | [Beautiful Is Good](entries/SOC-22.md) | Physical attractiveness halo (attractiveness stereotype) | B | We assume good-looking people are also more sociable and successful, a moderate bias that is strongest for social skills and near zero for honesty. |
@@ -37,7 +39,9 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Brands as Shortcuts](entries/HEU-44.md) | Brand equity (brand as quality heuristic) | B | A familiar brand name saves us thinking, and we pay for that, sometimes more than the product deserves. |
 | [Bundling](entries/PRC-18.md) | Price bundling | B | Selling things together at one price changes how we judge the saving and how much of the bundle we end up using. |
 | [But Wait, There's More!](entries/CMP-04.md) | That's-not-all technique (TNA) | B | Improve an offer before the customer has a chance to respond, and they're more likely to buy than if you'd offered the better deal outright. |
+| [Buy Local, Feel Loyal](entries/SOC-62.md) | Consumer ethnocentrism | B | Some consumers feel that buying imported goods is wrong, so they rate home-made products higher and are more willing to buy them. |
 | [Buy Now, Pay Later](entries/PRC-30.md) | Buy-now-pay-later (BNPL) spending effect | B | Showing a price as 'four payments of $25' makes it feel less expensive, and people spend more, sometimes more than they can manage. |
+| [Buy One, Help One](entries/SOC-60.md) | Cause-related marketing (warm-glow purchasing) | B | When a company promises to donate part of the price to a good cause, we like the brand more and buy a bit more, but the boost is smaller than ads suggest. |
 | [Buying Who We Are](entries/SOC-12.md) | Identity-based motivation and self-congruity | B | We prefer products and messages that match who we think we are, especially when that identity has just been brought to mind. |
 | [Charm Pricing](entries/PRC-01.md) | Left-digit bias | A | We read prices left to right and give the first digit far too much weight, so $9.99 registers as 'nine-something' rather than 'basically ten'. |
 | [Choice Blindness](entries/HEU-30.md) | Choice blindness | B | Swap someone's chosen option for the one they rejected, and most won't notice. Many will even explain why they "chose" it. |
@@ -47,13 +51,16 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Desire Versus Willpower](entries/MOT-23.md) | Self-control and temptation (consumer self-control) | B | In the moment, desire can overpower our long-term plans; the trick is to shape the situation rather than rely on raw willpower. |
 | [Disrupt Then Reframe](entries/CMP-07.md) | Disrupt-then-reframe technique (DTR) | C | A small oddity in a sales pitch (like quoting a price in pennies) followed straight away by a reason to buy can nudge people to say yes. |
 | [Divide and Steer](entries/CHO-09.md) | Partition dependence | B | When options are split into groups, we tend to spread our choices across the groups, so whoever draws the category lines shapes what we choose. |
+| [Does Sex Sell?](entries/PER-60.md) | Sexual appeals in advertising | B | Sexy ads get noticed and remembered, but people don't remember the brand better, like it more or want to buy it more. |
 | [Don't Break the Chain](entries/MOT-20.md) | Streaks (logged behavioural streaks) | C | Once an app shows you an unbroken run of days, keeping it going becomes a goal in itself, and seeing it broken can make you quit. |
 | [Don't Tell Me What to Do](entries/MOT-25.md) | Psychological reactance | B | When a message threatens our freedom to choose, we get annoyed, argue back and sometimes do the opposite. |
 | [Door in the Face](entries/CMP-02.md) | Door-in-the-face technique (DITF; rejection-then-retreat) | B | After we turn down a big request, we're more likely to agree to a smaller one that follows. |
+| [Double Jeopardy](entries/RET-60.md) | Double jeopardy law (brand loyalty) | A | Smaller brands have fewer buyers, and those buyers are also slightly less loyal, so brands grow mainly by winning more customers rather than more loyalty. |
 | [Drip Pricing](entries/PRC-14.md) | Drip pricing (back-end fee disclosure) | B | Show a low price up front, add the fees at checkout, and people buy more, and more expensive, items than if they'd seen the full price from the start. |
 | [Earning the Right to Indulge](entries/EMO-11.md) | Guilt and justification in indulgence | B | Guilt holds us back from luxuries, so anything that gives us a reason, 'I worked hard', 'it's for charity', makes indulging easier, although the guilt may be more anticipated than felt. |
 | [Easy Feels True](entries/HEU-17.md) | Processing fluency | B | When something is easy to read, say or picture, we tend to like it more and believe it more. |
 | [Everybody's Doing It](entries/SOC-01.md) | Descriptive social norms | A | Tell people what most others like them do, and many will quietly fall in line. |
+| [Expectations Set the Bar](entries/RET-08.md) | Expectancy-disconfirmation model of satisfaction | A | Satisfaction isn't just about how good something is; it's how good it is compared with what you expected. |
 | [Experiences Over Things](entries/EMO-09.md) | Experiential advantage (experiential vs material purchases) | B | On average, money spent on doing makes people a bit happier than money spent on having, but the advantage is smaller than first thought and depends on who you are. |
 | [Eye-Catching Packaging](entries/ATT-14.md) | Visual salience bias in choice | B | When we choose quickly, the item that pops out visually can win over the one we actually like best. |
 | [Familiar Design Conventions](entries/ATT-09.md) | Mental models for web page layout (popularised as "Jakob's law") | C | People carry a mental map of where things belong on a website, built from all the other sites they use. |
@@ -61,6 +68,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Fear Makes You Careful, Anger Makes You Bold](entries/EMO-03.md) | Appraisal-tendency framework | C | Fear and anger are both 'negative', yet fearful people see more risk while angry people see less, because each emotion carries its own way of reading the world. |
 | [Fear of the Unknown](entries/VAL-11.md) | Ambiguity aversion | B | Given a choice between known odds and unknown odds, most of us pick the known, even when the unknown might be better. |
 | [Fear of the Unknown Product](entries/TRU-06.md) | Uncertainty reduction / product uncertainty | B | When you can't tell how a product will perform or whether it'll fit you, you pay less for it and are more likely to send it back; good information reduces that uncertainty. |
+| [Fewer Products, Same Choice](entries/CHO-60.md) | Assortment perception and SKU reduction | C | Shoppers judge a shop's range by quick cues, like whether their favourite is there and how much shelf space the category gets, so many items can go unnoticed. |
 | [Fired Up and Sharing](entries/EMO-06.md) | Arousal and social transmission | C | Content that fires people up, with awe, anger or anxiety, gets shared more online than content that makes them sad, but whether arousal itself causes sharing is now in doubt. |
 | [First and Last Impressions](entries/CHO-08.md) | Serial position effect (primacy and recency) | B | When things come one after another, we remember (and often prefer) the first ones and the last ones; the middle gets lost. |
 | [First on the List](entries/CHO-07.md) | Order / position effects in choice | A | The top of the list, the ends of a menu section and the first name on a ballot all get a boost just for being there. |
@@ -71,12 +79,16 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [FOMO](entries/EMO-15.md) | Fear of missing out | C | FOMO is the worry that others are having rewarding experiences without you. It is well measured as a personality trait, but its power as a sales tactic rests on thin evidence. |
 | [Foot in the Door](entries/CMP-01.md) | Foot-in-the-door technique (FITD) | C | Get someone to agree to a small request and they become a little more likely to agree to a bigger one. |
 | [Friends Bring Better Customers](entries/SOC-16.md) | Customer referral effects | A | Customers who arrive through a friend's referral are worth more: they churn less, and they refer others too. |
+| [From Intention to Action](entries/PER-10.md) | Theory of Planned Behaviour | B | Our attitudes, what we think others expect, and how much control we feel predict what we intend to do, but intentions only partly translate into action. |
 | [Fun Purchases Need an Excuse](entries/EMO-10.md) | Hedonic versus utilitarian consumption | B | Buying something just for fun feels harder to justify than buying something useful, so the way the choice is presented, and the excuses available, change what we pick. |
 | [Funny Ads](entries/EMO-13.md) | Humour in advertising | B | Humour grabs attention and makes people like an ad, but whether it changes what they buy is much less certain. |
+| [Go-Getters and Safe-Keepers](entries/PER-08.md) | Regulatory focus theory | B | Some of the time we chase gains and aspirations; at other times we guard against losses and mistakes, and messages land differently depending on which mode we're in. |
 | [Going Along with the Group](entries/SOC-05.md) | Conformity | B | Faced with a unanimous group, about a third of answers follow the group even when the group is plainly wrong. |
 | [Gold, Silver and the Fear of Falling](entries/MOT-21.md) | Status in hierarchical loyalty programmes | B | Being 'Gold' feels better when there's a 'Silver' below you, and losing Gold can make you less loyal than if you'd never had it. |
 | [Handle Facing Right](entries/SEN-13.md) | Visual depiction effect (product orientation and embodied mental simulation) | B | Show a product oriented so it's easy to grab and people imagine using it, and that can raise purchase intentions. |
+| [Healthy Must Mean Boring](entries/HEU-62.md) | Unhealthy = tasty intuition (healthy = less tasty intuition) | C | Many of us assume that the less healthy a food is, the better it tastes, and that assumption changes how food actually tastes to us. |
 | [Hearing Your Own Name](entries/ATT-19.md) | Cocktail-party effect (attention capture by personally relevant cues) | B | Even when we tune out a conversation, our own name can occasionally break through. |
+| [Helpful or Creepy?](entries/PER-19.md) | Personalisation–privacy paradox | B | Personalisation can make ads more effective, but when people feel their data is being used in ways they didn't expect, the same personalisation can backfire, while giving them a sense of control can restore it. |
 | [Hidden Add-On Prices](entries/PRC-15.md) | Shrouded attributes | A | Firms can profit by keeping the costly extras out of sight, and competition alone doesn't necessarily fix it. |
 | [Hindsight Bias](entries/HEU-37.md) | Hindsight bias | B | Once we know how things turned out, we believe we saw it coming. |
 | [How Prices Look](entries/PRC-22.md) | Price presentation cues (magnitude representation effects) | C | The same price can feel bigger or smaller depending on how it's written: with or without a comma, with or without cents, even how it sounds when you say it in your head. |
@@ -86,14 +98,19 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [It's Not Just What You Get](entries/TRU-09.md) | Perceived justice (distributive, procedural, interactional) in service recovery | B | When something goes wrong, customers judge the outcome, the process and how they were treated, and the treatment matters most for loyalty. |
 | [Just a Reminder](entries/CHO-12.md) | Reminders (prompts) | A | Many good intentions fail simply because we forget; a short, timely message can bring them back to the top of the mind. |
 | [Less Is Better](entries/HEU-11.md) | Less-is-better effect | B | Judged on its own, a smaller but 'complete' option can be valued more than a bigger but 'incomplete' one. |
+| [Less Is More Convincing](entries/HEU-63.md) | Dilution effect (presenter's paradox) | B | Adding irrelevant or merely okay information to a strong case makes people less convinced, not more. |
 | [Light and Warmth](entries/SEN-08.md) | Ambient lighting and temperature effects | C | Studies suggest dim restaurants nudge diners toward less healthy dishes and warm rooms make us follow the crowd, but the warmth evidence sits next to some famous failed replications. |
 | [Long Shots and Sure Things](entries/VAL-07.md) | Probability weighting (probability distortion) | B | We treat small chances as bigger than they are and large chances as smaller, which is why lotteries and small insurance policies are so attractive. |
 | [Look Longer, Like More](entries/ATT-15.md) | Attentional drift-diffusion model (gaze bias in choice) | B | The option we look at more gets a head start in our decision. |
 | [Loss Aversion](entries/VAL-01.md) | Loss aversion | B | Losses often weigh more heavily on us than gains of the same size, though how much more, and when, is hotly debated. |
+| [Lost in a Story](entries/PER-07.md) | Narrative transportation | B | When a story absorbs us, we stop arguing back, and come away believing what the story implies. |
+| [Made Just for You](entries/PER-18.md) | Message tailoring and personalisation | B | Messages tailored to who you are tend to work a bit better than generic ones, but the benefit is often small and depends on timing and context. |
 | [Mental Accounting](entries/PRC-06.md) | Mental accounting | A | We sort money into mental jars (rent, treats, gas, gifts) and treat each jar differently, even though a dollar is a dollar. |
 | [Mental Overload](entries/ATT-05.md) | Cognitive load | B | When our minds are busy, we lean on gut feelings and shortcuts instead of careful thought. |
+| [Messages That Feel Right](entries/PER-09.md) | Regulatory fit | B | When a message's style matches how you pursue goals, eager for gains or vigilant against losses, it simply 'feels right', and that feeling makes the message more convincing. |
 | [More for the Same](entries/PRC-20.md) | Bonus packs vs. price discounts (base value neglect) | B | People often prefer 'more for the same price' to 'the same for less', even when the price cut is the better deal. |
 | [Music That Matches](entries/SEN-03.md) | Musical fit / music congruence effects | C | Play accordion music by the wine shelf and the French bottles start to sell. |
+| [Naming the Competitor](entries/PER-61.md) | Comparative advertising effect | B | Ads that directly compare a brand with a named rival grab more attention and raise purchase intentions, but people trust them a little less. |
 | [Negativity Bias](entries/HEU-36.md) | Negativity bias | B | Bad news grabs us harder than equally good news, but in shopping the effect is less universal than marketers think. |
 | [Never Shop Hungry](entries/EMO-16.md) | Hunger and visceral states | C | Hunger may make people want to acquire more, even non-food items, but a recent receipt-based field study found hungry shoppers weren't buying more overall. |
 | [No-Questions-Asked Returns](entries/TRU-03.md) | Return-policy leniency | B | Letting customers send things back for free makes them more likely to buy, and once the item is in their home many never return it. |
@@ -103,6 +120,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Paying Not to Go to the Gym](entries/PRC-24.md) | Overconfidence in contract choice (projection of future usage) | B | We sign up for the gym membership our future, disciplined selves would use, then pay for visits we never make. |
 | [Pennies a Day](entries/PRC-12.md) | Temporal reframing (pennies-a-day / periodic pricing) | B | Break a big price into tiny daily amounts and it suddenly feels affordable. |
 | [Picture Yourself Using It](entries/ATT-21.md) | Mental simulation / product imagery (visual depiction effect) | B | Ads that help us picture ourselves using a product can make us want it more. |
+| [Points Make Prizes](entries/RET-04.md) | Loyalty programme effects | B | Ten stamps for a free coffee: we speed up as the freebie gets close, and a head start makes us finish sooner. |
 | [Present Bias](entries/TIM-01.md) | Present bias (quasi-hyperbolic / hyperbolic discounting) | B | We give the present far more weight than the future, then are surprised when "tomorrow's me" makes the same choice. |
 | [Price Fairness](entries/PRC-28.md) | Perceived price fairness | B | People don't just ask 'is this cheap?'; they ask 'is this fair?', and unfair prices can cost a seller customers. |
 | [Psychological Ownership](entries/VAL-04.md) | Psychological ownership | B | We can feel that something is 'ours' before we've paid for it, and that feeling raises how much it's worth to us. |
@@ -117,8 +135,10 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Say It Concretely](entries/ATT-22.md) | Concreteness effect (linguistic concreteness) | C | Specific, tangible words can make customers feel heard and more satisfied, though some claimed effects of concrete wording have not replicated. |
 | [Scarcity](entries/INF-06.md) | Scarcity effect (commodity theory) | B | Things seem more valuable when they're rare, or when they're running out. |
 | [Scent Marketing](entries/SEN-04.md) | Ambient scent effects | B | A pleasant smell in the air can make a shop, and what it sells, seem a little better. |
+| [Seen It Too Often](entries/PER-14.md) | Advertising repetition and wear-out | B | Seeing an ad a few times makes us like it more; seeing it too often makes us argue back or tune out. |
 | [Setting the Scene](entries/INF-09.md) | Pre-suasion / attentional priming (incidental priming of choice) | C | What's put in front of us just before a choice (a picture, a word, a background) can tilt what we pick, though these effects are fragile. |
 | [Shelf Position](entries/ATT-16.md) | Shelf position effects (vertical and horizontal position) | B | Where a product sits on a shelf changes how much it is noticed, and sometimes how much it is chosen. |
+| [Shopping to Feel Whole](entries/EMO-60.md) | Compensatory consumption (compensatory consumer behaviour) | B | When we feel powerless or unsure of ourselves, we are more drawn to products that signal what we feel we lack, such as status. |
 | [Show Your Work](entries/MOT-18.md) | Labor illusion / operational transparency | B | Seeing a company work for you makes you value what you get, even if it takes longer. |
 | [Show Your Workings](entries/TRU-07.md) | Operational and cost transparency | B | Telling customers what it costs to make a product, or letting them see the work behind a service, can raise trust and sales. |
 | [Showing Off](entries/SOC-14.md) | Status signalling and conspicuous consumption | A | People pay extra for goods others can see, and the richest often prefer logos only insiders recognise. |
@@ -126,10 +146,13 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Sludge](entries/CHO-05.md) | Sludge | B | Sludge is the paperwork, phone queues and buried 'cancel' links that make it hard to do what you actually want. |
 | [Social Proof](entries/INF-03.md) | Social proof (descriptive social norms) | A | When we're unsure what to do, we look at what other people are doing and follow them. |
 | [Split Prices](entries/PRC-13.md) | Partitioned pricing | B | Splitting a price into a base price plus a surcharge can make us remember a lower total and buy more. |
-| [Sticking With What We've Got](entries/VAL-05.md) | Status quo bias | A | Given the choice, we tend to stick with whatever we already have or whatever is pre-selected. |
+| [Spotting the Sales Pitch](entries/PER-03.md) | Persuasion Knowledge Model | B | Over a lifetime we learn how marketers try to persuade us, and when we spot a tactic we start to resist, but that knowledge dents persuasion rather than cancelling it. |
+| [Sticking With What We've Got](entries/VAL-05.md) | Status quo bias | B | Given the choice, we tend to stick with whatever we already have or whatever is pre-selected. |
+| [Sticking With What You've Got](entries/RET-03.md) | Switching costs and consumer inertia | A | We keep buying the same brand and staying with the same insurer even when switching would pay. |
 | [Store Atmosphere](entries/SEN-01.md) | Atmospherics / servicescape | B | Shops are designed to be felt, not just seen: music, scent, light and colour nudge how long we stay and how we feel about buying. |
 | [Sunny-Day Shopping](entries/HEU-24.md) | Projection bias | A | We assume our future selves will want what we want right now, so the weather on the day we shop shapes what we buy for months ahead. |
 | [Surge Pricing Backlash](entries/PRC-29.md) | Dynamic pricing aversion (fairness of price discrimination) | B | Charging different people different prices for the same thing can save a seller money in theory and cost it customers in practice. |
+| [Surprise and Delight](entries/RET-06.md) | Customer delight | C | An unexpected extra can create delight, a feeling distinct from satisfaction, but its effect on loyalty varies. |
 | [Tall Glasses and Big Packs](entries/SEN-12.md) | Package shape and size effects on volume perception and consumption | B | We judge how much is in a container mostly by its height, and we eat more when portions and packs are bigger. |
 | [The Availability Shortcut](entries/HEU-02.md) | Availability heuristic | B | We judge how likely or common something is by how easily examples spring to mind. |
 | [The Backfire of "Average"](entries/SOC-03.md) | Boomerang effect of normative feedback | B | Tell people the average, and those already doing better than average may drift back toward it. |
@@ -151,6 +174,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Framing Effect](entries/VAL-08.md) | Framing effect (risky-choice and attribute framing) | B | Describing the same facts in different words, like '75% lean' versus '25% fat', changes what people choose. |
 | [The Free-Shipping Threshold](entries/PRC-17.md) | Free-shipping threshold (contingent free shipping) | B | People are very sensitive to shipping fees, and a free-shipping threshold can push them to add more to the basket. |
 | [The Gift and the Debt](entries/SOC-24.md) | Gift-giving and social obligation | B | A gift is never quite free: it creates a feeling that we owe something back, and givers often pick gifts that please at the moment of giving rather than over time. |
+| [The Gift Card in the Drawer](entries/RET-05.md) | Non-redemption (breakage / slippage) | B | We buy rebates, gift cards and memberships meaning to use them, and then we don't. |
 | [The Good Old Days Effect](entries/EMO-14.md) | Nostalgia | B | Feeling nostalgic makes people feel connected to others, and that seems to make money matter less, so they're willing to pay more. |
 | [The Growing Trend](entries/SOC-04.md) | Dynamic norms | C | When a behaviour is still rare, saying it is spreading can be more persuasive than saying how rare it is. |
 | [The Halo Effect](entries/HEU-05.md) | Halo effect | B | One standout trait, good or bad, spills over onto everything else we judge about a person, brand or product. |
@@ -160,6 +184,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The IKEA Effect](entries/MOT-17.md) | IKEA effect | B | Put effort into making something, and you'll value it more, even if it's not very good. |
 | [The Joy of Looking Forward](entries/MOT-10.md) | Anticipatory utility (savouring) | B | Some of the pleasure of a good thing comes before it happens, which is why people sometimes choose to wait. |
 | [The Liking Effect](entries/INF-05.md) | Liking (similarity–attraction and physical attractiveness effects on compliance) | B | We find it hard to say no to people we like, and we like people who seem similar to us, even in trivial ways. |
+| [The Lipstick Effect](entries/EMO-62.md) | Lipstick effect | B | In recessions, when spending on most things falls, women's desire for beauty products can rise. |
 | [The Little Padlock Badge](entries/TRU-04.md) | Third-party assurance seals (trust seals) | B | A recognised security or quality seal on an unfamiliar shop's checkout can tip hesitant visitors into buying, though shoppers are growing sceptical of badges. |
 | [The Long Way Round](entries/SEN-10.md) | In-store shopping paths and travel distance | B | The further a store makes you walk, the more you tend to buy that wasn't on your list. |
 | [The Loud Ones Write Reviews](entries/SOC-09.md) | J-shaped review distributions (self-selection and polarity in online reviews) | A | Most people with a so-so experience never write a review, so ratings are dominated by delighted and furious customers. |
@@ -167,6 +192,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Lure of Zero Risk](entries/VAL-10.md) | Zero-risk bias | B | We'll often pay more to wipe out one small risk entirely than to cut a bigger risk by more. |
 | [The Mere Exposure Effect](entries/HEU-15.md) | Mere exposure effect | B | The more often we see something, the more we tend to like it, up to a point. |
 | [The Middle Option](entries/HEU-08.md) | Compromise effect (extremeness aversion) | B | When options are lined up from low to high, the one in the middle gets chosen more often simply because it's in the middle. |
+| [The Money Illusion](entries/PRC-60.md) | Money illusion (nominal bias; face-value effect) | B | We think in the numbers printed on money rather than what that money can actually buy, both with inflation and when spending foreign currency. |
 | [The Need to Be Different](entries/HEU-41.md) | Consumers' need for uniqueness | B | Some of us want our possessions to set us apart, and that changes which marketing works on us. |
 | [The One-Sided Friendship](entries/SOC-17.md) | Parasocial relationships and parasocial interaction | B | Watch someone often enough and they start to feel like a friend, and we listen to friends' recommendations. |
 | [The Pain of Paying](entries/PRC-07.md) | Pain of paying | B | Paying for something feels a little bit painful, and that small sting is one of the brakes that stops us overspending. |
@@ -174,6 +200,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Peak–End Rule](entries/ATT-03.md) | Peak–end rule | B | We remember experiences mostly by their most intense moment and how they ended, not by adding up every minute. |
 | [The Pepsi Paradox](entries/NEU-02.md) | Brand effects on reward valuation | B | Knowing which brand you are drinking changes your preference, and that depends on a specific part of the brain. |
 | [The Points Illusion](entries/PRC-11.md) | Medium maximization | B | Give people points for their effort and they start chasing points, even when the points lead to a worse final reward. |
+| [The Power of a Precise Number](entries/PER-15.md) | Message specificity and numerical precision | C | Precise figures can make a claim, and the company behind it, seem more competent, but the effect depends on the audience and has not held up everywhere. |
 | [The Power of Authority](entries/INF-04.md) | Authority (source credibility and obedience to authority) | B | We tend to follow people who look like they know what they're talking about, or who seem to be in charge. |
 | [The Power of Free](entries/PRC-16.md) | Zero-price effect | B | Dropping a price from one cent to zero changes behaviour far more than any other one-cent cut. |
 | [The Power of Stars](entries/SOC-07.md) | Online review and rating effects (electronic word of mouth) | A | Better reviews cause more sales: half a star on Yelp can decide whether a restaurant fills up. |
@@ -181,26 +208,34 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Power of Touch](entries/SEN-05.md) | Haptic effects on product evaluation and perceived ownership | B | Simply touching a product makes it feel more like ours, and things that feel like ours seem worth more. |
 | [The Price in Your Head](entries/PRC-04.md) | Reference price | A | We don't judge a price on its own: we compare it with a price in our head, and that comparison decides whether it feels cheap or expensive. |
 | [The Price Tag Tastes Better](entries/NEU-03.md) | Price effects on experienced pleasantness (marketing placebo effect) | B | Telling people a wine is expensive makes it taste better to them, and changes brain activity linked to pleasure. |
+| [The Product With a Face](entries/SOC-61.md) | Product and brand anthropomorphism | B | Give a product a face or a chatbot a name and we start judging it like a person, for better and for worse. |
 | [The Psychology of Waiting](entries/TIM-06.md) | Waiting-time perception and service evaluation | B | How a wait feels depends less on the minutes and more on whether we know why, how long, and what to do meanwhile. |
 | [The Recovery Bonus](entries/TRU-08.md) | Service recovery paradox | C | A brilliantly handled complaint can leave customers more satisfied than if nothing had gone wrong, but it doesn't make them more loyal, and it stops working after a second failure. |
 | [The Right Famous Face](entries/SOC-19.md) | Celebrity endorsement and the match-up hypothesis | B | A famous face sells best when it matches the product; a mismatched star can actively hurt. |
 | [The Sleeper Effect](entries/SOC-20.md) | Sleeper effect in persuasion | C | We may forget where we heard something before we forget what we heard, so a doubtful message can grow more persuasive with time, but only under specific conditions. |
 | [The Slot-Machine Pull](entries/MOT-07.md) | Variable-ratio reinforcement | B | A reward you might get can be more motivating than one you're sure to get, even when the sure thing is worth more. |
 | [The Snob Effect](entries/HEU-32.md) | Snob effect | B | For some products and some people, popularity is a turn-off. |
+| [The Sold-Out Option](entries/HEU-61.md) | Phantom decoy effect (phantom alternatives) | B | When a great option turns out to be sold out, we often grab the available option that looks most like it, even if another option would have suited us as well. |
+| [The Subscription You Forgot](entries/RET-09.md) | Subscription inattention / auto-renewal inertia | B | Many of us keep paying for subscriptions we no longer use, simply because cancelling takes an active decision. |
 | [The Tempo Trick](entries/SEN-02.md) | Background music tempo effects | C | A classic finding says slow music slows shoppers down and lifts sales, but later studies suggest the story is less simple. |
 | [The Thrill of the Deal](entries/PRC-05.md) | Transaction utility | B | Part of the pleasure of shopping isn't the thing we buy; it's the feeling of having got a good deal. |
 | [The Variety Trap](entries/HEU-14.md) | Diversification bias | B | When we choose several things at once for later, we pick more variety than we actually want when the time comes. |
 | [The Veblen Effect](entries/HEU-33.md) | Veblen effect | C | For status goods, a high price can be part of the appeal. |
 | [The Wisdom of Crowds](entries/SOC-10.md) | Wisdom of crowds | B | Average many independent guesses and the errors cancel out, but only if people aren't copying each other or sharing the same bias. |
+| [Throwing Good Money After Bad](entries/RET-02.md) | Sunk cost effect | B | Money already spent shouldn't change what we do next, but it does: we drive the expensive car more and sit through the bad film. |
 | [Time vs. Money Framing](entries/TIM-05.md) | Time versus money effect | C | Reminding people of time, rather than money, is said to make them feel closer to products and like them more, but the priming literature it belongs to has replication problems. |
 | [Too Busy to Shop](entries/SEN-09.md) | Perceived retail crowding | B | A busy aisle pulls us in for a look, but once we're there the crowd makes us less likely to shop. |
 | [Too Good to Be True](entries/SOC-08.md) | Review volume versus valence effects | B | A product with lots of reviews can beat a better-rated one with few, and a near-perfect score may sell less than a very good one. |
 | [Too Many Choices](entries/HEU-09.md) | Choice overload | C | Big assortments can stop people choosing, but only under particular conditions; on average the effect is close to zero. |
+| [Touched by Others](entries/HEU-60.md) | Consumer contagion (consumer contamination effect) | B | We treat products as if they soak up something from the people who touched them, so a handled item feels 'used' and a celebrity's item feels special. |
 | [Training Customers to Wait](entries/PRC-31.md) | Promotion-induced reference-price erosion (discount depth vs. frequency) | B | Run sales often enough and customers start expecting the sale price, and wait for it. |
 | [Trusting the Machine](entries/TRU-11.md) | Algorithm aversion and algorithm appreciation | B | We forgive a human adviser's mistakes faster than a computer's, yet in many everyday tasks we still prefer the algorithm's advice. |
 | [Turning Life into a Game](entries/MOT-19.md) | Gamification | B | Adding points, badges and challenges can nudge people to learn and move more, but the effects are modest and depend heavily on the design. |
+| [Two Roads to Persuasion](entries/PER-01.md) | Elaboration Likelihood Model | B | When we care about a decision we weigh the arguments; when we don't, we go with easy cues like a famous face, and an ad's success depends on which mode we're in. |
 | [Us and Them](entries/SOC-11.md) | Social identity and in-group favouritism | B | Split people into groups on the flimsiest basis and they start favouring their own side. |
+| [Use It or Lose It](entries/RET-11.md) | Payment–consumption coupling and usage reminders | B | We use what we paid for more when the payment is recent and clearly tied to it, and simple reminders boost usage, but prompting customers to think can also make them leave. |
 | [Use It or Lose It (Payment Depreciation)](entries/PRC-09.md) | Payment depreciation / transaction coupling | B | The sting of a payment fades over time, and as it fades, so does our urge to 'get our money's worth'. |
+| [Useful and Easy](entries/PER-11.md) | Technology Acceptance Model | B | Whether we take up a new app or system depends mostly on two judgments: will it help me, and is it easy to use? Usefulness usually matters more. |
 | [Wanting Isn't Liking](entries/MOT-09.md) | Wanting vs. liking (incentive salience) | B | The brain system that makes us want something is not the same as the one that makes us enjoy it, so desire can run ahead of pleasure. |
 | [What People Approve Of](entries/SOC-02.md) | Injunctive social norms | C | Knowing what others approve of can steer us, but on its own it moves what we intend more reliably than what we do. |
 | [What Price Endings Signal](entries/PRC-32.md) | Price-ending image effects | C | Prices ending in .99 do seem to say 'deal'. The popular idea that they also say 'cheap and low quality' isn't supported by the best evidence. |
@@ -220,6 +255,8 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Familiarity Bias](entries/HEU-42.md) | Familiarity bias | B | People put their money into companies and places they know, often more than diversification would advise. |
 | [Playing With the House's Money](entries/VAL-15.md) | House-money effect | B | After a win or a windfall, we take more risks and spend more freely, as if that money weren't really ours. |
 | [Selling Winners, Keeping Losers](entries/VAL-14.md) | Disposition effect | A | Investors tend to sell shares that have gone up and hang on to shares that have gone down, often at a cost. |
+| [Smallest Debt First](entries/VAL-60.md) | Debt account aversion | C | With several debts, many of us pay off the smallest one first to reduce the number of debts, even when a bigger one charges more interest. |
+| [The Minimum Payment Trap](entries/PRC-61.md) | Minimum-payment anchoring (credit card minimum payment effect) | A | The minimum payment on a credit card statement pulls repayments down towards it, so people pay less and owe more interest. |
 | [The Ostrich Effect](entries/HEU-35.md) | Ostrich effect | B | When news might be bad, many of us simply stop looking. |
 | [The Scarcity Mindset](entries/MOT-22.md) | Scarcity mindset (psychological consequences of scarcity) | C | Worrying about money may crowd out other thinking, but the evidence is more mixed than the headlines suggested. |
 | [Tying Yourself to the Mast](entries/CHO-14.md) | Commitment devices | B | Like Odysseus asking to be tied to the mast, people sometimes pay to limit their own future choices, and it can work, but many pick commitments that are too weak and lose money. |
@@ -241,6 +278,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 
 | Term | Scientific name | Grade | In one line |
 |---|---|---|---|
+| [Ask for One First](entries/CMP-60.md) | Unit asking | B | Asking people first how much they would give to help one person, then asking for a donation for the whole group, raises what they give. |
 | [Even a Penny Helps](entries/CMP-05.md) | Legitimisation of paltry contributions (LPC / legitimization of paltry favors) | B | Saying 'even a penny will help' gets more people to give, without most of them giving only a penny. |
 | [Keep It Simple](entries/CHO-10.md) | Simplification | B | Cutting jargon and clutter from a letter can get thousands more people to claim money they're owed, but it can't fix everything. |
 | [Keeping Up with the Neighbours](entries/CHO-17.md) | Social comparison feedback | A | Telling households they use more energy than their neighbours makes many cut back, but telling low users they're below average can make them use more. |
@@ -248,6 +286,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Make Me Choose](entries/CHO-03.md) | Active choice | B | Sometimes the best nudge is no default at all, just a form that won't let you skip the question. |
 | [Scope Insensitivity](entries/HEU-27.md) | Scope insensitivity | C | How much we care, or will pay, barely changes with how much is at stake. |
 | [Seeing Your Own Numbers](entries/CHO-16.md) | Feedback interventions | A | Showing people their own usage tends to nudge it in the right direction, but in a third of studies feedback actually made performance worse. |
+| [The Persuasion Vaccine](entries/PER-05.md) | Inoculation theory | B | Just as a vaccine uses a weakened virus, exposing people to a weakened version of an argument, with a rebuttal, makes them more resistant when the real thing arrives. |
 
 ## Neuroscience
 
@@ -278,21 +317,31 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Harm by Doing vs Not Doing](entries/VAL-13.md) | Omission bias | B | Harm caused by doing something feels worse than the same harm caused by doing nothing. |
 | [Hick's Law](entries/ATT-07.md) | Hick–Hyman law | B | In simple reaction-time tasks, the time to respond grows with the logarithm of the number of equally likely alternatives. |
 | [Judging by Resemblance](entries/HEU-03.md) | Representativeness heuristic | B | We judge how likely something is by how much it looks like our mental picture of it, and forget the actual odds. |
+| [Shortcut or Scrutiny](entries/PER-02.md) | Heuristic–Systematic Model | B | We judge messages either by thinking them through or by applying quick rules like 'experts are usually right', and the two can work together, with the shortcut colouring how we read the facts. |
 | [Speed and Patience Online](entries/TIM-07.md) | System response time effects | B | Slow systems make people less productive and less happy, but the famous precise thresholds are shakier than the folklore. |
+| [Spend It on Someone Else](entries/EMO-61.md) | Prosocial spending effect | B | Spending money on other people tends to make us a little happier than spending the same money on ourselves. |
+| [Suffering for It](entries/PER-13.md) | Effort justification | C | The harder something was to get, the more we tend to say we like it, possibly because admitting it wasn't worth the effort would feel bad. |
+| [Taking Credit, Dodging Blame](entries/HEU-84.md) | Self-serving attributional bias | B | When things go well we credit our own talent; when they go badly we blame circumstances. |
 | [The Ben Franklin Effect](entries/HEU-38.md) | Ben Franklin effect | C | The old claim is that doing someone a favour makes you like them; the modern evidence says it is being asked that matters. |
+| [The Bias Blind Spot](entries/HEU-83.md) | Bias blind spot | B | We easily spot bias in other people's judgments but believe our own views are objective. |
 | [The Certainty Effect](entries/VAL-06.md) | Certainty effect (common-ratio / Allais effect) | B | Going from 'very likely' to 'certain' feels far bigger than the same step anywhere else on the probability scale. |
 | [The Curse of Knowledge](entries/HEU-29.md) | Curse of knowledge | B | Experts can't "unknow" what they know, so they misjudge what beginners understand. |
+| [The Dunning–Kruger Effect](entries/HEU-82.md) | Dunning–Kruger effect | C | The famous claim: people who are worst at something overestimate their ability the most, because the same lack of skill stops them seeing their mistakes. |
 | [The Focusing Illusion](entries/HEU-26.md) | Focusing illusion | B | Whatever we are focusing on feels like it will matter more to our happiness than it really will. |
+| [The Horoscope Effect](entries/HEU-81.md) | Barnum effect | B | Give people a vague, flattering description and tell them it was written just for them, and most will rate it as a remarkably good fit. |
 | [The Hot–Cold Empathy Gap](entries/HEU-25.md) | Hot–cold empathy gap | B | When we are calm and full, we badly underestimate how much hunger, craving or arousal will change what we do. |
+| [The Illusion of Control](entries/HEU-80.md) | Illusion of control | C | When a game of pure chance borrows the trappings of skill, such as choosing, practising or competing, we start to feel we can influence the outcome. |
 | [The Illusory Truth Effect](entries/HEU-16.md) | Illusory truth effect | B | Hearing a claim again makes it feel truer, even when we know better. |
 | [The Invisible Gorilla](entries/ATT-18.md) | Inattentional blindness and change blindness | B | When our attention is busy, we can miss surprising things, even a gorilla walking across the scene. |
 | [The Magical Number Four](entries/ATT-06.md) | Working-memory capacity limit | B | We can only keep a handful of things in mind at once: closer to four than the famous seven. |
+| [The Mozart Effect](entries/HEU-85.md) | Mozart effect | C | A short-lived lab finding about spatial puzzles turned into a global belief that Mozart makes babies smarter. |
 | [The Planning Fallacy](entries/HEU-23.md) | Planning fallacy | B | We plan for the best case, picture the steps going smoothly, and forget how long things took last time. |
 | [The Power of 'Because'](entries/HEU-20.md) | Placebic information / reason-giving effect | C | A request with a reason, even an empty one, is said to get more 'yes' answers; the evidence is thinner than the story. |
 | [The Pratfall Effect](entries/HEU-39.md) | Pratfall effect | C | A highly competent person who makes a small, clumsy mistake is said to become more likeable, but only sometimes, and the evidence is old. |
 | [The Standout Effect](entries/ATT-01.md) | Von Restorff (isolation) effect | B | In a list of similar things, the one item that is different gets remembered best. |
 | [Things That Belong Together](entries/ATT-17.md) | Gestalt principles of perceptual grouping | B | We automatically see elements that are close together, look alike or share a boundary as belonging to one group. |
 | [Unfinished Business](entries/MOT-05.md) | Zeigarnik effect | C | Leave a task half-done and you'll probably want to go back to it, but, contrary to popular belief, you won't necessarily remember it better. |
+| [Vivid Beats Dull, Sometimes](entries/PER-16.md) | Vividness effect | B | We're told vivid, concrete examples persuade more than dry facts. A meta-analysis finds a small-to-medium advantage, but vividness can also distract from the point. |
 
 ## Replication watchlist
 
@@ -303,4 +352,5 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Near and Far Thinking](entries/TIM-04.md) | Construal level theory (temporal construal) | D | A hugely influential theory says distance makes us think abstractly; a 27-country registered replication found little support. |
 | [The "Trust Hormone" Myth](entries/NEU-09.md) | Oxytocin and trust | D | A famous 2005 study claimed that sniffing oxytocin increases trust, but the finding has not replicated well. |
 | [The Identifiable Victim Effect](entries/HEU-28.md) | Identifiable victim effect | D | The textbook claim that one named, pictured victim draws far more help than statistics is much weaker than once thought. |
+| [The Itch of Inconsistency](entries/PER-12.md) | Cognitive dissonance | D | We dislike holding beliefs that clash with our actions, so we're said to change our attitudes to match what we've done, but the most famous experimental test failed a 39-lab replication. |
 | [The Mirror-Neuron Hype](entries/NEU-10.md) | Mirror neurons (marketing extrapolation) | D | Mirror neurons are real in monkeys, but the claim that they explain empathy-driven buying is not supported. |

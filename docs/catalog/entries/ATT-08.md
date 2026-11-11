@@ -19,7 +19,7 @@ Hitting a large button close to your finger or cursor is quick; hitting a tiny o
 
 ## Why it happens
 
-Pointing trades speed against accuracy. Fitts' model treats human movement like transmitting information over a channel: farther and smaller targets carry more "information" and take longer (MacKenzie, 1992).
+Pointing trades speed against accuracy. Fitts' model treats human movement like transmitting information over a channel: farther and smaller targets carry more "information" and take longer (MacKenzie, 1992). ⚠️ *(unverified, not for publication)*
 
 ## The classic study: Tapping between targets
 
@@ -142,3 +142,4 @@ Retraction check: 2026-11-11 · Editorial status: draft: research verified from 
 - [ ] Fitts (1954) and Soukoreff & MacKenzie (2004) have no abstracts: read in full before quoting
 - [ ] Parhi et al. (2006) is a MobileHCI conference paper: confirm the venue meets the Tier 1 HCI-conference rule (curation plan names CHI and Persuasive)
 - [ ] Search for a Tier 1 commerce test of button size/position on purchase or opt-out
+- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: "farther and smaller targets carry more information and take longer" is not stated in the MacKenzie (1992) abstract (Fitts 1954 has no abstract). Verify in full text.

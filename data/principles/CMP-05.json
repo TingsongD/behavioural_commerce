@@ -114,7 +114,7 @@
    {
     "condition": "Face-to-face requests (mail and pledge studies were excluded to get a homogeneous effect)",
     "doi": "10.1080/08934210802305028",
-    "provenance": "verified-abstract"
+    "provenance": "unverified-memory"
    },
    {
     "condition": "Impression-management concerns and perceived need are high",
@@ -244,7 +244,8 @@
   },
   "outstanding": [
    "Check publication-bias tests in the three meta-analyses",
-   "Find a field study of checkout round-up prompts (commerce) to justify commerce examples"
+   "Find a field study of checkout round-up prompts (commerce) to justify commerce examples",
+   "[audit 2026-11] stronger_when[0] (\"face-to-face requests\") downgraded to unverified-memory: Andrews et al. (2008) abstract says mail and pledge studies were excluded to obtain a homogeneous set (r = .18), not that face-to-face requests produce stronger effects. Confirm moderator results in the full text."
   ],
   "fact_checker": null,
   "approved_by": null

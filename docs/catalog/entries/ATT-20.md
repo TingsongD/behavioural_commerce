@@ -124,7 +124,7 @@ The self is a well-developed, often-used mental structure, so linking new inform
 
 - [Cocktail-party effect](ATT-19.md): Self-relevant cues also capture attention.
 - [Mental simulation](ATT-21.md): Imagining yourself using a product is a form of self-referencing.
-- Narrative transportation: Narrative self-referencing persuades via transportation.
+- [Narrative transportation](PER-07.md): Narrative self-referencing persuades via transportation.
 
 ## References
 

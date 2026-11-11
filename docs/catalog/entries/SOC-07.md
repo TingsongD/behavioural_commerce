@@ -145,7 +145,7 @@ Reviews are a cheap source of information about quality from people with no obvi
 
 **Grade A: Strong.** Strong evidence that reviews change sales; much weaker evidence that ratings reflect real quality.
 
-*Basis:* Route 1: two meta-analyses (Babić Rosario et al. 2016, 96 studies; You et al. 2015, 51 studies) plus commerce field studies (Chevalier & Mayzlin 2006; Anderson & Magruder 2012 regression discontinuity). Note: bias-corrected estimates not confirmed from abstracts; Route 2 also arguably met by the two field studies.
+*Basis:* Route 2: ≥2 independent large-scale commerce field studies with consistent results (Chevalier & Mayzlin 2006, Amazon/Barnes & Noble sales; Anderson & Magruder 2012, Yelp regression discontinuity), supported by two meta-analyses (Babić Rosario et al. 2016; You et al. 2015). Route 1 is not claimed because bias-corrected meta-analytic estimates are not confirmed from the abstracts.
 
 **Open questions:**
 

@@ -14,14 +14,50 @@ Terms considered but not admitted to the catalog, with the reason for each.
 | MOT-15 | Fogg Behavior Model (B = MAP) | excluded | Origin is a Persuasive Technology conference paper (Fogg 2009, 10.1145/1541948.1541999, checked with oa.py; a conceptual model with no empirical test in the paper). No Tier 1 study was found that tests the model's distinctive claim (behaviour occurs only when motivation, ability and a prompt converge at the same moment, versus alternatives such as COM-B). What exists are applications: a cross-sectional survey using FBM-based measures (Agha et al. 2024, Vaccines, 10.3390/vaccines12010084: motivation and ability associated with HPV vaccination intention) and FBM-informed health interventions summarised in a scoping review of six studies (Duarte-Anselmi et al. 2025, BMC Public Health, 10.1186/s12889-025-24525-y), which itself calls for more methodological rigour and comparison with other models. These show that interventions designed with the framework can work, not that the model is correct. Admit later only if a test of the convergence/threshold claim is found. |
 | MOT-16 | Hook model | excluded | Trade book (Eyal, 2014, 'Hooked'), classed as not credible in curation plan §1 (popular book not based on the author's own peer-reviewed work). No Tier 1 empirical test of the Trigger → Action → Variable reward → Investment cycle was found. Sources found are descriptive or conceptual: a case study of Uber and Instagram (Lukyanchikova et al. 2023, Software, 10.3390/software2020014), a philosophical analysis of autonomy (Zeilstra 2026, Philosophy & Technology, 10.1007/s13347-026-01121-5), an arXiv design preprint (10.48550/arxiv.1606.03531), and low-tier reviews. Its components are covered by evidence-based entries. |
 | NEU-11 | "Buy button" in the brain | excluded | Popular neuromarketing claim from Lindstrom, Buyology (2008), a trade book not based on peer-reviewed work. No Tier 1 empirical study supporting a single neural 'buy button' was found. Peer-reviewed work on neural predictors of purchase (NEU-01) and neuroforecasting (NEU-04) shows distributed, probabilistic signals, not a button; reverse-inference cautions (Poldrack 2006) apply. Mention only as a myth in the neuroscience introduction. |
+| RET-07 | Customer effort | excluded | The claim that low customer effort predicts loyalty better than delight comes from a practitioner article (Dixon, Freeman & Toman, 2010, Harvard Business Review) and the industry 'Customer Effort Score'. No Tier 1 empirical test of that claim was found. Related peer-reviewed constructs (service convenience: Berry, Seiders & Grewal 2002, 10.1509/jmkg.66.3.1.18505; SERVCON scale: Seiders et al. 2007, 10.1007/s11747-006-0001-5) exist but do not test the effort-vs-delight claim; they could seed a separately scoped 'service convenience' entry. |
+| RET-10 | Pause instead of cancel | excluded | Industry practice only. No Tier 1 empirical study of pause or downgrade options as churn reducers was found. A peer-reviewed audit of cancellation flows (Sheil et al., CHI 2024, 10.1145/3613904.3642881) documents obstructive cancellation design but does not test pause options. The proposed mechanism (compromise effect) is covered by HEU-08. |
 | SEN-11 | Gruen transfer | excluded | Attributed term (after architect Victor Gruen) popularised in trade and media sources (Underhill 1999; an Australian TV show of the same name). No Tier 1 empirical study defining or testing a 'Gruen transfer' (disorienting layouts switching shoppers to impulse mode) was found. Related peer-reviewed findings on path length and unplanned purchasing are covered by SEN-10. |
 | HEU-06 | Horn effect | merged into [HEU-05](entries/HEU-05.md) | Duplicate/near-duplicate of HEU-05; becomes an alias there |
 | HEU-10 | Attraction to extremes / extremeness aversion | merged into [HEU-08](entries/HEU-08.md) | Duplicate/near-duplicate of HEU-08; becomes an alias there |
 | HEU-31 | Bandwagon effect | merged into [SOC-06](entries/SOC-06.md) | Duplicate/near-duplicate of SOC-06; becomes an alias there |
 | PER-04 | Psychological reactance | merged into [MOT-25](entries/MOT-25.md) | Duplicate/near-duplicate of MOT-25; becomes an alias there |
-| RET-01 | Post-purchase dissonance (buyer's remorse) | merged into PER-12 | Duplicate/near-duplicate of PER-12; becomes an alias there |
+| RET-01 | Post-purchase dissonance (buyer's remorse) | merged into [PER-12](entries/PER-12.md) | Duplicate/near-duplicate of PER-12; becomes an alias there |
 | TRU-02 | Risk reversal / guarantees | merged into [TRU-03](entries/TRU-03.md) | Duplicate/near-duplicate of TRU-03; becomes an alias there |
 | CHO-20 | Nudge average effect size | not-a-term | Meta-note on nudge effect sizes, not a term; content moves to the guide/intro |
 | NEU-08 | Social reward & conformity | not-a-term | Pointer duplicate of SOC-25/SOC-26 |
 | NEU-12 | Reverse-inference caveat | not-a-term | Methodological caveat (reverse inference), not a term; content moves to the neuroscience section intro |
 | PRC-26 | Price anchoring through tiers | not-a-term | Combination of HEU-01 and HEU-08, not a separate term |
+
+## Gap-sweep candidates not admitted
+
+| Term | Reason |
+|---|---|
+| Brand-name sound symbolism | Covered by SEN-07 (crossmodal correspondences). |
+| Counterfeit self / red sneakers effect | Key papers co-authored by Francesca Gino (established data-fabrication concerns in this line of work); cannot be sole support. Signalling aspects covered by SOC-14. |
+| Ego depletion and consumer self-control | Covered by MOT-23 (alias 'ego depletion (disputed)'). |
+| Face value effect / currency numerosity | Merged into PRC-60 (money illusion) as an alias, not a separate record. |
+| Feature fatigue | Thompson, Hamilton & Rust (2005, 10.1509/jmkr.2005.42.4.431) passes the gate, but the only follow-up found shares the lead author (Thompson & Norton 2011); no independent consumer test found. |
+| Giver-recipient mismatch in gifting | Covered by SOC-24 (alias 'giver-recipient mismatch'). |
+| Health halo | Covered by HEU-05 (alias 'health halo'). |
+| Hedonic editing (integration/segregation) | Part of mental accounting (PRC-06). |
+| Mere-ownership effect | Near-synonym of the endowment effect / psychological ownership; covered by VAL-03 (alias 'ownership effect on value') and VAL-04. Meta-analysis exists (Białek et al. 2022, 10.1002/ejsp.2889) and could be added to VAL-03. |
+| Package downsizing / shrinkflation | Overlaps SEN-12 (pack size cues) and PRC-04; deferred, not searched in depth. Candidate for a later sweep if SEN-12 does not cover price-per-unit insensitivity. |
+| Pay-it-forward pricing | Covered by PRC-27 (pay-what-you-want / reciprocity pricing; v0.1 lists 'pay it forward'). |
+| Peanuts effect | Lab gambles only (Weber & Chapman 2005, no abstract; Hogarth & Einhorn 1990; Shimizu & Udagawa 2018); low commerce relevance and thin verified support. |
+| Placebo effects of marketing actions (Shiv, Carmon & Ariely 2005) | Covered by PRC-03 and NEU-03 (alias 'marketing placebo effect'). |
+| Positive contagion / celebrity contagion | Merged into HEU-60 (consumer contagion) as aliases. |
+| Post-promotion dip / purchase acceleration | Market-response regularity rather than a named behavioural effect; reference-price aspects covered by PRC-31. |
+| Presenter's paradox | Merged into HEU-63 (dilution effect) as an alias. |
+| Pseudo-set framing | Passes the gate (Barasz, John, Keenan & Norton 2017, JEP:General, 10.1037/xge0000337, includes field data), but only one Tier 1 paper found and no independent test; not admitted pending independent replication. Revisit. |
+| Pseudocertainty effect | Near-synonym of the certainty effect (VAL-06). |
+| Purchase-quantity limits / multiple-unit pricing anchors | Key source is Wansink, Kent & Hoch (1998); Wansink work carries retractions and concerns, and the anchoring mechanism is covered by HEU-01. |
+| Rebate slippage | Near-synonym of breakage (RET-05). |
+| Sales-promotion effects on post-promotion brand preference | Covered by PRC-31, which already cites DelVecchio, Henard & Freling (2006) meta-analysis. |
+| Scarcity of time / time famine | Covered by TIM-05 (time vs money) and MOT-22 (scarcity mindset); no distinct commerce term isolated. |
+| Self-gifting | Covered by EMO-07 (retail therapy). |
+| Similarity effect (Tversky 1972) | Gate likely passes (Tversky 1972, 10.1037/h0032955; Trueblood et al. 2013, 10.1177/0956797612464241), but checked abstracts verify it only in perceptual tasks or as unnamed 'context effects' in consumer choice; low commerce value. Could be added as an alias/section of HEU-07. |
+| Small-stakes risk aversion / over-insuring modest risks | Covered by VAL-07 (probability weighting), which cites Barseghyan et al. (2013) insurance evidence; Sydnor (2010, 10.1257/app.2.4.177) and Abito & Salant (2019, 10.1093/restud/rdy045) could be added there. |
+| Sponsorship / advertising disclosure effects | Covered by PER-03 (Persuasion Knowledge Model: 'disclosed ads are discounted'). |
+| Tax salience (Chetty, Looney & Kroft 2009) | Covered by PRC-14/PRC-15 (shrouded attributes, price salience of fees) and CHO-06 (salience). |
+| Unit bias | Overlaps SEN-12 (packaging & product size cues / portion size); not pursued separately. |
+| Variety seeking | Covered by HEU-14 (diversification bias, 'simultaneous-choice variety seeking'). |

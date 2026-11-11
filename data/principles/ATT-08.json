@@ -36,7 +36,7 @@
   "sources": [
    "10.1207/s15327051hci0701_3"
   ],
-  "provenance": "verified-abstract"
+  "provenance": "unverified-memory"
  },
  "classic_study": {
   "citation_doi": "10.1037/h0055392",
@@ -250,7 +250,8 @@
   "outstanding": [
    "Fitts (1954) and Soukoreff & MacKenzie (2004) have no abstracts: read in full before quoting",
    "Parhi et al. (2006) is a MobileHCI conference paper: confirm the venue meets the Tier 1 HCI-conference rule (curation plan names CHI and Persuasive)",
-   "Search for a Tier 1 commerce test of button size/position on purchase or opt-out"
+   "Search for a Tier 1 commerce test of button size/position on purchase or opt-out",
+   "[audit 2026-11] why_it_happens downgraded to unverified-memory: \"farther and smaller targets carry more information and take longer\" is not stated in the MacKenzie (1992) abstract (Fitts 1954 has no abstract). Verify in full text."
   ],
   "fact_checker": null,
   "approved_by": null

@@ -119,7 +119,7 @@ Humour attracts attention and creates positive feelings toward the ad, which may
 
 ## Related terms
 
-- Elaboration Likelihood Model: Humour as a peripheral cue.
+- [Elaboration Likelihood Model](PER-01.md): Humour as a peripheral cue.
 - [Arousal and sharing](EMO-06.md): Amusement increases sharing of video ads.
 
 ## References

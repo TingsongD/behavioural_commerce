@@ -120,7 +120,7 @@ Seeing an object can trigger a mental simulation of interacting with it, similar
 ## Related terms
 
 - [Self-reference effect](ATT-20.md): Imagining yourself is a form of self-referencing.
-- Narrative transportation: Mental simulation persuades partly through transportation.
+- [Narrative transportation](PER-07.md): Mental simulation persuades partly through transportation.
 
 ## References
 

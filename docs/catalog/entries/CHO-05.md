@@ -42,7 +42,7 @@ Sludge works through the same limits on attention and willpower that make fricti
 
 - **Setting:** 184 field experiments, over two million participants
 - **Design:** Meta-analysis
-- **Finding:** Sludge and nudge interventions had similar effect sizes; interventions acting on effort were among the most effective. Possible publication bias means caution.
+- **Finding:** Sludge and nudge interventions had similar effect sizes; interventions targeting effort were more effective than those targeting intrinsic motivation. Possible publication bias means caution.
 - **Why it matters:** Adding hassle is as powerful as removing it.
 
 ### Administrative burden in disability benefits

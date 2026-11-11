@@ -19,7 +19,7 @@ Ask people what they would pay to save a number of animals, and the answer hardl
 
 ## Why it happens
 
-When we value something by how it makes us feel, we react to an image (one oiled bird, a panda) and the feeling is about the same whatever the number. When we calculate, we become more sensitive to quantity. Another view is that people are paying for the good feeling of contributing, which does not scale with the size of the cause.
+When we value something by how it makes us feel, we react to an image (one oiled bird, a panda) and the feeling is about the same whatever the number. When we calculate, we become more sensitive to quantity. Another view is that people are paying for the good feeling of contributing, which does not scale with the size of the cause. ⚠️ *(unverified, not for publication)*
 
 ## The classic study: 2,000, 20,000 or 200,000 birds
 
@@ -153,3 +153,4 @@ Retraction check: 2026-11-10 · Editorial status: draft: research verified from 
 - [ ] Read Kahneman & Knetsch (1992) and Harrison (1992) for the moral-satisfaction claim and critique
 - [ ] Read Ojea & Loureiro (2011) meta-analysis and Frederick & Fischhoff (1998) to settle the grade
 - [ ] Check Desvousges, Mathews & Train (2012) Ecological Economics (10.1016/j.ecolecon.2012.10.003, checked, no abstract) on adequacy of scope
+- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: only the feeling-vs-calculation contrast is in the Hsee & Rottenstreich (2004) abstract; the image examples (oiled bird, panda) and the Kahneman & Knetsch moral-satisfaction account are not. Split or verify before use.

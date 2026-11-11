@@ -1,0 +1,258 @@
+{
+ "id": "HEU-81",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Horoscope Effect",
+  "display_subtitle": "Why vague personality readings feel uncannily accurate",
+  "scientific_name": "Barnum effect",
+  "aliases": [
+   "Forer effect",
+   "fallacy of personal validation",
+   "personal validation effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Self-perception",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-21",
+    "name": "Confirmation bias",
+    "relationship": "We notice the parts of a reading that fit and skip the rest."
+   },
+   {
+    "id": "PER-18",
+    "name": "Personalisation & tailoring",
+    "relationship": "Feedback that feels personal is accepted more readily, whether or not it is tailored."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Give people a vague, flattering description and tell them it was written just for them, and most will rate it as a remarkably good fit.",
+  "plain_definition": "Statements such as 'you have a great need for other people to like you' or 'at times you are extraverted, at other times reserved' fit almost everyone. When people believe such statements came from a test about them, they rate them as highly accurate.",
+  "technical_definition": "The tendency to accept vague, ambiguous and general personality statements as accurate descriptions of one's unique personality, particularly when they are presented as personally derived and are favourable (Dickson & Kelly, 1985).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "General statements are true of most people, so they feel true of us. A review of the literature concluded that acceptance depends mostly on how relevant to the person the profile is said to be and how favourable it is, and to some extent on the type of assessment used.",
+  "sources": [
+   "10.2466/pr0.1985.57.2.367"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0059240",
+  "headline": "The classroom horoscope",
+  "who_when": "Forer, The Journal of Abnormal and Social Psychology, 1949",
+  "what_they_did": "Bertram Forer gave his students a personality test and then handed each of them the same 'personal' sketch, assembled largely from statements in an astrology book, and asked them to rate how well it described them.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): students reportedly rated the identical sketch as a very good description of themselves (often quoted as about 4.3 out of 5)."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All findings: no abstract is available. Confirm the procedure and ratings before use."
+ },
+ "key_studies": [
+  {
+   "doi": "10.2466/pr0.1985.57.2.367",
+   "short_name": "The first literature review",
+   "who_when": "Dickson & Kelly, Psychological Reports, 1985",
+   "setting": "Studies of personality feedback acceptance",
+   "design": "Narrative literature review",
+   "finding": "Acceptance of Barnum profiles depends on the relevance and favourability of the profile and, to some extent, on the type of assessment used.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Flattering, 'it's about you' framing is what makes generic feedback land."
+  },
+  {
+   "doi": "10.1037/0022-006x.45.1.104",
+   "short_name": "Acceptance of personality interpretations",
+   "who_when": "Snyder, Shenkel & Lowery, Journal of Consulting and Clinical Psychology, 1977",
+   "setting": "Clinical and personality assessment",
+   "design": "Review",
+   "finding": "UNVERIFIED (no abstract available): reviews factors that raise acceptance of general interpretations, such as the belief that the reading is personal.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.1007/bf02686623",
+   "short_name": "Accepting personality test feedback",
+   "who_when": "Furnham & Schofield, Current Psychology, 1987",
+   "setting": "Personality testing",
+   "design": "Review",
+   "finding": "UNVERIFIED (no abstract available): second review of Barnum-effect research.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.15388/psichol.2014.49.3694",
+   "short_name": "Is a standard test summary just Barnum?",
+   "who_when": "Poškus, Kairys, Liniauskaitė & Žukauskienė, Psichologija, 2014",
+   "setting": "Feedback sheet for a widely used Big Five questionnaire",
+   "design": "Experimental comparison of real and bogus feedback",
+   "finding": "Asks whether a quick feedback sheet is seen as accurate because it is valid or because of the Barnum effect; results need full text.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "note": "Psichologija is not flagged as a core source; supporting only."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The description is presented as personally relevant",
+    "doi": "10.2466/pr0.1985.57.2.367",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The description is favourable",
+    "doi": "10.2466/pr0.1985.57.2.367",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The profile is presented as general rather than about the person (implied by the review's relevance finding)",
+    "doi": "10.2466/pr0.1985.57.2.367",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "If a personality reading feels accurate, it must be based on something real.",
+   "reality": "Research on the Barnum effect shows that vague, general statements are accepted as accurate when they are framed as personal and flattering.",
+   "doi": "10.2466/pr0.1985.57.2.367",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Horoscopes and star-sign profiles",
+   "Online 'which character are you?' quizzes",
+   "Psychic and 'cold reading' performances",
+   "Some workplace personality-type reports"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Personality quizzes used as lead magnets in marketing",
+   "Algorithmic 'your style profile' recommendations that use broadly true statements",
+   "Note: no Tier 1 study in this record tests the effect in a commercial setting"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask: would this description fit most of my friends too?",
+   "Look for statements that could be wrong about you; if none, the reading tells you little.",
+   "Be extra sceptical of flattering feedback attached to a sales pitch."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Generally harmless entertainment, but it can lend false credibility to pseudoscientific assessments sold to people or employers.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: classic demonstration plus multiple reviews of many supporting studies (Dickson & Kelly, 1985; Furnham & Schofield, 1987). No meta-analysis or multi-lab replication found, and no commerce test.",
+  "grade_for_readers": "Well established in many older studies, but there are no modern large replications.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How strong is the effect in modern online quizzes and algorithmic profiles?",
+   "Do people learn to resist it after a demonstration?"
+  ],
+  "disconfirming_searches": [
+   "Barnum effect",
+   "Barnum effect acceptance personality feedback astrology"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0059240",
+   "apa": "Forer, B. R. (1949). The fallacy of personal validation: a classroom demonstration of gullibility. The Journal of Abnormal and Social Psychology, 44(1), 118–123.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2466/pr0.1985.57.2.367",
+   "apa": "Dickson, D. H., & Kelly, I. W. (1985). The ‘Barnum Effect’ in Personality Assessment: A Review of the Literature. Psychological Reports, 57(2), 367–382.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-006x.45.1.104",
+   "apa": "Snyder, C. R., Shenkel, R. J., & Lowery, C. R. (1977). Acceptance of personality interpretations: The \"Barnum effect\" and beyond. Journal of Consulting and Clinical Psychology, 45(1), 104–114.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/bf02686623",
+   "apa": "Furnham, A., & Schofield, S. (1987). Accepting personality test feedback: A review of the Barnum effect. Current Psychology, 6(2), 162–178.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.15388/psichol.2014.49.3694",
+   "apa": "Poškus, M. S., Kairys, A., Liniauskaitė, A., & Žukauskienė, R. (2014). “Your NEO summary”: Is it a valid way of providing feedback, or is its accuracy due to the Barnum effect? Psichologija, 49, 44–59.",
+   "tier": 1,
+   "role": "supporting study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.2466/pr0.1985.57.2.367",
+   "why": "The standard review of the literature"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Forer (1949): no abstract; read full text for the procedure and the ratings before quoting any number",
+   "Snyder et al. (1977) and Furnham & Schofield (1987): read for moderators",
+   "Poškus et al. (2014): read results; journal not flagged as core",
+   "Search for a modern preregistered replication or meta-analysis (none found in this sweep)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

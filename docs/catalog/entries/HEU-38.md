@@ -19,7 +19,7 @@ The story goes that Benjamin Franklin won over a rival by asking to borrow a rar
 
 ## Why it happens
 
-The classic explanation is self-justification: "I helped them, so I must like them." A newer explanation draws on the Japanese concept of amae: a direct request signals trust and closeness, which makes the helper feel closer to the person asking.
+The classic explanation is self-justification: "I helped them, so I must like them." A newer explanation draws on the Japanese concept of amae: a direct request signals trust and closeness, which makes the helper feel closer to the person asking. ⚠️ *(unverified, not for publication)*
 
 ## The classic study: Giving the money back
 
@@ -124,3 +124,4 @@ Retraction check: 2026-11-10 · Editorial status: draft: research verified from 
 - [ ] Read Blanchard et al. (2016) JCR full text (open access) to see whether it supports a commerce version
 - [ ] Searched: "Ben Franklin effect favor liking replication", "doing a favor increases liking cognitive dissonance experiment", "Ben Franklin effect"; no replication or meta-analysis found
 - [ ] Franklin's autobiography anecdote: cite a scholarly edition (ISBN) if used
+- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: the self-justification (dissonance) explanation is from memory, and the "request signals trust and closeness" mechanism goes beyond the Niiya (2016) abstract, which reports liking and closeness outcomes but not the signal mechanism.

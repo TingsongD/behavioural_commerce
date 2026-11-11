@@ -72,7 +72,7 @@ Cialdini and Schroeder reasoned that legitimising a tiny favour makes refusal ha
 
 **Stronger when:**
 
-- Face-to-face requests (mail and pledge studies were excluded to get a homogeneous effect) [doi:10.1080/08934210802305028](https://doi.org/10.1080/08934210802305028)
+- Face-to-face requests (mail and pledge studies were excluded to get a homogeneous effect) [doi:10.1080/08934210802305028](https://doi.org/10.1080/08934210802305028) ⚠️ *(unverified, not for publication)*
 - Impression-management concerns and perceived need are high [doi:10.1177/0093650215602308](https://doi.org/10.1177/0093650215602308)
 
 **Weaker or absent when:**
@@ -140,3 +140,4 @@ Retraction check: 2026-11-11 · Editorial status: draft: research verified from 
 
 - [ ] Check publication-bias tests in the three meta-analyses
 - [ ] Find a field study of checkout round-up prompts (commerce) to justify commerce examples
+- [ ] [audit 2026-11] stronger_when[0] ("face-to-face requests") downgraded to unverified-memory: Andrews et al. (2008) abstract says mail and pledge studies were excluded to obtain a homogeneous set (r = .18), not that face-to-face requests produce stronger effects. Confirm moderator results in the full text.

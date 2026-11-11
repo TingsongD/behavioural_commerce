@@ -133,7 +133,7 @@ Silverman and Barasch found that people treat keeping a logged streak alive as a
 - Silverman, J., & Barasch, A. (2023). On or Off Track: How (Broken) Streaks Affect Consumer Decisions. Journal of Consumer Research, 49(6), 1095–1117. [doi:10.1093/jcr/ucac029](https://doi.org/10.1093/jcr/ucac029) · Tier 1 · origin *(open access)*
 - Silverman, J., Barasch, A. P., & Small, D. A. (2023). Hot streak! Inferences and predictions about goal adherence. Organizational Behavior and Human Decision Processes, 179, 104281. [doi:10.1016/j.obhdp.2023.104281](https://doi.org/10.1016/j.obhdp.2023.104281) · Tier 1 · related experiments *(open access, finding unverified; no abstract)*
 - Ingalls, E. E., Larade, N., Ozakinci, G., Tymowski-Gionet, G., Fleig, L., & Dombrowski, S. U. (2026). The dark side of streaking: Examining the backfire potential of run streaking in recreational runners who broke a long-term streak. PLOS One, 21(5), e0317254. [doi:10.1371/journal.pone.0317254](https://doi.org/10.1371/journal.pone.0317254) · Tier 1 · qualitative study (backfire) *(open access)*
-- Aulagnon, R., Cristia, J., Cueto, S., & Malamud, O. (2025). Streaks to Success? The Effects of Highlighting Streaks on Student Effort and Learning. . [doi:10.3386/w34173](https://doi.org/10.3386/w34173) · Tier 2 · field experiment (preprint, supporting only) *(open access)*
+- Aulagnon, R., Cristia, J., Cueto, S., & Malamud, O. (2025). Streaks to Success? The Effects of Highlighting Streaks on Student Effort and Learning. . [doi:10.3386/w34173](https://doi.org/10.3386/w34173) · Tier 3 · field experiment (preprint, supporting only) *(open access)*
 
 ## Fact-check status
 

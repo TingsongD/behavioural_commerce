@@ -1,0 +1,320 @@
+{
+ "id": "HEU-80",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Illusion of Control",
+  "display_subtitle": "Why picking your own lottery numbers feels luckier",
+  "scientific_name": "Illusion of control",
+  "aliases": [
+   "Langer's illusion of control",
+   "illusory control",
+   "choice-based illusion of control"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Judgment under uncertainty",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-03",
+    "name": "Representativeness heuristic",
+    "relationship": "Covers the gambler's fallacy and hot-hand beliefs, the other big misreadings of chance."
+   },
+   {
+    "id": "NEU-80",
+    "name": "Near-miss effect",
+    "relationship": "Near-misses feel more motivating mainly when the player had personal control over the gamble."
+   },
+   {
+    "id": "HEU-22",
+    "name": "Overconfidence / optimism bias",
+    "relationship": "Both inflate expected success; the illusion of control is specific to chance tasks dressed up with skill cues."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When a game of pure chance borrows the trappings of skill, such as choosing, practising or competing, we start to feel we can influence the outcome.",
+  "plain_definition": "People expect to do better at games of luck when they get to choose, practise, compete or act themselves. Choosing your own lottery ticket or throwing the dice yourself changes nothing about the odds, but it can make success feel more likely.",
+  "technical_definition": "An expectancy of personal success that is higher than the objective probability warrants, produced when skill-related cues (choice, competition, familiarity, involvement, practice) are introduced into chance-determined situations (Langer, 1975).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "In everyday life, choosing, practising and paying attention really do improve results. Langer argued that when those skill cues appear in a game of chance, we apply the same rule of thumb and feel more in control than we are. Later reviews note that the exact mechanism is still debated, and recent preregistered studies suggest that passive superstition may explain irrational gambling beliefs better than the act of choosing.",
+  "sources": [
+   "10.1037/0022-3514.32.2.311",
+   "10.1111/add.15649",
+   "10.1037/adb0001036"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.32.2.311",
+  "headline": "Cutting cards and choosing lottery tickets",
+  "who_when": "Langer, Journal of Personality and Social Psychology, 1975",
+  "what_they_did": "Ellen Langer ran six studies in which skill cues were added to chance games: cutting cards against a confident or a nervous-looking rival, choosing (or being handed) a lottery ticket, choosing familiar or unfamiliar tickets, practising a chance game, and receiving a lottery number all at once or one digit a day.",
+  "what_they_found": [
+   "Participants' confidence rose when chance tasks included skill-like features such as competition, choice, familiarity, involvement or practice.",
+   "Confidence measures in all six studies supported the prediction."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The often-retold detail that people who chose their own lottery ticket asked for much more money to sell it is from memory; confirm figures in the full text."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1559-1816.2013.01007.x",
+   "short_name": "Meta-analysis of recent experiments",
+   "who_when": "Stefan & David, Journal of Applied Social Psychology, 2013",
+   "setting": "Laboratory experiments on the illusion of control",
+   "design": "Meta-analysis",
+   "finding": "The overall weighted mean effect size was D = .62 (95% CI .49 to .75); the illusion appeared across several situational and psychological factors, but dependent measures varied widely, suggesting different underlying phenomena.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Average effect size D = .62 across experiments",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The effect is real in the lab, but 'illusion of control' may be an umbrella for several different things."
+  },
+  {
+   "doi": "10.1080/14459795.2022.2133906",
+   "short_name": "Online replication of Langer & Roth (1975)",
+   "who_when": "Eben, Chen, Billieux & Verbruggen, International Gambling Studies, 2023",
+   "setting": "Crowdsourced online sample (N = 289)",
+   "design": "Preregistered replication of the win-sequence coin-toss study",
+   "finding": "People who saw more early wins rated their ability to predict coin tosses higher, replicating the original pattern, but effects were smaller than in the original (largest g = 0.49).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Largest replication effect g = 0.49, smaller than the original",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A lucky early streak makes people feel skilled at a coin toss, which is one way gamblers get hooked."
+  },
+  {
+   "doi": "10.1037/adb0001036",
+   "short_name": "Does choosing really matter?",
+   "who_when": "Monson, James, Wootton & Newall, Psychology of Addictive Behaviors, 2025",
+   "setting": "Online adults choosing between three boxes with equal odds",
+   "design": "Preregistered Bayesian experiment",
+   "finding": "Choosing your own box did not make probability estimates more irrational (substantial support for a null effect). Problem-gambling severity and passive superstition did predict irrational beliefs.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The textbook version (choice creates illusory control) may be overstated; superstition and gambling history look more important."
+  },
+  {
+   "doi": "10.1016/j.neuron.2008.12.031",
+   "short_name": "Control and the gambling brain",
+   "who_when": "Clark, Lawrence, Astley-Jones & Gray, Neuron, 2009",
+   "setting": "Simplified slot machine in the lab",
+   "design": "Behavioural and fMRI experiment",
+   "finding": "Near-misses increased the desire to play only on trials where participants had personal control over arranging their gamble.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows how a sense of control can make near-wins more motivating in gambling products."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of illusion-of-control experiments found an average effect size of D = .62",
+   "doi": "10.1111/j.1559-1816.2013.01007.x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A preregistered online replication found the 'early wins' effect, but smaller than the original (largest g = 0.49)",
+   "doi": "10.1080/14459795.2022.2133906",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Chance tasks include skill cues: competition, choice, familiarity, involvement or practice",
+    "doi": "10.1037/0022-3514.32.2.311",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A sequence starts with wins rather than losses",
+    "doi": "10.1080/14459795.2022.2133906",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The person has more severe gambling problems or stronger superstitious beliefs",
+    "doi": "10.1037/adb0001036",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Simple choice between equal-odds options in a preregistered online test produced no illusion",
+    "doi": "10.1037/adb0001036",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Effect sizes in modern online replications are smaller than in the original studies",
+    "doi": "10.1080/14459795.2022.2133906",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Simply choosing your own numbers reliably makes people think they will win.",
+   "reality": "Recent preregistered work found substantial evidence for no effect of choice on irrational probability estimates; superstition and gambling problems mattered more.",
+   "doi": "10.1037/adb0001036",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The mechanism behind the illusion of control is well understood.",
+   "reality": "A recent commentary on Langer's paper notes that the psychological mechanisms remain elusive.",
+   "doi": "10.1111/add.15649",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Picking 'your' numbers on a lottery slip",
+   "Blowing on dice or throwing them harder for a high number",
+   "Pressing a 'stop' button on a slot machine",
+   "Feeling safer driving than being a passenger"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Gambling products that let players choose numbers, stop reels or 'nudge' outcomes",
+   "Games and apps that add skill-like rituals to random rewards",
+   "Regulators scrutinise skill mechanics in gambling products (Clark & Wohl, 2022)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask: would the odds change if someone else made this choice? If not, the choice is decoration.",
+   "Treat an early winning streak as luck, not evidence of skill.",
+   "Be wary of games that let you 'help' a random outcome."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Skill-like features in gambling products can raise confidence and play without changing the odds; this intersects with gambling harm regulation.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: a meta-analysis supports the effect (D = .62) and a preregistered replication reproduced the pattern with a smaller effect, but a preregistered Bayesian test found no choice-based illusion; mixed replication picture.",
+  "grade_for_readers": "A real tendency in lab studies, but weaker than the classic studies suggest, and the 'choosing your own numbers' version may not hold up.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "C",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1111/j.1559-1816.2013.01007.x"
+  ],
+  "replications": [
+   "10.1080/14459795.2022.2133906",
+   "10.1037/adb0001036"
+  ],
+  "open_questions": [
+   "Which versions of the illusion (choice, early wins, involvement) survive large preregistered tests?",
+   "Does it drive real gambling spending, or just stated confidence?"
+  ],
+  "disconfirming_searches": [
+   "illusion of control replication",
+   "illusion of control field gambling lottery choice",
+   "illusion of control meta-analysis"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.32.2.311",
+   "apa": "Langer, E. J. (1975). The illusion of control. Journal of Personality and Social Psychology, 32(2), 311–328.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1559-1816.2013.01007.x",
+   "apa": "Stefan, S., & David, D. (2013). Recent developments in the experimental investigation of the illusion of control. A meta‐analytic review. Journal of Applied Social Psychology, 43(2), 377–386.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/14459795.2022.2133906",
+   "apa": "Eben, C., Chen, Z., Billieux, J., & Verbruggen, F. (2023). Outcome sequences and illusion of control - Part I: An online replication of Langer & Roth (1975). International Gambling Studies, 23(2), 257–268.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/adb0001036",
+   "apa": "Monson, A., James, R. J. E., Wootton, R. E., & Newall, P. (2025). Illusion of control or passive superstition? A comparison of two explanations for irrational gambling beliefs. Psychology of Addictive Behaviors, 39(4), 389–396.",
+   "tier": 1,
+   "role": "failed replication / critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/add.15649",
+   "apa": "Clark, L., & Wohl, M. J. A. (2022). Langer's illusion of control and the cognitive model of disordered gambling. Addiction, 117(4), 1146–1151.",
+   "tier": 1,
+   "role": "review / commentary",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.neuron.2008.12.031",
+   "apa": "Clark, L., Lawrence, A. J., Astley-Jones, F., & Gray, N. (2009). Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry. Neuron, 61(3), 481–490.",
+   "tier": 1,
+   "role": "neuroscience experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/14459795.2022.2133906",
+   "why": "Open-access modern replication"
+  },
+  {
+   "doi": "10.1111/add.15649",
+   "why": "Short open-access history of the idea"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Langer (1975) full text for the lottery ticket resale figures before describing them",
+   "Check Presson & Benassi (1996) meta-analysis (no DOI found) for an older summary",
+   "Search for field evidence linking the illusion of control to real gambling expenditure"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

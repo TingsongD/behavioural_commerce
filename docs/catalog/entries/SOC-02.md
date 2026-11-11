@@ -102,7 +102,7 @@ Cialdini and colleagues separated two kinds of norms that can pull in different 
 - **Myth:** Telling people what they "should" do is as effective as telling them what others do.  
   **Reality:** Two consumer and health meta-analyses find approval norms relate more to intentions and descriptive norms more to behaviour; standalone approval messages often fail in field tests. [doi:10.1027/2151-2604/a000352](https://doi.org/10.1027/2151-2604/a000352) [doi:10.1080/10410236.2026.2678927](https://doi.org/10.1080/10410236.2026.2678927)
 - **Myth:** A smiley face always fixes a backfiring norm message.  
-  **Reality:** It did in the original California study, but later field experiments in retail electricity found boomerang effects even when peer comparisons were coupled with normative comparisons. [doi:10.1111/j.1467-9280.2007.01917.x](https://doi.org/10.1111/j.1467-9280.2007.01917.x) [doi:10.1162/rest_a_00695](https://doi.org/10.1162/rest_a_00695)
+  **Reality:** It did in the original household field experiment, but a later field experiment in retail electricity found boomerang effects even when peer comparisons were coupled with normative comparisons. [doi:10.1111/j.1467-9280.2007.01917.x](https://doi.org/10.1111/j.1467-9280.2007.01917.x) [doi:10.1162/rest_a_00695](https://doi.org/10.1162/rest_a_00695)
 
 ## In everyday life
 

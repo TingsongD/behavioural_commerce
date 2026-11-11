@@ -19,13 +19,13 @@ Give people a list to remember and they recall the first few and the last few it
 
 ## Why it happens
 
-Early items get more rehearsal and attention, so they are stored more durably; the last items are still fresh in short-term memory when we recall or decide. Classic experiments found distinct primacy and recency components to the recall curve. In sequential tasting, the first option may set the standard that later ones are compared with.
+Early items get more rehearsal and attention, so they are stored more durably; the last items are still fresh in short-term memory when we recall or decide. Classic experiments found distinct primacy and recency components to the recall curve. In sequential tasting, the first option may set the standard that later ones are compared with. ⚠️ *(unverified, not for publication)*
 
 ## The classic study: The serial position curve
 
 **Bennet Murdock, Journal of Experimental Psychology, 1962** [doi:10.1037/h0045106](https://doi.org/10.1037/h0045106)
 
-**What they did:** Participants heard lists of words and then recalled them in any order; recall was plotted by each word's position in the list.
+**What they did:** Measured free recall of word lists, plotting how well each word was recalled by its position in the list (the serial position curve).
 
 **What they found:**
 
@@ -142,3 +142,5 @@ Retraction check: 2026-11-11 · Editorial status: draft: research verified from 
 - [ ] Read Bruine de Bruin (2005) and Glanzer & Cunitz (1966) before using their findings
 - [ ] Philp & Mantonakis (2020, 10.1016/j.jbusres.2020.02.035) has no abstract: read for boundary conditions on order effects in consumer choice
 - [ ] Search for a meta-analysis of serial-position effects in recall to support an A grade
+- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: the rehearsal/short-term-memory mechanism and the "first option sets the standard" account are not stated in the Murdock (1962) or Mantonakis et al. (2009) abstracts; verify in full text (e.g. Glanzer & Cunitz 1966) before use.
+- [ ] [audit 2026-11] classic_study.what_they_did rewritten: the earlier text (participants "heard" lists and recalled "in any order") is not in the truncated Murdock (1962) abstract; confirm the procedure in the full text before restoring detail.

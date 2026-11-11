@@ -12,6 +12,7 @@ Famous effects that failed large replications, were retracted, or are seriously 
 | [The Identifiable Victim Effect](entries/HEU-28.md) | The textbook claim that one named, pictured victim draws far more help than statistics is much weaker than once thought. |
 | [The "Trust Hormone" Myth](entries/NEU-09.md) | A famous 2005 study claimed that sniffing oxytocin increases trust, but the finding has not replicated well. |
 | [The Mirror-Neuron Hype](entries/NEU-10.md) | Mirror neurons are real in monkeys, but the claim that they explain empathy-driven buying is not supported. |
+| [The Itch of Inconsistency](entries/PER-12.md) | We dislike holding beliefs that clash with our actions, so we're said to change our attitudes to match what we've done, but the most famous experimental test failed a 39-lab replication. |
 | ["Be a Voter", Not "Vote"](entries/SOC-13.md) | Asking people to "be a voter" instead of "vote" was reported to raise turnout by 11–14 points; large field replications found no effect. |
 | [Near and Far Thinking](entries/TIM-04.md) | A hugely influential theory says distance makes us think abstractly; a 27-country registered replication found little support. |
 | [Decision Deferral](entries/TIM-09.md) | The classic finding that a difficult trade-off makes people put off choosing did not hold up in 40 large replications. |

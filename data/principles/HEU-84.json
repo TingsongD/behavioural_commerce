@@ -1,0 +1,224 @@
+{
+ "id": "HEU-84",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Taking Credit, Dodging Blame",
+  "display_subtitle": "Why success is ours and failure is bad luck",
+  "scientific_name": "Self-serving attributional bias",
+  "aliases": [
+   "self-serving bias",
+   "self-serving attribution bias",
+   "positivity bias in attributions"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attribution",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-85",
+    "name": "Correspondence bias",
+    "relationship": "How we explain other people's behaviour; self-serving bias is about our own."
+   },
+   {
+    "id": "HEU-83",
+    "name": "Bias blind spot",
+    "relationship": "People see self-serving attributions in others but not in themselves."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When things go well we credit our own talent; when they go badly we blame circumstances.",
+  "plain_definition": "People tend to explain their successes with internal, lasting causes ('I'm good at this') and their failures with outside or temporary ones ('the test was unfair'). This tendency is large and found in almost every group studied.",
+  "technical_definition": "The tendency to make more internal, stable and global attributions for positive events than for negative events (Mezulis et al., 2004).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Explaining good outcomes by our own abilities and bad ones by outside factors protects self-esteem. The meta-analysis found the bias is weaker in samples with depression, anxiety or ADHD, consistent with a self-protective function.",
+  "sources": [
+   "10.1037/0033-2909.130.5.711"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0033-2909.130.5.711",
+  "headline": "266 studies on how we explain our own outcomes",
+  "who_when": "Mezulis, Abramson, Hyde & Hankin, Psychological Bulletin, 2004",
+  "what_they_did": "Amy Mezulis and colleagues pooled 266 studies (503 effect sizes) comparing how people explain positive versus negative events in their own lives.",
+  "what_they_found": [
+   "The average effect was large (d = 0.96) and present in nearly all samples.",
+   "Children and older adults showed the largest biases; Asian samples showed smaller biases than US or Western samples.",
+   "Samples with psychopathology, especially depression, showed a much weaker bias."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The bias has a long pre-2004 history; an origin study (e.g. Miller & Ross, 1975) has not been checked in this sweep."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0033-2909.130.5.711",
+   "short_name": "Culture and age",
+   "who_when": "Mezulis, Abramson, Hyde & Hankin, Psychological Bulletin, 2004",
+   "setting": "Studies across cultures and ages",
+   "design": "Meta-analysis moderators",
+   "finding": "Asian samples displayed smaller biases (d = 0.30) than US (d = 1.05) or Western (d = 0.70) samples.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "d = 0.30 in Asian samples vs d = 1.05 in US samples",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The bias is universal in direction but its size depends on culture."
+  },
+  {
+   "doi": "10.1037/0033-2909.132.6.895",
+   "short_name": "The actor–observer myth",
+   "who_when": "Malle, Psychological Bulletin, 2006",
+   "setting": "173 published studies",
+   "design": "Meta-analysis",
+   "finding": "Across valence there was no actor–observer asymmetry (average d from -0.016 to 0.095), but for negative events actors explained more with situations, and the reverse held for positive events, which may indicate a self-serving pattern.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The classic 'actor–observer' idea largely failed, but a self-serving tilt shows up even there."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 266 studies the self-serving attributional bias averaged d = 0.96, a large effect",
+   "doi": "10.1037/0033-2909.130.5.711",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "The bias was smallest in samples with depression (0.21)",
+   "doi": "10.1037/0033-2909.130.5.711",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Children and older adults",
+    "doi": "10.1037/0033-2909.130.5.711",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "US samples",
+    "doi": "10.1037/0033-2909.130.5.711",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Asian samples",
+    "doi": "10.1037/0033-2909.130.5.711",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Samples with depression, anxiety or ADHD",
+    "doi": "10.1037/0033-2909.130.5.711",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People always blame the situation for their own behaviour and other people's personality for theirs (the actor–observer effect).",
+   "reality": "A meta-analysis of 173 studies found essentially no general actor–observer asymmetry; the pattern depended on whether events were positive or negative.",
+   "doi": "10.1037/0033-2909.132.6.895",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'I aced the exam' vs 'the exam was unfair'",
+   "Investors crediting skill for gains and the market for losses",
+   "Customers blaming the product when they misuse it"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Note: consumer attribution research (e.g. blaming firms for product failure) exists but was not checked in this sweep"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When something goes wrong, list what you could have done differently before blaming outside factors.",
+   "When something goes right, ask how much was luck."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "A normal self-protective tendency, not a business tactic.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one large meta-analysis (266 studies) supports it; no bias-corrected estimate or field study checked, so not A.",
+  "grade_for_readers": "Very well documented across hundreds of studies.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.130.5.711",
+   "10.1037/0033-2909.132.6.895"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How large is the bias after correction for publication bias?",
+   "Does it drive costly decisions, e.g. in investing?"
+  ],
+  "disconfirming_searches": [
+   "self-serving bias meta-analysis",
+   "actor-observer asymmetry meta-analysis"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0033-2909.130.5.711",
+   "apa": "Mezulis, A. H., Abramson, L. Y., Hyde, J. S., & Hankin, B. L. (2004). Is There a Universal Positivity Bias in Attributions? A Meta-Analytic Review of Individual, Developmental, and Cultural Differences in the Self-Serving Attributional Bias. Psychological Bulletin, 130(5), 711–747.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.132.6.895",
+   "apa": "Malle, B. F. (2006). The actor-observer asymmetry in attribution: A (surprising) meta-analysis. Psychological Bulletin, 132(6), 895–919.",
+   "tier": 1,
+   "role": "meta-analysis (related critique)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Identify and check an origin study (e.g. Miller & Ross, 1975, Psychological Bulletin)",
+   "Search consumer attribution studies (e.g. Folkes, 1984) for a commerce link",
+   "Read Mezulis et al. (2004) for publication-bias analyses"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

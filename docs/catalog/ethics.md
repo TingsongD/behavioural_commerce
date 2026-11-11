@@ -28,10 +28,10 @@
 | Sneak into basket / pre-ticked paid add-ons | [CHO-01](entries/CHO-01.md) | Opt-in for paid extras |
 | Drip pricing / hidden fees | [PRC-13](entries/PRC-13.md), [PRC-14](entries/PRC-14.md) | All-in pricing from the start |
 | Roach motel / hard to cancel | [CHO-04](entries/CHO-04.md), [CHO-05](entries/CHO-05.md), [VAL-05](entries/VAL-05.md) | Cancel as easy as sign-up |
-| Forced continuity (silent trial-to-paid) | RET-09 | Reminder before charge |
+| Forced continuity (silent trial-to-paid) | [RET-09](entries/RET-09.md) | Reminder before charge |
 | Nagging | [HEU-15](entries/HEU-15.md) | Respect "no" |
 | Trick questions / double negatives | [VAL-08](entries/VAL-08.md), [ATT-05](entries/ATT-05.md) | Plain language |
-| Disguised ads | PER-03 | Clear labels |
+| Disguised ads | [PER-03](entries/PER-03.md) | Clear labels |
 | Bait-and-switch / low-ball | [CMP-03](entries/CMP-03.md) | Honour the advertised offer |
 | Privacy zuckering (manipulative consent / data-sharing defaults) | [CHO-01](entries/CHO-01.md) | Privacy-protective defaults |
 | Pressured selling via manipulative gamification (e.g., paid loot boxes) | [MOT-07](entries/MOT-07.md), [MOT-19](entries/MOT-19.md) | Transparent odds; age gates |

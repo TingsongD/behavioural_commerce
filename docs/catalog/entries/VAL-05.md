@@ -5,7 +5,7 @@
 
 *Why we stay on the same plan, provider and settings*
 
-**ID:** VAL-05 · **Scientific name:** Status quo bias · **Section:** Commerce & marketing · **Evidence:** A (Strong)
+**ID:** VAL-05 · **Scientific name:** Status quo bias · **Section:** Commerce & marketing · **Evidence:** B (Solid, context-dependent)
 
 **Also known as:** status quo effect, inertia, default stickiness
 
@@ -124,9 +124,9 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## How strong is the evidence?
 
-**Grade A: Strong.** Strong evidence: we really do stick with what's already in place.
+**Grade B: Solid, context-dependent.** Good evidence: we really do tend to stick with what's already in place, though the size of the effect after correcting for publication bias is uncertain.
 
-*Basis:* Route 1: meta-analysis of default effects (Jachimowicz et al. 2019, d = 0.68) plus field studies (Madrian & Shea 2001; Hartman et al. 1991 consumer valuation data) and a successful preregistered replication of the original scenarios (Xiao et al. 2021). Caveat: bias-corrected size not verified; a re-analysis of nudge meta-analyses (Maier et al. 2022) questions effects after publication-bias correction.
+*Basis:* B: one meta-analysis of default effects (Jachimowicz et al. 2019, d = 0.68) plus a successful preregistered replication of the original scenarios (Xiao et al. 2021) and field evidence (Madrian & Shea 2001). Not A: Route 1 needs a meta-analytic effect that survives bias correction, but no bias-corrected estimate is verified and a re-analysis of nudge meta-analyses (Maier et al. 2022) questions effects after publication-bias correction; Route 2 needs ≥2 large-scale field studies, but only Madrian & Shea (2001) is a verified field study (Hartman et al. 1991 is survey-based valuation; Johnson et al. 1993 and Samuelson & Zeckhauser 1988 have no abstracts).
 
 **Open questions:**
 
@@ -138,7 +138,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 - [Default effect](CHO-01.md): Defaults work largely because people stick with the pre-set status quo.
 - [Loss aversion](VAL-01.md): A common explanation: switching risks losses.
 - [Omission bias](VAL-13.md): Not acting feels less blameworthy than acting.
-- Auto-renewal inertia: Commercial application.
+- [Auto-renewal inertia](RET-09.md): Commercial application.
 
 ## References
 
@@ -157,3 +157,4 @@ Retraction check: 2026-11-11 · Editorial status: draft: research verified from 
 
 - [ ] Samuelson & Zeckhauser (1988) and Johnson et al. (1993) have no abstracts: verify the classic findings (and the New Jersey/Pennsylvania insurance natural experiment) from full text
 - [ ] Check whether Jachimowicz et al. (2019) report bias-corrected estimates; compare with Maier et al. (2022)
+- [ ] [audit 2026-11] Grade lowered A to B in audit 2026-11. To restore A via Route 2, verify a second large-scale field study (e.g. Johnson et al. 1993 New Jersey/Pennsylvania insurance natural experiment, or Samuelson & Zeckhauser 1988 field data) from the full text.

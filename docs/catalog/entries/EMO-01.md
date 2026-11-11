@@ -142,8 +142,8 @@ In the version defended by Evans and Stanovich (2013), fast autonomous processes
 
 - [Affect heuristic](HEU-04.md): A Type 1 shortcut: feelings stand in for a judgment.
 - [Cognitive load](ATT-05.md): Loading working memory is the standard way of blocking Type 2 thinking in experiments.
-- Elaboration Likelihood Model: A persuasion-specific dual-process model.
-- Heuristic–Systematic Model: Another persuasion-specific dual-process model.
+- [Elaboration Likelihood Model](PER-01.md): A persuasion-specific dual-process model.
+- [Heuristic–Systematic Model](PER-02.md): Another persuasion-specific dual-process model.
 
 ## References
 
@@ -165,3 +165,4 @@ Retraction check: 2026-11-11 · Editorial status: draft: research verified from 
 - [ ] Shiv & Fedorikhin (1999): load manipulation and choice shares need the full text
 - [ ] Kahneman (2011) ISBN is from memory (unverified-memory); verify before citing
 - [ ] Aydinli et al. (2014): extract field-data effect sizes from the full text (open access)
+- [ ] Kruglanski & Gigerenzer (2011) has a correction notice (10.1037/a0023709): read before quoting

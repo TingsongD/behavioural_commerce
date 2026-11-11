@@ -25,7 +25,7 @@ Social identity theory proposes that group memberships are part of the self, so 
 
 **Henri Tajfel, Michael Billig, Robert Bundy and Claude Flament, European Journal of Social Psychology, 1971** [doi:10.1002/ejsp.2420010202](https://doi.org/10.1002/ejsp.2420010202)
 
-**What they did:** Boys were classified into groups on a fairly irrelevant basis and then asked to divide real rewards and penalties between anonymous members of their own group and the other group.
+**What they did:** Participants were classified into groups on a fairly irrelevant basis and then divided real rewards and penalties between members of their own group and the other group.
 
 **What they found:**
 
@@ -159,3 +159,4 @@ Retraction check: 2026-11-11 · Editorial status: draft: research verified from 
 - [ ] Check whether Balliet et al. (2014) report publication-bias-corrected estimates
 - [ ] White & Dahl (dissociative reference groups, JCP 2006/2007): DOI tried from memory resolved to a different paper; re-resolve before use
 - [ ] Search for a field or sales study of ingroup favouritism in purchases (e.g. home-bias in brand choice)
+- [ ] [audit 2026-11] classic_study: "boys" and "anonymous" removed because they are not in the Tajfel et al. (1971) abstract; restore only after a full-text check.

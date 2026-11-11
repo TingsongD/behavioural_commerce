@@ -83,7 +83,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 **Stronger when:**
 
 - The culture is more collectivist [doi:10.1037/0033-2909.119.1.111](https://doi.org/10.1037/0033-2909.119.1.111)
-- There is no objective standard for the judgment (e.g. choosing between near-identical products) [doi:10.1177/002224376600300407](https://doi.org/10.1177/002224376600300407)
+- There is no objective standard for the judgment [doi:10.1177/002224376600300407](https://doi.org/10.1177/002224376600300407)
 
 **Weaker or absent when:**
 

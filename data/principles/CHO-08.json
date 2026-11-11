@@ -38,13 +38,13 @@
    "10.1037/h0045106",
    "10.1111/j.1467-9280.2009.02453.x"
   ],
-  "provenance": "verified-abstract"
+  "provenance": "unverified-memory"
  },
  "classic_study": {
   "citation_doi": "10.1037/h0045106",
   "headline": "The serial position curve",
   "who_when": "Bennet Murdock, Journal of Experimental Psychology, 1962",
-  "what_they_did": "Participants heard lists of words and then recalled them in any order; recall was plotted by each word's position in the list.",
+  "what_they_did": "Measured free recall of word lists, plotting how well each word was recalled by its position in the list (the serial position curve).",
   "what_they_found": [
    "Recall showed a steep primacy effect over the first 3 or 4 words.",
    "An S-shaped recency effect extended over the last 8 words.",
@@ -241,7 +241,9 @@
    "Murdock (1962) abstract is truncated in OpenAlex; read the full text",
    "Read Bruine de Bruin (2005) and Glanzer & Cunitz (1966) before using their findings",
    "Philp & Mantonakis (2020, 10.1016/j.jbusres.2020.02.035) has no abstract: read for boundary conditions on order effects in consumer choice",
-   "Search for a meta-analysis of serial-position effects in recall to support an A grade"
+   "Search for a meta-analysis of serial-position effects in recall to support an A grade",
+   "[audit 2026-11] why_it_happens downgraded to unverified-memory: the rehearsal/short-term-memory mechanism and the \"first option sets the standard\" account are not stated in the Murdock (1962) or Mantonakis et al. (2009) abstracts; verify in full text (e.g. Glanzer & Cunitz 1966) before use.",
+   "[audit 2026-11] classic_study.what_they_did rewritten: the earlier text (participants \"heard\" lists and recalled \"in any order\") is not in the truncated Murdock (1962) abstract; confirm the procedure in the full text before restoring detail."
   ],
   "fact_checker": null,
   "approved_by": null
