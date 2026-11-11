@@ -14,7 +14,7 @@
   "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
  },
  "classification": {
-  "section": "Commerce & marketing",
+  "section": "Neuroscience",
   "family": "Consumer neuroscience",
   "commerce_tag": "commerce-tested",
   "related_terms": [
@@ -29,7 +29,7 @@
     "relationship": "Another marketing cue that changes experience."
    }
   ],
-  "section_note": "Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together."
+  "section_note": "Owner decision 2026-11-11: neuroscience terms are kept together in the Neuroscience section, even when they have commerce evidence."
  },
  "summary": {
   "one_liner": "Knowing which brand you are drinking changes your preference, and that depends on a specific part of the brain.",

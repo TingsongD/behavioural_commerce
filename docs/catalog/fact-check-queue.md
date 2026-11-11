@@ -244,6 +244,7 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Search for a preregistered multi-site FITD replication
 - [ ] Pascual & Guéguen (2005) is co-authored by N. Guéguen, whose compliance research has faced integrity questions; check for retractions/expressions of concern before relying on it (it is not sole support here)
 - [ ] Dillard et al. (1984): FITD depended on whether an incentive was given for the first request; get the direction from the full text
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
 
 ## [CMP-02 Door in the Face](entries/CMP-02.md)
 
@@ -253,6 +254,7 @@ Everything a human fact-checker still needs to do before publication, by entry.
 
 - [ ] Pascual et al. (2016) meta-analysis: no abstract; co-author N. Guéguen has retracted papers in this research area, so check whether included studies are affected before citing
 - [ ] Search for drip-pricing field evidence (likely covered in PRC entries)
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
 
 ## [CMP-04 But Wait, There's More!](entries/CMP-04.md)
 
@@ -269,6 +271,7 @@ Everything a human fact-checker still needs to do before publication, by entry.
 
 - [ ] Original Guéguen & Pascual (2000) has no DOI and was not verified; check its status and whether any Guéguen BYAF studies are retracted or under expression of concern
 - [ ] Many BYAF studies come from N. Guéguen's lab; a 2023 retraction notice in The Journal of Social Psychology concerns a colour/attractiveness paper (author not confirmed in tool output). Verify whether Guéguen has retractions or expressions of concern and whether any BYAF studies are affected
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
 
 ## [CMP-07 Disrupt Then Reframe](entries/CMP-07.md)
 
@@ -1538,6 +1541,7 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] van Baaren et al. (2003) tipping study: no abstract; confirm the verbatim-repetition tipping result and size from full text
 - [ ] Jacob, Guéguen, Martin & Boulbry (2011): no abstract. Memory (unverified): several of N. Guéguen's papers have been retracted or questioned for data problems; check his record before using any Guéguen study, and do not rely on it as sole support
 - [ ] Trzmielewska & Rak (2026): confirm volume/pages; check whether publication bias was assessed
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
 
 ## [SOC-22 Beautiful Is Good](entries/SOC-22.md)
 

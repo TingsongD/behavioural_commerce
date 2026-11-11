@@ -5,7 +5,7 @@
 
 *How we compare apples, gadgets and cash*
 
-**ID:** NEU-06 · **Scientific name:** Common neural value signal in ventromedial prefrontal cortex · **Section:** Commerce & marketing · **Evidence:** B (Solid, context-dependent)
+**ID:** NEU-06 · **Scientific name:** Common neural value signal in ventromedial prefrontal cortex · **Section:** Neuroscience · **Evidence:** B (Solid, context-dependent)
 
 **Also known as:** common currency, subjective value signal, vmPFC valuation, brain valuation system
 

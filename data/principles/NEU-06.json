@@ -15,7 +15,7 @@
   "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
  },
  "classification": {
-  "section": "Commerce & marketing",
+  "section": "Neuroscience",
   "family": "Consumer neuroscience",
   "commerce_tag": "commerce-tested",
   "related_terms": [
@@ -30,7 +30,7 @@
     "relationship": "A model of how these value signals are compared."
    }
   ],
-  "section_note": "Section follows rule 8: Chib et al. (2009) used real purchasing decisions; triage hint was Neuroscience. Editor may prefer Neuroscience for this theory-level record."
+  "section_note": "Owner decision 2026-11-11: neuroscience terms are kept together in the Neuroscience section, even when they have commerce evidence."
  },
  "summary": {
   "one_liner": "The brain seems to convert very different things into a single value signal so they can be compared.",

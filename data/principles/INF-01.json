@@ -241,6 +241,11 @@
     "version": "0.2",
     "grade": "A",
     "basis": "rubric §3 applied to tool-verified sources"
+   },
+   {
+    "version": "owner decision 2026-11-11",
+    "grade": "A",
+    "basis": "Audit flagged that the Route 2 field studies may not be independent; owner decided to keep A."
    }
   ],
   "meta_analyses": [
@@ -254,7 +259,8 @@
   "open_questions": [
    "How long does gift-induced goodwill last for customers, as opposed to workers?",
    "Do gifts lose force when people recognise them as marketing tactics?"
-  ]
+  ],
+  "owner_note": "Owner decision 2026-11-11: grade A retained despite the audit independence concern (see docs/audit-report.md)."
  },
  "references": [
   {

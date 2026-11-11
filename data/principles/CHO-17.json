@@ -182,6 +182,11 @@
     "version": "0.2",
     "grade": "A",
     "basis": "Route 2 verified; backfire evidence added"
+   },
+   {
+    "version": "owner decision 2026-11-11",
+    "grade": "A",
+    "basis": "Audit flagged that the Route 2 field studies may not be independent; owner decided to keep A."
    }
   ],
   "meta_analyses": [],
@@ -191,7 +196,8 @@
   "open_questions": [
    "How do peer comparisons work for spending and saving outside energy?",
    "Can comparisons be personalised to avoid discouraging those far behind?"
-  ]
+  ],
+  "owner_note": "Owner decision 2026-11-11: grade A retained despite the audit independence concern (see docs/audit-report.md)."
  },
  "references": [
   {

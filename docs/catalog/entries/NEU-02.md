@@ -5,7 +5,7 @@
 
 *How knowing the brand changes what you taste*
 
-**ID:** NEU-02 · **Scientific name:** Brand effects on reward valuation · **Section:** Commerce & marketing · **Evidence:** B (Solid, context-dependent)
+**ID:** NEU-02 · **Scientific name:** Brand effects on reward valuation · **Section:** Neuroscience · **Evidence:** B (Solid, context-dependent)
 
 **Also known as:** Coke vs Pepsi study, Pepsi paradox, brand-cued preference
 

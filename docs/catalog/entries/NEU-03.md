@@ -5,7 +5,7 @@
 
 *Why the same wine seems nicer when it costs more*
 
-**ID:** NEU-03 · **Scientific name:** Price effects on experienced pleasantness (marketing placebo effect) · **Section:** Commerce & marketing · **Evidence:** B (Solid, context-dependent)
+**ID:** NEU-03 · **Scientific name:** Price effects on experienced pleasantness (marketing placebo effect) · **Section:** Neuroscience · **Evidence:** B (Solid, context-dependent)
 
 **Also known as:** marketing placebo effect, price-pleasantness effect, wine price study
 

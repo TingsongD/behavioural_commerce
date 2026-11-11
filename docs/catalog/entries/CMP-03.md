@@ -126,3 +126,4 @@ Retraction check: 2026-11-11 · Editorial status: draft: research verified from 
 
 - [ ] Pascual et al. (2016) meta-analysis: no abstract; co-author N. Guéguen has retracted papers in this research area, so check whether included studies are affected before citing
 - [ ] Search for drip-pricing field evidence (likely covered in PRC entries)
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.

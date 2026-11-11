@@ -5,7 +5,7 @@
 
 Every term below passed the [curation plan](../curation-plan.md) gate: defined in a peer-reviewed journal or scholarly book, tested in at least one peer-reviewed study, and not resting on retracted work. Each reference was checked against Crossref/OpenAlex.
 
-**316 terms** · **1476 unique references** · grades: A = 32, B = 214, C = 63, D = 7 · **903 fact-check items outstanding** ([queue](fact-check-queue.md))
+**316 terms** · **1476 unique references** · grades: A = 32, B = 214, C = 63, D = 7 · **907 fact-check items outstanding** ([queue](fact-check-queue.md))
 
 Grades: **A** strong · **B** solid but context-dependent · **C** mixed or contested · **D** failed replication or retracted.
 
@@ -13,11 +13,11 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 
 ## Sections
 
-- [Commerce & marketing](#commerce--marketing) (225)
+- [Commerce & marketing](#commerce--marketing) (220)
 - [Personal finance](#personal-finance) (10)
 - [Health](#health) (11)
 - [Public policy & prosocial](#public-policy--prosocial) (12)
-- [Neuroscience](#neuroscience) (8)
+- [Neuroscience](#neuroscience) (13)
 - [General / lab psychology](#general--lab-psychology) (43)
 - [Replication watchlist](#replication-watchlist) (7)
 
@@ -35,7 +35,6 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Banner Blindness](entries/ATT-11.md) | Banner blindness | B | When we are on a mission online, we learn to skip anything that looks like an ad, even useful information. |
 | [Beautiful Is Good](entries/SOC-22.md) | Physical attractiveness halo (attractiveness stereotype) | B | We assume good-looking people are also more sociable and successful, a moderate bias that is strongest for social skills and near zero for honesty. |
 | [Being Watched](entries/SOC-23.md) | Social facilitation and audience effects (including the "watching eyes" effect) | C | Others' presence nudges our behaviour a little, but the famous trick of posting pictures of eyes to make people behave has a shaky record. |
-| [Brains That Predict Hits](entries/NEU-04.md) | Neuroforecasting (neural forecasting of aggregate choice) | B | Brain activity from a small group of people can sometimes forecast market success better than what they say they like. |
 | [Brands as Shortcuts](entries/HEU-44.md) | Brand equity (brand as quality heuristic) | B | A familiar brand name saves us thinking, and we pay for that, sometimes more than the product deserves. |
 | [Bundling](entries/PRC-18.md) | Price bundling | B | Selling things together at one price changes how we judge the saving and how much of the bundle we end up using. |
 | [But Wait, There's More!](entries/CMP-04.md) | That's-not-all technique (TNA) | B | Improve an offer before the customer has a chance to respond, and they're more likely to buy than if you'd offered the better deal outright. |
@@ -159,7 +158,6 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Availability Shortcut](entries/HEU-02.md) | Availability heuristic | B | We judge how likely or common something is by how easily examples spring to mind. |
 | [The Backfire of "Average"](entries/SOC-03.md) | Boomerang effect of normative feedback | B | Tell people the average, and those already doing better than average may drift back toward it. |
 | [The Blemishing Effect](entries/HEU-40.md) | Blemishing effect | C | Adding one small negative to an otherwise glowing product description can make people like the product more, when they are not thinking too hard. |
-| [The Brain's Common Currency](entries/NEU-06.md) | Common neural value signal in ventromedial prefrontal cortex | B | The brain seems to convert very different things into a single value signal so they can be compared. |
 | [The Chameleon Effect](entries/SOC-21.md) | Behavioural mimicry (chameleon effect) | B | We unconsciously copy each other's gestures, and when someone subtly copies us we like them more, unless we notice. |
 | [The Colour of Money](entries/SEN-06.md) | Colour effects in marketing | B | Colour changes how stimulated or calm a shop feels, and red price tags may whisper 'bargain', at least to some shoppers. |
 | [The Consistency Trap](entries/INF-02.md) | Commitment and consistency | B | Once we've said yes, or made a small promise, we like to act in line with it. |
@@ -201,7 +199,6 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Pain of Paying](entries/PRC-07.md) | Pain of paying | B | Paying for something feels a little bit painful, and that small sting is one of the brakes that stops us overspending. |
 | [The Payday Effect](entries/TIM-08.md) | Excess sensitivity of spending to anticipated income (payday / first-of-the-month effect) | A | Even when people know exactly when their pay or benefits will arrive, their spending rises when the money lands and falls before the next payment. |
 | [The Peak–End Rule](entries/ATT-03.md) | Peak–end rule | B | We remember experiences mostly by their most intense moment and how they ended, not by adding up every minute. |
-| [The Pepsi Paradox](entries/NEU-02.md) | Brand effects on reward valuation | B | Knowing which brand you are drinking changes your preference, and that depends on a specific part of the brain. |
 | [The Points Illusion](entries/PRC-11.md) | Medium maximization | B | Give people points for their effort and they start chasing points, even when the points lead to a worse final reward. |
 | [The Power of a Precise Number](entries/PER-15.md) | Message specificity and numerical precision | C | Precise figures can make a claim, and the company behind it, seem more competent, but the effect depends on the audience and has not held up everywhere. |
 | [The Power of Authority](entries/INF-04.md) | Authority (source credibility and obedience to authority) | B | We tend to follow people who look like they know what they're talking about, or who seem to be in charge. |
@@ -210,7 +207,6 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Power of the Pre-Ticked Box](entries/CHO-01.md) | Default effect | A | Whatever is already ticked tends to stay ticked: the pre-selected option wins far more often than it would if people had to choose it themselves. |
 | [The Power of Touch](entries/SEN-05.md) | Haptic effects on product evaluation and perceived ownership | B | Simply touching a product makes it feel more like ours, and things that feel like ours seem worth more. |
 | [The Price in Your Head](entries/PRC-04.md) | Reference price | A | We don't judge a price on its own: we compare it with a price in our head, and that comparison decides whether it feels cheap or expensive. |
-| [The Price Tag Tastes Better](entries/NEU-03.md) | Price effects on experienced pleasantness (marketing placebo effect) | B | Telling people a wine is expensive makes it taste better to them, and changes brain activity linked to pleasure. |
 | [The Product With a Face](entries/SOC-61.md) | Product and brand anthropomorphism | B | Give a product a face or a chatbot a name and we start judging it like a person, for better and for worse. |
 | [The Psychology of Waiting](entries/TIM-06.md) | Waiting-time perception and service evaluation | B | How a wait feels depends less on the minutes and more on whether we know why, how long, and what to do meanwhile. |
 | [The Recovery Bonus](entries/TRU-08.md) | Service recovery paradox | C | A brilliantly handled complaint can leave customers more satisfied than if nothing had gone wrong, but it doesn't make them more loyal, and it stops working after a second failure. |
@@ -249,7 +245,6 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Why We Share](entries/SOC-15.md) | Word of mouth and social transmission (social currency) | B | We mostly share things that make us look good, and talk most about what our surroundings keep reminding us of. |
 | [Within Arm's Reach](entries/CHO-18.md) | Availability and proximity interventions | B | Move the salad 10 inches closer and the cake 10 inches further, and people eat differently without noticing. |
 | [You Get What You Pay For](entries/PRC-03.md) | Price–quality inference (price–quality heuristic) | B | We use price as a shortcut for quality: the more something costs, the better we expect it to be. |
-| [Your Brain at the Checkout](entries/NEU-01.md) | Neural predictors of purchase | B | Brain activity while looking at a product and its price can predict, better than chance, whether someone will buy it. |
 
 ## Personal finance
 
@@ -304,13 +299,18 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | Term | Scientific name | Grade | In one line |
 |---|---|---|---|
 | [Better Than Expected](entries/MOT-08.md) | Reward prediction error | B | Your brain doesn't just respond to rewards; it responds to rewards that beat (or miss) what you expected. |
+| [Brains That Predict Hits](entries/NEU-04.md) | Neuroforecasting (neural forecasting of aggregate choice) | B | Brain activity from a small group of people can sometimes forecast market success better than what they say they like. |
 | [Gut Feelings](entries/EMO-02.md) | Somatic marker hypothesis | C | A famous theory says bodily signals, like a sweaty palm, steer you away from bad choices before you consciously know why, but the key evidence has been seriously challenged. |
 | [Likes Feel Like Money](entries/SOC-25.md) | Neural processing of social reward | B | Being liked or approved of engages brain regions that also respond to money. |
 | [Losses Hit the Brain Harder](entries/NEU-05.md) | Neural loss aversion | B | The brain responds more steeply to potential losses than to equal gains, and that asymmetry tracks how loss-averse people are. |
 | [So Close!](entries/NEU-80.md) | Near-miss effect | B | A losing result that looks almost like a win feels worse, yet makes people want to play again. |
 | [The "Two Systems" Brain Story of Impatience](entries/TIM-02.md) | β–δ neural systems (dual-system account of intertemporal choice) | C | A famous brain-scan study suggested an emotional "now" system battles a patient "later" system; later work found a single valuation system instead. |
 | [The Brain's "You're Out of Step" Signal](entries/SOC-26.md) | Neural mechanisms of social conformity | C | Disagreeing with the group triggers a quick "conflict" response in the brain, and dampening that region makes people conform less. |
+| [The Brain's Common Currency](entries/NEU-06.md) | Common neural value signal in ventromedial prefrontal cortex | B | The brain seems to convert very different things into a single value signal so they can be compared. |
 | [The Brain's Sweet Spot for Choice](entries/NEU-07.md) | Choice-set size inverted-U in striatum and anterior cingulate | C | One brain study suggests reward-related activity peaks at a moderate number of options, but the behavioural evidence for choice overload is mixed. |
+| [The Pepsi Paradox](entries/NEU-02.md) | Brand effects on reward valuation | B | Knowing which brand you are drinking changes your preference, and that depends on a specific part of the brain. |
+| [The Price Tag Tastes Better](entries/NEU-03.md) | Price effects on experienced pleasantness (marketing placebo effect) | B | Telling people a wine is expensive makes it taste better to them, and changes brain activity linked to pleasure. |
+| [Your Brain at the Checkout](entries/NEU-01.md) | Neural predictors of purchase | B | Brain activity while looking at a product and its price can predict, better than chance, whether someone will buy it. |
 
 ## General / lab psychology
 

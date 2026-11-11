@@ -5,7 +5,7 @@
 
 *Can a few brain scans forecast what the market will buy?*
 
-**ID:** NEU-04 · **Scientific name:** Neuroforecasting (neural forecasting of aggregate choice) · **Section:** Commerce & marketing · **Evidence:** B (Solid, context-dependent)
+**ID:** NEU-04 · **Scientific name:** Neuroforecasting (neural forecasting of aggregate choice) · **Section:** Neuroscience · **Evidence:** B (Solid, context-dependent)
 
 **Also known as:** neuroforecasting, neural focus groups, brain-as-predictor
 

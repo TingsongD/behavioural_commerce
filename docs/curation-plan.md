@@ -2,7 +2,7 @@
 
 **Goal:** rebuild `principles-catalog.md` so that it lists only terms whose existence and evidence trace back to credible scholarly sources: peer-reviewed journals and scholarly books. Every inclusion decision should be checkable by someone else.
 
-**Status:** v1.2. Full run completed 2026-11-11: 316 terms admitted (see [docs/catalog](catalog/README.md)). Open judgment calls are in [open-decisions.md](open-decisions.md), and the independent audit is in [audit-report.md](audit-report.md).
+**Status:** v1.2. Full run completed 2026-11-11: 316 terms admitted (see [docs/catalog](catalog/README.md)). Owner decisions are in [open-decisions.md](open-decisions.md), and the independent audit is in [audit-report.md](audit-report.md).
 
 ---
 
@@ -11,7 +11,7 @@
 ### Tier 1: peer-reviewed research (required for every term)
 
 - Articles in peer-reviewed journals indexed in **Web of Science or Scopus**. Examples: *Journal of Consumer Research*, *Journal of Marketing Research*, *Journal of Marketing*, *Journal of Consumer Psychology*, *Marketing Science*, *Management Science*, *Econometrica*, *American Economic Review*, *Quarterly Journal of Economics*, *Science*, *Nature Human Behaviour*, *PNAS*, *Psychological Science*, *JPSP*, *Psychological Bulletin*, *Neuron*, *Journal of Neuroscience*.
-- Peer-reviewed conference proceedings, **only** in fields where conferences are the main outlet (ACM CHI and Persuasive, for HCI).
+- Peer-reviewed conference proceedings, **only** in fields where conferences are the main outlet (for HCI: peer-reviewed ACM conferences such as CHI, Persuasive, MobileHCI and SIGDOC).
 - Strongest forms of evidence, in order: **registered replication reports and multi-lab replications** (e.g. Many Labs) > **meta-analyses and systematic reviews** > preregistered field experiments > single field experiments > single lab studies.
 
 ### Tier 2: scholarly books (can *name* a term, but cannot be its only support)
@@ -60,7 +60,7 @@ A term that passes the gate but whose replications have failed stays visible in 
 | **A** | **Route 1:** ≥1 meta-analysis or multi-lab replication with a significant effect after bias correction, **and** ≥1 field or commerce study. **Route 2:** ≥2 independent large-scale field studies or field experiments with consistent results (approved by the owner on 2026-11-10) |
 | **B** | ≥2 independent peer-reviewed studies (or 1 meta-analysis) supporting it; known moderators or smaller field effects are allowed |
 | **C** | Supporting peer-reviewed evidence exists, but replications are mixed, or the meta-analytic effect becomes unclear after bias correction |
-| **D** | A large preregistered replication or RRR failed, **or** the key paper is retracted |
+| **D** | A large preregistered replication or RRR failed, **or** the key paper is retracted, **or** (watchlist only) a popular claim with no scholarly support, kept for myth-busting |
 
 Grade **P** (practitioner) is **removed**. Those items either qualify under §2 and get A–D, or they move to the Excluded log.
 
@@ -210,3 +210,9 @@ Wikipedia's bias list and the Cognitive Bias Codex can be used **only** as check
 2. **Terms tested only outside commerce** stay in the main catalog, grouped into **domain sections** by where the evidence comes from: Commerce & marketing, Personal finance, Health, Public policy & prosocial, Neuroscience, and General / lab psychology. A term with any commerce evidence goes under Commerce & marketing; otherwise it goes in the domain of its best evidence. Each record has a `section` field.
 3. **Trade books by researchers** (Cialdini, Kahneman, Thaler & Sunstein, etc.) count as **Tier 2**.
 4. **Network access:** `api.crossref.org` and `api.openalex.org` are allowed in the `behavioural_commerce` cloud environment.
+5. **Neuroscience terms stay together** in the Neuroscience section, even when they have commerce evidence (2026-11-11). This overrides the commerce-first rule for neuroscience terms only.
+6. **A grades flagged by the audit stay A:** CHO-16, CHO-17 and INF-01 keep A despite concerns that their field studies may not be independent (2026-11-11).
+7. **No special rule for authors with integrity concerns** (Ariely, Guéguen): their non-retracted papers can be used as normal, with a flag in `verification.outstanding`. Retracted papers are never support (2026-11-11).
+8. **"Jakob's law" (ATT-09) and "Double Jeopardy" (RET-60) stay in the catalog** (2026-11-11).
+9. **Grade D** also covers popular claims with no scholarly support, on the watchlist (e.g. NEU-10 mirror-neuron marketing) (2026-11-11).
+10. **Peer-reviewed ACM HCI conferences** (e.g. MobileHCI, SIGDOC) count as Tier 1 (2026-11-11).

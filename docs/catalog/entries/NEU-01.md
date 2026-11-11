@@ -5,7 +5,7 @@
 
 *Brain signals that predict whether you will buy*
 
-**ID:** NEU-01 · **Scientific name:** Neural predictors of purchase · **Section:** Commerce & marketing · **Evidence:** B (Solid, context-dependent)
+**ID:** NEU-01 · **Scientific name:** Neural predictors of purchase · **Section:** Neuroscience · **Evidence:** B (Solid, context-dependent)
 
 **Also known as:** SHOP task, nucleus accumbens and purchase, insula and price, neural predictors of choice
 

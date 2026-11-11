@@ -96,7 +96,7 @@ Gallese et al. (1996) proposed that mirror neurons form a system for matching ob
 
 **Grade D: Failed replication or retracted.** Mirror neurons are real in monkeys; the marketing story built on them is not supported.
 
-*Basis:* Watchlist (triage decision): the neuroscience origin is Tier 1 (Gallese et al., 1996) but no Tier 1 test of the marketing claim was found, and the action-understanding theory is contested (Hickok, 2009). Note: the strict D rubric (failed RRR or retraction) is not literally met; D reflects the watchlist assignment for the marketing extrapolation.
+*Basis:* Watchlist (triage decision): the neuroscience origin is Tier 1 (Gallese et al., 1996) but no Tier 1 test of the marketing claim was found, and the action-understanding theory is contested (Hickok, 2009). Note: the strict D rubric (failed RRR or retraction) is not literally met; D reflects the watchlist assignment for the marketing extrapolation. | Owner decision 2026-11-11: grade D also covers popular claims with no scholarly support, kept on the watchlist for myth-busting.
 
 **Open questions:**
 

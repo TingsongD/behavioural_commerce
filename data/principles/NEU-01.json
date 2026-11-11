@@ -15,7 +15,7 @@
   "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
  },
  "classification": {
-  "section": "Commerce & marketing",
+  "section": "Neuroscience",
   "family": "Consumer neuroscience",
   "commerce_tag": "commerce-tested",
   "related_terms": [
@@ -35,7 +35,7 @@
     "relationship": "Price information changes how products are valued."
    }
   ],
-  "section_note": "Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together."
+  "section_note": "Owner decision 2026-11-11: neuroscience terms are kept together in the Neuroscience section, even when they have commerce evidence."
  },
  "summary": {
   "one_liner": "Brain activity while looking at a product and its price can predict, better than chance, whether someone will buy it.",
