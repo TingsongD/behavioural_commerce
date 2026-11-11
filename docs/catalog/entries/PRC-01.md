@@ -100,7 +100,7 @@ We read numbers from left to right and start forming an impression of their size
 - **Myth:** Prices ending in .99 make a product look cheap or low-quality.  
   **Reality:** A preregistered meta-analysis of 69 studies found no effect of just-below versus round prices on perceived quality (g = 0.00). [doi:10.1002/jcpy.1353](https://doi.org/10.1002/jcpy.1353)
 - **Myth:** Charm pricing is a huge, universal effect in every experiment.  
-  **Reality:** In controlled studies the average effect on purchase decisions is small (g = 0.13) and varies a lot. The very large effects come from field data on fast, everyday decisions such as rides and groceries. [doi:10.1002/jcpy.1353](https://doi.org/10.1002/jcpy.1353)
+  **Reality:** In controlled studies the average effect on purchase decisions is small (g = 0.13) and varies a lot. The very large effects come from field data on fast, everyday decisions such as rides and groceries. [doi:10.1002/jcpy.1353](https://doi.org/10.1002/jcpy.1353) [doi:10.1093/restud/rdad014](https://doi.org/10.1093/restud/rdad014) [doi:10.1093/restud/rdac082](https://doi.org/10.1093/restud/rdac082)
 - **Myth:** Businesses have fully optimised this.  
   **Reality:** Supermarket chains under-react to the bias, and Lyft wasn't using it at all before the study. [doi:10.1093/restud/rdac082](https://doi.org/10.1093/restud/rdac082) [doi:10.1093/restud/rdad014](https://doi.org/10.1093/restud/rdad014)
 
