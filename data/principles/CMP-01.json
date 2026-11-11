@@ -1,0 +1,328 @@
+{
+ "id": "CMP-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Foot in the Door",
+  "display_subtitle": "Start small, then ask for more",
+  "scientific_name": "Foot-in-the-door technique (FITD)",
+  "aliases": [
+   "foot-in-the-door",
+   "FITD",
+   "sequential request technique",
+   "small-request first"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Compliance techniques",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-02",
+    "name": "Commitment and consistency",
+    "relationship": "The main proposed mechanism."
+   },
+   {
+    "id": "CMP-02",
+    "name": "Door-in-the-face",
+    "relationship": "The mirror-image technique: start big, then retreat."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Get someone to agree to a small request and they become a little more likely to agree to a bigger one.",
+  "plain_definition": "The foot-in-the-door technique asks for something tiny first (a signature, a short survey) and later asks for something bigger. Agreeing the first time can change how people see themselves ('I'm someone who helps'), so they are more likely to say yes again. But the effect is smaller and less reliable than its fame suggests.",
+  "technical_definition": "A sequential-request compliance technique in which compliance with an initial small request increases compliance with a subsequent, larger target request, relative to a single-request control.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Burger's review identifies several processes that may be triggered: self-perception, consistency, commitment, conformity, attributions and reactance. Their combined effects can explain both successes and cases where the technique backfired.",
+  "sources": [
+   "10.1207/s15327957pspr0304_2"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0023552",
+  "headline": "Small sign, big sign",
+  "who_when": "Jonathan Freedman and Scott Fraser, Journal of Personality and Social Psychology, 1966",
+  "what_they_did": "Two field experiments in which people were first asked a small favour and later a larger one.",
+  "what_they_found": [
+   "People who had agreed to a small request were more likely to comply with a larger one.",
+   "The effect held even when a different person made the second request."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Compliance rates for the large-sign condition."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0146167283092002",
+   "short_name": "Fifteen years of research",
+   "who_when": "Beaman, Cole, Preston, Klentz & Steblay, PSPB, 1983",
+   "setting": "Mostly field and lab compliance studies",
+   "design": "Meta-analyses of 120 experimental groups",
+   "finding": "The phenomenon is replicable but weak and not nearly as robust as assumed; nearly half of the studies found no effect or an effect in the wrong direction.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "120 experimental groups",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Nearly half of studies: no effect or reversed",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The first reality check."
+  },
+  {
+   "doi": "10.1111/j.1468-2958.1984.tb00028.x",
+   "short_name": "Small even at best",
+   "who_when": "Dillard, Hunter & Burgoon, Human Communication Research, 1984",
+   "setting": "Compliance studies",
+   "design": "Meta-analysis of foot-in-the-door and door-in-the-face studies",
+   "finding": "Both effects were small (r = .17 for foot-in-the-door), even under optimal conditions, and required a prosocial request; FITD depended on whether an incentive was given for the first request.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Sets expectations: a modest nudge, mainly for good causes."
+  },
+  {
+   "doi": "10.1177/0033294119872208",
+   "short_name": "A direct replication, 40 and 50 years on",
+   "who_when": "Gamian-Wilk & Dolinski, Psychological Reports, 2020",
+   "setting": "Poland and Ukraine",
+   "design": "Direct replication of Freedman & Fraser in two countries at two times (2003 and 2013)",
+   "finding": "In 2003 the technique worked in Ukraine but not Poland; by 2013 the effect was insignificant in both countries.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The original effect size has never been matched, and the technique may be losing force."
+  },
+  {
+   "doi": "10.1007/s12525-020-00414-7",
+   "short_name": "Chatbots",
+   "who_when": "Adam, Wessel & Benlian, Electronic Markets, 2021",
+   "setting": "E-commerce customer-service chat",
+   "design": "Randomised online experiment",
+   "finding": "A foot-in-the-door request significantly increased users' compliance with a chatbot's request for service feedback.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The tactic still shows up, and works, in online commerce."
+  },
+  {
+   "doi": "10.2466/pr0.96.1.122-128",
+   "short_name": "FITD vs. DITF head-to-head",
+   "who_when": "Pascual & Guéguen, Psychological Reports, 2005",
+   "setting": "Compliance studies",
+   "design": "Meta-analysis of studies directly comparing the two techniques (22 each)",
+   "finding": "No significant difference in effectiveness between foot-in-the-door and door-in-the-face.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Neither sequential technique is clearly better."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Nearly half of early foot-in-the-door studies found no effect or an effect in the wrong direction (120 experimental groups)",
+   "doi": "10.1177/0146167283092002",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Average effect is small: r = .17",
+   "doi": "10.1111/j.1468-2958.1984.tb00028.x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A 2013 direct replication of the original study found no significant effect in Poland or Ukraine",
+   "doi": "10.1177/0033294119872208",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The request is prosocial (helping a cause)",
+    "doi": "10.1111/j.1468-2958.1984.tb00028.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The person has a high preference for consistency",
+    "doi": "10.1037/0022-3514.69.2.318",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "In recent direct replications of the original procedure",
+    "doi": "10.1177/0033294119872208",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Commercial or non-prosocial requests",
+    "doi": "10.1111/j.1468-2958.1984.tb00028.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Foot-in-the-door is a powerful, reliable sales technique.",
+   "reality": "Meta-analyses find a small effect (r = .17) and nearly half of studies show nothing or the reverse.",
+   "doi": [
+    "10.1111/j.1468-2958.1984.tb00028.x",
+    "10.1177/0146167283092002"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The original 1966 result has been reproduced many times.",
+   "reality": "Its effect size has never been obtained again, and a 2013 direct replication found no significant effect.",
+   "doi": "10.1177/0033294119872208",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A short survey followed by a request to volunteer",
+   "A free account sign-up followed by an upgrade offer"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Email sign-up, then first purchase, then subscription",
+   "Asking for a small piece of feedback before a larger request"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Each request deserves its own decision; your first yes doesn't oblige a second one."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful in itself; it becomes a concern when combined with hidden terms or subscription traps.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: meta-analyses show a small, inconsistent effect (Beaman et al. 1983: nearly half of studies null or reversed; Dillard et al. 1984: r = .17, mainly prosocial requests) and a recent direct replication failed (Gamian-Wilk & Dolinski 2020). Not D: no large preregistered multi-lab replication has failed.",
+  "grade_for_readers": "Real but weak and unreliable; don't expect it to work every time.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/0146167283092002",
+   "10.1111/j.1468-2958.1984.tb00028.x",
+   "10.2466/pr0.96.1.122-128"
+  ],
+  "replications": [
+   "10.1177/0033294119872208"
+  ],
+  "open_questions": [
+   "Does the technique still work today, given the null 2013 replications?",
+   "Does it work for commercial rather than prosocial requests?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0023552",
+   "apa": "Freedman, J. L., & Fraser, S. C. (1966). Compliance without pressure: The foot-in-the-door technique. Journal of Personality and Social Psychology, 4(2), 195–202.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1207/s15327957pspr0304_2",
+   "apa": "Burger, J. M. (1999). The Foot-in-the-Door Compliance Procedure: A Multiple-Process Analysis and Review. Personality and Social Psychology Review, 3(4), 303–325.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0146167283092002",
+   "apa": "Beaman, A. L., Cole, C. M., Preston, M., Klentz, B., & Steblay, N. M. (1983). Fifteen Years of Foot-in-the Door Research. Personality and Social Psychology Bulletin, 9(2), 181–196.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1468-2958.1984.tb00028.x",
+   "apa": "Dillard, J. P., Hunter, J. E., & Burgoon, M. (1984). SEQUENTIAL-REQUEST PERSUASIVE STRATEGIES. Human Communication Research, 10(4), 461–488.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2466/pr0.96.1.122-128",
+   "apa": "Pascual, A., & Guéguen, N. (2005). Foot-in-the-Door and Door-in-the-Face: A Comparative Meta-Analytic Study. Psychological Reports, 96(1), 122–128.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0033294119872208",
+   "apa": "Gamian-Wilk, M., & Dolinski, D. (2020). The Foot-in-the-Door Phenomenon 40 and 50 Years Later: A Direct Replication of the Original Freedman and Fraser Study in Poland and in Ukraine. Psychological Reports, 123(6), 2582–2596.",
+   "tier": 1,
+   "role": "replication (failed)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s12525-020-00414-7",
+   "apa": "Adam, M., Wessel, M., & Benlian, A. (2021). AI-based chatbots in customer service and their effects on user compliance. Electronic Markets, 31(2), 427–445.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.69.2.318",
+   "apa": "Cialdini, R. B., Trost, M. R., & Newsom, J. T. (1995). Preference for consistency: The development of a valid measure and the discovery of surprising behavioral implications. Journal of Personality and Social Psychology, 69(2), 318–328.",
+   "tier": 1,
+   "role": "moderator",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Burger (1999) also reviews meta-analyses; extract its conclusions on the conditions that produce FITD from the full text",
+   "Search for a preregistered multi-site FITD replication",
+   "Dillard et al. (1984): FITD depended on whether an incentive was given for the first request; get the direction from the full text"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
