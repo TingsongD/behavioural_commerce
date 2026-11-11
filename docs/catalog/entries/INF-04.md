@@ -171,3 +171,4 @@ Retraction check: 2026-11-11 · Editorial status: draft: research verified from 
 - [ ] Wilson & Sherrell (1993) has no abstract in the tool: read the full text before citing its effect sizes for source expertise
 - [ ] Milgram (1963): the journal is flagged non-core in OpenAlex but it is the historic JASP (APA); add methodological critiques (e.g. Perry, Haslam) before the book retells the study
 - [ ] Search for a field experiment testing expert endorsement on purchases
+- [ ] [book 2026-11-11] Burger Milgram-replication year is given as 2006 in some text and 2009 in the reference; confirm against the paper and make them consistent.

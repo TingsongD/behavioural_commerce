@@ -145,7 +145,7 @@ Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in 
 | The Classic Levers of Influence | INF-01 | Reciprocity | A | 4 | 1 | fact-check |
 | The Classic Levers of Influence | INF-02 | The Consistency Trap | B | 2 | 0 | fact-check |
 | The Classic Levers of Influence | INF-03 | Social Proof | A | 3 | 1 | fact-check |
-| The Classic Levers of Influence | INF-04 | The Power of Authority | B | 3 | 0 | fact-check |
+| The Classic Levers of Influence | INF-04 | The Power of Authority | B | 4 | 0 | fact-check |
 | The Classic Levers of Influence | INF-05 | The Liking Effect | B | 2 | 0 | fact-check |
 | The Classic Levers of Influence | INF-06 | Scarcity | B | 4 | 0 | fact-check |
 | The Classic Levers of Influence | INF-08 | The Contrast Effect | A | 3 | 0 | fact-check |

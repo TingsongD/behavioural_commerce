@@ -2,15 +2,12 @@
 
 # Fact-Check List for *The Price in Your Head*
 
-The book uses **123 entries**. Before publishing as the final edition, clear the **2 CHECK notes** written into the drafts and the **343 open research items** on the entries used.
+The book uses **167 entries**. Before publishing as the final edition, clear the **2 CHECK notes** written into the drafts and the **474 open research items** on the entries used.
 
 ## Not yet written
 
 - Introduction (book/drafts/00-introduction.md)
-- Chapter 6: The Classic Levers of Influence (ch06)
 - Chapter 7: The Crowd in Your Head (ch07)
-- Chapter 8: Choice Architecture (ch08)
-- Chapter 9: Time, Deadlines and Urgency (ch09)
 - Chapter 10: Emotion at the Till (ch10)
 - Chapter 11: The Senses and the Store (ch11)
 - Chapter 12: Motivation, Rewards and Habits (ch12)
@@ -741,4 +738,267 @@ The book uses **123 entries**. Before publishing as the final edition, clear the
 ### Pay What You Want (PRC-27)
 
 - [ ] A multilevel meta-analysis of PWYW (Costers et al., 2017) appears in OpenAlex without a DOI; locate a published version before citing
+
+### Reciprocity (INF-01)
+
+- [ ] Regan (1971) has no abstract: read the full text and verify the Coke/raffle-ticket story before use
+- [ ] Strohmetz et al. (2002): extract tip percentages from the full text if quoted
+- [ ] Edwards et al. (2005) pools monetary incentives without separating prepaid from conditional; do not quote it as a pure reciprocity test
+- [ ] Church (1993) and Edwards (2005): check whether publication bias was assessed
+
+### Door in the Face (CMP-02)
+
+- [ ] Check publication-bias tests in Feeley et al. (2012)
+
+### But Wait, There's More! (CMP-04)
+
+- [ ] Check publication bias in Lee et al. (2019)
+- [ ] Search for online/e-commerce tests of the technique
+
+### Even a Penny Helps (CMP-05)
+
+- [ ] Check publication-bias tests in the three meta-analyses
+- [ ] Find a field study of checkout round-up prompts (commerce) to justify commerce examples
+- [ ] [audit 2026-11] stronger_when[0] ("face-to-face requests") downgraded to unverified-memory: Andrews et al. (2008) abstract says mail and pledge studies were excluded to obtain a homogeneous set (r = .18), not that face-to-face requests produce stronger effects. Confirm moderator results in the full text.
+
+### Ask for One First (CMP-60)
+
+- [ ] Read Hsee et al. (2013) full text for effect sizes and fund-raiser details
+- [ ] Search for field tests by charities and for failed replications
+
+### The Consistency Trap (INF-02)
+
+- [ ] Lokhorst et al. (2013): extract the pooled effect size and any publication-bias tests from the full text
+- [ ] Freedman & Fraser (1966): verify the classic yard-sign compliance figures from the full text before quoting
+
+### Foot in the Door (CMP-01)
+
+- [ ] Burger (1999) also reviews meta-analyses; extract its conclusions on the conditions that produce FITD from the full text
+- [ ] Search for a preregistered multi-site FITD replication
+- [ ] Pascual & Guéguen (2005) is co-authored by N. Guéguen, whose compliance research has faced integrity questions; check for retractions/expressions of concern before relying on it (it is not sole support here)
+- [ ] Dillard et al. (1984): FITD depended on whether an incentive was given for the first request; get the direction from the full text
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
+
+### The Low-Ball (CMP-03)
+
+- [ ] Pascual et al. (2016) meta-analysis: no abstract; co-author N. Guéguen has retracted papers in this research area, so check whether included studies are affected before citing
+- [ ] Search for drip-pricing field evidence (likely covered in PRC entries)
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
+
+### Living Up to a Label (CMP-08)
+
+- [ ] Kraut (1973): no abstract; verify the study before describing it
+- [ ] Search for a meta-analysis of labelling/altercasting effects
+- [ ] Coordinate with SOC-13 (noun labelling) on overlapping replication evidence
+
+### Asking Changes Doing (CMP-09)
+
+- [ ] Sherman (1980): no abstract; verify the self-prophecy studies
+- [ ] Wilding et al. (2016): confirm the effect remains significant within the low-risk-of-bias subgroup (abstract says only 'smaller')
+
+### 'But You Are Free' (CMP-06)
+
+- [ ] Original Guéguen & Pascual (2000) has no DOI and was not verified; check its status and whether any Guéguen BYAF studies are retracted or under expression of concern
+- [ ] Many BYAF studies come from N. Guéguen's lab; a 2023 retraction notice in The Journal of Social Psychology concerns a colour/attractiveness paper (author not confirmed in tool output). Verify whether Guéguen has retractions or expressions of concern and whether any BYAF studies are affected
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
+
+### Social Proof (INF-03)
+
+- [ ] Cialdini, Reno & Kallgren (1990) and Allcott (2011) have no abstract in the tool: verify the focus-theory littering studies and the Opower energy effect from full text before citing specifics
+- [ ] Maier et al. (2022) abstract unavailable: confirm from full text how much of the nudging meta-analysis's 'decision information' (incl. social norms) effect remains after bias correction
+- [ ] Melnyk et al. (2022): extract the pooled effect size and any publication-bias analysis
+
+### The Power of Authority (INF-04)
+
+- [ ] Wilson & Sherrell (1993) has no abstract in the tool: read the full text before citing its effect sizes for source expertise
+- [ ] Milgram (1963): the journal is flagged non-core in OpenAlex but it is the historic JASP (APA); add methodological critiques (e.g. Perry, Haslam) before the book retells the study
+- [ ] Search for a field experiment testing expert endorsement on purchases
+- [ ] [book 2026-11-11] Burger Milgram-replication year is given as 2006 in some text and 2009 in the reference; confirm against the paper and make them consistent.
+
+### The Liking Effect (INF-05)
+
+- [ ] Byrne (1971) similarity–attraction book not added: find an ISBN if the book cites it
+- [ ] Search for a preregistered replication of the incidental-similarity compliance effect
+
+### Scarcity (INF-06)
+
+- [ ] Extract pooled effect sizes and publication-bias tests from Barton et al. (2022) and Ladeira et al. (2023)
+- [ ] Lynn (1991): abstract gives no effect size; read full text
+- [ ] Search for field experiments on low-stock messages and sales (e.g. e-commerce A/B tests in peer-reviewed journals)
+- [ ] Brehm (1966) reactance theory book not added (no ISBN checked)
+
+### The Contrast Effect (INF-08)
+
+- [ ] Find a Tier 1 study testing the 'show premium first' sales tactic before presenting it as evidence-based
+- [ ] Sherif & Hovland (1961) Social Judgment book: add ISBN if cited
+- [ ] Search for a meta-analysis of assimilation vs contrast in consumer judgment
+
+### Setting the Scene (INF-09)
+
+- [ ] Cialdini (2016) Pre-Suasion: add ISBN (Tier 2) if cited as the naming source
+- [ ] Search for a preregistered replication of Mandel & Johnson (2002)
+- [ ] Check Many Labs priming items (e.g. Many Labs 2, 10.1177/2515245918810225; metadata checked, items not yet reviewed) for relevant failed priming replications
+
+### Disrupt Then Reframe (CMP-07)
+
+- [ ] Search for a large preregistered DTR replication
+- [ ] Count independent labs in Carpenter & Boster (2009)
+
+### Fear, Then Relief (CMP-10)
+
+- [ ] Dolinski & Nawrat (1998) and Dolinska & Dolinski (2014): no abstracts; verify
+- [ ] Search again for independent replications (none found with 'fear-then-relief compliance' / 'replication independent')
+
+### The Power of the Pre-Ticked Box (CHO-01)
+
+- [ ] Read Johnson & Goldstein (2003) full text before quoting any country-level consent percentages
+- [ ] Mertens et al. (2022) PNAS abstract via OpenAlex reads d = 0.45; a correction notice (10.1073/pnas.2204059119) exists and the corrected overall estimate is believed to be d = 0.43 (unverified-memory). Confirm before quoting either number
+- [ ] Maier et al. (2022): only the title is available ('No evidence for nudging after adjusting for publication bias'); whether default/decision-structure nudges retain evidence after correction is unverified-memory — read the full text
+- [ ] Confirm the EU legal basis for the ban on pre-ticked boxes for additional payments (believed to be Consumer Rights Directive 2011/83/EU, Art. 22; unverified-memory)
+- [ ] Read Madrian & Shea (2001) for exact participation rates if quoted
+
+### Make Me Choose (CHO-03)
+
+- [ ] Read Keller et al. (2011) for field-experiment effect sizes
+- [ ] Read Patel et al. (2017) (no abstract) before using its result
+- [ ] Kessler & Roth (NBER w20378) reportedly found that switching California's organ-donor question to active choice reduced registrations (unverified-memory; NBER working paper, not Tier 1). Check for a peer-reviewed version as a potential counter-example
+
+### The Hassle Factor (CHO-04)
+
+- [ ] Bettinger et al. (2012) combined assistance with information: confirm in full text how much is attributable to assistance alone
+- [ ] Luguri & Strahilevitz (2021): extract the exact sign-up percentages by condition from the full text if the book quotes them
+
+### Sludge (CHO-05)
+
+- [ ] Luo et al. (2023): extract the sludge-specific effect size and publication-bias analysis from the open-access full text
+- [ ] Thaler (2018, Science) 'Nudge, not sludge' is an editorial essay cited as an early Tier 1 use of the term; read it in full before quoting it
+
+### Keep It Simple (CHO-10)
+
+- [ ] Read Bhargava & Manoli (2015) for claiming rates by letter version
+- [ ] Search for commerce tests of simplification (e.g. simplified price plans or contracts)
+
+### Bite-Sized Steps (CHO-11)
+
+- [ ] Read Chase & Simon (1973) before using the chess example
+- [ ] Search for peer-reviewed experiments on multi-step vs single-page checkout or forms (none found in this pass)
+- [ ] Cowan (2001) abstract is truncated in OpenAlex; read the full text before quoting details
+
+### Out of Sight, Out of Budget (CHO-06)
+
+- [ ] Read Blake et al. (2021) for the size of the StubHub effects (abstract gives direction only)
+- [ ] Dertwinkel-Kalt, Köster & Sutter (2020, European Economic Review, 10.1016/j.euroecorev.2020.103593) is an online-shopping field experiment on price salience with no abstract available; read before citing
+- [ ] Confirm current drip-pricing regulations before print
+
+### First on the List (CHO-07)
+
+- [ ] Miller & Krosnick (1998) has no usable abstract; read before quoting its ballot-order magnitudes
+- [ ] Dayan & Bar-Hillel (2011): check whether 'up to twice as popular' refers to the real-restaurant study or the lab study
+
+### First and Last Impressions (CHO-08)
+
+- [ ] Murdock (1962) abstract is truncated in OpenAlex; read the full text
+- [ ] Read Bruine de Bruin (2005) and Glanzer & Cunitz (1966) before using their findings
+- [ ] Philp & Mantonakis (2020, 10.1016/j.jbusres.2020.02.035) has no abstract: read for boundary conditions on order effects in consumer choice
+- [ ] Search for a meta-analysis of serial-position effects in recall to support an A grade
+- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: the rehearsal/short-term-memory mechanism and the "first option sets the standard" account are not stated in the Murdock (1962) or Mantonakis et al. (2009) abstracts; verify in full text (e.g. Glanzer & Cunitz 1966) before use.
+- [ ] [audit 2026-11] classic_study.what_they_did rewritten: the earlier text (participants "heard" lists and recalled "in any order") is not in the truncated Murdock (1962) abstract; confirm the procedure in the full text before restoring detail.
+
+### Divide and Steer (CHO-09)
+
+- [ ] Read the Li & Feldman Registered Report (PCI RR recommendation 10.24072/pci.rr.100314; OSF osf.io/397xg) and record whether Studies 1, 2 and 5 replicated — this could change the grade
+- [ ] Benartzi & Thaler (2001): confirm in full text which parts are field data and which are experiments
+
+### Within Arm's Reach (CHO-18)
+
+- [ ] Read the Hollands et al. (2019) Cochrane review full text (no abstract retrieved) for effect sizes and certainty ratings
+- [ ] Confirm the English regulations on HFSS product placement before print
+- [ ] Mertens et al. (2022) report food choices are especially responsive to choice architecture; consider adding once the corrected numbers are confirmed
+
+### Fewer Products, Same Choice (CHO-60)
+
+- [ ] Boatwright & Nunes (2001) published a correction note (cited in Borle et al. 2005 as 'Correction note ... J. Marketing, forthcoming'); find and check it, as it may revise the 11% figure
+- [ ] Check whether Borle et al. (2005) and Boatwright & Nunes (2001) use the same online grocer data (they may not be independent)
+- [ ] Read Sloot & Verhoef (2008) on brand delisting and store switching (no abstract)
+- [ ] Crossref lists the fifth Borle et al. author as 'Shmueli Galit'; the APA entry uses 'Shmueli, G.' (verify name order)
+- [ ] Search for a meta-analysis of assortment-size effects on retail sales
+
+### Just a Reminder (CHO-12)
+
+- [ ] Altmann & Traxler (2014) has no abstract; read before citing its dentist-reminder effect sizes
+- [ ] Mekonnen et al. (2019): pooled risk ratio is missing from the truncated abstract; extract from full text
+- [ ] A 2025 correction to the Supporting Information of Milkman et al. (2021) exists (10.1073/pnas.2527439122): check whether it changes reported results
+- [ ] Luo et al. (2025): confirm sample size and that 'product reminders' is the bare-reminder arm
+
+### If-Then Planning (CHO-13)
+
+- [ ] Read Gollwitzer & Sheeran (2006) for the overall effect size
+- [ ] Check whether Sheeran et al. (2025) report publication-bias-corrected estimates (could support grade A via Route 1)
+- [ ] Search for failed large-scale replications of planning prompts (none found with 'implementation intentions replication failed preregistered')
+
+### Tying Yourself to the Mast (CHO-14)
+
+- [ ] Read the retraction notice for Ariely & Wertenbroch (2002) (notice DOI 10.1177/09567976261488042) to state the reason accurately before mentioning it in the book
+- [ ] Read Bryan, Karlan & Nelson (2010) for a broader evidence summary
+
+### Audiobooks Only at the Gym (CHO-15)
+
+- [ ] Read Milkman et al. (2021, Nature) for whether temptation-bundling arms were tested and how they ranked
+- [ ] Search for independent (non-Milkman-lab) replications
+
+### Seeing Your Own Numbers (CHO-16)
+
+- [ ] Allcott (2011, Journal of Public Economics) has no abstract available: confirm the ~2% Opower energy reduction from full text before quoting it (v0.1 figure)
+- [ ] Opower reports combine personal feedback with social comparison; the book should not attribute effects to feedback alone
+
+### Keeping Up with the Neighbours (CHO-17)
+
+- [ ] Allcott (2011) has no abstract: confirm Opower effect sizes (~2% often cited) from full text before quoting
+- [ ] Note that Allcott & Rogers (2014) and Allcott (2015) both study the same Opower programme; independence of evidence comes from different sites and time periods
+
+### Present Bias (TIM-01)
+
+- [ ] Read Imai et al. (2021) full text (open access): extract the bias-corrected β estimate to decide between A and B
+- [ ] Read Kuchler & Pagel (2021) on credit card paydown (no abstract)
+- [ ] Read Frederick et al. (2002) for the history of hyperbolic discounting before using it
+
+### Small Sums Can't Wait, Debts Can't Either (TIM-81)
+
+- [ ] Thaler (1981), Green et al. (1997) and Estle et al. (2006): no abstracts; read full texts
+- [ ] The $15/$20 and $1,500/$2,000 examples in plain_definition are illustrative, not from a study
+- [ ] why_it_happens explanations are from memory; verify against Frederick et al. (2002) full text
+
+### The Payday Effect (TIM-08)
+
+- [ ] Read Stephens (2003) and Shapiro (2005) full texts (classic findings unverified)
+- [ ] Seasonality part of the v0.1 entry was not researched; decide whether to add a separate record
+
+### The Deadline Effect (TIM-03)
+
+- [ ] Read Shu & Gneezy (2010) (open access) for redemption rates by deadline
+- [ ] Read Altmann et al. (2022) (open access) for sample sizes and effect sizes
+- [ ] Read Bisin & Hyndman (2020) (no abstract) on self-imposed deadlines in the field
+- [ ] Read the retraction notice (10.1177/09567976261488042) for the stated reason before describing it in the book
+- [ ] Note: Inman & McAlister (1994) has two DOIs (10.2307/3152229 JSTOR; 10.1177/002224379403100310 SAGE); SAGE DOI used
+
+### The Psychology of Waiting (TIM-06)
+
+- [ ] Maister (1985) "The psychology of waiting lines" is a book chapter with no DOI; its famous "eight principles" (e.g. "unoccupied time feels longer") are unverified-memory and need an ISBN-checked edition before use
+- [ ] Larson (1987) is a speculative essay (per its abstract); do not present it as empirical evidence
+- [ ] Read the Lin et al. (2026) meta-analysis for publication-bias checks
+- [ ] Confirm author lists for Lin et al. (2026) and Böddeker et al. (2025) before naming co-authors
+
+### Speed and Patience Online (TIM-07)
+
+- [ ] Doherty & Thadani (1982) IBM technical report: not peer-reviewed; mention only as the source of a practitioner rule
+- [ ] Number-audit warning on myths[0]: "1982" is the year of the IBM report, not an abstract figure
+- [ ] Trace the "0.1 s = 8% conversion" figure to its industry source and label it as such, or drop it
+- [ ] Search for a peer-reviewed field experiment on page speed and sales ("website speed page load time conversion sales field experiment" found none)
+- [ ] Crossref author list for Galletta et al. (2004) contains blank entries; APA built from the non-blank names - confirm against the publisher page
+
+### Time vs. Money Framing (TIM-05)
+
+- [ ] Read Müller (2013) IJRM conceptual replication (no abstract): its outcome decides between C and D
+- [ ] Read Mogilner & Aaker (2009) for the field study details
+- [ ] Complete the author list, volume and article number for the 2012 Frontiers fMRI paper (Crossref record lists only "Lehmann")
 
