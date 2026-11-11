@@ -1,0 +1,236 @@
+{
+ "id": "TRU-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "It's Not Just What You Get",
+  "display_subtitle": "Why customers care about how a complaint is handled, not only the refund",
+  "scientific_name": "Perceived justice (distributive, procedural, interactional) in service recovery",
+  "aliases": [
+   "procedural justice",
+   "fairness",
+   "interactional justice",
+   "distributive justice",
+   "complaint handling"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Trust & risk",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TRU-08",
+    "name": "Service recovery paradox",
+    "relationship": "Justice perceptions determine how satisfying a recovery is."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When something goes wrong, customers judge the outcome, the process and how they were treated, and the treatment matters most for loyalty.",
+  "plain_definition": "Customers who complain judge three kinds of fairness: what they got (distributive justice), how the decision was made (procedural justice) and how they were treated by staff (interactional justice). All three shape satisfaction, trust and whether they stay.",
+  "technical_definition": "Customers' evaluations of complaint handling in terms of distributive (outcome), procedural (process) and interactional (interpersonal treatment) justice, which mediate the effect of organisational responses on satisfaction, trust, commitment and loyalty.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Justice theory says people care about fair processes and respectful treatment, not just outcomes. In complaint handling, a refund delivered rudely or through an opaque process feels unfair even if the amount is right.",
+  "sources": [
+   "10.1177/002224299806200205",
+   "10.1177/1094670510387914"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224299806200205",
+  "headline": "Customers' complaint stories",
+  "who_when": "Tax, Brown & Chandrashekaran, Journal of Marketing, 1998",
+  "what_they_did": "Studied customers' evaluations of recent complaint-handling experiences through the lens of justice theory.",
+  "what_they_found": [
+   "A majority of complaining customers were dissatisfied with how their complaint was handled.",
+   "Customers evaluated incidents by outcomes, procedures and interpersonal treatment.",
+   "Satisfaction with complaint handling directly affected trust and commitment; prior positive experiences only slightly cushioned poor handling."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1094670510387914",
+   "short_name": "Complaint-handling meta-analysis",
+   "who_when": "Gelbrich & Roschk, Journal of Service Research, 2011",
+   "setting": "Studies of post-complaint behaviour",
+   "design": "Meta-analytic path model",
+   "finding": "Organisational responses work through justice perceptions and satisfaction to affect loyalty and word of mouth; distributive justice mainly drives transaction-specific satisfaction, whereas cumulative satisfaction, the main driver of loyalty, depends slightly more on interactional justice.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Treat people well, not just generously."
+  },
+  {
+   "doi": "10.1007/s11747-009-0155-z",
+   "short_name": "A second meta-analysis",
+   "who_when": "Orsingher, Valentini & de Angelis, Journal of the Academy of Marketing Science, 2010",
+   "setting": "Studies of satisfaction with complaint handling",
+   "design": "Meta-analysis",
+   "finding": "UNVERIFIED (no abstract available).",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Independent synthesis to cross-check Gelbrich & Roschk.",
+   "action": "Read full text."
+  },
+  {
+   "doi": "10.1509/jmkg.66.4.57.18512",
+   "short_name": "Repeated failures in the field",
+   "who_when": "Maxham & Netemeyer, Journal of Marketing, 2002",
+   "setting": "Complaining customers over 20 months",
+   "design": "Repeated-measures field study",
+   "finding": "The outcome of a second recovery strongly influenced ratings, positively if satisfactory and negatively if not, regardless of the first recovery.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "How you handle the latest complaint matters most."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Interactional justice matters more when failures are non-monetary or occur in service industries",
+    "doi": "10.1177/1094670510387914",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Distributive justice matters more when complainants are students",
+    "doi": "10.1177/1094670510387914",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Prior positive experiences only mitigate, to a limited extent, the effects of poor complaint handling",
+    "doi": "10.1177/002224299806200205",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A big enough refund fixes any complaint.",
+   "reality": "Loyalty depends at least as much on how the customer is treated (interactional justice) as on the compensation.",
+   "doi": "10.1177/1094670510387914",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A clear, consistent returns process",
+   "Staff apologising and explaining what went wrong",
+   "Being kept informed while a claim is processed"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Training staff in respectful complaint handling",
+   "Publishing clear, consistently applied policies"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask how a decision was made and what the policy is; you're entitled to a fair process.",
+   "Escalate in writing if treatment is poor."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Fair processes benefit both sides.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (Gelbrich & Roschk 2011; Orsingher et al. 2010, unverified) plus supporting studies (Tax et al. 1998; Maxham & Netemeyer 2002 field study). Not A: evidence is largely survey and scenario based, with no bias-corrected estimate.",
+  "grade_for_readers": "Consistent evidence from many studies, mostly surveys.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric: survey-based, no bias correction"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/1094670510387914",
+   "10.1007/s11747-009-0155-z"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do justice perceptions predict actual repurchase in transaction data?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224299806200205",
+   "apa": "Tax, S. S., Brown, S. W., & Chandrashekaran, M. (1998). Customer Evaluations of Service Complaint Experiences: Implications for Relationship Marketing. Journal of Marketing, 62(2), 60–76.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1094670510387914",
+   "apa": "Gelbrich, K., & Roschk, H. (2011). A Meta-Analysis of Organizational Complaint Handling and Customer Responses. Journal of Service Research, 14(1), 24–43.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-009-0155-z",
+   "apa": "Orsingher, C., Valentini, S., & de Angelis, M. (2010). A meta-analysis of satisfaction with complaint handling in services. Journal of the Academy of Marketing Science, 38(2), 169–186.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1509/jmkg.66.4.57.18512",
+   "apa": "Maxham, J. G., & Netemeyer, R. G. (2002). A Longitudinal Study of Complaining Customers' Evaluations of Multiple Service Failures and Recovery Efforts. Journal of Marketing, 66(4), 57–71.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/1094670510387914",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Orsingher et al. (2010) (no abstract) before using its results",
+   "Add behavioural (transaction-data) evidence if found"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "id": "CMP-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Door in the Face",
+  "display_subtitle": "Ask for too much first, then 'settle' for what you wanted",
+  "scientific_name": "Door-in-the-face technique (DITF; rejection-then-retreat)",
+  "aliases": [
+   "door-in-the-face",
+   "DITF",
+   "rejection-then-retreat",
+   "reciprocal concessions"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Compliance techniques",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CMP-01",
+    "name": "Foot-in-the-door",
+    "relationship": "The opposite sequence: small first, then big."
+   },
+   {
+    "id": "INF-01",
+    "name": "Reciprocity",
+    "relationship": "The classic explanation: we repay a concession with a concession."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "After we turn down a big request, we're more likely to agree to a smaller one that follows.",
+  "plain_definition": "The door-in-the-face technique starts with a large request the person will probably refuse, then retreats to a smaller one. The retreat feels like a concession, and we tend to return concessions. A direct replication 45 years later worked, but meta-analyses find the effect on actual behaviour is small.",
+  "technical_definition": "A sequential-request technique in which refusal of an initial extreme request increases compliance with a subsequent moderate target request, relative to asking the target request alone.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Cialdini and colleagues argued the effect is mediated by a rule for reciprocating concessions. A later meta-analysis found the pattern of moderators more consistent with a guilt-based account, and another argued social responsibility best explains it.",
+  "sources": [
+   "10.1037/h0076284",
+   "10.1080/23808985.1998.11678947",
+   "10.1080/03637751.2012.697631"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0076284",
+  "headline": "Chaperoning juvenile delinquents",
+  "who_when": "Robert Cialdini and colleagues, JPSP, 1975",
+  "what_they_did": "Three experiments in which a requester first asked for an extreme favour (refused) and then a smaller one.",
+  "what_they_found": [
+   "The rejection-then-moderation sequence produced more compliance with the small favour than asking for it alone.",
+   "Control conditions supported a reciprocal-concessions explanation."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The famous 'zoo trip' compliance percentages are not in the abstract."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/pspa0000261",
+   "short_name": "45 years later",
+   "who_when": "Genschow et al., JPSP, 2021",
+   "setting": "Germany (direct replication)",
+   "design": "Direct replication of Cialdini et al. (1975)",
+   "finding": "Compliance rates were similarly high to those found 45 years earlier: people were more likely to comply after turning down an extreme request.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A rare classic that survived direct replication."
+  },
+  {
+   "doi": "10.1080/03637751.2012.697631",
+   "short_name": "35-year meta-analysis",
+   "who_when": "Feeley, Anker & Aloe, Communication Monographs, 2012",
+   "setting": "Compliance studies",
+   "design": "Random-effects meta-analysis",
+   "finding": "DITF significantly increased verbal compliance (k = 78, r = .126) but not behavioural compliance (k = 39, r = .052); it worked best for prosocial causes and volunteering.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Verbal compliance r = .126 (k = 78)",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Behavioural compliance r = .052, not significant (k = 39)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "People say yes more, but don't necessarily do more."
+  },
+  {
+   "doi": "10.1080/23808985.1998.11678947",
+   "short_name": "Random-effects meta-analysis",
+   "who_when": "O'Keefe & Hale, Annals of the ICA, 1998",
+   "setting": "Compliance studies",
+   "design": "Random-effects meta-analysis",
+   "finding": "DITF effects are small (mean r = .10) with substantial variability; requester identity, beneficiary, prosocialness, medium and time between requests moderate the effect.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Small, variable effects."
+  },
+  {
+   "doi": "10.2307/3150936",
+   "short_name": "In a business context",
+   "who_when": "Mowen & Cialdini, Journal of Marketing Research, 1980",
+   "setting": "Business requests",
+   "design": "Two experiments",
+   "finding": "DITF generalised to a business context if the second request was a smaller version of the first and large enough to avoid ceiling effects.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The commerce test."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A direct replication 45 years later found similarly high compliance rates to the 1975 original",
+   "doi": "10.1037/pspa0000261",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 39 studies, the effect on actual behaviour was small and non-significant (r = .052)",
+   "doi": "10.1080/03637751.2012.697631",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Prosocial causes; volunteering requests",
+    "doi": "10.1080/03637751.2012.697631",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Short delay between requests",
+    "doi": "10.1111/j.1468-2958.1984.tb00028.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The second request is a smaller version of the first (business contexts)",
+    "doi": "10.2307/3150936",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Behavioural compliance (actually doing it) rather than verbal agreement",
+    "doi": "10.1080/03637751.2012.697631",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Tough donation contexts with low baseline compliance",
+    "doi": "10.1080/03637751.2012.697631",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Door-in-the-face reliably gets people to act.",
+   "reality": "It raises verbal agreement, but the effect on behavioural compliance was small and non-significant across 39 studies.",
+   "doi": "10.1080/03637751.2012.697631",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A child asking for a pony, then 'just' a hamster",
+   "A charity asking for a monthly pledge, then a one-off gift"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Showing the premium plan first, then a 'downgrade' offer on exit",
+   "Negotiation anchoring with a high opening ask"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Judge the second offer on its own merits, not as a 'concession'."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Lawful; becomes manipulative when the first offer is fake or used to pressure vulnerable people.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: multiple meta-analyses (O'Keefe & Hale 1998, 2001; Feeley et al. 2012) plus a successful direct replication (Genschow et al. 2021) and a business-context test (Mowen & Cialdini 1980). Not A: small effects and no significant effect on behavioural compliance in the 2012 meta-analysis.",
+  "grade_for_readers": "A real but modest effect, mostly on what people say rather than what they do.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/23808985.1998.11678947",
+   "10.1080/08934210109367734",
+   "10.1080/03637751.2012.697631"
+  ],
+  "replications": [
+   "10.1037/pspa0000261"
+  ],
+  "open_questions": [
+   "Does DITF raise real purchases (not just agreement)?",
+   "Is guilt, reciprocity or social responsibility the main mechanism?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0076284",
+   "apa": "Cialdini, R. B., Vincent, J. E., Lewis, S. K., Catalan, J., Wheeler, D., & Darby, B. L. (1975). Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique. Journal of Personality and Social Psychology, 31(2), 206–215.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/pspa0000261",
+   "apa": "Genschow, O., Westfal, M., Crusius, J., Bartosch, L., Feikes, K. I., Pallasch, N., & Wozniak, M. (2021). Does social psychology persist over half a century? A direct replication of Cialdini et al.’s (1975) classic door-in-the-face technique. Journal of Personality and Social Psychology, 120(2), e1–e7.",
+   "tier": 1,
+   "role": "replication (successful)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/03637751.2012.697631",
+   "apa": "Feeley, T. H., Anker, A. E., & Aloe, A. M. (2012). The Door-in-the-Face Persuasive Message Strategy: A Meta-Analysis of the First 35 Years. Communication Monographs, 79(3), 316–343.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/23808985.1998.11678947",
+   "apa": "O’Keefe, D. J., & Hale, S. L. (1998). The Door-in-the-Face Influence Strategy: A Random-Effects Meta-Analytic Review. Annals of the International Communication Association, 21(1), 1–33.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/08934210109367734",
+   "apa": "O'Keefe, D. J., & Hale, S. L. (2001). An odds‐ratio‐based meta‐analysis of research on the door‐in‐the‐face influence strategy. Communication Reports, 14(1), 31–38.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/3150936",
+   "apa": "Mowen, J. C., & Cialdini, R. B. (1980). On Implementing the Door-in-the-Face Compliance Technique in a Business Context. Journal of Marketing Research, 17(2), 253.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1468-2958.1984.tb00028.x",
+   "apa": "Dillard, J. P., Hunter, J. E., & Burgoon, M. (1984). SEQUENTIAL-REQUEST PERSUASIVE STRATEGIES. Human Communication Research, 10(4), 461–488.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/pspa0000261",
+   "why": "Open access direct replication"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check publication-bias tests in Feeley et al. (2012)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

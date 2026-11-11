@@ -1,0 +1,258 @@
+{
+ "id": "TRU-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Trusting the Machine",
+  "display_subtitle": "When we shun algorithms, and when we prefer them",
+  "scientific_name": "Algorithm aversion and algorithm appreciation",
+  "aliases": [
+   "algorithm aversion",
+   "algorithm appreciation",
+   "AI aversion",
+   "trust in algorithms"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Trust & risk",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TRU-05",
+    "name": "Initial trust",
+    "relationship": "Trust in an AI shopping assistant follows similar cues."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We forgive a human adviser's mistakes faster than a computer's, yet in many everyday tasks we still prefer the algorithm's advice.",
+  "plain_definition": "Algorithm aversion is the tendency to abandon an algorithm after seeing it make a mistake, even when it beats humans overall. But people don't always distrust algorithms: for tasks that seem objective, they often prefer algorithmic advice.",
+  "technical_definition": "Reduced reliance on algorithmic over human judgment, particularly after observing algorithmic error (aversion), contrasted with a preference for algorithmic over human advice in some judgment tasks (appreciation); reliance depends on task characteristics such as perceived objectivity.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "People lose confidence in algorithms faster than in humans after seeing the same mistake. Consumers also believe algorithms lack the abilities needed for subjective tasks, so they rely on them less for things like judging a joke or a date than for objective tasks.",
+  "sources": [
+   "10.1037/xge0000033",
+   "10.1177/0022243719851788"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/xge0000033",
+  "headline": "Forecasters who saw the algorithm err",
+  "who_when": "Dietvorst, Simmons & Massey, Journal of Experimental Psychology: General, 2015",
+  "what_they_did": "In five studies, participants saw an algorithm, a human, both or neither make forecasts, then chose whose future forecasts to bet on.",
+  "what_they_found": [
+   "Participants who saw the algorithm perform were less confident in it and less likely to choose it over an inferior human forecaster.",
+   "This held even among those who saw the algorithm outperform the human."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0022243719851788",
+   "short_name": "It depends on the task",
+   "who_when": "Castelo, Bos & Lehmann, Journal of Marketing Research, 2019",
+   "setting": "A wide range of consumer tasks",
+   "design": "Four online lab studies (over 1,400 participants) and two online field studies (over 56,000 participants)",
+   "finding": "Algorithms were trusted and used less for tasks seen as subjective; making a task seem more objective, or making the algorithm seem more human-like, increased reliance.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Framing a recommendation as data-driven can make people accept it."
+  },
+  {
+   "doi": "10.1016/j.obhdp.2018.12.005",
+   "short_name": "Algorithm appreciation",
+   "who_when": "Logg, Minson & Moore, Organizational Behavior and Human Decision Processes, 2019",
+   "setting": "Judgment and forecasting tasks",
+   "design": "Experiments",
+   "finding": "UNVERIFIED (no abstract available): reported that lay people often weight algorithmic advice more than human advice.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The counterpoint to aversion.",
+   "action": "Read full text before use."
+  },
+  {
+   "doi": "10.1002/bdm.2155",
+   "short_name": "Systematic review",
+   "who_when": "Burton, Stein & Jensen, Journal of Behavioral Decision Making, 2020",
+   "setting": "61 peer-reviewed articles, 1950–2018",
+   "design": "Systematic review",
+   "finding": "Grouped causes and solutions of algorithm aversion into expectations and expertise, decision autonomy, incentives, cognitive compatibility and divergent rationalities, and called for better theory integration.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Aversion is not one thing; it depends on design and context."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Field studies with over 56,000 participants found consumers rely less on algorithms for tasks that seem subjective",
+   "doi": "10.1177/0022243719851788",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People have seen the algorithm make mistakes",
+    "doi": "10.1037/xge0000033",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The task seems subjective",
+    "doi": "10.1177/0022243719851788",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The task is framed as objective, or the algorithm is made to seem more human-like",
+    "doi": "10.1177/0022243719851788",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Users have some decision autonomy over the algorithm's output",
+    "doi": "10.1002/bdm.2155",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Workers knew the hiring algorithm did not use gender, or managers got feedback revealing their own overconfidence; explaining how the algorithm works did not help",
+    "doi": "10.1287/mnsc.2022.02774",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People simply distrust algorithms.",
+   "reality": "Reliance depends on the task: consumers relied on algorithms more for tasks perceived as objective, and could be moved by changing that perception.",
+   "doi": "10.1177/0022243719851788",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ignoring a navigation app after one bad route",
+   "Trusting a recommendation engine for films but not for dates",
+   "AI shopping assistants"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Framing recommendations as data-driven for objective tasks (supported by experiments)",
+   "Letting users adjust or override AI suggestions (proposed solution in reviews)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Judge an algorithm on its overall track record, not on one memorable mistake.",
+   "For subjective choices, notice whether 'AI-powered' labels are making you over-trust a recommendation."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Disclosure of AI use and human oversight is increasingly regulated (e.g. EU AI Act; details unverified).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies support both aversion and its moderators (Dietvorst et al. 2015; Castelo et al. 2019, including field studies), plus a systematic review (Burton et al. 2020). Not A: no meta-analysis with bias correction verified, and findings of aversion versus appreciation (Logg et al. 2019) show the direction depends on context.",
+  "grade_for_readers": "Real, but whether people avoid or prefer algorithms depends heavily on the task.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is algorithm aversion shrinking as people use AI tools daily?",
+   "Has the Dietvorst et al. (2015) error effect replicated in large preregistered studies?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/xge0000033",
+   "apa": "Dietvorst, B. J., Simmons, J. P., & Massey, C. (2015). Algorithm aversion: People erroneously avoid algorithms after seeing them err. Journal of Experimental Psychology: General, 144(1), 114–126.",
+   "tier": 1,
+   "role": "origin (experiments)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.obhdp.2018.12.005",
+   "apa": "Logg, J. M., Minson, J. A., & Moore, D. A. (2019). Algorithm appreciation: People prefer algorithmic to human judgment. Organizational Behavior and Human Decision Processes, 151, 90–103.",
+   "tier": 1,
+   "role": "experiments (counterpoint)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1177/0022243719851788",
+   "apa": "Castelo, N., Bos, M. W., & Lehmann, D. R. (2019). Task-Dependent Algorithm Aversion. Journal of Marketing Research, 56(5), 809–825.",
+   "tier": 1,
+   "role": "experiments and field studies",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/bdm.2155",
+   "apa": "Burton, J. W., Stein, M., & Jensen, T. B. (2020). A systematic review of algorithm aversion in augmented decision making. Journal of Behavioral Decision Making, 33(2), 220–239.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2022.02774",
+   "apa": "Dargnies, M.-P., Hakimov, R., & Kübler, D. (2026). Aversion to Hiring Algorithms: Transparency, Gender Profiling, and Self-Confidence. Management Science, 72(1), 285–301.",
+   "tier": 1,
+   "role": "experiment (moderators)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/xge0000033",
+   "why": "Open-access classic study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Logg et al. (2019) (no abstract) before describing algorithm appreciation",
+   "Search for preregistered replications of Dietvorst et al. (2015) and for a meta-analysis (a HICSS 2025 meta-analysis on interventions exists but conference proceedings in IS are not Tier 1 by the guide's rule unless the field's main outlet)",
+   "Castelo et al. (2019): confirm the field studies' outcome measures (believed to be ad click-through; unverified-memory) before calling them commerce tests"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

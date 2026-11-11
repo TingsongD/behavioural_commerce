@@ -1,0 +1,233 @@
+{
+ "id": "CMP-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Low-Ball",
+  "display_subtitle": "Get a yes, then quietly raise the price",
+  "scientific_name": "Low-ball technique",
+  "aliases": [
+   "low-balling",
+   "commitment then cost",
+   "bait-and-switch (unlawful variant)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Compliance techniques",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-02",
+    "name": "Commitment and consistency",
+    "relationship": "The low-ball exploits commitment to an earlier decision."
+   },
+   {
+    "id": "CMP-01",
+    "name": "Foot-in-the-door",
+    "relationship": "Shown to be a different effect."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Once we've agreed to a deal, we tend to stick with it even after the terms get worse.",
+  "plain_definition": "In a low-ball, someone gets you to agree to an attractive offer and then makes it more costly: an 'extra' fee, a missing feature. Many people go ahead anyway because they've already decided. In commerce this is ethically dubious and, as bait-and-switch, often unlawful.",
+  "technical_definition": "A compliance technique in which a requester obtains agreement to a target behaviour and then increases its cost, producing higher final compliance than presenting the full cost from the outset.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Cialdini and colleagues found that an active preliminary decision tends to persevere after costs rise, best explained by commitment. Burger and Petty's results instead pointed to an unfulfilled obligation to the requester, and a meta-analysis concludes commitment to the action, commitment to the person and self-presentation all likely contribute.",
+  "sources": [
+   "10.1037/0022-3514.36.5.463",
+   "10.1037/0022-3514.40.3.492",
+   "10.1080/15534510.2015.1049203"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.36.5.463",
+  "headline": "Commitment then cost",
+  "who_when": "Cialdini, Cacioppo, Bassett & Miller, JPSP, 1978",
+  "what_they_did": "Three experiments on a tactic used by car dealers: get a decision, then make it more costly.",
+  "what_they_found": [
+   "Raising the cost after the decision produced more compliance than stating full costs from the start.",
+   "The effect was reliable, different from foot-in-the-door, and occurred only when the initial decision was made with a high degree of choice."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Compliance rates (e.g. the 7 a.m. experiment)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/15534510.2015.1049203",
+   "short_name": "Meta-analysis",
+   "who_when": "Burger & Caputo, Social Influence, 2015",
+   "setting": "Published low-ball studies",
+   "design": "Meta-analysis",
+   "finding": "The low-ball is a reliable and effective way of increasing compliance, most effective when initial agreement is public and the second request is only slightly more costly.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The tactic works, especially for small price rises after public agreement."
+  },
+  {
+   "doi": "10.1037/0022-3514.40.3.492",
+   "short_name": "Task or person?",
+   "who_when": "Burger & Petty, JPSP, 1981",
+   "setting": "Lab experiments",
+   "design": "Three experiments",
+   "finding": "The low-ball worked only when the second request came from the same person, suggesting an unfulfilled obligation to the requester rather than commitment to the task alone.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The relationship with the seller matters."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Initial agreement is stated publicly",
+    "doi": "10.1080/15534510.2015.1049203",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The added cost is only slight",
+    "doi": "10.1080/15534510.2015.1049203",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The initial decision is freely chosen",
+    "doi": "10.1037/0022-3514.36.5.463",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The same person makes the second request",
+    "doi": "10.1037/0022-3514.40.3.492",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "A different person makes the costlier request",
+    "doi": "10.1037/0022-3514.40.3.492",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Once a buyer says yes, any price rise will stick.",
+   "reality": "The meta-analysis finds the tactic works best when the increase is only slight.",
+   "doi": "10.1080/15534510.2015.1049203",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A car price that grows after you've agreed, through 'extras' and fees",
+   "Drip pricing: fees added at checkout"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Unlawful in many forms: bait-and-switch, drip pricing and hidden fees (illustrative of what to avoid)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat any change to agreed terms as a new deal you're free to walk away from.",
+   "Ask for the all-in price in writing before committing."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Bait-and-switch and drip pricing are prohibited or regulated (e.g. EU Unfair Commercial Practices Directive; FTC rules on junk fees). Covered as a dark pattern elsewhere in the catalog.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Burger & Caputo 2015) plus independent experiments (Cialdini et al. 1978; Burger & Petty 1981). Not A: no field or commerce-outcome study verified.",
+  "grade_for_readers": "Good lab evidence that it works; it's also often unlawful.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B (effect) / avoid",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/15534510.2015.1049203",
+   "10.1016/j.erap.2016.06.004"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How strong is the low-ball in online checkout (drip pricing) field data?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.36.5.463",
+   "apa": "Cialdini, R. B., Cacioppo, J. T., Bassett, R., & Miller, J. A. (1978). Low-ball procedure for producing compliance: Commitment then cost. Journal of Personality and Social Psychology, 36(5), 463–476.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.40.3.492",
+   "apa": "Burger, J. M., & Petty, R. E. (1981). The low-ball compliance technique: Task or person commitment?. Journal of Personality and Social Psychology, 40(3), 492–500.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/15534510.2015.1049203",
+   "apa": "Burger, J. M., & Caputo, D. (2015). The low-ball compliance procedure: a meta-analysis. Social Influence, 10(4), 214–220.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.erap.2016.06.004",
+   "apa": "Pascual, A., Carpenter, C. J., Guéguen, N., & Girandola, F. (2016). A meta-analysis of the effectiveness of the low-ball compliance-gaining procedure. European Review of Applied Psychology, 66(5), 261–267.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/15534510.2015.1049203",
+   "why": "Open access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Pascual et al. (2016) meta-analysis: no abstract; co-author N. Guéguen has retracted papers in this research area, so check whether included studies are affected before citing",
+   "Search for drip-pricing field evidence (likely covered in PRC entries)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

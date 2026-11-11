@@ -1,0 +1,252 @@
+{
+ "id": "CMP-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Even a Penny Helps",
+  "display_subtitle": "Making tiny contributions acceptable gets more people to give",
+  "scientific_name": "Legitimisation of paltry contributions (LPC / legitimization of paltry favors)",
+  "aliases": [
+   "even-a-penny-helps",
+   "legitimizing paltry contributions",
+   "LPF",
+   "LPC",
+   "every little helps"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Compliance techniques",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CMP-02",
+    "name": "Door-in-the-face",
+    "relationship": "Another charity-tested compliance technique."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Saying 'even a penny will help' gets more people to give, without most of them giving only a penny.",
+  "plain_definition": "People often decline to give because they can't give much. Saying that even a tiny amount is welcome removes that excuse, so more people give. Meta-analyses agree it raises the number of donors; whether average gifts shrink is debated, but totals hold up.",
+  "technical_definition": "A compliance technique that legitimises, rather than requests, a minimal contribution, increasing compliance rates with little or no reduction in total contributions.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Cialdini and Schroeder reasoned that legitimising a tiny favour makes refusal hard to justify, while people still avoid giving an embarrassingly small amount. A later meta-analysis found impression-management concerns and perceived need explained the effect.",
+  "sources": [
+   "10.1037/0022-3514.34.4.599",
+   "10.1177/0093650215602308"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.34.4.599",
+  "headline": "When even a penny helps",
+  "who_when": "Robert Cialdini and David Schroeder, JPSP, 1976",
+  "what_they_did": "Two door-to-door charity-drive experiments adding 'Even a penny will help' to a standard request.",
+  "what_they_found": [
+   "The phrase significantly increased how often people donated.",
+   "It left the size of donations unaffected."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Donation rates."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0093650215602308",
+   "short_name": "Three explanations tested",
+   "who_when": "Bolkan & Rains, Communication Research, 2017",
+   "setting": "34 studies",
+   "design": "Meta-analysis",
+   "finding": "LPC increased compliance (r = .22, k = 34, n = 3,181); mean donations were smaller (r = −.23), but donation totals were similar to controls.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "r = .22 for compliance (k = 34, n = 3,181)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "More donors, smaller average gifts, same total."
+  },
+  {
+   "doi": "10.1177/0033294116647690",
+   "short_name": "Random-effects meta-analysis",
+   "who_when": "Lee, Moon & Feeley, Psychological Reports, 2016",
+   "setting": "LPF studies",
+   "design": "Random-effects meta-analysis",
+   "finding": "LPF significantly increased compliance without markedly reducing mean contributions, and total contributions were higher than controls.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Independent meta-analysis with a more positive view of totals."
+  },
+  {
+   "doi": "10.1080/08934210802305028",
+   "short_name": "First meta-analysis",
+   "who_when": "Andrews, Carpenter, Shaw & Boster, Communication Reports, 2008",
+   "setting": "19 studies, 2,730 participants",
+   "design": "Meta-analysis",
+   "finding": "Excluding mail and pledge studies, a homogeneous effect of r = .18 (OR = 2.41).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "19 studies, 2,730 participants",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Consistent across studies."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 34 studies (n = 3,181), 'even a penny helps' raised compliance (r = .22)",
+   "doi": "10.1177/0093650215602308",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Odds of giving roughly 2.41 times higher in a homogeneous set of studies",
+   "doi": "10.1080/08934210802305028",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Face-to-face requests (mail and pledge studies were excluded to get a homogeneous effect)",
+    "doi": "10.1080/08934210802305028",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Impression-management concerns and perceived need are high",
+    "doi": "10.1177/0093650215602308",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Average donation size may shrink (r = −.23)",
+    "doi": "10.1177/0093650215602308",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "'Even a penny' means people will give only pennies.",
+   "reality": "Across meta-analyses, total donations were similar to or higher than controls.",
+   "doi": [
+    "10.1177/0093650215602308",
+    "10.1177/0033294116647690"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Every little helps' on charity tins",
+   "'Round up your purchase for charity'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Round-up-for-charity at checkout",
+   "'From $1' donation prompts",
+   "Low minimums on crowdfunding"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Decide your giving budget in advance, so a small ask doesn't add up to more than you intended."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful and mostly prosocial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: three meta-analyses (Andrews et al. 2008; Lee et al. 2016; Bolkan & Rains 2017) plus the original door-to-door field experiments. Not A: no large-scale field experiment verified; bias correction not reported in abstracts.",
+  "grade_for_readers": "Good evidence that it increases the number of people who give.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/08934210802305028",
+   "10.1177/0033294116647690",
+   "10.1177/0093650215602308"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does the effect hold for online donations and checkout round-ups at scale?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.34.4.599",
+   "apa": "Cialdini, R. B., & Schroeder, D. A. (1976). Increasing compliance by legitimizing paltry contributions: When even a penny helps. Journal of Personality and Social Psychology, 34(4), 599–604.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/08934210802305028",
+   "apa": "Andrews, K. R., Carpenter, C. J., Shaw, A. S., & Boster, F. J. (2008). The Legitimization of Paltry Favors Effect: A Review and Meta-Analysis. Communication Reports, 21(2), 59–69.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0033294116647690",
+   "apa": "Lee, S., Moon, S.-I., & Feeley, T. H. (2016). A Meta-Analytic Review of the Legitimization of Paltry Favors Compliance Strategy. Psychological Reports, 118(3), 748–771.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0093650215602308",
+   "apa": "Bolkan, S., & Rains, S. A. (2017). The Legitimization of Paltry Contributions as a Compliance-Gaining Technique: A Meta-Analysis Testing Three Explanations. Communication Research, 44(7), 976–996.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check publication-bias tests in the three meta-analyses",
+   "Find a field study of checkout round-up prompts (commerce) to justify commerce examples"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

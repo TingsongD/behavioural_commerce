@@ -1,0 +1,251 @@
+{
+ "id": "TRU-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "First-Visit Trust",
+  "display_subtitle": "What makes us willing to buy from a website we've never used",
+  "scientific_name": "Initial trust formation in e-commerce",
+  "aliases": [
+   "online trust",
+   "e-commerce trust",
+   "initial trust",
+   "trusting beliefs"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Trust & risk",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TRU-04",
+    "name": "Trust seals",
+    "relationship": "Seals are one route to institution-based trust."
+   },
+   {
+    "id": "TRU-06",
+    "name": "Uncertainty reduction",
+    "relationship": "Information that reduces uncertainty supports trust."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Before we hand over a card number to an unfamiliar shop, we quickly size up whether it seems competent, honest and safe, and that judgment strongly predicts whether we buy.",
+  "plain_definition": "Initial trust is the confidence a shopper has in an online seller before any experience with it. It comes from a general tendency to trust, from belief in safeguards (laws, secure payment), and from cues about the specific seller, and it predicts intentions to buy.",
+  "technical_definition": "A multidimensional construct comprising disposition to trust, institution-based trust, trusting beliefs (competence, benevolence, integrity) and trusting intentions toward an unfamiliar vendor, which mediates the effect of vendor and site cues on intentions to transact.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Online, there is no face-to-face contact, so shoppers rely on other cues. Gefen and colleagues found trust was built by beliefs that the vendor had nothing to gain by cheating, that the site had safety mechanisms, and that the site looked typical and was easy to use. Trust helps consumers overcome perceived risk.",
+  "sources": [
+   "10.2307/30036519",
+   "10.1287/isre.13.3.334.81"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/isre.13.3.334.81",
+  "headline": "Measuring trust in e-commerce",
+  "who_when": "McKnight, Choudhury & Kacmar, Information Systems Research, 2002",
+  "what_they_did": "Developed and validated measures for a model of e-commerce trust using a hypothetical legal-advice website.",
+  "what_they_found": [
+   "Trust is multidimensional: disposition to trust, institution-based trust, trusting beliefs and trusting intentions, divided into 16 sub-constructs.",
+   "Trust plays a central role in helping consumers overcome perceptions of risk and insecurity."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.2307/30036519",
+   "short_name": "Trust and ease of use",
+   "who_when": "Gefen, Karahanna & Straub, MIS Quarterly, 2003",
+   "setting": "Experienced repeat online shoppers",
+   "design": "Survey-based structural model",
+   "finding": "Consumer trust was as important to online purchase intentions as perceived usefulness and ease of use; trust was built by beliefs that the vendor gained nothing by cheating, built-in safety mechanisms, and a typical, easy-to-use interface.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Good design and visible safeguards build trust."
+  },
+  {
+   "doi": "10.1016/j.intmar.2017.01.001",
+   "short_name": "The meta-analysis",
+   "who_when": "Kim & Peterson, Journal of Interactive Marketing, 2017",
+   "setting": "150 empirical studies of online trust",
+   "design": "Meta-analysis of 16 relationships",
+   "finding": "Online trust was significantly related to antecedents such as perceived privacy and service quality and to consequences such as loyalty and repeat-purchase intention, but relationships varied with study design, website type and trust measures.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Trust matters, but the details depend on how it's studied."
+  },
+  {
+   "doi": "10.1287/isre.2013.0489",
+   "short_name": "Seals and conversion",
+   "who_when": "Özpolat et al., Information Systems Research, 2013",
+   "setting": "Online retailer, 9,098 sessions",
+   "design": "Randomised field experiment",
+   "finding": "An assurance seal increased purchase conversion.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "One of the few behavioural (not survey) tests of a trust cue."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 150 empirical studies linked online trust to loyalty and repeat-purchase intentions",
+   "doi": "10.1016/j.intmar.2017.01.001",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The vendor has nothing to gain by cheating, the site has safety mechanisms, and the interface is typical and easy to use",
+    "doi": "10.2307/30036519",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Relationships vary with study design, website type and how trust is measured",
+    "doi": "10.1016/j.intmar.2017.01.001",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A slick website is all it takes to earn trust.",
+   "reality": "Trust also depends on beliefs about safeguards and the vendor's incentives, and relationships vary across studies.",
+   "doi": [
+    "10.2307/30036519",
+    "10.1016/j.intmar.2017.01.001"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Checking an 'About us' page before buying",
+   "Looking for a physical address or phone number",
+   "Choosing a familiar payment method on a new site"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Professional design, clear policies, visible contact details (illustrative)",
+   "Displaying reviews and assurance seals"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Look up the company outside its own website before buying from it for the first time.",
+   "Use payment methods with buyer protection on unfamiliar sites."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Trust cues can be faked; scam sites copy design cues of legitimate shops.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Kim & Peterson 2017, 150 studies) plus ≥2 independent supporting studies (McKnight et al. 2002; Gefen et al. 2003). Not A: the evidence is mostly survey-based and concerns intentions, not purchases; no bias-corrected estimate.",
+  "grade_for_readers": "Consistent evidence that trust predicts willingness to buy, mostly from surveys.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric: survey-based evidence, no bias correction"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.intmar.2017.01.001"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Which trust cues change actual purchases, not just stated intentions?",
+   "How do marketplaces (Amazon, Etsy) shift trust from individual sellers to the platform?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/isre.13.3.334.81",
+   "apa": "McKnight, D. H., Choudhury, V., & Kacmar, C. (2002). Developing and Validating Trust Measures for e-Commerce: An Integrative Typology. Information Systems Research, 13(3), 334–359.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0963-8687(02)00020-3",
+   "apa": "Harrison McKnight, D., Choudhury, V., & Kacmar, C. (2002). The impact of initial consumer trust on intentions to transact with a web site: a trust building model. The Journal of Strategic Information Systems, 11(3-4), 297–323.",
+   "tier": 1,
+   "role": "model test",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.2307/30036519",
+   "apa": "Gefen, D., Karahanna, E., & Straub, D. W. (2003). Trust and TAM in Online Shopping: An Integrated Model1. MIS Quarterly, 27(1), 51–90.",
+   "tier": 1,
+   "role": "survey study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.intmar.2017.01.001",
+   "apa": "Kim, Y., & Peterson, R. A. (2017). A Meta-analysis of Online Trust Relationships in E-commerce. Journal of Interactive Marketing, 38(1), 44–54.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/isre.2013.0489",
+   "apa": "Özpolat, K., Gao, G. (., Jank, W., & Viswanathan, S. (2013). Research Note—The Value of Third-Party Assurance Seals in Online Retailing: An Empirical Investigation. Information Systems Research, 24(4), 1100–1111.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.intmar.2017.01.001",
+   "why": "Overview of what drives online trust"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "McKnight, Choudhury & Kacmar (2002, Journal of Strategic Information Systems, 10.1016/s0963-8687(02)00020-3) has no abstract: read before citing its trust-building model results",
+   "Note that 'initial trust' studies mostly measure intentions; look for behavioural field tests"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
