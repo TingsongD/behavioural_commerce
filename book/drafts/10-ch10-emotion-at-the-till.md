@@ -4,9 +4,9 @@ It has been a long Thursday. A meeting went badly, the train home was late, and 
 
 At home, you open a shopping app "just to look." The headphones are still there, and a banner says "Only 3 left." You tell yourself you have earned something after a day like this. You add them to your basket, along with a bag of chocolate buttons from the grocery order you meant to keep to vegetables. You feel a small lift as you tap "Buy." By the weekend, when the box arrives, the lift has mostly gone.
 
-Nothing in that evening was a calculation. Every step was colored by a feeling: tiredness, sadness, nostalgia, a jab of fear about missing out, the sense of having earned a treat, plain hunger. Most of us like to think we decide with our heads and only occasionally get carried away. The research in this chapter suggests that feelings are part of almost every purchase, not an occasional interruption.
+Every step of that evening was colored by a feeling: tiredness, sadness, nostalgia, a jab of fear about missing out, the sense of having earned a treat, plain hunger. Most of us like to think we decide with our heads and only occasionally get carried away. The research in this chapter suggests that feelings are part of almost every purchase, not an occasional interruption.
 
-That is not always a bad thing. Feelings carry useful information, and sometimes shopping really does make us feel better. But feelings also travel. A mood caused by one thing can follow you into a decision about something else entirely, and the people who design ads and checkouts know it.
+That is not always bad. Feelings carry useful information, and sometimes shopping really does help. But feelings also travel from one decision to the next, and the people who design ads and checkouts know it.
 
 Here is the route through the chapter. We start with how feelings get into decisions at all: the fast and slow modes of thinking, why fear and anger push in opposite directions, and how a sad film or a good mood can follow you to the checkout. Then we look at shopping to feel better, from retail therapy to buying status when we feel small, and the curious "lipstick effect" in recessions. Next we follow the joy of buying, and why it fades, and ask what kinds of spending make it last. After that come treats and guilt, and the excuses we use to indulge. Then we turn to feelings used on purpose in marketing: fear, humor, high-energy content, nostalgia and the fear of missing out. We finish with the oldest shopping advice of all: never shop hungry.
 
@@ -43,8 +43,6 @@ Older theories lumped feelings into good and bad moods. A newer approach says ea
 The classic study, published in 2001 by Jennifer Lerner and Dacher Keltner, looked at both naturally occurring and experimentally induced fear and anger.[^ch10-9] Fearful people made pessimistic estimates of risk and risk-averse choices. Angry people made optimistic estimates and risk-seeking choices.[^ch10-9] In fact, angry people's estimates looked more like happy people's than fearful people's.[^ch10-9] Feelings of certainty and control helped explain the difference.[^ch10-9] Later work carried the framework into shopping, with research on how emotions carry over into judgments of risk and of monetary value,[^ch10-12] and into prices, as we will see in the next section.[^ch10-11]
 
 Twenty-five years on, an independent team led by Lu, Efendić and Feldman ran a registered replication of the first three experiments, meaning the methods were reviewed and fixed before the results came in.[^ch10-10] Part of the classic finding held up. Fear and anger did push optimism about risk in opposite directions, in general and for positive and ambiguous events.[^ch10-10] But the replication did not support the effect on risk preference, meaning people's actual appetite for risky options, or on optimism about negative events.[^ch10-10] When the team added hope as a fourth emotion, the results did not fit the framework's assumptions either.[^ch10-10]
-
-So the safest reading is narrower than the headline. Fear and anger may change how risky things *seem*, while their effect on what people actually choose is less certain.
 
 You'll see the pattern in fear-tinged ads for insurance and home security, and perhaps in the bold bet made just after a row.
 
@@ -124,8 +122,6 @@ The classic study, by Derek Rucker and Adam Galinsky, used three experiments in 
 
 Other studies fill in the picture. When a confidently held view of themselves was temporarily cast into doubt, people chose more products that bolstered that view, and the effect weakened if they could restore their confidence first.[^ch10-65] Two experiments by Pettit and Sivanathan found that feeling threatened made people prefer credit over cash, and that threatened people paying by credit sought high-status goods at a higher cost to themselves.[^ch10-66] A review by Mandel and colleagues organized this research around five coping strategies, ranging from tackling the real problem directly, to buying symbols of the missing quality, to escaping the problem altogether.[^ch10-63] Another review argues that the research has framed compensatory buying too negatively and describes a range of behaviors, some of them positive.[^ch10-67]
 
-There are limits. These are several consistent experiments, but there are no large replications or real-world purchase data yet.
-
 You'll meet this in the designer item bought after a humiliating day, the "smart" gadget after feeling out of your depth, and the status purchase put on a card that you wouldn't pay for in cash.
 
 **Try this:** if you're shopping right after a knock to your confidence, wait a day before buying status items. Paying for treats like these with debit or cash may also help; that fits Pettit and Sivanathan's findings, though it hasn't been tested as advice.
@@ -145,7 +141,7 @@ That last point is the heart of the researchers' explanation, and it is their th
 
 Support from a different angle came in 2016. Using a computer task that measures where people's attention goes automatically, Sacco, Bermond and Young found that women primed with a recession paid more automatic attention to beauty products than to comparison products.[^ch10-74]
 
-A word of caution about the most famous version. You may have heard that lipstick sales are a reliable signal of an economy in trouble. The experiments are about desire under recession cues. Using sales as an economic indicator was not tested in the sources checked for this book.[^ch10-73]
+You may have heard that lipstick sales are a reliable signal of an economy in trouble. The experiments are about desire under recession cues. Using sales as an economic indicator was not tested in the sources checked for this book.[^ch10-73]
 
 You'll see the pattern in busy cosmetics counters while big-ticket sales fall, and in the small beauty purchase that stands in for a postponed holiday.
 
@@ -221,11 +217,11 @@ You're standing in an electronics shop. On one side, a sensible vacuum cleaner. 
 
 Some purchases give pleasure; others do a job. Buying something just for fun feels harder to justify than buying something useful, so the way a choice is presented, and the excuses available, change what we pick. *Researchers call this hedonic versus utilitarian consumption*: "hedonic" goods are for pleasure, "utilitarian" goods are for use.
 
-The classic study, by Ravi Dhar and Klaus Wertenbroch, compared two kinds of decision: which item to acquire, and which item to give up.[^ch10-43] A fun item was relatively more preferred when people were deciding what to give up than when they were deciding what to get.[^ch10-43] The effect also appeared in hypothetical choices where the starting point was changed.[^ch10-43] In other words, we are reluctant to choose pleasure, but just as reluctant to surrender it once it's ours.
+The classic study, by Ravi Dhar and Klaus Wertenbroch, compared two kinds of decision: which item to acquire, and which item to give up.[^ch10-43] A fun item was relatively more preferred when people were deciding what to give up than when they were deciding what to get.[^ch10-43] The effect also appeared in hypothetical choices where the starting point was changed.[^ch10-43] We hesitate to choose pleasure, but we are also slow to give it up.
 
 Okada then showed how much justification matters.[^ch10-42] In her experiments, a fun option was rated more highly when it was shown alone, but the useful option tended to be chosen when both were shown together, because the comparison makes the need for a reason obvious.[^ch10-42] People also preferred to "pay" for fun things and useful things in different mixes of time and money.[^ch10-42]
 
-Sellers can supply the missing reason. Strahilevitz and Myers found that promised donations to charity were more effective for promoting frivolous products, such as a hot fudge sundae, than practical ones, such as laundry detergent.[^ch10-44] And in studies with approximately 3,100 consumers, Ran Kivetz and Itamar Simonson found that when loyalty programs required more effort, people's preferences shifted toward luxury rewards.[^ch10-45] Effort, it seems, works as a permission slip.
+Sellers can supply the missing reason. Strahilevitz and Myers found that promised donations to charity were more effective for promoting frivolous products, such as a hot fudge sundae, than practical ones, such as laundry detergent.[^ch10-44] And loyalty programs that demand more effort shift people toward luxury rewards, as the next section explains.[^ch10-45]
 
 You'll see this in "you deserve it" messages, charity tie-ins on indulgent treats, and loyalty programs that offer luxuries as rewards.
 
@@ -240,11 +236,11 @@ You'll see this in "you deserve it" messages, charity tie-ins on indulgent treat
 
 Choosing a luxury over a necessity can make people feel guilty. Hard work, a strong performance or a charitable tie-in eases that guilt and tips choices toward indulgence. *Researchers call this guilt and justification in indulgence.*
 
-The study behind the idea is Kivetz and Simonson's work on loyalty programs, which gave this section its name.[^ch10-45] Across a series of studies with approximately 3,100 consumers, they varied how much effort a program required.[^ch10-45] Higher requirements shifted preferences from necessity rewards toward luxury rewards.[^ch10-45] Their proposed explanation was that effort reduces the guilt of choosing a luxury.[^ch10-45]
+The classic study is the loyalty-program work by Ran Kivetz and Itamar Simonson that we met in the last section, which gave this one its name.[^ch10-45] Across studies with approximately 3,100 consumers, programs that demanded more effort shifted preferences from necessity rewards toward luxury rewards, and the proposed reason was that effort reduces the guilt of choosing a luxury.[^ch10-45]
 
 Kivetz and Zheng pushed further. In their experiments, people who put in more effort, or who were told (falsely) that they had done excellently on a task, were more likely to prefer "vice" rewards, the indulgent kind.[^ch10-46] The effects were stronger among people prone to guilt, which suggests guilt is the brake that justification releases.[^ch10-46] They also found that the effect weakened when effort and income were implied to be interchangeable.[^ch10-46] Charity works in the same way: promised donations were more effective for frivolous luxuries than for practical necessities.[^ch10-44]
 
-But here is a twist. Xu and Schwarz compared how people expected to feel, how they actually felt, and how they remembered feeling about indulging.[^ch10-47] People expected to feel worse when they indulged without a reason. Yet when they reported on their last real indulgence, having a reason made no difference.[^ch10-47] The guilt, in other words, may be bigger in anticipation than in reality. That may be good news for your conscience, but it also means the "excuse" may be doing more work on your wallet than on your feelings.
+But here is a twist. Xu and Schwarz compared how people expected to feel, how they actually felt, and how they remembered feeling about indulging.[^ch10-47] People expected to feel worse when they indulged without a reason. Yet when they reported on their last real indulgence, having a reason made no difference.[^ch10-47] The guilt, in other words, may be bigger in anticipation than in reality. So the excuse may do more work on your wallet than on your feelings.
 
 You'll see this in loyalty programs that let you "earn" a luxury, in charity tie-ins on chocolate and ice cream, and in the cake after the run.
 
@@ -280,11 +276,11 @@ You laughed at a commercial last night. Can you remember what it was selling?
 
 Advertisers love humor. It grabs attention and makes people like an ad, and the hope is that the warm feeling spreads to the brand. *Researchers call this humor in advertising.*
 
-The standard review, by Marc Weinberger and Charles Gulas, looked back over the research on humor in ads.[^ch10-54] It found that the evidence only partly supported earlier conclusions.[^ch10-54] Humor, they concluded, is by no means a guarantee of a better ad.[^ch10-54] Its effect depends on the advertiser's goals, the audience, the situation and the type of humor.[^ch10-54] A joke that works for a snack brand may fall flat for a bank, and a gag that delights one audience may annoy another.
+The standard review, by Marc Weinberger and Charles Gulas, looked back over the research on humor in ads.[^ch10-54] It found that the evidence only partly supported earlier conclusions.[^ch10-54] Humor, they concluded, is by no means a guarantee of a better ad.[^ch10-54] Its effect depends on the advertiser's goals, the audience, the situation and the type of humor.[^ch10-54]
 
 Where humor clearly helps is in getting ads passed around. Tellis, MacInnis, Tirunillai and Zhang ran two independent field studies of online video ads, tracking 11 emotions and more than 60 ad characteristics.[^ch10-26] Amusement was one of the positive emotions that increased sharing, alongside excitement, inspiration and warmth.[^ch10-26] Ads focused on information were shared less, except in risky contexts, and prominent brand placement hurt sharing.[^ch10-26] That last finding is a reminder that the goal of a funny ad, being shared, can pull against the goal of a seller, being remembered.
 
-The limits are worth stating plainly. The verified evidence here shows humor helps attention, liking and sharing. Whether it changes what people buy is much less certain.
+Whether humor changes what people buy is much less certain.
 
 You'll see it in big-event comedy ads, witty brand posts on social media and video ads built to go viral.
 
@@ -303,7 +299,7 @@ The classic study, by Jonah Berger and Katherine Milkman, analyzed every *New Yo
 
 Berger and Milkman argued that arousal itself drives sharing, because high-energy emotions make people more likely to act.[^ch10-23] That causal claim rested mainly on a small lab study in which 40 people were made physically aroused and were then more likely to share a news article by email.[^ch10-25][^ch10-24] In 2024, Prowten and colleagues ran two replications, with 111 and 160 people, measuring sharing on social media.[^ch10-24] Both failed to find any effect of incidental physical arousal on willingness to share.[^ch10-24]
 
-So the pattern in the newspaper data looks real, but the explanation is in doubt. Field evidence from video ads agrees that emotional content, especially positive emotions such as amusement, excitement, inspiration and warmth, gets shared more.[^ch10-26] Arousal can certainly change what people say they would do: in one study, sexual arousal had a strong effect on hypothetical judgments, including willingness to behave in morally questionable ways.[^ch10-27] But that is a different kind of arousal from reading an article.
+So the pattern looks real, but the explanation is in doubt. Field evidence from video ads agrees that emotional content, especially positive emotions such as amusement, excitement, inspiration and warmth, gets shared more.[^ch10-26] Arousal can certainly change what people say they would do: in one study, sexual arousal had a strong effect on hypothetical judgments, including willingness to behave in morally questionable ways.[^ch10-27] But that is a different kind of arousal.
 
 You'll see it in outrage posts that spread faster than calm explainers, and in awe-inspiring videos forwarded around the world.
 
@@ -339,7 +335,7 @@ Fear of missing out is a nagging worry that others might be having rewarding exp
 
 As a personality trait, FOMO is well measured, and it is strongly tied to the internet. A meta-analysis by Akbari and colleagues pooled 86 results from 55,134 people.[^ch10-60] People higher in FOMO reliably used the internet more, but the strength of the link varied widely across groups, from weak to strong.[^ch10-60]
 
-As a sales tactic, the evidence is much thinner. The verified commerce evidence is a single experiment by Good and Hyman, in which people read short scenarios with or without FOMO-laden appeals for a fun service or experience.[^ch10-59] The appeals could raise purchase intentions, by boosting the elation people expected to feel and their sense of looking good.[^ch10-59] But they could also lower intentions, by making people anticipate regret over the expense.[^ch10-59] In other words, the tactic can cut both ways. A message that whispers "everyone else is going" can also whisper "and you'll be sorry about the bill."
+As a sales tactic, the evidence is much thinner. The verified commerce evidence is a single experiment by Good and Hyman, in which people read short scenarios with or without FOMO-laden appeals for a fun service or experience.[^ch10-59] The appeals could raise purchase intentions, by boosting the elation people expected to feel and their sense of looking good.[^ch10-59] But they could also lower intentions, by making people anticipate regret over the expense.[^ch10-59] The tactic cuts both ways.
 
 That's one study, on intentions rather than real purchases. The tested evidence on related tactics lives elsewhere in this book: scarcity in Chapter 6 and deadlines in Chapter 9. False scarcity and fake urgency are treated as dark patterns, design tricks that push people into choices they wouldn't otherwise make, by several consumer regulators.
 
