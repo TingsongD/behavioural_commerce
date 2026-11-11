@@ -1,0 +1,349 @@
+{
+ "id": "PRC-32",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "What Price Endings Signal",
+  "display_subtitle": "Does .99 say 'bargain' and .00 say 'quality'?",
+  "scientific_name": "Price-ending image effects",
+  "aliases": [
+   "price ending signals",
+   "99-ending image",
+   "round-price quality signal",
+   "price-ending image effects"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-01",
+    "name": "Charm Pricing",
+    "relationship": "The same meta-analysis covers both; PRC-01 is the left-digit (level) effect."
+   },
+   {
+    "id": "PRC-02",
+    "name": "Round vs. precise prices",
+    "relationship": "Round prices and fluency."
+   },
+   {
+    "id": "PRC-03",
+    "name": "Price–quality inference",
+    "relationship": "The broader price-quality heuristic."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Prices ending in .99 do seem to say 'deal'. The popular idea that they also say 'cheap and low quality' isn't supported by the best evidence.",
+  "plain_definition": "Marketers often claim that $49.99 signals a discount while $50.00 signals quality. A large preregistered meta-analysis finds the first part holds modestly: just-below prices give a better price image. But it finds no effect at all on perceived product quality, and a later high-powered experiment agrees.",
+  "technical_definition": "Price-ending image effects are inferences consumers draw from a price's rightmost digits, chiefly that 9- or 99-endings signal a low price or discount and that round (00) endings signal quality.",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "Shoppers see 99-endings so often on sale items that the ending itself may come to mean 'discount'. The quality side of the claim is weaker: the meta-analysis shows no overall effect. Firms may still use round prices more for higher-quality goods, but that's a pattern in firm behaviour, not proof that endings change perceived quality.",
+  "sources": [
+   "10.1002/jcpy.1353",
+   "10.1287/mnsc.46.12.1617.12078"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/s0022-4359(96)90013-5",
+  "headline": "The catalogue experiment",
+  "who_when": "Robert Schindler and Thomas Kibarian, Journal of Retailing, 1996",
+  "what_they_did": "A controlled experiment with a direct-mail women's clothing retailer testing prices ending in 99 versus 00 (e.g. $29.99 vs $30.00).",
+  "what_they_found": [
+   "Using 99 endings led to increased consumer purchasing."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/jcpy.1353",
+   "short_name": "Meta-analysis of just-below vs. round prices",
+   "who_when": "Troll, Frankenbach, Friese & Loschelder, Journal of Consumer Psychology, 2024",
+   "setting": "Preregistered meta-analysis",
+   "design": "69 studies, 362 effect sizes",
+   "finding": "Just-below prices gave a more advantageous price image (g = 0.28) and had no effect on perceived product quality (g = 0.00). Effects overall were small and heterogeneous, and bias corrections suggest smaller, at times non-significant, true effects.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "k = 69 studies, N = 40,541",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Price image g = 0.28",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Perceived quality g = 0.00, p = 0.96",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The best available evidence: 'deal' signal yes, 'low quality' signal no."
+  },
+  {
+   "doi": "10.1080/00913367.2001.10673654",
+   "short_name": "Image communicated by 99 endings",
+   "who_when": "Schindler & Kibarian, Journal of Advertising, 2001",
+   "setting": "Controlled experiment with price ads",
+   "design": "Compared 99 with 00 endings in advertisements",
+   "finding": "99 endings increased the likelihood that a price was judged relatively low and as a discount, but had negative effects on quality image in ads from higher-quality retailers.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The quality-signal claim comes from studies like this one; the meta-analysis does not support it overall."
+  },
+  {
+   "doi": "10.3389/frbhe.2026.1828446",
+   "short_name": "High-powered preregistered test",
+   "who_when": "Escher, Troll, Henjes & Loschelder, Frontiers in Behavioral Economics, 2026",
+   "setting": "Online experiments",
+   "design": "Two preregistered experiments",
+   "finding": "Precise and just-below prices produced a better price image than round prices, but price endings did not reliably affect quality image or purchase intentions.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Total N = 729",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A newer, well-powered test agrees with the meta-analysis."
+  },
+  {
+   "doi": "10.1287/mnsc.46.12.1617.12078",
+   "short_name": "Round prices and quality signalling (theory)",
+   "who_when": "Stiving, Management Science, 2000",
+   "setting": "Theory, simulation and price data",
+   "design": "Signalling model plus empirical analysis of firms' prices",
+   "finding": "Firms using high prices to signal quality are more likely to set round prices, but price endings themselves are not necessarily quality signals; firms tend to use round prices more for higher-quality products.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why round prices cluster on premium goods without implying that endings change perceived quality."
+  },
+  {
+   "doi": "10.1086/209493",
+   "short_name": "Scanner data on price endings",
+   "who_when": "Stiving & Winer, Journal of Consumer Research, 1997",
+   "setting": "Scanner panel data, tuna and yogurt",
+   "design": "Choice models with level and image effects",
+   "finding": "Accounting for price-ending digits improved choice models, with evidence for both image effects and level effects.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Field evidence that endings matter in real purchases."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A preregistered meta-analysis (69 studies, N = 40,541) found just-below prices improve price image (g = 0.28)",
+   "doi": "10.1002/jcpy.1353",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "The same meta-analysis found no effect of just-below vs. round prices on perceived quality (g = 0.00)",
+   "doi": "10.1002/jcpy.1353",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Two preregistered experiments (N = 729) found price endings did not reliably affect quality image",
+   "doi": "10.3389/frbhe.2026.1828446",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Price image (seeming cheap or discounted) rather than quality is the outcome",
+    "doi": "10.1002/jcpy.1353",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Ads from higher-quality retailers (one experiment found 99 endings hurt quality image there)",
+    "doi": "10.1080/00913367.2001.10673654",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Perceived quality: no overall effect across 69 studies",
+    "doi": "10.1002/jcpy.1353",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "After publication-bias correction, true effects are smaller and at times non-significant",
+    "doi": "10.1002/jcpy.1353",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Prices ending in .99 make a product look low-quality.",
+   "reality": "A preregistered meta-analysis of 69 studies found no effect on perceived quality (g = 0.00), and a later preregistered experiment agreed.",
+   "doi": [
+    "10.1002/jcpy.1353",
+    "10.3389/frbhe.2026.1828446"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Round prices are a proven quality signal.",
+   "reality": "Firms do use round prices more for higher-quality goods, but the model behind this says endings themselves are not necessarily quality signals, and a later comment found 9-endings still prevail in a corrected model.",
+   "doi": [
+    "10.1287/mnsc.46.12.1617.12078",
+    "10.1287/mnsc.49.12.1753.25118"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Discount stores pricing at $x.99",
+   "Luxury brands pricing at round figures",
+   "Restaurant menus with whole-number prices"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "99-endings to signal value",
+   "Round prices for premium positioning (a convention, not a proven quality signal)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat a .99 ending as a marketing convention, not proof of a discount.",
+   "Judge quality from the product, not the price ending."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "Mixed: the 'signals a deal' part is supported (meta-analytic price image g = 0.28; field purchase effects), but the 'round signals quality' part is not supported by a preregistered meta-analysis (g = 0.00) or a high-powered preregistered replication, and bias-corrected effects are smaller and at times non-significant. Grade reflects the term as a combined claim; the price-image part alone would be B.",
+  "grade_for_readers": "The 'deal' signal is real but small; the 'quality' signal mostly isn't.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "C",
+    "basis": "downgraded: meta-analysis shows no quality effect (see docs/test-run-PRC-01.md)"
+   }
+  ],
+  "meta_analyses": [
+   "10.1002/jcpy.1353"
+  ],
+  "replications": [
+   "10.3389/frbhe.2026.1828446",
+   "10.1287/mnsc.49.12.1753.25118"
+  ],
+  "open_questions": [
+   "Under what conditions (if any) do round prices raise perceived quality, e.g. luxury categories?",
+   "Does the 'discount' image of 99-endings weaken as they become ubiquitous?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/s0022-4359(96)90013-5",
+   "apa": "Schindler, R. M., & Kibarian, T. M. (1996). Increased consumer sales response though use of 99-ending prices. Journal of Retailing, 72(2), 187–199.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1353",
+   "apa": "Troll, E. S., Frankenbach, J., Friese, M., & Loschelder, D. D. (2024). A meta‐analysis on the effects of just‐below versus round prices. Journal of Consumer Psychology, 34(2), 299–325.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00913367.2001.10673654",
+   "apa": "Schindler, R. M., & Kibarian, T. M. (2001). Image Communicated by the Use of 99 Endings in Advertised Prices. Journal of Advertising, 30(4), 95–99.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/frbhe.2026.1828446",
+   "apa": "Escher, Y. A., Troll, E. S., Henjes, M.-L., & Loschelder, D. D. (2026). How consumers evaluated precise, just-below, and round prices: evidence from two high-powered, preregistered experiments. Frontiers in Behavioral Economics, 5.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.46.12.1617.12078",
+   "apa": "Stiving, M. (2000). Price-Endings When Prices Signal Quality. Management Science, 46(12), 1617–1629.",
+   "tier": 1,
+   "role": "theory and field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.49.12.1753.25118",
+   "apa": "Shoemaker, R., Mitra, D., Chen, Y., & Essegaier, S. (2003). A Comment on “Price-Endings When Prices Signal Quality”. Management Science, 49(12), 1753–1758.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209493",
+   "apa": "Stiving, M., & Winer, R. S. (1997). An Empirical Analysis of Price Endings with Scanner Data. Journal of Consumer Research, 24(1), 57–67.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/jcpy.1353",
+   "why": "Open-access preregistered meta-analysis"
+  },
+  {
+   "doi": "10.3389/frbhe.2026.1828446",
+   "why": "Open-access preregistered experiments"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Troll et al. (2024) full text to see whether quality effects appear for specific moderators (e.g. luxury, high-quality retailers)",
+   "Read Schindler & Kibarian (1996) full text for the size of the sales increase before quoting"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

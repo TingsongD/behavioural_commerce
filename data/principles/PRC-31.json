@@ -1,0 +1,256 @@
+{
+ "id": "PRC-31",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Training Customers to Wait",
+  "display_subtitle": "How frequent sales lower the price people expect to pay",
+  "scientific_name": "Promotion-induced reference-price erosion (discount depth vs. frequency)",
+  "aliases": [
+   "promotion frequency effects",
+   "price expectations",
+   "promotion sensitivity",
+   "deal-to-deal shopping"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Promotion strategy",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-04",
+    "name": "Reference price",
+    "relationship": "Frequent promotions lower the reference price."
+   },
+   {
+    "id": "PRC-25",
+    "name": "Coupon / promo-code effects",
+    "relationship": "Promotion design."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Run sales often enough and customers start expecting the sale price, and wait for it.",
+  "plain_definition": "How often a brand is on promotion, and how deep the discounts are, changes the price customers expect to pay. Over years of data, shoppers became more price- and promotion-sensitive as promotions increased and advertising fell. But one long-run study found promotions have almost no permanent effect on sales, so the picture isn't one-sided.",
+  "technical_definition": "Promotion frequency and depth shape consumers' price and promotion expectations; frequent promotions can lower expected prices and increase long-run price and promotion sensitivity.",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "Shoppers form expectations from what they see. Frequent or deep discounts lower the price they expect, so the regular price starts to look like a loss, and a missing promotion feels like one too.",
+  "sources": [
+   "10.1177/002224379202900108",
+   "10.1177/002224379703400205"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224379202900108",
+  "headline": "Promotions change expectations",
+  "who_when": "Manohar Kalwani and Chi Kin Yim, Journal of Marketing Research, 1992",
+  "what_they_did": "A controlled experiment varying a brand's promotion frequency and discount depth, measuring the price consumers expected to pay.",
+  "what_they_found": [
+   "Both promotion frequency and discount depth significantly affected expected prices.",
+   "Only price changes outside a region around the expected price affected brand choice.",
+   "The absence of an expected promotion could affect choice, and losses loomed larger than gains."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/002224379703400205",
+   "short_name": "Eight years of panel data",
+   "who_when": "Mela, Gupta & Lehmann, Journal of Marketing Research, 1997",
+   "setting": "Panel data for a packaged good",
+   "design": "8 1/4 years of household panel data",
+   "finding": "Consumers became more price- and promotion-sensitive over time, consistent with reduced advertising and increased promotions.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Long-run evidence that heavy promotion trains customers."
+  },
+  {
+   "doi": "10.1287/mksc.18.1.1",
+   "short_name": "Advertising vs. promotion in the long run",
+   "who_when": "Jedidi, Mela & Gupta, Marketing Science, 1999",
+   "setting": "Packaged-good panel data",
+   "design": "Joint choice and quantity model over eight years",
+   "finding": "In the long term, advertising had a positive effect on brand equity while promotions had a negative effect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Promotions can erode what a brand can charge."
+  },
+  {
+   "doi": "10.1509/jmkr.39.4.421.19114",
+   "short_name": "Promotions have few permanent effects",
+   "who_when": "Pauwels, Hanssens & Siddarth, Journal of Marketing Research, 2002",
+   "setting": "Scanner panel data, storable and perishable products",
+   "design": "Persistence modelling",
+   "finding": "Permanent promotion effects were virtually absent for category incidence, brand choice and purchase quantity.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A counterweight: promotion effects on sales tend to wash out rather than permanently damage or help."
+  },
+  {
+   "doi": "10.1016/j.jretai.2005.10.001",
+   "short_name": "Meta-analysis of post-promotion preference",
+   "who_when": "DelVecchio, Henard & Freling, Journal of Retailing, 2006",
+   "setting": "Meta-analysis",
+   "design": "No abstract available",
+   "finding": "UNVERIFIED (no abstract available). A meta-analysis of how sales promotions affect post-promotion brand preference.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Read before use."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Promotions are frequent and deep",
+    "doi": "10.1177/002224379202900108",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Promotion increases while advertising falls over many years",
+    "doi": "10.1177/002224379703400205",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Permanent effects of promotions on sales components were virtually absent in one long-run scanner study",
+    "doi": "10.1509/jmkr.39.4.421.19114",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Every promotion permanently damages the brand.",
+   "reality": "A long-run scanner study found permanent promotion effects were virtually absent; the evidence for erosion comes mainly from price expectations and long-run sensitivity.",
+   "doi": "10.1509/jmkr.39.4.421.19114",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Waiting for the next sale at a retailer that always has one",
+   "'Black Friday' training shoppers to delay purchases"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Promotion calendars that limit frequency",
+   "Everyday low pricing vs. high-low pricing"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Track how often an item goes on sale before paying full price.",
+   "Don't let a fake 'regular' price make a frequent sale look special."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. If promotions are so frequent that the 'regular' price is rarely charged, 'was' price claims may become misleading (see PRC-04). Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 supporting studies (Kalwani & Yim 1992 experiment; Mela et al. 1997 and Jedidi et al. 1999 panel data), with partly conflicting field evidence (Pauwels et al. 2002) and a meta-analysis whose abstract was unavailable. Not A because field results are mixed on long-run effects.",
+  "grade_for_readers": "Good evidence that frequent promotions shift expectations; long-run sales damage is debated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "conflicting long-run field evidence found"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2005.10.001"
+  ],
+  "replications": [
+   "10.1509/jmkr.39.4.421.19114"
+  ],
+  "open_questions": [
+   "How do e-commerce price trackers and frequent online sales change expectations?",
+   "Do promotion-sensitivity effects hold across categories and decades?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224379202900108",
+   "apa": "Kalwani, M. U., & Yim, C. K. (1992). Consumer Price and Promotion Expectations: An Experimental Study. Journal of Marketing Research, 29(1), 90–100.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224379703400205",
+   "apa": "Mela, C. F., Gupta, S., & Lehmann, D. R. (1997). The Long-Term Impact of Promotion and Advertising on Consumer Brand Choice. Journal of Marketing Research, 34(2), 248–261.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.18.1.1",
+   "apa": "Jedidi, K., Mela, C. F., & Gupta, S. (1999). Managing Advertising and Promotion for Long-Run Profitability. Marketing Science, 18(1), 1–22.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.39.4.421.19114",
+   "apa": "Pauwels, K., Hanssens, D. M., & Siddarth, S. (2002). The Long-Term Effects of Price Promotions on Category Incidence, Brand Choice, and Purchase Quantity. Journal of Marketing Research, 39(4), 421–439.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2005.10.001",
+   "apa": "DelVecchio, D., Henard, D. H., & Freling, T. H. (2006). The effect of sales promotion on post-promotion brand preference: A meta-analysis. Journal of Retailing, 82(3), 203–213.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "abstract unavailable"
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read DelVecchio et al. (2006) meta-analysis full text (no abstract)",
+   "Mela et al. (1997) and Jedidi et al. (1999) share authors and data type; treat as one line of evidence when writing"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

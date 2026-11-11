@@ -1,0 +1,325 @@
+{
+ "id": "MOT-23",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Desire Versus Willpower",
+  "display_subtitle": "Why we buy what we later regret, and what actually helps",
+  "scientific_name": "Self-control and temptation (consumer self-control)",
+  "aliases": [
+   "time-inconsistent preferences",
+   "impulse buying",
+   "self-control failure",
+   "temptation bundling",
+   "ego depletion (disputed)"
+  ],
+  "naming_note": "Broad umbrella term; ego depletion is covered here as a disputed mechanism, not as an established effect."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Habits and self-control",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-24",
+    "name": "Licensing effect",
+    "relationship": "A past good deed can 'license' later indulgence."
+   },
+   {
+    "id": "MOT-14",
+    "name": "Habit formation",
+    "relationship": "Habits reduce the need for effortful self-control."
+   },
+   {
+    "id": "MOT-22",
+    "name": "Scarcity mindset",
+    "relationship": "Scarcity is proposed to make present-biased choices more likely."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "In the moment, desire can overpower our long-term plans; the trick is to shape the situation rather than rely on raw willpower.",
+  "plain_definition": "We often want different things now than we wanted when we planned ahead: the dessert, the impulse buy, the extra episode. Self-control is the struggle between that momentary desire and our longer-term goals. People with more self-control tend to behave better on average, and clever strategies, like only letting yourself listen to a gripping audiobook at the gym, can help.",
+  "technical_definition": "Consumer self-control concerns time-inconsistent preferences, where sudden increases in desire temporarily override long-term preferences; it is framed as a struggle between desire and willpower, with strategies that either reduce desire or overcome it through willpower (Hoch & Loewenstein, 1991).",
+  "word_count_target": 1400
+ },
+ "why_it_happens": {
+  "explanation": "Hoch and Loewenstein describe self-control as a tug-of-war between desire and willpower. Desire can spike suddenly, for example when a product is right in front of us, and temporarily override what we'd prefer in the long run. Baumeister proposed three causes of self-control failure: conflicting goals, failing to monitor our own behaviour, and depletion of a limited willpower 'resource'. The third idea, ego depletion, has not held up in large preregistered replications.",
+  "sources": [
+   "10.1086/208573",
+   "10.1086/338209",
+   "10.1177/1745691616652873",
+   "10.1177/0956797621989733"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/208573",
+  "headline": "Desire versus willpower",
+  "who_when": "Stephen Hoch and George Loewenstein, Journal of Consumer Research, 1991",
+  "what_they_did": "Developed a decision-theoretic model of consumer impatience based on reference points, and described the tactics consumers use to control themselves.",
+  "what_they_found": [
+   "The model explains sudden increases in desire for a product that can temporarily override long-term preferences.",
+   "Self-control strategies fall into two classes: those that reduce desire, and those that overcome desire through willpower."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Not needed for these claims; this is a conceptual paper."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s11747-019-00670-w",
+   "short_name": "Meta-analysis of impulse buying",
+   "who_when": "Iyer, Blut, Xiao & Grewal, Journal of the Academy of Marketing Science, 2020",
+   "setting": "Consumer impulse buying",
+   "design": "Meta-analysis of 231 samples and more than 75,000 consumers",
+   "finding": "Traits, motives, consumer resources (time, money) and marketing stimuli triggered impulse buying; self-control and mood mediated these effects, and many effects depended on the consumption context.",
+   "why_it_matters_for_readers": "Impulse buying comes from both who we are and what shops do."
+  },
+  {
+   "doi": "10.1177/1088868311418749",
+   "short_name": "Trait self-control predicts behaviour",
+   "who_when": "de Ridder et al., Personality and Social Psychology Review, 2012",
+   "setting": "Studies using self-control scales",
+   "design": "Meta-analysis of 102 studies (N = 32,648)",
+   "finding": "Self-control had a small-to-medium positive effect on behaviour, stronger for automatic than controlled behaviour.",
+   "why_it_matters_for_readers": "People high in self-control may succeed through good habits rather than constant resistance."
+  },
+  {
+   "doi": "10.1287/mnsc.2013.1784",
+   "short_name": "Temptation bundling at the gym",
+   "who_when": "Milkman, Minson & Volpp, Management Science, 2014",
+   "setting": "Gym members",
+   "design": "Field experiment: tempting audiobooks available only at the gym vs encouragement vs control",
+   "finding": "Gym visits initially rose 51% (full treatment) and 29% (intermediate) relative to control, though effects declined over time; 61% later chose to pay for gym-only audiobook access.",
+   "why_it_matters_for_readers": "Pairing a 'want' with a 'should' works, at least for a while."
+  },
+  {
+   "doi": "10.1177/1745691616652873",
+   "short_name": "Ego depletion fails to replicate",
+   "who_when": "Hagger et al., Perspectives on Psychological Science, 2016",
+   "setting": "23 laboratories",
+   "design": "Registered Replication Report (N = 2,141)",
+   "finding": "The ego-depletion effect was small with a confidence interval including zero (d = 0.04).",
+   "why_it_matters_for_readers": "The idea that willpower is a fuel tank that runs dry is not well supported."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Making gripping audiobooks available only at the gym initially increased gym visits by 51%",
+   "doi": "10.1287/mnsc.2013.1784",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A 23-lab replication (N = 2,141) found an ego-depletion effect of d = 0.04, indistinguishable from zero",
+   "doi": "10.1177/1745691616652873",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A 36-lab preregistered test (N = 3,531) found a nonsignificant depletion effect (d = 0.06)",
+   "doi": "10.1177/0956797621989733",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Impulse-buying meta-analysis: 231 samples, more than 75,000 consumers",
+   "doi": "10.1007/s11747-019-00670-w",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Self-control is linked to automatic behaviour (habits) rather than controlled behaviour",
+    "doi": "10.1177/1088868311418749",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Temptations are bundled with 'should' behaviours, at least initially",
+    "doi": "10.1287/mnsc.2013.1784",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Temptation bundling effects declined over time, particularly after a holiday break",
+    "doi": "10.1287/mnsc.2013.1784",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Self-control is assumed to run out after prior effort: large preregistered replications found little or no ego-depletion effect",
+    "doi": [
+     "10.1177/1745691616652873",
+     "10.1177/0956797621989733"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Willpower is a limited resource that runs out after you use it (ego depletion).",
+   "reality": "Two large multi-lab preregistered replications found effects close to zero (d = 0.04; d = 0.06).",
+   "doi": [
+    "10.1177/1745691616652873",
+    "10.1177/0956797621989733"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "People with good self-control constantly resist temptation.",
+   "reality": "Trait self-control was more strongly linked to automatic behaviour than controlled behaviour, consistent with good habits doing much of the work.",
+   "doi": "10.1177/1088868311418749",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Chocolate at the supermarket checkout",
+   "'Just one more episode'",
+   "Leaving your credit card at home to avoid impulse buys"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; marketing stimuli as impulse triggers are supported by Iyer et al. (2020)",
+  "points": [
+   "Impulse items at checkouts",
+   "Limited-time offers that spike desire",
+   "One-click purchasing that removes pauses"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance; the bundling tip is supported by Milkman et al. (2014)",
+  "tips": [
+   "Reduce desire by changing the situation (don't browse when bored; unsubscribe from sale emails).",
+   "Try temptation bundling: pair a treat with a chore you're putting off.",
+   "Add a delay before non-essential purchases."
+  ],
+  "evidence_note": "Only temptation bundling is tested in this record (a field experiment, with fading effects)."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Designs that remove friction for impulse purchases or exploit momentary desire overlap with dark patterns (e.g. false urgency).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analyses support links between self-control and behaviour (de Ridder et al. 2012) and the determinants of impulse buying (Iyer et al. 2020), plus a field experiment on temptation bundling (Milkman et al. 2014). Not A: these are mostly correlational, and the proposed depletion mechanism failed two multi-lab preregistered replications (Hagger et al. 2016; Vohs et al. 2021), which applies grade D to ego depletion specifically (should be its own watchlist entry if catalogued).",
+  "grade_for_readers": "The struggle between desire and willpower is well documented; the 'willpower runs out' explanation is not.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analyses and a field experiment; ego depletion failed RRRs"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s11747-019-00670-w",
+   "10.1177/1088868311418749"
+  ],
+  "replications": [
+   "10.1177/1745691616652873",
+   "10.1177/0956797621989733"
+  ],
+  "open_questions": [
+   "Which self-control strategies work best against commercial temptations in the field?",
+   "How durable are temptation-bundling effects?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/208573",
+   "apa": "Hoch, S. J., & Loewenstein, G. F. (1991). Time-inconsistent Preferences and Consumer Self-Control. Journal of Consumer Research, 17(4), 492–507.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/338209",
+   "apa": "Baumeister, R. F. (2002). Yielding to Temptation: Self‐Control Failure, Impulsive Purchasing, and Consumer Behavior. Journal of Consumer Research, 28(4), 670–676.",
+   "tier": 1,
+   "role": "theory (includes depletion account)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-019-00670-w",
+   "apa": "Iyer, G. R., Blut, M., Xiao, S. H., & Grewal, D. (2020). Impulse buying: a meta-analytic review. Journal of the Academy of Marketing Science, 48(3), 384–404.",
+   "tier": 1,
+   "role": "meta-analysis (impulse buying)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1088868311418749",
+   "apa": "de Ridder, D. T. D., Lensvelt-Mulders, G., Finkenauer, C., Stok, F. M., & Baumeister, R. F. (2012). Taking Stock of Self-Control. Personality and Social Psychology Review, 16(1), 76–99.",
+   "tier": 1,
+   "role": "meta-analysis (trait self-control)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2013.1784",
+   "apa": "Milkman, K. L., Minson, J. A., & Volpp, K. G. M. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. Management Science, 60(2), 283–299.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1745691616652873",
+   "apa": "Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., Anggono, C. O., Batailler, C., Birt, A. R., Brand, R., Brandt, M. J., Brewer, G., Bruyneel, S., Calvillo, D. P., Campbell, W. K., Cannon, P. R., Carlucci, M., Carruth, N. P., Cheung, T., Crowell, A., De Ridder, D. T. D., Dewitte, S., ... Zwienenberg, M. (2016). A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science, 11(4), 546–573.",
+   "tier": 1,
+   "role": "failed registered replication report (ego depletion)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797621989733",
+   "apa": "Vohs, K. D., Schmeichel, B. J., Lohmann, S., Gronau, Q. F., Finley, A. J., Ainsworth, S. E., Alquist, J. L., Baker, M. D., Brizi, A., Bunyi, A., Butschek, G. J., Campbell, C., Capaldi, J., Cau, C., Chambers, H., Chatzisarantis, N. L. D., Christensen, W. J., Clay, S. L., Curtis, J., ... Albarracín, D. (2021). A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect. Psychological Science, 32(10), 1566–1581.",
+   "tier": 1,
+   "role": "failed multisite preregistered test (ego depletion)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mnsc.2013.1784",
+   "why": "Open-access temptation-bundling field experiment"
+  },
+  {
+   "doi": "10.1177/1745691616652873",
+   "why": "Open-access ego-depletion replication"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Ego depletion should be flagged for the Replication watchlist (grade D) if it is catalogued separately; check with the coordinator whether another batch owns it",
+   "Baumeister (2002) is cited for the three causes of self-control failure; its depletion component is contradicted by Hagger et al. (2016) and Vohs et al. (2021)",
+   "Read Iyer et al. (2020) full text (open access) for effect sizes of specific marketing stimuli before quoting"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

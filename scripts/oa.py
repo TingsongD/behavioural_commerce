@@ -64,17 +64,35 @@ def _clean(s):
     return " ".join(re.sub(r"<[^>]+>", " ", s).split()) if s else None
 
 
+def _safe_get(url):
+    try:
+        return _get(url, retries=3)
+    except urllib.error.HTTPError as e:
+        if e.code in (400, 403, 414):
+            return None
+        raise
+
+
 def crossref(doi):
-    d = _get("https://api.crossref.org/works/" + urllib.parse.quote(doi))
-    return d["message"] if d else None
+    d = _safe_get("https://api.crossref.org/works/" + urllib.parse.quote(doi, safe=""))
+    if not d:
+        d = _safe_get("https://api.crossref.org/works?" + urllib.parse.urlencode({"filter": f"doi:{doi}", "rows": 1}))
+        items = (d or {}).get("message", {}).get("items", [])
+        return items[0] if items else None
+    return d["message"]
 
 
 def openalex(doi):
-    return _get("https://api.openalex.org/works/doi:" + urllib.parse.quote(doi))
+    w = _safe_get("https://api.openalex.org/works/doi:" + urllib.parse.quote(doi, safe=""))
+    if not w:
+        d = _safe_get("https://api.openalex.org/works?" + urllib.parse.urlencode({"filter": f"doi:{doi}", "per-page": 1}))
+        res = (d or {}).get("results", [])
+        w = res[0] if res else None
+    return w
 
 
 def notices(doi):
-    d = _get("https://api.crossref.org/works?" + urllib.parse.urlencode(
+    d = _safe_get("https://api.crossref.org/works?" + urllib.parse.urlencode(
         {"filter": f"updates:{doi}", "rows": 20, "select": "DOI,title,update-to,type"}))
     out = []
     for it in (d or {}).get("message", {}).get("items", []):
