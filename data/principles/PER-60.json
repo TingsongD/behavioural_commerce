@@ -1,0 +1,233 @@
+{
+ "id": "PER-60",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Does Sex Sell?",
+  "display_subtitle": "What the evidence says about sexy ads",
+  "scientific_name": "Sexual appeals in advertising",
+  "aliases": [
+   "sex sells",
+   "sexual appeals",
+   "sexual ad content",
+   "erotic appeals",
+   "sex in advertising"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-06",
+    "name": "Arousal effects",
+    "relationship": "Sexual content is arousing, which captures attention but can crowd out the brand."
+   },
+   {
+    "id": "ATT-05",
+    "name": "Cognitive load",
+    "relationship": "Attention spent on the sexual content is not spent on the brand."
+   },
+   {
+    "id": "PER-14",
+    "name": "Repetition & wear-out",
+    "relationship": "Another ad-execution factor with modest effects."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Sexy ads get noticed and remembered, but people don't remember the brand better, like it more or want to buy it more.",
+  "plain_definition": "The old slogan says sex sells. Two meta-analyses of advertising experiments suggest it mostly sells the ad, not the product: people remember a sexy ad better, but not the brand, and they tend to like the brand slightly less. Men tend to rate sexy ads more positively than women do.",
+  "technical_definition": "Experimental evidence on sexual content in ads shows positive effects on ad recognition and recall but null effects on brand memory and purchase intention and a small negative effect on brand attitude; effects become more negative as intensity increases.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Sexual cues are emotionally arousing and grab attention, which demands cognitive resources and can leave less for processing the brand (Lull & Bushman, 2015). The ad is remembered; the brand isn't (Wirtz, Sparks & Zimbres, 2018).",
+  "sources": [
+   "10.1037/bul0000018",
+   "10.1080/02650487.2017.1334996"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/bul0000018",
+  "headline": "Do sex and violence sell?",
+  "who_when": "Robert Lull and Brad Bushman, Psychological Bulletin, 2015",
+  "what_they_did": "Meta-analysed 53 experiments with 8,489 participants on sexual and violent media and ads and their effects on brand memory, brand attitudes and buying intentions.",
+  "what_they_found": [
+   "Brands advertised with sexual ads were evaluated less favourably than brands in neutral ads.",
+   "There were no significant effects of sexual ads on memory or buying intentions.",
+   "As the intensity of sexual content increased, memory, attitudes and buying intentions decreased.",
+   "Violence and sex never helped and often hurt ad effectiveness."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes and bias analyses."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/02650487.2017.1334996",
+   "short_name": "Ad memory up, brand memory flat",
+   "who_when": "Wirtz, Sparks & Zimbres, International Journal of Advertising, 2018",
+   "setting": "Experiments testing sexual appeals in ads",
+   "design": "Meta-analysis",
+   "finding": "Sexual appeals increased ad recognition and recall (d = .38) but not brand recognition and recall (d = .09). They had no effect on attitude to the ad overall (d = −0.07), a small negative effect on brand attitude (d = −.22) and no effect on purchase intention (d = .01). Men rated sexy ads more positively (d = .27) and women more negatively (d = −.38).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Gives precise numbers for the 'sex sells' myth."
+  },
+  {
+   "doi": "10.1037/bul0000018",
+   "short_name": "The sex-and-violence meta-analysis",
+   "who_when": "Lull & Bushman, Psychological Bulletin, 2015",
+   "setting": "53 experiments, 8,489 participants",
+   "design": "Meta-analysis",
+   "finding": "Sexual ads lowered brand evaluations and had no significant effect on memory or buying intentions; more intense sexual content was worse. Congruent media and ad content (e.g. a violent ad in a violent programme) improved memory and buying intentions.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An independent meta-analysis reaching the same conclusion."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Sexy ads: ad recall up (d = .38), brand recall flat (d = .09), purchase intention unchanged (d = .01)",
+   "doi": "10.1080/02650487.2017.1334996",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Small negative effect of sexual appeals on brand attitude (d = −.22)",
+   "doi": "10.1080/02650487.2017.1334996",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Meta-analysis of 53 experiments and 8,489 participants: sex and violence never helped ad effectiveness",
+   "doi": "10.1037/bul0000018",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Outcome is memory for the ad itself (not the brand)",
+    "doi": "10.1080/02650487.2017.1334996",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Audience is male (more positive ad evaluations)",
+    "doi": "10.1080/02650487.2017.1334996",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Audience is female (more negative ad evaluations)",
+    "doi": "10.1080/02650487.2017.1334996",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Sexual content is more intense",
+    "doi": "10.1037/bul0000018",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Sex sells.",
+   "reality": "Across experiments, sexual appeals did not raise purchase intention (d = .01) and slightly lowered brand attitudes (d = −.22).",
+   "doi": "10.1080/02650487.2017.1334996",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Fragrance and fashion ads with nudity",
+   "Fast-food ads using suggestive imagery",
+   "Influencer posts relying on sex appeal"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Using sexual imagery to win attention in cluttered media (common practice)",
+   "Matching ad tone to programme content (supported by the congruence finding)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When an ad grabs you with sex appeal, ask what it actually told you about the product."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Advertising codes in many countries restrict sexualised and objectifying ads (e.g. UK ASA rules on harmful gender stereotypes). This is a matter of standards rather than of deception.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two independent meta-analyses agree (Wirtz et al. 2018; Lull & Bushman 2015). Not A: evidence is from experiments, not field or sales data, and bias-corrected estimates were not verified.",
+  "grade_for_readers": "Strong lab evidence that sexy ads don't sell the brand better; there is little real-world sales data.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/02650487.2017.1334996",
+   "10.1037/bul0000018"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do the lab null effects on purchase hold in real campaigns with sales data?",
+   "Does sex appeal work better for product categories where it is relevant (e.g. fragrance)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/bul0000018",
+   "apa": "Lull, R. B., & Bushman, B. J. (2015). Do sex and violence sell? A meta-analytic review of the effects of sexual and violent media and ad content on memory, attitudes, and buying intentions.. Psychological Bulletin, 141(5), 1022–1048.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/02650487.2017.1334996",
+   "apa": "Wirtz, J. G., Sparks, J. V., & Zimbres, T. M. (2018). The effect of exposure to sexual appeals in advertisements on memory, attitude, and purchase intention: a meta-analytic review. International Journal of Advertising, 37(2), 168–198.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/bul0000018",
+   "why": "The Psychological Bulletin meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read both meta-analyses for publication-bias analyses and product-relevance moderators",
+   "Search for field/sales evidence on sexual appeals"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

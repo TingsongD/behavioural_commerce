@@ -1,0 +1,207 @@
+{
+ "id": "CMP-60",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Ask for One First",
+  "display_subtitle": "How asking about a single person raises donations for many",
+  "scientific_name": "Unit asking",
+  "aliases": [
+   "unit asking",
+   "unit-asking effect",
+   "single-unit anchor donation request"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Compliance techniques",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-27",
+    "name": "Scope insensitivity",
+    "relationship": "Unit asking works by exploiting, then correcting, scope insensitivity."
+   },
+   {
+    "id": "HEU-28",
+    "name": "Identifiable victim effect",
+    "relationship": "The authors distinguish unit asking from it."
+   },
+   {
+    "id": "CMP-01",
+    "name": "Foot-in-the-door",
+    "relationship": "Also a two-step request, but a different mechanism."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Asking people first how much they would give to help one person, then asking for a donation for the whole group, raises what they give.",
+  "plain_definition": "Our gut reaction to helping 'one child' and 'a hundred children' is similar, so we tend to give too little for big groups. Unit asking uses this: first ask a hypothetical question about helping one person, then ask for a real donation for all of them. Having named an amount for one, people feel they should give more for many.",
+  "technical_definition": "A solicitation method in which donors first state a hypothetical amount for one unit of need and then decide on a donation for multiple units; it increases giving because donors are initially scope-insensitive but subsequently scope-consistent.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "People are insensitive to the number of beneficiaries when judging in isolation, but once they have committed to a figure for one, they want their later donation for many to be consistent with it (Hsee et al., 2013).",
+  "sources": [
+   "10.1177/0956797613482947"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/0956797613482947",
+  "headline": "Unit asking",
+  "who_when": "Christopher Hsee, Jiao Zhang, Zoe Lu and Fei Xu, Psychological Science, 2013",
+  "what_they_did": "Tested the method in real fund-raisers and in scenario studies.",
+  "what_they_found": [
+   "Asking donors for a hypothetical amount for one needy person before asking for all of them greatly increased donations.",
+   "The effect differs from foot-in-the-door and identifiable-victim effects; it arises because donors are initially scope-insensitive and subsequently scope-consistent.",
+   "It works for paper-based and web-based fund-raisers."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sizes of the increases and the real fund-raiser settings."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0956797613482947",
+   "short_name": "Real fund-raisers",
+   "who_when": "Hsee, Zhang, Lu & Xu, Psychological Science, 2013",
+   "setting": "Real paper-based and web-based fund-raisers plus scenario studies",
+   "design": "Field fund-raisers and experiments",
+   "finding": "Merely asking donors to indicate a hypothetical amount for helping one needy person before deciding how much to give for all of them greatly increased donations for the group.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the method works with real money, not just in hypothetical scenarios."
+  },
+  {
+   "doi": "10.1017/s1930297500008184",
+   "short_name": "Large-scale replication",
+   "who_when": "Karlsson, Hellström, Moche & Västfjäll, Judgment and Decision Making, 2020",
+   "setting": "Donations for children (original), animals and the environment",
+   "design": "Large 2 × 3 between-subjects replication and extension",
+   "finding": "Unit asking increased donations across all three domains.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An independent team confirmed the effect and extended it beyond the original cause."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A large replication found unit asking raised donations for children, animals and the environment",
+   "doi": "10.1017/s1930297500008184",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Requests for many beneficiaries where donors would otherwise be scope-insensitive",
+    "doi": "10.1177/0956797613482947",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Conditions where it fails have not been verified in the abstracts checked",
+    "doi": "10.1017/s1930297500008184",
+    "provenance": "editorial"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Unit asking is just the foot-in-the-door technique.",
+   "reality": "The authors show it works through scope insensitivity then scope consistency, not through a small initial commitment.",
+   "doi": "10.1177/0956797613482947",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'How much would you give to feed one child for a month?' before a group appeal",
+   "Crowdfunding pages that price one unit of help"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Fund-raisers and charities using one-unit questions before the main ask (as tested)",
+   "Possible uses in auctions and budget proposals suggested by the authors (untested here)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Decide your total charity budget first, then allocate it, rather than responding to each framing."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful and transparent. It changes framing, not information; the hypothetical first question should not be presented as a commitment.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Hsee et al. 2013, including real fund-raisers; Karlsson et al. 2020, independent large-scale replication). Not A: no meta-analysis, and field evidence comes from one team's fund-raisers.",
+  "grade_for_readers": "Replicated by an independent team; real-world tests are still few.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1017/s1930297500008184"
+  ],
+  "open_questions": [
+   "Does unit asking work in large online fund-raising campaigns run by charities?",
+   "Does it transfer to commercial settings such as bundles or subscriptions?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/0956797613482947",
+   "apa": "Hsee, C. K., Zhang, J., Lu, Z. Y., & Xu, F. (2013). Unit Asking. Psychological Science, 24(9), 1801–1808.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s1930297500008184",
+   "apa": "Karlsson, H., Hellström, S., Moche, H., & Västfjäll, D. (2020). Unit Asking — a method for increasing donations: A replication and extension. Judgment and Decision Making, 15(6), 989–993.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1017/s1930297500008184",
+   "why": "Open access replication"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Hsee et al. (2013) full text for effect sizes and fund-raiser details",
+   "Search for field tests by charities and for failed replications"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

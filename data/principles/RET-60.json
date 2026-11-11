@@ -1,0 +1,224 @@
+{
+ "id": "RET-60",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Double Jeopardy",
+  "display_subtitle": "Why small brands lose twice",
+  "scientific_name": "Double jeopardy law (brand loyalty)",
+  "aliases": [
+   "double jeopardy",
+   "law of double jeopardy",
+   "Ehrenberg's law",
+   "small brands fewer and less loyal buyers"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & loyalty",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-15",
+    "name": "Mere exposure effect",
+    "relationship": "Familiarity is one proposed reason big brands are bought more often."
+   },
+   {
+    "id": "RET-04",
+    "name": "Loyalty programme design",
+    "relationship": "Loyalty schemes try to raise purchase frequency; double jeopardy limits how far that can go."
+   },
+   {
+    "id": "HEU-44",
+    "name": "Brands as shortcuts",
+    "relationship": "Big brands are the easiest shortcuts."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Smaller brands have fewer buyers, and those buyers are also slightly less loyal, so brands grow mainly by winning more customers rather than more loyalty.",
+  "plain_definition": "In almost every product category, a small brand has far fewer buyers than a big one, and its buyers also buy it a bit less often. This pattern is so regular that marketers call it a law. It suggests that loyalty mostly follows size, not the other way round.",
+  "technical_definition": "An empirical regularity whereby, within a category and time period, brands with lower penetration also have somewhat lower average purchase frequency (and related loyalty measures) among their buyers.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Several theories account for it (reviewed by Ehrenberg, Goodhardt & Barwise, 1990). A common explanation is statistical and attentional: a small brand is less familiar and less available, so fewer people buy it, and even its buyers are more likely to buy rival brands too (author summary; full text needed).",
+  "sources": [
+   "10.1177/002224299005400307"
+  ],
+  "provenance": "editorial"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224299005400307",
+  "headline": "Double jeopardy revisited",
+  "who_when": "Andrew Ehrenberg, Gerald Goodhardt and Patrick Barwise, Journal of Marketing, 1990",
+  "what_they_did": "Reviewed the wide range of empirical evidence for double jeopardy, the theories that explain it, exceptions and practical implications.",
+  "what_they_found": [
+   "A small brand typically has far fewer buyers than a larger brand, and its buyers tend to buy it less often.",
+   "The pattern is an instance of a widespread phenomenon across many settings."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The datasets reviewed and the known exceptions."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.ausmj.2017.10.009",
+   "short_name": "Fifty years on",
+   "who_when": "Graham, Bennett, Franke, Henfrey & Nagy-Hamada, Australasian Marketing Journal, 2017",
+   "setting": "Long-run continuous buying, emerging markets, capital purchases and house-of-brands strategies",
+   "design": "32 differentiated replications",
+   "finding": "Across 32 differentiated replications, some over thirty-five years apart, they found no boundary condition to double jeopardy, and validated a simple approximation for predicting behavioural brand loyalty.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the pattern holds well beyond groceries."
+  },
+  {
+   "doi": "10.1016/j.ausmj.2017.10.008",
+   "short_name": "Measured in money",
+   "who_when": "Dawes, Bond, Hartnett & Sharp, Australasian Marketing Journal, 2017",
+   "setting": "Thirteen consumer goods categories",
+   "design": "Analysis of spend per buyer",
+   "finding": "Double jeopardy held for spending: smaller brands had fewer buyers who spent somewhat less on the brand, and there was no relationship between brand share and average price.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Big brands don't escape the pattern by charging more."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "32 differentiated replications found no boundary condition to double jeopardy",
+   "doi": "10.1016/j.ausmj.2017.10.009",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Measured by purchase frequency within a period, the classic measure",
+    "doi": "10.1177/002224299005400307",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Also holds for spend per buyer across thirteen categories",
+    "doi": "10.1016/j.ausmj.2017.10.008",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Known exceptions and deviations exist (e.g. niche brands); details need the full text",
+    "doi": "10.1177/002224299005400307",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Small brands survive by having a fiercely loyal core of customers.",
+   "reality": "Typically the reverse: smaller brands have fewer buyers who are also slightly less loyal.",
+   "doi": [
+    "10.1177/002224299005400307",
+    "10.1016/j.ausmj.2017.10.008"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A niche soft drink bought occasionally even by its fans",
+   "Supermarket own brands versus leading brands in loyalty figures"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Setting growth targets on penetration (more buyers) rather than loyalty alone (implication drawn in this literature)",
+   "Benchmarking loyalty metrics against brand size before judging a loyalty programme (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If a brand seems to have 'loyal' fans, remember that size usually drives loyalty, not the other way round (author framing).",
+   "Loyalty programmes tied to big brands may reward habits you would have had anyway."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "A market regularity, not a persuasion tactic; no regulatory issue.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field data sets with consistent results (Ehrenberg et al. 1990 review of extensive evidence; Graham et al. 2017, 32 replications; Dawes et al. 2017, thirteen categories). Caveat: much of the evidence comes from one research school (Ehrenberg-Bass and colleagues).",
+  "grade_for_readers": "One of the most consistent patterns in real market data.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "A",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does double jeopardy hold for direct-to-consumer and subscription brands online?",
+   "Which psychological mechanism best explains it?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224299005400307",
+   "apa": "Ehrenberg, A. S. C., Goodhardt, G. J., & Barwise, T. P. (1990). Double Jeopardy Revisited. Journal of Marketing, 54(3), 82–91.",
+   "tier": 1,
+   "role": "origin (review)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ausmj.2017.10.009",
+   "apa": "Graham, C., Bennett, D., Franke, K., Henfrey, C. L., & Nagy-Hamada, M. (2017). Double Jeopardy – 50 Years On. Reviving a Forgotten Tool that Still Predicts Brand Loyalty. Australasian Marketing Journal, 25(4), 278–287.",
+   "tier": 1,
+   "role": "field evidence (replications)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ausmj.2017.10.008",
+   "apa": "Dawes, J., Bond, A., Hartnett, N., & Sharp, B. (2017). Does Double Jeopardy Apply Using Average Spend per Buyer as the Loyalty Metric?. Australasian Marketing Journal, 25(4), 261–268.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.ausmj.2017.10.009",
+   "why": "Open access; fifty years of replications"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Ehrenberg, Goodhardt & Barwise (1990) full text for the explanations and known exceptions; the why_it_happens mechanism is author summary",
+   "Find a double-jeopardy test from outside the Ehrenberg-Bass/Ehrenberg research school to confirm independence (e.g. Bandyopadhyay et al. 2005; Chaudhuri 1995, not checked)",
+   "Note: double jeopardy is a market regularity rather than a psychological bias; confirm the book wants it in this catalog"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
