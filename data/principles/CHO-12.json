@@ -1,0 +1,320 @@
+{
+ "id": "CHO-12",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Just a Reminder",
+  "display_subtitle": "How a well-timed nudge rescues good intentions from forgetfulness",
+  "scientific_name": "Reminders (prompts)",
+  "aliases": [
+   "prompts",
+   "reminder messages",
+   "text-message reminders",
+   "cues to action"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & timing",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-13",
+    "name": "Implementation intentions",
+    "relationship": "Planning prompts often ride along with reminders."
+   },
+   {
+    "id": "CHO-14",
+    "name": "Commitment devices",
+    "relationship": "Reminders help people keep commitments they made."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Many good intentions fail simply because we forget; a short, timely message can bring them back to the top of the mind.",
+  "plain_definition": "A reminder is a message that arrives near the moment of action and points to something people already intend to do. Reminders increase saving, vaccinations and enrolments, though the effects are usually modest and a generic 'you left something in your cart' message may not work.",
+  "technical_definition": "Communications that increase the salience of a pending, already-intended action at or near the time it can be taken, without changing its incentives.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Attention is limited, so future plans compete with everyday demands and get forgotten. Karlan and colleagues model undersaving as limited attention to upcoming expenses, which reminders correct. Messages tied to the person's own goals work better than generic ones.",
+  "sources": [
+   "10.1287/mnsc.2015.2296"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mnsc.2015.2296",
+  "headline": "Bank reminders to savers",
+  "who_when": "Karlan, McConnell, Mullainathan & Zinman, Management Science, 2016",
+  "what_they_did": "Field experiments with three banks sent reminder messages to clients who had recently opened commitment savings accounts.",
+  "what_they_found": [
+   "Reminders increased the share of clients reaching their savings goals.",
+   "Messages mentioning both the savings goal and the financial incentive were especially effective.",
+   "Gain versus loss framing made no significant difference, and extra late reminders added nothing."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes by bank and message type"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.2101165118",
+   "short_name": "Flu-shot text megastudy",
+   "who_when": "Milkman et al., PNAS, 2021",
+   "setting": "Patients with upcoming primary-care appointments",
+   "design": "Field experiment (N = 47,306) testing 19 text-message nudges",
+   "finding": "Texts sent before a primary-care visit boosted vaccination rates by an average of 5%; the best message reminded patients twice that a flu shot was reserved for them.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Average 5% boost in vaccination",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Simple reminders work at scale in health."
+  },
+  {
+   "doi": "10.1257/aer.20190823",
+   "short_name": "Health-insurance deadline",
+   "who_when": "Domurat, Menashe & Yin, American Economic Review, 2021",
+   "setting": "California's health-insurance marketplace",
+   "design": "Field experiment with letters to 87,000 households",
+   "finding": "Reminders about the enrolment deadline raised enrolment by 1.3 percentage points (16 percent).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "+1.3 percentage points (16%) enrolment",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Small absolute effects can still matter for large populations."
+  },
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "short_name": "Abandoned online carts",
+   "who_when": "Luo, Wang, Wu & Moriguchi, Manufacturing & Service Operations Management, 2025",
+   "setting": "An online retailer's retargeting of shoppers who left without buying",
+   "design": "Field experiment",
+   "finding": "Simple product reminders did not significantly increase purchases, whereas retargeting with free-shipping or free-return offers did.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "In shopping, a bare reminder may not be enough."
+  },
+  {
+   "doi": "10.1186/s13643-019-1054-0",
+   "short_name": "Text reminders for childhood vaccination",
+   "who_when": "Mekonnen et al., Systematic Reviews, 2019",
+   "setting": "Childhood immunisation programmes",
+   "design": "Systematic review and meta-analysis",
+   "finding": "Pooled evidence on text-message reminders for routine childhood vaccination; the Harbord test found no evidence of publication bias.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows reminder effects in health are not just a product of selective publication."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Text reminders before a doctor's visit raised flu vaccination by an average of 5% across 47,306 patients",
+   "doi": "10.1073/pnas.2101165118",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Deadline reminders raised health-insurance enrolment by 1.3 percentage points (16 percent)",
+   "doi": "10.1257/aer.20190823",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Messages mention the person's own goal and the financial incentive",
+    "doi": "10.1287/mnsc.2015.2296",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The message frames the action as already reserved for the person and comes from an expected source",
+    "doi": "10.1073/pnas.2101165118",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Additional late reminders: no additive effect",
+    "doi": "10.1287/mnsc.2015.2296",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Generic product reminders to online shoppers who abandoned a cart",
+    "doi": "10.1287/msom.2024.0779",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Surprising, casual or interactive messages performed worse",
+    "doi": "10.1073/pnas.2101165118",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Cart-abandonment reminders recover lots of sales.",
+   "reality": "In a field experiment, simple product reminders did not significantly increase purchases; offers addressing risk (free returns, free shipping) did.",
+   "doi": "10.1287/msom.2024.0779",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "More reminders are always better.",
+   "reality": "Additional late reminders had no additive effect on savings.",
+   "doi": "10.1287/mnsc.2015.2296",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Appointment texts from dentists and doctors",
+   "Bill-due notifications",
+   "Subscription renewal emails",
+   "'You left something in your basket' emails"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Replenishment and back-in-stock alerts",
+   "Cart-abandonment emails (field evidence suggests offers work better than bare reminders)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Use reminders for your own goals: calendar alerts for savings transfers or renewals.",
+   "Treat shopping reminders as advertising, not as information you need."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Reminders are low-risk; marketing reminders are subject to consent rules for email and SMS.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field experiments with consistent positive effects (three-bank savings experiments, Karlan et al. 2016; 87,000-household insurance experiment, Domurat et al. 2021; 47,306-patient megastudy, Milkman et al. 2021). A commerce field experiment finds bare reminders ineffective for abandoned carts (Luo et al. 2025), noted as a boundary condition.",
+  "grade_for_readers": "Strong evidence in savings and health; effects are modest, and plain shopping reminders may not work.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 verified from abstracts; commerce null added"
+   }
+  ],
+  "meta_analyses": [
+   "10.1186/s13643-019-1054-0"
+  ],
+  "replications": [
+   "10.1073/pnas.2101165118",
+   "10.1257/aer.20190823"
+  ],
+  "open_questions": [
+   "Why do reminders work for savings and health but not, in one study, for abandoned carts?",
+   "Do effects fade as people receive more automated messages?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mnsc.2015.2296",
+   "apa": "Karlan, D., McConnell, M., Mullainathan, S., & Zinman, J. (2016). Getting to the Top of Mind: How Reminders Increase Saving. Management Science, 62(12), 3393–3411.",
+   "tier": 1,
+   "role": "origin (field experiments)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.euroecorev.2014.07.007",
+   "apa": "Altmann, S., & Traxler, C. (2014). Nudges at the dentist. European Economic Review, 72, 19–38.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1073/pnas.2101165118",
+   "apa": "Milkman, K. L., Patel, M. S., Gandhi, L., Graci, H. N., Gromet, D. M., Ho, H., Kay, J. S., Lee, T. W., Akinola, M., Beshears, J., Bogard, J. E., Buttenheim, A., Chabris, C. F., Chapman, G. B., Choi, J. J., Dai, H., Fox, C. R., Goren, A., Hilchey, M. D., ... Duckworth, A. L. (2021). A megastudy of text-based nudges encouraging patients to get vaccinated at an upcoming doctor’s appointment. Proceedings of the National Academy of Sciences, 118(20), e2101165118.",
+   "tier": 1,
+   "role": "field experiment (megastudy)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2527439122",
+   "apa": " (2025). Correction to Supporting Information for Milkman et al., A megastudy of text-based nudges encouraging patients to get vaccinated at an upcoming doctor’s appointment. Proceedings of the National Academy of Sciences, 122(43), e2527439122.",
+   "tier": 1,
+   "role": "correction notice",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.20190823",
+   "apa": "Domurat, R., Menashe, I., & Yin, W. (2021). The Role of Behavioral Frictions in Health Insurance Marketplace Enrollment and Risk: Evidence from a Field Experiment. American Economic Review, 111(5), 1549–1574.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "apa": "Luo, X., Wang, L., Wu, Q., & Moriguchi, T. (2025). From Stopping to Shopping: A Field Experiment on Free Return and Free Shipping Retargeting Policies in Online Retail Operations. Manufacturing & Service Operations Management, 27(4), 1224–1241.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1186/s13643-019-1054-0",
+   "apa": "Mekonnen, Z. A., Gelaye, K. A., Were, M. C., Gashu, K. D., & Tilahun, B. C. (2019). Effect of mobile text message reminders on routine childhood vaccination: a systematic review and meta-analysis. Systematic Reviews, 8(1), 154.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.2101165118",
+   "why": "Open-access megastudy of text reminders"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Altmann & Traxler (2014) has no abstract; read before citing its dentist-reminder effect sizes",
+   "Mekonnen et al. (2019): pooled risk ratio is missing from the truncated abstract; extract from full text",
+   "A 2025 correction to the Supporting Information of Milkman et al. (2021) exists (10.1073/pnas.2527439122): check whether it changes reported results",
+   "Luo et al. (2025): confirm sample size and that 'product reminders' is the bare-reminder arm"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

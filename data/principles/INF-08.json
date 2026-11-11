@@ -1,0 +1,236 @@
+{
+ "id": "INF-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Contrast Effect",
+  "display_subtitle": "Why the same thing looks different depending on what came before",
+  "scientific_name": "Contrast effect (perceptual contrast principle)",
+  "aliases": [
+   "contrast principle",
+   "sequential contrast",
+   "perceptual contrast"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Context effects",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "Anchoring pulls judgments toward a prior number; contrast pushes them away from it."
+   },
+   {
+    "id": "VAL-02",
+    "name": "Reference dependence",
+    "relationship": "Contrast is one way a reference point shifts."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We judge things against whatever we just saw, so an ordinary option can look great after a bad one, and worse after a great one.",
+  "plain_definition": "Our judgments are relative. After seeing something expensive, a moderate price looks cheap; after meeting someone very attractive, the next person seems less so. The contrast effect shows up even among professional investors.",
+  "technical_definition": "A bias in which the perceived value of a stimulus is shifted away from the value of a previously encountered stimulus, so a prior high value makes the current one seem lower and vice versa.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Perception works by comparison. Hartzmark and Shue show the effect is an error of perception rather than of expectations: investors perceive today's earnings news as better if yesterday's was bad. Bhargava and Fisman found it confined to recent comparisons, consistent with a perceptual error rather than learning.",
+  "sources": [
+   "10.1111/jofi.12685",
+   "10.1162/rest_a_00416"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/j.1468-0297.2006.01052.x",
+  "headline": "Movers and their old rents",
+  "who_when": "Uri Simonsohn and George Loewenstein, The Economic Journal, 2006",
+  "what_they_did": "Followed 928 people who moved between US cities (PSID data) and compared what they spent on rent with prices in the city they came from.",
+  "what_they_found": [
+   "Movers from more expensive cities rented pricier apartments than movers from cheaper cities.",
+   "Over time they adjusted to local prices, countering the initial effect.",
+   "Unobserved wealth, taste and imperfect information were ruled out as explanations."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Size of the rent difference."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/jofi.12685",
+   "short_name": "Earnings news",
+   "who_when": "Hartzmark & Shue, Journal of Finance, 2018",
+   "setting": "Stock markets",
+   "design": "Analysis of market reactions to company earnings announcements",
+   "finding": "Investors perceive earnings news as more impressive if yesterday's earnings surprise was bad, and less impressive if yesterday's was good, distorting prices in sophisticated, liquid markets.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Even professionals fall for contrast."
+  },
+  {
+   "doi": "10.1162/rest_a_00416",
+   "short_name": "Speed dating",
+   "who_when": "Bhargava & Fisman, Review of Economics and Statistics, 2014",
+   "setting": "Speed-dating events",
+   "design": "Quasi-experimental analysis of sequential dating decisions",
+   "finding": "A more attractive previous partner reduced the chance of saying yes to the next one; the effect was confined to recent interactions, driven almost entirely by men, and partly faded with experience.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows the sequence of options shapes real choices."
+  },
+  {
+   "doi": "10.1111/j.1468-0297.2006.01052.x",
+   "short_name": "Housing demand",
+   "who_when": "Simonsohn & Loewenstein, The Economic Journal, 2006",
+   "setting": "US housing",
+   "design": "Panel data on 928 movers",
+   "finding": "Movers from expensive cities rented pricier apartments, then readjusted over time.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "928 movers",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Prices we've seen before shape what we're willing to pay."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Among 928 movers, those coming from pricier cities rented pricier apartments in their new city",
+   "doi": "10.1111/j.1468-0297.2006.01052.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The comparison was recent",
+    "doi": "10.1162/rest_a_00416",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The current option is of moderate quality",
+    "doi": "10.1162/rest_a_00416",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "With accumulated experience the effect partly fades",
+    "doi": "10.1162/rest_a_00416",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "After people get used to new local prices",
+    "doi": "10.1111/j.1468-0297.2006.01052.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Contrast effects only fool inexperienced shoppers.",
+   "reality": "They distort prices in sophisticated, liquid financial markets.",
+   "doi": "10.1111/jofi.12685",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A £60 shirt seeming cheap after looking at £200 jackets",
+   "A mild day feeling warm after a cold spell"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Showing a premium option first so the mid-tier looks reasonable (illustrative; not directly tested in these studies)",
+   "Selling accessories after a large purchase (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare options with your budget, not with the last thing you saw.",
+   "When you move or switch markets, check local prices before committing."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Order of presentation is lawful; it becomes problematic only when combined with fake reference prices (see PRC-04).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Hartzmark & Shue 2018, stock-market reactions; Simonsohn & Loewenstein 2006, 928 movers' housing spending; Bhargava & Fisman 2014, speed-dating decisions). The specific sales tactic of 'premium first' is not directly tested in these studies.",
+  "grade_for_readers": "Strong real-world evidence for contrast effects in general; specific sales scripts are untested.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Upgraded: three independent field studies in housing, finance and dating meet Route 2"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does showing an expensive item first raise sales of mid-priced items in field experiments?",
+   "How long do contrast effects from prior prices persist?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.1468-0297.2006.01052.x",
+   "apa": "Simonsohn, U., & Loewenstein, G. (2006). Mistake: The Effect of Previously Encountered Prices on Current Housing Demand. The Economic Journal, 116(508), 175–199.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/jofi.12685",
+   "apa": "Hartzmark, S. M., & Shue, K. (2018). A Tough Act to Follow: Contrast Effects in Financial Markets. The Journal of Finance, 73(4), 1567–1613.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/rest_a_00416",
+   "apa": "Bhargava, S., & Fisman, R. (2014). Contrast Effects in Sequential Decisions: Evidence from Speed Dating. Review of Economics and Statistics, 96(3), 444–457.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Find a Tier 1 study testing the 'show premium first' sales tactic before presenting it as evidence-based",
+   "Sherif & Hovland (1961) Social Judgment book: add ISBN if cited",
+   "Search for a meta-analysis of assimilation vs contrast in consumer judgment"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

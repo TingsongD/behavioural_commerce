@@ -1,0 +1,304 @@
+{
+ "id": "CHO-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Out of Sight, Out of Budget",
+  "display_subtitle": "Why the costs you can see weigh more than the ones you can't",
+  "scientific_name": "Salience (attribute salience)",
+  "aliases": [
+   "tax salience",
+   "price salience",
+   "shrouded attributes",
+   "drip pricing (related)",
+   "limited attention"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & presentation",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-01",
+    "name": "Charm pricing",
+    "relationship": "Another case of partial attention to numbers."
+   },
+   {
+    "id": "CHO-07",
+    "name": "Ordering / position effects",
+    "relationship": "Position is one way to make an option salient."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We react to the price on the tag, not the price we'll actually pay: costs added later, like sales tax or fees, get far less weight.",
+  "plain_definition": "Salience is how much something stands out. Shoppers give more weight to costs and features that are visible at the moment of choice and less to those that are hidden, added at the till, or spread out. Showing the full price up front makes people buy less.",
+  "technical_definition": "Disproportionate decision weight on attributes that are prominent in the choice context, and correspondingly under-reaction to non-salient attributes (e.g. taxes not included in posted prices, back-loaded fees), formalised in salience theory as attention drawn to attributes that stand out relative to the choice set.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "Attention is limited. When a cost isn't on the tag, many shoppers simply don't fully factor it in. Bordalo, Gennaioli and Shleifer's model adds that an attribute grabs attention when it stands out relative to the other options on offer, and consumers then over-weight it.",
+  "sources": [
+   "10.1257/aer.99.4.1145",
+   "10.1086/673885"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1257/aer.99.4.1145",
+  "headline": "The grocery-store price tags",
+  "who_when": "Raj Chetty, Adam Looney & Kory Kroft, American Economic Review, 2009",
+  "what_they_did": "In a grocery store, posted price tags were changed to show the price including sales tax for some products. The authors also compared alcohol taxes included in shelf prices with taxes added at the register.",
+  "what_they_found": [
+   "Tax-inclusive price tags reduced demand by 8 percent.",
+   "Increases in taxes included in posted prices reduced alcohol consumption more than increases in taxes applied at the register."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Store details, duration and product categories"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mksc.2020.1261",
+   "short_name": "Ticket fees on StubHub",
+   "who_when": "Blake, Moshary, Sweeney & Tadelis, Marketing Science, 2021",
+   "setting": "StubHub.com ticket marketplace",
+   "design": "Large-scale field experiment",
+   "finding": "Disclosing fees upfront reduced both the quantity and the quality (price level) of tickets bought.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Back-loaded fees ('drip pricing') make people buy more and pricier tickets."
+  },
+  {
+   "doi": "10.1093/restud/rdx069",
+   "short_name": "Online shopping with hidden taxes",
+   "who_when": "Taubinsky & Rees-Jones, Review of Economic Studies, 2018",
+   "setting": "Online shopping for household products",
+   "design": "Experiment with 2,998 consumers varying tax size and salience",
+   "finding": "Replicated the finding that consumers under-react to non-salient sales taxes, reacting as if taxes were only 25% of their size, with large differences between people; tripling tax rates nearly doubled attention.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Consumers act as if non-salient taxes were 25% of their true size",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Shows the effect replicates and that it varies a lot between shoppers."
+  },
+  {
+   "doi": "10.1162/qjec.2009.124.3.969",
+   "short_name": "Electronic tolls",
+   "who_when": "Amy Finkelstein, Quarterly Journal of Economics, 2009",
+   "setting": "US toll roads adopting electronic toll collection",
+   "design": "Panel analysis",
+   "finding": "Once tolls were paid electronically and drivers became less aware of them, tolls ended up 20 to 40 percent higher than they would otherwise have been, and driving became less sensitive to tolls.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Tolls 20–40% higher in steady state after electronic collection",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Less visible costs can drift upward without resistance."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Showing tax-inclusive price tags cut demand by 8 percent in a grocery-store field experiment",
+   "doi": "10.1257/aer.99.4.1145",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Online shoppers reacted to non-salient sales taxes as if they were only 25% of their size",
+   "doi": "10.1093/restud/rdx069",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Tolls rose 20 to 40 percent higher after switching to electronic collection",
+   "doi": "10.1162/qjec.2009.124.3.969",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Costs are added at the register or at the end of checkout rather than shown in the posted price",
+    "doi": "10.1257/aer.99.4.1145",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Fees are revealed late in a purchase flow",
+    "doi": "10.1287/mksc.2020.1261",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Tax rates are large: tripling tax rates nearly doubled consumers' attention to them",
+    "doi": "10.1093/restud/rdx069",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Consumers differ widely: some under-react much more than others",
+    "doi": "10.1093/restud/rdx069",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Rational shoppers always include taxes and fees in their decisions.",
+   "reality": "Field and online experiments show consumers under-react to costs that are not shown in the posted price.",
+   "doi": [
+    "10.1257/aer.99.4.1145",
+    "10.1093/restud/rdx069"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Hiding fees only shifts when people pay, not what they buy.",
+   "reality": "On StubHub, upfront fee disclosure reduced both how many tickets people bought and how expensive they were.",
+   "doi": "10.1287/mksc.2020.1261",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Sales tax added at the till in the US",
+   "Hotel 'resort fees' and booking fees revealed at the last step",
+   "Toll tags and contactless payments that make each charge invisible"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Showing a low headline price and adding fees later (drip pricing), now restricted in several jurisdictions",
+   "Highlighting the attribute on which a product wins (salience theory)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare total, all-in prices: go to the final checkout page before comparing sites.",
+   "Mentally add sales tax and typical fees before deciding.",
+   "Check toll and subscription statements periodically, since invisible payments are the ones you stop noticing."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Highlighting a genuine strength is legitimate. Hiding mandatory fees until the end (drip pricing) is treated as deceptive in several jurisdictions (specific laws: unverified-memory, check before print).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (grocery field experiment, Chetty et al. 2009; StubHub large-scale field experiment, Blake et al. 2021; electronic toll collection, Finkelstein 2009), with an online-experiment replication (Taubinsky & Rees-Jones 2018).",
+  "grade_for_readers": "Strong real-world evidence: hidden costs get under-weighted.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 field studies verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1093/restud/rdx069"
+  ],
+  "open_questions": [
+   "Does repeated exposure (e.g. living with sales tax for years) reduce under-reaction?",
+   "How much do all-in pricing rules reduce consumer spending in practice?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "apa": "Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. American Economic Review, 99(4), 1145–1177.",
+   "tier": 1,
+   "role": "origin (field experiment)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/673885",
+   "apa": "Bordalo, P., Gennaioli, N., & Shleifer, A. (2013). Salience and Consumer Choice. Journal of Political Economy, 121(5), 803–843.",
+   "tier": 1,
+   "role": "theory",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.2020.1261",
+   "apa": "Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price Salience and Product Choice. Marketing Science, 40(4), 619–636.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/restud/rdx069",
+   "apa": "Taubinsky, D., & Rees-Jones, A. (2018). Attention Variation and Welfare: Theory and Evidence from a Tax Salience Experiment. The Review of Economic Studies, 85(4), 2462–2496.",
+   "tier": 1,
+   "role": "replication (online experiment)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.2009.124.3.969",
+   "apa": "Finkelstein, A. (2009). E-ZTAX : Tax Salience and Tax Rates *. Quarterly Journal of Economics, 124(3), 969–1010.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.euroecorev.2020.103593",
+   "apa": "Dertwinkel-Kalt, M., Köster, M., & Sutter, M. (2020). To buy or not to buy? Price salience in an online shopping field experiment. European Economic Review, 130, 103593.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "why": "Open-access classic field study"
+  },
+  {
+   "doi": "10.1093/restud/rdx069",
+   "why": "Open-access replication and extension"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Blake et al. (2021) for the size of the StubHub effects (abstract gives direction only)",
+   "Dertwinkel-Kalt, Köster & Sutter (2020, European Economic Review, 10.1016/j.euroecorev.2020.103593) is an online-shopping field experiment on price salience with no abstract available; read before citing",
+   "Confirm current drip-pricing regulations before print"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

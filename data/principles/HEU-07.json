@@ -1,0 +1,316 @@
+{
+ "id": "HEU-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Decoy Effect",
+  "display_subtitle": "The option nobody buys that sells the one next to it",
+  "scientific_name": "Asymmetric dominance effect (attraction effect)",
+  "aliases": [
+   "decoy effect",
+   "attraction effect",
+   "asymmetric dominance",
+   "decoy pricing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice architecture: context effects",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-08",
+    "name": "Compromise effect",
+    "relationship": "Sister context effect: the middle option gains."
+   },
+   {
+    "id": "HEU-18",
+    "name": "Preference fluency",
+    "relationship": "Easy justification is one proposed mechanism."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Add a clearly worse option next to one product, and that product suddenly looks like the smart pick.",
+  "plain_definition": "A decoy is an option designed to be beaten by one target option but not by the others. Its presence makes the target look better by comparison, so more people choose the target, even though nobody is supposed to buy the decoy.",
+  "technical_definition": "An increase in the choice share of a target option when an alternative that is dominated by the target, but not by a competitor, is added to the choice set, violating regularity and independence of irrelevant alternatives.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "A decoy gives people an easy reason: the target clearly beats something. Huber, Payne and Puto (1982) showed this violates standard choice models, which say an option nobody wants should not change shares of the others.",
+  "sources": [
+   "10.1086/208899",
+   "10.1509/jmr.14.0208"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/208899",
+  "headline": "Adding a dominated option",
+  "who_when": "Joel Huber, John Payne and Christopher Puto, Journal of Consumer Research, 1982",
+  "what_they_did": "Choice experiments in which an asymmetrically dominated alternative was added to a set of products.",
+  "what_they_found": [
+   "Adding such an alternative can increase the probability of choosing the item that dominates it.",
+   "This violates regularity and many standard choice models."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmr.12.0061",
+   "short_name": "The limits of attraction",
+   "who_when": "Frederick, Lee & Baskin, Journal of Marketing Research, 2014",
+   "setting": "Consumer choices with realistic stimuli",
+   "design": "Multiple studies with experienced products and perceptual attributes",
+   "finding": "The effect appears largely restricted to stylised numeric product descriptions; it typically did not occur when consumers experienced the product (e.g. tasted a drink) or when even one attribute was shown perceptually (e.g. a photo of a hotel room).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The classroom version may not survive real shopping."
+  },
+  {
+   "doi": "10.1509/jmr.14.0020",
+   "short_name": "91 attempts",
+   "who_when": "Yang & Lynn, Journal of Marketing Research, 2014",
+   "setting": "23 product classes, 73 choice sets",
+   "design": "91 attempts to produce the effect",
+   "finding": "Only 11 attempts produced reliable effects, fewer than expected given statistical power; with verbal or pictorial descriptions, effects were at chance levels.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Strong disconfirming evidence for decoys in realistic displays."
+  },
+  {
+   "doi": "10.1509/jmr.14.0208",
+   "short_name": "The original authors respond",
+   "who_when": "Huber, Payne & Puto, Journal of Marketing Research, 2014",
+   "setting": "Commentary",
+   "design": "Review of the literature",
+   "finding": "The effect remains robust when original conditions are essentially replicated; they identify factors that mitigate and amplify it.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Fair reading: real but conditional."
+  },
+  {
+   "doi": "10.1287/mksc.2020.1231",
+   "short_name": "Decoy diamonds",
+   "who_when": "Wu & Cosguner, Marketing Science, 2020",
+   "setting": "Major online diamond retailer",
+   "design": "Field data with a proportional-hazard model",
+   "finding": "Shoppers detected decoy–dominant pairs only 10%–29% of the time, but when they did, the dominant diamond's sales hazard rose 2.3–4.4 times; the decoy effect contributed 21.4% of the retailer's profit.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The first marketplace evidence: small detection rates, big payoffs."
+  },
+  {
+   "doi": "10.1086/209449",
+   "short_name": "Meta-analysis of decoy effects",
+   "who_when": "Heath & Chatterjee, Journal of Consumer Research, 1995",
+   "setting": "Published decoy experiments",
+   "design": "Meta-analysis plus experiments",
+   "finding": "Decoys reduce shares of lower-quality competitors more than higher-quality ones; decoys increase shares of higher-quality brands but typically not lower-quality brands.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Decoys favour premium options."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In 91 attempts to produce a decoy effect, only 11 gave reliable effects",
+   "doi": "10.1509/jmr.14.0020",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Online diamond shoppers noticed decoy pairs only 10%–29% of the time, but noticing raised the dominant diamond's sales hazard 2.3–4.4 times",
+   "doi": "10.1287/mksc.2020.1231",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Decoys accounted for an estimated 21.4% of the diamond retailer's profit",
+   "doi": "10.1287/mksc.2020.1231",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Options are described with numeric attribute ratings (stylised stimuli)",
+    "doi": "10.1509/jmr.12.0061",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The target is the higher-quality brand",
+    "doi": "10.1086/209449",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Consumers experience the product or attributes are shown as pictures",
+    "doi": "10.1509/jmr.12.0061",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Options are differentiated by meaningful verbal descriptions or pictures: effects at chance levels",
+    "doi": "10.1509/jmr.14.0020",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Decoys reliably boost sales of the target in any three-option menu.",
+   "reality": "Across 91 attempts only 11 produced reliable effects, and realistic product presentations often eliminate the effect.",
+   "doi": [
+    "10.1509/jmr.14.0020",
+    "10.1509/jmr.12.0061"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The decoy effect has never been shown outside the lab.",
+   "reality": "A large online diamond retailer showed significant decoy effects on sales when shoppers noticed the dominance relationship.",
+   "doi": "10.1287/mksc.2020.1231",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A medium popcorn priced almost the same as the large",
+   "A print-only subscription priced the same as print plus digital"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Three-tier pricing with a deliberately dominated tier",
+   "Product lines where an inferior model makes a premium model look better value"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Cover up the option you would never buy and ask if you still want the target.",
+   "Compare the target with the best alternative, not with the worst one."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Decoy tiers are lawful; they become problematic only when combined with misleading information.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: original and meta-analytic support plus one field study (Wu & Cosguner 2020), but replications with realistic stimuli are mixed (Frederick et al. 2014; Yang & Lynn 2014).",
+  "grade_for_readers": "Mixed evidence. Works with number-heavy comparisons and in at least one online store; often vanishes when products are shown realistically.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C (field) / B (lab)",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "Verified abstracts: failed/limited replications (Frederick et al.; Yang & Lynn), rebuttal, one field study"
+   }
+  ],
+  "meta_analyses": [
+   "10.1086/209449"
+  ],
+  "replications": [
+   "10.1509/jmr.12.0061",
+   "10.1509/jmr.14.0020"
+  ],
+  "open_questions": [
+   "Is there a modern, bias-corrected meta-analysis? (A 2026 PsyArXiv preprint by Cai & Pleskac exists but is not peer-reviewed.)",
+   "When do online comparison tables reproduce the numeric conditions under which decoys work?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/208899",
+   "apa": "Huber, J., Payne, J. W., & Puto, C. (1982). Adding Asymmetrically Dominated Alternatives: Violations of Regularity and the Similarity Hypothesis. Journal of Consumer Research, 9(1), 90.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209449",
+   "apa": "Heath, T. B., & Chatterjee, S. (1995). Asymmetric Decoy Effects on Lower-Quality Versus Higher-Quality Brands: Meta-Analytic and Experimental Evidence. Journal of Consumer Research, 22(3), 268.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.12.0061",
+   "apa": "Frederick, S., Lee, L., & Baskin, E. (2014). The Limits of Attraction. Journal of Marketing Research, 51(4), 487–507.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.14.0020",
+   "apa": "Yang, S., & Lynn, M. (2014). More Evidence Challenging the Robustness and Usefulness of the Attraction Effect. Journal of Marketing Research, 51(4), 508–513.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.14.0208",
+   "apa": "Huber, J., Payne, J. W., & Puto, C. P. (2014). Let's be Honest about the Attraction Effect. Journal of Marketing Research, 51(4), 520–525.",
+   "tier": 1,
+   "role": "rebuttal",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.2020.1231",
+   "apa": "Wu, C., & Cosguner, K. (2020). Profiting from the Decoy Effect: A Case Study of an Online Diamond Retailer. Marketing Science, 39(5), 974–995.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.22076",
+   "apa": "Padamwar, P. K., & Dawra, J. (2024). An integrative review of the decoy effect on choice behavior. Psychology & Marketing, 41(11), 2657–2676.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mksc.2020.1231",
+   "why": "Open-access field study with real sales data"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Number-audit note: Yang & Lynn abstract writes 'Ninety-one' in words; the figure 91 matches",
+   "Ariely's Economist subscription example (v0.1) is from a trade book and is not verified here: do not use as evidence",
+   "Check the Cai & Pleskac (2026) preprint meta-analysis when published",
+   "Read Simonson (2014) JMR commentary on the attraction-effect debate (DOI not resolved)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

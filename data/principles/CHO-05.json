@@ -1,0 +1,283 @@
+{
+ "id": "CHO-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Sludge",
+  "display_subtitle": "When friction is designed to work against you",
+  "scientific_name": "Sludge",
+  "aliases": [
+   "administrative burden",
+   "bad friction",
+   "dark nudge",
+   "obstruction"
+  ],
+  "naming_note": "Same name in the literature and for readers."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice architecture",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-04",
+    "name": "Friction",
+    "relationship": "Sludge is the subset of friction that harms the person facing it."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Sludge is the paperwork, phone queues and buried 'cancel' links that make it hard to do what you actually want.",
+  "plain_definition": "Sludge is excessive or unjustified friction: forms, waits, jargon and confusing websites that make it harder for people to get what they're entitled to or to leave something they no longer want.",
+  "technical_definition": "Aspects of choice architecture that impose costs (time, effort, cognitive load, psychological costs) which inhibit actions in the person's own interest; the friction-increasing counterpart of a nudge.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Sludge works through the same limits on attention and willpower that make friction powerful. Some sludge is accidental (outdated websites), some deliberate (making cancellation hard). Conceptual work links it to transaction costs, and a meta-analysis of field experiments found that friction-adding 'sludge' interventions change behaviour about as much as friction-reducing nudges.",
+  "sources": [
+   "10.1017/bpp.2021.12",
+   "10.1098/rsos.230053"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1093/jla/laaa006",
+  "headline": "Testing obstruction on real consumers",
+  "who_when": "Jamie Luguri & Lior Strahilevitz, Journal of Legal Analysis, 2021",
+  "what_they_did": "Exposed representative samples of American consumers to mild or aggressive dark patterns, including obstruction (making it harder to decline), when offered a dubious paid service.",
+  "what_they_found": [
+   "Mild dark patterns more than doubled sign-ups; aggressive ones made sign-up almost four times as likely.",
+   "Obstruction, hidden information and trick questions were among the most effective tactics.",
+   "Less educated participants were more susceptible to mild dark patterns.",
+   "Where dark patterns were used, the price of the service made little difference to whether people signed up."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact percentages by condition"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1098/rsos.230053",
+   "short_name": "Sludge versus nudge",
+   "who_when": "Luo, Li, Soman & Zhao, Royal Society Open Science, 2023",
+   "setting": "184 field experiments, over two million participants",
+   "design": "Meta-analysis",
+   "finding": "Sludge and nudge interventions had similar effect sizes; interventions acting on effort were among the most effective. Possible publication bias means caution.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Adding hassle is as powerful as removing it."
+  },
+  {
+   "doi": "10.1257/pol.20180076",
+   "short_name": "Administrative burden in disability benefits",
+   "who_when": "Deshpande & Li, American Economic Journal: Economic Policy, 2019",
+   "setting": "US Social Security office closures",
+   "design": "Natural experiment",
+   "finding": "Closings led to a persistent 16 percent decline in disability recipients nearby, with congestion at neighbouring offices the main channel.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A real-world example of sludge screening out people who qualify."
+  },
+  {
+   "doi": "10.1017/bpp.2025.10020",
+   "short_name": "Who is most vulnerable to sludge?",
+   "who_when": "Lades, Samahita, Martin, Sunstein & Baekgaard, Behavioural Public Policy, 2025",
+   "setting": "Nationally representative Irish survey (1,591 people)",
+   "design": "Survey",
+   "finding": "People reported most vulnerability to outdated websites with broken links, unfriendly staff, jargon-filled documents and hard-to-navigate websites; people with poor mental health reported more vulnerability.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Sludge hits those with the least spare capacity hardest."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Mild dark patterns more than doubled sign-ups for a dubious service; aggressive ones made sign-up almost four times as likely",
+   "doi": "10.1093/jla/laaa006",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 184 field experiments with over two million participants found sludge and nudge interventions had similar effect sizes",
+   "doi": "10.1098/rsos.230053",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumers are less educated (mild dark patterns)",
+    "doi": "10.1093/jla/laaa006",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People report poor mental health, procrastinate, or lack time and mental energy",
+    "doi": "10.1017/bpp.2025.10020",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Aggressive dark patterns generated a powerful consumer backlash, whereas mild ones did not",
+    "doi": "10.1093/jla/laaa006",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Sludge is just an idea from a book, not a measured effect.",
+   "reality": "Experiments show obstruction-type dark patterns substantially increase sign-ups, and a meta-analysis of field experiments finds sludge effects comparable to nudges.",
+   "doi": [
+    "10.1093/jla/laaa006",
+    "10.1098/rsos.230053"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Subscriptions you can join online but must cancel by phone",
+   "Rebates that require mailing a receipt",
+   "Benefit forms that ask for the same information three times"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Obstructing cancellation or opt-out (shown to work in experiments, and a regulatory target)",
+   "Conducting 'sludge audits' of their own checkout and cancellation flows (proposed by Sunstein; effectiveness of audits untested)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Search '[company] cancel' before subscribing; if cancelling is hard, consider a card you can freeze.",
+   "Use calendar reminders for trial end dates.",
+   "Report obstruction to consumer-protection authorities."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Deliberate sludge in cancellation and consent flows is widely treated as a dark pattern; Luguri & Strahilevitz argue many such designs may violate US laws against unfair and deceptive practices.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis of field experiments including sludge interventions (Luo et al. 2023) plus independent experiments (Luguri & Strahilevitz 2021) and a natural experiment (Deshpande & Li 2019). Not A: the meta-analysis flags possible publication bias and gives no bias-corrected estimate in its abstract; few field experiments test sludge in commerce directly.",
+  "grade_for_readers": "Well supported that adding hassle reduces follow-through; commerce field data still thin.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "P",
+    "basis": "conceptual essays"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "gate passed via empirical Tier 1 tests (meta-analysis, experiments)"
+   }
+  ],
+  "meta_analyses": [
+   "10.1098/rsos.230053"
+  ],
+  "replications": [
+   "10.1093/jla/laaa006"
+  ],
+  "open_questions": [
+   "How much consumer harm does cancellation sludge cause in real subscription markets?",
+   "Do sludge audits actually reduce sludge?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.7551/mitpress/13859.001.0001",
+   "apa": "Sunstein, C. R. (2021). Sludge. The MIT Press.",
+   "tier": 2,
+   "role": "origin (book)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.aau9241",
+   "apa": "Thaler, R. H. (2018). Nudge, not sludge. Science, 361(6401), 431–431.",
+   "tier": 1,
+   "role": "origin (editorial essay)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/bpp.2021.12",
+   "apa": "Shahab, S., & Lades, L. K. (2024). Sludge and transaction costs. Behavioural Public Policy, 8(2), 327–348.",
+   "tier": 1,
+   "role": "definition (conceptual)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jla/laaa006",
+   "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109.",
+   "tier": 1,
+   "role": "experiment (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1098/rsos.230053",
+   "apa": "Luo, Y., Li, A., Soman, D., & Zhao, J. (2023). A meta-analytic cognitive framework of nudge and sludge. Royal Society Open Science, 10(11), 230053.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/pol.20180076",
+   "apa": "Deshpande, M., & Li, Y. (2019). Who Is Screened Out? Application Costs and the Targeting of Disability Programs. American Economic Journal: Economic Policy, 11(4), 213–248.",
+   "tier": 1,
+   "role": "natural experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/bpp.2025.10020",
+   "apa": "Lades, L. K., Samahita, M., Martin, L., Sunstein, C. R., & Baekgaard, M. (2025). Vulnerability to and acceptability of different types of sludge. Behavioural Public Policy, 1–30.",
+   "tier": 1,
+   "role": "survey",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.7551/mitpress/13859.001.0001",
+   "why": "Sunstein's short, readable book that named the idea"
+  },
+  {
+   "doi": "10.1093/jla/laaa006",
+   "why": "Open-access experiments on dark patterns"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Luo et al. (2023): extract the sludge-specific effect size and publication-bias analysis from the open-access full text",
+   "Thaler (2018, Science) 'Nudge, not sludge' is an editorial essay cited as an early Tier 1 use of the term; read it in full before quoting it"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

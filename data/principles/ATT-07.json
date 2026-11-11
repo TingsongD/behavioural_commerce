@@ -1,0 +1,298 @@
+{
+ "id": "ATT-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Hick's Law",
+  "display_subtitle": "Why more choices slow you down, a little",
+  "scientific_name": "Hick–Hyman law",
+  "aliases": [
+   "Hick's law",
+   "Hick-Hyman law",
+   "choice reaction time law"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attention & perception",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "ATT-08",
+    "name": "Fitts's law",
+    "relationship": "The other information-theory law of human performance, much more successful in interface design."
+   },
+   {
+    "id": "HEU-09",
+    "name": "Choice overload",
+    "relationship": "A different phenomenon about motivation and satisfaction with large assortments, often confused with Hick's law."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "In simple reaction-time tasks, the time to respond grows with the logarithm of the number of equally likely alternatives.",
+  "plain_definition": "If you have to press one of two buttons when a light comes on, you respond quickly. With eight possible lights and buttons, you are slower, but not four times slower: each doubling of options adds roughly the same small amount of time. That is Hick's law. It describes a lab task, not shopping decisions.",
+  "technical_definition": "Choice reaction time increases linearly with the information (log2 of the number of equally probable stimulus–response alternatives, or more generally stimulus uncertainty) conveyed by the stimulus.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Hick (1952) applied information theory to choice-reaction experiments and found that the rate of gain of information is roughly constant, of the order of five bits per second. Hyman (1953) showed that reaction time follows the amount of stimulus information, not just the number of alternatives.",
+  "sources": [
+   "10.1080/17470215208416600",
+   "10.1037/h0056940"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/17470215208416600",
+  "headline": "Lights, keys and bits",
+  "who_when": "W. E. Hick, Quarterly Journal of Experimental Psychology, 1952",
+  "what_they_did": "Ran choice reaction-time experiments with up to ten alternatives, and a ten-choice experiment where people deliberately traded errors for speed.",
+  "what_they_found": [
+   "The rate of gain of information was, on average, constant over time, of the order of five \"bits\" per second.",
+   "Reaction times were related to the uncertainty about which response would be given."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/h0056940",
+   "short_name": "Information, not just number",
+   "who_when": "Hyman, Journal of Experimental Psychology, 1953",
+   "setting": "Laboratory reaction-time tasks",
+   "design": "Varied the stimulus information conveyed",
+   "finding": "Reaction time behaved as a function of the amount of information conveyed by the stimulus, as communication theory predicts.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The law is about uncertainty, so probable options are handled faster."
+  },
+  {
+   "doi": "10.1080/17470218.2017.1322622",
+   "short_name": "Seventy years of Hick's law",
+   "who_when": "Proctor & Schneider, Quarterly Journal of Experimental Psychology, 2018",
+   "setting": "Review",
+   "design": "Historical and theoretical review",
+   "finding": "Hick's law is one of the few widely acknowledged laws in psychology, but faces challenges: stimulus–response compatibility, practice, very large set sizes and sequential dependencies.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "It is robust in its home territory and has known exceptions."
+  },
+  {
+   "doi": "10.1145/3313831.3376878",
+   "short_name": "How relevant is it for design?",
+   "who_when": "Liu, Gori, Rioul, Beaudouin-Lafon & Guiard, CHI, 2020",
+   "setting": "Review for human–computer interaction",
+   "design": "Review of the choice-reaction-time literature",
+   "finding": "Hick's law speaks against, not for, the popular \"less is better\" principle; logarithmic data are not necessarily Hick's law; the stimulus–response paradigm is rarely relevant to interface tasks.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The popular design rule \"fewer options = faster decisions\" is not what the law says."
+  },
+  {
+   "doi": "10.1207/s15327051hci2003_3",
+   "short_name": "The law that did not catch on",
+   "who_when": "Seow, Human-Computer Interaction, 2005",
+   "setting": "Review",
+   "design": "Comparison of Hick-Hyman law and Fitts' law in HCI",
+   "finding": "The Hick-Hyman law failed to gain momentum in HCI, whereas Fitts' law received substantial attention.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Even HCI researchers found limited use for it."
+  },
+  {
+   "doi": "10.1145/317456.317470",
+   "short_name": "Touch-screen menus",
+   "who_when": "Landauer & Nachbar, CHI, 1985",
+   "setting": "Touch-screen menu selection",
+   "design": "Varied the number of alternatives per menu screen",
+   "finding": "Time per screen was well described by T = k + c log b, in line with Hick-Hyman and Fitts' laws; this favours broad menus over deep ones.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "When the law does apply to menus, it argues for more options per screen, not fewer."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Hick estimated a roughly constant rate of information gain, of the order of five bits per second",
+   "doi": "10.1080/17470215208416600",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A CHI review argues Hick's law speaks against, not for, the \"less is better\" design principle",
+   "doi": "10.1145/3313831.3376878",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Simple, well-defined stimulus–response tasks with equally likely alternatives",
+    "doi": "10.1080/17470215208416600",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Expert menu selection where items and positions are known",
+    "doi": "10.1145/1240624.1240723",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "High stimulus–response compatibility, extensive practice or very large set sizes",
+    "doi": "10.1080/17470218.2017.1322622",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Typical interface tasks where visual search and deliberation, not stimulus–response mapping, dominate",
+    "doi": "10.1145/3313831.3376878",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Hick's law proves you should always give users fewer options.",
+   "reality": "The law describes logarithmic, not linear, slowing; for menus it favours breadth over depth, and a CHI review argues it speaks against \"less is better\".",
+   "doi": "10.1145/3313831.3376878",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Hick's law explains why shoppers freeze in front of huge assortments.",
+   "reality": "That is a different phenomenon (choice overload) involving motivation and satisfaction; Hick's law concerns reaction time in simple tasks (author judgment).",
+   "doi": "10.1080/17470218.2017.1322622",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Pressing the right button on a lift panel",
+   "Choosing from a short versus long dropdown when you already know what you want"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Designers cite Hick's law to justify short menus (a contested use; see myths)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If a site hides options to \"simplify\", check whether the option you need is buried a level deeper."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Not a persuasion technique in itself; claims based on it should not be used to justify hiding options from consumers.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support the law for choice reaction time (Hick, 1952; Hyman, 1953; reviewed by Proctor & Schneider, 2018). As a UI design rule the evidence is weak (Seow, 2005; Liu et al., 2020): this grade applies to the reaction-time law only.",
+  "grade_for_readers": "Strong for simple reaction-time tasks in the lab. Weak and often misused as a rule for designing websites or menus.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A (simple RT) / P (complex UI)",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Under what interface conditions does choice time actually follow Hick's law?",
+   "How do visual search and decision-making costs combine with Hick-Hyman decision time in real shopping interfaces?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/17470215208416600",
+   "apa": "Hick, W. E. (1952). On the Rate of Gain of Information. Quarterly Journal of Experimental Psychology, 4(1), 11–26.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/h0056940",
+   "apa": "Hyman, R. (1953). Stimulus information as a determinant of reaction time. Journal of Experimental Psychology, 45(3), 188–196.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17470218.2017.1322622",
+   "apa": "Proctor, R. W., & Schneider, D. W. (2018). Hick’s law for choice reaction time: A review. Quarterly Journal of Experimental Psychology, 71(6), 1281–1299.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1207/s15327051hci2003_3",
+   "apa": "Seow, S. (2005). Information Theoretic Models of HCI: A Comparison of the Hick-Hyman Law and Fitts' Law. Human-Computer Interaction, 20(3), 315–352.",
+   "tier": 1,
+   "role": "critique (HCI)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1145/3313831.3376878",
+   "apa": "Liu, W., Gori, J., Rioul, O., Beaudouin-Lafon, M., & Guiard, Y. (2020). How Relevant is Hick's Law for HCI?. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–11.",
+   "tier": 1,
+   "role": "critique (HCI, CHI)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1145/317456.317470",
+   "apa": "Landauer, T. K., & Nachbar, D. W. (1985). Selection from alphabetic and numeric menu trees using a touch screen. Proceedings of the SIGCHI conference on Human factors in computing systems  - CHI '85, 73–78.",
+   "tier": 1,
+   "role": "HCI application (CHI)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1145/1240624.1240723",
+   "apa": "Cockburn, A., Gutwin, C., & Greenberg, S. (2007). A predictive model of menu performance. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 627–636.",
+   "tier": 1,
+   "role": "HCI model (CHI)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1145/3313831.3376878",
+   "why": "Open-access CHI paper explaining what Hick's law does and does not imply for design"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Proctor & Schneider (2018) to confirm the list of challenges for the book text",
+   "No Tier 1 test was found showing that reducing menu options increases conversion or sales via Hick's law; any such claim must be removed"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

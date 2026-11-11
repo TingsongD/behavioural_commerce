@@ -1,0 +1,281 @@
+{
+ "id": "ATT-16",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Shelf Position",
+  "display_subtitle": "Is eye level really buy level?",
+  "scientific_name": "Shelf position effects (vertical and horizontal position)",
+  "aliases": [
+   "eye-level placement",
+   "center-stage effect",
+   "shelf placement",
+   "planogram position"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & perception",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-07",
+    "name": "Ordering / position effects",
+    "relationship": "Position effects in lists and menus."
+   },
+   {
+    "id": "ATT-15",
+    "name": "Attentional drift-diffusion",
+    "relationship": "Position steers gaze, and gaze tilts choice."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Where a product sits on a shelf changes how much it is noticed, and sometimes how much it is chosen.",
+  "plain_definition": "Retailers fight over shelf space because position matters. Items in the middle of a display tend to be seen as popular and chosen more, and top and middle shelves get more glances. But extra attention does not always turn into extra sales.",
+  "technical_definition": "Effects of a product's vertical and horizontal location in a display on visual attention, evaluation and choice, including the center-stage effect (preference for centrally placed options).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Central and higher positions attract more visual attention, and people also hold beliefs about positions: Valenzuela & Raghubir (2009) found consumers believe products in the centre of a display are the most popular, and choose them more for that reason.",
+  "sources": [
+   "10.1016/j.jcps.2009.02.011",
+   "10.1509/jmkg.73.6.1"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkg.73.6.1",
+  "headline": "Does in-store marketing work?",
+  "who_when": "Chandon, Hutchinson, Bradlow & Young, Journal of Marketing, 2009",
+  "what_they_did": "Combined eye tracking with purchase data to study how the number of facings and shelf position affect attention to and evaluation of brands on supermarket shelves.",
+  "what_they_found": [
+   "The number of facings had a strong effect on evaluation, entirely through visual attention.",
+   "Top- and middle-shelf positions gained more attention than low-shelf positions, but only top-shelf positions carried through to brand evaluation.",
+   "Gaining in-store attention is not always sufficient to drive sales."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jcps.2009.02.011",
+   "short_name": "The center-stage effect",
+   "who_when": "Valenzuela & Raghubir, Journal of Consumer Psychology, 2009",
+   "setting": "Product displays",
+   "design": "Series of experiments",
+   "finding": "Consumers believe options in the centre of a display are most popular and choose them more; driven by popularity inferences, not more attention; weaker when people focus on their own preferences.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The middle of the shelf works partly because we assume others like it."
+  },
+  {
+   "doi": "10.1037/bul0000328",
+   "short_name": "Central position draws the eye",
+   "who_when": "Orquin, Lahm & Stojić, Psychological Bulletin, 2021",
+   "setting": "Meta-analysis of eye movements in decisions",
+   "design": "122 effect sizes",
+   "finding": "Positioning information centrally was the strongest visual driver of attention (ρ = .43).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Strong support that position steers attention."
+  },
+  {
+   "doi": "10.1016/j.foodqual.2019.103744",
+   "short_name": "When the nudge does nothing",
+   "who_when": "Venema, Kroese, De Vet & De Ridder, Food Quality and Preference, 2019",
+   "setting": "Choice of soda portion size",
+   "design": "Three studies (n = 119, 184, 202) with a center-stage nudge",
+   "finding": "Strong personal preferences (thirst, liking) overruled the center-stage nudge.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Position helps most when people don't already know what they want."
+  },
+  {
+   "doi": "10.1186/1471-2458-12-1072",
+   "short_name": "Shelf height in a hospital canteen",
+   "who_when": "van Kleef, Otten & van Trijp, BMC Public Health, 2012",
+   "setting": "Lab (n = 158) and canteen field study over four weeks",
+   "design": "Shelf height and assortment share of healthy snacks varied",
+   "finding": "Raising the share of healthy snacks to 75% increased healthy choices, but shelf location of healthy snacks made no significant difference.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A field null: changing shelf height alone may not move sales."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Top- and middle-shelf positions drew more attention than low shelves, but only top-shelf positions improved brand evaluation",
+   "doi": "10.1509/jmkg.73.6.1",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Central position was the strongest visual driver of attention in decisions (ρ = .43)",
+   "doi": "10.1037/bul0000328",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Options are placed centrally and people infer popularity",
+    "doi": "10.1016/j.jcps.2009.02.011",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Low-share brands and frequent users of the brand (facings effects)",
+    "doi": "10.1509/jmkg.73.6.1",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People have strong prior preferences",
+    "doi": "10.1016/j.foodqual.2019.103744",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Shelf height alone changed in a canteen field test (no significant effect)",
+    "doi": "10.1186/1471-2458-12-1072",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Eye level is buy level.",
+   "reality": "In an eye-tracking and purchase study, middle shelves attracted attention but only the top shelf improved brand evaluation; a field study found no effect of shelf height on healthy snack choice.",
+   "doi": "10.1509/jmkg.73.6.1",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Premium brands at the top, store brands at the bottom",
+   "The \"featured\" product in the middle of a three-option display"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Slotting fees paid by manufacturers for prime shelf positions (descriptive practice)",
+   "Placing a target option in the centre of a display or menu (Valenzuela & Raghubir, 2009)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Look at the top and bottom shelves, where cheaper options often sit.",
+   "Don't treat the middle option as the popular one without evidence."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Shelf placement is lawful; paid placement is generally not disclosed to shoppers.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support position effects on attention/choice (Chandon et al., 2009; Valenzuela & Raghubir, 2009) plus a meta-analysis on attention (Orquin et al., 2021); known moderators and a field null for shelf height (van Kleef et al., 2012).",
+  "grade_for_readers": "Position clearly affects what we notice; effects on what we buy are real but smaller and depend on how set our preferences are.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/bul0000328"
+  ],
+  "replications": [],
+  "open_questions": [
+   "What is the sales effect of vertical position in large field experiments?",
+   "Does the center-stage effect transfer to online grids and carousels?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkg.73.6.1",
+   "apa": "Chandon, P., Hutchinson, J. W., Bradlow, E. T., & Young, S. H. (2009). Does In-Store Marketing Work? Effects of the Number and Position of Shelf Facings on Brand Attention and Evaluation at the Point of Purchase. Journal of Marketing, 73(6), 1–17.",
+   "tier": 1,
+   "role": "field/eye-tracking study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0022-4359(94)90002-7",
+   "apa": "Drèze, X., Hoch, S. J., & Purk, M. E. (1994). Shelf management and space elasticity. Journal of Retailing, 70(4), 301–326.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/j.jcps.2009.02.011",
+   "apa": "Valenzuela, A., & Raghubir, P. (2009). Position‐based beliefs: The center‐stage effect. Journal of Consumer Psychology, 19(2), 185–196.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000328",
+   "apa": "Orquin, J. L., Lahm, E. S., & Stojić, H. (2021). The visual environment and attention in decision making. Psychological Bulletin, 147(6), 597–617.",
+   "tier": 1,
+   "role": "meta-analysis (attention)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.foodqual.2019.103744",
+   "apa": "Venema, T. A., Kroese, F. M., De Vet, E., & De Ridder, D. T. (2019). The One that I Want: Strong personal preferences render the center-stage nudge redundant. Food Quality and Preference, 78, 103744.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1186/1471-2458-12-1072",
+   "apa": "van Kleef, E., Otten, K., & van Trijp, H. C. (2012). Healthy snacks at the checkout counter: A lab and field study on the impact of shelf arrangement and assortment structure on consumer choices. BMC Public Health, 12(1).",
+   "tier": 1,
+   "role": "lab and field null for shelf height",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkg.73.6.1",
+   "why": "Open-access study combining eye tracking and purchase data"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Drèze, Hoch & Purk (1994) has no abstract: read before citing their shelf-space field experiments",
+   "Atalay, Bodur & Rasolofoarison (2012) \"Shining in the center\" was not found via resolve (search returned other papers); locate its DOI before citing",
+   "SSRN preprint by Musalem et al. (2025) on shelf position and sales seen in search; preprint only, not used"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

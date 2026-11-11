@@ -1,0 +1,219 @@
+{
+ "id": "VAL-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Long Shots and Sure Things",
+  "display_subtitle": "Why we overweight tiny chances and underweight big ones",
+  "scientific_name": "Probability weighting (probability distortion)",
+  "aliases": [
+   "decision weights",
+   "overweighting of small probabilities",
+   "inverse-S probability weighting",
+   "possibility effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Prospect theory and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "VAL-06",
+    "name": "Certainty effect",
+    "relationship": "The certainty effect is one consequence of probability weighting."
+   },
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "The other main component of prospect theory."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We treat small chances as bigger than they are and large chances as smaller, which is why lotteries and small insurance policies are so attractive.",
+  "plain_definition": "People don't use probabilities at face value. A 1-in-a-million chance feels bigger than it is, so lottery tickets sell; a small chance of a loss feels big enough to pay a lot for insurance against it.",
+  "technical_definition": "Non-linear transformation of objective probabilities into decision weights, typically overweighting small probabilities and underweighting moderate-to-large ones (inverse-S shape).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "In prospect theory, probabilities are replaced by decision weights that are generally lower than the probabilities, except at low probabilities, where overweighting may make both insurance and gambling attractive.",
+  "sources": [
+   "10.2307/1914185"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/1914185",
+  "headline": "Decision weights",
+  "who_when": "Daniel Kahneman and Amos Tversky, Econometrica, 1979",
+  "what_they_did": "Developed prospect theory, replacing probabilities with decision weights.",
+  "what_they_found": [
+   "Decision weights are generally lower than probabilities except in the range of low probabilities.",
+   "Overweighting low probabilities may contribute to the attractiveness of both insurance and gambling."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Later refinement in Tversky & Kahneman (1992) cumulative prospect theory (no abstract in tool)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1257/aer.103.6.2499",
+   "short_name": "Insurance deductibles",
+   "who_when": "Barseghyan, Molinari, O'Donoghue & Teitelbaum, American Economic Review, 2013",
+   "setting": "Household insurance purchases",
+   "design": "Structural model estimated on real deductible choices",
+   "finding": "Probability distortions, especially substantial overweighting of small probabilities, play an important role in explaining aversion to risk in deductible choices, and loss aversion or disappointment aversion alone cannot explain them.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows probability weighting in real purchase decisions."
+  },
+  {
+   "doi": "10.1146/annurev-economics-080511-110950",
+   "short_name": "Annual Review",
+   "who_when": "Fehr-Duda & Epper, Annual Review of Economics, 2012",
+   "setting": "Review of lab and field evidence",
+   "design": "Review",
+   "finding": "A large body of evidence shows risk preferences depend nonlinearly on probabilities, and this appears in financial, insurance and betting markets (e.g. the long-shot bias, buying small-scale insurance at exorbitant prices).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Links the lab finding to real markets."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Small probabilities (substantial overweighting in insurance choices)",
+    "doi": "10.1257/aer.103.6.2499",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Insensitivity to changes in probability was only mild in insurance data",
+    "doi": "10.1257/aer.103.6.2499",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People who buy low-deductible insurance are just very risk averse.",
+   "reality": "Insurance data suggest overweighting of small probabilities plays an important role.",
+   "doi": "10.1257/aer.103.6.2499",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Buying lottery tickets",
+   "Buying extended warranties on cheap electronics",
+   "Worrying about rare risks more than common ones"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Extended warranties and gadget insurance",
+   "Prize draws ('1 in 10 orders free')",
+   "Low-deductible insurance options"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Convert chances into 'out of 1,000 people' to make them concrete.",
+   "For small items, consider self-insuring instead of buying warranties."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Lawful; selling add-on insurance by exaggerating the chance of loss is a regulated mis-selling issue in many markets.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: origin theory plus independent supporting evidence from real insurance purchases (Barseghyan et al. 2013) and a review of field evidence in financial, insurance and betting markets (Fehr-Duda & Epper 2012). Not A: only one large field study verified with an abstract; no meta-analysis of weighting parameters verified.",
+  "grade_for_readers": "Good evidence, including from real insurance purchases.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Downgraded from A: only one verified large field study; second field source (betting markets) not yet verified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How stable are probability-weighting parameters across people and contexts?",
+   "Does presenting risks as frequencies reduce overweighting in purchase decisions?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/1914185",
+   "apa": "Kahneman, D., & Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2), 263.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/bf00122574",
+   "apa": "Tversky, A., & Kahneman, D. (1992). Advances in prospect theory: Cumulative representation of uncertainty. Journal of Risk and Uncertainty, 5(4), 297–323.",
+   "tier": 1,
+   "role": "origin (cumulative prospect theory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.103.6.2499",
+   "apa": "Barseghyan, L., Molinari, F., O'Donoghue, T., & Teitelbaum, J. C. (2013). The Nature of Risk Preferences: Evidence from Insurance Choices. American Economic Review, 103(6), 2499–2529.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1146/annurev-economics-080511-110950",
+   "apa": "Fehr-Duda, H., & Epper, T. (2012). Probability and Risk: Foundations and Economic Implications of Probability-Dependent Risk Preferences. Annual Review of Economics, 4(1), 567–593.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1146/annurev-economics-080511-110950",
+   "why": "Open access review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Verify a second field study (e.g. Snowberg & Wolfers on the favourite–long-shot bias, JPE 2010; DOI not resolved in this session) to support grade A",
+   "Tversky & Kahneman (1992): no abstract; verify parameter estimates from full text",
+   "No by_the_numbers yet: abstracts contain no quotable figures"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

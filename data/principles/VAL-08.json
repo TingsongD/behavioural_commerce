@@ -1,0 +1,267 @@
+{
+ "id": "VAL-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Framing Effect",
+  "display_subtitle": "'75% lean' or '25% fat'? Same meat, different choice",
+  "scientific_name": "Framing effect (risky-choice and attribute framing)",
+  "aliases": [
+   "attribute framing",
+   "risky-choice framing",
+   "Asian disease problem",
+   "equivalency framing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Prospect theory and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "VAL-09",
+    "name": "Gain/loss message framing",
+    "relationship": "A different kind of framing: emphasising benefits of acting vs costs of not acting."
+   },
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "Risky-choice framing is usually explained by prospect theory."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Describing the same facts in different words, like '75% lean' versus '25% fat', changes what people choose.",
+  "plain_definition": "A framing effect happens when two descriptions that mean exactly the same thing lead to different decisions. Positive descriptions of a product's attributes make it look better, and describing outcomes as gains or losses changes how much risk people take.",
+  "technical_definition": "Systematic shifts in preference or evaluation caused by logically equivalent descriptions of the same options, including risky-choice framing (gains vs losses), attribute framing (positive vs negative description of a single attribute) and goal framing.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Tversky and Kahneman attribute framing to the psychological principles that govern how decision problems, probabilities and outcomes are perceived, comparing it to how changing perspective changes the appearance of an object.",
+  "sources": [
+   "10.1126/science.7455683"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.7455683",
+  "headline": "Lives saved, lives lost",
+  "who_when": "Amos Tversky and Daniel Kahneman, Science, 1981",
+  "what_they_did": "Presented the same decision problems (about money and about human lives) in different frames.",
+  "what_they_found": [
+   "Reframing the same problem produced predictable reversals of preference, for hypothetical and real monetary outcomes and for questions about lives."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The 'Asian disease' wording and choice percentages."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/209174",
+   "short_name": "Lean vs fat beef",
+   "who_when": "Levin & Gaeth, Journal of Consumer Research, 1988",
+   "setting": "Consumers rating ground beef",
+   "design": "Experiment with '75% lean' vs '25% fat' labels, before and after tasting",
+   "finding": "Beef labelled '75% lean' was rated more favourably than beef labelled '25% fat', but the effect shrank once people actually tasted it.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The textbook commerce example, with a built-in limit: experience dilutes framing."
+  },
+  {
+   "doi": "10.36253/bae-11511",
+   "short_name": "Food framing meta-analysis",
+   "who_when": "Dolgopolova, Li, Pirhonen & Roosen, Bio-based and Applied Economics, 2022",
+   "setting": "Food products",
+   "design": "Meta-analysis of attribute-framing studies",
+   "finding": "Gain-framed attributes had a larger effect on attitudes than loss-framed ones, but for purchase intentions the effect size was close to zero and not significant.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Framing changes how much people like a product more reliably than whether they intend to buy it."
+  },
+  {
+   "doi": "10.1027/1864-9335/a000178",
+   "short_name": "Many Labs",
+   "who_when": "Klein et al., Social Psychology, 2014",
+   "setting": "36 samples, 6,344 participants",
+   "design": "Multi-lab replication of 13 classic and contemporary effects",
+   "finding": "10 of 13 effects replicated consistently. UNVERIFIED (not in abstract): gain/loss framing was among the effects tested and replicated.",
+   "provenance": "unverified-memory",
+   "action": "Confirm from full text that the framing item replicated."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Beef labelled '75% lean' was rated more favourably than the same beef labelled '25% fat'",
+   "doi": "10.1086/209174",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Before people have direct experience of the product",
+    "doi": "10.1086/209174",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "When attitudes are measured rather than intentions",
+    "doi": "10.36253/bae-11511",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "After tasting or using the product",
+    "doi": "10.1086/209174",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "For purchase intentions (effect close to zero in a food meta-analysis)",
+    "doi": "10.36253/bae-11511",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Clever framing reliably boosts sales.",
+   "reality": "In food studies, attribute framing changed attitudes but its effect on purchase intentions was close to zero.",
+   "doi": "10.36253/bae-11511",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'95% fat-free' yoghurt",
+   "'90% survival rate' vs '10% mortality rate' in a doctor's explanation",
+   "'Save £20' vs 'avoid a £20 fee'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Positive attribute labels ('95% fat-free')",
+   "Discount vs surcharge framing for the same price difference",
+   "Describing plans by what you gain rather than what you pay"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Flip the frame: restate '75% lean' as '25% fat' and see if you still feel the same.",
+   "Compare products on the same metric."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful when accurate; misleading framing of prices or risks can breach consumer-protection law.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: classic studies (Tversky & Kahneman 1981; Levin & Gaeth 1988) and a consumer meta-analysis (Dolgopolova et al. 2022) support the effect, with a multi-lab replication programme reporting most classic effects replicated (framing item to be confirmed). Not A: no field study verified; meta-analytic effect on purchase intentions near zero; Kühberger (1998) and Levin et al. (1998) not verified (no abstracts).",
+  "grade_for_readers": "Good evidence that framing changes how we evaluate things; weaker evidence that it changes what we buy.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Downgraded: no verified field study; intentions effect near zero in food meta-analysis"
+   }
+  ],
+  "meta_analyses": [
+   "10.1006/obhd.1998.2781",
+   "10.36253/bae-11511"
+  ],
+  "replications": [
+   "10.1027/1864-9335/a000178"
+  ],
+  "open_questions": [
+   "Does attribute framing change real purchases in field experiments?",
+   "How much of risky-choice framing survives bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.7455683",
+   "apa": "Tversky, A., & Kahneman, D. (1981). The Framing of Decisions and the Psychology of Choice. Science, 211(4481), 453–458.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/obhd.1998.2804",
+   "apa": "Levin, I. P., Schneider, S. L., & Gaeth, G. J. (1998). All Frames Are Not Created Equal: A Typology and Critical Analysis of Framing Effects. Organizational Behavior and Human Decision Processes, 76(2), 149–188.",
+   "tier": 1,
+   "role": "review (typology)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209174",
+   "apa": "Levin, I. P., & Gaeth, G. J. (1988). How Consumers are Affected by the Framing of Attribute Information Before and After Consuming the Product. Journal of Consumer Research, 15(3), 374.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/obhd.1998.2781",
+   "apa": "Kühberger, A. (1998). The Influence of Framing on Risky Decisions: A Meta-analysis. Organizational Behavior and Human Decision Processes, 75(1), 23–55.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1027/1864-9335/a000178",
+   "apa": "Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Bahník, Š., Bernstein, M. J., Bocian, K., Brandt, M. J., Brooks, B., Brumbaugh, C. C., Cemalcilar, Z., Chandler, J., Cheong, W., Davis, W. E., Devos, T., Eisner, M., Frankowska, N., Furrow, D., Galliani, E. M., ... Nosek, B. A. (2014). Investigating Variation in Replicability. Social Psychology, 45(3), 142–152.",
+   "tier": 1,
+   "role": "multi-lab replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.36253/bae-11511",
+   "apa": "Dolgopolova, I., Li, B., Pirhonen, H., & Roosen, J. (2022). The effect of attribute framing on consumers’ attitudes and intentions toward food: A Meta-analysis. Bio-based and Applied Economics, 10(4), 253–264.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.36253/bae-11511",
+   "why": "Open access meta-analysis on food framing"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Kühberger (1998) and Levin, Schneider & Gaeth (1998): no abstracts; extract effect sizes and the typology from full text",
+   "Confirm Many Labs 1 (Klein et al. 2014) result for the gain/loss framing item",
+   "Find a field experiment on price or attribute framing and purchases (e.g. Hossain & List, Management Science 2012; DOI not resolved this session)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

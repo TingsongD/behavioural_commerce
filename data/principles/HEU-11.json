@@ -1,0 +1,238 @@
+{
+ "id": "HEU-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Less Is Better",
+  "display_subtitle": "Why a full small cup can beat a half-empty big one",
+  "scientific_name": "Less-is-better effect",
+  "aliases": [
+   "less-is-better effect",
+   "overfilled cup effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Evaluation modes",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-12",
+    "name": "Evaluability",
+    "relationship": "The explanation for less-is-better."
+   },
+   {
+    "id": "HEU-13",
+    "name": "Distinction bias",
+    "relationship": "Its mirror image in joint evaluation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Judged on its own, a smaller but 'complete' option can be valued more than a bigger but 'incomplete' one.",
+  "plain_definition": "A $45 scarf can seem a more generous gift than a $55 coat, and an overflowing 7 oz ice cream can seem worth more than an underfilled 8 oz one. On their own, we judge by what is easy to judge (full or not, expensive for its category), not by what matters most.",
+  "technical_definition": "A preference reversal in which an objectively inferior option is valued more highly than a superior option when each is evaluated separately, but not when they are evaluated jointly; explained by the evaluability hypothesis.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "When we see one option alone we lack a comparison, so we rely on cues that are easy to evaluate, like whether a cup is full or a dinner set has broken pieces. Side by side, the more important attribute (amount, number of intact pieces) becomes easy to compare and the effect reverses.",
+  "sources": [
+   "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+   "10.1037/0033-2909.125.5.576"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+  "headline": "Scarves, ice cream and dinnerware",
+  "who_when": "Christopher Hsee, Journal of Behavioral Decision Making, 1998",
+  "what_they_did": "Separate and joint evaluations of gifts, ice-cream servings and dinnerware sets.",
+  "what_they_found": [
+   "A person giving a $45 scarf was seen as more generous than one giving a $55 coat.",
+   "An overfilled 7 oz ice cream serving was valued more than an underfilled 8 oz serving.",
+   "A dinnerware set with 24 intact pieces was judged more favourably than one with 31 intact pieces plus a few broken ones.",
+   "The effect occurred only in separate evaluation and reversed when options were side by side."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/664497",
+   "short_name": "The presenter's paradox",
+   "who_when": "Weaver, Garcia & Schwarz, Journal of Consumer Research, 2012",
+   "setting": "Product bundles and presentations",
+   "design": "Seven studies",
+   "finding": "Evaluators averaged information, so adding mildly favourable items to highly favourable ones lowered evaluations; presenters failed to anticipate this, e.g. spending more to make a bundle look more costly actually cheapened its value to evaluators.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Adding a cheap extra to a great bundle can make the whole bundle seem worth less."
+  },
+  {
+   "doi": "10.1037/0033-2909.125.5.576",
+   "short_name": "Joint versus separate evaluation review",
+   "who_when": "Hsee, Loewenstein, Blount & Bazerman, Psychological Bulletin, 1999",
+   "setting": "Review",
+   "design": "Literature review and theory",
+   "finding": "Reviews preference reversals between joint and separate evaluation and explains them with the evaluability hypothesis.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Places less-is-better within a broader, well-documented pattern."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A $45 scarf gift was seen as more generous than a $55 coat",
+   "doi": "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "An overfilled 7 oz ice cream was valued more than an underfilled 8 oz one",
+   "doi": "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A 24-piece intact dinnerware set beat a 31-piece set that included a few broken pieces",
+   "doi": "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Options are evaluated one at a time (separate evaluation)",
+    "doi": "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Options are compared side by side: the effect reverses",
+    "doi": "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "More is always perceived as better value.",
+   "reality": "In separate evaluation, the smaller-but-complete option was valued more; adding mildly positive items to a bundle can lower its perceived value.",
+   "doi": [
+    "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+    "10.1086/664497"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A small, full gift box feels more generous than a large, half-empty one",
+   "A short list of excellent features impresses more than a long list padded with minor ones"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Packaging that looks full",
+   "Gift sets with fewer, higher-status items",
+   "Trimming weak extras from a bundle (Weaver et al. 2012)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare options side by side, per unit, before deciding.",
+   "Ask what you actually get (ounces, pieces, features), not how full it looks."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Slack-fill packaging that looks fuller than it is is regulated in some jurisdictions; designing for genuine completeness is benign.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Hsee 1998; Weaver et al. 2012 bundle averaging) plus a theoretical review. No meta-analysis or field study found.",
+  "grade_for_readers": "Good lab evidence; not yet tested in real sales.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: original and independent consumer studies"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does the effect hold in real purchases or only in rated value?",
+   "Many Labs 2 may have included a less-is-better replication; confirm."
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1002/(sici)1099-0771(199806)11:2<107::aid-bdm292>3.0.co;2-y",
+   "apa": "Hsee, C. K. (1998). Less is better: when low-value options are valued more highly than high-value options. Journal of Behavioral Decision Making, 11(2), 107–121.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.125.5.576",
+   "apa": "Hsee, C. K., Loewenstein, G. F., Blount, S., & Bazerman, M. H. (1999). Preference reversals between joint and separate evaluations of options: A review and theoretical analysis. Psychological Bulletin, 125(5), 576–590.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/664497",
+   "apa": "Weaver, K., Garcia, S. M., & Schwarz, N. (2012). The Presenter's Paradox. Journal of Consumer Research, 39(3), 445–460.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/s13423-023-02318-x",
+   "apa": "Parrish, A. E., & Sandgren, E. E. (2023). The less-is-better effect: a developmental perspective. Psychonomic Bulletin & Review, 30(6), 2363–2370.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0033-2909.125.5.576",
+   "why": "Accessible review of joint vs separate evaluation"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Confirm from Many Labs 2 (10.1177/2515245918810225) full text whether a less-is-better (Hsee 1998) task was included and replicated; this is from memory",
+   "Parrish & Sandgren (2023) has no abstract; read before citing"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

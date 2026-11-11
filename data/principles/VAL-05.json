@@ -1,0 +1,298 @@
+{
+ "id": "VAL-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Sticking With What We've Got",
+  "display_subtitle": "Why we stay on the same plan, provider and settings",
+  "scientific_name": "Status quo bias",
+  "aliases": [
+   "status quo effect",
+   "inertia",
+   "default stickiness"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Prospect theory and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-01",
+    "name": "Default effect",
+    "relationship": "Defaults work largely because people stick with the pre-set status quo."
+   },
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "A common explanation: switching risks losses."
+   },
+   {
+    "id": "VAL-13",
+    "name": "Omission bias",
+    "relationship": "Not acting feels less blameworthy than acting."
+   },
+   {
+    "id": "RET-09",
+    "name": "Auto-renewal inertia",
+    "relationship": "Commercial application."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Given the choice, we tend to stick with whatever we already have or whatever is pre-selected.",
+  "plain_definition": "Status quo bias is our tendency to keep things as they are: the same energy supplier, the same phone plan, the pre-ticked box. The current option gets an advantage just for being current.",
+  "technical_definition": "A disproportionate preference for the current state of affairs or a previously chosen/pre-set option, beyond what its attributes justify.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Several explanations compete: loss aversion, effort and inertia, and treating the status quo or default as a recommendation. Madrian and Shea found employees stuck with default 401(k) settings partly from inertia and partly because they took the default as advice from the company.",
+  "sources": [
+   "10.1162/003355301753265543"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1007/bf00055564",
+  "headline": "The first demonstration",
+  "who_when": "William Samuelson and Richard Zeckhauser, Journal of Risk and Uncertainty, 1988",
+  "what_they_did": "Decision scenarios (budgets, investments, jobs) in which one option was framed as the status quo, plus field data.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract): options labelled as the status quo were chosen more often than when presented neutrally."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All findings; no abstract available. The 2021 preregistered replication below confirms three of four scenarios."
+ },
+ "key_studies": [
+  {
+   "doi": "10.15626/mp.2020.2470",
+   "short_name": "Preregistered replication",
+   "who_when": "Xiao, Lam, Piara & Feldman, Meta-Psychology, 2021",
+   "setting": "US online participants (n = 311 and 316)",
+   "design": "Two preregistered experiments replicating four of Samuelson & Zeckhauser's scenarios",
+   "finding": "Strong support for status quo bias in three of four scenarios (budget allocation, investment portfolios, college jobs), but not in the wagon-colour scenario.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The core finding replicates well."
+  },
+  {
+   "doi": "10.1162/003355301753265543",
+   "short_name": "Automatic 401(k) enrolment",
+   "who_when": "Madrian & Shea, Quarterly Journal of Economics, 2001",
+   "setting": "A large US employer's retirement plan",
+   "design": "Before/after analysis of a switch to automatic enrolment",
+   "finding": "Participation was significantly higher under automatic enrolment, and many employees stuck with both the default contribution rate and the default fund.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows the status quo shaping very large financial decisions."
+  },
+  {
+   "doi": "10.1017/bpp.2018.43",
+   "short_name": "Defaults meta-analysis",
+   "who_when": "Jachimowicz, Duncan, Weber & Johnson, Behavioural Public Policy, 2019",
+   "setting": "58 default studies",
+   "design": "Meta-analysis (pooled n = 73,675)",
+   "finding": "Defaults had a considerable influence (d = 0.68), with substantial variation; defaults in consumer domains were more effective than in environmental domains.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "d = 0.68 across 58 studies (n = 73,675)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Puts a number on the power of the pre-selected option."
+  },
+  {
+   "doi": "10.2307/2937910",
+   "short_name": "Electricity reliability",
+   "who_when": "Hartman, Doane & Woo, Quarterly Journal of Economics, 1991",
+   "setting": "Residential electricity customers",
+   "design": "Regression and choice models of how consumers value service reliability",
+   "finding": "Found substantial status quo effects in consumer valuations of electricity reliability.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A consumer-market demonstration."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Defaults shift choices substantially: d = 0.68 across 58 studies and 73,675 people",
+   "doi": "10.1017/bpp.2018.43",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A preregistered replication confirmed status quo bias in three of four classic scenarios",
+   "doi": "10.15626/mp.2020.2470",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumer domains (defaults more effective than in environmental domains)",
+    "doi": "10.1017/bpp.2018.43",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The default is seen as an endorsement or reflects the status quo",
+    "doi": "10.1017/bpp.2018.43",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Some scenarios (e.g. the wagon-colour choice) showed no substantial bias in replication",
+    "doi": "10.15626/mp.2020.2470",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Several default studies found no effect and two found negative effects",
+    "doi": "10.1017/bpp.2018.43",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People stick with defaults only because they're lazy.",
+   "reality": "Employees also took the default as implicit advice from their employer.",
+   "doi": "10.1162/003355301753265543",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Staying with the same bank or energy supplier for years",
+   "Never changing your phone's default settings"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Auto-renewal and rollover plans",
+   "Keeping the current plan pre-selected on upgrade screens",
+   "Opt-out add-ons (regulated in many places)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Put an annual reminder in your calendar to review subscriptions and suppliers.",
+   "When you see a pre-selected option, ask whether you'd pick it from a blank list."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Using defaults is lawful, but pre-ticked paid add-ons are banned in the EU (Consumer Rights Directive) and auto-renewals face disclosure and easy-cancel rules in many jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 1: meta-analysis of default effects (Jachimowicz et al. 2019, d = 0.68) plus field studies (Madrian & Shea 2001; Hartman et al. 1991 consumer valuation data) and a successful preregistered replication of the original scenarios (Xiao et al. 2021). Caveat: bias-corrected size not verified; a re-analysis of nudge meta-analyses (Maier et al. 2022) questions effects after publication-bias correction.",
+  "grade_for_readers": "Strong evidence: we really do stick with what's already in place.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1017/bpp.2018.43"
+  ],
+  "replications": [
+   "10.15626/mp.2020.2470"
+  ],
+  "open_questions": [
+   "How large is the default effect after correcting for publication bias?",
+   "How much is inertia versus implied recommendation?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1007/bf00055564",
+   "apa": "Samuelson, W., & Zeckhauser, R. (1988). Status quo bias in decision making. Journal of Risk and Uncertainty, 1(1), 7–59.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.15626/mp.2020.2470",
+   "apa": "Xiao, Q., Lam, C. S., Piara, M., & Feldman, G. (2021). Revisiting status quo bias. Meta-Psychology, 5.",
+   "tier": 1,
+   "role": "replication (preregistered)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/003355301753265543",
+   "apa": "Madrian, B. C., & Shea, D. F. (2001). The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior. The Quarterly Journal of Economics, 116(4), 1149–1187.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/bpp.2018.43",
+   "apa": "Jachimowicz, J. M., Duncan, S., Weber, E. U., & Johnson, E. J. (2019). When and why defaults influence decisions: a meta-analysis of default effects. Behavioural Public Policy, 3(02), 159–186.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/2937910",
+   "apa": "Hartman, R. S., Doane, M. J., & Woo, C. K. (1991). Consumer Rationality and the Status Quo. The Quarterly Journal of Economics, 106(1), 141–162.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/bf01065313",
+   "apa": "Johnson, E. J., Hershey, J., Meszaros, J., & Kunreuther, H. (1993). Framing, probability distortions, and insurance decisions. Journal of Risk and Uncertainty, 7(1), 35–51.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.15626/mp.2020.2470",
+   "why": "Open access preregistered replication"
+  },
+  {
+   "doi": "10.1017/bpp.2018.43",
+   "why": "Open access meta-analysis of defaults"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Samuelson & Zeckhauser (1988) and Johnson et al. (1993) have no abstracts: verify the classic findings (and the New Jersey/Pennsylvania insurance natural experiment) from full text",
+   "Check whether Jachimowicz et al. (2019) report bias-corrected estimates; compare with Maier et al. (2022)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

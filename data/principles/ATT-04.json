@@ -1,0 +1,272 @@
+{
+ "id": "ATT-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Duration Neglect",
+  "display_subtitle": "Why a longer experience is not remembered as a bigger one",
+  "scientific_name": "Duration neglect",
+  "aliases": [
+   "neglect of duration"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Experience & memory",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "ATT-03",
+    "name": "Peak–end rule",
+    "relationship": "Duration neglect is the other half of the peak–end account."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we look back, how long something lasted barely changes how good or bad we remember it being.",
+  "plain_definition": "Two films, one twice as long as the other, can leave almost identical memories if their moments feel similar. Our memory keeps snapshots of how things felt, not a stopwatch.",
+  "technical_definition": "The finding that retrospective global evaluations of affective episodes are largely insensitive to episode duration, once the momentary affect profile is accounted for.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Retrospective evaluations appear to be built from a weighted average of \"snapshots\" of momentary feeling, so the number of minutes adds little (Fredrickson & Kahneman, 1993).",
+  "sources": [
+   "10.1037/0022-3514.65.1.45"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.65.1.45",
+  "headline": "Film clips of different lengths",
+  "who_when": "Barbara Fredrickson and Daniel Kahneman, Journal of Personality and Social Psychology, 1993",
+  "what_they_did": "In Study 1, 32 participants watched pleasant and aversive film clips varying in duration and intensity, giving real-time and overall ratings. In Study 2, 96 participants ranked the clips from memory.",
+  "what_they_found": [
+   "Effects of film duration on retrospective evaluations were small and fully explained by changes in real-time affect.",
+   "Duration effects shrank further when evaluations were made from memory.",
+   "Evaluations looked like a weighted average of snapshots of the experience."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1467-9280.1993.tb00589.x",
+   "short_name": "More pain preferred",
+   "who_when": "Kahneman et al., Psychological Science, 1993",
+   "setting": "Laboratory cold-pressor task",
+   "design": "Short (60 s) versus long (60 s + 30 s milder) trials, then a choice of which to repeat",
+   "finding": "A significant majority chose to repeat the longer trial; duration plays a small role in retrospective evaluations of aversive experiences.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Adding time can even make a memory better, if the extra time is milder."
+  },
+  {
+   "doi": "10.1016/0304-3959(96)02994-6",
+   "short_name": "Long procedures not remembered as worse",
+   "who_when": "Redelmeier & Kahneman, Pain, 1996",
+   "setting": "Colonoscopy and lithotripsy",
+   "design": "Real-time and retrospective pain ratings (n = 154 and n = 133)",
+   "finding": "Despite substantial variation in duration, lengthy procedures were not remembered as particularly aversive.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The effect appears in real medical experiences."
+  },
+  {
+   "doi": "10.1037/a0015295",
+   "short_name": "Whole days are different",
+   "who_when": "Miron-Shatz, Emotion, 2009",
+   "setting": "Day Reconstruction Method, three countries",
+   "design": "Large samples rated episodes of the previous day",
+   "finding": "The duration-weighted average of feelings best predicted evaluations of the day.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "For multi-episode experiences duration does seem to count."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In the founding studies, the effect of a film's duration on how it was remembered was small and fully explained by momentary feelings",
+   "doi": "10.1037/0022-3514.65.1.45",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Colonoscopy and lithotripsy patients did not remember lengthy procedures as particularly aversive",
+   "doi": "10.1016/0304-3959(96)02994-6",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Evaluations are made from memory rather than on-line",
+    "doi": "10.1037/0022-3514.65.1.45",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The episode is a single, coherent experience",
+    "doi": "10.1016/0304-3959(96)02994-6",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People evaluate multi-episode stretches such as a whole day: duration-weighted averages predict best",
+    "doi": "10.1037/a0015295",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Duration information is shown graphically (title-level evidence, needs full text)",
+    "doi": "10.1016/j.obhdp.2008.07.001",
+    "provenance": "unverified-memory"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Duration never matters to memory.",
+   "reality": "Duration effects are small for single episodes, but for whole days the duration-weighted average was the best predictor.",
+   "doi": "10.1037/a0015295",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Remembering a long queue mainly by how it ended",
+   "A two-week holiday remembered about as fondly as a one-week one"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Shortening the remembered pain of waits by improving the final stage rather than shortening the wait (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When comparing subscriptions or services, count the hours or months explicitly.",
+   "Ask \"how long did that bad part last?\" before agreeing to repeat it."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Neglect of duration can lead people to underweight long contracts or long waits; no specific regulation applies.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support it (Fredrickson & Kahneman, 1993; Kahneman et al., 1993; Redelmeier & Kahneman, 1996), with a known boundary (multi-episode days). Meta-analysis abstract unavailable.",
+  "grade_for_readers": "Well supported for single experiences; less so for long, multi-part ones.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.obhdp.2022.104149"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does duration neglect extend to how people remember subscription or service periods?",
+   "Can simple displays (graphs) reliably remove it?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.65.1.45",
+   "apa": "Fredrickson, B. L., & Kahneman, D. (1993). Duration neglect in retrospective evaluations of affective episodes. Journal of Personality and Social Psychology, 65(1), 45–55.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.1993.tb00589.x",
+   "apa": "Kahneman, D., Fredrickson, B. L., Schreiber, C. A., & Redelmeier, D. A. (1993). When More Pain Is Preferred to Less: Adding a Better End. Psychological Science, 4(6), 401–405.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0304-3959(96)02994-6",
+   "apa": "Redelmeier, D. A., & Kahneman, D. (1996). Patients' memories of painful medical treatments: real-time and retrospective evaluations of two minimally invasive procedures. Pain, 66(1), 3–8.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0015295",
+   "apa": "Miron-Shatz, T. (2009). Evaluating multiepisode events: Boundary conditions for the peak-end rule. Emotion, 9(2), 206–213.",
+   "tier": 1,
+   "role": "critique/boundary condition",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.obhdp.2022.104149",
+   "apa": "Alaybek, B., Dalal, R. S., Fyffe, S., Aitken, J. A., Zhou, Y., Qu, X., Roman, A., & Baines, J. I. (2022). All’s well that ends (and peaks) well? A meta-analysis of the peak-end rule and duration neglect. Organizational Behavior and Human Decision Processes, 170, 104149.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/j.jebo.2004.01.001",
+   "apa": "Langer, T., Sarin, R., & Weber, M. (2005). The retrospective evaluation of payment sequences: duration neglect and peak-and-end effects. Journal of Economic Behavior & Organization, 58(1), 157–175.",
+   "tier": 1,
+   "role": "extension to payment sequences",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/j.obhdp.2008.07.001",
+   "apa": "Liersch, M. J., & McKenzie, C. R. (2009). Duration neglect by numbers—And its elimination by graphs. Organizational Behavior and Human Decision Processes, 108(2), 303–314.",
+   "tier": 1,
+   "role": "debiasing",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0022-3514.65.1.45",
+   "why": "The founding paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Alaybek et al. (2022) meta-analysis (and corrigendum 10.1016/j.obhdp.2023.104278) for the size of duration effects",
+   "Langer, Sarin & Weber (2005) and Liersch & McKenzie (2009) have no abstracts: read before citing (payment sequences; elimination by graphs)",
+   "Section kept as General / lab psychology per triage hint; the strongest real-world evidence is medical (Health) — editor to confirm"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "id": "ATT-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fitts's Law",
+  "display_subtitle": "Why big, nearby buttons get clicked faster",
+  "scientific_name": "Fitts's law",
+  "aliases": [
+   "Fitts' law",
+   "speed–accuracy trade-off in pointing",
+   "index of difficulty"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attention & perception",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "ATT-07",
+    "name": "Hick's law",
+    "relationship": "The companion information-theory law, much less successful in design."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The time it takes to point at something depends on how far away it is and how big it is.",
+  "plain_definition": "Hitting a large button close to your finger or cursor is quick; hitting a tiny one far away is slow and error-prone. Fitts's law turns that intuition into a formula: movement time grows with the log of distance divided by target width.",
+  "technical_definition": "Movement time to acquire a target increases linearly with an index of difficulty, log2 of target distance over target width (with refinements such as the Shannon formulation), reflecting an information-capacity limit of the human motor system.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Pointing trades speed against accuracy. Fitts' model treats human movement like transmitting information over a channel: farther and smaller targets carry more \"information\" and take longer (MacKenzie, 1992).",
+  "sources": [
+   "10.1207/s15327051hci0701_3"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0055392",
+  "headline": "Tapping between targets",
+  "who_when": "Paul M. Fitts, Journal of Experimental Psychology, 1954",
+  "what_they_did": "UNVERIFIED (no abstract available): reciprocal tapping and transfer tasks varying target width and distance.",
+  "what_they_found": "UNVERIFIED: movement time rose with an index of difficulty combining distance and width.",
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Read Fitts (1954) in full before describing the procedure or numbers."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1207/s15327051hci0701_3",
+   "short_name": "Fitts goes to the computer",
+   "who_when": "MacKenzie, Human-Computer Interaction, 1992",
+   "setting": "Review of pointing devices",
+   "design": "Review of six Fitts' law studies with mouse, trackball, joystick, touchpad, helmet-mounted sight and eye tracker",
+   "finding": "The model is widely adopted and useful for predicting cursor-positioning time, with a refined index of difficulty; but performance measures were highly inconsistent across studies.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The law guides design, but numbers from one study do not transfer neatly to another."
+  },
+  {
+   "doi": "10.1145/2470654.2466180",
+   "short_name": "Fingers are fuzzy",
+   "who_when": "Bi, Li & Zhai, CHI, 2013",
+   "setting": "Touchscreens",
+   "design": "Three experiments: 1D and 2D target acquisition and touchscreen keyboard typing",
+   "finding": "Classic Fitts' law is insufficient for small finger-touch targets; a refined \"FFitts\" model accounting for finger imprecision explained significantly more variance (R² of 0.91 or greater).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "On phones, the finger itself adds error, so very small buttons are worse than the classic law predicts."
+  },
+  {
+   "doi": "10.1145/1152215.1152260",
+   "short_name": "Thumb-sized targets",
+   "who_when": "Parhi, Karlson & Bederson, MobileHCI, 2006",
+   "setting": "One-handed thumb use on small touchscreens",
+   "design": "Two-phase target-size study",
+   "finding": "Speed improved as targets grew; recommended target sizes were 9.2 mm for discrete tasks and 9.6 mm for serial tasks.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Gives concrete guidance for tap targets on phones."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A touch-adapted version of Fitts's law (FFitts) accounted for R² of 0.91 or greater in three touchscreen experiments",
+   "doi": "10.1145/2470654.2466180",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "For one-handed thumb use, target sizes of about 9.2 mm (single taps) and 9.6 mm (sequences of taps) were recommended",
+   "doi": "10.1145/1152215.1152260",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Pointing with mouse, trackball, joystick or similar devices",
+    "doi": "10.1207/s15327051hci0701_3",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Touch input is modelled with finger imprecision taken into account",
+    "doi": "10.1145/2470654.2466180",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Very small targets with finger touch: classic Fitts' law is insufficient",
+    "doi": "10.1145/2470654.2466180",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Comparing numbers across studies with different methods (large inconsistencies)",
+    "doi": "10.1207/s15327051hci0701_3",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Fitts's law means the biggest button always wins.",
+   "reality": "The law predicts pointing time, not persuasion: no Tier 1 study in this record tests whether larger buttons increase purchases (author judgment).",
+   "doi": "10.1207/s15327051hci0701_3",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Tiny \"unsubscribe\" links versus large \"buy now\" buttons",
+   "Checkout buttons placed within easy thumb reach on phones"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Making primary actions large and close to where the cursor or thumb already is (illustrative)",
+   "Making cancel or opt-out targets small or far away (a dark-pattern risk)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If an opt-out or cancel link is tiny, zoom in or use keyboard navigation rather than giving up."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Fitts's law can be used against users: shrinking or hiding cancel and opt-out targets increases effort (see CHO-05 Sludge and dark-pattern entries).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed sources support the law and its HCI use (MacKenzie, 1992; Bi et al., 2013; Parhi et al., 2006; Fitts, 1954). No meta-analysis or commerce field study verified.",
+  "grade_for_readers": "One of the most robust laws in human-computer interaction for pointing speed. It says nothing directly about what people buy.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Do Fitts-optimised layouts measurably change conversion or opt-out rates in the field?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0055392",
+   "apa": "Fitts, P. M. (1954). The information capacity of the human motor system in controlling the amplitude of movement. Journal of Experimental Psychology, 47(6), 381–391.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1207/s15327051hci0701_3",
+   "apa": "MacKenzie, I. S. (1992). Fitts' Law as a Research and Design Tool in Human-Computer Interaction. Human–Computer Interaction, 7(1), 91–139.",
+   "tier": 1,
+   "role": "review (HCI)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijhcs.2004.09.001",
+   "apa": "Soukoreff, R. W., & MacKenzie, I. S. (2004). Towards a standard for pointing device evaluation, perspectives on 27 years of Fitts’ law research in HCI. International Journal of Human-Computer Studies, 61(6), 751–789.",
+   "tier": 1,
+   "role": "review/standard",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1145/2470654.2466180",
+   "apa": "Bi, X., Li, Y., & Zhai, S. (2013). FFitts law. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 1363–1372.",
+   "tier": 1,
+   "role": "touchscreen extension (CHI)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1145/1152215.1152260",
+   "apa": "Parhi, P., Karlson, A. K., & Bederson, B. B. (2006). Target size study for one-handed thumb use on small touchscreen devices. Proceedings of the 8th conference on Human-computer interaction with mobile devices and services, 203–210.",
+   "tier": 1,
+   "role": "mobile target-size study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "peer-reviewed conference (MobileHCI)"
+  },
+  {
+   "doi": "10.1145/317456.317470",
+   "apa": "Landauer, T. K., & Nachbar, D. W. (1985). Selection from alphabetic and numeric menu trees using a touch screen. Proceedings of the SIGCHI conference on Human factors in computing systems  - CHI '85, 73–78.",
+   "tier": 1,
+   "role": "menu application (CHI)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1207/s15327051hci0701_3",
+   "why": "Classic readable review for designers"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Fitts (1954) and Soukoreff & MacKenzie (2004) have no abstracts: read in full before quoting",
+   "Parhi et al. (2006) is a MobileHCI conference paper: confirm the venue meets the Tier 1 HCI-conference rule (curation plan names CHI and Persuasive)",
+   "Search for a Tier 1 commerce test of button size/position on purchase or opt-out"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

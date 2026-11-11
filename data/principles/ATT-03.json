@@ -1,0 +1,327 @@
+{
+ "id": "ATT-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Peak–End Rule",
+  "display_subtitle": "Why the best moment and the last moment shape the whole memory",
+  "scientific_name": "Peak–end rule",
+  "aliases": [
+   "peak-end effect",
+   "peak-and-end rule"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Experience & memory",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-04",
+    "name": "Duration neglect",
+    "relationship": "The companion finding: how long an experience lasted barely matters to its memory."
+   },
+   {
+    "id": "CHO-08",
+    "name": "Serial position (primacy/recency)",
+    "relationship": "A related emphasis on the end of a sequence."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We remember experiences mostly by their most intense moment and how they ended, not by adding up every minute.",
+  "plain_definition": "When you look back on a holiday, a meal or a medical test, your memory is shaped largely by the best (or worst) moment and the last few moments. A painful experience that ends gently can be remembered as less bad than a shorter one that ends at its worst.",
+  "technical_definition": "Retrospective global evaluations of an extended episode are well predicted by the most intense affect experienced (peak) and the affect at its end, with relatively little weight on the episode's duration or the average of momentary experience.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Memory does not store a running total. It keeps a few snapshots, and the most intense moment and the final moments dominate. Kahneman et al. (1993) suggested retrospective evaluations are often dominated by the discomfort at the worst and final moments, with duration playing a small role.",
+  "sources": [
+   "10.1111/j.1467-9280.1993.tb00589.x",
+   "10.1016/0304-3959(96)02994-6"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/j.1467-9280.1993.tb00589.x",
+  "headline": "The cold-water experiment",
+  "who_when": "Kahneman, Fredrickson, Schreiber & Redelmeier, Psychological Science, 1993",
+  "what_they_did": "Participants held one hand in 14 °C water for 60 s (short trial) and the other in 14 °C water for 60 s plus 30 s more while the water was gradually raised to 15 °C (long trial). They then chose which trial to repeat.",
+  "what_they_found": [
+   "A significant majority chose to repeat the long trial, which contained more total pain but ended less painfully.",
+   "Duration played a small role in retrospective evaluations, which were dominated by the worst and final moments."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/0304-3959(96)02994-6",
+   "short_name": "Colonoscopy and lithotripsy patients",
+   "who_when": "Redelmeier & Kahneman, Pain, 1996",
+   "setting": "Hospital procedures",
+   "design": "Real-time pain ratings during colonoscopy (n = 154) and lithotripsy (n = 133), then retrospective evaluations",
+   "finding": "Remembered total pain was strongly correlated with peak pain and with pain in the last 3 minutes; lengthy procedures were not remembered as particularly aversive.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The rule holds in real, consequential experiences, not just lab tasks."
+  },
+  {
+   "doi": "10.1016/s0304-3959(03)00003-4",
+   "short_name": "A gentler ending, randomised",
+   "who_when": "Redelmeier, Katz & Kahneman, Pain, 2003",
+   "setting": "Outpatient colonoscopy",
+   "design": "Randomised trial (n = 682): half had a short, less painful interval added at the end",
+   "finding": "The extended group rated the final moments as less painful (1.7 vs 2.5), the whole procedure as less unpleasant (4.4 vs 4.9) and were slightly more likely to return for a repeat colonoscopy (odds ratio 1.41).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A deliberate better ending changed memories and later behaviour."
+  },
+  {
+   "doi": "10.1177/10963480251337338",
+   "short_name": "Tourists' trips",
+   "who_when": "Lin, Journal of Hospitality & Tourism Research, 2025",
+   "setting": "Tourism, real-time experience sampling",
+   "design": "Momentary valence, arousal and satisfaction during travel related to retrospective evaluations and loyalty",
+   "finding": "Neither duration nor beginnings mattered; peaks, troughs and ends of valence and satisfaction affected post-trip loyalty. Extreme negative moments may matter more than positive peaks.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A commerce-relevant test: how a trip peaks and ends relates to customer loyalty."
+  },
+  {
+   "doi": "10.1037/a0015295",
+   "short_name": "Whole days do not follow the rule",
+   "who_when": "Miron-Shatz, Emotion, 2009",
+   "setting": "Day Reconstruction Method in the US, France and Denmark",
+   "design": "Large samples (810, 820 and 805 participants) rated episodes of the previous day",
+   "finding": "The duration-weighted average of feelings, not peak and end, best predicted retrospective evaluations of the day; ends were ignored, while lows (and occasionally peaks) contributed.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A key limit: for loosely connected, multi-episode experiences, the rule breaks down."
+  },
+  {
+   "doi": "10.3389/fpsyg.2019.01705",
+   "short_name": "A complex VR experience",
+   "who_when": "Strijbosch et al., Frontiers in Psychology, 2019",
+   "setting": "Virtual-reality experience",
+   "design": "Momentary and remembered emotion measured for a complex, heterogeneous episode",
+   "finding": "Peak and end valence were inferior to averaged valence and arousal in predicting remembered experience; the authors conclude the rule cannot be generalised to ecologically more valid episodes.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Designers should not assume a great ending fixes a complex experience."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In a randomised trial of 682 colonoscopy patients, adding a gentler ending lowered remembered unpleasantness (4.4 vs 4.9)",
+   "doi": "10.1016/s0304-3959(03)00003-4",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Patients with the gentler ending were slightly more likely to return for a repeat colonoscopy (odds ratio 1.41)",
+   "doi": "10.1016/s0304-3959(03)00003-4",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A significant majority chose to repeat a longer cold-water trial (60 s plus 30 s of milder cold) over a 60 s trial, because it ended less painfully",
+   "doi": "10.1111/j.1467-9280.1993.tb00589.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The experience is a single, coherent episode with clear intensity changes (cold water, medical procedures)",
+    "doi": "10.1111/j.1467-9280.1993.tb00589.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Real-world peaks, troughs and ends are measured in a coherent trip",
+    "doi": "10.1177/10963480251337338",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The experience is made of many loosely related episodes, such as a whole day",
+    "doi": "10.1037/a0015295",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The experience is complex and heterogeneous (averaged ratings predict memory better)",
+    "doi": "10.3389/fpsyg.2019.01705",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Only the peak and the end matter; nothing else counts.",
+   "reality": "For whole days, the average of feelings predicted evaluations best, and lows mattered too.",
+   "doi": "10.1037/a0015295",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "A great finale can rescue any experience.",
+   "reality": "In a complex VR experience, peak and end were worse predictors than averaged feelings.",
+   "doi": "10.3389/fpsyg.2019.01705",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Remembering a holiday by its best day and the trip home",
+   "A meal judged by the dessert and the bill",
+   "A delivery remembered by the unboxing"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Ending service interactions on a positive note (e.g. a thank-you or small gift at checkout or return)",
+   "Designing \"signature moments\" in hotels, theme parks and tours"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When reviewing an experience, list the whole sequence, not just the highlight and the ending.",
+   "Before rebooking, recall the worst moments as well as the last ones."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Designing better endings is generally benign. It becomes a concern if a pleasant ending is used to mask a poor or harmful service.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Kahneman et al., 1993; Redelmeier & Kahneman, 1996; Redelmeier et al., 2003 RCT) with known boundary conditions (Miron-Shatz, 2009; Strijbosch et al., 2019). A meta-analysis exists (Alaybek et al., 2022) but its abstract was not available; it could support Route 1 once read.",
+  "grade_for_readers": "Solid for single, coherent experiences such as medical procedures; weaker for long or complex experiences like whole days or trips.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A/B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.obhdp.2022.104149"
+  ],
+  "replications": [
+   "10.1016/s0304-3959(03)00003-4",
+   "10.3758/pbr.15.1.96"
+  ],
+  "open_questions": [
+   "How strong is the rule for multi-stage customer journeys (online orders, subscriptions)?",
+   "Are negative peaks weighted more than positive peaks in commerce settings?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.1467-9280.1993.tb00589.x",
+   "apa": "Kahneman, D., Fredrickson, B. L., Schreiber, C. A., & Redelmeier, D. A. (1993). When More Pain Is Preferred to Less: Adding a Better End. Psychological Science, 4(6), 401–405.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0304-3959(96)02994-6",
+   "apa": "Redelmeier, D. A., & Kahneman, D. (1996). Patients' memories of painful medical treatments: real-time and retrospective evaluations of two minimally invasive procedures. Pain, 66(1), 3–8.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0304-3959(03)00003-4",
+   "apa": "Redelmeier, D. A., Katz, J., & Kahneman, D. (2003). Memories of colonoscopy: a randomized trial. Pain, 104(1), 187–194.",
+   "tier": 1,
+   "role": "randomized field trial",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.obhdp.2022.104149",
+   "apa": "Alaybek, B., Dalal, R. S., Fyffe, S., Aitken, J. A., Zhou, Y., Qu, X., Roman, A., & Baines, J. I. (2022). All’s well that ends (and peaks) well? A meta-analysis of the peak-end rule and duration neglect. Organizational Behavior and Human Decision Processes, 170, 104149.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified; corrigendum 10.1016/j.obhdp.2023.104278"
+  },
+  {
+   "doi": "10.1037/a0015295",
+   "apa": "Miron-Shatz, T. (2009). Evaluating multiepisode events: Boundary conditions for the peak-end rule. Emotion, 9(2), 206–213.",
+   "tier": 1,
+   "role": "critique/boundary condition",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2019.01705",
+   "apa": "Strijbosch, W., Mitas, O., van Gisbergen, M., Doicaru, M., Gelissen, J., & Bastiaansen, M. (2019). From Experience to Memory: On the Robustness of the Peak-and-End-Rule for Complex, Heterogeneous Experiences. Frontiers in Psychology, 10.",
+   "tier": 1,
+   "role": "failed generalisation",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/10963480251337338",
+   "apa": "Lin, Y. C. (2026). Peak–End Rule? Tracing Tourists’ Experience and Exploring Their Impact on Retrospective Evaluation. Journal of Hospitality & Tourism Research, 50(4), 462–476.",
+   "tier": 1,
+   "role": "commerce/tourism application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/pbr.15.1.96",
+   "apa": "DO, A. M., RUPERT, A. V., & WOLFORD, G. (2008). Evaluations of pleasurable experiences: The peak-end rule. Psychonomic Bulletin & Review, 15(1), 96–98.",
+   "tier": 1,
+   "role": "replication (pleasurable experiences)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/s0304-3959(03)00003-4",
+   "why": "Open-access randomised trial: the clearest real-world demonstration"
+  },
+  {
+   "doi": "10.3389/fpsyg.2019.01705",
+   "why": "Open-access test of the rule's limits"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Alaybek et al. (2022) meta-analysis and its 2024 corrigendum (10.1016/j.obhdp.2023.104278): extract effect sizes for peak, end and duration; may support upgrade to A (Route 1 with tourism/field study)",
+   "Do et al. (2008) has no abstract: read before citing",
+   "Not used: Just, Sigirci & Wansink (2015) \"Peak-end pizza\" (J. Product & Brand Management) carries a correction notice and comes from the Wansink buffet-study programme, several papers of which were retracted; do not use as support",
+   "Search for a field experiment manipulating the ending of a commercial service experience"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

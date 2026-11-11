@@ -1,0 +1,276 @@
+{
+ "id": "INF-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Scarcity",
+  "display_subtitle": "Why 'only 3 left' makes us want it more",
+  "scientific_name": "Scarcity effect (commodity theory)",
+  "aliases": [
+   "scarcity principle",
+   "scarcity heuristic",
+   "limited editions",
+   "low-stock messages",
+   "limited-time offers",
+   "commodity theory"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence (Cialdini principles)",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-03",
+    "name": "Social proof",
+    "relationship": "Scarcity caused by high demand doubles as a popularity signal."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Things seem more valuable when they're rare, or when they're running out.",
+  "plain_definition": "We tend to want what we can't easily have. When a product is limited, nearly sold out or available only for a short time, it often feels more desirable. But not every kind of scarcity works equally well, and it can backfire.",
+  "technical_definition": "The increase in perceived value, desirability or purchase intention for goods signalled as unavailable or becoming unavailable, whether because of limited supply, high demand or limited time (commodity theory).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Commodity theory proposes that scarcity enhances the value of anything that can be possessed, is useful and is transferable. Scarcity that is caused by other people's demand may also act as a signal that the product is good.",
+  "sources": [
+   "10.1002/mar.4220080105",
+   "10.1037/0022-3514.32.5.906"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.32.5.906",
+  "headline": "The cookie jar",
+  "who_when": "Stephen Worchel, Jerry Lee and Akanbi Adewole, JPSP, 1975",
+  "what_they_did": "Participants rated cookies from a jar that held either many or few cookies; in some conditions the supply dropped from abundant to scarce because of an accident or high demand.",
+  "what_they_found": [
+   "Scarce cookies were rated more desirable than abundant ones.",
+   "Cookies that had become scarce were rated more valuable than constantly scarce ones.",
+   "Cookies scarce because of high demand were rated higher than those scarce because of an accident."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact jar contents (often retold as 2 vs 10 cookies) and ratings."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jretai.2022.06.003",
+   "short_name": "131-study meta-analysis",
+   "who_when": "Barton, Zlatevska & Oppewal, Journal of Retailing, 2022",
+   "setting": "Marketing scarcity cues",
+   "design": "Meta-analysis of 416 effect sizes from 131 studies on purchase intention",
+   "finding": "Scarcity cues generally raise purchase intentions, but the best cue depends on the product: demand-based scarcity works best for utilitarian products, supply-based for experiences, time-based for high-involvement products.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "416 effect sizes from 131 studies",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The largest summary of scarcity in marketing."
+  },
+  {
+   "doi": "10.1002/mar.21816",
+   "short_name": "Not all scarcity works",
+   "who_when": "Ladeira et al., Psychology & Marketing, 2023",
+   "setting": "Product scarcity and purchase decisions",
+   "design": "Meta-analysis",
+   "finding": "Purchase likelihood rose with demand-driven scarcity and variety scarcity, but not with urgency scarcity (limited quantity and limited time).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Countdown timers and 'limited time' claims are the weakest form in this meta-analysis."
+  },
+  {
+   "doi": "10.1002/mar.21489",
+   "short_name": "When scarcity backfires",
+   "who_when": "Biraglia, Usrey & Ulqinaku, Psychology & Marketing, 2021",
+   "setting": "Limited-quantity appeals",
+   "design": "Two studies (experimental and correlational)",
+   "finding": "Consumers who missed out on a product advertised as limited in quantity were more likely to switch to competitors, driven by anger.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A hidden cost of scarcity marketing."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 416 effect sizes from 131 studies finds scarcity cues generally raise purchase intentions",
+   "doi": "10.1016/j.jretai.2022.06.003",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Scarcity is caused by high demand rather than an accident",
+    "doi": "10.1037/0022-3514.32.5.906",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Supply changes from plenty to scarce",
+    "doi": "10.1037/0022-3514.32.5.906",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The cue matches the product: demand-based for utilitarian products, time-based for high-involvement products",
+    "doi": "10.1016/j.jretai.2022.06.003",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Enduring luxuries and products with social signalling value",
+    "doi": "10.1002/mar.21816",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Urgency scarcity (limited quantity or limited time) did not significantly increase purchase likelihood in one meta-analysis",
+    "doi": "10.1002/mar.21816",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Customers who fail to get the scarce product can become angry and switch brands",
+    "doi": "10.1002/mar.21489",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Countdown timers and 'limited time only' are the most powerful scarcity tactic.",
+   "reality": "One meta-analysis found urgency scarcity (limited quantity and time) did not increase purchase likelihood, unlike demand-based scarcity.",
+   "doi": "10.1002/mar.21816",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Only 2 left in stock' on a shopping site",
+   "Limited-edition sneakers and 'drops'",
+   "Concert tickets that sell out in minutes"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Limited editions and seasonal products",
+   "Low-stock indicators",
+   "Member-only or early-access sales",
+   "Countdown timers on deals"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether you would still want it if there were plenty.",
+   "Check whether low-stock claims are real (refresh later, check other sellers).",
+   "Give yourself a cooling-off rule for 'today only' deals."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Real scarcity is lawful. Fake scarcity and false urgency (invented stock levels, resetting countdown timers) are classed as dark patterns and are unlawful under EU and UK unfair-commercial-practice rules and FTC guidance.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two independent meta-analyses (Barton et al. 2022; Ladeira et al. 2023) plus classic experiments. Not A: the meta-analyses measure purchase intentions; no large field experiment on actual purchases was verified, and urgency cues were non-significant in one meta-analysis.",
+  "grade_for_readers": "Good evidence that scarcity raises desire, mostly from intention studies; some forms (urgency) are weak.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B (real scarcity) / unlawful if fake",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2022.06.003",
+   "10.1002/mar.21816",
+   "10.1002/mar.4220080105"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do scarcity cues raise actual purchases in large field experiments, or mainly stated intentions?",
+   "Do people learn to ignore fake scarcity?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.32.5.906",
+   "apa": "Worchel, S., Lee, J., & Adewole, A. (1975). Effects of supply and demand on ratings of object value. Journal of Personality and Social Psychology, 32(5), 906–914.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.4220080105",
+   "apa": "Lynn, M. (1991). Scarcity effects on value: A quantitative review of the commodity theory literature. Psychology &amp; Marketing, 8(1), 43–57.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2022.06.003",
+   "apa": "Barton, B., Zlatevska, N., & Oppewal, H. (2022). Scarcity tactics in marketing: A meta-analysis of product scarcity effects on consumer purchase intentions. Journal of Retailing, 98(4), 741–758.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.21816",
+   "apa": "Ladeira, W. J., Lim, W. M., Santini, F. D. O., Rasul, T., Perin, M. G., & Altinay, L. (2023). A meta‐analysis on the effects of product scarcity. Psychology &amp; Marketing, 40(7), 1267–1279.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.21489",
+   "apa": "Biraglia, A., Usrey, B., & Ulqinaku, A. (2021). The downside of scarcity: Scarcity appeals can trigger consumer anger and brand switching intentions. Psychology &amp; Marketing, 38(8), 1314–1322.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jretai.2022.06.003",
+   "why": "Open access meta-analysis of scarcity tactics"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Extract pooled effect sizes and publication-bias tests from Barton et al. (2022) and Ladeira et al. (2023)",
+   "Lynn (1991): abstract gives no effect size; read full text",
+   "Search for field experiments on low-stock messages and sales (e.g. e-commerce A/B tests in peer-reviewed journals)",
+   "Brehm (1966) reactance theory book not added (no ISBN checked)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

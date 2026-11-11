@@ -1,0 +1,250 @@
+{
+ "id": "ATT-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Follow the Gaze",
+  "display_subtitle": "Why we look where other people are looking",
+  "scientific_name": "Gaze cueing",
+  "aliases": [
+   "gaze following",
+   "gaze cuing",
+   "joint attention cue"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & perception",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-11",
+    "name": "Banner blindness",
+    "relationship": "Averted-gaze faces can counteract banner blindness."
+   },
+   {
+    "id": "ATT-14",
+    "name": "Visual salience bias",
+    "relationship": "Another bottom-up driver of where attention goes."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we see a face looking somewhere, our attention automatically shifts in the same direction.",
+  "plain_definition": "If someone in a photo is looking at a product, your eyes tend to follow their gaze, even when you are told to ignore it. Advertisers use models who look at the product rather than at the camera to steer attention.",
+  "technical_definition": "Reflexive shifts of visuospatial attention in the direction of another person's perceived gaze, observed even when gaze direction does not predict target location.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Following someone else's gaze is a basic social skill. Driver et al. (1999) found that people discriminated targets faster on the side a face looked toward, even when gaze did not predict the target, when told to ignore the face, and even when targets were four times as likely on the opposite side.",
+  "sources": [
+   "10.1080/135062899394920"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/135062899394920",
+  "headline": "The eyes that cannot be ignored",
+  "who_when": "Driver, Davis, Ricciardelli, Kidd, Maxwell & Baron-Cohen, Visual Cognition, 1999",
+  "what_they_did": "Three experiments showed a computerised face looking left or right while participants identified letters appearing to either side.",
+  "what_they_found": [
+   "Letters were identified faster on the side the face looked toward, even though gaze did not predict where the letter would appear.",
+   "This happened even when participants were told to ignore the face.",
+   "It happened even when letters were four times as likely on the opposite side, i.e. against people's intentions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/acp.1763",
+   "short_name": "Models looking at the product",
+   "who_when": "Hutton & Nolte, Applied Cognitive Psychology, 2011",
+   "setting": "Print advertisements in an on-screen magazine",
+   "design": "Eye tracking; model gazing at the product vs toward the viewer",
+   "finding": "When the model looked at the product, readers spent longer looking at the product, the brand logo and the rest of the ad.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A direct demonstration in advertising."
+  },
+  {
+   "doi": "10.3389/fpsyg.2014.00166",
+   "short_name": "Faces in banner ads",
+   "who_when": "Sajjacholapunt & Ball, Frontiers in Psychology, 2014",
+   "setting": "Web banner ads",
+   "design": "Eye tracking and memory; no face vs direct gaze vs averted gaze",
+   "finding": "Averted gaze increased attention to the banner, text and product and improved brand and message memory; direct gaze pulled attention to the face and weakened memory benefits, especially for vertical banners.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A face staring at you can steal attention from the product."
+  },
+  {
+   "doi": "10.1037/0033-2909.133.4.694",
+   "short_name": "The big review",
+   "who_when": "Frischen, Bayliss & Tipper, Psychological Bulletin, 2007",
+   "setting": "Review across infants, adults and clinical groups",
+   "design": "Narrative review of gaze perception and the gaze-cueing paradigm",
+   "finding": "Reviews gaze-following and joint attention, with particular focus on the gaze-cueing paradigm and individual differences.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows gaze cueing is a mainstream, well-studied effect."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Gaze-cued attention shifts happened even when targets were four times as likely on the opposite side",
+   "doi": "10.1080/135062899394920",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Models looking at the product made readers look longer at the product, the logo and the rest of the ad",
+   "doi": "10.1002/acp.1763",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The face looks toward the product or message (averted gaze)",
+    "doi": "10.3389/fpsyg.2014.00166",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The face looks straight at the viewer: attention stays on the face",
+    "doi": "10.3389/fpsyg.2014.00166",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any face in an ad boosts attention to the product.",
+   "reality": "Faces looking at the viewer drew attention to the face and weakened memory for the brand; only faces looking at the content helped.",
+   "doi": "10.3389/fpsyg.2014.00166",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A model in a perfume ad gazing at the bottle",
+   "A baby on a nappy pack looking toward the headline"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Positioning models' gaze toward the product or call-to-action (Hutton & Nolte, 2011; Sajjacholapunt & Ball, 2014)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice where the people in an ad are looking: that is where the advertiser wants you to look."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Gaze cueing directs attention but does not misrepresent the offer.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support reflexive gaze cueing (Friesen & Kingstone, 1998; Driver et al., 1999; review by Frischen et al., 2007) and two advertising eye-tracking experiments. No meta-analysis verified; ad studies measure attention and memory, not sales.",
+  "grade_for_readers": "A robust lab effect with consistent evidence that it steers attention in ads. Whether it raises sales is untested here.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does gaze direction in ads change purchases, not just attention and memory?",
+   "How large are gaze-cueing effects in cluttered, real-world feeds?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.3758/bf03208827",
+   "apa": "Friesen, C. K., & Kingstone, A. (1998). The eyes have it! Reflexive orienting is triggered by nonpredictive gaze. Psychonomic Bulletin & Review, 5(3), 490–495.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1080/135062899394920",
+   "apa": "Driver, J., Davis, G., Ricciardelli, P., Kidd, P., Maxwell, E., & Baron-Cohen, S. (1999). Gaze Perception Triggers Reflexive Visuospatial Orienting. Visual Cognition, 6(5), 509–540.",
+   "tier": 1,
+   "role": "origin/experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.133.4.694",
+   "apa": "Frischen, A., Bayliss, A. P., & Tipper, S. P. (2007). Gaze cueing of attention: Visual attention, social cognition, and individual differences. Psychological Bulletin, 133(4), 694–724.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/acp.1763",
+   "apa": "Hutton, S. B., & Nolte, S. (2011). The effect of gaze cues on attention to print advertisements. Applied Cognitive Psychology, 25(6), 887–892.",
+   "tier": 1,
+   "role": "advertising experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2014.00166",
+   "apa": "Sajjacholapunt, P., & Ball, L. J. (2014). The influence of banner advertisements on attention and memory: human faces with averted gaze can enhance advertising effectiveness. Frontiers in Psychology, 5.",
+   "tier": 1,
+   "role": "advertising experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3389/fpsyg.2014.00166",
+   "why": "Open-access ad study"
+  },
+  {
+   "doi": "10.1037/0033-2909.133.4.694",
+   "why": "Open-access review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Friesen & Kingstone (1998) has no abstract: read before describing it",
+   "Search for a meta-analysis of gaze-cueing effect sizes",
+   "Search for a field test of gaze direction on sales or click-through"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

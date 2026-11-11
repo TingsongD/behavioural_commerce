@@ -1,0 +1,279 @@
+{
+ "id": "ATT-10",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Beautiful Means Usable",
+  "display_subtitle": "Why attractive designs seem easier to use",
+  "scientific_name": "Aesthetic–usability effect",
+  "aliases": [
+   "\"what is beautiful is usable\"",
+   "aesthetic-usability effect",
+   "beauty–usability correlation"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attention & perception",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "Attractive designs may feel easier to process."
+   },
+   {
+    "id": "HEU-44",
+    "name": "Brand as heuristic",
+    "relationship": "Another case of a surface cue standing in for quality."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "People judge good-looking interfaces as easier to use, even when they are not.",
+  "plain_definition": "If two cash machines or apps work exactly the same, people tend to rate the more attractive one as easier to use. Beauty acts like a halo. The effect on how well people actually perform is real but smaller and less consistent.",
+  "technical_definition": "A positive association between the perceived aesthetics of an interactive system and its perceived (and, to a lesser extent, measured) usability, independent of the system's inherent usability.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Attractiveness works like a halo: Tractinsky et al. (2000) compared it to the way physical attractiveness colours judgments of personality. Hassenzahl & Monk (2010) argue the inference from beauty to usability is indirect, running through an overall judgment of how good the product is.",
+  "sources": [
+   "10.1016/s0953-5438(00)00031-x",
+   "10.1080/07370024.2010.500139"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/s0953-5438(00)00031-x",
+  "headline": "The attractive cash machine",
+  "who_when": "Tractinsky, Katz & Ikar, Interacting with Computers, 2000",
+  "what_they_did": "Participants used a computerised surrogate of an ATM whose aesthetics and actual usability were varied, rating it before and after use.",
+  "what_they_found": [
+   "Perceived aesthetics and perceived usability were strongly correlated before and after use.",
+   "The system's aesthetics affected post-use perceptions of usability; its actual usability did not."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1145/223355.223680",
+   "short_name": "Apparent vs inherent usability",
+   "who_when": "Kurosu & Kashimura, CHI '95 companion, 1995",
+   "setting": "ATM interface layouts",
+   "design": "Correlational study",
+   "finding": "Apparent usability was strongly affected by aesthetic aspects rather than inherent usability.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The study that first framed the effect."
+  },
+  {
+   "doi": "10.1080/07370024.2010.500139",
+   "short_name": "Not so simple",
+   "who_when": "Hassenzahl & Monk, Human-Computer Interaction, 2010",
+   "setting": "Review and new study",
+   "design": "Review of 15 papers (25 correlations) plus a study sampling products and participants systematically",
+   "finding": "Reported beauty–usability correlations varied remarkably across studies, partly because of methodological inconsistencies; the authors re-examine whether \"what is beautiful is usable\".",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A warning that the effect size varies a lot between studies."
+  },
+  {
+   "doi": "10.1080/10447318.2026.2664081",
+   "short_name": "Do attractive things work better?",
+   "who_when": "Schlamann, Nestler & Thielsch, International Journal of Human–Computer Interaction, 2026",
+   "setting": "Preregistered meta-analysis",
+   "design": "31 studies, 234 effect sizes, 18,794 participants",
+   "finding": "Aesthetically appealing interfaces produced a small to medium improvement in objective performance (g = 0.29), with high unexplained heterogeneity; prior user experience may confound the effect.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Beauty may help actual performance a bit, not just impressions, but results vary widely."
+  },
+  {
+   "doi": "10.1016/j.intcom.2008.03.001",
+   "short_name": "Beauty and goodness",
+   "who_when": "van Schaik & Ling, Interacting with Computers, 2008",
+   "setting": "Website experiment",
+   "design": "2x2x(2) design manipulating screen design and information organisation",
+   "finding": "Beauty was influenced by hedonic attributes, while overall \"goodness\" also depended on perceived usability and task performance; beauty was more stable with experience than goodness.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Looks and usability feed different judgments."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A preregistered meta-analysis of 31 studies (18,794 participants) found attractive interfaces improved user performance with g = 0.29",
+   "doi": "10.1080/10447318.2026.2664081",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A review of 15 papers found beauty–usability correlations varied remarkably across 25 independent estimates",
+   "doi": "10.1080/07370024.2010.500139",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Users judge usability before or soon after use",
+    "doi": "10.1016/s0953-5438(00)00031-x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Typography is manipulated, or certain interaction devices are used (significant moderators)",
+    "doi": "10.1080/10447318.2026.2664081",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Studies sample products and participants systematically (correlations vary widely)",
+    "doi": "10.1080/07370024.2010.500139",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Prior user experience is controlled (it may confound the effect)",
+    "doi": "10.1080/10447318.2026.2664081",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A beautiful design is automatically easier to use.",
+   "reality": "The meta-analytic performance benefit is small to medium (g = 0.29) with high heterogeneity; much of the effect is in perception, not performance.",
+   "doi": "10.1080/10447318.2026.2664081",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A sleek banking app that feels easier than a plain one with the same functions",
+   "Judging a shop's trustworthiness by how polished its site looks"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Investing in visual polish of product pages and checkout (illustrative; commerce effects unverified here)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Judge a site or app by whether you can complete your task, not by how it looks.",
+   "A polished site is not proof of a trustworthy seller."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Polished design can lend unearned credibility to scam or low-quality sellers.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "1 meta-analysis (Schlamann et al., 2026, g = 0.29 on performance, high heterogeneity) plus ≥2 independent studies on perceived usability (Kurosu & Kashimura, 1995; Tractinsky et al., 2000). Commerce evidence (Wang et al., 2011) not verified.",
+  "grade_for_readers": "Good evidence that attractive designs seem easier to use; a smaller, variable benefit for actual performance.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/10447318.2026.2664081"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does design attractiveness raise trust or purchases in e-commerce field tests?",
+   "What explains the large heterogeneity across studies?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1145/223355.223680",
+   "apa": "Kurosu, M., & Kashimura, K. (1995). Apparent usability vs. inherent usability. Conference companion on Human factors in computing systems  - CHI '95, 292–293.",
+   "tier": 1,
+   "role": "origin (CHI)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0953-5438(00)00031-x",
+   "apa": "Tractinsky, N., Katz, A., & Ikar, D. (2000). What is beautiful is usable. Interacting with Computers, 13(2), 127–145.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/07370024.2010.500139",
+   "apa": "Hassenzahl, M., & Monk, A. (2010). The Inference of Perceived Usability From Beauty. Human-Computer Interaction, 25(3), 235–260.",
+   "tier": 1,
+   "role": "critique/re-examination",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/10447318.2026.2664081",
+   "apa": "Schlamann, M., Nestler, S., & Thielsch, M. T. (2026). Attractive Things Do Work Better: A Meta-Analysis on Visual Aesthetics and User Performance. International Journal of Human–Computer Interaction, 1–43.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.intcom.2008.03.001",
+   "apa": "van Schaik, P., & Ling, J. (2008). Modelling user experience with web sites: Usability, hedonic value, beauty and goodness. Interacting with Computers, 20(3), 419–432.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2010.09.002",
+   "apa": "Wang, Y. J., Minor, M. S., & Wei, J. (2011). Aesthetics and the online shopping environment: Understanding consumer responses. Journal of Retailing, 87(1), 46–58.",
+   "tier": 1,
+   "role": "commerce study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/10447318.2026.2664081",
+   "why": "Open-access preregistered meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Wang, Minor & Wei (2011, Journal of Retailing) — no abstract: if it shows aesthetics affect shopping outcomes, move section to Commerce & marketing",
+   "Read Schlamann et al. (2026) full text (open access) for moderators",
+   "Hassenzahl & Monk (2010) abstract truncated in our record: confirm their main conclusion (beauty-usability link via goodness) from full text",
+   "Section set to General / lab psychology, not the triage hint (Commerce & marketing), because no commerce finding was verified"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

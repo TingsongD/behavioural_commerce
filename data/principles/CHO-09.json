@@ -1,0 +1,242 @@
+{
+ "id": "CHO-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Divide and Steer",
+  "display_subtitle": "How grouping options into categories changes what we pick",
+  "scientific_name": "Partition dependence",
+  "aliases": [
+   "partitioning",
+   "categorisation effects",
+   "1/n heuristic",
+   "naive diversification",
+   "diversification bias"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice architecture",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-07",
+    "name": "Ordering / position effects",
+    "relationship": "Partitioning and ordering interact: together they can help or hurt consumers."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When options are split into groups, we tend to spread our choices across the groups, so whoever draws the category lines shapes what we choose.",
+  "plain_definition": "People like to spread their money or choices evenly across the categories in front of them. So the same set of options, grouped differently, leads to different allocations, even when the grouping is arbitrary.",
+  "technical_definition": "Systematic dependence of allocations or choices on how the option set is partitioned into subsets, driven by a tendency to diversify across the presented categories (e.g. allocating 1/n to each).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Fox, Ratner and Lieb argue that people have a general urge to diversify. Faced with categories, a simple rule is to give each one a share. Because the categories themselves are set by the presenter, subtle changes in grouping change the result. The effect is weaker for people with experience or strong preferences of their own.",
+  "sources": [
+   "10.1037/0096-3445.134.4.538"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0096-3445.134.4.538",
+  "headline": "Same options, different groups",
+  "who_when": "Craig Fox, Rebecca Ratner & Daniel Lieb, Journal of Experimental Psychology: General, 2005",
+  "what_they_did": "Six studies asked people to allocate money to beneficiaries, consumption experiences to future time periods, or choices from a menu, while varying how the options were grouped.",
+  "what_they_found": [
+   "Allocations shifted with the grouping of options in all three kinds of decision.",
+   "Partition dependence was weaker among people with more relevant experience.",
+   "It was also weaker among people with stronger or more accessible intrinsic preferences."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1257/aer.91.1.79",
+   "short_name": "Naive diversification in retirement plans",
+   "who_when": "Benartzi & Thaler, American Economic Review, 2001",
+   "setting": "US defined-contribution retirement plans",
+   "design": "Analysis of plan data and experiments",
+   "finding": "Some investors divide contributions evenly across the funds offered (the '1/n strategy'), so the share invested in stocks depends strongly on the share of stock funds in the plan menu.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The menu, not the investor, ends up setting the stock share."
+  },
+  {
+   "doi": "10.1177/00222429221119086",
+   "short_name": "Health-insurance exchanges",
+   "who_when": "Dellaert, Johnson, Duncan & Baker, Journal of Marketing, 2024",
+   "setting": "Online health-insurance exchanges",
+   "design": "One field study and three experiments",
+   "finding": "Partitioning helped consumers focus on the best plans when the best options were listed first, but discouraged search and hurt choices when they were not.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Grouping can help shoppers, but only if the ordering inside is right."
+  },
+  {
+   "doi": "10.1371/journal.pone.0231135",
+   "short_name": "Replication with financial aid",
+   "who_when": "Xing et al., PLOS ONE, 2020",
+   "setting": "Allocating university financial aid across income brackets",
+   "design": "Two experiments replicating and extending Fox et al.",
+   "finding": "Participants showed clear partition dependence in both experiments, even when shown both possible partitions (a 'high transparency' version).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Telling people the grouping is arbitrary did not make the effect go away."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People lack experience discriminating among the options",
+    "doi": "10.1037/0096-3445.134.4.538",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Ordering puts the best options first, in which case partitioning focuses attention on them",
+    "doi": "10.1177/00222429221119086",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People have strong or accessible intrinsic preferences",
+    "doi": "10.1037/0096-3445.134.4.538",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The best options are not at the top: partitioning then discourages search",
+    "doi": "10.1177/00222429221119086",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Spreading your choices evenly is always the safe, diversified option.",
+   "reality": "Even splits across a menu make the outcome depend on how the menu was built: in retirement plans the stock share tracked the share of stock funds offered.",
+   "doi": "10.1257/aer.91.1.79",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Pick-and-mix or 'build your box' offers",
+   "Pension fund menus",
+   "Budget apps with preset spending categories"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Splitting a product line into more categories to win more of the basket (illustrative)",
+   "Grouping insurance plans by tier on comparison sites"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Decide your own split (e.g. how much in stocks) before looking at the menu.",
+   "Ask whether the categories in front of you are meaningful or arbitrary."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Ordinary design choice; can be used to help (Dellaert et al.) or to steer.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Fox et al. 2005; Benartzi & Thaler 2001; Xing et al. 2020 replication; Dellaert et al. 2024 field study). Not A: no meta-analysis, and a Registered Report replication of Fox et al. (Li & Feldman) was recommended by PCI RR but its results were not verified.",
+  "grade_for_readers": "Consistently found in experiments; real-world evidence mostly from retirement plans and insurance menus.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1371/journal.pone.0231135"
+  ],
+  "open_questions": [
+   "What did the Registered Report replication of Fox et al. (2005) find?",
+   "How large are partition effects in real shopping baskets?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0096-3445.134.4.538",
+   "apa": "Fox, C. R., Ratner, R. K., & Lieb, D. S. (2005). How Subjective Grouping of Options Influences Choice and Allocation: Diversification Bias and the Phenomenon of Partition Dependence. Journal of Experimental Psychology: General, 134(4), 538–551.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.91.1.79",
+   "apa": "Benartzi, S., & Thaler, R. H. (2001). Naive Diversification Strategies in Defined Contribution Saving Plans. American Economic Review, 91(1), 79–98.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0231135",
+   "apa": "Xing, C., Williams, K., Hom, J., Kandlur, M., Owoyemi, P., Paul, J., Alexander, R., Shackney, E., & Barth, H. (2020). Partition dependence in financial aid distribution to income categories. PLOS ONE, 15(4), e0231135.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222429221119086",
+   "apa": "Dellaert, B. G. C., Johnson, E. J., Duncan, S., & Baker, T. (2024). Choice Architecture for Healthier Insurance Decisions: Ordering and Partitioning Together Can Improve Consumer Choice. Journal of Marketing, 88(1), 15–30.",
+   "tier": 1,
+   "role": "field study and experiments (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1371/journal.pone.0231135",
+   "why": "Open-access replication"
+  },
+  {
+   "doi": "10.1177/00222429221119086",
+   "why": "Open-access field and lab study on insurance choice"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read the Li & Feldman Registered Report (PCI RR recommendation 10.24072/pci.rr.100314; OSF osf.io/397xg) and record whether Studies 1, 2 and 5 replicated — this could change the grade",
+   "Benartzi & Thaler (2001): confirm in full text which parts are field data and which are experiments"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

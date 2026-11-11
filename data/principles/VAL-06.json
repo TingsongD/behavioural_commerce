@@ -1,0 +1,249 @@
+{
+ "id": "VAL-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Certainty Effect",
+  "display_subtitle": "Why a sure thing feels worth so much more than a near-sure thing",
+  "scientific_name": "Certainty effect (common-ratio / Allais effect)",
+  "aliases": [
+   "Allais paradox",
+   "common-ratio effect",
+   "preference for certainty"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Prospect theory and value",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "VAL-07",
+    "name": "Probability weighting",
+    "relationship": "The certainty effect is one consequence of non-linear probability weighting."
+   },
+   {
+    "id": "VAL-10",
+    "name": "Zero-risk bias",
+    "relationship": "A related preference for eliminating risk entirely."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Going from 'very likely' to 'certain' feels far bigger than the same step anywhere else on the probability scale.",
+  "plain_definition": "People pay a premium for certainty. A guaranteed amount can beat a high chance of a larger amount, even though many of the same people switch to the riskier option when both chances are scaled down by the same factor. But how strong this is depends a lot on how the choice is presented.",
+  "technical_definition": "The tendency to overweight outcomes that are certain relative to outcomes that are merely probable, producing violations of expected-utility theory such as the common-ratio and common-consequence (Allais) effects.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Prospect theory explains it through decision weights: people underweight outcomes that are merely probable compared with those obtained with certainty, which produces risk aversion for sure gains and risk seeking for sure losses.",
+  "sources": [
+   "10.2307/1914185"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/1914185",
+  "headline": "Prospect theory names the effect",
+  "who_when": "Daniel Kahneman and Amos Tversky, Econometrica, 1979",
+  "what_they_did": "Asked people to choose between risky prospects designed to test expected-utility theory.",
+  "what_they_found": [
+   "People underweight merely probable outcomes compared with certain ones (the certainty effect).",
+   "This contributes to risk aversion for sure gains and risk seeking for sure losses."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The specific problems and choice percentages (e.g. the 3,000 vs 80% of 4,000 example is from memory)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s10683-022-09761-y",
+   "short_name": "39 articles re-examined",
+   "who_when": "Blavatskyy, Panchenko & Ortmann, Experimental Economics, 2023",
+   "setting": "Lab experiments",
+   "design": "Re-analysis of 39 articles (143 designs, 14,909 observations)",
+   "finding": "The common-ratio effect is systematically affected by experimental design: more likely with a low common-ratio factor, simple probability presentation and high hypothetical incentives.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "39 articles, 14,909 observations",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The effect is real but depends heavily on how choices are framed."
+  },
+  {
+   "doi": "10.1002/bdm.2017",
+   "short_name": "Choice vs. price vs. happiness",
+   "who_when": "Schneider & Shor, Journal of Behavioral Decision Making, 2017",
+   "setting": "Lab (158 respondents)",
+   "design": "Common-ratio choices elicited by choice, pricing and happiness ratings",
+   "finding": "The Allais pattern was the most common choice, but modal prices maximised expected value, and none of the 158 respondents showed the pattern in all three tasks.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows the effect is task-dependent."
+  },
+  {
+   "doi": "10.1038/s41562-020-0886-x",
+   "short_name": "19-country replication",
+   "who_when": "Ruggeri et al., Nature Human Behaviour, 2020",
+   "setting": "Multi-country online replication",
+   "design": "Replication of Kahneman & Tversky's (1979) prospect-theory items",
+   "finding": "UNVERIFIED (no abstract in tool): reported to replicate most of the original prospect-theory patterns, including certainty effects, across many countries.",
+   "provenance": "unverified-memory",
+   "action": "Read full text before use."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A re-analysis of 14,909 observations found the common-ratio effect depends systematically on experimental design",
+   "doi": "10.1007/s10683-022-09761-y",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Low common-ratio factor, simple probability presentation, high hypothetical incentives",
+    "doi": "10.1007/s10683-022-09761-y",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Lotteries presented in compound or frequency form",
+    "doi": "10.1007/s10683-022-09761-y",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "When people price options rather than choose between them",
+    "doi": "10.1002/bdm.2017",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The Allais paradox shows up in every format.",
+   "reality": "Modal prices maximised expected value and no respondent showed the pattern across choice, pricing and happiness tasks.",
+   "doi": "10.1002/bdm.2017",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Preferring a guaranteed small refund over a chance at a bigger one",
+   "Paying extra for 'guaranteed' delivery dates"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "'Guaranteed' delivery and price-lock promises (illustrative; not tested in the studies above)",
+   "Sure discounts instead of prize draws"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When offered a 'guaranteed' option at a premium, estimate how likely the alternative really is to fall short."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; guarantees must be honoured.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: the origin study plus a large re-analysis (Blavatskyy et al. 2023, 39 articles) and other experiments supporting the effect, with strong design dependence (Blavatskyy et al. 2023; Schneider & Shor 2017). Not A: no field or commerce study verified; the Ruggeri et al. (2020) multi-country replication is not yet verified (no abstract).",
+  "grade_for_readers": "Reliable in standard lab formats, but sensitive to how the choice is presented; little direct shopping evidence.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Downgraded from A: no verified field evidence; design-dependent"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s10683-022-09761-y"
+  ],
+  "replications": [
+   "10.1038/s41562-020-0886-x"
+  ],
+  "open_questions": [
+   "Do consumers pay measurable premiums for certainty (e.g. guaranteed delivery) in field data?",
+   "Which presentation formats remove the effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/1914185",
+   "apa": "Kahneman, D., & Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2), 263.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s10683-022-09761-y",
+   "apa": "Blavatskyy, P., Panchenko, V., & Ortmann, A. (2023). How common is the common-ratio effect?. Experimental Economics, 26(2), 253–272.",
+   "tier": 1,
+   "role": "meta-analysis (re-analysis)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/bdm.2017",
+   "apa": "Schneider, M., & Shor, M. (2017). The Common Ratio Effect in Choice, Pricing, and Happiness Tasks. Journal of Behavioral Decision Making, 30(4), 976–986.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/s41562-020-0886-x",
+   "apa": "Ruggeri, K., Alí, S., Berge, M. L., Bertoldo, G., Bjørndal, L. D., Cortijos-Bernabeu, A., Davison, C., Demić, E., Esteban-Serna, C., Friedemann, M., Gibson, S. P., Jarke, H., Karakasheva, R., Khorrami, P. R., Kveder, J., Andersen, T. L., Lofthus, I. S., McGill, L., Nieto, A. E., ... Folke, T. (2020). Replicating patterns of prospect theory for decision under risk. Nature Human Behaviour, 4(6), 622–633.",
+   "tier": 1,
+   "role": "replication (multi-country)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1007/s10683-022-09761-y",
+   "why": "Open access re-analysis"
+  },
+  {
+   "doi": "10.1038/s41562-020-0886-x",
+   "why": "Open access replication across countries"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Ruggeri et al. (2020) full text: confirm which certainty-effect items replicated and the sample size",
+   "Find a field or commerce study of certainty premiums"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

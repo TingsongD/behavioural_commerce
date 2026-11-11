@@ -1,0 +1,260 @@
+{
+ "id": "ATT-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Standout Effect",
+  "display_subtitle": "Why the one thing that looks different is the thing we remember",
+  "scientific_name": "Von Restorff (isolation) effect",
+  "aliases": [
+   "isolation effect",
+   "von Restorff effect",
+   "distinctiveness effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attention & memory",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "ATT-02",
+    "name": "Picture superiority effect",
+    "relationship": "Both are memory advantages driven by distinctive encoding."
+   },
+   {
+    "id": "ATT-14",
+    "name": "Visual salience bias in choice",
+    "relationship": "Salience is the attention-and-choice counterpart of the memory advantage for isolated items."
+   },
+   {
+    "id": "CHO-06",
+    "name": "Salience",
+    "relationship": "Broader choice-architecture use of making an option stand out."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "In a list of similar things, the one item that is different gets remembered best.",
+  "plain_definition": "If you see a list of grey words and one red one, you are more likely to remember the red one later. Something that breaks the pattern around it gets extra attention when you first meet it, and that makes it easier to recall.",
+  "technical_definition": "Enhanced recall of an item that is perceptually or semantically isolated from the other items of a study list, relative to the same item presented in a non-isolated (homogeneous) context.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "An odd-one-out item triggers extra processing at the moment it is seen. Fabiani & Donchin (1995) found that brain responses recorded while people studied a list predicted which isolated items they later recalled, and argued that the effect comes from encoding processes that follow a distinctive event. The effect is clearest in free recall; recognition advantages appear only under some testing conditions.",
+  "sources": [
+   "10.1037/0278-7393.21.1.224",
+   "10.1037/xlm0001518"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1007/bf02409636",
+  "headline": "The 1933 list experiments",
+  "who_when": "Hedwig von Restorff, Psychologische Forschung, 1933",
+  "what_they_did": "Presented lists in which one item differed in kind from the rest and tested memory for the items.",
+  "what_they_found": "UNVERIFIED (German original, no abstract available): commonly summarised as better recall for the isolated item. Hunt (1995) argues that what von Restorff actually showed is subtler than the textbook version.",
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Read von Restorff (1933) and Hunt (1995) in full before describing the original design."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0278-7393.21.1.224",
+   "short_name": "Brain waves predict the standout",
+   "who_when": "Fabiani & Donchin, JEP: Learning, Memory, and Cognition, 1995",
+   "setting": "Laboratory word lists",
+   "design": "Lists containing a physical and a semantic isolate, with event-related potentials recorded at encoding",
+   "finding": "Isolated items were recalled better, depending on the task: a physical task produced only a physical isolation effect; a lexical task produced both. Isolates tended to be reported separately from other words. Brain responses at encoding predicted recall of isolates. In recognition, the effect appeared only when the encoding context was reinstated.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows the advantage is created at the moment you first see something, and that it depends on what you are paying attention to."
+  },
+  {
+   "doi": "10.1037/xlm0001518",
+   "short_name": "The recognition puzzle",
+   "who_when": "Kamp, Lenhof, Zeiler, Kaumanns & Malmberg, JEP: Learning, Memory, and Cognition, 2026",
+   "setting": "Laboratory word lists, six experiments",
+   "design": "Multilist free recall, recognition and source-memory tests",
+   "finding": "Confirmed a free-recall advantage for unexpected words; recognition advantages appeared only when recall was tested first or when measurement error was reduced and test order controlled.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A modern replication: the effect holds for recall, but \"being remembered\" depends on how memory is tested."
+  },
+  {
+   "doi": "10.3758/bf03214414",
+   "short_name": "What von Restorff really did",
+   "who_when": "Hunt, Psychonomic Bulletin & Review, 1995",
+   "setting": "Theoretical/historical review",
+   "design": "Critical review of the original study and later interpretations",
+   "finding": "UNVERIFIED (no abstract): argues the original findings are subtler than the textbook account of perceptual pop-out.",
+   "provenance": "unverified-memory",
+   "why_it_matters_for_readers": "Cautions against the simple \"make it red and people remember it\" story."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Distinct items in a sequence are better recalled than less distinctive ones; there is rarely an isolation effect for recognition under traditional designs",
+   "doi": "10.1037/xlm0001518",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Memory is tested by free recall",
+    "doi": "10.1037/xlm0001518",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The kind of isolation matches what the person is processing (a physical isolate under a physical task; semantic isolates under a meaning-based task)",
+    "doi": "10.1037/0278-7393.21.1.224",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Memory is tested by recognition in traditional designs (the advantage often disappears)",
+    "doi": "10.1037/xlm0001518",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In recognition, the encoding context is not reinstated",
+    "doi": "10.1037/0278-7393.21.1.224",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Making one option stand out guarantees people will remember (or choose) it.",
+   "reality": "The verified evidence is about recall of word lists in the lab; recognition effects are fragile and no commerce test of memory for highlighted options was verified for this record.",
+   "doi": "10.1037/xlm0001518",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A highlighted \"most popular\" plan on a pricing page",
+   "The one bright product on a shelf of muted packaging",
+   "A single bold sentence in a long email"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Highlighting a recommended plan or call-to-action with a contrasting colour or badge",
+   "Distinctive packaging designed to stand out from category conventions"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When one option is visually highlighted, ask why it was chosen for you.",
+   "Compare all options on the same criteria, not just the one that catches your eye."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Highlighting an option is lawful. It becomes manipulative when combined with misleading claims (e.g. a fake \"most popular\" badge); see social-proof and dark-pattern entries.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support the recall advantage (Fabiani & Donchin, 1995; Kamp et al., 2026; original von Restorff, 1933). No meta-analysis or commerce test verified.",
+  "grade_for_readers": "A well-replicated memory effect in the lab, especially for recall. Evidence that it drives buying is indirect.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1037/xlm0001518",
+   "10.3758/s13421-016-0651-6"
+  ],
+  "open_questions": [
+   "Does visual isolation in ads or product pages improve brand recall in field settings?",
+   "Why recognition advantages are weaker than recall advantages."
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1007/bf02409636",
+   "apa": "von Restorff, H. (1933). Über die Wirkung von Bereichsbildungen im Spurenfeld. Psychologische Forschung, 18(1), 299–342.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/bf03214414",
+   "apa": "Hunt, R. R. (1995). The subtlety of distinctiveness: What von Restorff really did. Psychonomic Bulletin & Review, 2(1), 105–112.",
+   "tier": 1,
+   "role": "review/critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0278-7393.21.1.224",
+   "apa": "Fabiani, M., & Donchin, E. (1995). Encoding processes and memory organization: A model of the von Restorff effect. Journal of Experimental Psychology: Learning, Memory, and Cognition, 21(1), 224–240.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/xlm0001518",
+   "apa": "Kamp, S.-M., Lenhof, C., Zeiler, D., Kaumanns, A., & Malmberg, K. J. (2026). The von Restorff effect in free recall, recognition, and source memory. Journal of Experimental Psychology: Learning, Memory, and Cognition, 52(6), 873–889.",
+   "tier": 1,
+   "role": "replication/extension",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/s13421-016-0651-6",
+   "apa": "Schmidt, S. R., & Schmidt, C. R. (2017). Revisiting von Restorff’s early isolation effect. Memory & Cognition, 45(2), 194–207.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3758/bf03214414",
+   "why": "Open-access review of what the classic study actually showed"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read von Restorff (1933) and Hunt (1995) in full to write the classic-study story accurately",
+   "Schmidt & Schmidt (2016) has no abstract: read before citing its findings",
+   "Search for a Tier 1 commerce study of isolation/distinctiveness and ad or brand recall (none found in this pass; searched \"isolation effect advertising recall distinctive\")",
+   "v0.1 grade A is not supported under the strict rubric: no meta-analysis or field study verified"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

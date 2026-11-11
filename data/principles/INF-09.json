@@ -1,0 +1,233 @@
+{
+ "id": "INF-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Setting the Scene",
+  "display_subtitle": "How what you see first shapes what you choose",
+  "scientific_name": "Pre-suasion / attentional priming (incidental priming of choice)",
+  "aliases": [
+   "pre-suasion",
+   "priming",
+   "visual priming",
+   "online atmospherics",
+   "attentional priming"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Context effects",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-08",
+    "name": "Contrast effect",
+    "relationship": "Another way prior context shapes judgment."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "What's put in front of us just before a choice (a picture, a word, a background) can tilt what we pick, though these effects are fragile.",
+  "plain_definition": "Cialdini's idea of 'pre-suasion' is that the moment before a message matters: if something makes a feature front of mind, people weigh it more. A classic study found web-page backgrounds changed which products people chose. But priming research has had serious replication problems, so treat strong claims with care.",
+  "technical_definition": "Changes in choice or behaviour caused by incidental exposure to stimuli (primes) that make particular attributes or goals temporarily accessible, without the person recognising the influence.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Mandel and Johnson argue primes make selected attributes focal. For novices, the prime changed what information they searched for, which changed choice; for experts, choice shifted without a change in search.",
+  "sources": [
+   "10.1086/341573"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/341573",
+  "headline": "Clouds and coins",
+  "who_when": "Naomi Mandel and Eric Johnson, Journal of Consumer Research, 2002",
+  "what_they_did": "Online experiments that varied the background pictures and colours of a shopping web page.",
+  "what_they_found": [
+   "The backgrounds affected which products people chose.",
+   "This held for both experts and novices, through different mechanisms."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The cloud/coin (comfort/price) details are commonly retold but not in the abstract."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/bul0000030",
+   "short_name": "Word-priming meta-analysis",
+   "who_when": "Weingarten et al., Psychological Bulletin, 2016",
+   "setting": "Lab studies",
+   "design": "Meta-analysis of 352 effect sizes from 133 studies of incidentally presented words",
+   "finding": "Found a small behavioural priming effect (dRE = 0.352) that was robust and only minimally biased by publication of positive results; more valued goals produced stronger effects.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "352 effect sizes from 133 studies",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Best case for priming: small but present."
+  },
+  {
+   "doi": "10.1098/rsos.210544",
+   "short_name": "Field goal-priming re-analysis",
+   "who_when": "Shanks & Vadillo, Royal Society Open Science, 2021",
+   "setting": "Workplace field studies",
+   "design": "Re-meta-analysis of goal-priming field studies (k = 13, N = 683)",
+   "finding": "Found suggestive evidence of publication bias and low power; the evidence falls short of demonstrating goal-priming effects in the workplace.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Big claims for priming in the real world are not supported."
+  },
+  {
+   "doi": "10.1086/341573",
+   "short_name": "Web backgrounds",
+   "who_when": "Mandel & Johnson, JCR, 2002",
+   "setting": "Online shopping",
+   "design": "Online experiments",
+   "finding": "Background pictures and colours of a web page affected product choice for experts and novices.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The commerce demonstration."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 133 studies found a small effect of incidental word primes on behaviour (d about 0.35)",
+   "doi": "10.1037/bul0000030",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The primed goal or behaviour is valued",
+    "doi": "10.1037/bul0000030",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "For novices, primes steer what information they look for",
+    "doi": "10.1086/341573",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "In workplace field studies, publication bias and low power undermine claimed goal-priming effects",
+    "doi": "10.1098/rsos.210544",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Subtle primes reliably change real-world behaviour.",
+   "reality": "A re-analysis of field studies found the evidence falls short of demonstrating goal-priming effects in the workplace.",
+   "doi": "10.1098/rsos.210544",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A travel site showing calm beach photos before a holiday-insurance upsell"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Hero images and page backgrounds chosen to highlight comfort, safety or price",
+   "Questions asked before an offer ('Do you consider yourself adventurous?')"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before buying, list the features that matter to you, so the page can't choose them for you."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful page design; manipulative only when combined with deception.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting evidence exists (Mandel & Johnson 2002; Weingarten et al. 2016 small effect), but the wider behaviour-priming literature has mixed replications, and a re-meta-analysis of field goal-priming finds publication bias and low power (Shanks & Vadillo 2021). No direct replication of the web-page study was found.",
+  "grade_for_readers": "Plausible and sometimes shown, but fragile; don't rely on it.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/bul0000030"
+  ],
+  "replications": [
+   "10.1098/rsos.210544"
+  ],
+  "open_questions": [
+   "Does the Mandel & Johnson web-background effect replicate in a preregistered study?",
+   "Which priming effects survive large multi-lab replications?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/341573",
+   "apa": "Mandel, N., & Johnson, E. J. (2002). When Web Pages Influence Choice: Effects of Visual Primes on Experts and Novices. Journal of Consumer Research, 29(2), 235–245.",
+   "tier": 1,
+   "role": "origin (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000030",
+   "apa": "Weingarten, E., Chen, Q., McAdams, M., Yi, J., Hepler, J., & Albarracín, D. (2016). From primed concepts to action: A meta-analysis of the behavioral effects of incidentally presented words. Psychological Bulletin, 142(5), 472–497.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1098/rsos.210544",
+   "apa": "Shanks, D. R., & Vadillo, M. A. (2021). Publication bias and low power in field studies on goal priming. Royal Society Open Science, 8(10).",
+   "tier": 1,
+   "role": "re-meta-analysis (critique)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/341573",
+   "why": "Open access original study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Cialdini (2016) Pre-Suasion: add ISBN (Tier 2) if cited as the naming source",
+   "Search for a preregistered replication of Mandel & Johnson (2002)",
+   "Check Many Labs priming items (e.g. Many Labs 2, 10.1177/2515245918810225; metadata checked, items not yet reviewed) for relevant failed priming replications"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

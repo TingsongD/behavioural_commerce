@@ -1,0 +1,460 @@
+{
+ "id": "CHO-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Power of the Pre-Ticked Box",
+  "display_subtitle": "Why we so often keep whatever option was chosen for us",
+  "scientific_name": "Default effect",
+  "aliases": [
+   "defaults",
+   "default options",
+   "opt-out vs opt-in",
+   "status quo default",
+   "automatic enrolment"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice architecture",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-02",
+    "name": "Smart / personalised defaults",
+    "relationship": "Tailoring the default to the person (excluded: no direct Tier 1 test found)."
+   },
+   {
+    "id": "CHO-03",
+    "name": "Active choice",
+    "relationship": "The main alternative to a default: no pre-selection, but a choice is required."
+   },
+   {
+    "id": "CHO-04",
+    "name": "Friction",
+    "relationship": "Effort to switch away is one reason defaults stick."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Whatever is already ticked tends to stay ticked: the pre-selected option wins far more often than it would if people had to choose it themselves.",
+  "plain_definition": "A default is the option you get if you do nothing. Because changing it takes effort, can look like going against advice, and means giving up something that already feels like yours, people stick with defaults much more often than with the same option offered without a pre-selection.",
+  "technical_definition": "The increase in the probability of choosing an option when it is pre-selected (takes effect absent an active decision) relative to when it must be actively chosen, holding the option set and its economic features constant.",
+  "word_count_target": 1800
+ },
+ "why_it_happens": {
+  "explanation": "Researchers point to three overlapping reasons. Effort: switching takes time and attention, so inertia favours the default. Endorsement: people read the default as a recommendation from whoever set it. Endowment: the default feels like the status quo, so leaving it feels like a loss. The 2019 meta-analysis found defaults worked better when they were likely to be seen as an endorsement or as the status quo.",
+  "sources": [
+   "10.1509/jppm.10.114",
+   "10.1017/bpp.2018.43",
+   "10.1162/003355301753265543"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1162/003355301753265543",
+  "headline": "The 401(k) plan that changed one rule",
+  "who_when": "Brigitte Madrian and Dennis Shea, Quarterly Journal of Economics, 2001",
+  "what_they_did": "Compared employees at a large US company hired before and after its 401(k) retirement plan switched from opt-in to automatic enrolment. Nothing about the plan's economics changed.",
+  "what_they_found": [
+   "Participation was significantly higher under automatic enrolment.",
+   "Many automatically enrolled employees stuck with both the default contribution rate and the default fund, even though very few earlier employees had picked that combination.",
+   "The authors attribute this to inertia and to employees treating the default as the company's advice."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact participation rates before and after the change, if the book quotes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1017/bpp.2018.43",
+   "short_name": "The meta-analysis",
+   "who_when": "Jachimowicz, Duncan, Weber & Johnson, Behavioural Public Policy, 2019",
+   "setting": "58 default studies across domains",
+   "design": "Meta-analysis (pooled n = 73,675)",
+   "finding": "Defaults have a considerable average effect (d = 0.68) but vary a lot: most studies find positive effects, several find none, and two find negative effects. Defaults were more effective in consumer domains and less effective in environmental ones.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "58 studies, pooled n = 73,675",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Average effect d = 0.68 (95% CI 0.53–0.83)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Defaults are powerful on average, but not guaranteed to work."
+  },
+  {
+   "doi": "10.1162/rest_a_00774",
+   "short_name": "Defaults and donations",
+   "who_when": "Altmann, Falk, Heidhues, Jayaraman & Teirlinck, Review of Economics and Statistics, 2019",
+   "setting": "An online fundraising platform",
+   "design": "Large-scale randomised field experiment varying default donation amounts",
+   "finding": "Defaults strongly shaped what individuals gave, yet total donations were unaffected; defaults did raise the optional contribution to the platform itself.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A default can change individual choices without changing the bottom line the designer cares about."
+  },
+  {
+   "doi": "10.1177/0047287519877250",
+   "short_name": "Upselling by default",
+   "who_when": "Steffen, Weibel, Stämpfli & von Arx, Journal of Travel Research, 2020",
+   "setting": "Package-holiday bookings",
+   "design": "Two field experiments setting the high- or low-grade room and board as default",
+   "finding": "Couples were more likely to book a better room and extra meals when the higher-grade option was the default; solo travellers were not affected.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A direct commerce test: defaults can sell upgrades, but not to everyone."
+  },
+  {
+   "doi": "10.1093/pnasnexus/pgaf311",
+   "short_name": "The organ-donation story revisited",
+   "who_when": "Güntürkün et al., PNAS Nexus, 2025",
+   "setting": "Countries that switched to opt-out organ donation between 2000 and 2023",
+   "design": "Panel analysis plus four further studies",
+   "finding": "Switching to opt-out produced a non-significant increase in deceased donors (+7%) but a significant drop in living donors (−29%).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "+1.21 deceased donors per million (+7%, P = 0.213, not significant)",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "−4.59 living donors per million (−29%, P = 0.026)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The most famous default example is more complicated than popular accounts suggest."
+  },
+  {
+   "doi": "10.3982/ecta18709",
+   "short_name": "Nudges at scale",
+   "who_when": "DellaVigna & Linos, Econometrica, 2022",
+   "setting": "126 RCTs by two US government nudge units (23 million people), compared with academic nudge papers",
+   "design": "Comparison of trial results",
+   "finding": "Average nudge effect was 8.7 percentage points in academic journals but 1.4 percentage points in nudge-unit trials; selective publication explains about 70 percent of the gap.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "8.7 pp (academic papers) vs 1.4 pp (nudge units)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A reality check for all published nudge effect sizes, including defaults; this study covers nudges in general, not defaults specifically."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 58 studies (pooled n = 73,675), defaults shifted choices with an average effect of d = 0.68",
+   "doi": "10.1017/bpp.2018.43",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Opt-out organ donation laws were followed by a non-significant +7% in deceased donors and a significant −29% in living donors",
+   "doi": "10.1093/pnasnexus/pgaf311",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Nudges in general: 8.7 percentage points in academic papers vs 1.4 percentage points when run at scale by nudge units",
+   "doi": "10.3982/ecta18709",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumer decisions (versus environmental ones)",
+    "doi": "10.1017/bpp.2018.43",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The default can be read as a recommendation (endorsement) or as the status quo (endowment)",
+    "doi": "10.1017/bpp.2018.43",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Couples booking travel packages (in one field study)",
+    "doi": "10.1177/0047287519877250",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People have strong, stable preferences: solo travellers ignored high-grade defaults",
+    "doi": "10.1177/0047287519877250",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The outcome is an aggregate: individual donations followed defaults but total giving did not change",
+    "doi": "10.1162/rest_a_00774",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Low default amounts can reduce average gifts while raising participation, so effects can cancel out",
+    "doi": "10.1509/jmr.15.0001",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Effects did not spill over to later, similar choices made actively",
+    "doi": "10.1002/cb.1850",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Opt-out laws are why some countries have far more organ donors.",
+   "reality": "Johnson and Goldstein found large default effects on the decision to become an organ donor, but a later panel study found switching to opt-out gave only a non-significant rise in deceased donors and a fall in living donors.",
+   "doi": [
+    "10.1126/science.1091721",
+    "10.1093/pnasnexus/pgaf311"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Defaults always work.",
+   "reality": "The meta-analysis found several studies with no significant effect and two with negative effects.",
+   "doi": "10.1017/bpp.2018.43",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Nudges such as defaults have huge effects in the real world.",
+   "reality": "At scale, nudge-unit trials averaged 1.4 percentage points versus 8.7 in academic papers; a re-analysis of a major nudge meta-analysis reported no evidence for nudging overall after adjusting for publication bias.",
+   "doi": [
+    "10.3982/ecta18709",
+    "10.1073/pnas.2200300119"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Software installers with pre-ticked toolbar or newsletter boxes",
+   "Workplace pensions with automatic enrolment",
+   "Standard shipping pre-selected at checkout",
+   "Tip screens with a highlighted suggested percentage"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Pre-selecting a recommended plan or upgrade (shown to work for couples in a travel field experiment)",
+   "Setting suggested donation or tip amounts",
+   "Using 'defaultless defaults': wording that implies a feature is on, which raised app adoption in a large field experiment (Reeck et al., 2023)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before you click 'continue', scan for anything already ticked and ask: would I have chosen this myself?",
+   "Treat a default as the seller's suggestion, not as neutral advice.",
+   "Revisit 'set and forget' choices such as pension contribution rates once a year."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Defaults can serve people (pension enrolment) or exploit them (pre-ticked paid add-ons). In the EU, pre-ticked boxes for extra payments are not allowed under consumer law (unverified-memory; confirm the legal reference before print). Pre-selected paid extras are a dark-pattern risk.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent individual-level effects (401(k) automatic enrolment, Madrian & Shea 2001; online fundraising field experiment, Altmann et al. 2019; travel-booking field experiments, Steffen et al. 2020), plus a meta-analysis (d = 0.68). Route 1 not claimed: the default meta-analysis is not bias-corrected in its abstract, and nudge-wide re-analyses find strong publication bias.",
+  "grade_for_readers": "Strong real-world evidence that defaults change individual choices; outcomes designers care about (totals, long-run behaviour) do not always follow.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 field studies verified; caveats from aggregate-outcome and publication-bias studies added"
+   }
+  ],
+  "meta_analyses": [
+   "10.1017/bpp.2018.43",
+   "10.1073/pnas.2107346118",
+   "10.1073/pnas.2200300119"
+  ],
+  "replications": [
+   "10.1162/rest_a_00774",
+   "10.1177/0047287519877250"
+  ],
+  "open_questions": [
+   "How large is the default effect after correcting for publication bias specifically within default studies?",
+   "When do individual-level default effects translate into changes in totals (donations, organ supply)?",
+   "Do online-shopping defaults persist once consumers notice them?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1162/003355301753265543",
+   "apa": "Madrian, B. C., & Shea, D. F. (2001). The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior. The Quarterly Journal of Economics, 116(4), 1149–1187.",
+   "tier": 1,
+   "role": "origin (field evidence)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.1091721",
+   "apa": "Johnson, E. J., & Goldstein, D. (2003). Do Defaults Save Lives?. Science, 302(5649), 1338–1339.",
+   "tier": 1,
+   "role": "classic (organ donation)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/bpp.2018.43",
+   "apa": "Jachimowicz, J. M., Duncan, S., Weber, E. U., & Johnson, E. J. (2019). When and why defaults influence decisions: a meta-analysis of default effects. Behavioural Public Policy, 3(02), 159–186.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/rest_a_00774",
+   "apa": "Altmann, S., Falk, A., Heidhues, P., Jayaraman, R., & Teirlinck, M. (2019). Defaults and Donations: Evidence from a Field Experiment. The Review of Economics and Statistics, 101(5), 808–826.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0047287519877250",
+   "apa": "Steffen, A., Weibel, C., Stämpfli, A. E., & von Arx, W. (2020). Upselling by Default: The Effect of Default Options on Travelers’ Board and Lodging Choices. Journal of Travel Research, 59(7), 1253–1267.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.15.0001",
+   "apa": "Goswami, I., & Urminsky, O. (2016). When should the Ask be a Nudge? The Effect of Default Amounts on Charitable Donations. Journal of Marketing Research, 53(5), 829–846.",
+   "tier": 1,
+   "role": "field and lab experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/cb.1850",
+   "apa": "Kuhn, S., Ihmels, M., & Kutzner, F. (2021). Organic defaults in online‐shopping: Immediate effects but no spillover to similar choices. Journal of Consumer Behaviour, 20(2), 271–287.",
+   "tier": 1,
+   "role": "experiment (online shopping)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222429221141066",
+   "apa": "Reeck, C., Posner, N. A., Mrkva, K., & Johnson, E. J. (2023). Nudging App Adoption: Choice Architecture Facilitates Consumer Uptake of Mobile Apps. Journal of Marketing, 87(4), 510–527.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022243720956642",
+   "apa": "Donkers, B., Dellaert, B. G. C., Waisman, R. M., & Häubl, G. (2020). Preference Dynamics in Sequential Consumer Choice with Defaults. Journal of Marketing Research, 57(6), 1096–1112.",
+   "tier": 1,
+   "role": "experiments and field study (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jppm.10.114",
+   "apa": "Smith, N. C., Goldstein, D. G., & Johnson, E. J. (2013). Choice without Awareness: Ethical and Policy Implications of Defaults. Journal of Public Policy & Marketing, 32(2), 159–172.",
+   "tier": 1,
+   "role": "theory / mechanisms",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/pnasnexus/pgaf311",
+   "apa": "Güntürkün, P., Studte, S., Winkler, D., Clement, M., Tan, J. H. W., Merz, E.-M., Huis in ‘t Veld, E., & Ferguson, E. (2025). Crowding-out effects of opt-out defaults: Evidence from organ donation policies. PNAS Nexus, 4(10), pgaf311.",
+   "tier": 1,
+   "role": "critique (natural experiment)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3982/ecta18709",
+   "apa": "DellaVigna, S., & Linos, E. (2022). RCTs to Scale: Comprehensive Evidence From Two Nudge Units. Econometrica, 90(1), 81–116.",
+   "tier": 1,
+   "role": "critique (nudges at scale)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2107346118",
+   "apa": "Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T. (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(1), e2107346118.",
+   "tier": 1,
+   "role": "meta-analysis (nudges, all types)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2204059119",
+   "apa": " (2022). Correction for Mertens et al., The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(19), e2204059119.",
+   "tier": 1,
+   "role": "correction notice",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2200300119",
+   "apa": "Maier, M., Bartoš, F., Stanley, T. D., Shanks, D. R., Harris, A. J. L., & Wagenmakers, E.-J. (2022). No evidence for nudging after adjusting for publication bias. Proceedings of the National Academy of Sciences, 119(31), e2200300119.",
+   "tier": 1,
+   "role": "critique (publication-bias re-analysis)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1017/bpp.2018.43",
+   "why": "Open-access meta-analysis: the best single overview"
+  },
+  {
+   "doi": "10.3982/ecta18709",
+   "why": "Open-access reality check on nudge effect sizes at scale"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Johnson & Goldstein (2003) full text before quoting any country-level consent percentages",
+   "Mertens et al. (2022) PNAS abstract via OpenAlex reads d = 0.45; a correction notice (10.1073/pnas.2204059119) exists and the corrected overall estimate is believed to be d = 0.43 (unverified-memory). Confirm before quoting either number",
+   "Maier et al. (2022): only the title is available ('No evidence for nudging after adjusting for publication bias'); whether default/decision-structure nudges retain evidence after correction is unverified-memory — read the full text",
+   "Confirm the EU legal basis for the ban on pre-ticked boxes for additional payments (believed to be Consumer Rights Directive 2011/83/EU, Art. 22; unverified-memory)",
+   "Read Madrian & Shea (2001) for exact participation rates if quoted"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

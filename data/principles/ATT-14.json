@@ -1,0 +1,249 @@
+{
+ "id": "ATT-14",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Eye-Catching Packaging",
+  "display_subtitle": "Why the brightest box on the shelf gets picked when we are in a hurry",
+  "scientific_name": "Visual salience bias in choice",
+  "aliases": [
+   "visual saliency bias",
+   "salience effects on choice"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & perception",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-15",
+    "name": "Attentional drift-diffusion",
+    "relationship": "The mechanism linking where we look to what we choose."
+   },
+   {
+    "id": "ATT-16",
+    "name": "Shelf position",
+    "relationship": "Position is another visual factor that steers attention."
+   },
+   {
+    "id": "CHO-06",
+    "name": "Salience",
+    "relationship": "Broader choice-architecture use of salience."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we choose quickly, the item that pops out visually can win over the one we actually like best.",
+  "plain_definition": "Bright colours and high contrast draw the eye. In fast decisions, like grabbing a snack, those visual features can sway which product we pick, sometimes more than our own taste preferences do.",
+  "technical_definition": "A bias in choice toward options with higher low-level visual saliency (brightness, colour contrast), arising because saliency guides visual attention, which in turn influences value-based choice.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Our eyes are drawn automatically to bright, high-contrast things, and the items we look at more are more likely to be chosen. Towal et al. (2013) modelled choice as a combination of saliency and value, finding saliency has a smaller but significant influence that works through where people look.",
+  "sources": [
+   "10.1073/pnas.1304429110",
+   "10.1016/j.jcps.2011.10.002"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.jcps.2011.10.002",
+  "headline": "Snacks in a split second",
+  "who_when": "Milosavljevic, Navalpakkam, Koch & Rangel, Journal of Consumer Psychology, 2012",
+  "what_they_did": "Three real food-choice experiments borrowing methods from visual neuroscience, varying decision speed and cognitive load.",
+  "what_they_found": [
+   "At rapid decision speeds, visual saliency influenced choices more than preferences did.",
+   "The bias increased with cognitive load.",
+   "It was particularly strong when people did not have strong preferences among the options."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.1304429110",
+   "short_name": "Saliency plus value",
+   "who_when": "Towal, Mormann & Koch, PNAS, 2013",
+   "setting": "Choosing one food item from a crowded display by eye movement",
+   "design": "Comparison of drift-diffusion models driven by saliency, value or both",
+   "finding": "Models weighting saliency and value roughly one-third to two-thirds outperformed models based on either alone; saliency has a smaller but significant influence than value, acting through fixations.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Your taste still matters most, but looks get a real vote."
+  },
+  {
+   "doi": "10.1037/bul0000328",
+   "short_name": "What steers our eyes",
+   "who_when": "Orquin, Lahm & Stojić, Psychological Bulletin, 2021",
+   "setting": "Meta-analysis of eye movements in decision making",
+   "design": "Psychometric meta-analysis of 122 effect sizes",
+   "finding": "Visual factors played a similar or larger role than cognitive factors in determining attention: central position (ρ = .43), surface size (ρ = .35), fewer competing elements (ρ = .24) and visual salience (ρ = .13).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Salience matters, though position and size matter more."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "At rapid decision speeds, visual saliency influenced food choices more than preferences did",
+   "doi": "10.1016/j.jcps.2011.10.002",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 122 effect sizes, visual salience was associated with attention at ρ = .13; central position at ρ = .43",
+   "doi": "10.1037/bul0000328",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A combined model weighted saliency and value roughly one-third to two-thirds",
+   "doi": "10.1073/pnas.1304429110",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Decisions are made quickly",
+    "doi": "10.1016/j.jcps.2011.10.002",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People are under cognitive load",
+    "doi": "10.1016/j.jcps.2011.10.002",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Preferences among the options are weak",
+    "doi": "10.1016/j.jcps.2011.10.002",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Value differences are large: value outweighs saliency",
+    "doi": "10.1073/pnas.1304429110",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Making your pack brighter beats having a product people like.",
+   "reality": "Saliency has a smaller influence than value; it matters most for fast choices among options people feel similarly about.",
+   "doi": "10.1073/pnas.1304429110",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Grabbing the brightest drink from a fridge in a hurry",
+   "Noticing the red \"sale\" sticker before anything else"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "High-contrast packaging and highlighted options in apps (illustrative; Milosavljevic et al., 2012, show the effect in food choice)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Slow down when choosing between items you like about equally.",
+   "Look at every option on the shelf, not only the brightest."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Salient design is lawful; salience used to hide alternatives or costs is covered under dark-pattern entries.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "1 meta-analysis on attention (Orquin et al., 2021) plus ≥2 independent choice studies (Milosavljevic et al., 2012; Towal et al., 2013). The meta-analysis concerns attention, not choice; no field study verified.",
+  "grade_for_readers": "Good lab evidence that eye-catching items get chosen more in quick decisions; the effect is smaller than people's real preferences.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/bul0000328"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How large is the salience bias at a real supermarket shelf?",
+   "Does it survive repeated purchase, when preferences are strong?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.jcps.2011.10.002",
+   "apa": "Milosavljevic, M., Navalpakkam, V., Koch, C., & Rangel, A. (2012). Relative visual saliency differences induce sizable bias in consumer choice. Journal of Consumer Psychology, 22(1), 67–74.",
+   "tier": 1,
+   "role": "origin/experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1304429110",
+   "apa": "Towal, R. B., Mormann, M., & Koch, C. (2013). Simultaneous modeling of visual saliency and value computation improves predictions of economic choice. Proceedings of the National Academy of Sciences, 110(40).",
+   "tier": 1,
+   "role": "experiment/model",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000328",
+   "apa": "Orquin, J. L., Lahm, E. S., & Stojić, H. (2021). The visual environment and attention in decision making. Psychological Bulletin, 147(6), 597–617.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.actpsy.2013.06.003",
+   "apa": "Orquin, J. L., & Mueller Loose, S. (2013). Attention and choice: A review on eye movements in decision making. Acta Psychologica, 144(1), 190–206.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/bul0000328",
+   "why": "Open-access meta-analysis of visual factors in decisions"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Orquin & Mueller Loose (2013) has no abstract: read before citing",
+   "Search for a field study of package salience on sales"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

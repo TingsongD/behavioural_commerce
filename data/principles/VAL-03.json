@@ -1,0 +1,331 @@
+{
+ "id": "VAL-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Endowment Effect",
+  "display_subtitle": "Why we want more to sell something than we'd pay to buy it",
+  "scientific_name": "Endowment effect (WTA–WTP gap)",
+  "aliases": [
+   "WTA-WTP gap",
+   "willingness-to-accept / willingness-to-pay disparity",
+   "mug experiment",
+   "ownership effect on value"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Prospect theory and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "The usual explanation: giving up an owned item feels like a loss."
+   },
+   {
+    "id": "VAL-04",
+    "name": "Psychological ownership",
+    "relationship": "Feeling that something is 'mine' magnifies the effect."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Once something is ours, we tend to ask more to give it up than we would have paid to get it, though how robust this is remains disputed.",
+  "plain_definition": "In the famous mug experiments, people who were given a coffee mug wanted far more to sell it than others were willing to pay for one. Later work showed that the gap can shrink or vanish with experienced traders or with careful experimental procedures, and experts still argue about why it happens.",
+  "technical_definition": "The tendency for willingness to accept (WTA) compensation to give up a good to exceed willingness to pay (WTP) to acquire it, and for owners to trade less than predicted, attributed to loss aversion, ownership or experimental misconceptions.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "The classic explanation is loss aversion: selling feels like a loss. But even critics sympathetic to the idea note the endowment effect is susceptible to multiple alternative explanations, and Plott and Zeiler argue that subject misconceptions about how valuations are elicited can produce the gap.",
+  "sources": [
+   "10.1002/jcpy.1046",
+   "10.1257/0002828054201387"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/261737",
+  "headline": "The coffee mugs",
+  "who_when": "Daniel Kahneman, Jack Knetsch and Richard Thaler, Journal of Political Economy, 1990",
+  "what_they_did": "Gave coffee mugs at random to half the participants and set up markets to trade them; compared with markets for tokens of fixed value.",
+  "what_they_found": [
+   "Willingness to accept greatly exceeded willingness to pay.",
+   "Far fewer mugs traded than predicted, even with chances to learn, while token markets traded as predicted, so transaction costs could not explain the gap."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The WTA/WTP ratios for mugs (often quoted as about 2:1)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1257/0002828054201387",
+   "short_name": "Misconceptions, not preferences?",
+   "who_when": "Plott & Zeiler, American Economic Review, 2005",
+   "setting": "Lab experiments",
+   "design": "Experiments applying combined controls (anonymity, incentive-compatible elicitation, training)",
+   "finding": "The authors argue reported WTP–WTA gaps may reflect subject misconceptions rather than an endowment effect, noting no consensus on the nature or robustness of the gaps.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The key challenge to the classic interpretation."
+  },
+  {
+   "doi": "10.1257/aer.101.2.1012",
+   "short_name": "The debate continues",
+   "who_when": "Plott & Zeiler, American Economic Review, 2011",
+   "setting": "Reply to Isoni, Loomes & Sugden",
+   "design": "Re-examination of their data",
+   "finding": "They conclude all mug data reject endowment-effect theory, and that lottery gaps reflect changing beliefs rather than preferences.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows experts still disagree."
+  },
+  {
+   "doi": "10.1162/00335530360535144",
+   "short_name": "Trading-card markets",
+   "who_when": "John List, Quarterly Journal of Economics, 2003",
+   "setting": "Two real marketplaces (incl. sports-card shows)",
+   "design": "Field evidence plus a field experiment",
+   "finding": "Behaviour converged to the standard economic prediction as market experience increased, and market experience played a significant role in eliminating the endowment effect.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Experienced traders largely don't show it."
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.10.003",
+   "short_name": "Touchscreens magnify it",
+   "who_when": "Brasel & Gips, Journal of Consumer Psychology, 2014",
+   "setting": "Online shopping interfaces",
+   "design": "Two laboratory studies with touch technologies",
+   "finding": "Touchscreen interfaces increased perceived psychological ownership, which magnified the endowment effect and led to higher product valuations than traditional computers.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Relevant to mobile shopping."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In the original markets, far fewer mugs traded than the half predicted by economic theory",
+   "doi": "10.1086/261737",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Touch interfaces that raise feelings of ownership, especially for products where touch matters",
+    "doi": "10.1016/j.jcps.2013.10.003",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Traders with more market experience",
+    "doi": "10.1162/00335530360535144",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Experimental controls for misconceptions (training, anonymity, incentive-compatible elicitation)",
+    "doi": "10.1257/0002828054201387",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The endowment effect can exist even where no loss aversion is found",
+    "doi": "10.1017/s193029750000930x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The endowment effect is a settled, universal fact.",
+   "reality": "Experienced traders largely do not show it, and leading researchers argue the gap may reflect experimental misconceptions.",
+   "doi": [
+    "10.1162/00335530360535144",
+    "10.1257/0002828054201387"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The endowment effect proves loss aversion.",
+   "reality": "One study found the endowment effect existing alongside no loss aversion, and commentators note multiple alternative explanations.",
+   "doi": [
+    "10.1017/s193029750000930x",
+    "10.1002/jcpy.1046"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Asking too much when selling your car privately",
+   "Keeping things you'd never buy again"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Free trials and try-before-you-buy",
+   "Product customisers and 'your cart' language",
+   "Encouraging customers to touch and hold products"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When selling, check what similar items actually sell for, not what feels fair to you.",
+   "When a trial ends, ask whether you'd buy it fresh at that price."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; free trials become problematic when cancellation is obstructed (see auto-renewal and sludge entries).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: the original effect (Kahneman, Knetsch & Thaler 1990) has mixed follow-ups: it is eliminated by market experience (List 2003) and by procedural controls in Plott & Zeiler (2005, 2011), while Fehr et al. (2015) report a failed replication of Plott & Zeiler. WTA/WTP meta-analyses (Horowitz & McConnell 2002; Tunçel & Hammitt 2014) were not verified (no abstracts); if their full texts show a robust gap after bias correction, upgrade to B.",
+  "grade_for_readers": "Often found but contested: it shrinks or disappears with experience and careful procedures.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "Downgraded: verified evidence is mixed (List 2003; Plott & Zeiler 2005/2011; Fehr et al. 2015)"
+   }
+  ],
+  "meta_analyses": [
+   "10.1006/jeem.2001.1215",
+   "10.1016/j.jeem.2014.06.001"
+  ],
+  "replications": [
+   "10.1257/0002828054201387",
+   "10.1016/j.euroecorev.2015.05.006"
+  ],
+  "open_questions": [
+   "Does the WTA–WTP gap persist for everyday consumer goods once misconceptions are controlled?",
+   "Is ownership, loss aversion or something else the best explanation?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/261737",
+   "apa": "Kahneman, D., Knetsch, J. L., & Thaler, R. H. (1990). Experimental Tests of the Endowment Effect and the Coase Theorem. Journal of Political Economy, 98(6), 1325–1348.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/0002828054201387",
+   "apa": "Plott, C. R., & Zeiler, K. (2005). The Willingness to Pay–Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations. American Economic Review, 95(3), 530–545.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.101.2.1012",
+   "apa": "Plott, C. R., & Zeiler, K. (2011). The Willingness to Pay—Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations: Reply. American Economic Review, 101(2), 1012–1028.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.euroecorev.2015.05.006",
+   "apa": "Fehr, D., Hakimov, R., & Kübler, D. (2015). The willingness to pay–willingness to accept gap: A failed replication of Plott and Zeiler. European Economic Review, 78, 120–128.",
+   "tier": 1,
+   "role": "replication (failed replication of Plott & Zeiler)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/00335530360535144",
+   "apa": "List, J. A. (2003). Does Market Experience Eliminate Market Anomalies?. The Quarterly Journal of Economics, 118(1), 41–71.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/jeem.2001.1215",
+   "apa": "Horowitz, J. K., & McConnell, K. E. (2002). A Review of WTA/WTP Studies. Journal of Environmental Economics and Management, 44(3), 426–447.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jeem.2014.06.001",
+   "apa": "Tunçel, T., & Hammitt, J. K. (2014). A new meta-analysis on the WTP/WTA disparity. Journal of Environmental Economics and Management, 68(1), 175–187.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.10.003",
+   "apa": "Brasel, S. A., & Gips, J. (2014). Tablets, touchscreens, and touchpads: How varying touch interfaces trigger psychological ownership and endowment. Journal of Consumer Psychology, 24(2), 226–233.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1046",
+   "apa": "Simonson, I., & Kivetz, R. (2018). Bringing (Contingent) Loss Aversion Down to Earth — A Comment on Gal &amp; Rucker's Rejection of “Losses Loom Larger Than Gains”. Journal of Consumer Psychology, 28(3), 517–522.",
+   "tier": 1,
+   "role": "commentary",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s193029750000930x",
+   "apa": "Zeif, D., & Yechiam, E. (2022). Loss aversion (simply) does not materialize for smaller losses. Judgment and Decision Making, 17(5), 1015–1042.",
+   "tier": 1,
+   "role": "boundary evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1162/00335530360535144",
+   "why": "Open access: experienced traders and the endowment effect"
+  },
+  {
+   "doi": "10.1257/0002828054201387",
+   "why": "Open access: the misconceptions critique"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Horowitz & McConnell (2002) and Tunçel & Hammitt (2014) (no abstracts): extract WTA/WTP ratios and publication-bias assessment; reconsider grade B",
+   "Read Fehr, Hakimov & Kübler (2015) (no abstract): confirm whether the WTP–WTA gap reappeared under Plott & Zeiler's procedures (from memory: yes)",
+   "Kahneman et al. (1990): get exact WTA/WTP ratios from full text before quoting"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

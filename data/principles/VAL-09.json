@@ -1,0 +1,268 @@
+{
+ "id": "VAL-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Gain vs Loss Messages",
+  "display_subtitle": "Should you say what people gain by acting, or what they lose by not acting?",
+  "scientific_name": "Gain/loss message framing (goal framing in persuasion)",
+  "aliases": [
+   "message framing",
+   "gain-framed vs loss-framed appeals",
+   "goal framing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Prospect theory and value",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "VAL-08",
+    "name": "Framing effect",
+    "relationship": "Related but distinct: attribute and risky-choice framing."
+   },
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "Loss frames are often assumed to work because of loss aversion; the evidence doesn't support a general loss-frame advantage."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Telling people what they'll lose by not acting is often assumed to be more persuasive than telling them what they'll gain, but the evidence shows tiny differences either way.",
+  "plain_definition": "A message can stress the benefits of doing something ('exercise and you'll feel great') or the costs of not doing it ('skip exercise and you'll risk heart disease'). Theory predicted loss frames should work for detection behaviours and gain frames for prevention, but large meta-analyses find the differences are very small.",
+  "technical_definition": "The comparative persuasiveness of messages emphasising the advantages of compliance (gain frame) versus the disadvantages of non-compliance (loss frame), proposed to depend on whether the behaviour is perceived as risky (detection) or safe (prevention).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Rothman and Salovey proposed that loss frames should work better when a behaviour feels risky (such as screening that might find illness) and gain frames when it feels safe (prevention).",
+  "sources": [
+   "10.1037/0033-2909.121.1.3"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0033-2909.121.1.3",
+  "headline": "Framing for health",
+  "who_when": "Alexander Rothman and Peter Salovey, Psychological Bulletin, 1997",
+  "what_they_did": "Reviewed research on framed health messages and proposed a theory of when gains or losses should work better.",
+  "what_they_found": [
+   "Empirical findings on loss-framed messages were inconsistent.",
+   "Effectiveness was proposed to depend on whether the behaviour detects illness or affirms health."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Studies reviewed."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/10810730701615198",
+   "short_name": "Prevention messages",
+   "who_when": "O'Keefe & Jensen, Journal of Health Communication, 2007",
+   "setting": "Disease prevention messages",
+   "design": "Meta-analysis of 93 studies (N = 21,656)",
+   "finding": "Gain frames were statistically more persuasive but the difference was tiny (r = .03) and driven by dental hygiene; no differences for safer sex, skin cancer prevention or diet.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "93 studies, N = 21,656",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "r = .03",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A gain-frame advantage that barely exists."
+  },
+  {
+   "doi": "10.1111/j.1460-2466.2009.01417.x",
+   "short_name": "Detection messages",
+   "who_when": "O'Keefe & Jensen, Journal of Communication, 2009",
+   "setting": "Disease detection messages",
+   "design": "Meta-analysis of 53 studies (N = 9,145)",
+   "finding": "Loss frames were only slightly more persuasive (r = −.04), with an advantage only for breast cancer detection.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Loss frames are not a magic bullet for screening either."
+  },
+  {
+   "doi": "10.1007/s12160-011-9308-7",
+   "short_name": "Behaviour, not just attitudes",
+   "who_when": "Gallagher & Updegraff, Annals of Behavioral Medicine, 2012",
+   "setting": "Health messages",
+   "design": "Meta-analysis of 189 effect sizes from 94 studies",
+   "finding": "Gain frames were more likely to encourage prevention behaviours (r = 0.083), but there was no framing effect on attitudes or intentions, nor for detection.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The clearest support for a small gain-frame benefit on actual prevention behaviour."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 93 studies (N = 21,656), gain frames beat loss frames for prevention by a tiny margin (r = .03)",
+   "doi": "10.1080/10810730701615198",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 53 studies, loss frames beat gain frames for detection only slightly (r = −.04)",
+   "doi": "10.1111/j.1460-2466.2009.01417.x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "For actual prevention behaviour, gain frames had a small advantage (r = 0.083)",
+   "doi": "10.1007/s12160-011-9308-7",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Prevention behaviours measured as behaviour (gain frames)",
+    "doi": "10.1007/s12160-011-9308-7",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Dental hygiene messages (gain frames)",
+    "doi": "10.1080/10810730701615198",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Breast cancer detection (loss frames)",
+    "doi": "10.1111/j.1460-2466.2009.01417.x",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Attitudes and intentions show no framing difference",
+    "doi": "10.1007/s12160-011-9308-7",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Most other prevention and detection topics show no significant difference",
+    "doi": [
+     "10.1080/10810730701615198",
+     "10.1111/j.1460-2466.2009.01417.x"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Loss-framed messages are more persuasive because losses loom larger.",
+   "reality": "Meta-analyses find tiny differences: a slight gain-frame edge for prevention (r = .03) and a slight loss-frame edge for detection (r = −.04).",
+   "doi": [
+    "10.1080/10810730701615198",
+    "10.1111/j.1460-2466.2009.01417.x"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Quit smoking and add years to your life' vs 'smoking takes years off your life'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Retention emails ('don't lose your benefits') vs acquisition emails ('get these benefits') (illustrative; no commerce test verified)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice whether a message is pushing fear of loss; the evidence suggests it shouldn't sway you more than the facts."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; fear-based loss framing can be manipulative if exaggerated.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting evidence exists but effects are tiny and inconsistent across topics in three meta-analyses (O'Keefe & Jensen 2007, r = .03; 2009, r = −.04; Gallagher & Updegraff 2012, behaviour only).",
+  "grade_for_readers": "The difference between gain and loss messages is usually tiny.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/10810730701615198",
+   "10.1111/j.1460-2466.2009.01417.x",
+   "10.1007/s12160-011-9308-7"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Is there any commerce setting where loss framing reliably beats gain framing?",
+   "Do bias-corrected estimates leave any effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0033-2909.121.1.3",
+   "apa": "Rothman, A. J., & Salovey, P. (1997). Shaping perceptions to motivate healthy behavior: The role of message framing. Psychological Bulletin, 121(1), 3–19.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/10810730701615198",
+   "apa": "O'Keefe, D. J., & Jensen, J. D. (2007). The Relative Persuasiveness of Gain-Framed Loss-Framed Messages for Encouraging Disease Prevention Behaviors: A Meta-Analytic Review. Journal of Health Communication, 12(7), 623–644.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1460-2466.2009.01417.x",
+   "apa": "O'Keefe, D. J., & Jensen, J. D. (2009). The Relative Persuasiveness of Gain-Framed and Loss-Framed Messages for Encouraging Disease Detection Behaviors: A Meta-Analytic Review. Journal of Communication, 59(2), 296–316.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s12160-011-9308-7",
+   "apa": "Gallagher, K. M., & Updegraff, J. A. (2012). Health Message Framing Effects on Attitudes, Intentions, and Behavior: A Meta-analytic Review. Annals of Behavioral Medicine, 43(1), 101–116.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for commerce tests (e.g. marketing emails, retention offers) of gain vs loss framing before using commerce examples",
+   "Gallagher & Updegraff (2012) has an erratum (10.1007/s12160-012-9446-6; metadata checked); review its corrections"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

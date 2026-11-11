@@ -1,0 +1,317 @@
+{
+ "id": "HEU-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Judging by Resemblance",
+  "display_subtitle": "When 'looks like' beats the odds",
+  "scientific_name": "Representativeness heuristic",
+  "aliases": [
+   "representativeness",
+   "base-rate neglect",
+   "conjunction fallacy",
+   "gambler's fallacy",
+   "law of small numbers"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Judgment heuristics",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-02",
+    "name": "Availability",
+    "relationship": "Together they explain the conjunction fallacy."
+   },
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "Third heuristic from the 1974 paper."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We judge how likely something is by how much it looks like our mental picture of it, and forget the actual odds.",
+  "plain_definition": "If a description sounds like a typical librarian, we guess 'librarian' even when there are far more salespeople. If a coin has landed heads five times, tails 'feels' due. Resemblance to a stereotype pushes out sample sizes and base rates.",
+  "technical_definition": "A heuristic in which the probability that an object belongs to a class or was produced by a process is judged by the degree to which it resembles the class or process, leading to neglect of base rates and sample size, the conjunction fallacy, and the gambler's fallacy.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Resemblance is easy to compute; probabilities are not. Kahneman and Tversky argued that people replace the hard question ('how likely?') with an easy one ('how similar?'). A specific, detailed story can then seem more probable than a broader one that contains it.",
+  "sources": [
+   "10.1126/science.185.4157.1124",
+   "10.1037/0033-295x.90.4.293",
+   "10.1177/17470218241255916"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/0010-0285(72)90016-3",
+  "headline": "The 1972 paper",
+  "who_when": "Daniel Kahneman and Amos Tversky, Cognitive Psychology, 1972",
+  "what_they_did": "A series of probability problems showing people neglect sample size and other statistical information.",
+  "what_they_found": [
+   "Abstract not available via Crossref; a 2025 preregistered replication describes the original as showing that people ignore relevant statistical information such as sample size."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Original problems and numbers; the abstract is absent so descriptions come from the 2025 replication's abstract.",
+  "description_verified_from_doi": "10.1177/17470218241255916",
+  "provenance_note": "Original has no abstract; description verified against the abstract of the cited later paper."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/17470218241255916",
+   "short_name": "The first direct replication",
+   "who_when": "Mayiwar, Wan, Løhre & Feldman, Quarterly Journal of Experimental Psychology, 2025",
+   "setting": "Online participants (MTurk/CloudResearch)",
+   "design": "Preregistered replication of nine problems from Kahneman & Tversky (1972), N = 623",
+   "finding": "Eight of the nine problems replicated successfully.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Half a century on, the core demonstrations hold up."
+  },
+  {
+   "doi": "10.1037/0033-295x.90.4.293",
+   "short_name": "The conjunction fallacy",
+   "who_when": "Tversky & Kahneman, Psychological Review, 1983",
+   "setting": "Lab and expert judgments",
+   "design": "Problems across word frequency, personality, medical prognosis, political forecasting",
+   "finding": "A conjunction can seem more probable than one of its parts because it is more representative; violations of the conjunction rule occurred for lay people and experts.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A detailed, plausible story feels more likely than a simple one, even when it can't be."
+  },
+  {
+   "doi": "10.1093/qje/qjw017",
+   "short_name": "Judges, loan officers and umpires",
+   "who_when": "Chen, Moskowitz & Shue, Quarterly Journal of Economics, 2016",
+   "setting": "Asylum courts, loan application reviews, Major League Baseball",
+   "design": "Field data on sequences of decisions",
+   "finding": "Decisions were negatively autocorrelated in ways unrelated to case merits, most consistent with the gambler's fallacy and law of small numbers; stronger for less experienced decision makers and after longer streaks.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Professionals with real stakes 'balance out' streaks that are just chance."
+  },
+  {
+   "doi": "10.3982/ecta14943",
+   "short_name": "The hot hand reversal",
+   "who_when": "Miller & Sanjurjo, Econometrica, 2018",
+   "setting": "Basketball shooting data and statistics",
+   "design": "Mathematical proof and re-analysis",
+   "finding": "A streak-selection bias affects the standard measure used in hot-hand studies; after correcting it, the conclusions of the canonical 'hot hand fallacy' study are reversed.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A famous example of 'seeing patterns in randomness' turned out to be partly a statistical error by researchers."
+  },
+  {
+   "doi": "10.1093/qje/qjw029",
+   "short_name": "Stereotypes with a kernel of truth",
+   "who_when": "Bordalo, Coffman, Gennaioli & Shleifer, Quarterly Journal of Economics, 2016",
+   "setting": "Lab beliefs about abstract groups; field beliefs about political groups",
+   "design": "Model based on representativeness plus tests",
+   "finding": "Beliefs overweight types that are more frequent in a group than in a reference group; lab and field beliefs were context dependent and distorted toward representative types.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains why stereotypes exaggerate real differences."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A preregistered replication (N = 623) reproduced eight of the nine original 1972 problems",
+   "doi": "10.1177/17470218241255916",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Decision makers are less experienced or face weaker incentives for accuracy (gambler's fallacy in the field)",
+    "doi": "10.1093/qje/qjw017",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The groups being compared are similar, so differences are exaggerated",
+    "doi": "10.1093/qje/qjw029",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Some classic streak findings were artefacts of a statistical bias in how streaks were measured",
+    "doi": "10.3982/ecta14943",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The 'hot hand' in basketball is a proven illusion.",
+   "reality": "Correcting a streak-selection bias reverses the conclusion of the canonical hot-hand-fallacy study.",
+   "doi": "10.3982/ecta14943",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Representativeness errors are a lab curiosity.",
+   "reality": "Asylum judges, loan officers and umpires show gambler's-fallacy patterns in real decisions.",
+   "doi": "10.1093/qje/qjw017",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Expecting a 'due' win after a run of losses",
+   "Assuming a product with natural-looking packaging is healthier",
+   "Judging a start-up by whether its founder 'looks like' a successful entrepreneur"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Packaging and design that resemble a premium or natural category prototype (illustrative; not tested in this record)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask 'out of how many?': look for the base rate before trusting a resemblance.",
+   "Remember that streaks happen by chance more often than they feel like they should."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mostly a judgment error rather than a sales tactic; misleading 'natural' cues on packaging may fall under labelling rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies, including a preregistered replication (Mayiwar et al. 2025) and field evidence (Chen et al. 2016); no meta-analysis found.",
+  "grade_for_readers": "Good evidence. Core demonstrations replicate, but some famous examples (the hot hand) have been overturned.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: preregistered replication 8/9, conjunction fallacy, gambler's-fallacy field data; hot-hand reversal. No meta-analysis located, so B under the rubric."
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/17470218241255916"
+  ],
+  "open_questions": [
+   "Is there a meta-analysis of base-rate neglect or the conjunction fallacy with bias correction?",
+   "How much does representativeness drive consumer product judgments (no Tier 1 commerce test found)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/0010-0285(72)90016-3",
+   "apa": "Kahneman, D., & Tversky, A. (1972). Subjective probability: A judgment of representativeness. Cognitive Psychology, 3(3), 430–454.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.185.4157.1124",
+   "apa": "Tversky, A., & Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. Science, 185(4157), 1124–1131.",
+   "tier": 1,
+   "role": "origin / review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/17470218241255916",
+   "apa": "Mayiwar, L., Wan, K. H., Løhre, E., & Feldman, G. (2025). Revisiting representativeness heuristic classic paradigms: Replication and extensions of nine experiments in Kahneman and Tversky (1972). Quarterly Journal of Experimental Psychology, 78(4), 707–730.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-295x.90.4.293",
+   "apa": "Tversky, A., & Kahneman, D. (1983). Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment. Psychological Review, 90(4), 293–315.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qjw017",
+   "apa": "Chen, D. L., Moskowitz, T. J., & Shue, K. (2016). Decision Making Under the Gambler’s Fallacy: Evidence from Asylum Judges, Loan Officers, and Baseball Umpires. The Quarterly Journal of Economics, 131(3), 1181–1242.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3982/ecta14943",
+   "apa": "Miller, J. B., & Sanjurjo, A. (2018). Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers. Econometrica, 86(6), 2019–2047.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qjw029",
+   "apa": "Bordalo, P., Coffman, K., Gennaioli, N., & Shleifer, A. (2016). Stereotypes. The Quarterly Journal of Economics, 131(4), 1753–1794.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/bf03195280",
+   "apa": "Sides, A., Osherson, D., Bonini, N., & Viale, R. (2002). On the reality of the conjunction fallacy. Memory & Cognition, 30(2), 191–198.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1016/0010-0285(85)90010-6",
+   "apa": "Gilovich, T., Vallone, R., & Tversky, A. (1985). The hot hand in basketball: On the misperception of random sequences. Cognitive Psychology, 17(3), 295–314.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "original hot-hand paper; conclusions reversed by Miller & Sanjurjo"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/17470218241255916",
+   "why": "Open-access replication of the classic problems"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Kahneman & Tversky (1972) and Gilovich et al. (1985) have no abstracts: confirm details from full text",
+   "Sides et al. (2002) 'On the reality of the conjunction fallacy' has no abstract: read before citing as support",
+   "Search for a Tier 1 commerce test of representativeness (e.g. packaging prototypicality) before using retail examples as evidence"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

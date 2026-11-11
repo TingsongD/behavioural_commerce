@@ -1,0 +1,271 @@
+{
+ "id": "ATT-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Magical Number Four",
+  "display_subtitle": "How many things can you really hold in mind at once?",
+  "scientific_name": "Working-memory capacity limit",
+  "aliases": [
+   "7±2",
+   "magical number seven",
+   "magical number four",
+   "short-term memory span",
+   "chunking"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attention & memory",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "ATT-05",
+    "name": "Cognitive load",
+    "relationship": "Load effects arise because this capacity is small."
+   },
+   {
+    "id": "HEU-09",
+    "name": "Choice overload",
+    "relationship": "Large, complex choice sets exceed what can be compared in mind at once."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We can only keep a handful of things in mind at once: closer to four than the famous seven.",
+  "plain_definition": "Miller's famous \"seven, plus or minus two\" was a rough estimate. Later research suggests our core mental workspace holds about three to five meaningful chunks. We stretch it by grouping things into chunks, like reading a phone number in blocks.",
+  "technical_definition": "The limited number of chunks that can be held in a central short-term/working-memory store when rehearsal and chunking are prevented; estimated at about four chunks (range 3–5) in young adults (Cowan, 2001, 2010), revising Miller's (1956) rhetorical estimate of seven.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Working memory is a small mental workspace. Miller (1956) described severe limits on how much information we can receive and remember, and showed that organising input into chunks lets us stretch them. Cowan (2001) argued that once chunking and rehearsal are controlled, a single central limit of about four chunks appears.",
+  "sources": [
+   "10.1037/h0043158",
+   "10.1017/s0140525x01003922"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0043158",
+  "headline": "The magical number seven",
+  "who_when": "George A. Miller, Psychological Review, 1956",
+  "what_they_did": "Reviewed experiments on absolute judgment and immediate memory span through the lens of information theory.",
+  "what_they_found": [
+   "The span of absolute judgment and of immediate memory imposes severe limits on how much information we can process and remember.",
+   "Organising input into several dimensions or into chunks lets us break, or at least stretch, that bottleneck.",
+   "Recoding is a very important process in human thinking."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Miller's exact estimates and caveats; the abstract does not state \"seven plus or minus two\" as a precise capacity."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1017/s0140525x01003922",
+   "short_name": "The magical number four",
+   "who_when": "Cowan, Behavioral and Brain Sciences, 2001",
+   "setting": "Review across many short-term memory tasks",
+   "design": "Target article bringing together capacity-limit data under conditions that block chunking and rehearsal",
+   "finding": "A single central capacity limit averaging about four chunks; Miller's seven was more a rough estimate and rhetorical device than a real capacity limit.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The number to remember is about four, not seven."
+  },
+  {
+   "doi": "10.1177/0963721409359277",
+   "short_name": "The magical mystery four",
+   "who_when": "Cowan, Current Directions in Psychological Science, 2010",
+   "setting": "Review",
+   "design": "Short review of capacity research",
+   "finding": "A central memory store limited to 3 to 5 meaningful items in young adults; the limit differs among individuals.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A short, readable summary of the modern view."
+  },
+  {
+   "doi": "10.1037/bul0000153",
+   "short_name": "Benchmarks for working memory",
+   "who_when": "Oberauer et al., Psychological Bulletin, 2018",
+   "setting": "Consensus review by 16 researchers",
+   "design": "Selection of reproducible benchmark findings that any working-memory theory should explain",
+   "finding": "Proposes a rated set of benchmark findings, chosen for reproducibility and generality across materials and methods, with consensus among authors of competing theoretical views.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows the field treats capacity limits as established, while theories differ on why they exist."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "The central short-term memory limit averages about four chunks",
+   "doi": "10.1017/s0140525x01003922",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Young adults' central memory store holds about 3 to 5 meaningful items",
+   "doi": "10.1177/0963721409359277",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Chunking and rehearsal are blocked, so items cannot be grouped",
+    "doi": "10.1017/s0140525x01003922",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People can recode items into larger chunks (span then appears larger)",
+    "doi": "10.1037/h0043158",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People can hold seven (plus or minus two) items in mind.",
+   "reality": "Cowan argues Miller's seven was a rough estimate and rhetorical device; the central limit is about four chunks.",
+   "doi": "10.1017/s0140525x01003922",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Menus and navigation bars should have at most seven items because of Miller's law.",
+   "reality": "Capacity research concerns holding items in memory; menus stay visible on screen, so this design rule does not follow from the research (author judgment; no Tier 1 test of the \"7-item menu\" rule was found).",
+   "doi": "10.1017/s0140525x01003922",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Phone numbers and card numbers printed in groups of 3–4 digits",
+   "Forgetting the first product you saw after comparing six others",
+   "Comparison tables with many columns"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Chunking long numbers (order IDs, card numbers) into short groups (illustrative)",
+   "Limiting comparison tables to a few key attributes (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Write comparisons down rather than holding them in your head.",
+   "Compare at most a few options at a time, then compare the winners."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "No direct regulatory issue; overloading consumers with attributes can obscure the key terms of an offer.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed sources support a small capacity limit (Miller, 1956; Cowan, 2001, 2010; Luck & Vogel, 1997) and consensus benchmarks (Oberauer et al., 2018). No meta-analysis or field study in this record.",
+  "grade_for_readers": "The existence of a small limit is well established in the lab; its exact size and its consequences for shopping are less clear.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A (Cowan)",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does the four-chunk limit predict how many product attributes shoppers can compare effectively?",
+   "How much do individual differences in capacity affect consumer decisions?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0043158",
+   "apa": "Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81–97.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s0140525x01003922",
+   "apa": "Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences, 24(1), 87–114.",
+   "tier": 1,
+   "role": "review/re-estimate",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0963721409359277",
+   "apa": "Cowan, N. (2010). The Magical Mystery Four. Current Directions in Psychological Science, 19(1), 51–57.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/36846",
+   "apa": "Luck, S. J., & Vogel, E. K. (1997). The capacity of visual working memory for features and conjunctions. Nature, 390(6657), 279–281.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1037/bul0000153",
+   "apa": "Oberauer, K., Lewandowsky, S., Awh, E., Brown, G. D. A., Conway, A., Cowan, N., Donkin, C., Farrell, S., Hitch, G. J., Hurlstone, M. J., Ma, W. J., Morey, C. C., Nee, D. E., Schweppe, J., Vergauwe, E., & Ward, G. (2018). Benchmarks for models of short-term and working memory. Psychological Bulletin, 144(9), 885–958.",
+   "tier": 1,
+   "role": "consensus benchmarks",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.cognition.2011.11.003",
+   "apa": "Mathy, F., & Feldman, J. (2012). What’s magic about magic numbers? Chunking and data compression in short-term memory. Cognition, 122(3), 346–362.",
+   "tier": 1,
+   "role": "theory/experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/0963721409359277",
+   "why": "Open-access short review: the best single overview"
+  },
+  {
+   "doi": "10.1017/s0140525x01003922",
+   "why": "Open-access target article"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Luck & Vogel (1997) and Mathy & Feldman (2012) have no abstracts: read before citing their findings",
+   "Search for a Tier 1 test linking working-memory capacity to number of product attributes compared"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

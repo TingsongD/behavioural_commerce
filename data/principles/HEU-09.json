@@ -1,0 +1,251 @@
+{
+ "id": "HEU-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Too Many Choices",
+  "display_subtitle": "When more options mean fewer purchases, and when they don't",
+  "scientific_name": "Choice overload",
+  "aliases": [
+   "choice overload",
+   "overchoice",
+   "too-much-choice effect",
+   "the jam study"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice architecture: assortment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-18",
+    "name": "Preference fluency",
+    "relationship": "Difficulty forming a preference increases deferral."
+   },
+   {
+    "id": "HEU-14",
+    "name": "Diversification bias",
+    "relationship": "Another effect of how options are presented together."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Big assortments can stop people choosing, but only under particular conditions; on average the effect is close to zero.",
+  "plain_definition": "The famous jam study found that shoppers offered 24 jams were less likely to buy than those offered 6. Later research shows this happens sometimes, not always: when choices are complex, the task is hard, or people don't know what they want.",
+  "technical_definition": "A decrease in the likelihood of choosing, or in satisfaction with the choice, as the number of options increases; meta-analytic evidence indicates a near-zero mean effect with substantial heterogeneity explained by choice-set complexity, task difficulty, preference uncertainty and decision goal.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "More options mean more comparing, more potential regret and more effort. When people lack clear preferences or the options are hard to compare, the effort can tip them into not choosing. When they know what they want, more options can help.",
+  "sources": [
+   "10.1016/j.jcps.2014.08.002",
+   "10.1086/651235"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.79.6.995",
+  "headline": "The jam study",
+  "who_when": "Sheena Iyengar and Mark Lepper, JPSP, 2000",
+  "what_they_did": "Three field and lab studies offering a limited array (6 options) or an extensive array (24 or 30 options) of gourmet jams, chocolates, or essay topics.",
+  "what_they_found": [
+   "People were more likely to buy jams or chocolates, or to do an optional essay, when given 6 choices rather than 24 or 30.",
+   "Participants with fewer options reported greater satisfaction and wrote better essays."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/651235",
+   "short_name": "The near-zero meta-analysis",
+   "who_when": "Scheibehenne, Greifeneder & Todd, Journal of Consumer Research, 2010",
+   "setting": "Published and unpublished experiments",
+   "design": "Meta-analysis of 63 conditions from 50 experiments (N = 5,036)",
+   "finding": "Mean effect size of virtually zero, with considerable variance; no sufficient conditions for choice overload could be identified.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The 'more choice is bad' headline is not the average result."
+  },
+  {
+   "doi": "10.1016/j.jcps.2014.08.002",
+   "short_name": "When overload happens",
+   "who_when": "Chernev, Böckenholt & Goodman, Journal of Consumer Psychology, 2015",
+   "setting": "Prior studies",
+   "design": "Meta-analysis of 99 observations (N = 7,202)",
+   "finding": "Four factors reliably moderate choice overload: choice-set complexity, decision task difficulty, preference uncertainty and decision goal.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Overload is predictable: it depends on how hard the choice is."
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.1.263",
+   "short_name": "Fewer loan examples, more loans",
+   "who_when": "Bertrand, Karlan, Mullainathan, Shafir & Zinman, Quarterly Journal of Economics, 2010",
+   "setting": "Consumer lender in South Africa",
+   "design": "Randomised direct-mail field experiment",
+   "finding": "Showing fewer example loans (among other content features) increased loan demand by about as much as a 25% cut in the interest rate.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A real-money field test where fewer displayed options helped sales.",
+   "note": "The abstract groups 'fewer example loans' with other features; check the full text for that feature's separate effect."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Meta-analysis of 50 experiments (N = 5,036): mean choice-overload effect virtually zero",
+   "doi": "10.1086/651235",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Meta-analysis of 99 observations (N = 7,202) identifies four moderators",
+   "doi": "10.1016/j.jcps.2014.08.002",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Jam/chocolate buyers were more likely to purchase from 6 options than from 24 or 30",
+   "doi": "10.1037/0022-3514.79.6.995",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Complex choice sets, difficult decision tasks, uncertain preferences, and certain decision goals",
+    "doi": "10.1016/j.jcps.2014.08.002",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "On average across studies the effect is near zero, and more options can sometimes increase choice and satisfaction",
+    "doi": "10.1086/651235",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "More choice always reduces sales: the jam study proves it.",
+   "reality": "A meta-analysis of 50 experiments found an average effect of virtually zero; overload occurs only under specific conditions.",
+   "doi": [
+    "10.1086/651235",
+    "10.1016/j.jcps.2014.08.002"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Staring at 40 shampoos and leaving with none",
+   "Delaying picking a pension fund because there are too many"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Curated collections and 'our pick' labels",
+   "Filters and comparison tools that reduce complexity",
+   "Showing fewer example offers in ads (Bertrand et al. 2010)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Decide your two or three must-have features before browsing.",
+   "Use filters to cut the set down, then compare only the finalists."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Curation is benign; hiding cheaper options to steer choice could be a dark pattern.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: original supporting studies, but meta-analyses find a near-zero average effect (Scheibehenne et al. 2010) with reliable moderators (Chernev et al. 2015).",
+  "grade_for_readers": "Mixed evidence. Too much choice can hurt, but only when choosing is hard; on average there is no effect.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "Verified abstracts: two meta-analyses (mean ≈ 0; moderators), field experiment"
+   }
+  ],
+  "meta_analyses": [
+   "10.1086/651235",
+   "10.1016/j.jcps.2014.08.002"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do the four moderators predict overload in online retail with filters and recommendations?",
+   "How do recommendation engines change the effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.79.6.995",
+   "apa": "Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? Journal of Personality and Social Psychology, 79(6), 995–1006.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/651235",
+   "apa": "Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2014.08.002",
+   "apa": "Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta‐analysis. Journal of Consumer Psychology, 25(2), 333–358.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.1.263",
+   "apa": "Bertrand, M., Karlan, D., Mullainathan, S., Shafir, E., & Zinman, J. (2010). What's Advertising Content Worth? Evidence from a Consumer Credit Marketing Field Experiment<sup>*</sup>. Quarterly Journal of Economics, 125(1), 263–305.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/651235",
+   "why": "Open-access meta-analysis that punctured the myth"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Bertrand et al. (2010) full text for the separate effect of showing fewer example loans",
+   "Check McShane & Böckenholt re-analysis of choice-overload meta-analyses (not located in this session)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "id": "HEU-16",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Illusory Truth Effect",
+  "display_subtitle": "Say it often enough and it starts to sound true",
+  "scientific_name": "Illusory truth effect",
+  "aliases": [
+   "truth effect",
+   "repetition-induced truth effect",
+   "reiteration effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Familiarity and fluency",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-15",
+    "name": "Mere exposure",
+    "relationship": "Repetition also increases liking."
+   },
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "Repeated statements are easier to process."
+   },
+   {
+    "id": "HEU-19",
+    "name": "Rhyme-as-reason",
+    "relationship": "Another fluency route to perceived truth."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Hearing a claim again makes it feel truer, even when we know better.",
+  "plain_definition": "Repeated statements are easier to process, and that ease gets mistaken for truth. It works for trivia, for product claims and for fake news headlines, and even a single prior exposure can do it.",
+  "technical_definition": "The increase in judged truth of statements that have been encountered before, relative to new statements, attributed to familiarity or processing fluency.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Familiar statements are processed more fluently, and fluency is a cue we normally use for truth. Hawkins and Hoch (1992) found that an 'it rings a bell' feeling mediated the effect for consumer trivia.",
+  "sources": [
+   "10.1086/209297",
+   "10.1037/xge0000098"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/s0022-5371(77)80012-1",
+  "headline": "The first demonstration",
+  "who_when": "Lynn Hasher, David Goldstein and Thomas Toppino, Journal of Verbal Learning and Verbal Behavior, 1977",
+  "what_they_did": "Participants rated the validity of statements across repeated sessions.",
+  "what_they_found": [
+   "Abstract not available via Crossref/OpenAlex; details must be checked in full text."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1088868309352251",
+   "short_name": "The meta-analysis",
+   "who_when": "Dechêne, Stahl, Hansen & Wänke, Personality and Social Psychology Review, 2010",
+   "setting": "Repetition-truth studies",
+   "design": "Meta-analysis of 51 studies",
+   "finding": "Repetition increases subjective truth; the effect is larger when comparing repeated with new statements than when comparing the same statement over time.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The effect is reliable across studies."
+  },
+  {
+   "doi": "10.5334/joc.161",
+   "short_name": "Does it last? A registered report",
+   "who_when": "Henderson, Simons & Barr, Journal of Cognition, 2021",
+   "setting": "Longitudinal online study",
+   "design": "Registered Report, n = 608 (567 analysed), delays of immediately, one day, one week and one month",
+   "finding": "An illusory truth effect appeared at all four intervals, diminishing as the delay increased.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Repetition still nudges belief a month later."
+  },
+  {
+   "doi": "10.1037/xge0000098",
+   "short_name": "Knowledge doesn't protect you",
+   "who_when": "Fazio, Brashier, Payne & Marsh, JEP: General, 2015",
+   "setting": "Lab",
+   "design": "Experiments using known and unknown facts",
+   "finding": "Illusory truth effects occurred even when participants knew the correct answer.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Even things you know can be undermined by repetition."
+  },
+  {
+   "doi": "10.1037/xge0000465",
+   "short_name": "Fake news headlines",
+   "who_when": "Pennycook, Cannon & Rand, JEP: General, 2018",
+   "setting": "Actual fake-news headlines as seen on Facebook",
+   "design": "Experiments",
+   "finding": "Even a single exposure increased perceived accuracy, within session and after a week, despite low overall believability and even when stories were labelled as contested by fact checkers.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Warning labels alone don't cancel repetition."
+  },
+  {
+   "doi": "10.1086/209297",
+   "short_name": "Consumer trivia",
+   "who_when": "Hawkins & Hoch, Journal of Consumer Research, 1992",
+   "setting": "Consumer trivia statements",
+   "design": "Three experiments",
+   "finding": "Simple repetition increased truth ratings, more so under low-involvement processing; familiarity mediated the effect.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Low-attention ad viewing is where repetition works best."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 51 studies confirmed repetition increases judged truth",
+   "doi": "10.1177/1088868309352251",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a registered report (n = 608), the effect appeared at delays from immediately to one month, shrinking over time",
+   "doi": "10.5334/joc.161",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Low-involvement processing during first exposure",
+    "doi": "10.1086/209297",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Short delay between exposures",
+    "doi": "10.5334/joc.161",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Longer delays between repetition and judgment",
+    "doi": "10.5334/joc.161",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Conspiracy statements showed smaller effects than trivia in past work (possibly due to lower baseline plausibility)",
+    "doi": "10.3758/s13423-025-02836-w",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "If you already know the facts, repetition can't fool you.",
+   "reality": "Illusory truth effects occurred even when participants knew better.",
+   "doi": "10.1037/xge0000098",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Labelling false content as 'disputed' neutralises repetition.",
+   "reality": "Fake headlines still gained perceived accuracy after one exposure even when labelled as contested.",
+   "doi": "10.1037/xge0000465",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A slogan heard daily that starts to sound like a fact",
+   "Health myths repeated on social media"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Repeating a product claim across ads and touchpoints",
+   "Consistent taglines over years"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When something 'sounds right', ask where you first heard it.",
+   "Check repeated claims against an independent source."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Repeating false or unsubstantiated product claims is regulated as misleading advertising; the effect is a major misinformation risk.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Dechêne et al. 2010) plus independent preregistered/registered replications (Henderson et al. 2021). A would need a bias-corrected meta-analysis and a field/commerce study confirmed from abstracts.",
+  "grade_for_readers": "Strong lab evidence across many studies; real-world (field) tests are lacking.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: meta-analysis of 51 studies; registered report; multiple independent experiments"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/1088868309352251"
+  ],
+  "replications": [
+   "10.5334/joc.161",
+   "10.3758/s13423-025-02836-w"
+  ],
+  "open_questions": [
+   "How large is the effect for real advertising claims outside the lab?",
+   "Which interventions reduce it?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/s0022-5371(77)80012-1",
+   "apa": "Hasher, L., Goldstein, D., & Toppino, T. (1977). Frequency and the conference of referential validity. Journal of Verbal Learning and Verbal Behavior, 16(1), 107–112.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; needs full-text read"
+  },
+  {
+   "doi": "10.1177/1088868309352251",
+   "apa": "Dechêne, A., Stahl, C., Hansen, J., & Wänke, M. (2010). The Truth About the Truth: A Meta-Analytic Review of the Truth Effect. Personality and Social Psychology Review, 14(2), 238–257.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.5334/joc.161",
+   "apa": "Henderson, E. L., Simons, D. J., & Barr, D. J. (2021). The Trajectory of Truth: A Longitudinal Study of the Illusory Truth Effect. Journal of Cognition, 4(1).",
+   "tier": 1,
+   "role": "replication (registered report)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/xge0000098",
+   "apa": "Fazio, L. K., Brashier, N. M., Payne, B. K., & Marsh, E. J. (2015). Knowledge does not protect against illusory truth. Journal of Experimental Psychology: General, 144(5), 993–1002.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/xge0000465",
+   "apa": "Pennycook, G., Cannon, T. D., & Rand, D. G. (2018). Prior exposure increases perceived accuracy of fake news. Journal of Experimental Psychology: General, 147(12), 1865–1880.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209297",
+   "apa": "Hawkins, S. A., & Hoch, S. J. (1992). Low-Involvement Learning: Memory without Evaluation. Journal of Consumer Research, 19(2), 212.",
+   "tier": 1,
+   "role": "commerce-adjacent study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/s13423-025-02836-w",
+   "apa": "Bowes, S. M., & Fazio, L. K. (2026). Does repetition increase perceived truth equally for conspiracy and trivia statements? A registered replication report. Psychonomic Bulletin & Review, 33(1).",
+   "tier": 1,
+   "role": "replication (registered report)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.5334/joc.161",
+   "why": "Open-access registered report, readable"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Hasher et al. (1977) has no abstract: confirm the classic study details from full text",
+   "Check Dechêne et al. (2010) full text for effect sizes and publication-bias analysis",
+   "Read Bowes & Fazio (2026) RRR full text for its result (abstract truncated before results)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

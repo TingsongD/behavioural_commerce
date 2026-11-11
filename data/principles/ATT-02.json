@@ -1,0 +1,275 @@
+{
+ "id": "ATT-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "A Picture Is Worth a Thousand Words",
+  "display_subtitle": "Why we remember the photo long after we forget the description",
+  "scientific_name": "Picture superiority effect",
+  "aliases": [
+   "picture-superiority effect",
+   "pictorial superiority"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & memory",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-01",
+    "name": "Von Restorff effect",
+    "relationship": "Both reflect better memory for distinctive information."
+   },
+   {
+    "id": "ATT-22",
+    "name": "Concreteness effect",
+    "relationship": "Concrete words partly work because they are easy to picture."
+   },
+   {
+    "id": "ATT-21",
+    "name": "Mental simulation / imagery",
+    "relationship": "Pictures can prompt people to imagine using a product."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We remember pictures far better than words, so images tend to stick when text slips away.",
+  "plain_definition": "Show people a long series of photos and a long series of words, and later they will recognise far more of the photos. Images seem to leave a richer, more distinctive trace in memory.",
+  "technical_definition": "Superior recognition and recall for information presented as pictures compared with the same information presented as words, under standard intentional or incidental memory tests.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Pictures carry more distinctive visual detail than words, which gives memory more to hold on to. Standing (1973) found that recognition memory for pictures is almost limitless under suitable test conditions and stays superior to memory for words even when the test is made harder. The advantage depends on what people focus on while looking: Childers & Houston (1984) found it in ads when attention was directed at appearance.",
+  "sources": [
+   "10.1080/14640747308400340",
+   "10.1086/209001"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/14640747308400340",
+  "headline": "Learning 10,000 pictures",
+  "who_when": "Lionel Standing, Quarterly Journal of Experimental Psychology, 1973",
+  "what_they_did": "Four experiments testing memory capacity and retrieval speed for pictures versus words, using single-trial learning with recognition, recall and reaction-time tests.",
+  "what_they_found": [
+   "Memory capacity followed a power law as more material was presented.",
+   "Pictures showed an overall superiority to words.",
+   "Recognition memory for pictures was almost limitless under appropriate conditions, and the advantage held when the test was made harder.",
+   "Picture memory also exceeded verbal memory in verbal recall."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact set sizes and recognition rates (the title refers to 10,000 pictures; the abstract does not give per-condition numbers)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/209001",
+   "short_name": "Pictures in print ads",
+   "who_when": "Childers & Houston, Journal of Consumer Research, 1984",
+   "setting": "Advertising memory, laboratory",
+   "design": "Brand names shown in pictorial versus verbal-only ads under different processing instructions",
+   "finding": "Pictorial ads were remembered better in immediate and delayed recall when processing focused on appearance. When processing focused on meaning, verbal-only ads were recalled as well as pictures immediately but became inferior again after a delay.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The advantage is not automatic: it depends on how people look at the ad, and it is most reliable over time."
+  },
+  {
+   "doi": "10.1080/14640747308400340",
+   "short_name": "Huge capacity for pictures",
+   "who_when": "Standing, Quarterly Journal of Experimental Psychology, 1973",
+   "setting": "Laboratory memory tests",
+   "design": "Four single-trial learning experiments",
+   "finding": "Pictorial material showed an overall superiority to verbal material; recognition capacity for pictures was almost limitless under appropriate conditions.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows why visual-first communication can be so memorable."
+  },
+  {
+   "doi": "10.3758/bf03197030",
+   "short_name": "When words win",
+   "who_when": "Weldon & Roediger, Memory & Cognition, 1987",
+   "setting": "Laboratory memory tests",
+   "design": "Manipulation of retrieval demands",
+   "finding": "UNVERIFIED (no abstract): the title reports that altering retrieval demands reverses the picture superiority effect; details need the full text.",
+   "provenance": "unverified-memory",
+   "why_it_matters_for_readers": "Pictures are not always better: it depends on how memory is later used."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Recognition memory for pictures is almost limitless when measured under appropriate conditions",
+   "doi": "10.1080/14640747308400340",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Pictorial ads beat verbal-only ads in delayed recall even when verbal ads caught up in immediate recall",
+   "doi": "10.1086/209001",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Viewers process the ad for its appearance",
+    "doi": "10.1086/209001",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Memory is tested after a delay",
+    "doi": "10.1086/209001",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The recognition test is made harder by adding alternatives (the advantage is maintained)",
+    "doi": "10.1080/14640747308400340",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Viewers process the meaning of the ad and recall is immediate: verbal-only ads are recalled as well as pictures",
+    "doi": "10.1086/209001",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Retrieval demands favour words (title-level evidence; needs full text)",
+    "doi": "10.3758/bf03197030",
+    "provenance": "unverified-memory"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any picture makes any message more memorable.",
+   "reality": "In the ad study the picture advantage depended on what people attended to and on the delay before testing.",
+   "doi": "10.1086/209001",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Remembering a product photo but not its name",
+   "Recognising a logo long before you could spell the brand",
+   "Recipe cards with photos versus text-only recipes"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Visual-first product pages and image-led ads (Childers & Houston, 1984, supports a memory advantage for pictorial ads under some conditions)",
+   "Pairing brand names with a picture of the product"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before buying, write down the key facts (price, specs) rather than relying on how memorable the image was.",
+   "Remember that an easily recalled picture says nothing about product quality."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Using images is lawful; images that misrepresent the product (size, contents) are covered by advertising-standards rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support it (Standing, 1973; Childers & Houston, 1984), with known moderators. No meta-analysis verified.",
+  "grade_for_readers": "A long-established memory effect, with a consumer-ad demonstration; it depends on how people process and are later tested.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.3758/mc.36.7.1351"
+  ],
+  "open_questions": [
+   "How big is the picture advantage for brand memory in real ad exposure (e.g. scrolling feeds)?",
+   "Does it carry through from memory to purchase?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/s0022-5371(67)80067-7",
+   "apa": "Shepard, R. N. (1967). Recognition memory for words, sentences, and pictures. Journal of Verbal Learning and Verbal Behavior, 6(1), 156–163.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1080/14640747308400340",
+   "apa": "Standing, L. (1973). Learning 10000 pictures. Quarterly Journal of Experimental Psychology, 25(2), 207–222.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209001",
+   "apa": "Childers, T. L., & Houston, M. J. (1984). Conditions for a Picture-Superiority Effect on Consumer Memory. Journal of Consumer Research, 11(2), 643.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/mc.36.7.1351",
+   "apa": "HOCKLEY, W. E. (2008). The picture superiority effect in associative recognition. Memory & Cognition, 36(7), 1351–1359.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.3758/bf03197030",
+   "apa": "Weldon, M. S., & Roediger, H. L. (1987). Altering retrieval demands reverses the picture superiority effect. Memory & Cognition, 15(4), 269–280.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3758/mc.36.7.1351",
+   "why": "Open-access paper on picture superiority in associative recognition"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Shepard (1967), Hockley (2008) and Weldon & Roediger (1987) have no abstracts: read full texts before citing findings",
+   "Search for a meta-analysis of picture superiority (searched \"picture superiority\" with meta filter; none found)",
+   "Confirm Paivio (1971) book details (ISBN) if dual-coding theory is described; not cited here",
+   "v0.1 grade A is not supported under the strict rubric"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

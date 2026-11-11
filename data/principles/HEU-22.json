@@ -1,0 +1,298 @@
+{
+ "id": "HEU-22",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Overconfidence and Optimism",
+  "display_subtitle": "Why we pay for the gym we won't use",
+  "scientific_name": "Overconfidence / optimism bias",
+  "aliases": [
+   "optimism bias",
+   "unrealistic optimism",
+   "overconfidence",
+   "overestimation",
+   "overplacement",
+   "overprecision"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Self-judgment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-23",
+    "name": "Planning fallacy",
+    "relationship": "Overoptimism about time and cost."
+   },
+   {
+    "id": "HEU-24",
+    "name": "Projection bias",
+    "relationship": "Mispredicting future preferences."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We expect better outcomes for ourselves than for others, and overestimate how well we'll do, including how often we'll use what we pay for.",
+  "plain_definition": "Most people think they're less likely than average to suffer bad events and more likely to enjoy good ones. Applied to shopping, we buy memberships and plans for the person we hope to be, then use them less than we predicted.",
+  "technical_definition": "Unrealistic optimism (judging one's own chances of positive events as above average and of negative events below average) and overconfidence, which comprises overestimation of one's performance, overplacement relative to others and excessive precision in one's beliefs.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Weinstein (1980) found people focus on factors that improve their own chances and forget that others have such factors too. In consumer settings, people may be overconfident about their future self-control, so they choose contracts that only pay off if they behave as planned.",
+  "sources": [
+   "10.1037/0022-3514.39.5.806",
+   "10.1257/aer.96.3.694"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.39.5.806",
+  "headline": "Unrealistic optimism about future life events",
+  "who_when": "Neil Weinstein, JPSP, 1980",
+  "what_they_did": "258 college students estimated how their own chances of experiencing 42 events differed from their classmates'.",
+  "what_they_found": [
+   "Students rated their own chances above average for positive events and below average for negative events.",
+   "Desirability, perceived probability, personal experience, controllability and stereotype salience influenced the amount of optimism."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "short_name": "Paying not to go to the gym",
+   "who_when": "DellaVigna & Malmendier, American Economic Review, 2006",
+   "setting": "Three US health clubs",
+   "design": "Contract choices and attendance of 7,752 members over three years",
+   "finding": "Members on flat monthly fees of over $70 attended on average 4.3 times a month, paying over $17 per expected visit when a 10-visit pass cost $10 per visit, forgoing about $600 in savings. Leading explanations are overconfidence about future self-control or efficiency.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A real-money example of buying for an optimistic future self."
+  },
+  {
+   "doi": "10.1162/003355301556400",
+   "short_name": "Boys will be boys",
+   "who_when": "Barber & Odean, Quarterly Journal of Economics, 2001",
+   "setting": "Discount brokerage accounts of over 35,000 households",
+   "design": "Field data, 1991–1997",
+   "finding": "Men, who are more overconfident in finance, traded 45 percent more than women; trading cut men's net returns by 2.65 percentage points a year versus 1.72 for women.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Overconfidence costs money in the field."
+  },
+  {
+   "doi": "10.1037/0033-295x.115.2.502",
+   "short_name": "The trouble with overconfidence",
+   "who_when": "Moore & Healy, Psychological Review, 2008",
+   "setting": "Experiments and theory",
+   "design": "Theory reconciling three definitions",
+   "finding": "On difficult tasks people overestimate their performance but believe they are worse than others; on easy tasks the reverse. Overprecision is the most persistent form.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "'Overconfidence' is three things, and they can point in different directions."
+  },
+  {
+   "doi": "10.1016/j.cogpsych.2016.05.004",
+   "short_name": "A pessimistic view of optimistic updating",
+   "who_when": "Shah, Harris, Bird, Catmur & Hahn, Cognitive Psychology, 2016",
+   "setting": "Belief-updating experiments",
+   "design": "Task analyses, simulations and five experiments",
+   "finding": "The pattern taken as evidence of optimistic belief updating is a statistical artefact; five experiments showed no evidence of optimistic updating, casting doubt on optimism as a fundamental feature of cognition.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A strong challenge to the neuroscience-based 'optimism bias' story."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Gym members on flat fees of over $70 a month attended 4.3 times a month, forgoing about $600 in savings",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Men traded 45 percent more than women; trading cut men's net returns by 2.65 percentage points a year (1.72 for women)",
+   "doi": "10.1162/003355301556400",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Monthly gym members were 17 percent more likely to stay enrolled beyond a year than annual members",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Difficult tasks (overestimation of own performance)",
+    "doi": "10.1037/0033-295x.115.2.502",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Controllable and desirable events",
+    "doi": "10.1037/0022-3514.39.5.806",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Easy tasks: people underestimate their performance",
+    "doi": "10.1037/0033-295x.115.2.502",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Belief updating tasks, once statistical artefacts are removed: no optimistic updating",
+    "doi": "10.1016/j.cogpsych.2016.05.004",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Brain-imaging studies have proven humans are wired to update beliefs optimistically.",
+   "reality": "Simulations and five experiments found the classic optimistic-updating pattern can be a statistical artefact, with no evidence of optimistic updating.",
+   "doi": "10.1016/j.cogpsych.2016.05.004",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Everyone is always overconfident.",
+   "reality": "On easy tasks people tend to underestimate their own performance; overprecision is the most persistent form.",
+   "doi": "10.1037/0033-295x.115.2.502",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A gym contract you rarely use",
+   "Subscriptions bought for a future hobby",
+   "Thinking your own investments will beat the market"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Flat-fee memberships and annual plans priced for expected, not actual, use (DellaVigna & Malmendier 2006)",
+   "Automatically renewing contracts"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Base the plan on how often you used similar things last year, not on your plans.",
+   "Start with pay-per-use and upgrade once your habits are proven."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Contracts that profit from predictable overoptimism (auto-renewal, hard cancellation) face growing regulation (e.g. click-to-cancel rules).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (gym contracts, 7,752 members; brokerage accounts, 35,000+ households). Note: the optimistic belief-updating strand is contested (Shah et al. 2016).",
+  "grade_for_readers": "Strong real-world evidence that overconfidence shapes what we buy and how we invest; some lab claims about 'optimism' in the brain are disputed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Verified abstracts: two large field datasets; theoretical reconciliation; critique of optimistic updating"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1016/j.cogpsych.2016.05.004"
+  ],
+  "open_questions": [
+   "How much of gym and subscription over-purchase is overconfidence versus other explanations (e.g. inattention)?",
+   "Is there a meta-analysis of unrealistic optimism with bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.39.5.806",
+   "apa": "Weinstein, N. D. (1980). Unrealistic optimism about future life events. Journal of Personality and Social Psychology, 39(5), 806–820.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "apa": "Della Vigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review, 96(3), 694–719.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/003355301556400",
+   "apa": "Barber, B. M., & Odean, T. (2001). Boys will be Boys: Gender, Overconfidence, and Common Stock Investment. The Quarterly Journal of Economics, 116(1), 261–292.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-295x.115.2.502",
+   "apa": "Moore, D. A., & Healy, P. J. (2008). The trouble with overconfidence. Psychological Review, 115(2), 502–517.",
+   "tier": 1,
+   "role": "review / theory",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.cogpsych.2016.05.004",
+   "apa": "Shah, P., Harris, A. J., Bird, G., Catmur, C., & Hahn, U. (2016). A pessimistic view of optimistic belief updating. Cognitive Psychology, 90, 71–127.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.cub.2011.10.030",
+   "apa": "Sharot, T. (2011). The optimism bias. Current Biology, 21(23), R941–R945.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract; v0.1 source"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "why": "Open-access gym study: a vivid consumer example"
+  },
+  {
+   "doi": "10.1037/0033-295x.115.2.502",
+   "why": "Open-access, clear explanation of the three kinds of overconfidence"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Sharot (2011) has no abstract; any claim from it needs full-text verification (and see Shah et al. 2016 critique)",
+   "Barber & Odean infer overconfidence from gender differences; present as consistent with, not direct proof of, overconfidence",
+   "Gift-card breakage example (v0.1) is not supported in this record; see RET-05"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
