@@ -1,0 +1,15 @@
+/* Reflowable ebook styles: keep simple; Kindle, Apple Books and Google Play override fonts and sizes. */
+body { line-height: 1.5; text-align: left; widows: 2; orphans: 2; }
+h1 { font-size: 1.6em; margin: 2em 0 0.8em; line-height: 1.2; page-break-before: always; break-before: page; }
+h1.part { font-size: 2em; text-align: center; margin-top: 30%; }
+h2 { font-size: 1.25em; margin: 1.8em 0 0.6em; line-height: 1.25; page-break-after: avoid; break-after: avoid; }
+h3 { font-size: 1.05em; margin: 1.4em 0 0.4em; page-break-after: avoid; }
+p { margin: 0 0 0.8em; }
+blockquote { margin: 1em 1.5em; font-style: italic; }
+ul, ol { margin: 0.4em 0 1em 1.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; margin: 1em 0; }
+th, td { border-bottom: 1px solid #999; padding: 0.3em 0.4em; text-align: left; vertical-align: top; }
+section.footnotes, aside.footnote { font-size: 0.85em; }
+.copyright p { font-size: 0.85em; margin-bottom: 0.6em; }
+.review-notice { border: 1px solid #999; padding: 0.6em 0.8em; margin: 1em 0; }
+.takeaways { border-left: 3px solid #666; padding-left: 0.8em; }

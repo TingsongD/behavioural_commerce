@@ -14,6 +14,19 @@ Everything needed to turn the verified catalog into a consumer book.
 | [`READINESS.md`](READINESS.md) | Each entry's status (fact-check or thin) and how many items are open | No. It's generated |
 | [`metadata.yaml`](metadata.yaml) | Title, subtitle and author used by the exports | Yes |
 
+## The ebook: *The Price in Your Head*
+
+The publishable ebook is assembled from the chapter drafts by `python3 scripts/build_ebook.py`, into `book/ebook/build/`:
+- the EPUB 3 file for Kindle, Apple Books, Google Play, Kobo and aggregators
+- a DOCX for editing
+
+The other ebook files:
+- **[`ebook/settings.json`](ebook/settings.json):** title, author, edition (`review` or `final`), ISBN and cover path
+- **[`ebook/CHECKS.md`](ebook/CHECKS.md):** the book's own fact-check list, built from the CHECK notes in the drafts plus the open research items on every entry used. A final edition won't build until it's clear.
+- **[`ebook/PUBLISHING.md`](ebook/PUBLISHING.md):** per-platform upload steps, cover requirements, ISBN notes, AI-assistance disclosure, and draft store-listing text
+
+Drafts are named `book/drafts/NN-<chapter id>-<slug>.md`, plus `00-introduction.md` and `99-conclusion.md`.
+
 ## How the research manuscript is built
 
 - **Only publishable material goes in.** Anything marked `unverified-memory` in the records is left out automatically. Anything with no recorded verification is kept but marked **‡**.
