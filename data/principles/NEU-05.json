@@ -1,0 +1,220 @@
+{
+ "id": "NEU-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Losses Hit the Brain Harder",
+  "display_subtitle": "The brain basis of hating to lose",
+  "scientific_name": "Neural loss aversion",
+  "aliases": [
+   "neural basis of loss aversion",
+   "neural loss aversion"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "The behavioural effect this record explains."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The brain responds more steeply to potential losses than to equal gains, and that asymmetry tracks how loss-averse people are.",
+  "plain_definition": "Most people turn down a coin flip that could win £10 or lose £10. Brain scans show that reward areas ramp up with possible gains and ramp down even more steeply with possible losses. People with rare damage to the amygdala show much less loss aversion.",
+  "technical_definition": "Asymmetric neural sensitivity to potential losses versus gains in value-related regions (e.g. ventral striatum, prefrontal cortex) during mixed-gamble decisions, and the dependence of behavioural loss aversion on structures such as the amygdala.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Tom et al. (2007) found that the same reward-related areas that increased with potential gains decreased with potential losses, and that individual differences in this \"neural loss aversion\" predicted behavioural loss aversion. De Martino et al. (2010) proposed that the amygdala generates loss aversion by inhibiting potentially harmful actions.",
+  "sources": [
+   "10.1126/science.1134239",
+   "10.1073/pnas.0910230107"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.1134239",
+  "headline": "Coin flips in the scanner",
+  "who_when": "Tom, Fox, Trepel & Poldrack, Science, 2007",
+  "what_they_did": "Participants decided whether to accept 50/50 gambles offering a gain or a loss while in an fMRI scanner.",
+  "what_they_found": [
+   "Many areas, including midbrain dopamine regions and their targets, increased activity as potential gains rose.",
+   "Potential losses were represented by decreasing activity in several of the same areas.",
+   "Individual differences in behavioural loss aversion were predicted by neural loss aversion in regions including the ventral striatum and prefrontal cortex."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.0910230107",
+   "short_name": "No amygdala, less loss aversion",
+   "who_when": "De Martino, Camerer & Adolphs, PNAS, 2010",
+   "setting": "Monetary gambles",
+   "design": "Two rare individuals with bilateral amygdala lesions vs matched controls",
+   "finding": "Both patients responded normally to expected value and risk but showed a dramatic reduction in loss aversion.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Suggests the amygdala is needed for loss aversion, though based on two people."
+  },
+  {
+   "doi": "10.1038/s41586-020-2314-9",
+   "short_name": "70 teams, one dataset",
+   "who_when": "Botvinik-Nezer et al., Nature, 2020",
+   "setting": "Mixed-gambles fMRI dataset analysed by many teams",
+   "design": "Many-analysts study",
+   "finding": "UNVERIFIED (no abstract): commonly reported that independent teams testing the same gain/loss hypotheses reached substantially different conclusions because of analytic choices.",
+   "provenance": "unverified-memory",
+   "why_it_matters_for_readers": "A caution that brain findings on gains and losses can depend on how the data are analysed."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Two people with amygdala damage showed a dramatic reduction in loss aversion while responding normally to expected value and risk",
+   "doi": "10.1073/pnas.0910230107",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Mixed 50/50 gambles with real gains and losses",
+    "doi": "10.1126/science.1134239",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Amygdala is damaged (loss aversion much reduced)",
+    "doi": "10.1073/pnas.0910230107",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing).",
+   "reality": "This is reverse inference: regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory).",
+   "doi": "10.1016/j.tics.2005.12.004",
+   "provenance": "unverified-memory"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Refusing a fair bet",
+   "Feeling a £20 fine more than a £20 windfall"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Loss-framed messages (\"don't miss out\") draw on loss aversion (see VAL-01; neural evidence is mechanistic background only)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Reframe: would you accept the deal if the loss were described as a forgone gain?"
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mechanistic research; consumer risks arise from loss-framed pressure tactics, covered elsewhere.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support neural asymmetry/dependence (Tom et al., 2007; De Martino et al., 2010). The lesion study has n = 2 and a many-analysts study (Botvinik-Nezer et al., 2020) may show analysis-dependence; grade may fall to C after full-text review.",
+  "grade_for_readers": "Good but small-sample evidence for a brain basis of loss aversion; findings can depend on analysis choices.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1038/s41586-020-2314-9"
+  ],
+  "open_questions": [
+   "Which neural loss-aversion findings survive across analysis pipelines?",
+   "Is the amygdala finding replicated in larger lesion samples?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.1134239",
+   "apa": "Tom, S. M., Fox, C. R., Trepel, C., & Poldrack, R. A. (2007). The Neural Basis of Loss Aversion in Decision-Making Under Risk. Science, 315(5811), 515–518.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.0910230107",
+   "apa": "De Martino, B., Camerer, C. F., & Adolphs, R. (2010). Amygdala damage eliminates monetary loss aversion. Proceedings of the National Academy of Sciences, 107(8), 3788–3792.",
+   "tier": 1,
+   "role": "lesion study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/s41586-020-2314-9",
+   "apa": "Botvinik-Nezer, R., Holzmeister, F., Camerer, C. F., Dreber, A., Huber, J., Johannesson, M., Kirchler, M., Iwanir, R., Mumford, J. A., Adcock, R. A., Avesani, P., Baczkowski, B. M., Bajracharya, A., Bakst, L., Ball, S., Barilari, M., Bault, N., Beaton, D., Beitner, J., . . . Schonberg, T. (2020). Variability in the analysis of a single neuroimaging dataset by many teams. Nature, 582(7810), 84–88.",
+   "tier": 1,
+   "role": "many-analysts study on a mixed-gambles dataset",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1016/j.tics.2005.12.004",
+   "apa": "POLDRACK, R. (2006). Can cognitive processes be inferred from neuroimaging data?. Trends in Cognitive Sciences, 10(2), 59–63.",
+   "tier": 1,
+   "role": "methodological caveat (reverse inference)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.0910230107",
+   "why": "Open-access lesion study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Botvinik-Nezer et al. (2020) (open access): summarise which loss-related hypotheses were consistently supported; may lower grade to C",
+   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "Tom et al. (2007) did not report amygdala effects in the abstract; do not claim amygdala involvement from that study"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

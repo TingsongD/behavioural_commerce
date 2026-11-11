@@ -1,0 +1,254 @@
+{
+ "id": "CHO-18",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Within Arm's Reach",
+  "display_subtitle": "Why we take what's closest and most plentiful",
+  "scientific_name": "Availability and proximity interventions",
+  "aliases": [
+   "proximity effect",
+   "product placement",
+   "accessibility",
+   "checkout placement"
+  ],
+  "naming_note": "Reader-facing name first; not to be confused with the 'availability heuristic' (memory-based judgment)."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice architecture",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-07",
+    "name": "Ordering / position effects",
+    "relationship": "Order on a menu or shelf works like physical proximity."
+   },
+   {
+    "id": "CHO-04",
+    "name": "Friction",
+    "relationship": "Moving something further away adds a small effort cost."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Move the salad 10 inches closer and the cake 10 inches further, and people eat differently without noticing.",
+  "plain_definition": "People choose more of what is easy to reach and more of what is plentiful. Shops and cafeterias that move healthier options to the front and treats out of the checkout lane shift what people buy.",
+  "technical_definition": "Interventions that alter the range or amount of options available (availability) or the effort required to obtain them (proximity), changing selection and consumption without changing price or information.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Reaching further or walking to another aisle is a small effort cost, and what's in front of us also catches attention. In a cafeteria experiment, moving a food about 10 inches further away or swapping a spoon for tongs reduced how much people took.",
+  "sources": [
+   "10.1017/s1930297500001935"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1017/s1930297500001935",
+  "headline": "The salad-bar experiment",
+  "who_when": "Paul Rozin and colleagues, Judgment and Decision Making, 2011",
+  "what_they_did": "In a pay-by-weight salad bar in an adult cafeteria, researchers made individual foods slightly harder to reach (about 10 inches further away) or changed the serving utensil.",
+  "what_they_found": [
+   "Making a food slightly harder to reach, or changing the utensil, modestly but reliably reduced intake, in the range of 8–16%."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/14651858.cd012573.pub3",
+   "short_name": "The Cochrane review",
+   "who_when": "Hollands et al., Cochrane Database of Systematic Reviews, 2019",
+   "setting": "Studies altering availability or proximity of food, alcohol and tobacco",
+   "design": "Systematic review and meta-analysis",
+   "finding": "UNVERIFIED (no abstract text retrieved): widely reported to find that changing the number of options available changes selection, with weaker evidence for proximity.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The most rigorous synthesis; numbers need the full text.",
+   "action": "Read the open-access full text before quoting any result."
+  },
+  {
+   "doi": "10.1371/journal.pmed.1003729",
+   "short_name": "A healthier supermarket layout",
+   "who_when": "Vogel et al., PLOS Medicine, 2021",
+   "setting": "Three discount supermarkets in England with three matched controls",
+   "design": "Prospective matched controlled cluster trial (pilot)",
+   "finding": "Moving fruit and vegetables to the entrance and removing confectionery from checkouts and aisle ends increased store-level fruit and vegetable sales (about 9,820 extra portions per store per week at 6 months) and lowered confectionery sales at 3 months.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A real retail test of placement."
+  },
+  {
+   "doi": "10.1017/s0007114516001653",
+   "short_name": "Food position review",
+   "who_when": "Bucher et al., British Journal of Nutrition, 2016",
+   "setting": "18 studies of food order or proximity",
+   "design": "Systematic review",
+   "finding": "Manipulating product order or proximity can influence food choice, but high-quality studies quantifying intake are lacking.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Promising, but evidence quality is a concern."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Moving salad-bar foods about 10 inches further away, or switching the utensil, cut intake by 8–16%",
+   "doi": "10.1017/s1930297500001935",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A healthier supermarket layout added about 9,820 portions of fruit and vegetables per store per week at 6 months",
+   "doi": "10.1371/journal.pmed.1003729",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Healthy items are moved to prominent places such as store entrances",
+    "doi": "10.1371/journal.pmed.1003729",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Household purchasing of confectionery did not change even though store sales fell",
+    "doi": "10.1371/journal.pmed.1003729",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Studies rarely measure total intake or compensation elsewhere",
+    "doi": "10.1017/s0007114516001653",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Removing sweets from checkouts makes people buy fewer sweets overall.",
+   "reality": "In a supermarket trial, store confectionery sales fell, but no difference was seen in tracked households' confectionery purchasing.",
+   "doi": "10.1371/journal.pmed.1003729",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Sweets and drinks at supermarket checkouts",
+   "Fruit bowls at the cafeteria till",
+   "Snacks at eye level on vending machines"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Impulse items at checkouts and aisle ends",
+   "Cross-sells placed next to the 'buy' button (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Shop with a list and skip the checkout-lane impulse zone.",
+   "At home, put the foods you want to eat more of in front and at eye level."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Placement of less healthy food at checkouts and aisle ends is restricted in some countries (e.g. England, from 2022; unverified-memory, confirm before print).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: systematic reviews (Hollands et al. 2019; Bucher et al. 2016) plus supportive experiments (Rozin et al. 2011; Vogel et al. 2021). Not A: the Cochrane results could not be verified from an abstract, the supermarket trial is a non-randomised pilot, and reviews report low-quality evidence for proximity.",
+  "grade_for_readers": "Supported by reviews and real-world tests, but the size of the effect is uncertain.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "verified from abstracts; Cochrane numbers outstanding"
+   }
+  ],
+  "meta_analyses": [
+   "10.1002/14651858.cd012573.pub3",
+   "10.1017/s0007114516001653"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do placement changes reduce total consumption or just shift where people buy?",
+   "How large are effects in online stores ('proximity' to the buy button)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1017/s1930297500001935",
+   "apa": "Rozin, P., Scott, S., Dingley, M., Urbanek, J. K., Jiang, H., & Kaltenbach, M. (2011). Nudge to nobesity I: Minor changes in accessibility decrease food intake. Judgment and Decision Making, 6(4), 323–332.",
+   "tier": 1,
+   "role": "origin (field experiment)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/14651858.cd012573.pub3",
+   "apa": "Hollands, G. J., Carter, P., Anwer, S., King, S. E., Jebb, S. A., Ogilvie, D., Shemilt, I., Higgins, J. P. T., & Marteau, T. M. (2019). Altering the availability or proximity of food, alcohol, and tobacco products to change their selection and consumption. Cochrane Database of Systematic Reviews, 2019(9).",
+   "tier": 1,
+   "role": "systematic review / meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1017/s0007114516001653",
+   "apa": "Bucher, T., Collins, C., Rollo, M. E., McCaffrey, T. A., De Vlieger, N., Van der Bend, D., Truby, H., & Perez-Cueto, F. J. A. (2016). Nudging consumers towards healthier choices: a systematic review of positional influences on food choice. British Journal of Nutrition, 115(12), 2252–2263.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pmed.1003729",
+   "apa": "Vogel, C., Crozier, S., Penn-Newman, D., Ball, K., Moon, G., Lord, J., Cooper, C., & Baird, J. (2021). Altering product placement to create a healthier layout in supermarkets: Outcomes on store sales, customer purchasing, and diet in a prospective matched controlled cluster study. PLOS Medicine, 18(9), e1003729.",
+   "tier": 1,
+   "role": "field trial (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1371/journal.pmed.1003729",
+   "why": "Open-access supermarket trial"
+  },
+  {
+   "doi": "10.1002/14651858.cd012573.pub3",
+   "why": "Open-access Cochrane review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read the Hollands et al. (2019) Cochrane review full text (no abstract retrieved) for effect sizes and certainty ratings",
+   "Confirm the English regulations on HFSS product placement before print",
+   "Mertens et al. (2022) report food choices are especially responsive to choice architecture; consider adding once the corrected numbers are confirmed"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

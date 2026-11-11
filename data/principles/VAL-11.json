@@ -1,0 +1,270 @@
+{
+ "id": "VAL-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fear of the Unknown",
+  "display_subtitle": "Why we prefer known odds, and familiar brands",
+  "scientific_name": "Ambiguity aversion",
+  "aliases": [
+   "Ellsberg paradox",
+   "uncertainty aversion",
+   "Knightian uncertainty aversion"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Prospect theory and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-42",
+    "name": "Familiarity bias",
+    "relationship": "Preferring the familiar is partly ambiguity aversion."
+   },
+   {
+    "id": "VAL-06",
+    "name": "Certainty effect",
+    "relationship": "A neighbouring preference for certainty."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Given a choice between known odds and unknown odds, most of us pick the known, even when the unknown might be better.",
+  "plain_definition": "Ambiguity aversion is our dislike of not knowing the odds. People prefer a bet with a known 50% chance over one where the chance is unclear, and shoppers prefer established brands whose quality feels predictable.",
+  "technical_definition": "A preference for options with known probabilities (risk) over options with unknown or imprecise probabilities (ambiguity), holding expected value constant.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Ellsberg distinguished uncertainties that are not risks. In consumer settings, Lenkovskaya and Sweldens argue numerical cognition explains much of the bias: the midpoint of a range feels closer to its upper bound, so precise values look better than ranges with the same average.",
+  "sources": [
+   "10.2307/1884324",
+   "10.1093/jcr/ucae041"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/1884324",
+  "headline": "The Ellsberg urns",
+  "who_when": "Daniel Ellsberg, Quarterly Journal of Economics, 1961",
+  "what_they_did": "Proposed choices between urns with known and unknown proportions of coloured balls to show uncertainties that are not risks.",
+  "what_they_found": [
+   "UNVERIFIED (abstract gives only section titles): people prefer betting on the urn with known proportions, violating Savage's axioms."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything beyond the title; this is largely a thought experiment, so empirical support comes from later studies."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.1090.1087",
+   "short_name": "Established brands",
+   "who_when": "Muthukrishnan, Wathieu & Xu, Management Science, 2009",
+   "setting": "Brand choice",
+   "design": "Five experiments",
+   "finding": "Ambiguity aversion correlated with preferring established (even dominated) brands, and making ambiguity salient increased that preference.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains part of the pull of big brands."
+  },
+  {
+   "doi": "10.1016/j.jfineco.2016.01.003",
+   "short_name": "Household portfolios",
+   "who_when": "Dimmock, Kouwenberg, Mitchell & Peijnenburg, Journal of Financial Economics, 2016",
+   "setting": "Representative US household survey",
+   "design": "Ellsberg-urn questions linked to real portfolios",
+   "finding": "Ambiguity aversion was associated with lower stock market participation, smaller stock shares, less foreign stock, more own-company stock, and selling stocks in the financial crisis.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Links a lab measure to real financial decisions."
+  },
+  {
+   "doi": "10.1093/jcr/ucae041",
+   "short_name": "Ranges vs precise numbers",
+   "who_when": "Lenkovskaya & Sweldens, Journal of Consumer Research, 2025",
+   "setting": "Lotteries, discounts, investments, vaccines",
+   "design": "34 experiments (N = 10,634)",
+   "finding": "Ambiguity aversion toward ranges is explained by number-line compression and left-digit effects, and should decrease around larger numbers.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "34 experiments, N = 10,634",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Directly relevant to 'from £X' and 'save up to' pricing."
+  },
+  {
+   "doi": "10.1371/journal.pone.0228782",
+   "short_name": "Learning about the paradox",
+   "who_when": "Jia, Furlong, Gao, Santos & Levy, PLOS ONE, 2020",
+   "setting": "Lab with real payoffs",
+   "design": "Intervention experiment",
+   "finding": "Learning about the Ellsberg paradox reduced, but did not abolish, ambiguity aversion.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Knowing about the bias helps, a bit."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "34 experiments with 10,634 people tie ambiguity aversion to how we perceive numbers",
+   "doi": "10.1093/jcr/ucae041",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Ambiguity is made salient, or people expect others to evaluate their choices",
+    "doi": "10.1287/mnsc.1090.1087",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Ranges at lower numbers (compression of the mental number line)",
+    "doi": "10.1093/jcr/ucae041",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "After learning about the Ellsberg paradox",
+    "doi": "10.1371/journal.pone.0228782",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Around greater numbers",
+    "doi": "10.1093/jcr/ucae041",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Explaining the bias makes it go away.",
+   "reality": "Learning about the Ellsberg paradox reduced but did not abolish ambiguity aversion.",
+   "doi": "10.1371/journal.pone.0228782",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Choosing a familiar brand over an unknown one with better reviews",
+   "Avoiding investments you don't understand"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Precise delivery dates instead of ranges",
+   "Fixed prices instead of 'from' prices",
+   "Clear return terms"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When a range puts you off, look at the midpoint and worst case explicitly.",
+   "Ask whether the 'safe' brand is actually better or just more familiar."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; vague 'up to' claims can mislead and are regulated in advertising codes.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Muthukrishnan et al. 2009; Lenkovskaya & Sweldens 2025, 34 experiments; Jia et al. 2020) plus field-linked survey evidence (Dimmock et al. 2016). Not A: no verified meta-analysis or field experiment.",
+  "grade_for_readers": "Good evidence, including in brand choice and investing.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Downgraded from A: origin is a thought experiment; no verified meta-analysis or field experiment"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Do precise delivery estimates raise conversion relative to ranges in field tests?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/1884324",
+   "apa": "Ellsberg, D. (1961). Risk, Ambiguity, and the Savage Axioms. The Quarterly Journal of Economics, 75(4), 643.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.1090.1087",
+   "apa": "Muthukrishnan, A. V., Wathieu, L., & Xu, A. J. (2009). Ambiguity Aversion and the Preference for Established Brands. Management Science, 55(12), 1933–1941.",
+   "tier": 1,
+   "role": "commerce experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jfineco.2016.01.003",
+   "apa": "Dimmock, S. G., Kouwenberg, R., Mitchell, O. S., & Peijnenburg, K. (2016). Ambiguity aversion and household portfolio choice puzzles: Empirical evidence. Journal of Financial Economics, 119(3), 559–577.",
+   "tier": 1,
+   "role": "field survey",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucae041",
+   "apa": "Lenkovskaya, M., & Sweldens, S. (2025). How Numerical Cognition Explains Ambiguity Aversion. Journal of Consumer Research, 51(6), 1120–1143.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0228782",
+   "apa": "Jia, R., Furlong, E., Gao, S., Santos, L. R., & Levy, I. (2020). Learning about the Ellsberg Paradox reduces, but does not abolish, ambiguity aversion. PLOS ONE, 15(3), e0228782.",
+   "tier": 1,
+   "role": "intervention experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jfineco.2016.01.003",
+   "why": "Open access"
+  },
+  {
+   "doi": "10.1093/jcr/ucae041",
+   "why": "Open access"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a meta-analysis of ambiguity aversion (e.g. in Trautmann & van de Kuilen's handbook chapter, Wiley 2015; DOI not checked)",
+   "Ellsberg (1961): verify description from full text"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

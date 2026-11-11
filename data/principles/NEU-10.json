@@ -1,0 +1,225 @@
+{
+ "id": "NEU-10",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Mirror-Neuron Hype",
+  "display_subtitle": "Do \"mirror neurons\" make us buy what others use?",
+  "scientific_name": "Mirror neurons (marketing extrapolation)",
+  "aliases": [
+   "mirror neuron system",
+   "mirror neurons in marketing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Replication watchlist",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "NEU-09",
+    "name": "Oxytocin and trust",
+    "relationship": "Another neuroscience finding over-extended into marketing."
+   },
+   {
+    "id": "ATT-21",
+    "name": "Mental simulation",
+    "relationship": "A better-supported account of how seeing product use can matter."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Mirror neurons are real in monkeys, but the claim that they explain empathy-driven buying is not supported.",
+  "plain_definition": "In the 1990s scientists found neurons in monkeys that fire both when the monkey grasps something and when it watches someone else do it. Marketers later claimed these \"mirror neurons\" explain why we copy what we see in ads. The original discovery stands; the marketing story does not have research behind it, and even the idea that mirror neurons explain understanding of actions is contested.",
+  "technical_definition": "Neurons in macaque premotor cortex (area F5) that discharge both when an action is performed and when a similar action is observed; the marketing claim extrapolates this to explain empathy, imitation and purchase behaviour in consumers.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Gallese et al. (1996) proposed that mirror neurons form a system for matching observation and execution of actions. Hickok (2009) argues there is no monkey evidence directly testing the action-understanding theory, and that human evidence makes a strong case against it.",
+  "sources": [
+   "10.1093/brain/119.2.593",
+   "10.1162/jocn.2009.21189"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1093/brain/119.2.593",
+  "headline": "Mirror neurons discovered",
+  "who_when": "Gallese, Fadiga, Fogassi & Rizzolatti, Brain, 1996",
+  "what_they_did": "Recorded 532 neurons in area F5 of two macaque monkeys during performed and observed actions.",
+  "what_they_found": [
+   "92 neurons (\"mirror neurons\") fired both when the monkey performed an action and when it observed a similar action.",
+   "They required an agent interacting with an object; seeing the agent or the object alone did not work.",
+   "In most mirror neurons (92%) the observed and performed actions were clearly related."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1146/annurev.neuro.27.070203.144230",
+   "short_name": "The mirror-neuron system",
+   "who_when": "Rizzolatti & Craighero, Annual Review of Neuroscience, 2004",
+   "setting": "Review",
+   "design": "Review of monkey and human evidence",
+   "finding": "Argues the mirror-neuron mechanism plays a fundamental role in action understanding and imitation.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The strong pro-mirror-neuron position."
+  },
+  {
+   "doi": "10.1162/jocn.2009.21189",
+   "short_name": "Eight problems",
+   "who_when": "Hickok, Journal of Cognitive Neuroscience, 2009",
+   "setting": "Critical review",
+   "design": "Examination of the evidence for the action-understanding theory",
+   "finding": "There is no monkey evidence directly testing the theory, and human evidence makes a strong case against it.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The main scientific critique."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Of 532 recorded neurons in two monkeys, 92 had mirror properties",
+   "doi": "10.1093/brain/119.2.593",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Claims that mirror neurons explain action understanding lack direct monkey tests and conflict with human evidence",
+    "doi": "10.1162/jocn.2009.21189",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Mirror neurons make consumers buy what they see others enjoying.",
+   "reality": "No Tier 1 study testing this marketing claim was found; even the mirror-neuron theory of action understanding is contested.",
+   "doi": "10.1162/jocn.2009.21189",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ads showing people enjoying a product (the effects, if any, are better explained by other mechanisms such as social proof or mental simulation)"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "\"Mirror-neuron marketing\" claims (not supported)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat any claim that an ad \"activates your mirror neurons\" as marketing jargon."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Main risk is misleading neuromarketing claims sold to businesses.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "D",
+  "grade_route": "Watchlist (triage decision): the neuroscience origin is Tier 1 (Gallese et al., 1996) but no Tier 1 test of the marketing claim was found, and the action-understanding theory is contested (Hickok, 2009). Note: the strict D rubric (failed RRR or retraction) is not literally met; D reflects the watchlist assignment for the marketing extrapolation.",
+  "grade_for_readers": "Mirror neurons are real in monkeys; the marketing story built on them is not supported.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C/D",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "D",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "What, if anything, do mirror-like responses in humans contribute to social or consumer behaviour?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1093/brain/119.2.593",
+   "apa": "Gallese, V., Fadiga, L., Fogassi, L., & Rizzolatti, G. (1996). Action recognition in the premotor cortex. Brain, 119(2), 593–609.",
+   "tier": 1,
+   "role": "origin (macaque)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1146/annurev.neuro.27.070203.144230",
+   "apa": "Rizzolatti, G., & Craighero, L. (2004). THE MIRROR-NEURON SYSTEM. Annual Review of Neuroscience, 27(1), 169–192.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/jocn.2009.21189",
+   "apa": "Hickok, G. (2009). Eight Problems for the Mirror Neuron Theory of Action Understanding in Monkeys and Humans. Journal of Cognitive Neuroscience, 21(7), 1229–1243.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.neubiorev.2011.07.004",
+   "apa": "Molenberghs, P., Cunnington, R., & Mattingley, J. B. (2012). Brain regions with mirror properties: A meta-analysis of 125 human fMRI studies. Neuroscience & Biobehavioral Reviews, 36(1), 341–349.",
+   "tier": 1,
+   "role": "meta-analysis (human fMRI)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1016/j.cub.2010.02.045",
+   "apa": "Mukamel, R., Ekstrom, A. D., Kaplan, J., Iacoboni, M., & Fried, I. (2010). Single-Neuron Responses in Humans during Execution and Observation of Actions. Current Biology, 20(8), 750–756.",
+   "tier": 1,
+   "role": "human single-neuron study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1162/jocn.2009.21189",
+   "why": "Open-access critique"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Rubric mismatch: D assigned per watchlist decision; editor to confirm (alternative: excluded record for the marketing claim, with the neuroscience noted)",
+   "Hickok (2014) trade book \"The Myth of Mirror Neurons\" (Tier 2) not cited: ISBN not tool-verified",
+   "Molenberghs et al. (2012) and Mukamel et al. (2010) have no abstracts: read before citing",
+   "Searched \"mirror neurons marketing consumer\": only non-Tier 1 or conceptual sources found"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

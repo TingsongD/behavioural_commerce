@@ -1,0 +1,243 @@
+{
+ "id": "ATT-21",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Picture Yourself Using It",
+  "display_subtitle": "Why imagining ownership makes us want to buy",
+  "scientific_name": "Mental simulation / product imagery (visual depiction effect)",
+  "aliases": [
+   "mental simulation",
+   "embodied mental simulation",
+   "visual depiction effect",
+   "product orientation effect",
+   "imagery"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & memory",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-20",
+    "name": "Self-reference effect",
+    "relationship": "Imagining yourself is a form of self-referencing."
+   },
+   {
+    "id": "PER-07",
+    "name": "Narrative transportation",
+    "relationship": "Mental simulation persuades partly through transportation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Ads that help us picture ourselves using a product can make us want it more.",
+  "plain_definition": "When an ad invites you to imagine yourself using a product, or simply shows a mug with its handle turned toward your dominant hand, your mind starts to \"try it out\". That mental rehearsal can raise purchase intentions.",
+  "technical_definition": "Cognitive construction of hypothetical scenarios of product use; in the visual depiction effect, product depictions that facilitate embodied mental simulation (e.g. a handle oriented toward the viewer's dominant hand) increase purchase intentions for positively valenced products.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Seeing an object can trigger a mental simulation of interacting with it, similar to actually doing so (Elder & Krishna, 2012). Escalas (2004) proposes that ad-encouraged mental simulation persuades through narrative transportation: absorption in a story, with strong feelings and less critical thought.",
+  "sources": [
+   "10.1086/661531",
+   "10.1080/00913367.2004.10639163"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/661531",
+  "headline": "The mug handle study",
+  "who_when": "Ryan Elder and Aradhna Krishna, Journal of Consumer Research, 2012",
+  "what_they_did": "Four studies varied how products were depicted in ads, such as orienting a product toward or away from the participant's dominant hand.",
+  "what_they_found": [
+   "Depictions that facilitated embodied mental simulation increased purchase intentions.",
+   "Occupying the perceptual resources needed for simulation reduced the effect.",
+   "For negatively valenced products, facilitating simulation decreased purchase intentions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/00913367.2004.10639163",
+   "short_name": "Imagine yourself in the product",
+   "who_when": "Escalas, Journal of Advertising, 2004",
+   "setting": "Advertising",
+   "design": "Experiment on ad-encouraged mental simulation",
+   "finding": "Mental simulation improved ad attitudes and brand evaluations via narrative transportation, which involves strong feelings and little critical thought.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Imagining use works through absorption, not argument."
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.04.004",
+   "short_name": "Handles and the hand you use",
+   "who_when": "Eelen, Dewitte & Warlop, Journal of Consumer Psychology, 2013",
+   "setting": "Product evaluation and choice",
+   "design": "Three studies on orientation cues",
+   "finding": "People prefer products whose handle points to the hand used for grasping, but mainly when they monitor situational constraints; when that monitoring is impaired, the preference weakens.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The orientation trick depends on the situation, not just handedness."
+  },
+  {
+   "doi": "10.1086/510216",
+   "short_name": "When stories outrun arguments",
+   "who_when": "Escalas, Journal of Consumer Research, 2007",
+   "setting": "Advertising experiments",
+   "design": "Two experiments on mental simulation as narrative self-referencing",
+   "finding": "When viewers are transported by narrative thoughts, weak ad arguments do not reduce persuasion; ad scepticism moderates transportation.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Imagining can make weak claims more convincing."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The product is positive (pleasant to imagine using)",
+    "doi": "10.1086/661531",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People have free perceptual resources to simulate",
+    "doi": "10.1086/661531",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Viewers are not sceptical of ads",
+    "doi": "10.1086/510216",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The product is negatively valenced: simulation lowers purchase intentions",
+    "doi": "10.1086/661531",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Monitoring of situational constraints is impaired",
+    "doi": "10.1016/j.jcps.2013.04.004",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Turning a product toward the viewer's right hand always boosts sales.",
+   "reality": "Effects depend on resources for simulation, on product valence and on situational monitoring; they were measured as intentions, not sales.",
+   "doi": "10.1086/661531",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Furniture apps that let you place a sofa in your room via AR",
+   "Food ads showing a fork ready to pick up"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Lifestyle imagery and \"picture yourself\" copy (Escalas, 2004)",
+   "Orienting product handles toward the right in photos (Elder & Krishna, 2012)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when an ad asks you to imagine owning something; separate the daydream from the product facts."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mental-simulation advertising is lawful; immersive tools (AR) should not misrepresent size or appearance.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support the effect on attitudes and intentions (Escalas, 2004, 2007; Elder & Krishna, 2012; Eelen et al., 2013), with known moderators. No meta-analysis, replication or sales-based field study verified.",
+  "grade_for_readers": "Consistent lab evidence that imagining use raises interest; no verified evidence on real sales.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Has the visual depiction effect been directly replicated with preregistration?",
+   "Do AR try-on tools raise purchases or just returns?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/00913367.2004.10639163",
+   "apa": "Escalas, J. E. (2004). IMAGINE YOURSELF IN THE PRODUCT : Mental Simulation, Narrative Transportation, and Persuasion. Journal of Advertising, 33(2), 37–48.",
+   "tier": 1,
+   "role": "origin (advertising)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/661531",
+   "apa": "Elder, R. S., & Krishna, A. (2012). The “Visual Depiction Effect” in Advertising: Facilitating Embodied Mental Simulation through Product Orientation. Journal of Consumer Research, 38(6), 988–1003.",
+   "tier": 1,
+   "role": "experiment (visual depiction effect)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.04.004",
+   "apa": "Eelen, J., Dewitte, S., & Warlop, L. (2013). Situated embodied cognition: Monitoring orientation cues affects product evaluation and choice. Journal of Consumer Psychology, 23(4), 424–433.",
+   "tier": 1,
+   "role": "extension/boundary condition",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/510216",
+   "apa": "Escalas, J. E. (2007). Self‐Referencing and Persuasion: Narrative Transportation versus Analytical Elaboration. Journal of Consumer Research, 33(4), 421–429.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/00913367.2004.10639163",
+   "why": "The original \"imagine yourself\" study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for direct replications of Elder & Krishna (2012) (search \"visual depiction effect replication product orientation dominant hand\" found none)",
+   "Escalas (2004) abstract truncated: confirm design and sample from full text"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

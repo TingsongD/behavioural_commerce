@@ -1,0 +1,309 @@
+{
+ "id": "TRU-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "No-Questions-Asked Returns",
+  "display_subtitle": "Why generous return policies sell more than they cost",
+  "scientific_name": "Return-policy leniency",
+  "aliases": [
+   "risk reversal",
+   "money-back guarantees",
+   "free returns",
+   "lenient returns",
+   "guarantees"
+  ],
+  "naming_note": "Merged with TRU-02 (Risk reversal / guarantees), which is now an alias."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Trust & risk",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TRU-01",
+    "name": "Signalling theory",
+    "relationship": "A generous policy can signal confidence in quality."
+   },
+   {
+    "id": "TRU-02",
+    "name": "Risk reversal / guarantees",
+    "relationship": "Merged into this record."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Letting customers send things back for free makes them more likely to buy, and once the item is in their home many never return it.",
+  "plain_definition": "Buying online or by mail is risky because you can't touch or try the product. A lenient return policy shifts that risk to the seller. Shoppers buy more, and because owning something changes how we value it, returns don't rise as much as sellers fear.",
+  "technical_definition": "The effect of return-policy terms (time limit, money, effort, exchange and scope leniency) on purchase and return decisions, typically increasing purchase likelihood by reducing perceived risk.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "A guarantee or easy return lowers the financial risk of trying something new; in classic experiments, warranties consistently reduced consumers' perceived financial risk. For remote purchases, the decision to buy and the decision to keep are separate; by the time the item arrives, people tend to feel it is already theirs (the endowment effect), which makes them less likely to send it back.",
+  "sources": [
+   "10.1086/208894",
+   "10.1509/jmkr.38.2.157.18847"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.38.2.157.18847",
+  "headline": "Ordering versus keeping",
+  "who_when": "Stacy Wood, Journal of Marketing Research, 2001",
+  "what_they_did": "Three experiments examined how return-policy leniency affects the two-stage decision of ordering and then keeping or returning a product bought remotely.",
+  "what_they_found": [
+   "Lenient policies reduce the risk of remote purchase.",
+   "Results suggested that feeling of ownership depends more on perception than possession, which can make lenient policies benefit retailers."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes on ordering and return rates"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jretai.2015.11.002",
+   "short_name": "The meta-analysis",
+   "who_when": "Janakiraman, Syrdal & Freling, Journal of Retailing, 2016",
+   "setting": "Studies of return-policy leniency",
+   "design": "Meta-analysis",
+   "finding": "UNVERIFIED (no abstract available): widely reported to find that leniency increases purchases more than it increases returns, with effects varying by type of leniency.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The best summary, but its numbers need checking.",
+   "action": "Full-text read required before quoting any result."
+  },
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "short_name": "Free-returns retargeting",
+   "who_when": "Luo, Wang, Wu & Moriguchi, Manufacturing & Service Operations Management, 2025",
+   "setting": "An online retailer retargeting shoppers who left without buying",
+   "design": "Field experiment",
+   "finding": "Offering free returns late in the shopping process raised purchase rates by 31.6% and targeting profitability by 37.8%; free returns worked best for younger, less experienced customers and higher-value products.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "+31.6% purchase rate with free-return offers",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A direct field test: free returns convert hesitant shoppers."
+  },
+  {
+   "doi": "10.1509/jm.10.0419",
+   "short_name": "Who pays for the return?",
+   "who_when": "Bower & Maxham, Journal of Marketing, 2012",
+   "setting": "An online retailer's customers",
+   "design": "Two longitudinal field studies over four years with spending data",
+   "finding": "Customers who paid for their own return cut later spending at the retailer by 75%–100% within two years; customers with free returns spent 158%–457% of their pre-return spending.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Free returns: post-return spending 158%–457% of pre-return",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Charging for returns can cost more than it saves."
+  },
+  {
+   "doi": "10.1086/208894",
+   "short_name": "Warranties and risk",
+   "who_when": "Shimp & Bearden, Journal of Consumer Research, 1982",
+   "setting": "Innovative product concepts",
+   "design": "Five experiments manipulating warranty quality, warrantor reputation and price",
+   "finding": "A good warranty consistently reduced consumers' perceived financial risk.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The original evidence for 'risk reversal'."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Free-return retargeting raised purchase rates by 31.6% in a field experiment",
+   "doi": "10.1287/msom.2024.0779",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Customers who paid for their own return cut later spending at the retailer by 75%–100%; with free returns, later spending was 158%–457% of earlier spending",
+   "doi": "10.1509/jm.10.0419",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Customers are younger and less experienced with the platform",
+    "doi": "10.1287/msom.2024.0779",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The abandoned product is of higher value",
+    "doi": "10.1287/msom.2024.0779",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Purchases are remote (catalogue, online), where risk is higher",
+    "doi": "10.1509/jmkr.38.2.157.18847",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "A money-back guarantee did not increase demand for solar lamps in a Senegal field experiment",
+    "doi": "10.1016/j.jdeveco.2025.103514",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Free returns just cost retailers money.",
+   "reality": "In field studies, free returns were followed by much higher later spending, and free-return offers raised purchase rates and targeting profitability.",
+   "doi": [
+    "10.1509/jm.10.0419",
+    "10.1287/msom.2024.0779"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Any guarantee boosts sales.",
+   "reality": "A money-back guarantee had no effect on demand in a field experiment with solar lamps.",
+   "doi": "10.1016/j.jdeveco.2025.103514",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Free returns within 100 days'",
+   "Money-back guarantees on mattresses",
+   "Try-before-you-buy for glasses"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Free or extended return windows",
+   "Free-return offers in retargeting emails (field-tested)",
+   "Restricting returns for frequent returners (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Decide before you open the box whether you'd buy it at full price, so ownership doesn't decide for you.",
+   "Diary the return deadline the day you order.",
+   "Read the policy for who pays return shipping."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lenient returns benefit consumers. Statutory return rights (e.g. EU 14-day withdrawal for distance sales; unverified-memory) set a floor.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Janakiraman et al. 2016; findings unverified from abstract) plus independent supporting field studies (Bower & Maxham 2012; Luo et al. 2025) and experiments (Wood 2001; Shimp & Bearden 1982). Not A: meta-analytic results and bias correction are unverified, and the field studies test related but different policies (free return shipping, free-return offers). Could reach A (Route 2) after full-text confirmation of field-study scale.",
+  "grade_for_readers": "Good evidence that lenient returns increase buying; how much they raise returns needs checking.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A/B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "meta-analysis unverified from abstract; field evidence verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2015.11.002"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do lenient policies increase returns enough to offset the extra sales in high-return categories such as fashion?",
+   "How do 'serial returner' restrictions change behaviour?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.38.2.157.18847",
+   "apa": "Wood, S. L. (2001). Remote Purchase Environments: The Influence of Return Policy Leniency on Two-Stage Decision Processes. Journal of Marketing Research, 38(2), 157–169.",
+   "tier": 1,
+   "role": "origin (experiments)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/208894",
+   "apa": "Shimp, T. A., & Bearden, W. O. (1982). Warranty and Other Extrinsic Cue Effects on Consumers' Risk Perceptions. Journal of Consumer Research, 9(1), 38.",
+   "tier": 1,
+   "role": "experiments (from merged TRU-02)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2015.11.002",
+   "apa": "Janakiraman, N., Syrdal, H. A., & Freling, R. (2016). The Effect of Return Policy Leniency on Consumer Purchase and Return Decisions: A Meta-analytic Review. Journal of Retailing, 92(2), 226–235.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "apa": "Luo, X., Wang, L., Wu, Q., & Moriguchi, T. (2025). From Stopping to Shopping: A Field Experiment on Free Return and Free Shipping Retargeting Policies in Online Retail Operations. Manufacturing & Service Operations Management, 27(4), 1224–1241.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.10.0419",
+   "apa": "Bower, A. B., & Maxham, J. G. (2012). Return Shipping Policies of Online Retailers: Normative Assumptions and the Long-Term Consequences of Fee and Free Returns. Journal of Marketing, 76(5), 110–124.",
+   "tier": 1,
+   "role": "field studies",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jdeveco.2025.103514",
+   "apa": "Coville, A., Graff Zivin, J., Reichert, A., & Reitmann, A.-K. (2025). Quality signaling and demand for renewable energy technology: Evidence from a randomized field experiment. Journal of Development Economics, 176, 103514.",
+   "tier": 1,
+   "role": "field experiment (counter-example)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "why": "Open-access field experiment on free returns"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Janakiraman et al. (2016) meta-analysis (no abstract) for effect sizes and the purchase-vs-returns comparison",
+   "TRU-02 merged here: its v0.1 sources Shimp & Bearden (1982) and Wood (2001) are both included",
+   "Confirm Luo et al. (2025) sample size for a possible Route 2 A grade",
+   "Confirm the EU distance-selling withdrawal right before print"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

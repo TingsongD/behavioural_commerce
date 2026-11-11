@@ -1,0 +1,15 @@
+{
+ "id": "NEU-11",
+ "term": "\"Buy button\" in the brain",
+ "decision": "excluded",
+ "reason": "Popular neuromarketing claim from Lindstrom, Buyology (2008), a trade book not based on peer-reviewed work. No Tier 1 empirical study supporting a single neural 'buy button' was found. Peer-reviewed work on neural predictors of purchase (NEU-01) and neuroforecasting (NEU-04) shows distributed, probabilistic signals, not a button; reverse-inference cautions (Poldrack 2006) apply. Mention only as a myth in the neuroscience introduction.",
+ "searched": [
+  "buy button brain neuromarketing myth",
+  "neuromarketing critique reverse inference consumer neuroscience"
+ ],
+ "covered_by": [
+  "NEU-01",
+  "NEU-04"
+ ],
+ "checked": "2026-11-11"
+}

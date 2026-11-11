@@ -1,0 +1,239 @@
+{
+ "id": "ATT-22",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Say It Concretely",
+  "display_subtitle": "Why \"fits three laptops\" beats \"spacious\"",
+  "scientific_name": "Concreteness effect (linguistic concreteness)",
+  "aliases": [
+   "linguistic concreteness",
+   "concrete language",
+   "concreteness effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & memory",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-02",
+    "name": "Picture superiority effect",
+    "relationship": "Concrete words are easier to picture."
+   },
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "Concrete language may be easier to process."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Specific, tangible words can make customers feel heard and more satisfied, though some claimed effects of concrete wording have not replicated.",
+  "plain_definition": "\"I'll send the blue jacket in medium today\" sounds more attentive than \"I'll take care of that for you\". Research on customer service found that concrete words make customers feel listened to. A separate claim, that concrete wording makes statements seem more true, failed a careful replication.",
+  "technical_definition": "The tangibility, specificity or imaginability of words; in consumer research, the effect of employees' or chatbots' linguistic concreteness on customer satisfaction and purchase, and in cognition, effects of concreteness on memory and judgment.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Packard & Berger (2021) found that customers infer that employees who speak concretely are listening, attending to and understanding their needs. For chatbots, concrete language made the bot seem competent and boosted consumers' sense of their own competence (Jiménez-Barreto et al., 2023).",
+  "sources": [
+   "10.1093/jcr/ucaa038",
+   "10.1177/10949968231177618"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1093/jcr/ucaa038",
+  "headline": "How concrete language shapes satisfaction",
+  "who_when": "Grant Packard and Jonah Berger, Journal of Consumer Research, 2021",
+  "what_they_did": "Five studies, including text analysis of over 1,000 real consumer–employee interactions in two field contexts, plus experiments.",
+  "what_they_found": [
+   "Customers were more satisfied, more willing to purchase, and purchased more when employees spoke concretely.",
+   "The effect occurred because customers inferred the employee was listening."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/jcr/ucaa038",
+   "short_name": "Concrete customer service",
+   "who_when": "Packard & Berger, Journal of Consumer Research, 2021",
+   "setting": "Customer service (field text analysis and experiments)",
+   "design": "Five studies",
+   "finding": "Concrete employee language increased satisfaction, purchase intentions and purchases, via perceived listening.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A simple language change with measured purchase effects."
+  },
+  {
+   "doi": "10.1177/10949968231177618",
+   "short_name": "Concrete chatbots",
+   "who_when": "Jiménez-Barreto, Rubio & Molinillo, Journal of Interactive Marketing, 2023",
+   "setting": "Chatbot customer service",
+   "design": "Three experiments",
+   "finding": "Concrete chatbot language made chatbots seem competent and reinforced consumers' self-competence, boosting satisfaction, willingness to use the chatbot and perceived shopping efficiency.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The effect extends to automated service."
+  },
+  {
+   "doi": "10.1525/collabra.192",
+   "short_name": "Does concrete mean true? Not reliably",
+   "who_when": "Henderson, Vallée-Tourangeau & Simons, Collabra: Psychology, 2019",
+   "setting": "Registered Report",
+   "design": "Two high-powered replications of Hansen & Wänke (2010), in person and online",
+   "finding": "Effects of concrete wording on truth judgements were much smaller than the original (dz = 0.08 and 0.11, confidence intervals including zero); the pattern was inconsistent with the original study.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Be cautious: one popular concreteness claim did not survive replication."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Text analysis covered over 1,000 real consumer–employee interactions",
+   "doi": "10.1093/jcr/ucaa038",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A preregistered replication found the effect of concrete wording on truth judgements was only dz = 0.08 (in person) and 0.11 (online)",
+   "doi": "10.1525/collabra.192",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Customer-service conversations where concreteness signals listening",
+    "doi": "10.1093/jcr/ucaa038",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Chatbot service interactions",
+    "doi": "10.1177/10949968231177618",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Judging whether trivia statements are true (preregistered replication failed)",
+    "doi": "10.1525/collabra.192",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Concrete wording makes any claim seem more believable.",
+   "reality": "A preregistered replication of the \"linguistic truth effect\" found effects much smaller than the original, with intervals including zero.",
+   "doi": "10.1525/collabra.192",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"Your order ships Tuesday by DHL\" vs \"Your order will be processed soon\"",
+   "Product copy like \"fits a 15-inch laptop\" instead of \"roomy\""
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Training service staff to use specific language (Packard & Berger, 2021)",
+   "Specific product descriptions (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Specific-sounding language is not the same as accurate information: verify the specifics."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Concrete language is beneficial when accurate; concrete-sounding but false specifics would be misleading advertising.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "Supporting commerce evidence exists (Packard & Berger, 2021; Jiménez-Barreto et al., 2023), but a related concreteness claim failed a preregistered replication (Henderson et al., 2019), so the broader concreteness literature is mixed. The memory concreteness effect (Paivio) was not DOI-verified here.",
+  "grade_for_readers": "Promising evidence for concrete customer-service language, but one well-known concreteness effect did not replicate, so treat claims with care.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1525/collabra.192"
+  ],
+  "open_questions": [
+   "Has the customer-satisfaction effect been independently replicated?",
+   "Is the classic memory concreteness effect (Paivio) robust in consumer settings?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1093/jcr/ucaa038",
+   "apa": "Packard, G., & Berger, J. (2021). How Concrete Language Shapes Customer Satisfaction. Journal of Consumer Research, 47(5), 787–806.",
+   "tier": 1,
+   "role": "commerce study (field + experiments)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/10949968231177618",
+   "apa": "Jiménez-Barreto, J., Rubio, N., & Molinillo, S. (2023). How Chatbot Language Shapes Consumer Perceptions: The Role of Concreteness and Shared Competence. Journal of Interactive Marketing, 58(4), 380–399.",
+   "tier": 1,
+   "role": "commerce experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1525/collabra.192",
+   "apa": "Henderson, E. L., Vallée-Tourangeau, F., & Simons, D. J. (2019). The Effect of Concrete Wording on Truth Judgements: A Preregistered Replication and Extension of Hansen & Wänke (). Collabra: Psychology, 5(1).",
+   "tier": 1,
+   "role": "failed preregistered replication (truth effect)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/jcr/ucaa038",
+   "why": "Open-access consumer-service study"
+  },
+  {
+   "doi": "10.1525/collabra.192",
+   "why": "Open-access preregistered replication"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Find and verify a Tier 1 DOI for Paivio's concreteness/dual-coding memory work if the memory effect is described",
+   "Hansen & Wänke (2010) original DOI did not resolve (10.1177/0146167210383380); locate before citing",
+   "Grade may rise to B if an independent replication of Packard & Berger (2021) is found"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "ATT-17",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Things That Belong Together",
+  "display_subtitle": "How our eyes group what sits close, looks alike or shares a box",
+  "scientific_name": "Gestalt principles of perceptual grouping",
+  "aliases": [
+   "Gestalt laws",
+   "proximity",
+   "similarity",
+   "closure",
+   "common region",
+   "uniform connectedness",
+   "figure–ground"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attention & perception",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "ATT-08",
+    "name": "Fitts's law",
+    "relationship": "Another perception/action principle commonly applied to layout."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We automatically see elements that are close together, look alike or share a boundary as belonging to one group.",
+  "plain_definition": "You don't see a price, a product name and a button as three random items if they sit together in the same box: you see one \"product card\". Our visual system groups things using cues like nearness, similarity and shared borders, long before we think about it.",
+  "technical_definition": "Principles by which the visual system organises elements into groups and separates figure from ground, including classical principles (proximity, similarity, common fate, good continuation, closure, symmetry, parallelism) and newer ones (synchrony, common region, element and uniform connectedness).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "The brain has to decide which bits of an image belong together. A century of research, reviewed by Wagemans et al. (2012), describes grouping principles that do this and their neural mechanisms; some, like common region (Palmer, 1992), were added long after the original Gestalt school.",
+  "sources": [
+   "10.1037/a0029333"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/a0029333",
+  "headline": "A century of Gestalt psychology",
+  "who_when": "Wagemans, Elder, Kubovy, Palmer, Peterson, Singh & von der Heydt, Psychological Bulletin, 2012",
+  "what_they_did": "Reviewed 100 years of research since Wertheimer's 1912 paper, covering grouping principles, figure–ground organisation and their neural mechanisms.",
+  "what_they_found": [
+   "Reviews classical grouping principles (proximity, similarity, common fate, good continuation, closure, symmetry, parallelism) and new ones (synchrony, common region, element and uniform connectedness).",
+   "Figure–ground organisation is influenced by past experience and attention.",
+   "Discusses the empirical and conceptual problems of the original Gestalt school and how modern research addresses them."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The original Wertheimer (1912/1923) sources are not DOI-verified here; the review is used as the defining source."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/a0029333",
+   "short_name": "The modern synthesis",
+   "who_when": "Wagemans et al., Psychological Bulletin, 2012",
+   "setting": "Review",
+   "design": "Integrated review of behavioural and neural evidence",
+   "finding": "Grouping principles shape contour integration and completion; figure–ground organisation relates to shape and depth perception.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows the principles are an active area of vision science, not just design folklore."
+  },
+  {
+   "doi": "10.1016/0010-0285(92)90014-s",
+   "short_name": "Common region",
+   "who_when": "Palmer, Cognitive Psychology, 1992",
+   "setting": "Laboratory perception",
+   "design": "UNVERIFIED (no abstract)",
+   "finding": "UNVERIFIED: proposes common region — elements inside a shared boundary are grouped — as a new grouping principle.",
+   "provenance": "unverified-memory",
+   "why_it_matters_for_readers": "The principle behind putting price and button in one card."
+  },
+  {
+   "doi": "10.3758/bf03200760",
+   "short_name": "Uniform connectedness",
+   "who_when": "Palmer & Rock, Psychonomic Bulletin & Review, 1994",
+   "setting": "Theory",
+   "design": "UNVERIFIED (no abstract)",
+   "finding": "UNVERIFIED: argues that uniform connectedness is a fundamental principle of perceptual organisation.",
+   "provenance": "unverified-memory",
+   "why_it_matters_for_readers": "Connected elements are seen as one unit."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Elements share proximity, similarity or a common region (classical and new principles)",
+    "doi": "10.1037/a0029333",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Past experience and attention can change figure–ground organisation",
+    "doi": "10.1037/a0029333",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Gestalt \"laws\" are fixed rules that always determine what we see.",
+   "reality": "The modern review stresses empirical and conceptual problems with the original school and shows organisation is influenced by experience and attention.",
+   "doi": "10.1037/a0029333",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A price that seems to belong to the wrong product because it sits closer to it",
+   "Reading a row of identically styled buttons as alternatives"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Grouping price, options and call-to-action in a single card (illustrative)",
+   "Separating optional add-ons visually from the main product (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check which product a price really belongs to on crowded pages.",
+   "Look for small print that has been visually separated from the main offer."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Grouping can mislead, e.g. visually attaching an add-on to the main product so it appears included; such tactics overlap with dark patterns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "Defined in a Tier 1 review (Wagemans et al., 2012), with ≥2 Tier 1 experimental sources (Palmer, 1992; Palmer & Rock, 1994). No commerce test and no by-the-numbers facts verified.",
+  "grade_for_readers": "Core principles of how we see, well established in vision science. Their effects on shopping have not been tested in the studies here.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does layout grouping measurably change which add-ons people buy?",
+   "Which grouping cues dominate on small mobile screens?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/a0029333",
+   "apa": "Wagemans, J., Elder, J. H., Kubovy, M., Palmer, S. E., Peterson, M. A., Singh, M., & von der Heydt, R. (2012). A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure–ground organization. Psychological Bulletin, 138(6), 1172–1217.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0010-0285(92)90014-s",
+   "apa": "Palmer, S. E. (1992). Common region: A new principle of perceptual grouping. Cognitive Psychology, 24(3), 436–447.",
+   "tier": 1,
+   "role": "experiment (common region)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.3758/bf03200760",
+   "apa": "Palmer, S., & Rock, I. (1994). Rethinking perceptual organization: The role of uniform connectedness. Psychonomic Bulletin & Review, 1(1), 29–55.",
+   "tier": 1,
+   "role": "theory/experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/a0029333",
+   "why": "Open-access review of a century of research"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Palmer (1992) and Palmer & Rock (1994) have no abstracts: read before describing their findings",
+   "Wertheimer (1923) original not DOI-verified; cite via Wagemans et al. (2012)",
+   "Search for a Tier 1 commerce/UX test of grouping on choice (none searched in detail; no by_the_numbers available)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

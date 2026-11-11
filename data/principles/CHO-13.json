@@ -1,0 +1,267 @@
+{
+ "id": "CHO-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "If-Then Planning",
+  "display_subtitle": "Why deciding when and where makes you far more likely to follow through",
+  "scientific_name": "Implementation intentions",
+  "aliases": [
+   "planning prompts",
+   "if-then plans",
+   "when-where-how plans"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Self-control & follow-through",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CHO-12",
+    "name": "Reminders",
+    "relationship": "Planning prompts are often delivered alongside reminders."
+   },
+   {
+    "id": "CHO-14",
+    "name": "Commitment devices",
+    "relationship": "Both help close the gap between intention and action."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "'I'll get a flu shot' often fails; 'I'll get it Tuesday at 9 on my way to work' much more often succeeds.",
+  "plain_definition": "An implementation intention is a specific plan linking a situation to an action: 'When X happens, I will do Y.' Writing down when and where you'll act makes follow-through more likely than a general goal alone.",
+  "technical_definition": "A self-regulatory strategy in which a goal intention is furnished with an if-then plan specifying a situational cue (when, where) and a goal-directed response.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Specifying the moment of action in advance means the situation itself triggers the behaviour, so people don't need to remember or decide again later. A large meta-analysis found plans work best in a contingent if-then format, when people are motivated and when they rehearse the plan.",
+  "sources": [
+   "10.1080/10463283.2024.2334563"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1073/pnas.1103170108",
+  "headline": "Flu shots at work",
+  "who_when": "Milkman, Beshears, Choi, Laibson & Madrian, PNAS, 2011",
+  "what_they_did": "Employees of a large firm received reminder mailings about free on-site flu-vaccination clinics; randomly chosen employees' mailings also prompted them to write down the date, or the date and time, they planned to be vaccinated.",
+  "what_they_found": [
+   "Vaccination was 33.1% in the control group.",
+   "Writing down just a date raised vaccination by 1.5 percentage points (not statistically significant).",
+   "Writing down a date and a time raised it by 4.2 percentage points, a significant effect."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/10463283.2024.2334563",
+   "short_name": "642 tests of if-then plans",
+   "who_when": "Sheeran, Listrom & Gollwitzer, European Review of Social Psychology, 2025",
+   "setting": "642 independent tests across cognitive, affective and behavioural outcomes",
+   "design": "Meta-analysis",
+   "finding": "Implementation intentions were effective across outcomes (d from .27 to .66), with larger effects for contingent if-then plans, motivated participants and rehearsed plans.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The largest synthesis to date."
+  },
+  {
+   "doi": "10.1016/s0065-2601(06)38002-1",
+   "short_name": "The first big meta-analysis",
+   "who_when": "Gollwitzer & Sheeran, Advances in Experimental Social Psychology, 2006",
+   "setting": "Studies of goal achievement",
+   "design": "Meta-analysis",
+   "finding": "UNVERIFIED (no abstract available): widely cited as finding a medium-to-large effect on goal attainment (d ≈ 0.65).",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Established the effect in the literature.",
+   "action": "Full-text read required before quoting the effect size."
+  },
+  {
+   "doi": "10.1073/pnas.2101165118",
+   "short_name": "Text-message megastudy",
+   "who_when": "Milkman et al., PNAS, 2021",
+   "setting": "Patients with upcoming primary-care visits",
+   "design": "Field experiment (N = 47,306) testing 19 text nudges",
+   "finding": "Texts boosted vaccination by an average of 5%; the best performers framed the shot as already reserved for the patient rather than relying on elaborate planning content.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "At scale, simple reminders can matter as much as planning prompts.",
+   "note": "This study is about text nudges in general; it does not isolate planning prompts in its abstract."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Prompting employees to write down the date and time of their flu shot raised vaccination by 4.2 percentage points from a 33.1% baseline",
+   "doi": "10.1073/pnas.1103170108",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 642 tests, if-then planning improved outcomes with effects from d = .27 to .66",
+   "doi": "10.1080/10463283.2024.2334563",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Plans use an if-then format",
+    "doi": "10.1080/10463283.2024.2334563",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People are highly motivated to pursue the goal",
+    "doi": "10.1080/10463283.2024.2334563",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Plans are rehearsed",
+    "doi": "10.1080/10463283.2024.2334563",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The plan specifies both date and time, not just a date",
+    "doi": "10.1073/pnas.1103170108",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Only a date is specified: the effect was not statistically significant",
+    "doi": "10.1073/pnas.1103170108",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any kind of planning helps.",
+   "reality": "In the flu-shot field experiment, writing down only a date had no significant effect; date plus time did.",
+   "doi": "10.1073/pnas.1103170108",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Booking a specific delivery slot",
+   "'Schedule your first session' buttons after signing up",
+   "Writing gym times in a calendar"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Asking customers to choose a delivery day or first-session time at sign-up (illustrative; no commerce test found)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Turn goals into 'when-then' plans: 'When I get paid, I'll move $50 to savings.'",
+   "Be wary when a seller asks you to schedule a 'free' session: the same technique increases follow-through on their offer."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mostly used for the person's own goals; little regulatory relevance.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analytic support (Sheeran et al. 2025; Gollwitzer & Sheeran 2006) plus a field experiment (Milkman et al. 2011). Not A: no bias-corrected meta-analytic estimate verified from the abstracts (Route 1), and only one large field experiment verified (Route 2).",
+  "grade_for_readers": "Well supported across many studies; field effects are real but modest.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric: bias-corrected meta-analytic estimate not verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/10463283.2024.2334563",
+   "10.1016/s0065-2601(06)38002-1"
+  ],
+  "replications": [
+   "10.1073/pnas.1103170108"
+  ],
+  "open_questions": [
+   "How large is the effect after correcting for publication bias?",
+   "Do planning prompts work for purchase-related behaviour (e.g. completing a sign-up)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/s0065-2601(06)38002-1",
+   "apa": "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation Intentions and Goal Achievement: A Meta‐analysis of Effects and Processes. Advances in Experimental Social Psychology, 69–119.",
+   "tier": 1,
+   "role": "origin meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1080/10463283.2024.2334563",
+   "apa": "Sheeran, P., Listrom, O., & Gollwitzer, P. M. (2025). The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests. European Review of Social Psychology, 36(1), 162–194.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1103170108",
+   "apa": "Milkman, K. L., Beshears, J., Choi, J. J., Laibson, D., & Madrian, B. C. (2011). Using implementation intentions prompts to enhance influenza vaccination rates. Proceedings of the National Academy of Sciences, 108(26), 10415–10420.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.2101165118",
+   "apa": "Milkman, K. L., Patel, M. S., Gandhi, L., Graci, H. N., Gromet, D. M., Ho, H., Kay, J. S., Lee, T. W., Akinola, M., Beshears, J., Bogard, J. E., Buttenheim, A., Chabris, C. F., Chapman, G. B., Choi, J. J., Dai, H., Fox, C. R., Goren, A., Hilchey, M. D., ... Duckworth, A. L. (2021). A megastudy of text-based nudges encouraging patients to get vaccinated at an upcoming doctor’s appointment. Proceedings of the National Academy of Sciences, 118(20), e2101165118.",
+   "tier": 1,
+   "role": "field experiment (megastudy)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.1103170108",
+   "why": "Open-access, short field experiment"
+  },
+  {
+   "doi": "10.1080/10463283.2024.2334563",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Gollwitzer & Sheeran (2006) for the overall effect size",
+   "Check whether Sheeran et al. (2025) report publication-bias-corrected estimates (could support grade A via Route 1)",
+   "Search for failed large-scale replications of planning prompts (none found with 'implementation intentions replication failed preregistered')"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

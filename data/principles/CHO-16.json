@@ -1,0 +1,291 @@
+{
+ "id": "CHO-16",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Seeing Your Own Numbers",
+  "display_subtitle": "How information about your own behaviour changes it, but not always for the better",
+  "scientific_name": "Feedback interventions",
+  "aliases": [
+   "behavioural feedback",
+   "usage feedback",
+   "knowledge of results",
+   "energy feedback"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Feedback & comparison",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CHO-17",
+    "name": "Social comparison feedback",
+    "relationship": "Feedback that compares you with others, as in home energy reports."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Showing people their own usage tends to nudge it in the right direction, but in a third of studies feedback actually made performance worse.",
+  "plain_definition": "Feedback is information about your own past behaviour: your energy bill broken down, your step count, your test score. On average it helps people improve, but the effect varies widely and can backfire.",
+  "technical_definition": "Interventions that provide individuals with information about their own performance or behaviour, intended to change subsequent behaviour; effects depend on how feedback directs attention (to the task versus to the self).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Feedback makes invisible behaviour visible and draws attention to it. Kluger and DeNisi's theory says feedback works best when it focuses attention on the task and how to do it, and worse when it shifts attention to the self (for example, 'how good am I?').",
+  "sources": [
+   "10.1037/0033-2909.119.2.254"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0033-2909.119.2.254",
+  "headline": "A century of feedback, reviewed",
+  "who_when": "Avraham Kluger & Angelo DeNisi, Psychological Bulletin, 1996",
+  "what_they_did": "A historical review and meta-analysis of 607 effect sizes (23,663 observations) on feedback interventions and performance.",
+  "what_they_found": [
+   "Feedback improved performance on average (d = .41).",
+   "Over one-third of feedback interventions decreased performance.",
+   "Feedback was less effective the more it drew attention to the self rather than the task."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/a0039650",
+   "short_name": "Energy feedback meta-analysis",
+   "who_when": "Karlin, Zinger & Ford, Psychological Bulletin, 2015",
+   "setting": "42 feedback studies on energy use, 1976–2010",
+   "design": "Meta-analysis",
+   "finding": "Feedback reduced energy use overall (r = .071) with wide variation (r from −.080 to .480), moderated by frequency, medium, comparison message, duration and combination with goals or incentives.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "r = .071 average effect",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Small average effect, big variation."
+  },
+  {
+   "doi": "10.1257/aer.104.10.3003",
+   "short_name": "Opower home energy reports",
+   "who_when": "Allcott & Rogers, American Economic Review, 2014",
+   "setting": "Home energy reports mailed to more than six million households",
+   "design": "Long-running randomised programme",
+   "finding": "Reports produced 'action and backsliding' cycles that faded over time; when reports stopped after two years, effects decayed at only 10–20 percent per year, and people kept responding to repeated reports.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Effects decay 10–20 percent per year after reports stop",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Feedback can create lasting habits if repeated."
+  },
+  {
+   "doi": "10.1093/qje/qjv015",
+   "short_name": "Do early results generalise?",
+   "who_when": "Hunt Allcott, Quarterly Journal of Economics, 2015",
+   "setting": "111 randomised trials of Opower reports (8.6 million households)",
+   "design": "Analysis of site selection bias",
+   "finding": "Predictions from the first 10 sites substantially overstated efficacy in the next 101, because early adopters were more responsive.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "First 10 sites overstated results in the next 101",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Early success stories can oversell how well a programme scales."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 607 effect sizes, feedback improved performance on average (d = .41), but over a third of feedback interventions made performance worse",
+   "doi": "10.1037/0033-2909.119.2.254",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Opower energy reports reached more than six million households; after reports stopped, effects decayed at only 10–20 percent per year",
+   "doi": "10.1257/aer.104.10.3003",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Results from the first 10 Opower sites overstated efficacy in the next 101",
+   "doi": "10.1093/qje/qjv015",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Feedback focuses attention on the task rather than the self",
+    "doi": "10.1037/0033-2909.119.2.254",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Energy feedback varies with frequency, medium, comparison message, duration and combination with goals or incentives",
+    "doi": "10.1037/a0039650",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Feedback is repeated over time",
+    "doi": "10.1257/aer.104.10.3003",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Feedback directs attention to the self",
+    "doi": "10.1037/0033-2909.119.2.254",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Programmes scale beyond early, more responsive sites",
+    "doi": "10.1093/qje/qjv015",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Feedback always helps.",
+   "reality": "Over a third of feedback interventions decreased performance in a large meta-analysis.",
+   "doi": "10.1037/0033-2909.119.2.254",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Results from pilot programmes predict results at scale.",
+   "reality": "Early Opower sites substantially overstated efficacy in later sites.",
+   "doi": "10.1093/qje/qjv015",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Smart-meter displays and energy reports",
+   "Fitness trackers",
+   "Banking apps showing monthly spending by category"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Usage dashboards and 'you've saved $X this year' messages (illustrative; commerce tests not found)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Use feedback that tells you what to change (task), not just how you rank (self).",
+   "Notice whether a company's 'feedback' is really an upsell."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Generally benign; accuracy of the data shown is the main concern.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Opower randomised programme, Allcott & Rogers 2014; 111 RCTs, Allcott 2015), plus two Psychological Bulletin meta-analyses (Kluger & DeNisi 1996; Karlin et al. 2015). Caveat: meta-analyses show wide variation and frequent backfires.",
+  "grade_for_readers": "Strong real-world evidence that feedback changes behaviour, with small average effects and frequent backfires.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 verified; variability caveats added"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.119.2.254",
+   "10.1037/a0039650"
+  ],
+  "replications": [
+   "10.1093/qje/qjv015"
+  ],
+  "open_questions": [
+   "Which feedback designs avoid backfiring?",
+   "Does feedback work for spending and saving as it does for energy?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0033-2909.119.2.254",
+   "apa": "Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284.",
+   "tier": 1,
+   "role": "meta-analysis (origin of feedback intervention theory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0039650",
+   "apa": "Karlin, B., Zinger, J. F., & Ford, R. (2015). The effects of feedback on energy conservation: A meta-analysis. Psychological Bulletin, 141(6), 1205–1227.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jpubeco.2011.03.003",
+   "apa": "Allcott, H. (2011). Social norms and energy conservation. Journal of Public Economics, 95(9-10), 1082–1095.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1257/aer.104.10.3003",
+   "apa": "Allcott, H., & Rogers, T. (2014). The Short-Run and Long-Run Effects of Behavioral Interventions: Experimental Evidence from Energy Conservation. American Economic Review, 104(10), 3003–3037.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qjv015",
+   "apa": "Allcott, H. (2015). Site Selection Bias in Program Evaluation *. The Quarterly Journal of Economics, 130(3), 1117–1165.",
+   "tier": 1,
+   "role": "critique (site selection bias)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.104.10.3003",
+   "why": "Open-access study of the long-run Opower effects"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Allcott (2011, Journal of Public Economics) has no abstract available: confirm the ~2% Opower energy reduction from full text before quoting it (v0.1 figure)",
+   "Opower reports combine personal feedback with social comparison; the book should not attribute effects to feedback alone"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

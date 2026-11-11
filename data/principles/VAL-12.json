@@ -1,0 +1,283 @@
+{
+ "id": "VAL-12",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Avoiding Regret",
+  "display_subtitle": "We choose to dodge the 'I wish I hadn't' feeling",
+  "scientific_name": "Regret aversion / anticipated regret",
+  "aliases": [
+   "regret theory",
+   "anticipated regret",
+   "fear of regret"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Prospect theory and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "VAL-13",
+    "name": "Omission bias",
+    "relationship": "Regret from action vs inaction shapes choices."
+   },
+   {
+    "id": "VAL-05",
+    "name": "Status quo bias",
+    "relationship": "Sticking with the default feels less regrettable."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We often choose not what's best, but what we'll least regret if it goes wrong.",
+  "plain_definition": "Regret aversion is the tendency to make choices that protect us from future regret. Shoppers asked to imagine regret are more likely to buy the familiar brand or grab the sale now rather than wait.",
+  "technical_definition": "The influence of anticipated post-decisional regret on choice, such that decision makers prefer options that minimise expected regret, especially when they expect feedback about forgone alternatives.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Regret is a negative, cognitively based emotion we feel when we imagine our situation would have been better had we chosen differently. Its anticipation depends heavily on whether we expect to find out how the rejected option turned out.",
+  "sources": [
+   "10.1002/(sici)1099-0771(199906)12:2<93::aid-bdm311>3.0.co;2-s"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209290",
+  "headline": "The sale and the brand name",
+  "who_when": "Itamar Simonson, Journal of Consumer Research, 1992",
+  "what_they_did": "Three studies asking consumers to anticipate how they'd feel if they made the wrong decision.",
+  "what_they_found": [
+   "Anticipating regret made consumers more likely to buy an item on sale now rather than wait for a better sale.",
+   "It also made them more likely to prefer a higher-priced, well-known brand over a cheaper, lesser-known one."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Choice shares."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/002224379403100310",
+   "short_name": "Coupon expiry dates",
+   "who_when": "Inman & McAlister, Journal of Marketing Research, 1994",
+   "setting": "Spaghetti-sauce coupon redemptions in two cities (Nielsen panel data)",
+   "design": "Redemption model with an expiration effect",
+   "finding": "Consistent with regret theory, redemptions showed a second peak just before the expiration date.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Field data on regret-driven shopping."
+  },
+  {
+   "doi": "10.1037/hea0000294",
+   "short_name": "Health behaviour meta-analysis",
+   "who_when": "Brewer, DeFrank & Gilkey, Health Psychology, 2016",
+   "setting": "Health behaviours",
+   "design": "Meta-analysis of 81 studies (n = 45,618)",
+   "finding": "Anticipated regret was associated with intentions (r = .50) and behaviour (r = .29); inaction regret predicted stronger intentions and behaviour.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "81 studies, n = 45,618",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Regret is one of the strongest emotional predictors of behaviour."
+  },
+  {
+   "doi": "10.1093/abm/kax024",
+   "short_name": "Intervention meta-analysis",
+   "who_when": "Ellis et al., Annals of Behavioral Medicine, 2018",
+   "setting": "Health decisions",
+   "design": "Meta-analysis of 133 effect sizes from 37 publications (N = 72,020)",
+   "finding": "Interventions targeting anticipated regret and affect changed behaviour (d = 0.29) immediately afterwards, but effects on intentions and regret did not last to follow-up.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Prompting regret works in experiments, but effects may be short-lived."
+  },
+  {
+   "doi": "10.1002/(sici)1099-0771(199906)12:2<93::aid-bdm311>3.0.co;2-s",
+   "short_name": "Expected feedback",
+   "who_when": "Marcel Zeelenberg, Journal of Behavioral Decision Making, 1999",
+   "setting": "Gambles, consumer and interpersonal decisions",
+   "design": "Review of studies",
+   "finding": "Whether people expect to learn the outcome of the rejected option strongly influences choices, and anticipated regret can promote risk-averse or risk-seeking choices.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Regret can push in either direction."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 81 studies (n = 45,618), anticipated regret correlated .29 with health behaviour",
+   "doi": "10.1037/hea0000294",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Regret-focused interventions changed behaviour by d = 0.29 across 37 publications",
+   "doi": "10.1093/abm/kax024",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People expect to learn the outcome of the option they rejected",
+    "doi": "10.1002/(sici)1099-0771(199906)12:2<93::aid-bdm311>3.0.co;2-s",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Inaction regret (regret for not acting)",
+    "doi": "10.1037/hea0000294",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "At later follow-up, intervention effects on intentions and regret did not persist",
+    "doi": "10.1093/abm/kax024",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Regret always makes people play it safe.",
+   "reality": "Anticipated regret can promote risk-seeking as well as risk-averse choices, depending on expected feedback.",
+   "doi": "10.1002/(sici)1099-0771(199906)12:2<93::aid-bdm311>3.0.co;2-s",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Buying the brand-name version 'just in case'",
+   "Using a coupon just before it expires"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Price-match guarantees and 'lowest price' promises",
+   "Easy exchanges and returns",
+   "Expiry dates on coupons and offers"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether you're choosing the best option or the one that's easiest to defend.",
+   "Remember you usually won't know how the other option would have turned out."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Lawful; fake expiry deadlines designed to trigger regret are a form of false urgency.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (Brewer et al. 2016; Ellis et al. 2018) and commerce evidence (Simonson 1992 experiments; Inman & McAlister 1994 field panel data). Not A: meta-analyses are health-domain, bias correction not verified, and only one commerce field study.",
+  "grade_for_readers": "Good evidence that anticipated regret shapes choices.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/hea0000294",
+   "10.1093/abm/kax024"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do regret-reducing offers (price guarantees) raise sales in field experiments?",
+   "How long do regret-induced choices persist?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/2232669",
+   "apa": "Loomes, G., & Sugden, R. (1982). Regret Theory: An Alternative Theory of Rational Choice Under Uncertainty. The Economic Journal, 92(368), 805.",
+   "tier": 1,
+   "role": "origin (theory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/(sici)1099-0771(199906)12:2<93::aid-bdm311>3.0.co;2-s",
+   "apa": "Zeelenberg, M. (1999). Anticipated regret, expected feedback and behavioral decision making. Journal of Behavioral Decision Making, 12(2), 93–106.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209290",
+   "apa": "Simonson, I. (1992). The Influence of Anticipating Regret and Responsibility on Purchase Decisions. Journal of Consumer Research, 19(1), 105.",
+   "tier": 1,
+   "role": "commerce experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224379403100310",
+   "apa": "Inman, J. J., & McAlister, L. (1994). Do Coupon Expiration Dates Affect Consumer Behavior?. Journal of Marketing Research, 31(3), 423–428.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/hea0000294",
+   "apa": "Brewer, N. T., DeFrank, J. T., & Gilkey, M. B. (2016). Anticipated regret and health behavior: A meta-analysis. Health Psychology, 35(11), 1264–1275.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/abm/kax024",
+   "apa": "Ellis, E. M., Elwyn, G., Nelson, W. L., Scalia, P., Kobrin, S. C., & Ferrer, R. A. (2018). Interventions to Engage Affective Forecasting in Health-Related Decision Making: A Meta-Analysis. Annals of Behavioral Medicine, 52(2), 157–174.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/hea0000294",
+   "why": "Open access meta-analysis"
+  },
+  {
+   "doi": "10.1002/(sici)1099-0771(199906)12:2<93::aid-bdm311>3.0.co;2-s",
+   "why": "Open access review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Loomes & Sugden (1982): theory paper, no abstract in tool",
+   "Check publication-bias analysis in Brewer et al. (2016) and Ellis et al. (2018)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

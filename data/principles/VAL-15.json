@@ -1,0 +1,236 @@
+{
+ "id": "VAL-15",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Playing With the House's Money",
+  "display_subtitle": "Why windfalls and winnings get spent and gambled more freely",
+  "scientific_name": "House-money effect",
+  "aliases": [
+   "house money",
+   "windfall spending",
+   "break-even effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Personal finance",
+  "family": "Mental accounting",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "VAL-02",
+    "name": "Reference dependence",
+    "relationship": "Prior gains shift the reference point."
+   },
+   {
+    "id": "VAL-14",
+    "name": "Disposition effect",
+    "relationship": "Another effect of prior gains and losses."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "After a win or a windfall, we take more risks and spend more freely, as if that money weren't really ours.",
+  "plain_definition": "The house-money effect is the tendency to take bigger risks or spend more loosely with money we've just won or received unexpectedly. The effect is real in experiments, but weaker in real-world settings.",
+  "technical_definition": "Increased risk seeking (or spending) following a prior gain, attributed to integrating the prior gain with subsequent outcomes in mental accounting; paired with the break-even effect after prior losses.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Thaler and Johnson propose an editing rule for how people combine prior outcomes with new choices: prior gains cushion later losses, so risk feels cheaper.",
+  "sources": [
+   "10.1287/mnsc.36.6.643"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mnsc.36.6.643",
+  "headline": "Gambling with the house money",
+  "who_when": "Richard Thaler and Eric Johnson, Management Science, 1990",
+  "what_they_did": "Real-money experiments on how prior gains and losses affect later risky choices.",
+  "what_they_found": [
+   "Prior gains increased risk seeking (the house-money effect).",
+   "After losses, options offering a chance to break even were especially attractive."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Stakes and choice proportions."
+ },
+ "key_studies": [
+  {
+   "doi": "10.3389/fpsyg.2025.1549626",
+   "short_name": "Meta-analysis",
+   "who_when": "Kasumi Dan, Frontiers in Psychology, 2025",
+   "setting": "36 studies",
+   "design": "Random-effects meta-analysis (57 continuous and 18 binary effect sizes)",
+   "finding": "Confirmed a low-to-moderate house-money effect (g = 0.37) with high heterogeneity; it was strong in controlled experiments but weaker closer to real-world settings, declined with publication year, and showed slight publication bias.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "36 studies",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "g = 0.37",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Real, but smaller outside the lab than the classic story suggests."
+  },
+  {
+   "doi": "10.1016/j.econlet.2019.05.026",
+   "short_name": "Casino jackpots",
+   "who_when": "Flepp & Rüdisser, Economics Letters, 2019",
+   "setting": "Casino field data",
+   "design": "Field analysis of behaviour after jackpots",
+   "finding": "UNVERIFIED (no abstract): tests the house-money effect after casino jackpot wins.",
+   "provenance": "unverified-memory",
+   "action": "Read full text for direction of result."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 36 studies found a low-to-moderate house-money effect (g = 0.37)",
+   "doi": "10.3389/fpsyg.2025.1549626",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Controlled experiments; student samples; Asian regions (continuous outcomes)",
+    "doi": "10.3389/fpsyg.2025.1549626",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Settings closer to the real world",
+    "doi": "10.3389/fpsyg.2025.1549626",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "More recent studies (effect sizes declined with publication year)",
+    "doi": "10.3389/fpsyg.2025.1549626",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Everyone blows windfalls.",
+   "reality": "The meta-analytic effect is low-to-moderate and weaker in real-world settings.",
+   "doi": "10.3389/fpsyg.2025.1549626",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Spending a tax refund or bonus on treats",
+   "Betting winnings rather than pocketing them"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Store credit, gift cards and cashback wallets (illustrative: not tested in the studies above)",
+   "Casino 'free play' credits"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Move windfalls into your normal account before deciding what to do with them.",
+   "Treat £50 of winnings exactly like £50 of wages."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Gambling operators' use of free credits is regulated in many jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Dan 2025, g = 0.37) plus the origin real-money experiments. Caveats keep it from A and near C: high heterogeneity, weaker effects in real-world settings, declining effect sizes over time and slight publication bias.",
+  "grade_for_readers": "Real in experiments; smaller and less certain in everyday life.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.3389/fpsyg.2025.1549626"
+  ],
+  "replications": [
+   "10.1016/j.econlet.2019.05.026"
+  ],
+  "open_questions": [
+   "Does store credit or cashback lead to looser spending in field data?",
+   "How much of the effect survives in real-world settings once bias is corrected?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mnsc.36.6.643",
+   "apa": "Thaler, R. H., & Johnson, E. J. (1990). Gambling with the House Money and Trying to Break Even: The Effects of Prior Outcomes on Risky Choice. Management Science, 36(6), 643–660.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2025.1549626",
+   "apa": "Dan, K. (2025). The role of mental accounting in risk-taking and spending: a meta-analysis of the house-money effect. Frontiers in Psychology, 16.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.econlet.2019.05.026",
+   "apa": "Flepp, R., & Rüdisser, M. (2019). Revisiting the house money effect in the field: Evidence from casino jackpots. Economics Letters, 181, 146–148.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3389/fpsyg.2025.1549626",
+   "why": "Open access meta-analysis"
+  },
+  {
+   "doi": "10.1287/mnsc.36.6.643",
+   "why": "Open access classic"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Flepp & Rüdisser (2019): no abstract; read to see whether jackpot winners became more or less risk seeking (title suggests a re-examination)",
+   "Frontiers in Psychology is Scopus-indexed but check the journal's standing before using the meta-analysis as sole support",
+   "Find a Tier 1 study on gift cards/store credit and spending before using that commerce application"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

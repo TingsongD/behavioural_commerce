@@ -1,0 +1,258 @@
+{
+ "id": "ATT-18",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Invisible Gorilla",
+  "display_subtitle": "Why we miss big changes we aren't looking for",
+  "scientific_name": "Inattentional blindness and change blindness",
+  "aliases": [
+   "inattentional blindness",
+   "change blindness",
+   "invisible gorilla"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attention & perception",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "ATT-11",
+    "name": "Banner blindness",
+    "relationship": "A web-specific case of not seeing what we're not looking for."
+   },
+   {
+    "id": "PRC-14",
+    "name": "Drip pricing",
+    "relationship": "Price or term changes late in a process may go unnoticed."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When our attention is busy, we can miss surprising things, even a gorilla walking across the scene.",
+  "plain_definition": "We feel we see everything in front of us, but we only really see what we attend to. People counting basketball passes often miss a person in a gorilla suit, and people often fail to notice large changes to a picture if the change happens during a brief interruption.",
+  "technical_definition": "Inattentional blindness: failure to notice an unexpected, fully visible object or event while attention is engaged elsewhere. Change blindness: failure to detect large changes to a scene when the change coincides with a disruption (e.g. a blank, a cut or an eye movement).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Perception depends on attention. Rensink et al. (1997) concluded that observers never form a complete, detailed representation of their surroundings and that attention is needed to perceive change. Simons & Chabris (1999) found noticing depends on how similar the unexpected object is to attended items and how demanding the main task is.",
+  "sources": [
+   "10.1111/j.1467-9280.1997.tb00427.x",
+   "10.1068/p281059"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1068/p281059",
+  "headline": "Gorillas in our midst",
+  "who_when": "Daniel Simons and Christopher Chabris, Perception, 1999",
+  "what_they_did": "Built on classic divided-attention studies: participants monitored events in a dynamic video while an unexpected object or event occurred.",
+  "what_they_found": [
+   "The likelihood of noticing the unexpected object depended on its similarity to the attended objects and on how hard the monitoring task was.",
+   "Spatial closeness of the unexpected object to attended locations did not seem to matter: people attend to objects and events, not locations."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact noticing rates (the famous \"about half missed the gorilla\" figure is not in the abstract)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1467-9280.1997.tb00427.x",
+   "short_name": "The flicker paradigm",
+   "who_when": "Rensink, O'Regan & Clark, Psychological Science, 1997",
+   "setting": "Laboratory scene viewing",
+   "design": "Original and modified scenes alternated with brief blank fields",
+   "finding": "Identifying even large, repeated changes became extremely difficult; it was faster with a verbal cue and for objects of central interest.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "We do not store a detailed picture of what we see."
+  },
+  {
+   "doi": "10.1002/acp.1638",
+   "short_name": "The unicycling clown",
+   "who_when": "Hyman, Boss, Wise, McKenzie & Caggiano, Applied Cognitive Psychology, 2010",
+   "setting": "Walking on a university campus",
+   "design": "Field observation comparing cell-phone users with other walkers",
+   "finding": "Cell-phone users walked more slowly, changed direction more often, and were less likely to notice an unusual activity on their route (a unicycling clown).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Inattentional blindness happens in everyday life, not only in the lab."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "People talking on a cell phone were less likely to notice a unicycling clown on their walking route",
+   "doi": "10.1002/acp.1638",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The main task is demanding",
+    "doi": "10.1068/p281059",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The unexpected object is dissimilar to what is being attended",
+    "doi": "10.1068/p281059",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Attention is divided by a phone conversation",
+    "doi": "10.1002/acp.1638",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "A verbal cue points to the change",
+    "doi": "10.1111/j.1467-9280.1997.tb00427.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The changed object is of central interest in the scene",
+    "doi": "10.1111/j.1467-9280.1997.tb00427.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "If something is big and in plain view, people will see it.",
+   "reality": "Even large, repeated changes are extremely hard to spot without attention, and unexpected objects are often missed during demanding tasks.",
+   "doi": "10.1111/j.1467-9280.1997.tb00427.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Not noticing that a pre-ticked box appeared on a new page",
+   "Missing a price change between the basket and the payment page"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Relying on consumers to notice changed terms or prices is unreliable (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Re-read the final total and terms on the last page before paying.",
+   "Compare the final price with the advertised price, even if nothing seems to have changed."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Changes to price or terms that consumers are unlikely to notice can amount to drip pricing or misleading omissions (see PRC-14).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies (Simons & Chabris, 1999; Rensink et al., 1997; Hyman et al., 2010 field observation). No meta-analysis verified; no commerce test.",
+  "grade_for_readers": "Very robust and widely replicated in labs and everyday settings; not tested directly on shoppers in this record.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How often do shoppers miss changed prices or terms in real checkout flows?",
+   "Who is most susceptible? (Individual-difference results are mixed; see outstanding.)"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1068/p281059",
+   "apa": "Simons, D. J., & Chabris, C. F. (1999). Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events. Perception, 28(9), 1059–1074.",
+   "tier": 1,
+   "role": "origin (inattentional blindness)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.1997.tb00427.x",
+   "apa": "Rensink, R. A., O'Regan, J. K., & Clark, J. J. (1997). To See or not to See: The Need for Attention to Perceive Changes in Scenes. Psychological Science, 8(5), 368–373.",
+   "tier": 1,
+   "role": "origin (change blindness)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/bf03208840",
+   "apa": "Simons, D. J., & Levin, D. T. (1998). Failure to detect changes to people during a real-world interaction. Psychonomic Bulletin & Review, 5(4), 644–649.",
+   "tier": 1,
+   "role": "real-world experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1002/acp.1638",
+   "apa": "Hyman, I. E., Boss, S. M., Wise, B. M., McKenzie, K. E., & Caggiano, J. M. (2010). Did you see the unicycling clown? Inattentional blindness while walking and talking on a cell phone. Applied Cognitive Psychology, 24(5), 597–607.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/s13423-011-0204-8",
+   "apa": "Bredemeier, K., & Simons, D. J. (2012). Working memory and inattentional blindness. Psychonomic Bulletin & Review, 19(2), 239–244.",
+   "tier": 1,
+   "role": "individual differences",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.3758/s13423-023-02431-x",
+   "apa": "Simons, D. J., Hults, C. M., & Ding, Y. (2024). Individual differences in inattentional blindness. Psychonomic Bulletin & Review, 31(4), 1471–1502.",
+   "tier": 1,
+   "role": "individual differences",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1111/j.1467-9280.1997.tb00427.x",
+   "why": "Open-access classic change-blindness paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Simons & Levin (1998), Bredemeier & Simons (2012) and Simons, Hults & Ding (2024) have no abstracts: read before citing (real-world person-swap study; working memory and individual differences)",
+   "Search for a Tier 1 study of change blindness for prices or terms in e-commerce",
+   "Do not quote a gorilla-miss percentage unless verified from full text"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

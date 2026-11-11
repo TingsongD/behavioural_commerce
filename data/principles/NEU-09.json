@@ -1,0 +1,203 @@
+{
+ "id": "NEU-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The \"Trust Hormone\" Myth",
+  "display_subtitle": "Does a sniff of oxytocin make us trust more?",
+  "scientific_name": "Oxytocin and trust",
+  "aliases": [
+   "trust hormone",
+   "love hormone",
+   "intranasal oxytocin and trust"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Replication watchlist",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "NEU-10",
+    "name": "Mirror neurons in marketing",
+    "relationship": "Another neuroscience claim over-extended into marketing."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A famous 2005 study claimed that sniffing oxytocin increases trust, but the finding has not replicated well.",
+  "plain_definition": "Oxytocin was nicknamed the \"trust hormone\" after a study in which people given a nasal spray of it trusted strangers with more money. Later, larger and more careful studies did not reliably find the effect, and measuring oxytocin in blood turned out to be flawed. Marketers should not build anything on it.",
+  "technical_definition": "The claim that intranasal administration of the neuropeptide oxytocin increases trusting behaviour (e.g. investor transfers in the trust game), and that oxytocin levels or receptor genes are associated with trust.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Oxytocin is involved in social bonding in other mammals, which inspired tests in humans. Nave et al. (2015) concluded that the cumulative evidence does not provide robust support that human trust is reliably associated with or caused by oxytocin.",
+  "sources": [
+   "10.1177/1745691615600138"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1038/nature03701",
+  "headline": "The trust-game spray",
+  "who_when": "Kosfeld, Heinrichs, Zak, Fischbacher & Fehr, Nature, 2005",
+  "what_they_did": "UNVERIFIED (no abstract available): participants received intranasal oxytocin or placebo and played an investment \"trust game\".",
+  "what_they_found": "UNVERIFIED: reported that oxytocin increased investors' transfers (trust).",
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Read the original before describing design or numbers."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1745691615600138",
+   "short_name": "Does oxytocin increase trust?",
+   "who_when": "Nave, Camerer & McCullough, Perspectives on Psychological Science, 2015",
+   "setting": "Critical review",
+   "design": "Review of intranasal, plasma and genetic studies",
+   "finding": "The intranasal finding has not replicated well; plasma oxytocin measures are flawed; large studies failed to find consistent genetic associations with trust.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The best summary of why the \"trust hormone\" story collapsed."
+  },
+  {
+   "doi": "10.1038/s41562-020-0878-x",
+   "short_name": "The registered replication",
+   "who_when": "Declerck, Boone, Pauwels, Vogt & Fehr, Nature Human Behaviour, 2020",
+   "setting": "Trust game",
+   "design": "Registered replication study",
+   "finding": "UNVERIFIED (no abstract): reported as finding no effect of oxytocin on trust in a large preregistered sample.",
+   "provenance": "unverified-memory",
+   "why_it_matters_for_readers": "A co-author of the original study helped test it and (reportedly) found no effect."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Simplest intranasal-oxytocin → trust tests did not replicate well",
+    "doi": "10.1177/1745691615600138",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Oxytocin is the \"trust hormone\", and triggering it makes customers trust brands.",
+   "reality": "The cumulative evidence does not reliably show that oxytocin is associated with or causes human trust.",
+   "doi": "10.1177/1745691615600138",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Pop-science headlines about \"hugging hormones\" in marketing"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Claims that ads or stores \"release oxytocin\" to build trust (not supported)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Be sceptical of any marketing that claims to work by triggering a hormone."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Main risk is misleading neuromarketing claims sold to businesses.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "D",
+  "grade_route": "Watchlist: the original finding has not replicated well (Nave et al., 2015, verified) and a registered replication (Declerck et al., 2020) is reported to have failed (abstract unavailable; confirm).",
+  "grade_for_readers": "The famous finding has not held up. Do not rely on it.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "D",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "D",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1038/s41562-020-0878-x"
+  ],
+  "open_questions": [
+   "Are there any robust, preregistered effects of oxytocin on human social behaviour?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1038/nature03701",
+   "apa": "Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., & Fehr, E. (2005). Oxytocin increases trust in humans. Nature, 435(7042), 673–676.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1177/1745691615600138",
+   "apa": "Nave, G., Camerer, C., & McCullough, M. (2015). Does Oxytocin Increase Trust in Humans? A Critical Review of Research. Perspectives on Psychological Science, 10(6), 772–789.",
+   "tier": 1,
+   "role": "critical review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/s41562-020-0878-x",
+   "apa": "Declerck, C. H., Boone, C., Pauwels, L., Vogt, B., & Fehr, E. (2020). A registered replication study on oxytocin and trust. Nature Human Behaviour, 4(6), 646–655.",
+   "tier": 1,
+   "role": "registered replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1016/j.biopsych.2015.06.016",
+   "apa": "Walum, H., Waldman, I. D., & Young, L. J. (2016). Statistical and Methodological Considerations for the Interpretation of Intranasal Oxytocin Studies. Biological Psychiatry, 79(3), 251–257.",
+   "tier": 1,
+   "role": "methodological critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/1745691615600138",
+   "why": "Critical review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Declerck et al. (2020) (open access) and confirm the null result and sample size before citing",
+   "Read Kosfeld et al. (2005) for the original design",
+   "Walum, Waldman & Young (2016) has no abstract: confirm its power/methodology critique before citing"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

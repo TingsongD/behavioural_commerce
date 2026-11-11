@@ -1,0 +1,250 @@
+{
+ "id": "NEU-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Your Brain at the Checkout",
+  "display_subtitle": "Brain signals that predict whether you will buy",
+  "scientific_name": "Neural predictors of purchase",
+  "aliases": [
+   "SHOP task",
+   "nucleus accumbens and purchase",
+   "insula and price",
+   "neural predictors of choice"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "NEU-04",
+    "name": "Neural forecasting of population choices",
+    "relationship": "Extends individual neural predictors to market-level forecasts."
+   },
+   {
+    "id": "NEU-06",
+    "name": "Value comparison in vmPFC",
+    "relationship": "The broader valuation system these signals belong to."
+   },
+   {
+    "id": "PRC-03",
+    "name": "Price–quality inference",
+    "relationship": "Price information changes how products are valued."
+   }
+  ],
+  "section_note": "Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together."
+ },
+ "summary": {
+  "one_liner": "Brain activity while looking at a product and its price can predict, better than chance, whether someone will buy it.",
+  "plain_definition": "In brain-scanning studies, activity in reward-related areas when people see a product they like, and in other areas when the price feels too high, helps predict their decision to buy. The order matters too: seeing the price first shifts the brain's evaluation from \"do I want it?\" to \"is it worth it?\".",
+  "technical_definition": "Pre-choice activity in brain regions such as the nucleus accumbens (NAcc), medial prefrontal cortex (MPFC) and anterior insula (AIns), measured with fMRI during product and price presentation, statistically predicts individual purchase decisions.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Buying weighs anticipated pleasure against the pain of paying. Knutson et al. (2007) proposed that separate brain signals track product preference, excessive price and net value (from memory; no abstract available). Karmarkar et al. (2015) found that showing the price first changed medial prefrontal activity before purchase decisions, shifting evaluations toward monetary worth.",
+  "sources": [
+   "10.1509/jmr.13.0488"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.neuron.2006.11.010",
+  "headline": "Shopping in the scanner",
+  "who_when": "Knutson, Rick, Wimmer, Prelec & Loewenstein, Neuron, 2007",
+  "what_they_did": "UNVERIFIED (no abstract available): participants in an fMRI scanner saw products, then prices, and decided whether to buy with real money.",
+  "what_they_found": "UNVERIFIED: commonly reported as nucleus accumbens activity tracking product preference, insula activity tracking excessive prices, and mesial prefrontal activity tracking price differentials, each predicting purchase.",
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Read Knutson et al. (2007) in full (open access) before describing any result."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmr.13.0488",
+   "short_name": "Price first or product first?",
+   "who_when": "Karmarkar, Shiv & Knutson, Journal of Marketing Research, 2015",
+   "setting": "fMRI purchase task plus behavioural studies",
+   "design": "Price shown before or after the product",
+   "finding": "Seeing the price first altered medial prefrontal activity before purchase decisions; product-first evaluations tracked desirability, price-first evaluations tracked monetary worth; price primacy can increase purchase of bargain products whose worth is easy to recognise.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The order in which a shop shows product and price can change how you decide."
+  },
+  {
+   "doi": "10.1523/jneurosci.1633-16.2017",
+   "short_name": "Crowdfunding decisions",
+   "who_when": "Genevsky, Yoon & Knutson, Journal of Neuroscience, 2017",
+   "setting": "Funding decisions on crowdfunding projects",
+   "design": "fMRI with 30 participants, replicated in a second study",
+   "finding": "Both NAcc and MPFC activity predicted individual choices to fund, trial by trial.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Independent support that these regions predict individual choices."
+  },
+  {
+   "doi": "10.1073/pnas.1905178117",
+   "short_name": "Choosing what to watch",
+   "who_when": "Tong, Acikalin, Genevsky, Shiv & Knutson, PNAS, 2020",
+   "setting": "Choices to watch online videos",
+   "design": "fMRI",
+   "finding": "At video onset, increased NAcc and MPFC activity and decreased AIns activity predicted individual choices to watch.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The same pattern (accumbens up, insula down) predicts choices beyond shopping."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In a crowdfunding study with 30 scanned participants, nucleus accumbens and medial prefrontal activity predicted individual funding choices",
+   "doi": "10.1523/jneurosci.1633-16.2017",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Price is shown before the product and the product's worth is easy to recognise (price primacy increases bargain purchases)",
+    "doi": "10.1509/jmr.13.0488",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Product shown before price: evaluations track desirability rather than worth",
+    "doi": "10.1509/jmr.13.0488",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Seeing a brain region \"light up\" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire).",
+   "reality": "This is reverse inference: most regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). Predicting behaviour from activity is a different, more defensible use.",
+   "doi": "10.1016/j.tics.2005.12.004",
+   "provenance": "unverified-memory"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Seeing a gadget you love, then wincing at the price tag",
+   "Shops that show the price before the product for bargain lines"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Price-first presentation for bargain products (Karmarkar et al., 2015)",
+   "Neuromarketing pre-tests (an expensive niche; see NEU-04)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When shopping, look at the price and ask \"is it worth it?\" before letting yourself want the product."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lab findings; no direct consumer harm. Claims by vendors to \"read shoppers' minds\" overstate the evidence (see reverse-inference caveat).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support neural prediction of individual choices (Knutson et al., 2007; Karmarkar et al., 2015; Genevsky et al., 2017; Tong et al., 2020), though most come from one lab network. No meta-analysis verified.",
+  "grade_for_readers": "Good lab evidence that brain signals help predict purchases; it is not mind-reading.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1523/jneurosci.1633-16.2017",
+   "10.1073/pnas.1905178117"
+  ],
+  "open_questions": [
+   "How much do neural signals add beyond what people say they will buy?",
+   "Have the 2007 findings been replicated by independent labs?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.neuron.2006.11.010",
+   "apa": "Knutson, B., Rick, S., Wimmer, G. E., Prelec, D., & Loewenstein, G. (2007). Neural Predictors of Purchases. Neuron, 53(1), 147–156.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1509/jmr.13.0488",
+   "apa": "Karmarkar, U. R., Shiv, B., & Knutson, B. (2015). Cost Conscious? The Neural and Behavioral Impact of Price Primacy on Decision Making. Journal of Marketing Research, 52(4), 467–481.",
+   "tier": 1,
+   "role": "extension (price primacy)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1523/jneurosci.1633-16.2017",
+   "apa": "Genevsky, A., Yoon, C., & Knutson, B. (2017). When Brain Beats Behavior: Neuroforecasting Crowdfunding Outcomes. The Journal of Neuroscience, 37(36), 8625–8634.",
+   "tier": 1,
+   "role": "replication of neural predictors of individual choice",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1905178117",
+   "apa": "Tong, L. C., Acikalin, M. Y., Genevsky, A., Shiv, B., & Knutson, B. (2020). Brain activity forecasts video engagement in an internet attention market. Proceedings of the National Academy of Sciences, 117(12), 6936–6941.",
+   "tier": 1,
+   "role": "replication of neural predictors of individual choice",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tics.2005.12.004",
+   "apa": "POLDRACK, R. (2006). Can cognitive processes be inferred from neuroimaging data?. Trends in Cognitive Sciences, 10(2), 59–63.",
+   "tier": 1,
+   "role": "methodological caveat (reverse inference)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.neuron.2006.11.010",
+   "why": "Open-access original study (read the full text)"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Knutson et al. (2007) full text (open access): the classic-study findings are currently unverified-memory",
+   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "Search for an independent (non-Knutson-lab) replication of the SHOP task",
+   "Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together."
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
