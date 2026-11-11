@@ -1,0 +1,281 @@
+{
+ "id": "EMO-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fired Up and Sharing",
+  "display_subtitle": "Does getting worked up make us pass things on?",
+  "scientific_name": "Arousal and social transmission",
+  "aliases": [
+   "arousal effects",
+   "high-arousal emotion",
+   "virality and emotion",
+   "heat of the moment"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-04",
+    "name": "Incidental emotion carryover",
+    "relationship": "Arousal from one source may spill into other decisions."
+   },
+   {
+    "id": "INF-03",
+    "name": "Social proof",
+    "relationship": "Shared content spreads social signals."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Content that fires people up, with awe, anger or anxiety, gets shared more online than content that makes them sad, but whether arousal itself causes sharing is now in doubt.",
+  "plain_definition": "Analyses of what goes viral show that emotionally intense, 'activating' content spreads more than calm or sad content. An early experiment suggested physical arousal alone made people share more, but two newer replications found no such effect.",
+  "technical_definition": "The proposal that physiological arousal (activation) increases responses such as the social transmission of information, so that content evoking high-arousal emotions (awe, anger, anxiety) is shared more than content evoking low-arousal emotions (sadness) (Berger & Milkman, 2012).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Berger and Milkman (2012) argued virality is partly driven by physiological arousal: high-arousal emotions activate people and make them more likely to act, including sharing. The causal claim rests mainly on a small lab study (Berger, 2011, N = 40) that later replications did not support (Prowten et al., 2024).",
+  "sources": [
+   "10.1509/jmr.10.0353",
+   "10.1177/09567976241257255"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmr.10.0353",
+  "headline": "What makes New York Times articles go viral",
+  "who_when": "Jonah Berger and Katherine Milkman, Journal of Marketing Research, 2012",
+  "what_they_did": "Analysed every New York Times article published over three months and which ones made the most-emailed list, coding their emotional content.",
+  "what_they_found": [
+   "Positive content was more viral than negative content.",
+   "Content evoking high-arousal emotions, positive (awe) or negative (anger, anxiety), was more viral; low-arousal content (sadness) was less viral.",
+   "Results held controlling for how surprising, interesting or useful the content was."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/09567976241257255",
+   "short_name": "Two replications fail",
+   "who_when": "Prowten et al., Psychological Science, 2024",
+   "setting": "Undergraduate lab studies",
+   "design": "Two replications (N = 111, N = 160) of Berger (2011), with sharing measured on social media",
+   "finding": "Both studies failed to find an impact of incidental physiological arousal on willingness to share news articles; the original had N = 40.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The 'get people physically aroused and they share' idea is not reliable."
+  },
+  {
+   "doi": "10.1177/0956797611413294",
+   "short_name": "The original arousal experiment",
+   "who_when": "Berger, Psychological Science, 2011",
+   "setting": "Lab",
+   "design": "Arousal manipulation, then measured sharing by email",
+   "finding": "Participants manipulated to have higher physiological arousal were more likely to share a news article by email (finding as described in the abstract of the replication paper by Prowten et al.; the original abstract gives only background).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Widely cited, but small and not replicated.",
+   "finding_source_doi": "10.1177/09567976241257255"
+  },
+  {
+   "doi": "10.1177/0022242919841034",
+   "short_name": "Video ads that get shared",
+   "who_when": "Tellis, MacInnis, Tirunillai & Zhang, Journal of Marketing, 2019",
+   "setting": "Video ads across social platforms",
+   "design": "Two independent field studies, 11 emotions and over 60 ad characteristics",
+   "finding": "Positive emotions of amusement, excitement, inspiration and warmth increased sharing; information-focused content reduced it except in risky contexts; prominent brand placement hurt sharing.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Field evidence that emotional, especially positive, ads spread more."
+  },
+  {
+   "doi": "10.1002/bdm.501",
+   "short_name": "The heat of the moment",
+   "who_when": "Ariely & Loewenstein, Journal of Behavioral Decision Making, 2006",
+   "setting": "Male college students",
+   "design": "Sexual arousal versus neutral state, then hypothetical judgments",
+   "finding": "Sexual arousal had a strong impact on judgments of appeal, willingness to behave in morally questionable ways, and willingness to have unsafe sex.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Arousal can change what people say they would do; a different kind of arousal from emotional content."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Two replications (N = 111 and 160) failed to find that physiological arousal increases sharing, versus N = 40 in the original",
+   "doi": "10.1177/09567976241257255",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Two field studies of video ads tested 11 emotions and over 60 ad characteristics",
+   "doi": "10.1177/0022242919841034",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Content evokes high-arousal emotions such as awe, anger or anxiety (correlational field data)",
+    "doi": "10.1509/jmr.10.0353",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Ads evoke amusement, excitement, inspiration or warmth",
+    "doi": "10.1177/0022242919841034",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Arousal is incidental (from an unrelated source) and sharing is on social media: two replications found no effect",
+    "doi": "10.1177/09567976241257255",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The brand is placed prominently (early, long or persistent) in the ad",
+    "doi": "10.1177/0022242919841034",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Getting people physically worked up makes them share more.",
+   "reality": "Two replications of the key experiment found no effect of incidental arousal on sharing.",
+   "doi": "10.1177/09567976241257255",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Negative content always goes viral.",
+   "reality": "In the New York Times data positive content was more viral than negative, and low-arousal negative content (sadness) was less viral.",
+   "doi": "10.1509/jmr.10.0353",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Outrage posts spreading faster than calm explainers",
+   "Awe-inspiring videos being forwarded widely"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Designing ads around amusement, excitement and inspiration to boost sharing (Tellis et al. 2019)",
+   "Delaying the brand reveal in shareable video ads (Tellis et al. 2019)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before sharing something that made you angry or anxious, pause and check the source.",
+   "Notice when content seems designed to fire you up."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Outrage-optimised content raises concerns about misinformation; see PER-05 (inoculation).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: correlational field evidence links high-arousal emotions to sharing (Berger & Milkman 2012; Tellis et al. 2019), but the causal lab evidence that arousal itself drives sharing failed two replications (Prowten et al. 2024).",
+  "grade_for_readers": "Emotional content does get shared more, but the idea that arousal itself is the cause is shaky.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/09567976241257255"
+  ],
+  "open_questions": [
+   "Is it arousal, or other features of emotional content, that drives sharing?",
+   "Do findings from 2008-era email sharing carry over to today's platforms?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmr.10.0353",
+   "tier": 1,
+   "role": "origin / field evidence",
+   "apa": "Berger, J., & Milkman, K. L. (2012). What Makes Online Content Viral?. Journal of Marketing Research, 49(2), 192–205.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797611413294",
+   "tier": 1,
+   "role": "original experiment",
+   "apa": "Berger, J. (2011). Arousal Increases Social Transmission of Information. Psychological Science, 22(7), 891–893.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/09567976241257255",
+   "tier": 1,
+   "role": "failed replications",
+   "apa": "Prowten, S., Walker, E., London, B., Pearce, E., Napoli, A., Chenevert, B., Clevenger, C., & Smith, A. R. (2024). Does Physiological Arousal Increase Social Transmission of Information? Two Replications of Berger (2011). Psychological Science, 35(9), 1025–1034.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022242919841034",
+   "tier": 1,
+   "role": "field studies",
+   "apa": "Tellis, G. J., MacInnis, D. J., Tirunillai, S., & Zhang, Y. (2019). What Drives Virality (Sharing) of Online Digital Content? The Critical Role of Information, Emotion, and Brand Prominence. Journal of Marketing, 83(4), 1–20.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/bdm.501",
+   "tier": 1,
+   "role": "related study",
+   "apa": "Ariely, D., & Loewenstein, G. (2006). The heat of the moment: the effect of sexual arousal on sexual decision making. Journal of Behavioral Decision Making, 19(2), 87–98.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmr.10.0353",
+   "why": "The landmark virality study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Berger (2011): abstract contains only background; confirm the original N and finding from full text (open access)",
+   "Berger & Milkman (2012): the 'three-month period' and data year need confirming in full text"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

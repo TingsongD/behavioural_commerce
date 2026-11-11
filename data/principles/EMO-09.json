@@ -1,0 +1,298 @@
+{
+ "id": "EMO-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Experiences Over Things",
+  "display_subtitle": "Is a holiday really a better buy than a new sofa?",
+  "scientific_name": "Experiential advantage (experiential vs material purchases)",
+  "aliases": [
+   "experiential purchases",
+   "material purchases",
+   "to do or to have"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-08",
+    "name": "Hedonic adaptation",
+    "relationship": "Experiences may resist adaptation."
+   },
+   {
+    "id": "EMO-10",
+    "name": "Hedonic vs utilitarian goods",
+    "relationship": "A meta-analysis suggests hedonic value partly explains the advantage."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "On average, money spent on doing makes people a bit happier than money spent on having, but the advantage is smaller than first thought and depends on who you are.",
+  "plain_definition": "Studies asking people about their purchases find that experiences, trips, concerts, meals, tend to bring more satisfaction than material things. A large meta-analysis confirms the advantage but finds that about a third of it may reflect publication bias, and that it shrinks for solitary or negative experiences and for people with fewer resources.",
+  "technical_definition": "The finding that purchases made primarily to acquire a life experience produce greater happiness or satisfaction than purchases made primarily to acquire a material possession (Van Boven & Gilovich, 2003).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Proposed reasons include that experiences are more open to positive reinterpretation, are more central to identity, and are more social (Van Boven & Gilovich, 2003; Gilovich et al., 2015). A meta-analysis suggests the advantage may be tied more to relatedness than to happiness itself (Weingarten & Goodman, 2021).",
+  "sources": [
+   "10.1037/0022-3514.85.6.1193",
+   "10.1016/j.jcps.2014.08.004",
+   "10.1093/jcr/ucaa047"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.85.6.1193",
+  "headline": "To do or to have?",
+  "who_when": "Leaf Van Boven and Thomas Gilovich, Journal of Personality and Social Psychology, 2003",
+  "what_they_did": "Two surveys across demographic groups plus two lab experiments comparing experiential and material purchases.",
+  "what_they_found": [
+   "Respondents said experiential purchases made them happier than material purchases.",
+   "Participants felt more positive after pondering an experiential than a material purchase."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/jcr/ucaa047",
+   "short_name": "The meta-analysis",
+   "who_when": "Weingarten & Goodman, Journal of Consumer Research, 2021",
+   "setting": "Meta-analysis",
+   "design": "360 effect sizes from 141 studies",
+   "finding": "Supports the experiential advantage (d = 0.383), of which approximately a third may be attributable to publication bias; the advantage is reduced for negative and solitary experiences, lower-SES consumers, and when experiences offer similar utilitarian benefits.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "d = 0.383 across 360 effect sizes from 141 studies",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The best single estimate, with honest caveats."
+  },
+  {
+   "doi": "10.1177/0956797617736386",
+   "short_name": "Social class matters",
+   "who_when": "Lee, Hall & Wood, Psychological Science, 2018",
+   "setting": "Multiple studies",
+   "design": "Multiple methods comparing social classes",
+   "finding": "Higher-social-class individuals were happier with experiential purchases; lower-class individuals showed no experiential advantage and were sometimes happier with material purchases.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The advice 'buy experiences' fits some budgets better than others.",
+   "note": "A correction notice exists for this article; check it."
+  },
+  {
+   "doi": "10.1002/mar.21829",
+   "short_name": "It's the fun, not the format",
+   "who_when": "Kousi, Halkias & Kokkinaki, Psychology & Marketing, 2023",
+   "setting": "Experiments",
+   "design": "Qualitative study and four experiments (one preregistered)",
+   "finding": "There was no happiness advantage for experiences over objects when purchases were equally hedonic.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A fun object can beat a dull experience.",
+   "note": "A correction notice exists for this article; check it."
+  },
+  {
+   "doi": "10.1177/0956797614546556",
+   "short_name": "Waiting for Merlot",
+   "who_when": "Kumar, Killingsworth & Gilovich, Psychological Science, 2014",
+   "setting": "Questionnaires and large experience-sampling study",
+   "design": "Four studies on anticipation",
+   "finding": "Waiting for experiences was more pleasurable and exciting than waiting for material goods.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Part of the payoff comes before you even go."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 360 effect sizes from 141 studies found an experiential advantage of d = 0.383",
+   "doi": "10.1093/jcr/ucaa047",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Roughly a third of the experiential advantage may be due to publication bias",
+   "doi": "10.1093/jcr/ucaa047",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The experience is positive and shared with others",
+    "doi": "10.1093/jcr/ucaa047",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The buyer has higher social class / more resources",
+    "doi": "10.1177/0956797617736386",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Experiences are negative or solitary, or the buyer has lower socioeconomic status",
+    "doi": "10.1093/jcr/ucaa047",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Material and experiential purchases are equally hedonic",
+    "doi": "10.1002/mar.21829",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Experiences always beat things for happiness.",
+   "reality": "The advantage is moderate (d = 0.383), partly inflated by publication bias, and disappears for some groups and purchase types.",
+   "doi": [
+    "10.1093/jcr/ucaa047",
+    "10.1177/0956797617736386"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Choosing a weekend away over a new gadget",
+   "Gifting concert tickets instead of an object"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Framing products as experiences ('the moments it creates') - illustrative",
+   "Selling bundled experiences and memberships"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If budget is tight, practical goods may serve you just as well (Lee et al. 2018).",
+   "Favour shared, positive experiences if you're choosing an experience."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Experience framing is lawful; claims that a product 'buys happiness' should not be overstated.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis supports the effect after accounting for publication bias (Weingarten & Goodman 2021), plus ≥2 independent studies. Not A: no field/commerce-outcome study (e.g. actual repurchase or spending) was verified.",
+  "grade_for_readers": "A real but modest effect that depends on the person and the purchase.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1093/jcr/ucaa047"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does the advantage hold with behavioural (not self-report) measures?",
+   "How much is the effect about social connection rather than the purchase type?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.85.6.1193",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Van Boven, L., & Gilovich, T. (2003). To Do or to Have? That Is the Question. Journal of Personality and Social Psychology, 85(6), 1193–1202.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2014.08.004",
+   "tier": 1,
+   "role": "review",
+   "apa": "Gilovich, T., Kumar, A., & Jampol, L. (2015). A wonderful life: experiential consumption and the pursuit of happiness. Journal of Consumer Psychology, 25(1), 152–165.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucaa047",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Weingarten, E., & Goodman, J. K. (2021). Re-examining the Experiential Advantage in Consumption: A Meta-Analysis and Review. Journal of Consumer Research, 47(6), 855–877.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797617736386",
+   "tier": 1,
+   "role": "moderator",
+   "apa": "Lee, J. C., Hall, D. L., & Wood, W. (2018). Experiential or Material Purchases? Social Class Determines Purchase Happiness. Psychological Science, 29(7), 1031–1039.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "notices": [
+    "correction"
+   ]
+  },
+  {
+   "doi": "10.1002/mar.21829",
+   "tier": 1,
+   "role": "critique / boundary condition",
+   "apa": "Kousi, S., Halkias, G., & Kokkinaki, F. (2023). Hedonic objects and utilitarian experiences: The overriding influence of hedonism in driving consumer happiness. Psychology & Marketing, 40(8), 1634–1645.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "notices": [
+    "correction"
+   ]
+  },
+  {
+   "doi": "10.1177/0956797614546556",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Kumar, A., Killingsworth, M. A., & Gilovich, T. (2014). Waiting for Merlot. Psychological Science, 25(10), 1924–1931.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0022-3514.85.6.1193",
+   "why": "Open-access original study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Lee et al. (2018) and Kousi et al. (2023) each have a correction notice: read them before quoting",
+   "Search for field studies with behavioural outcomes"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

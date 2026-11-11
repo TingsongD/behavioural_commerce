@@ -1,0 +1,224 @@
+{
+ "id": "SEN-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Handle Facing Right",
+  "display_subtitle": "Why the mug in the ad points toward your hand",
+  "scientific_name": "Visual depiction effect (product orientation and embodied mental simulation)",
+  "aliases": [
+   "visual depiction effect",
+   "product orientation",
+   "embodied mental simulation"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-05",
+    "name": "The power of touch",
+    "relationship": "Imagined interaction, like imagined touch, can raise valuations."
+   },
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "Motor fluency is a related ease-of-use cue."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Show a product oriented so it's easy to grab and people imagine using it, and that can raise purchase intentions.",
+  "plain_definition": "When a product in an ad is shown at an angle that suits your dominant hand, such as a mug handle on the right for right-handers, your mind simulates picking it up, which can make you want it more.",
+  "technical_definition": "Visual product depictions that facilitate embodied mental simulation (e.g. orienting a product toward the viewer's dominant hand) increase purchase intentions, unless perceptual resources are occupied or the product is negatively valenced.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Seeing an object can trigger a mental rehearsal of interacting with it, with some of the same consequences as actually handling it. A product that looks easy to grasp feels fluent and appealing.",
+  "sources": [
+   "10.1086/661531",
+   "10.1016/j.jcps.2013.04.004"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/661531",
+  "headline": "The visual depiction effect",
+  "who_when": "Ryan Elder and Aradhna Krishna, Journal of Consumer Research, 2012",
+  "what_they_did": "Four studies manipulating product orientation in ads (e.g. toward or away from the dominant hand).",
+  "what_they_found": [
+   "Depictions that facilitate embodied mental simulation increased purchase intentions.",
+   "Occupying the perceptual resources needed for simulation reduced the effect.",
+   "For negatively valenced products, facilitating simulation decreased purchase intentions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Samples and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jcps.2013.04.004",
+   "short_name": "Orientation cues and choice",
+   "who_when": "Eelen, Dewitte & Warlop, Journal of Consumer Psychology, 2013",
+   "setting": "Lab",
+   "design": "Three studies",
+   "finding": "Flexible right-handers preferred products whose handle was oriented toward the grasping hand; impairing their ability to monitor situational constraints weakened the preference.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Independent lab finds a related orientation effect."
+  },
+  {
+   "doi": "10.1093/jcr/ucy013",
+   "short_name": "Swiping right",
+   "who_when": "Van Kerckhove & Pandelaere, Journal of Consumer Research, 2018",
+   "setting": "Apps / lab",
+   "design": "Five studies",
+   "finding": "Product orientation influenced evaluations made by swiping but not by button presses; the effect disappeared with incongruent direction cues and for objective judgments without time pressure.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Orientation matters in apps, but only under some response formats."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The product is positively valenced",
+    "doi": "10.1086/661531",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Evaluations are made by swiping in the direction cued by the orientation",
+    "doi": "10.1093/jcr/ucy013",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Perceptual resources are occupied",
+    "doi": "10.1086/661531",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The product is negatively valenced (intentions decrease)",
+    "doi": "10.1086/661531",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People respond with button presses rather than swipes",
+    "doi": "10.1093/jcr/ucy013",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Pointing products at the viewer's hand always boosts sales.",
+   "reality": "Evidence is from lab studies of purchase intentions; for unpleasant products the effect reverses, and in apps it depends on the response format.",
+   "doi": [
+    "10.1086/661531",
+    "10.1093/jcr/ucy013"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Mug handles pointing right in product photos",
+   "Forks placed to the right of cake slices in ads"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Orienting products in photography toward the (usually right) dominant hand"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when an ad invites you to imagine using a product, and judge the product on its specs."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful creative choice.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Elder & Krishna 2012; Eelen et al. 2013; Van Kerckhove & Pandelaere 2018), all lab-based with intentions or preferences; no meta-analysis, field test or large replication found.",
+  "grade_for_readers": "Consistent lab evidence; no real-world sales tests yet.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does product orientation change actual purchases in field tests?",
+   "Has the visual depiction effect been tested in a preregistered replication?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/661531",
+   "apa": "Elder, R. S., & Krishna, A. (2012). The “Visual Depiction Effect” in Advertising: Facilitating Embodied Mental Simulation through Product Orientation. Journal of Consumer Research, 38(6), 988–1003.",
+   "tier": 1,
+   "role": "origin (experiments)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.04.004",
+   "apa": "Eelen, J., Dewitte, S., & Warlop, L. (2013). Situated embodied cognition: Monitoring orientation cues affects product evaluation and choice. Journal of Consumer Psychology, 23(4), 424–433.",
+   "tier": 1,
+   "role": "independent experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucy013",
+   "apa": "van Kerckhove, A., & Pandelaere, M. (2018). Why Are You Swiping Right? The Impact of Product Orientation on Swiping Responses. Journal of Consumer Research.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jcps.2013.04.004",
+   "why": "Open-access related study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Search further for preregistered or multi-lab replications of Elder & Krishna (2012); none found in this check (search: 'visual depiction effect product orientation replication').",
+   "Van Kerckhove & Pandelaere (2018) volume/issue/pages missing in Crossref; complete from the journal."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

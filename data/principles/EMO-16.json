@@ -1,0 +1,285 @@
+{
+ "id": "EMO-16",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Never Shop Hungry",
+  "display_subtitle": "How an empty stomach can fill your basket, sometimes",
+  "scientific_name": "Hunger and visceral states",
+  "aliases": [
+   "visceral influences",
+   "hot states",
+   "hunger and acquisition",
+   "shopping while hungry"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-24",
+    "name": "Projection bias",
+    "relationship": "Hungry shoppers project current hunger onto future needs."
+   },
+   {
+    "id": "MOT-23",
+    "name": "Self-control & temptation",
+    "relationship": "Visceral states weaken self-control."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Hunger may make people want to acquire more, even non-food items, but a recent receipt-based field study found hungry shoppers weren't buying more overall.",
+  "plain_definition": "Strong bodily states, hunger, thirst, craving, can take over decisions. Lab and field studies suggest hunger primes a general urge to acquire, so hungry people even take more binder clips. But a recent study of real grocery receipts found hunger didn't increase unplanned purchases overall, only snacks and sweets, and mainly among younger shoppers.",
+  "technical_definition": "The influence of visceral states such as hunger on decisions, including decisions unrelated to the state. Xu, Schwarz and Wyer (2015) proposed that hunger increases the accessibility of acquisition-related concepts and thus the intention to acquire nonfood objects.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Hunger motivates acquiring food, and that acquisition mindset can spill over: hunger made acquisition-related concepts more accessible and increased acquisition of nonfood objects, without changing how much people liked them (Xu et al., 2015).",
+  "sources": [
+   "10.1073/pnas.1417712112"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1073/pnas.1417712112",
+  "headline": "Hungry people take more binder clips",
+  "who_when": "Alison Jing Xu, Norbert Schwarz and Robert Wyer, PNAS, 2015",
+  "what_they_did": "Five laboratory and field studies of whether hunger increases the acquisition of objects that cannot satisfy hunger.",
+  "what_they_found": [
+   "Hunger increased the accessibility of acquisition-related concepts and the intention to acquire both food and nonfood objects.",
+   "Hungry people acquired more nonfood objects, such as binder clips, both when free and when they had to be paid for.",
+   "Hunger did not change how much people liked the objects."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jretconser.2026.104947",
+   "short_name": "Real receipts, mostly null",
+   "who_when": "Durgun, Çetinkaya & Koç, Journal of Retailing and Consumer Services, 2026",
+   "setting": "Grocery shoppers",
+   "design": "Receipt-based field study, 323 shoppers and 3,819 coded items",
+   "finding": "Hunger showed no significant association with basket-level unplanned purchasing (OR = 1.019), but a domain-specific effect in snacks and confectionery (OR = 1.090), mainly among younger shoppers; shopping purpose was the dominant predictor.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "323 shoppers, 3,819 items",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Browsing shoppers had nearly nine times the odds of unplanned purchases relative to routine shoppers",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Challenges the simple 'never shop hungry' rule."
+  },
+  {
+   "doi": "10.1037/h0027799",
+   "short_name": "Supermarket shopping and food deprivation",
+   "who_when": "Nisbett & Kanouse, Journal of Personality and Social Psychology, 1969",
+   "setting": "Supermarket",
+   "design": "Field observation of shoppers",
+   "finding": "UNVERIFIED (no abstract available): often reported as finding that food deprivation increased purchasing among normal-weight but not overweight shoppers.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1006/obhd.2001.2982",
+   "short_name": "The future is now",
+   "who_when": "Gilbert, Gill & Wilson, Organizational Behavior and Human Decision Processes, 2002",
+   "setting": "Grocery shoppers",
+   "design": "Field study on affective forecasting",
+   "finding": "UNVERIFIED (no abstract available): often reported as finding hungry shoppers bought more unplanned items unless they had a shopping list.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1006/obhd.1996.0028",
+   "short_name": "Out of control",
+   "who_when": "Loewenstein, Organizational Behavior and Human Decision Processes, 1996",
+   "setting": "Theory",
+   "design": "Theoretical paper on visceral influences on behaviour",
+   "finding": "UNVERIFIED (no abstract available): the standard theoretical reference for visceral factors.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In a receipt study of 323 shoppers and 3,819 items, hunger had no significant link to overall unplanned purchasing (OR = 1.019)",
+   "doi": "10.1016/j.jretconser.2026.104947",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "The same study found a hunger effect for snacks and confectionery (OR = 1.090)",
+   "doi": "10.1016/j.jretconser.2026.104947",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The items are snacks and confectionery",
+    "doi": "10.1016/j.jretconser.2026.104947",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Shoppers are younger",
+    "doi": "10.1016/j.jretconser.2026.104947",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Measured at the whole-basket level in real grocery trips",
+    "doi": "10.1016/j.jretconser.2026.104947",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Shopping hungry makes you buy more of everything.",
+   "reality": "A receipt-based field study found no basket-level effect, only a snacks-and-sweets effect; shopping purpose mattered far more.",
+   "doi": "10.1016/j.jretconser.2026.104947",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ordering too much food delivery when starving",
+   "Grabbing extra snacks at the checkout before lunch"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Food-delivery promotions timed around mealtimes (illustrative)",
+   "Snacks placed at checkouts (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you shop hungry, be most careful in the snack aisle.",
+   "Have a clear purpose for the trip; browsing was the strongest predictor of unplanned purchases."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; no specific regulatory issues.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supported by Tier 1 lab and field studies (Xu et al. 2015), but a recent receipt-based field study found no basket-level effect (Durgun et al. 2026); classic field studies (Nisbett & Kanouse 1969; Gilbert et al. 2002) could not be verified from abstracts.",
+  "grade_for_readers": "Real in some studies, but the everyday 'never shop hungry' advice is weaker than assumed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B/C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Has the nonfood acquisition effect been independently replicated?",
+   "Does hunger affect online grocery ordering?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1073/pnas.1417712112",
+   "tier": 1,
+   "role": "origin / key study",
+   "apa": "Xu, A. J., Schwarz, N., & Wyer, R. S. (2015). Hunger promotes acquisition of nonfood objects. Proceedings of the National Academy of Sciences, 112(9), 2688–2692.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretconser.2026.104947",
+   "tier": 1,
+   "role": "field study (largely null)",
+   "apa": "Durgun, S., Çetinkaya, B. D., & Koç, H. (2026). Don't shop hungry? A receipt-based field study of hunger, shopping purpose, and unplanned purchasing. Journal of Retailing and Consumer Services, 93, 104947.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/h0027799",
+   "tier": 1,
+   "role": "classic field study",
+   "status": "finding unverified",
+   "apa": "Nisbett, R. E., & Kanouse, D. E. (1969). Obesity, food deprivation, and supermarket shopping behavior. Journal of Personality and Social Psychology, 12(4), 289–294.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/obhd.2001.2982",
+   "tier": 1,
+   "role": "field study",
+   "status": "finding unverified",
+   "apa": "Gilbert, D. T., Gill, M. J., & Wilson, T. D. (2002). The Future Is Now: Temporal Correction in Affective Forecasting. Organizational Behavior and Human Decision Processes, 88(1), 430–444.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/obhd.1996.0028",
+   "tier": 1,
+   "role": "theory",
+   "status": "finding unverified",
+   "apa": "Loewenstein, G. (1996). Out of Control: Visceral Influences on Behavior. Organizational Behavior and Human Decision Processes, 65(3), 272–292.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.1417712112",
+   "why": "Open-access PNAS study"
+  },
+  {
+   "doi": "10.1016/j.jretconser.2026.104947",
+   "why": "Open-access field study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Nisbett & Kanouse (1969), Gilbert et al. (2002) and Loewenstein (1996) full texts",
+   "Search for an independent replication of Xu et al. (2015)",
+   "Do not cite Tal & Wansink (2013) 'fattening fasting': Wansink has many retractions; it was not checked or used"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

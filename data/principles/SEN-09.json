@@ -1,0 +1,237 @@
+{
+ "id": "SEN-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Too Busy to Shop",
+  "display_subtitle": "Why crowds draw us in but push us out",
+  "scientific_name": "Perceived retail crowding",
+  "aliases": [
+   "retail crowding",
+   "human density",
+   "spatial density"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-03",
+    "name": "Social proof",
+    "relationship": "Other shoppers can signal popularity and attract people."
+   },
+   {
+    "id": "SEN-10",
+    "name": "Store layout & shopper paths",
+    "relationship": "Path data show crowds attract shoppers to a zone but reduce shopping there."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A busy aisle pulls us in for a look, but once we're there the crowd makes us less likely to shop.",
+  "plain_definition": "Feeling crowded in a shop, whether by people or by cramped space, tends to lower satisfaction, though people who expect or tolerate crowds mind less.",
+  "technical_definition": "Effects of perceived crowding, arising from human or spatial density, on shoppers' emotions, satisfaction and behaviour, moderated by expectations and tolerance for crowding.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Crowding creates emotional reactions that partly explain lower satisfaction. Other shoppers also act as a signal that draws people to an area, even while they make it less comfortable to shop there.",
+  "sources": [
+   "10.1207/s15327663jcp0901_3",
+   "10.1086/599046"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1207/s15327663jcp0901_3",
+  "headline": "Crowding and satisfaction",
+  "who_when": "Machleit, Eroglu & Mantel, Journal of Consumer Psychology, 2000",
+  "what_they_did": "Two field studies and a lab experiment on the link between perceived crowding and shopping satisfaction.",
+  "what_they_found": [
+   "Emotions only partly mediated the drop in satisfaction due to crowding.",
+   "The drop was moderated by expectations of crowding and personal tolerance for crowding.",
+   "The relationship varied by store type."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Store types, samples and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/599046",
+   "short_name": "Crowds attract but deter",
+   "who_when": "Hui, Bradlow & Fader, Journal of Consumer Research, 2009",
+   "setting": "Grocery store",
+   "design": "Field path-tracking and purchase data",
+   "finding": "The presence of other shoppers attracted consumers toward a store zone but reduced their tendency to shop there.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Field data showing both sides of crowding."
+  },
+  {
+   "doi": "10.1016/j.jretai.2019.11.007",
+   "short_name": "The meta-analysis",
+   "who_when": "Blut & Iyer, Journal of Retailing, 2020",
+   "setting": "Retail",
+   "design": "Meta-analysis of perceived-crowding consequences",
+   "finding": "UNVERIFIED (no abstract available): meta-analysis of the consequences of perceived crowding.",
+   "provenance": "unverified-memory",
+   "action": "Read full text (open access) for pooled effects and moderators."
+  },
+  {
+   "doi": "10.1016/j.jbusres.2004.01.005",
+   "short_name": "Shopping values",
+   "who_when": "Eroglu, Machleit & Barr, Journal of Business Research, 2005",
+   "setting": "Retail",
+   "design": "Survey/field study (per title)",
+   "finding": "UNVERIFIED (no abstract available): role of shopping values in the crowding–satisfaction link.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Shoppers did not expect crowding or have low tolerance for it",
+    "doi": "10.1207/s15327663jcp0901_3",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Shoppers expected the crowd or tolerate crowds well",
+    "doi": "10.1207/s15327663jcp0901_3",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The effect varies by store type",
+    "doi": "10.1207/s15327663jcp0901_3",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Busy stores are always good for business.",
+   "reality": "Field data show other shoppers attract people to a zone but reduce shopping there, and crowding lowers satisfaction for many shoppers.",
+   "doi": [
+    "10.1086/599046",
+    "10.1207/s15327663jcp0901_3"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Black Friday crowds",
+   "Online 'busy' indicators and live-viewer counts"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Managing queues and aisle width",
+   "Showing activity indicators online"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "A crowd is a signal of popularity, not quality; check the product itself."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Fake 'busy' or live-viewer indicators online would be deceptive (see scarcity and social-proof entries, INF-06, INF-03).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Machleit et al. field + lab; Hui et al. field) and a meta-analysis (Blut & Iyer 2020, abstract unavailable). Moderators are well documented.",
+  "grade_for_readers": "Good evidence that crowding usually lowers satisfaction, with clear exceptions.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2019.11.007"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does perceived online 'crowding' (busy indicators) work like physical crowding?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1207/s15327663jcp0901_3",
+   "apa": "Machleit, K. A., Eroglu, S. A., & Mantel, S. P. (2000). Perceived Retail Crowding and Shopping Satisfaction: What Modifies This Relationship? Journal of Consumer Psychology, 9(1), 29–42.",
+   "tier": 1,
+   "role": "origin (field + lab)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/599046",
+   "apa": "Hui, S. K., Bradlow, E. T., & Fader, P. S. (2009). Testing Behavioral Hypotheses Using an Integrated Model of Grocery Store Shopping Path and Purchase Behavior. Journal of Consumer Research, 36(3), 478–493.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2019.11.007",
+   "apa": "Blut, M., & Iyer, G. R. (2020). Consequences of Perceived Crowding: A Meta-Analytical Perspective. Journal of Retailing, 96(3), 362–382.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract"
+  },
+  {
+   "doi": "10.1016/j.jbusres.2004.01.005",
+   "apa": "Eroglu, S. A., Machleit, K., & Barr, T. F. (2005). Perceived retail crowding and shopping satisfaction: the role of shopping values. Journal of Business Research, 58(8), 1146–1153.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jretai.2019.11.007",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Blut & Iyer (2020) full text (open access) to extract pooled effects; no quotable numbers are verified yet.",
+   "Read Eroglu et al. (2005) full text."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "id": "SEN-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "When the Senses Cross Wires",
+  "display_subtitle": "Why louder crunches taste fresher",
+  "scientific_name": "Crossmodal correspondences",
+  "aliases": [
+   "crossmodal correspondence",
+   "multisensory perception",
+   "sonic seasoning",
+   "sensory congruence"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-04",
+    "name": "Ambient scent",
+    "relationship": "Scent can compensate for taste (cross-modal compensation)."
+   },
+   {
+    "id": "SEN-12",
+    "name": "Packaging cues",
+    "relationship": "Packaging colour and shape can signal flavour."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "What we hear and see changes what we taste: amplify the crunch of a crisp and it seems fresher.",
+  "plain_definition": "Our senses talk to each other. Sounds, colours and shapes can change how food tastes or how a product feels, and people share surprisingly consistent matches, such as high-pitched sounds with sweetness.",
+  "technical_definition": "Systematic associations between features in different sensory modalities (e.g. pitch and taste, colour and flavour) and the multisensory integration that lets one modality modulate perception in another.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "The brain combines information from all the senses into one experience, so changing one input, such as the sound of a bite, can shift the overall impression.",
+  "sources": [
+   "10.1016/j.foodqual.2023.104856",
+   "10.1111/j.1745-459x.2004.080403.x"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/j.1745-459x.2004.080403.x",
+  "headline": "The 'sonic crisp'",
+  "who_when": "Massimiliano Zampini and Charles Spence, Journal of Sensory Studies, 2004",
+  "what_they_did": "Participants bit into potato chips while the sound of their bite was modified in loudness and frequency, and rated crispness or freshness.",
+  "what_they_found": [
+   "Chips were rated crisper and fresher when the overall sound was louder or when high frequencies (2 kHz–20 kHz) were amplified.",
+   "Consumers are often unaware of the influence of such sounds."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample size and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.foodqual.2023.104856",
+   "short_name": "Sound and taste, reviewed",
+   "who_when": "Guedes, Garrido, Lamy, Cavalheiro & Prada, Food Quality and Preference, 2023",
+   "setting": "Lab, field and online studies",
+   "design": "Pre-registered systematic review of sixty articles reporting 94 studies",
+   "finding": "Taste is crossmodally associated with pitch and instruments, speech sounds, and music; the evidence supports using familiar music, custom soundtracks and noise to modulate taste.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Sixty articles, 94 eligible studies",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1177/0022243718820585",
+   "short_name": "Smell can stand in for taste",
+   "who_when": "Biswas & Szocs, Journal of Marketing Research, 2019",
+   "setting": "Supermarket and school cafeteria",
+   "design": "Field studies and experiments",
+   "finding": "Prolonged exposure to an indulgent food scent reduced unhealthy purchases, explained as cross-modal sensory compensation; brief exposure reversed the effect.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A commerce outcome (purchases) for a crossmodal effect."
+  },
+  {
+   "doi": "10.1177/2041669519834042",
+   "short_name": "Do colour–shape matches replicate?",
+   "who_when": "Dreksler & Spence, i-Perception, 2019",
+   "setting": "Online experiments",
+   "design": "Three matching experiments with different stimulus sets",
+   "finding": "Significant colour–shape associations were found, but which shape features predicted colour choices was not consistent across stimulus sets.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A note of caution from within the field."
+  },
+  {
+   "doi": "10.3758/s13414-010-0073-7",
+   "short_name": "The tutorial review",
+   "who_when": "Charles Spence, Attention, Perception, & Psychophysics, 2011",
+   "setting": "Review",
+   "design": "Tutorial review",
+   "finding": "UNVERIFIED (no abstract available): defines and reviews crossmodal correspondences.",
+   "provenance": "unverified-memory",
+   "action": "Use as definitional source only after reading."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A pre-registered systematic review screened 1481 records and reviewed sixty articles reporting 94 studies on sound and taste",
+   "doi": "10.1016/j.foodqual.2023.104856",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Amplifying only high-frequency bite sounds (2 kHz–20 kHz) made potato chips seem crisper and fresher",
+   "doi": "10.1111/j.1745-459x.2004.080403.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Familiar music, custom soundtracks and noise were the auditory stimuli best supported for modulating taste",
+    "doi": "10.1016/j.foodqual.2023.104856",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Colour–shape correspondences: specific feature matches were inconsistent across stimulus sets",
+    "doi": "10.1177/2041669519834042",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Brief (<30 seconds) scent exposure reversed the compensation effect",
+    "doi": "10.1177/0022243718820585",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Every sensory pairing (e.g. a given colour for a given shape) is universal.",
+   "reality": "Some associations are robust, but colour–shape matches were inconsistent across stimulus sets in a replication study.",
+   "doi": "10.1177/2041669519834042",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Crisp packets that rustle loudly",
+   "Airline 'sonic seasoning' playlists",
+   "Colour-coded flavours on snack packs"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Designing packaging sounds and colours to match flavour",
+   "Music pairings in restaurants"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Judge freshness by date and smell, not the crunch."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful sensory design.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies plus a pre-registered systematic review (narrative, not meta-analytic). Some specific correspondences replicate inconsistently.",
+  "grade_for_readers": "Well established that the senses interact; specific pairings vary in robustness.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/2041669519834042"
+  ],
+  "open_questions": [
+   "How large are crossmodal effects on real purchases rather than ratings?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.1745-459x.2004.080403.x",
+   "apa": "Zampini, M., & Spence, C. (2004). The role of auditory cues in modulating the perceived crispness and staleness of potato chips. Journal of Sensory Studies, 19(5), 347–363.",
+   "tier": 1,
+   "role": "origin (experiment)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/s13414-010-0073-7",
+   "apa": "Spence, C. (2011). Crossmodal correspondences: A tutorial review. Attention, Perception, & Psychophysics, 73(4), 971–995.",
+   "tier": 1,
+   "role": "definition (review)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract"
+  },
+  {
+   "doi": "10.1016/j.foodqual.2023.104856",
+   "apa": "Guedes, D., Vaz Garrido, M., Lamy, E., Pereira Cavalheiro, B., & Prada, M. (2023). Crossmodal interactions between audition and taste: A systematic review and narrative synthesis. Food Quality and Preference, 107, 104856.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022243718820585",
+   "apa": "Biswas, D., & Szocs, C. (2019). The Smell of Healthy Choices: Cross-Modal Sensory Compensation Effects of Ambient Scent on Food Purchases. Journal of Marketing Research, 56(1), 123–141.",
+   "tier": 1,
+   "role": "field studies",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/2041669519834042",
+   "apa": "Dreksler, N., & Spence, C. (2019). A Critical Analysis of Colour–Shape Correspondences: Examining the Replicability of Colour–Shape Associations. i-Perception, 10(2).",
+   "tier": 1,
+   "role": "replication / critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.foodqual.2023.104856",
+   "why": "Open-access systematic review"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Spence (2011) full text (open access) for the definition.",
+   "Piqueras-Fiszman & Spence (2011) colour–flavour packaging study (10.1016/j.appet.2011.07.012) has no abstract; read before citing.",
+   "Read Zampini & Spence (2004) full text for sample size."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

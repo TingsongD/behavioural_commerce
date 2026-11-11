@@ -1,0 +1,302 @@
+{
+ "id": "EMO-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Sad Shoppers Pay More",
+  "display_subtitle": "How a feeling from somewhere else follows you to the checkout",
+  "scientific_name": "Incidental emotion carryover",
+  "aliases": [
+   "misery-is-not-miserly effect",
+   "emotional carryover",
+   "incidental affect",
+   "sadness and spending"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-03",
+    "name": "Appraisal-tendency framework",
+    "relationship": "The theory that predicts which emotion does what."
+   },
+   {
+    "id": "EMO-07",
+    "name": "Retail therapy",
+    "relationship": "Shopping as a response to sadness."
+   },
+   {
+    "id": "VAL-03",
+    "name": "Endowment effect",
+    "relationship": "Disgust was predicted to erase the gap between selling and buying prices."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A sad film or bad news can raise how much you're willing to pay for something completely unrelated.",
+  "plain_definition": "Emotions don't stay in their box. Feelings caused by something unrelated, a film, a news story, a bad day, carry over into the next decision. Sadness in particular makes people willing to pay more to get something new.",
+  "technical_definition": "Incidental emotions are feelings elicited by a source unrelated to the decision at hand that nevertheless influence it. The best-known case is the 'misery-is-not-miserly' effect: incidental sadness increases the amount decision makers pay to acquire goods (Lerner et al., 2004; Cryder et al., 2008).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "On the appraisal-tendency account, sadness carries a sense of loss and a motivation to change one's circumstances, so acquiring something new becomes more attractive. Cryder et al. (2008) found the effect only when self-focus was high, and self-focus mediated it; Chaudhury and Garg (2023) found that sadness raised choice prices through the goal of changing circumstances.",
+  "sources": [
+   "10.1111/j.1467-9280.2008.02118.x",
+   "10.1037/xge0001372"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/j.0956-7976.2004.00679.x",
+  "headline": "Heart strings and purse strings",
+  "who_when": "Jennifer Lerner, Deborah Small and George Loewenstein, Psychological Science, 2004",
+  "what_they_did": "Participants watched emotion-inducing material, then set selling prices or choice (buying) prices for an object, with real money at stake.",
+  "what_they_found": [
+   "Disgust carried over, reducing both selling and choice prices and eliminating the endowment effect.",
+   "Sadness reduced selling prices but increased choice prices, producing a 'reverse endowment effect'.",
+   "Incidental emotions influenced decisions even with real money at stake."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1467-9280.2008.02118.x",
+   "short_name": "Misery is not miserly",
+   "who_when": "Cryder, Lerner, Gross & Dahl, Psychological Science, 2008",
+   "setting": "Lab, real commodities and money",
+   "design": "Sadness induction with measured self-focus",
+   "finding": "Sadness increased spending only when self-focus was high, and self-focus mediated the effect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains when sadness turns into spending."
+  },
+  {
+   "doi": "10.1371/journal.pone.0199433",
+   "short_name": "Replicated in a new context",
+   "who_when": "Garg, Williams & Lerner, PLOS ONE, 2018",
+   "setting": "Lab",
+   "design": "Replication in a novel context, with an opportunity for compensatory consumption",
+   "finding": "The effect replicated; a meta-analysis of the original and new study gave a small-to-medium effect (Cohen's d = 0.43).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "d = 0.43 combining the original and the replication",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The sadness effect has been repeated."
+  },
+  {
+   "doi": "10.1037/xge0001372",
+   "short_name": "Preregistered replication: half holds",
+   "who_when": "Chaudhury & Garg, Journal of Experimental Psychology: General, 2023",
+   "setting": "Lab",
+   "design": "Preregistered replication of Lerner et al. (2004) using the original protocol",
+   "finding": "Supported the effect of sadness on higher choice prices, but the expected pattern for disgust was not replicated.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The sadness part looks robust; the disgust part does not."
+  },
+  {
+   "doi": "10.1016/j.socec.2024.102312",
+   "short_name": "Carryover with everyday stimuli",
+   "who_when": "Masters, Lloyd & Starmer, Journal of Behavioral and Experimental Economics, 2025",
+   "setting": "Lab, lottery valuations",
+   "design": "Compared a targeted emotion stimulus with a naturalistic one",
+   "finding": "Found carryover effects with both stimuli, stronger for the naturalistic one and under ambiguity; effects appeared only in males.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Independent evidence that carryover is real, but with surprising boundary conditions."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Combining the original study and a replication, sadness raised buying prices with a small-to-medium effect (Cohen's d = 0.43)",
+   "doi": "10.1371/journal.pone.0199433",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A preregistered replication confirmed the sadness effect on buying prices but not the disgust effect",
+   "doi": "10.1037/xge0001372",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Self-focus is high",
+    "doi": "10.1111/j.1467-9280.2008.02118.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The emotion comes from naturalistic material and the choice involves ambiguity",
+    "doi": "10.1016/j.socec.2024.102312",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The emotion is disgust: the original disgust effect did not replicate in a preregistered test",
+    "doi": "10.1037/xge0001372",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A sense of control is restored: inducing control through choice attenuated sadness' effect on consumption",
+    "doi": "10.1016/j.jcps.2012.05.009",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Sadness makes people tighten their purse strings.",
+   "reality": "In several experiments sadness increased what people paid to acquire goods.",
+   "doi": [
+    "10.1111/j.0956-7976.2004.00679.x",
+    "10.1371/journal.pone.0199433"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Every incidental-emotion effect is as reliable as the sadness one.",
+   "reality": "The disgust effect on prices did not replicate in a preregistered study.",
+   "doi": "10.1037/xge0001372",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Online shopping late at night after a sad film",
+   "Spending more after a disappointing day at work"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Ad placement near emotional content is common practice; this record has no Tier 1 test of ad-context effects"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you're feeling low, put items in your basket and decide tomorrow.",
+   "Ask: would I pay this much if I were in a normal mood?"
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Deliberately targeting people when they are sad raises ethical concerns, particularly for vulnerable consumers.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 supporting studies for the sadness effect, including a replication (Garg et al. 2018) and a preregistered replication (Chaudhury & Garg 2023) and independent carryover evidence (Masters et al. 2025). The disgust arm failed to replicate; replications share authors with the original team.",
+  "grade_for_readers": "The 'sad people pay more' effect has replicated; other emotion effects are less certain.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B/C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1371/journal.pone.0199433",
+   "10.1037/xge0001372"
+  ],
+  "open_questions": [
+   "Does sadness raise spending in real shops and online stores, not just the lab?",
+   "Why did the disgust effect fail to replicate?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.0956-7976.2004.00679.x",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Lerner, J. S., Small, D. A., & Loewenstein, G. (2004). Heart Strings and Purse Strings. Psychological Science, 15(5), 337–341.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2008.02118.x",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Cryder, C. E., Lerner, J. S., Gross, J. J., & Dahl, R. E. (2008). Misery Is Not Miserly. Psychological Science, 19(6), 525–530.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0199433",
+   "tier": 1,
+   "role": "replication",
+   "apa": "Garg, N., Williams, L. A., & Lerner, J. S. (2018). The misery-is-not-miserly effect revisited: Replication despite opportunities for compensatory consumption. PLOS ONE, 13(6), e0199433.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/xge0001372",
+   "tier": 1,
+   "role": "preregistered replication",
+   "apa": "Chaudhury, S. H., & Garg, N. (2023). “Heart strings and purse strings” revisited: A preregistered replication and extension. Journal of Experimental Psychology: General, 152(7), 1873–1886.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.socec.2024.102312",
+   "tier": 1,
+   "role": "independent test",
+   "apa": "Masters, N., Lloyd, T., & Starmer, C. (2025). Do emotional carryover effects carry over?. Journal of Behavioral and Experimental Economics, 114, 102312.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2012.05.009",
+   "tier": 1,
+   "role": "moderator study",
+   "apa": "Garg, N., & Lerner, J. S. (2013). Sadness and consumption. Journal of Consumer Psychology, 23(1), 106–113.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1371/journal.pone.0199433",
+   "why": "Open-access replication with a clear summary"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Chaudhury & Garg (2023): sample size truncated in abstract; confirm from full text",
+   "Search for field evidence of incidental sadness on real purchases"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

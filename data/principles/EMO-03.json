@@ -1,0 +1,272 @@
+{
+ "id": "EMO-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fear Makes You Careful, Anger Makes You Bold",
+  "display_subtitle": "Why two bad moods push your choices in opposite directions",
+  "scientific_name": "Appraisal-tendency framework",
+  "aliases": [
+   "ATF",
+   "emotion-specific influences on judgment",
+   "appraisal tendencies"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-04",
+    "name": "Incidental emotion carryover",
+    "relationship": "The ATF predicts how leftover emotions colour unrelated choices."
+   },
+   {
+    "id": "VAL-03",
+    "name": "Endowment effect",
+    "relationship": "Disgust and sadness were predicted to change buying and selling prices."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Fear and anger are both 'negative', yet fearful people see more risk while angry people see less, because each emotion carries its own way of reading the world.",
+  "plain_definition": "Older theories lumped feelings into good and bad moods. The appraisal-tendency framework says each emotion comes with a built-in way of interpreting situations. Fear goes with uncertainty and lack of control, so fearful people see danger; anger goes with certainty and control, so angry people feel optimistic and take risks.",
+  "technical_definition": "A model in which each emotion is defined by a tendency to perceive new events and objects in ways consistent with that emotion's cognitive-appraisal dimensions (e.g. certainty, control), so emotions of the same valence can have different effects on judgment and choice (Lerner & Keltner, 2000).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Each emotion comes with appraisals, for example how certain and in control we feel. Those appraisals spill over into new judgments. In Lerner and Keltner's (2001) studies, appraisals of certainty and control moderated, and (for control) mediated, the opposite effects of fear and anger on risk.",
+  "sources": [
+   "10.1080/026999300402763",
+   "10.1037/0022-3514.81.1.146"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.81.1.146",
+  "headline": "Fear, anger and risk",
+  "who_when": "Jennifer Lerner and Dacher Keltner, Journal of Personality and Social Psychology, 2001",
+  "what_they_did": "Studies with both naturally occurring and experimentally induced fear and anger, measuring risk estimates and risky choices.",
+  "what_they_found": [
+   "Fearful people made pessimistic risk estimates and risk-averse choices; angry people made optimistic estimates and risk-seeking choices.",
+   "Angry people's estimates resembled happy people's more than fearful people's.",
+   "Appraisals of certainty and control explained the effects."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/pspp0000586",
+   "short_name": "An independent registered replication",
+   "who_when": "Lu, Efendić & Feldman, Journal of Personality and Social Psychology, 2026",
+   "setting": "Online participants",
+   "design": "Close replication and extension registered report of Lerner & Keltner (2001) Experiments 1–3",
+   "finding": "Supported the framework for risk optimism in general and for positive and ambiguous events, but not for risk preference or risk optimism for negative events. Adding hope as an emotion did not support the framework's assumptions.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Part of the classic finding holds up; part does not."
+  },
+  {
+   "doi": "10.1111/j.0956-7976.2004.00679.x",
+   "short_name": "Emotions and prices",
+   "who_when": "Lerner, Small & Loewenstein, Psychological Science, 2004",
+   "setting": "Lab, real money",
+   "design": "Induced disgust or sadness, then measured selling and buying prices",
+   "finding": "As predicted by appraisal-tendency theory, disgust reduced selling and choice prices; sadness reduced selling prices but increased choice prices.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Brings the framework into prices and purchases (details in EMO-04)."
+  },
+  {
+   "doi": "10.1016/s1057-7408(07)70023-2",
+   "short_name": "Applied to shopping",
+   "who_when": "Han, Lerner & Keltner, Journal of Consumer Psychology, 2007",
+   "setting": "Review",
+   "design": "Applies the framework to consumer decisions about risk and monetary value",
+   "finding": "Sets out the framework's principles and two research streams on emotional carryover to risk assessment and value assessment.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The bridge from lab psychology to consumer behaviour."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "An independent registered replication found support for fear/anger effects on risk optimism but not on risk preference",
+   "doi": "10.1037/pspp0000586",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The judgment is about risk optimism, especially for positive or ambiguous events",
+    "doi": "10.1037/pspp0000586",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The emotions differ in appraisals of certainty and control",
+    "doi": "10.1037/0022-3514.81.1.146",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The outcome is risk preference (actual risky choices) or optimism about negative events: a registered replication did not support these",
+    "doi": "10.1037/pspp0000586",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "All bad moods make you cautious.",
+   "reality": "Fear and anger had opposite effects on risk estimates in the original studies, and a replication supported this for risk optimism.",
+   "doi": [
+    "10.1037/0022-3514.81.1.146",
+    "10.1037/pspp0000586"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The fear-anger effect on risky choices is rock solid.",
+   "reality": "An independent registered replication did not support the effect on risk preference.",
+   "doi": "10.1037/pspp0000586",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Feeling angry after a row and then making a bold bet",
+   "Feeling anxious after the news and then buying extra insurance"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Insurers and security brands use fear-tinged messages; challenger brands sometimes use defiant, anger-tinged copy (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice your emotional state before risky decisions: are you angry or afraid about something unrelated?",
+   "Delay big financial choices made in the heat of a strong emotion."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Using fear to sell is covered under EMO-12 (fear appeals).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: defined and tested in Tier 1 (Lerner & Keltner 2000, 2001); an independent registered replication (Lu et al. 2026) gave mixed results, supporting risk optimism but not risk preference.",
+  "grade_for_readers": "Partly confirmed: the effect on how risky things seem holds up better than the effect on actual risky choices.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1037/pspp0000586"
+  ],
+  "open_questions": [
+   "Does the framework predict real-world purchase decisions involving risk?",
+   "Which appraisal dimensions matter most?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/026999300402763",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Lerner, J. S., & Keltner, D. (2000). Beyond valence: Toward a model of emotion-specific influences on judgement and choice. Cognition & Emotion, 14(4), 473–493.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.81.1.146",
+   "tier": 1,
+   "role": "classic study",
+   "apa": "Lerner, J. S., & Keltner, D. (2001). Fear, anger, and risk. Journal of Personality and Social Psychology, 81(1), 146–159.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/pspp0000586",
+   "tier": 1,
+   "role": "registered replication",
+   "apa": "Lu, S., Efendić, E., & Feldman, G. (2026). Associations of fear, anger, happiness, and hope with risk judgments: Revisiting appraisal-tendency framework with a replication and extensions registered report of Lerner and Keltner (2001). Journal of Personality and Social Psychology, 131(4), e1–e18.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.0956-7976.2004.00679.x",
+   "tier": 1,
+   "role": "application to prices",
+   "apa": "Lerner, J. S., Small, D. A., & Loewenstein, G. (2004). Heart Strings and Purse Strings. Psychological Science, 15(5), 337–341.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s1057-7408(07)70023-2",
+   "tier": 1,
+   "role": "consumer review",
+   "apa": "Han, S., Lerner, J. S., & Keltner, D. (2007). Feelings and Consumer Decision Making: The Appraisal‐Tendency Framework. Journal of Consumer Psychology, 17(3), 158–168.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1146/annurev-psych-010213-115043",
+   "tier": 1,
+   "role": "review",
+   "apa": "Lerner, J. S., Li, Y., Valdesolo, P., & Kassam, K. S. (2015). Emotion and Decision Making. Annual Review of Psychology, 66(1), 799–823.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1146/annurev-psych-010213-115043",
+   "why": "Open-access review of emotion and decision making"
+  },
+  {
+   "doi": "10.1037/pspp0000586",
+   "why": "Open-access replication"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Lu et al. (2026) abstract is truncated at the start: confirm sample size from full text (open access)"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

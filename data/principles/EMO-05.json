@@ -1,0 +1,290 @@
+{
+ "id": "EMO-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Rose-Tinted Moods",
+  "display_subtitle": "Why a free gift can make you like the stuff you already own",
+  "scientific_name": "Mood-congruent judgment",
+  "aliases": [
+   "mood congruence",
+   "mood-as-information",
+   "affect-as-information",
+   "mood-congruent memory"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-04",
+    "name": "Incidental emotion carryover",
+    "relationship": "Specific emotions, rather than general good or bad mood."
+   },
+   {
+    "id": "HEU-04",
+    "name": "Affect heuristic",
+    "relationship": "Feelings used as information about the thing being judged."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When you're in a good mood, the world, including products, tends to look better, unless you notice where the mood came from.",
+  "plain_definition": "Our current mood leaks into our judgments. In a good mood we tend to recall positive things and rate products more favourably; in a bad mood, the reverse. Once people realise their mood has nothing to do with the product, the bias often shrinks.",
+  "technical_definition": "The tendency for judgments and memory to be biased in the direction of a person's current mood, either because mood makes congruent material more accessible (Isen et al., 1978) or because people use their feelings as information about the target (Schwarz & Clore, 1983).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Two explanations: a good mood makes positive memories easier to retrieve (Isen et al., 1978), and people treat their feelings as information about what they're judging. That second account predicts that pointing out the true source of the mood removes the effect, as Gorn et al. (1993) found for product evaluations.",
+  "sources": [
+   "10.1037/0022-3514.36.1.1",
+   "10.1016/s1057-7408(08)80016-2"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.36.1.1",
+  "headline": "The free gift in the shopping mall",
+  "who_when": "Alice Isen, Thomas Shalker, Margaret Clark and Lynn Karp, Journal of Personality and Social Psychology, 1978",
+  "what_they_did": "In a shopping mall, some people received a free gift to induce a good mood and were then asked about products they owned; a second lab study induced mood by winning or losing a computer game.",
+  "what_they_found": [
+   "People given a free gift rated the performance and service records of products they owned more favourably.",
+   "People who had won a game were better able to recall positive material from memory."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/s1057-7408(08)80016-2",
+   "short_name": "Speakers and music",
+   "who_when": "Gorn, Goldberg & Basu, Journal of Consumer Psychology, 1993",
+   "setting": "Lab product evaluation",
+   "design": "2 x 2 design: good vs bad mood induced by music, and high vs low awareness of the music as the source",
+   "finding": "With low source awareness, people rated the stereo speakers more favourably in a good mood than a bad mood; with high source awareness the difference disappeared.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the effect in a product test and how awareness switches it off."
+  },
+  {
+   "doi": "10.1037/pspp0000115",
+   "short_name": "Nine big replications",
+   "who_when": "Yap, Wortman, Anusic, Baker, Scherer & Donnellan, Journal of Personality and Social Psychology, 2017",
+   "setting": "Life-satisfaction judgments",
+   "design": "Nine direct and conceptual replications of mood-and-well-being studies with much larger samples",
+   "finding": "Most of the 9 studies resulted in nonsignificant effects of mood on life-satisfaction judgments (abstract truncated; details need full text).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A classic version of the effect, mood biasing judgments of your whole life, did not hold up well."
+  },
+  {
+   "doi": "10.1037/a0032124",
+   "short_name": "A million people and the weather",
+   "who_when": "Lucas & Lawless, Journal of Personality and Social Psychology, 2013",
+   "setting": "US representative sample",
+   "design": "Over 1 million Americans over 5 years, linked to daily weather",
+   "finding": "Most daily weather conditions were unrelated to life satisfaction; significant effects were very small.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Debunks the famous 'sunny days make you rate your life higher' story."
+  },
+  {
+   "doi": "10.1037/rev0000394",
+   "short_name": "Mood-congruent memory reviewed",
+   "who_when": "Faul & LaBar, Psychological Review, 2023",
+   "setting": "Systematic review",
+   "design": "Review of studies inducing mood in healthy participants and testing memory",
+   "finding": "Reviews the factors that influence whether mood-congruent memory appears and how strong it is (details need full text).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The memory side of the effect is still being actively studied."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Over 1 million Americans: most daily weather conditions were unrelated to life satisfaction",
+   "doi": "10.1037/a0032124",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Nine large replications (Ns = 202 to 401 per study) mostly found no significant effect of mood on life-satisfaction judgments",
+   "doi": "10.1037/pspp0000115",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People are not aware of the real source of their mood",
+    "doi": "10.1016/s1057-7408(08)80016-2",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The judgment concerns specific products or memory, as in the original mall and lab studies",
+    "doi": "10.1037/0022-3514.36.1.1",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People are made aware of the source of their mood (at least for good moods)",
+    "doi": "10.1016/s1057-7408(08)80016-2",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The judgment is global life satisfaction: large replications found mostly null effects",
+    "doi": "10.1037/pspp0000115",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A sunny day makes people rate their whole life as better.",
+   "reality": "In over a million Americans, weather was mostly unrelated to life satisfaction, and large replications of mood-on-life-satisfaction studies were mostly null.",
+   "doi": [
+    "10.1037/a0032124",
+    "10.1037/pspp0000115"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Liking a restaurant more because you got good news that day",
+   "Rating a gadget higher after a free sample"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Pleasant store music, free samples and gifts at events (illustrative; Isen et al. 1978 used a free gift)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before rating or reviewing a product, ask whether your mood is doing the talking.",
+   "Simply naming where a good mood came from can reduce its pull (Gorn et al. 1993)."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Creating a pleasant atmosphere is lawful; it becomes a concern only if combined with misleading information.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supported in Tier 1 commerce studies (Isen et al. 1978; Gorn et al. 1993), but large replications of the classic mood-and-life-satisfaction studies were mostly null (Yap et al. 2017; Lucas & Lawless 2013). No meta-analysis of product-evaluation effects was found.",
+  "grade_for_readers": "Real in some product tests, but some famous versions did not replicate.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1037/pspp0000115"
+  ],
+  "open_questions": [
+   "Do mood effects on product evaluation replicate in large preregistered studies?",
+   "How big are mood effects in real stores?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.36.1.1",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Isen, A. M., Shalker, T. E., Clark, M., & Karp, L. (1978). Affect, accessibility of material in memory, and behavior: A cognitive loop?. Journal of Personality and Social Psychology, 36(1), 1–12.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.45.3.513",
+   "tier": 1,
+   "role": "origin (mood-as-information)",
+   "status": "abstract only in French summary; not used for claims",
+   "apa": "Schwarz, N., & Clore, G. L. (1983). Mood, misattribution, and judgments of well-being: Informative and directive functions of affective states. Journal of Personality and Social Psychology, 45(3), 513–523.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s1057-7408(08)80016-2",
+   "tier": 1,
+   "role": "commerce experiment",
+   "apa": "Gorn, G. J., Goldberg, M. E., & Basu, K. (1993). Mood, Awareness, and Product Evaluation. Journal of Consumer Psychology, 2(3), 237–256.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/pspp0000115",
+   "tier": 1,
+   "role": "failed replications",
+   "apa": "Yap, S. C. Y., Wortman, J., Anusic, I., Baker, S. G., Scherer, L. D., Donnellan, M. B., & Lucas, R. E. (2017). The effect of mood on judgments of subjective well-being: Nine tests of the judgment model. Journal of Personality and Social Psychology, 113(6), 939–961.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0032124",
+   "tier": 1,
+   "role": "large-scale null",
+   "apa": "Lucas, R. E., & Lawless, N. M. (2013). Does life seem better on a sunny day? Examining the association between daily weather conditions and life satisfaction judgments. Journal of Personality and Social Psychology, 104(5), 872–884.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/rev0000394",
+   "tier": 1,
+   "role": "review",
+   "apa": "Faul, L., & LaBar, K. S. (2023). Mood-congruent memory revisited. Psychological Review, 130(6), 1421–1456.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/a0032124",
+   "why": "Open-access, large and readable"
+  },
+  {
+   "doi": "10.1037/pspp0000115",
+   "why": "Open-access replications"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Yap et al. (2017) abstract truncated: confirm overall conclusion from full text",
+   "Schwarz & Clore (1983) abstract returned only a French summary: read full text before describing the weather study",
+   "Search for a meta-analysis of mood effects on consumer product evaluation"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

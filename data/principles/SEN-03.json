@@ -1,0 +1,240 @@
+{
+ "id": "SEN-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Music That Matches",
+  "display_subtitle": "French music, French wine",
+  "scientific_name": "Musical fit / music congruence effects",
+  "aliases": [
+   "music congruence",
+   "musical fit",
+   "in-store music and product choice"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-02",
+    "name": "Music tempo",
+    "relationship": "Speed rather than style."
+   },
+   {
+    "id": "INF-09",
+    "name": "Pre-suasion / attentional priming",
+    "relationship": "Music may act as a prime that activates related knowledge."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Play accordion music by the wine shelf and the French bottles start to sell.",
+  "plain_definition": "Music with strong associations, such as a national style, can bring related ideas to mind and nudge people toward matching products, often without their noticing.",
+  "technical_definition": "The effect of background music whose associations are congruent with a product attribute (e.g. country of origin) on product choice, attributed to the activation of related knowledge.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Music with strong national associations can activate related knowledge in memory, which makes matching products come to mind and feel right.",
+  "sources": [
+   "10.1037/0021-9010.84.2.271"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0021-9010.84.2.271",
+  "headline": "The wine-shelf experiment",
+  "who_when": "North, Hargreaves & McKendrick, Journal of Applied Psychology, 1999 (first reported in Nature, 1997)",
+  "what_they_did": "Over two weeks, played stereotypically French or German music on alternate days next to an in-store display of French and German wines.",
+  "what_they_found": [
+   "French music led French wines to outsell German ones; German music had the opposite effect.",
+   "In a questionnaire, customers seemed unaware that the music had influenced their choices."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Number of bottles sold (the sample was small) and the questionnaire response rate."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1038/36484",
+   "short_name": "The Nature report",
+   "who_when": "North, Hargreaves & McKendrick, Nature, 1997",
+   "setting": "UK supermarket",
+   "design": "Short report of the same wine study",
+   "finding": "UNVERIFIED (no abstract): brief report of the in-store music and wine-choice study.",
+   "provenance": "unverified-memory",
+   "action": "Same data as the 1999 paper; cite one, not both, as independent evidence."
+  },
+  {
+   "doi": "10.1016/s0022-4359(01)00042-2",
+   "short_name": "Scent and music together",
+   "who_when": "Mattila & Wirtz, Journal of Retailing, 2001",
+   "setting": "Retail store",
+   "design": "Field experiment combining music and scent",
+   "finding": "UNVERIFIED (no abstract available). Often reported as: congruent combinations of scent and music improve evaluations and impulse buying.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "short_name": "Music in general",
+   "who_when": "Roschk, Loureiro & Breitsohl, Journal of Retailing, 2017",
+   "setting": "Retail and service settings",
+   "design": "Meta-analysis",
+   "finding": "Environments with music present produce higher pleasure, satisfaction and behavioural-intention ratings than those without; effects vary significantly between studies.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "66 studies, 135 effects",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Supports music effects in general; does not test congruence."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "The wine study ran for 2 weeks, alternating French and German music day by day",
+   "doi": "10.1037/0021-9010.84.2.271",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The music has strong, unambiguous associations with the product attribute (here, nationality)",
+    "doi": "10.1037/0021-9010.84.2.271",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Unknown: no independent replication of the product-choice effect was found in this check",
+    "doi": "10.1037/0021-9010.84.2.271",
+    "provenance": "editorial"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Shops can steer us to any product with the right soundtrack.",
+   "reality": "The key evidence is one field study of two wine categories with very distinctive national music.",
+   "doi": "10.1037/0021-9010.84.2.271",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Italian music in an Italian restaurant",
+   "Classical music in a wine shop"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Choosing playlists that fit a product theme or brand"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice the soundtrack, and ask whether it is pointing you at a particular shelf."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "The original authors themselves raised the ethics of influence that customers do not notice; it is lawful.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C (below B): the product-choice effect rests on one field study by one group (reported in Nature 1997 and JAP 1999). No independent replication was found, so the ≥2 independent studies needed for B are not met. The general music meta-analysis does not test congruence.",
+  "grade_for_readers": "A memorable and plausible finding that has not been widely repeated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "single-group evidence"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2016.10.001"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Has the wine-and-music finding been independently replicated with larger samples?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0021-9010.84.2.271",
+   "apa": "North, A. C., Hargreaves, D. J., & McKendrick, J. (1999). The influence of in-store music on wine selections. Journal of Applied Psychology, 84(2), 271–276.",
+   "tier": 1,
+   "role": "origin (field study)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/36484",
+   "apa": "North, A. C., Hargreaves, D. J., & McKendrick, J. (1997). In-store music affects product choice. Nature, 390(6656), 132–132.",
+   "tier": 1,
+   "role": "origin (short report)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; same data as 1999 paper"
+  },
+  {
+   "doi": "10.1016/s0022-4359(01)00042-2",
+   "apa": "Mattila, A. S., & Wirtz, J. (2001). Congruency of scent and music as a driver of in-store evaluations and behavior. Journal of Retailing, 77(2), 273–289.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "apa": "Roschk, H., Loureiro, S. M. C., & Breitsohl, J. (2017). Calibrating 30 Years of Experimental Research: A Meta-Analysis of the Atmospheric Effects of Music, Scent, and Color. Journal of Retailing, 93(2), 228–240.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0021-9010.84.2.271",
+   "why": "The original field study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read North et al. (1999) full text: bottle counts and statistical tests.",
+   "Areni & Kim (1993) classical vs Top-40 music in a wine store (Advances in Consumer Research) has no DOI found; check by hand before citing.",
+   "Read Mattila & Wirtz (2001) full text.",
+   "Search further for independent replications of musical-fit effects on product choice."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

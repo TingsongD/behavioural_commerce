@@ -1,0 +1,262 @@
+{
+ "id": "SEN-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Tempo Trick",
+  "display_subtitle": "Does slow music really make us linger and spend?",
+  "scientific_name": "Background music tempo effects",
+  "aliases": [
+   "music tempo",
+   "slow music effect",
+   "in-store music tempo"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-01",
+    "name": "Store atmosphere",
+    "relationship": "Music tempo is one atmospheric cue."
+   },
+   {
+    "id": "SEN-03",
+    "name": "Music congruence",
+    "relationship": "The style of music, rather than its speed."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A classic finding says slow music slows shoppers down and lifts sales, but later studies suggest the story is less simple.",
+  "plain_definition": "The speed of background music may change how fast people walk, eat and shop, and so how much they buy.",
+  "technical_definition": "Effects of the tempo (beats per minute) of ambient background music on in-store traffic pace, dwell time and spending.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "One idea is that people unconsciously fall into step with the music's pace; another is that tempo changes arousal and mood. Later research suggests that whether people like the music may matter more than its speed.",
+  "sources": [
+   "10.1177/002224298204600313",
+   "10.1002/mar.10043"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224298204600313",
+  "headline": "Slow music in the supermarket",
+  "who_when": "Ronald Milliman, Journal of Marketing, 1982",
+  "what_they_did": "Varied the tempo of background music in a supermarket and measured shopper pace and sales.",
+  "what_they_found": [
+   "Music tempo significantly affected the pace of in-store traffic flow and dollar sales volume."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Store details, duration, sample size and the size of the sales difference (often quoted from memory as ~38%; not verified)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/209068",
+   "short_name": "Slow music at dinner",
+   "who_when": "Ronald Milliman, Journal of Consumer Research, 1986",
+   "setting": "Restaurant",
+   "design": "Field study varying music tempo",
+   "finding": "Music tempo significantly affected purchases, length of stay and other variables.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Same author, same direction, a different setting."
+  },
+  {
+   "doi": "10.1002/mar.10043",
+   "short_name": "It's the taste, not the tempo",
+   "who_when": "Caldwell & Hibbert, Psychology & Marketing, 2002",
+   "setting": "Restaurant",
+   "design": "Field study of tempo and musical preference",
+   "finding": "Musical preference explained time spent dining better than tempo did. Time spent was the strongest predictor of money spent. Tempo had no significant effect on enjoyment or future intentions.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A key qualification: liking the music matters more than its speed."
+  },
+  {
+   "doi": "10.1007/s11002-011-9156-z",
+   "short_name": "Tempo and mode together",
+   "who_when": "Knoeferle, Spangenberg, Herrmann & Landwehr, Marketing Letters, 2012",
+   "setting": "Retail store",
+   "design": "Field experiment (per title) on tempo and musical mode",
+   "finding": "UNVERIFIED (no abstract available). The title reports an interactive effect of tempo and mode on in-store sales, implying tempo alone does not have a simple effect.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required before any use in the book."
+  },
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "short_name": "The meta-analytic picture",
+   "who_when": "Roschk, Loureiro & Breitsohl, Journal of Retailing, 2017",
+   "setting": "Retail and service settings",
+   "design": "Meta-analysis of music, scent and colour",
+   "finding": "Environments with music present produce higher pleasure, satisfaction and behavioural-intention ratings than environments without music; effects are small to medium and vary between studies.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "66 studies, 135 effects, N = 15,621",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Supports music effects in general, not tempo specifically."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 66 studies and 135 effects (N = 15,621) found that shops with music or scent produce higher pleasure, satisfaction and behavioural-intention ratings than shops without",
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Music effects tended to be stronger in service settings (such as restaurants) than in retail",
+    "doi": "10.1016/j.jretai.2016.10.001",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "When musical preference is accounted for, tempo had no significant effect on enjoyment or future intentions in a restaurant study",
+    "doi": "10.1002/mar.10043",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Slow music reliably makes people spend more.",
+   "reality": "The classic evidence comes from two field studies by one author. A later restaurant study found that music preference, not tempo, explained dining time, and tempo did not affect enjoyment or intentions.",
+   "doi": [
+    "10.1177/002224298204600313",
+    "10.1002/mar.10043"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Mellow playlists in supermarkets",
+   "Fast, loud music in fast-food outlets at peak times"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Matching playlist tempo to the desired pace of the store or restaurant"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Shop with a list and a time limit."
+  ],
+  "evidence_note": "Not tested in these studies."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Background music is lawful and transparent.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting field evidence exists (Milliman 1982, 1986, same author), but a later field study found tempo effects non-significant once musical preference was considered, and tempo appears to interact with other features. The meta-analysis supports music presence in general, not tempo specifically.",
+  "grade_for_readers": "Plausible and famous, but the evidence for tempo itself is thin and mixed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B/C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "mixed field evidence"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2016.10.001"
+  ],
+  "replications": [
+   "10.1002/mar.10043"
+  ],
+  "open_questions": [
+   "Is there a tempo-specific meta-analysis with bias correction? (Garlin & Owen, 2006, 10.1016/j.jbusres.2006.01.013, exists but its abstract was unavailable.)"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224298204600313",
+   "apa": "Milliman, R. E. (1982). Using Background Music to Affect the Behavior of Supermarket Shoppers. Journal of Marketing, 46(3), 86–91.",
+   "tier": 1,
+   "role": "origin (field study)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209068",
+   "apa": "Milliman, R. E. (1986). The Influence of Background Music on the Behavior of Restaurant Patrons. Journal of Consumer Research, 13(2), 286.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.10043",
+   "apa": "Caldwell, C., & Hibbert, S. A. (2002). The influence of music tempo and musical preference on restaurant patrons' behavior. Psychology & Marketing, 19(11), 895–917.",
+   "tier": 1,
+   "role": "field study / qualification",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11002-011-9156-z",
+   "apa": "Knoferle, K. M., Spangenberg, E. R., Herrmann, A., & Landwehr, J. R. (2012). It is all in the mix: The interactive effect of music tempo and mode on in-store sales. Marketing Letters, 23(1), 325–337.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "apa": "Roschk, H., Loureiro, S. M. C., & Breitsohl, J. (2017). Calibrating 30 Years of Experimental Research: A Meta-Analysis of the Atmospheric Effects of Music, Scent, and Color. Journal of Retailing, 93(2), 228–240.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "why": "Open-access overview of music, scent and colour effects"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Milliman (1982) full text for the size of the sales effect before quoting any percentage.",
+   "Read Knoeferle et al. (2012) full text: confirm the tempo × mode finding.",
+   "Garlin & Owen (2006) meta-analysis of background music in retail: obtain full text and check whether it isolates tempo."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

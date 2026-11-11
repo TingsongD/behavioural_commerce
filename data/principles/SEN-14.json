@@ -1,0 +1,251 @@
+{
+ "id": "SEN-14",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Eating With Your Eyes",
+  "display_subtitle": "Why food photos make you hungry",
+  "scientific_name": "Food cue reactivity (visual food cues)",
+  "aliases": [
+   "food cue reactivity",
+   "visual food cues",
+   "food images and appetite",
+   "cue-induced craving"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Sensory & environment",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "MOT-08",
+    "name": "Reward prediction error",
+    "relationship": "Food cues engage reward learning."
+   },
+   {
+    "id": "SEN-04",
+    "name": "Ambient scent",
+    "relationship": "Smell is another food cue; visual cues had stronger effects."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Seeing tempting food, even in a picture, sparks craving, and craving predicts eating more.",
+  "plain_definition": "Pictures and videos of food can trigger the brain's reward responses and cravings, which in turn predict how much people eat and whether they gain weight.",
+  "technical_definition": "Conditioned physiological, neural and subjective responses (cue reactivity and craving) to food-related cues, which prospectively predict eating behaviour and weight outcomes.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Learning-based models treat cue reactivity and craving as conditioned responses: we learn that the sight of certain foods predicts reward, so seeing them triggers wanting.",
+  "sources": [
+   "10.1111/obr.12354"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/s1053-8119(03)00191-5",
+  "headline": "High-calorie foods light up the brain",
+  "who_when": "Killgore et al., NeuroImage, 2003",
+  "what_they_did": "fMRI study in which participants viewed images of high- versus low-calorie foods (per title).",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): often reported as greater activation of reward-related cortical and limbic regions for high-calorie food images."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything; the abstract was not available."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/obr.12354",
+   "short_name": "Craving predicts eating",
+   "who_when": "Boswell & Kober, Obesity Reviews, 2016",
+   "setting": "Lab and prospective studies",
+   "design": "Meta-analysis",
+   "finding": "Food cue reactivity and craving had a medium effect on eating and weight outcomes (r = 0.33, about 11% of variance). Visual cues (pictures, videos) had effects similar to real food and stronger than smells.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "69 statistics, 45 reports, 3,292 participants",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "r = 0.33",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1016/j.neuroimage.2010.11.055",
+   "short_name": "Brain meta-analysis",
+   "who_when": "van der Laan, de Ridder, Viergever & Smeets, NeuroImage, 2011",
+   "setting": "fMRI studies",
+   "design": "Meta-analysis (ALE) of neural responses to visual food cues",
+   "finding": "UNVERIFIED (no abstract available): meta-analysis of brain regions activated by viewing food images.",
+   "provenance": "unverified-memory",
+   "action": "Read full text (open access)."
+  },
+  {
+   "doi": "10.1016/j.neuroimage.2014.09.069",
+   "short_name": "Children and adolescents",
+   "who_when": "van Meer et al., NeuroImage, 2015",
+   "setting": "fMRI studies in youth",
+   "design": "ALE meta-analysis",
+   "finding": "UNVERIFIED (no abstract available): neural correlates of food viewing in children and adolescents.",
+   "provenance": "unverified-memory",
+   "action": "Read full text (open access)."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 45 reports and 3,292 participants, food cue reactivity and craving predicted eating and weight gain (r = 0.33, about 11% of variance)",
+   "doi": "10.1111/obr.12354",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Food pictures and videos had effects similar to real food exposure and stronger than smells",
+   "doi": "10.1111/obr.12354",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Visual cues (pictures, videos) vs olfactory cues",
+    "doi": "10.1111/obr.12354",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Effect sizes did not differ significantly by body mass index, age or dietary restraint",
+    "doi": "10.1111/obr.12354",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Only real food, not pictures of it, triggers cravings.",
+   "reality": "Visual food cues were associated with effects similar to real food exposure.",
+   "doi": "10.1111/obr.12354",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Food-delivery apps with glossy photos",
+   "Fast-food billboards",
+   "Cooking videos on social media"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "High-quality food photography in menus and apps"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Turn off food-app notifications when you're trying to cut back."
+  ],
+  "evidence_note": "Not tested in these studies."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Some jurisdictions restrict advertising of foods high in fat, sugar or salt, especially to children; check current rules before stating specifics.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one behavioural meta-analysis (Boswell & Kober 2016) plus neural meta-analyses (abstracts unavailable). Not A: no bias-corrected estimate reported in the abstract and no commerce field study found.",
+  "grade_for_readers": "Good evidence that food cues spark craving and eating; less is known about advertising effects on sales.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A/B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied"
+   }
+  ],
+  "meta_analyses": [
+   "10.1111/obr.12354",
+   "10.1016/j.neuroimage.2010.11.055",
+   "10.1016/j.neuroimage.2014.09.069"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do food images in apps and ads change actual orders in field experiments?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/s1053-8119(03)00191-5",
+   "apa": "Killgore, W. D., Young, A. D., Femia, L. A., Bogorodzki, P., Rogowska, J., & Yurgelun-Todd, D. A. (2003). Cortical and limbic activation during viewing of high- versus low-calorie foods. NeuroImage, 19(4), 1381–1394.",
+   "tier": 1,
+   "role": "origin (fMRI)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; finding unverified"
+  },
+  {
+   "doi": "10.1111/obr.12354",
+   "apa": "Boswell, R. G., & Kober, H. (2016). Food cue reactivity and craving predict eating and weight gain: a meta‐analytic review. Obesity Reviews, 17(2), 159–177.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.neuroimage.2010.11.055",
+   "apa": "van der Laan, L. N., de Ridder, D. T. D., Viergever, M. A., & Smeets, P. A. M. (2011). The first taste is always with the eyes: A meta-analysis on the neural correlates of processing visual food cues. NeuroImage, 55(1), 296–303.",
+   "tier": 1,
+   "role": "meta-analysis (neural)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract"
+  },
+  {
+   "doi": "10.1016/j.neuroimage.2014.09.069",
+   "apa": "van Meer, F., van der Laan, L. N., Adan, R. A. H., Viergever, M. A., & Smeets, P. A. M. (2015). What you see is what you eat: An ALE meta-analysis of the neural correlates of food viewing in children and adolescents. NeuroImage, 104, 35–43.",
+   "tier": 1,
+   "role": "meta-analysis (neural)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1111/obr.12354",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Killgore et al. (2003): no abstract; classic-study description is from memory and must be checked against the full text.",
+   "Read van der Laan et al. (2011) and van Meer et al. (2015) full texts (open access).",
+   "Section kept as Health: no Tier 1 commerce-setting study was checked; search for food-image effects on online food orders."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

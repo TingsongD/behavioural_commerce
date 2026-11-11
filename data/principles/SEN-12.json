@@ -1,0 +1,293 @@
+{
+ "id": "SEN-12",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Tall Glasses and Big Packs",
+  "display_subtitle": "How shape and size fool the eye, and the stomach",
+  "scientific_name": "Package shape and size effects on volume perception and consumption",
+  "aliases": [
+   "elongation bias",
+   "package size effect",
+   "portion size effect",
+   "volume perception"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-07",
+    "name": "Crossmodal correspondences",
+    "relationship": "Packaging also signals flavour via colour and sound."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We judge how much is in a container mostly by its height, and we eat more when portions and packs are bigger.",
+  "plain_definition": "Tall, thin containers look like they hold more than short, wide ones of the same volume. Separately, bigger portions and packages lead people to eat more.",
+  "technical_definition": "Systematic biases in volume and area judgments driven by salient dimensions (e.g. height, elongation, attention-grabbing shapes), and the effect of portion, package and tableware size on quantities selected and consumed.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "People use a simple visual rule, height, to judge volume, and adjust insufficiently for the other dimensions. Shapes that attract more attention also seem bigger. With larger portions, people tend to eat more, though the effect levels off as portions grow.",
+  "sources": [
+   "10.1177/002224379903600302",
+   "10.1086/422117",
+   "10.1509/jm.12.0303"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224379903600302",
+  "headline": "Can the eye fool the stomach?",
+  "who_when": "Priya Raghubir and Aradhna Krishna, Journal of Marketing Research, 1999",
+  "what_they_did": "Seven laboratory experiments on how container shape affects perceived volume and consumption.",
+  "what_they_found": [
+   "Container height is a 'vital dimension' that people use to judge volume.",
+   "Perceived consumption is inversely related to height: drinking from a tall container feels like less.",
+   "That lower perceived consumption increased actual consumption."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Stimuli and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jm.12.0303",
+   "short_name": "Double the portion, +35%",
+   "who_when": "Zlatevska, Dubelaar & Holden, Journal of Marketing, 2014",
+   "setting": "Food consumption studies",
+   "design": "Meta-analysis",
+   "finding": "Doubling portion size increases consumption by 35% on average; the effect is curvilinear and weaker among children, women and overweight people, for non-snack foods, and when more attention is paid to eating.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "35% more consumed for a doubling of portion size",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1002/14651858.cd011045.pub2",
+   "short_name": "Cochrane review",
+   "who_when": "Hollands et al., Cochrane Database of Systematic Reviews, 2015",
+   "setting": "Lab and field RCTs",
+   "design": "Systematic review and meta-analysis of 72 studies",
+   "finding": "Larger portion, package or tableware sizes increased food consumption (SMD 0.38), with moderate-quality evidence, in children (SMD 0.21) and adults (SMD 0.46). Most included studies were at unclear or high risk of bias.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "86 comparisons from 58 studies (6603 participants)",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "SMD 0.38 overall",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1086/422117",
+   "short_name": "Eye-catching shapes look bigger",
+   "who_when": "Folkes & Matta, Journal of Consumer Research, 2004",
+   "setting": "Lab",
+   "design": "Series of experiments",
+   "finding": "Package shapes that attract more attention are perceived to contain more; habituation to an unusual container or a disliked content can reduce the effect.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1287/mksc.20.4.405.9756",
+   "short_name": "Pizzas: π or square?",
+   "who_when": "Krider, Raghubir & Krishna, Marketing Science, 2001",
+   "setting": "Lab",
+   "design": "Psychophysical model and tests",
+   "finding": "Consumers compare areas using one salient dimension and adjust insufficiently, producing shape- and size-related biases.",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Doubling portion size increases consumption by 35% on average (meta-analysis)",
+   "doi": "10.1509/jm.12.0303",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 86 comparisons from 58 studies (6603 participants), larger portions, packages or tableware increased food consumption (SMD 0.38)",
+   "doi": "10.1002/14651858.cd011045.pub2",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Reducing exposure to larger sizes across the whole diet could cut average daily energy intake by 144 to 228 kcal in the UK (8.5% to 13.5%), if sustained",
+   "doi": "10.1002/14651858.cd011045.pub2",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Snack foods (portion-size effect)",
+    "doi": "10.1509/jm.12.0303",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Adults (SMD 0.46) more than children (SMD 0.21)",
+    "doi": "10.1002/14651858.cd011045.pub2",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Portions become very large: the effect is curvilinear and diminishes",
+    "doi": "10.1509/jm.12.0303",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People pay more attention to the food being eaten",
+    "doi": "10.1509/jm.12.0303",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People are habituated to an unusual container",
+    "doi": "10.1086/422117",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The famous 'bottomless bowl' and plate-size studies prove package size drives eating.",
+   "reality": "Many of the most-cited studies in this area are by Brian Wansink, several of whose papers have been retracted; this record relies instead on non-Wansink experiments and on meta-analyses, which still find a portion-size effect (but most included studies were at unclear or high risk of bias).",
+   "doi": [
+    "10.1509/jm.12.0303",
+    "10.1002/14651858.cd011045.pub2"
+   ],
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Tall, slim shampoo bottles",
+   "Family-size snack bags",
+   "Wide tumblers vs tall highball glasses"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Elongated packaging to look larger on shelf",
+   "Larger default portion sizes"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare unit prices and stated volumes, not package size.",
+   "Serve snacks into a bowl rather than eating from a large pack."
+  ],
+  "evidence_note": "Not tested in these studies."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "'Slack fill' (packages larger than their contents need) is regulated in some jurisdictions; check local rules before stating specifics.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (Zlatevska et al. 2014; Hollands et al. 2015) plus independent experiments on shape biases. Not A: Cochrane rates evidence moderate quality with most studies at unclear/high risk of bias, and many primary studies in this literature are by an author with retracted work.",
+  "grade_for_readers": "Good evidence for both shape illusions and portion-size effects, with some caution about study quality.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory; Wansink caveats"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "re-sourced to non-Wansink experiments and meta-analyses"
+   }
+  ],
+  "meta_analyses": [
+   "10.1509/jm.12.0303",
+   "10.1002/14651858.cd011045.pub2"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How much do the meta-analytic estimates change when Wansink-authored studies are excluded?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224379903600302",
+   "apa": "Raghubir, P., & Krishna, A. (1999). Vital Dimensions in Volume Perception: Can the Eye Fool the Stomach? Journal of Marketing Research, 36(3), 313–326.",
+   "tier": 1,
+   "role": "origin (experiments)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.12.0303",
+   "apa": "Zlatevska, N., Dubelaar, C., & Holden, S. S. (2014). Sizing up the Effect of Portion Size on Consumption: A Meta-Analytic Review. Journal of Marketing, 78(3), 140–154.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/14651858.cd011045.pub2",
+   "apa": "Hollands, G. J., Shemilt, I., Marteau, T. M., Jebb, S. A., Lewis, H. B., Wei, Y., Higgins, J. P. T., & Ogilvie, D. (2015). Portion, package or tableware size for changing selection and consumption of food, alcohol and tobacco. Cochrane Database of Systematic Reviews, 2018(11).",
+   "tier": 1,
+   "role": "meta-analysis (Cochrane)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/422117",
+   "apa": "Folkes, V., & Matta, S. (2004). The Effect of Package Shape on Consumers' Judgments of Product Volume: Attention as a Mental Contaminant. Journal of Consumer Research, 31(2), 390–401.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.20.4.405.9756",
+   "apa": "Krider, R. E., Raghubir, P., & Krishna, A. (2001). Pizzas: π or Square? Psychophysical Biases in Area Comparisons. Marketing Science, 20(4), 405–425.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/14651858.cd011045.pub2",
+   "why": "Open-access Cochrane review"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Wansink (1996) 10.1177/002224299606000301 and Wansink & van Ittersum (2003) 10.1086/378621 were checked: not flagged as retracted by oa.py, but deliberately not used because of the author's retractions and established data problems. Check Retraction Watch for any notices.",
+   "Check whether Zlatevska et al. (2014) and Hollands et al. (2015) include retracted Wansink studies and whether results hold without them.",
+   "Cochrane metadata lists volume '2018(11)' from Crossref; confirm the correct citation form (CD011045.pub2)."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "SEN-11",
+ "term": "Gruen transfer",
+ "decision": "excluded",
+ "reason": "Attributed term (after architect Victor Gruen) popularised in trade and media sources (Underhill 1999; an Australian TV show of the same name). No Tier 1 empirical study defining or testing a 'Gruen transfer' (disorienting layouts switching shoppers to impulse mode) was found. Related peer-reviewed findings on path length and unplanned purchasing are covered by SEN-10.",
+ "searched": [
+  "Gruen transfer",
+  "Gruen effect shopping mall",
+  "store layout disorientation impulse buying",
+  "Gruen transfer shopping mall disorientation (Crossref)"
+ ],
+ "covered_by": [
+  "SEN-10"
+ ],
+ "checked": "2026-11-11"
+}

@@ -1,0 +1,338 @@
+{
+ "id": "EMO-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fast Brain, Slow Brain",
+  "display_subtitle": "Why a quick gut answer often beats careful thought to the finish line",
+  "scientific_name": "Dual-process theory (Type 1 / Type 2 processing)",
+  "aliases": [
+   "System 1 / System 2",
+   "dual-system theory",
+   "intuitive vs deliberative thinking",
+   "default-interventionist model"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-04",
+    "name": "Affect heuristic",
+    "relationship": "A Type 1 shortcut: feelings stand in for a judgment."
+   },
+   {
+    "id": "ATT-05",
+    "name": "Cognitive load",
+    "relationship": "Loading working memory is the standard way of blocking Type 2 thinking in experiments."
+   },
+   {
+    "id": "PER-01",
+    "name": "Elaboration Likelihood Model",
+    "relationship": "A persuasion-specific dual-process model."
+   },
+   {
+    "id": "PER-02",
+    "name": "Heuristic–Systematic Model",
+    "relationship": "Another persuasion-specific dual-process model."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Your mind has a fast, automatic mode that produces an answer instantly and a slow, effortful mode that can check it, but only if you have the time and spare mental capacity.",
+  "plain_definition": "Psychologists distinguish quick, intuitive thinking that happens on its own from slower, deliberate reasoning that takes effort and working memory. The fast mode supplies a default answer; the slow mode can override it, but it often doesn't bother, especially when we are busy, tired or rushed.",
+  "technical_definition": "A family of theories proposing two types of processing: Type 1 processes are rapid and autonomous and yield default responses; Type 2 processes support hypothetical thinking, load heavily on working memory, and can intervene on Type 1 defaults (Evans & Stanovich, 2013). 'System 1/System 2' is the popular label.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "In the version defended by Evans and Stanovich (2013), fast autonomous processes produce a default response unless slower, working-memory-hungry reasoning steps in. When processing resources are scarce, the default wins: in Shiv and Fedorikhin's (1999) experiments, people under limited processing resources were more likely to pick the option that felt good (chocolate cake) over the one that their reasoning favoured (fruit salad).",
+  "sources": [
+   "10.1177/1745691612460685",
+   "10.1086/209563"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209563",
+  "headline": "Chocolate cake versus fruit salad",
+  "who_when": "Baba Shiv and Alexander Fedorikhin, Journal of Consumer Research, 1999",
+  "what_they_did": "Two experiments in which people chose between chocolate cake (more intense positive feelings, less favourable thoughts) and fruit salad (the reverse), while the processing resources available to them were varied.",
+  "what_they_found": [
+   "When processing resources were limited, spontaneous feelings had more impact on choice than reasoned thoughts, so people were more likely to choose the cake.",
+   "When more processing resources were available, the reasoned considerations carried more weight."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The exact load manipulation (often reported as memorising a long vs short number) and choice shares; these are not in the abstract."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1745691612460685",
+   "short_name": "The defence of the theory",
+   "who_when": "Evans & Stanovich, Perspectives on Psychological Science, 2013",
+   "setting": "Theoretical review",
+   "design": "Review answering five main lines of criticism of dual-process theories",
+   "finding": "Agrees some criticisms have force against some versions, but argues they are overstated; proposes that Type 2 processing is defined by hypothetical thinking and heavy working-memory load.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The best single statement of what the theory claims, and what it does not."
+  },
+  {
+   "doi": "10.1509/jm.12.0338",
+   "short_name": "Deals switch off deliberation",
+   "who_when": "Aydinli, Bertini & Lambrecht, Journal of Marketing, 2014",
+   "setting": "Daily-deal website and lab",
+   "design": "Field data from a large daily-deal company plus four controlled experiments",
+   "finding": "Price promotions lowered consumers' motivation to think hard, so choices were guided more by affect than by detailed information processing.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A real-market example of discounts nudging shoppers into the fast mode."
+  },
+  {
+   "doi": "10.1257/089533005775196732",
+   "short_name": "The bat-and-ball test",
+   "who_when": "Frederick, Journal of Economic Perspectives, 2005",
+   "setting": "Survey and decision tasks",
+   "design": "Introduces a three-item Cognitive Reflection Test (CRT)",
+   "finding": "The ability or disposition to resist the first answer that comes to mind predicts time and risk preferences.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Gives readers a way to experience the two modes for themselves."
+  },
+  {
+   "doi": "10.1177/1745691617693624",
+   "short_name": "A big replication of 'intuitive cooperation'",
+   "who_when": "Bouwmeester et al., Perspectives on Psychological Science, 2017",
+   "setting": "21 labs, public-goods game",
+   "design": "Registered Replication Report of Rand, Greene & Nowak (2012) Study 7",
+   "finding": "Pooling 21 preregistered replications, the intent-to-treat analysis found a difference in contributions of -0.37 percentage points, versus 8.6 points in the original data; the authors conclude the results are consistent with selection biases and the absence of a causal effect of time pressure on cooperation.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "-0.37 percentage-point difference in the replication vs 8.6 points originally",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Shows that bold predictions drawn from dual-process thinking do not always hold up."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "The Cognitive Reflection Test that made 'fast vs slow' thinking famous has just three items",
+   "doi": "10.1257/089533005775196732",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 21 preregistered replications, forcing quick decisions changed cooperation by -0.37 percentage points, versus 8.6 points in the original study",
+   "doi": "10.1177/1745691617693624",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Processing resources are limited (distraction, cognitive load), so the fast affective response drives choice",
+    "doi": "10.1086/209563",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A price promotion makes the purchase feel less consequential, lowering the motivation to deliberate",
+    "doi": "10.1509/jm.12.0338",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "When people have ample processing resources, reasoned considerations weigh more heavily",
+    "doi": "10.1086/209563",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Critics argue the 'two systems' are not cleanly separable and that intuitive and deliberate judgments follow common rules",
+    "doi": "10.1037/a0020762",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "We literally have two separate brains or systems, a 'System 1' and a 'System 2'.",
+   "reality": "Even the theory's defenders describe types of processing, not two physical systems, and critics question whether the processes can be cleanly split in two.",
+   "doi": [
+    "10.1177/1745691612460685",
+    "10.1111/j.1745-6924.2009.01164.x"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Gut decisions are always worse than deliberate ones.",
+   "reality": "Critics argue intuitive and deliberate judgments can rest on the very same rules; the theory does not say intuition is always wrong.",
+   "doi": "10.1037/a0020762",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Making people decide quickly reveals their 'intuitive' good nature and makes them more cooperative.",
+   "reality": "A 21-lab Registered Replication Report found no causal effect of time pressure on cooperation (-0.37 vs 8.6 percentage points originally).",
+   "doi": "10.1177/1745691617693624",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Grabbing a snack at the checkout when you're tired",
+   "Clicking 'Buy now' on a flash sale without comparing prices",
+   "Getting the bat-and-ball puzzle wrong at first"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Simplifying checkout so that no deliberate thought is needed",
+   "Using promotions that make a purchase feel low-stakes (supported by Aydinli et al., 2014)",
+   "Giving detailed specifications for high-stakes purchases where buyers deliberate"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "For bigger purchases, add a deliberate pause: sleep on it or write down your reasons.",
+   "Avoid important shopping decisions when you're rushed, distracted or exhausted.",
+   "Treat a deal as a reason to look more closely, not less."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Dual-process thinking is a framework, not a tactic. Designing for 'System 1' becomes a concern when it is used to stop people noticing costs (see sludge and dark-pattern entries).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence exists (Shiv & Fedorikhin 1999; Aydinli et al. 2014), but this is a contested framework rather than a single effect (Keren & Schul 2009; Kruglanski & Gigerenzer 2011), and a 21-lab RRR found no causal effect for one high-profile dual-process prediction (time pressure increases cooperation).",
+  "grade_for_readers": "Useful way of thinking with good supporting studies, but scientists still argue about whether 'two systems' is the right description.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "P/A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/1745691617693624"
+  ],
+  "open_questions": [
+   "Are Type 1 and Type 2 really distinct types, or ends of a continuum?",
+   "Which specific consumer predictions of the framework survive preregistered tests?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/1745691612460685",
+   "tier": 1,
+   "role": "origin / defining review",
+   "apa": "Evans, J. S. B. T., & Stanovich, K. E. (2013). Dual-Process Theories of Higher Cognition. Perspectives on Psychological Science, 8(3), 223–241.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209563",
+   "tier": 1,
+   "role": "classic commerce experiment",
+   "apa": "Shiv, B., & Fedorikhin, A. (1999). Heart and Mind in Conflict: the Interplay of Affect and Cognition in Consumer Decision Making. Journal of Consumer Research, 26(3), 278–292.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.12.0338",
+   "tier": 1,
+   "role": "field data + experiments",
+   "apa": "Aydinli, A., Bertini, M., & Lambrecht, A. (2014). Price Promotion for Emotional Impact. Journal of Marketing, 78(4), 80–96.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/089533005775196732",
+   "tier": 1,
+   "role": "measure",
+   "apa": "Frederick, S. (2005). Cognitive Reflection and Decision Making. Journal of Economic Perspectives, 19(4), 25–42.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1745-6924.2009.01164.x",
+   "tier": 1,
+   "role": "critique",
+   "apa": "Keren, G., & Schul, Y. (2009). Two Is Not Always Better Than One. Perspectives on Psychological Science, 4(6), 533–550.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0020762",
+   "tier": 1,
+   "role": "critique",
+   "apa": "Kruglanski, A. W., & Gigerenzer, G. (2011). Intuitive and deliberate judgments are based on common principles. Psychological Review, 118(1), 97–109.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "notices": [
+    "correction"
+   ]
+  },
+  {
+   "doi": "10.1177/1745691617693624",
+   "tier": 1,
+   "role": "registered replication report",
+   "apa": "Bouwmeester, S., Verkoeijen, P. P. J. L., Aczel, B., Barbosa, F., Bègue, L., Brañas-Garza, P., Chmura, T. G. H., Cornelissen, G., Døssing, F. S., Espín, A. M., Evans, A. M., Ferreira-Santos, F., Fiedler, S., Flegr, J., Ghaffari, M., Glöckner, A., Goeschl, T., Guo, L., Hauser, O. P. ... Wollbrant, C. E. (2017). Registered Replication Report: Rand, Greene, and Nowak (2012). Perspectives on Psychological Science, 12(3), 527–542.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "isbn": "9780374275631",
+   "apa": "Kahneman, D. (2011). Thinking, fast and slow. Farrar, Straus and Giroux.",
+   "tier": 2,
+   "role": "popular origin of 'System 1/System 2' labels",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": false,
+   "status": "ISBN from memory; not tool-verified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/1745691612460685",
+   "why": "The clearest statement of the theory by its leading proponents"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Shiv & Fedorikhin (1999): load manipulation and choice shares need the full text",
+   "Kahneman (2011) ISBN is from memory (unverified-memory); verify before citing",
+   "Aydinli et al. (2014): extract field-data effect sizes from the full text (open access)"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
