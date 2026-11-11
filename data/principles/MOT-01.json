@@ -1,0 +1,294 @@
+{
+ "id": "MOT-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Home-Stretch Push",
+  "display_subtitle": "Why we speed up when the free coffee is in sight",
+  "scientific_name": "Goal-gradient effect",
+  "aliases": [
+   "goal-gradient hypothesis",
+   "goal gradient",
+   "reward gradient",
+   "purchase acceleration"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-02",
+    "name": "Endowed progress effect",
+    "relationship": "Giving people a head start moves them further along the gradient, so they accelerate sooner."
+   },
+   {
+    "id": "MOT-03",
+    "name": "Small-area hypothesis",
+    "relationship": "Explains how the way progress is displayed changes the shape of the gradient."
+   },
+   {
+    "id": "MOT-21",
+    "name": "Status & tiers",
+    "relationship": "Tier thresholds in loyalty programmes create goal gradients."
+   },
+   {
+    "id": "MOT-20",
+    "name": "Streaks",
+    "relationship": "Another progress-based engagement mechanic."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The closer we get to a reward, the harder we push: one stamp away from a free coffee, we suddenly find reasons to buy coffee.",
+  "plain_definition": "People (and animals) tend to put in more effort as they get closer to a goal. In loyalty programmes this shows up as customers buying more often as they near the free reward.",
+  "technical_definition": "The tendency for effort or response rate to increase as the distance to a goal or reward decreases; in Kivetz, Urminsky & Zheng's (2006) goal-distance model, effort is a function of the proportion of the original distance remaining to the goal.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "The idea comes from behaviourism: animals expend more effort as they approach a reward (Hull's 1930s goal-gradient hypothesis). Kivetz and colleagues proposed that people judge their progress as a proportion: what matters is how much of the original distance is still left. Each step near the end closes a bigger share of what remains, so it feels more worthwhile. Later work showed the gradient is not always a smooth climb: depending on whether people track how far they have come or how far they have to go, motivation can sag in the middle.",
+  "sources": [
+   "10.1509/jmkr.43.1.39",
+   "10.1037/h0072640",
+   "10.1177/0956797611404899"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.43.1.39",
+  "headline": "The coffee-card study",
+  "who_when": "Ran Kivetz, Oleg Urminsky and Yuhuang Zheng, Journal of Marketing Research, 2006",
+  "what_they_did": "Revived a 1930s animal-learning idea (Hull's goal-gradient hypothesis) and tested it on people using a real café reward programme, an online song-rating reward programme, customer data and statistical models.",
+  "what_they_found": [
+   "Members of a real café reward programme bought coffee more often the closer they were to earning a free coffee.",
+   "Web users rating songs for reward certificates visited more often, rated more songs per visit and persisted longer as they approached the reward.",
+   "Customers who accelerated more strongly towards the goal were more likely to stay in the programme and re-engaged faster after a reward."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample sizes, the size of the acceleration (e.g. change in time between purchases) and the café's location, if the book quotes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkr.43.1.39",
+   "short_name": "Café and song-rating reward programmes",
+   "who_when": "Kivetz, Urminsky & Zheng, Journal of Marketing Research, 2006",
+   "setting": "A real café loyalty programme and an online song-rating reward programme",
+   "design": "Field experiments and secondary customer data, analysed with Tobit and logit models",
+   "finding": "Purchase frequency and effort rose as customers approached the reward; a stronger tendency to accelerate predicted greater retention.",
+   "quotable_numbers": [
+    {
+     "fact": "A 12-stamp card with 2 'bonus' stamps was completed faster than a regular 10-stamp card, even though both required 10 purchases",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Shows the effect in everyday spending, not just in the lab."
+  },
+  {
+   "doi": "10.1016/j.jesp.2013.07.003",
+   "short_name": "Giving to charity near the finish line",
+   "who_when": "Cryder, Loewenstein & Seltman, Journal of Experimental Social Psychology, 2013",
+   "setting": "Charitable giving",
+   "design": "UNVERIFIED (no abstract available)",
+   "finding": "UNVERIFIED (no abstract available). Often reported as: people are more willing to donate when a fundraising campaign is close to its target.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required before any use in the book."
+  },
+  {
+   "doi": "10.1177/0956797611404899",
+   "short_name": "Stuck in the middle",
+   "who_when": "Bonezzi, Brendl & De Angelis, Psychological Science, 2011",
+   "setting": "Laboratory experiments",
+   "design": "Experiments manipulating whether people monitor progress from the start point or from the end point",
+   "finding": "Motivation is not always a steady climb: it can be higher when people are far from or close to the goal and lower about halfway, depending on how progress is monitored.",
+   "why_it_matters_for_readers": "Explains the 'middle slump' many people feel halfway through a goal."
+  },
+  {
+   "doi": "10.1177/10963480231226083",
+   "short_name": "Restaurant reward programmes",
+   "who_when": "Ko & Song, Journal of Hospitality & Tourism Research, 2025",
+   "setting": "Restaurant reward and loyalty programmes",
+   "design": "Numerical simulation of a mathematical model plus experiments",
+   "finding": "Acceleration was stronger after customers passed the middle point of a reward programme, which the authors attribute to prospect-theory loss aversion.",
+   "why_it_matters_for_readers": "Suggests the push is strongest in the second half of a card."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Customers given a 12-stamp coffee card with 2 bonus stamps completed the 10 required purchases faster than customers with a plain 10-stamp card",
+   "doi": "10.1509/jmkr.43.1.39",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 138 randomised studies (N = 19,951), interventions that got people to monitor their goal progress improved goal attainment (d = 0.40)",
+   "doi": "10.1037/bul0000025",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People are close to the reward (the final stamps on a loyalty card)",
+    "doi": "10.1509/jmkr.43.1.39",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Past the middle of a reward programme, when the remaining distance looms large",
+    "doi": "10.1177/10963480231226083",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People are about halfway to the goal; motivation can dip in the middle, depending on whether progress is tracked from the start or from the end",
+    "doi": "10.1177/0956797611404899",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Motivation always rises steadily the closer you get to a goal.",
+   "reality": "Experiments show a 'stuck in the middle' pattern is possible: motivation can be high near the start and near the end, but lower around halfway.",
+   "doi": "10.1177/0956797611404899",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Buying an extra coffee when your card has one stamp left",
+   "Running faster in the last kilometre of a race",
+   "Topping up a basket to reach the next loyalty tier before the deadline"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; the café-programme evidence is from Kivetz et al. (2006)",
+  "points": [
+   "Stamp and points cards with visible progress",
+   "'Only 2 more purchases to your reward' reminders",
+   "Progress bars towards free delivery or the next status tier"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before buying to 'finish the card', ask whether you would make this purchase without the reward.",
+   "Work out what the reward is really worth per purchase: a free coffee after ten is roughly a 9% discount, not a gift."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Showing honest progress towards a real reward is transparent. It becomes manipulative when progress or rewards are misrepresented, or when thresholds are changed after customers have invested.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies supporting a goal gradient (Kivetz et al. 2006 field studies; Ko & Song 2025; Cryder et al. 2013, full text unchecked), with a known moderator (Bonezzi et al. 2011 non-monotonic gradient). No meta-analysis of the goal-gradient effect itself was found, so Route 1 to A is unavailable; only one large field dataset was verified, so Route 2 is unavailable.",
+  "grade_for_readers": "Good evidence, including from a real loyalty programme, but the pattern is not always a smooth climb.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric: no meta-analysis or second large field study verified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/10963480231226083"
+  ],
+  "open_questions": [
+   "Has the café-card acceleration been replicated with large-scale loyalty data from other retailers?",
+   "When does the 'middle slump' outweigh the final push in real programmes?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.43.1.39",
+   "apa": "Kivetz, R., Urminsky, O., & Zheng, Y. (2006). The Goal-Gradient Hypothesis Resurrected: Purchase Acceleration, Illusionary Goal Progress, and Customer Retention. Journal of Marketing Research, 43(1), 39–58.",
+   "tier": 1,
+   "role": "origin (human/consumer test) and field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/h0072640",
+   "apa": "Hull, C. L. (1932). The goal-gradient hypothesis and maze learning. Psychological Review, 39(1), 25–43.",
+   "tier": 1,
+   "role": "historical origin (animal learning)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797611404899",
+   "apa": "Bonezzi, A., Brendl, C. M., & De Angelis, M. (2011). Stuck in the Middle. Psychological Science, 22(5), 607–612.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jesp.2013.07.003",
+   "apa": "Cryder, C. E., Loewenstein, G., & Seltman, H. (2013). Goal gradient in helping behavior. Journal of Experimental Social Psychology, 49(6), 1078–1083.",
+   "tier": 1,
+   "role": "supporting experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1177/10963480231226083",
+   "apa": "Ko, W. L., & Song, T. H. (2025). Nonlinear Reward Gradient Behavior in Customer Reward and Loyalty Programs: Evidence From the Restaurant Industry. Journal of Hospitality & Tourism Research, 49(4), 816–826.",
+   "tier": 1,
+   "role": "supporting study (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000025",
+   "apa": "Harkin, B., Webb, T. L., Chang, B. P. I., Prestwich, A., Conner, M., Kellar, I., Benn, Y., & Sheeran, P. (2016). Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence. Psychological Bulletin, 142(2), 198–229.",
+   "tier": 1,
+   "role": "related meta-analysis (progress monitoring)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.43.1.39",
+   "why": "Open-access original study: readable and full of loyalty-card examples"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Kivetz et al. (2006) full text (open access): extract sample sizes and the size of the purchase acceleration before quoting any figure",
+   "Cryder, Loewenstein & Seltman (2013) has no abstract in Crossref/OpenAlex: read the full text to confirm the charity goal-gradient finding (currently unverified-memory)",
+   "Hull (1932) has no abstract: the description of the animal finding is taken from the Kivetz et al. (2006) abstract; confirm against Hull's full text if the book describes the maze studies",
+   "Harkin et al. (2016) is about progress monitoring in general, not the goal gradient; keep its number only as context",
+   "Search for independent large-scale loyalty-programme replications (none verified in this pass)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

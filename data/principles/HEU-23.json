@@ -1,0 +1,325 @@
+{
+ "id": "HEU-23",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Planning Fallacy",
+  "display_subtitle": "Why everything takes longer (and costs more) than we think",
+  "scientific_name": "Planning fallacy",
+  "aliases": [
+   "optimistic time prediction",
+   "optimistic bias in task-completion predictions",
+   "budget fallacy (spending variant)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Judgment & forecasting",
+  "commerce_tag": "adjacent",
+  "commerce_note": "Tested on academic, everyday and tax-filing tasks and on personal spending predictions; no Tier 1 study found that tests it on a purchase or retail outcome.",
+  "related_terms": [
+   {
+    "id": "HEU-24",
+    "name": "Projection bias",
+    "relationship": "Another way predictions about our future selves go wrong."
+   },
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "Explains why we start late; the planning fallacy explains why we think we will finish in time."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We plan for the best case, picture the steps going smoothly, and forget how long things took last time.",
+  "plain_definition": "When we estimate how long a task will take, we tend to guess too low, even when we know that similar tasks ran late before. We are often better at predicting how long other people will take than ourselves.",
+  "technical_definition": "The tendency to underestimate one's own task-completion time, driven by a focus on plan-based, best-case scenarios and a neglect of relevant past experience (distributional information), while predictions about others' completion times are less optimistic.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "When we predict, we run a mental movie of the plan and focus on how the steps will go. We pay little attention to how long similar tasks really took in the past, and when we do remember past delays we explain them away as one-off bad luck. Wanting to finish early makes it worse. A rival account says the problem is partly in memory itself: we remember past tasks as having been shorter than they were.",
+  "sources": [
+   "10.1037/0022-3514.67.3.366",
+   "10.1177/0146167297233003",
+   "10.1037/0033-2909.131.5.738"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.67.3.366",
+  "headline": "Students who were sure they would finish on time",
+  "who_when": "Roger Buehler, Dale Griffin and Michael Ross, Journal of Personality and Social Psychology, 1994",
+  "what_they_did": "Five studies asked people to predict when they would finish academic and non-academic tasks, used think-aloud methods to see what they were thinking about while predicting, and compared their predictions with those made by observers.",
+  "what_they_found": [
+   "Predictions of one's own completion times were too optimistic across a variety of tasks.",
+   "While predicting, people focused mainly on future scenarios rather than past experience.",
+   "People explained past prediction failures as external, transient and specific.",
+   "The optimistic bias disappeared when people were told to connect relevant past experiences to their predictions.",
+   "Observers overestimated how long others would take."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Tasks used, sample sizes and the size of the prediction errors (e.g. how many finished by their predicted date)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0146167297233003",
+   "short_name": "Tax refunds make us more optimistic",
+   "who_when": "Buehler, Griffin & MacDonald, Personality and Social Psychology Bulletin, 1997",
+   "setting": "Income tax filing, plus a laboratory word-generation task",
+   "design": "Field study using a natural incentive (expecting a refund), followed by a lab experiment with monetary incentives",
+   "finding": "People expecting a tax refund were more over-optimistic about when they would finish their tax forms than people not expecting one. In the lab, incentives to finish early produced more optimistic predictions, more attention to detailed plans and less attention to past experience.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Wanting something done soon makes us believe it will be done soon."
+  },
+  {
+   "doi": "10.1177/0146167209345160",
+   "short_name": "The budget fallacy",
+   "who_when": "Peetz & Buehler, Personality and Social Psychology Bulletin, 2009",
+   "setting": "Personal spending",
+   "design": "Four studies comparing predicted with actual weekly spending",
+   "finding": "People predicted they would spend substantially less in the coming week than they actually spent, and less than they remembered spending the week before. Stronger savings goals lowered predictions but not actual spending.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The same optimism that wrecks schedules also wrecks budgets."
+  },
+  {
+   "doi": "10.1016/j.jesp.2003.11.001",
+   "short_name": "Unpacking the task",
+   "who_when": "Kruger & Evans, Journal of Experimental Social Psychology, 2004",
+   "setting": "Laboratory and everyday tasks",
+   "design": "Experiments asking some participants to list the sub-steps of a task before predicting",
+   "finding": "UNVERIFIED (no abstract available). The title states that unpacking a task into its components reduces the planning fallacy.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required before describing the method or effect size."
+  },
+  {
+   "doi": "10.1037/0033-2909.131.5.738",
+   "short_name": "Critique: is it a memory problem?",
+   "who_when": "Roy, Christenfeld & McKenzie, Psychological Bulletin, 2005 (with reply by Griffin & Buehler, 2005)",
+   "setting": "Review of the time-estimation literature",
+   "design": "Narrative review proposing an alternative mechanism",
+   "finding": "Argues that people do base predictions on memories of past durations, but those memories are systematic underestimates. Griffin and Buehler replied that the two accounts cover different domains and are largely compatible.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The effect itself is not in dispute; the debate is about why it happens."
+  },
+  {
+   "doi": "10.1080/01944360208976273",
+   "short_name": "Megaprojects: error or lie?",
+   "who_when": "Flyvbjerg, Holm & Buhl, Journal of the American Planning Association, 2002",
+   "setting": "258 transport infrastructure projects worth US$90 billion",
+   "design": "Statistical analysis of forecast versus actual costs",
+   "finding": "Cost estimates used to approve projects were highly and systematically misleading. The authors conclude the underestimation is best explained by strategic misrepresentation (lying), not honest error.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A caution: big real-world overruns are not always a cognitive bias. Sometimes the optimism is deliberate."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A study of 258 transport projects worth US$90 billion found cost estimates were systematically too low",
+   "doi": "10.1080/01944360208976273",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In Buehler et al.'s Study 4, the optimistic bias was eliminated when people were told to connect relevant past experiences with their predictions",
+   "doi": "10.1037/0022-3514.67.3.366",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "There is an incentive or wish to finish early (e.g. an expected tax refund)",
+    "doi": "10.1177/0146167297233003",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People focus on detailed future plans rather than past experience",
+    "doi": "10.1037/0022-3514.67.3.366",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People explicitly link the prediction to similar past tasks",
+    "doi": "10.1037/0022-3514.67.3.366",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Someone else makes the prediction: observers overestimated others' completion times",
+    "doi": "10.1037/0022-3514.67.3.366",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Every cost overrun is the planning fallacy at work.",
+   "reality": "In large public projects the best-supported explanation for systematic underestimation was strategic misrepresentation by promoters, not honest error.",
+   "doi": "10.1080/01944360208976273",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Wanting to save more makes you spend less.",
+   "reality": "Stronger savings goals lowered people's predictions of their spending but were not related to their actual spending.",
+   "doi": "10.1177/0146167209345160",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Home renovations that run weeks over",
+   "Assuming you will use a gym membership or subscription \"starting next week\"",
+   "Leaving too little time to get to the airport",
+   "Expecting a delivery or a refund to arrive sooner than the stated window"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested in the studies above)",
+  "points": [
+   "Subscriptions and annual plans are sold on the customer's optimistic picture of how much they will use them",
+   "Project and service quotes may lean on clients' optimistic expectations about timelines",
+   "Under-promising and over-delivering on delivery windows is a common customer-service practice"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, partly based on the studies above",
+  "tips": [
+   "Before predicting, ask: how long did the last similar job actually take? (This reduced the bias in Buehler et al., 1994.)",
+   "Ask someone else to estimate for you: observers are less optimistic.",
+   "Break the task into its steps before estimating.",
+   "For spending, check last month's statement rather than trusting your plan for next month."
+  ],
+  "evidence_note": "The first two tips follow directly from Buehler et al. (1994); the unpacking tip relies on Kruger & Evans (2004), whose details are unverified here."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "The bias itself is not a sales tactic. It becomes a consumer issue when sellers rely on it, e.g. annual subscriptions that customers overestimate their use of.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: multiple independent Tier 1 studies support it (Buehler et al. 1994, 1997; Peetz & Buehler 2009); no meta-analysis or multi-lab replication was found, and the large field evidence on cost overruns points to strategic misrepresentation rather than the bias.",
+  "grade_for_readers": "Well established in many studies, but there is no meta-analysis and the mechanism is still debated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "no meta-analysis or multi-lab replication found; strict rubric"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/0146167297233003"
+  ],
+  "open_questions": [
+   "Is there a modern multi-lab replication with effect sizes?",
+   "How much is memory bias versus optimistic planning (Roy et al. 2005 vs Griffin & Buehler 2005)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.67.3.366",
+   "apa": "Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the \"planning fallacy\": Why people underestimate their task completion times. Journal of Personality and Social Psychology, 67(3), 366–381.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0146167297233003",
+   "apa": "Buehler, R., Griffin, D., & MacDonald, H. (1997). The Role of Motivated Reasoning in Optimistic Time Predictions. Personality and Social Psychology Bulletin, 23(3), 238–247.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0146167209345160",
+   "apa": "Peetz, J., & Buehler, R. (2009). Is There a Budget Fallacy? The Role of Savings Goals in the Prediction of Personal Spending. Personality and Social Psychology Bulletin, 35(12), 1579–1591.",
+   "tier": 1,
+   "role": "extension (spending)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jesp.2003.11.001",
+   "apa": "Kruger, J., & Evans, M. (2004). If you don't want to be late, enumerate: Unpacking reduces the planning fallacy. Journal of Experimental Social Psychology, 40(5), 586–598.",
+   "tier": 1,
+   "role": "intervention",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1037/0033-2909.131.5.738",
+   "apa": "Roy, M. M., Christenfeld, N. J. S., & McKenzie, C. R. M. (2005). Underestimating the Duration of Future Events: Memory Incorrectly Used or Memory Bias? Psychological Bulletin, 131(5), 738–756.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.131.5.757",
+   "apa": "Griffin, D., & Buehler, R. (2005). Biases and fallacies, memories and predictions: Comment on Roy, Christenfeld, and McKenzie (2005). Psychological Bulletin, 131(5), 757–760.",
+   "tier": 1,
+   "role": "reply to critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/01944360208976273",
+   "apa": "Flyvbjerg, B., Holm, M. S., & Buhl, S. (2002). Underestimating Costs in Public Works Projects: Error or Lie? Journal of the American Planning Association, 68(3), 279–295.",
+   "tier": 1,
+   "role": "field evidence / alternative explanation",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0065-2601(10)43001-4",
+   "apa": "Buehler, R., Griffin, D., & Peetz, J. (2010). The Planning Fallacy. Advances in Experimental Social Psychology, 1–62.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0033-2909.131.5.738",
+   "why": "Open-access review offering the memory-bias explanation"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Kruger & Evans (2004) full text: confirm the unpacking effect and its size",
+   "Read Buehler, Griffin & Peetz (2010) review for any pooled effect sizes and field studies",
+   "Search for a multi-lab replication or meta-analysis of the planning fallacy (none found with oa.py searches \"planning fallacy replication\", \"planning fallacy meta-analytic review\")",
+   "Read Buehler et al. (1994) full text for the share of students who finished by their predicted date, if the book wants a headline number"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

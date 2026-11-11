@@ -1,0 +1,268 @@
+{
+ "id": "HEU-24",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Sunny-Day Shopping",
+  "display_subtitle": "Why we buy convertibles in the sunshine and winter coats in a cold snap",
+  "scientific_name": "Projection bias",
+  "aliases": [
+   "projection bias in predicting future utility",
+   "weather-driven purchase bias"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Judgment & forecasting",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-25",
+    "name": "Hot–cold empathy gap",
+    "relationship": "A close cousin: mispredicting how a future visceral state (hunger, craving) will feel."
+   },
+   {
+    "id": "HEU-26",
+    "name": "Focusing illusion",
+    "relationship": "Salience of the current weather is an alternative explanation for the same field data."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We assume our future selves will want what we want right now, so the weather on the day we shop shapes what we buy for months ahead.",
+  "plain_definition": "Projection bias is the habit of assuming our future tastes will be closer to our current ones than they really will be. A cold day makes a warm coat feel more necessary than it will in spring; a sunny day makes a convertible feel like a great idea all year.",
+  "technical_definition": "The tendency to exaggerate the degree to which one's future tastes will resemble one's current tastes; people understand qualitatively that tastes change but underestimate the magnitude (Loewenstein, O'Donoghue & Rabin, 2003).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Our current feelings act as the starting point for imagining the future, and we do not adjust enough. We know in principle that we will feel differently later, but we underestimate by how much. In field data, it is hard to separate this from a simpler salience story: whatever is in front of us right now (the weather) simply grabs our attention.",
+  "sources": [
+   "10.1162/003355303322552784",
+   "10.1257/aer.97.4.1217",
+   "10.1093/qje/qju033"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1257/aer.97.4.1217",
+  "headline": "Cold-weather catalogue orders that came back",
+  "who_when": "Michael Conlin, Ted O'Donoghue and Timothy Vogelsang, American Economic Review, 2007",
+  "what_they_did": "Analysed field data on catalogue orders of cold-weather clothing and equipment, linking each order to the weather on the day it was placed and to whether it was later returned.",
+  "what_they_found": [
+   "People's orders were over-influenced by the weather on the order date.",
+   "If the order-date temperature fell by 30°F, the probability that the item was returned rose by 3.95 percent.",
+   "A structural model was used to estimate the size of the bias."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Whether 3.95 percent is a relative or percentage-point change; the catalogue and item types."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1162/003355303322552784",
+   "short_name": "The theory paper",
+   "who_when": "Loewenstein, O'Donoghue & Rabin, Quarterly Journal of Economics, 2003",
+   "setting": "Theory, with evidence reviewed from several domains",
+   "design": "Formal model plus review of evidence",
+   "finding": "People exaggerate how much their future tastes will resemble current tastes. The model shows projection bias can lead to consuming too much early, saving less than planned, and misguided purchases of durable goods.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Named and defined the bias, and predicted it would distort big purchases."
+  },
+  {
+   "doi": "10.1093/qje/qju033",
+   "short_name": "Convertibles in the sunshine",
+   "who_when": "Busse, Pope, Pope & Silva-Risso, Quarterly Journal of Economics, 2015",
+   "setting": "US new and used car market",
+   "design": "Analysis of more than 40 million vehicle transactions linked to local weather",
+   "finding": "Choosing to buy a convertible or a four-wheel-drive depends strongly on the weather at the time of purchase, in a way rational explanations cannot fully account for. Projection bias and salience are both consistent with the results.",
+   "quotable_numbers": [
+    {
+     "fact": "More than 40 million vehicle transactions analysed",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Even for a purchase you will live with for years, today's weather matters."
+  },
+  {
+   "doi": "10.1287/mnsc.2016.2524",
+   "short_name": "Outdoor cinema tickets",
+   "who_when": "Buchheim & Kolaska, Management Science, 2017",
+   "setting": "Advance ticket sales at an outdoor movie theatre",
+   "design": "Field data on advance purchases and weather at time of purchase, with reliable forecasts available",
+   "finding": "Customers' decisions were heavily influenced by the weather at the time of purchase even though it was irrelevant to the future visit. Rational explanations could not fully explain the pattern.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "People had the forecast in hand and were still swayed by today's sky."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A 30°F drop in temperature on the order day raised the chance a cold-weather catalogue item was returned by 3.95 percent",
+   "doi": "10.1257/aer.97.4.1217",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Weather at the time of purchase shaped convertible and 4x4 choices across more than 40 million car transactions",
+   "doi": "10.1093/qje/qju033",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The purchase is consumed later or over a long period (durable goods, advance tickets)",
+    "doi": [
+     "10.1162/003355303322552784",
+     "10.1287/mnsc.2016.2524"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The product's value depends on a state that is vivid today (weather-dependent products)",
+    "doi": "10.1093/qje/qju033",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Not established: the field studies cannot fully separate projection bias from salience of current conditions",
+    "doi": [
+     "10.1093/qje/qju033",
+     "10.1287/mnsc.2016.2524"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The weather effect on purchases is proven to be projection bias.",
+   "reality": "The car and cinema studies both name salience (and, for cinema, extrapolative expectations) as competing explanations that fit the data.",
+   "doi": [
+    "10.1093/qje/qju033",
+    "10.1287/mnsc.2016.2524"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Booking a summer holiday on the first warm day",
+   "Buying a heavy coat during a cold snap",
+   "Ordering a big grocery shop while hungry"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; weather-triggered advertising is common, but its effectiveness was not tested in these studies",
+  "points": [
+   "Weather-triggered ads and promotions (ice cream on hot days, umbrellas in rain)",
+   "Seasonal ranges launched to coincide with the first day of the matching weather",
+   "Generous return policies partly absorb the cost of regretted, mood-of-the-moment orders"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "For big purchases, ask: would I want this on a grey February day?",
+   "Sleep on weather-dependent purchases and check the forecast, not the window.",
+   "Use return windows deliberately if you suspect you bought for \"today's you\"."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Weather-targeted marketing is lawful. It mainly raises return rates and regret rather than causing harm.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (catalogue returns, AER 2007; 40M+ car transactions, QJE 2015; outdoor cinema tickets, Management Science 2017). Caveat: salience is a competing mechanism.",
+  "grade_for_readers": "Strong real-world evidence that today's conditions sway purchases for the future; the exact psychological cause is still debated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A/B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2, three independent field datasets"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1093/qje/qju033",
+   "10.1287/mnsc.2016.2524"
+  ],
+  "open_questions": [
+   "How much of the weather effect is projection bias and how much is salience?",
+   "Does showing future-condition imagery (e.g. winter photos of a convertible) reduce the effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1162/003355303322552784",
+   "apa": "Loewenstein, G., O'Donoghue, T., & Rabin, M. (2003). Projection Bias in Predicting Future Utility. The Quarterly Journal of Economics, 118(4), 1209–1248.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.97.4.1217",
+   "apa": "Conlin, M., O'Donoghue, T., & Vogelsang, T. J. (2007). Projection Bias in Catalog Orders. American Economic Review, 97(4), 1217–1249.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qju033",
+   "apa": "Busse, M. R., Pope, D. G., Pope, J. C., & Silva-Risso, J. (2015). The Psychological Effect of Weather on Car Purchases. The Quarterly Journal of Economics, 130(1), 371–414.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2016.2524",
+   "apa": "Buchheim, L., & Kolaska, T. (2017). Weather and the Psychology of Purchasing Outdoor Movie Tickets. Management Science, 63(11), 3718–3738.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1162/003355303322552784",
+   "why": "Open-access original paper"
+  },
+  {
+   "doi": "10.1287/mnsc.2016.2524",
+   "why": "Open-access cinema-ticket study, an easy-to-follow example"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Conlin et al. (2007) full text: confirm whether 3.95 percent is relative or in percentage points before quoting",
+   "Read Busse et al. (2015) full text for effect sizes (e.g. change in convertible share per degree)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
