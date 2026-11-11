@@ -130,6 +130,7 @@ def main():
     defs = re.findall(r"^\[\^([^\]\s]+)\]:", allsrc, re.M)
     problems = []
     problems += [f"footnote used but not defined: {x}" for x in sorted(refs - set(defs))]
+    problems += [f"footnote defined but never used: {x}" for x in sorted(set(defs) - refs)]
     dup = {x for x in defs if defs.count(x) > 1}
     problems += [f"footnote defined twice: {x}" for x in sorted(dup)]
     if "‡" in allsrc:

@@ -350,7 +350,7 @@ We end the chapter with a feeling that comes from the body rather than the mind,
 ## Never Shop Hungry
 <!-- EMO-16 -->
 
-You go to the supermarket at six o'clock, straight from work, with nothing eaten since breakfast. You came for milk and bread. You leave with crisps, cookies and a rotisserie chicken. Sound familiar?
+You go to the supermarket at six o'clock, straight from work, with nothing eaten since breakfast. You came for milk and bread. You leave with chips, cookies and a rotisserie chicken. Sound familiar?
 
 Strong bodily states, such as hunger, thirst and craving, can take over decisions. The folk wisdom says never shop hungry. *Researchers call this the influence of hunger and other visceral states*, "visceral" meaning gut-level.
 

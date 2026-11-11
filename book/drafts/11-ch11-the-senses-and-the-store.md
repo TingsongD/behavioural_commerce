@@ -212,7 +212,7 @@ A 2013 study by Hui and colleagues tackled the obvious question: does walking fu
 
 How common is unplanned buying? Inman, Winer and Ferraro interviewed 2,300 shoppers in 28 stores.[^ch11-31] The baseline chance of an unplanned purchase was 46%, and in some situations it rose to 93%.[^ch11-31] Using a list, visiting fewer aisles, spending less time in the store, shopping more often and paying cash were all linked with fewer unplanned buys.[^ch11-31]
 
-One caution. You may have read that shoppers need a "decompression zone" just inside the door, or that they naturally turn right. These claims come from a popular trade book and were not found in the peer-reviewed research checked for this book.[^ch11-32] Treat them as shop-floor lore.
+One caution. You may have read that shoppers need a "decompression zone" just inside the door, or that they naturally turn right. These claims come from a popular trade book and were not found in the peer-reviewed research checked for this book. Treat them as shop-floor lore.
 
 You'll meet this with milk and bread at the back, promotions placed off the main route, and one-way paths through furniture showrooms.
 
@@ -339,7 +339,6 @@ Before you shop, and while you're in the store, try these:
 [^ch11-29]: Hui, S. K., Inman, J. J., Huang, Y., & Suher, J. (2013). The Effect of In-Store Travel Distance on Unplanned Spending: Applications to Mobile Promotion Strategies. Journal of Marketing, 77(2), 1–16. https://doi.org/10.1509/jm.11.0436
 [^ch11-30]: Hui, S. K., Fader, P. S., & Bradlow, E. T. (2009). Research Note—The Traveling Salesman Goes Shopping: The Systematic Deviations of Grocery Paths from TSP Optimality. Marketing Science, 28(3), 566–572. https://doi.org/10.1287/mksc.1080.0402
 [^ch11-31]: Inman, J. J., Winer, R. S., & Ferraro, R. (2009). The Interplay among Category Characteristics, Customer Characteristics, and Customer Activities on in-Store Decision Making. Journal of Marketing, 73(5), 19–29. https://doi.org/10.1509/jmkg.73.5.19
-[^ch11-32]: Hui, S. K., Fader, P. S., & Bradlow, E. T. (2009). Path Data in Marketing: An Integrative Framework and Prospectus for Model Building. Marketing Science, 28(2), 320–335. https://doi.org/10.1287/mksc.1080.0400
 [^ch11-33]: Raghubir, P., & Krishna, A. (1999). Vital Dimensions in Volume Perception: Can the Eye Fool the Stomach? Journal of Marketing Research, 36(3), 313–326. https://doi.org/10.1177/002224379903600302
 [^ch11-34]: Folkes, V., & Matta, S. (2004). The Effect of Package Shape on Consumers' Judgments of Product Volume: Attention as a Mental Contaminant. Journal of Consumer Research, 31(2), 390–401. https://doi.org/10.1086/422117
 [^ch11-35]: Zlatevska, N., Dubelaar, C., & Holden, S. S. (2014). Sizing up the Effect of Portion Size on Consumption: A Meta-Analytic Review. Journal of Marketing, 78(3), 140–154. https://doi.org/10.1509/jm.12.0303

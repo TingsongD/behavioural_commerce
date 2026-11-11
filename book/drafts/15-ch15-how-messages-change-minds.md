@@ -164,7 +164,7 @@ Beyond that, the picture is thin. An early consumer study by Yalch and Elmore-Ya
 
 You'll see precision everywhere on packaging: "kills 99.9% of germs," "up to 47 hours," "23.7% less energy." Advertising rules in many places require performance claims to be backed up, but a precise figure can still create a false impression of rigor.
 
-**Try this:** remember that a precise number is not more likely to be true. Ask how it was measured, and watch for "up to" in front of an impressive figure; it usually means the best case, not the typical one.
+**Try this:** remember that a precise number is not more likely to be true. Ask how it was measured, and watch for "up to" in front of an impressive figure; it may describe the best case rather than the typical one.
 
 *How sure are we?* The evidence is mixed. Some advertising studies find that precise numbers help, mainly with less skeptical people, while a large test outside advertising found nothing.
 

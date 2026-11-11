@@ -47,6 +47,12 @@ To work in Word or Google Docs instead, open `build/manuscript.docx`, or import 
 
 ## Current state (2026-11-11)
 
-- **Size:** 316 entries in 17 chapters, about 290,000 words of research material. That's raw material, roughly three to four times the length of a typical book, so expect to select and condense.
-- **Readiness:** 0 entries are fully clear yet. 285 have verified text but open fact-check items, and 31 are "thin": enough was left out as unverified that they need more research or should be cut.
-- **Strongest material for headline chapters:** the 32 grade-A entries, listed in the catalog index.
+**The ebook *The Price in Your Head* is fully drafted (review edition).**
+
+- **Contents:** an introduction, 17 chapters in 9 parts, a conclusion, and appendices (how the evidence was checked; glossary).
+- **Size:** about 144,000 words of prose covering all 316 effects, with 2,783 footnotes. The EPUB is 0.6 MB.
+- **Build:** `book/ebook/build/the-price-in-your-head.epub` (EPUB 3) and `.docx`, via `python3 scripts/build_ebook.py`.
+- **Fact-check sample** ([`ebook/AUDIT.md`](ebook/AUDIT.md)): 32 random sections and about 575 sentences checked against the sources. 0.7% of sentences were unsupported and fixed; 0 footnotes were misattached.
+- **Before the final edition:** clear [`ebook/CHECKS.md`](ebook/CHECKS.md), which has 3 CHECK notes plus the open research items on the entries used. Set the author name, add the cover, then set `edition` to `"final"` (see [`ebook/PUBLISHING.md`](ebook/PUBLISHING.md)).
+
+The research manuscript (`manuscript/`, about 290,000 words) remains the source material.

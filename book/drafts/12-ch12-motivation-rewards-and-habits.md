@@ -78,7 +78,7 @@ The same researchers then ran a large study in which more than 1,000 adults trie
 
 In studies by Masicampo and Baumeister, unfinished goals caused intrusive thoughts, made goal-related words come to mind more easily and hurt performance on an unrelated anagram task.[^ch12-15] But when people were allowed to make a specific plan for finishing the goal, those effects disappeared.[^ch12-15]
 
-You'll see this in "Your profile is 70% complete" prompts, "Pick up where you left off" buttons, cliffhangers and auto-play. If these work, the better-supported explanation is our urge to resume interrupted tasks, not superior memory; and no study of either effect in a shopping setting was found.[^ch12-16]
+You'll see this in "Your profile is 70% complete" prompts, "Pick up where you left off" buttons, cliffhangers and auto-play. If these work, the better-supported explanation is our urge to resume interrupted tasks, not superior memory; and no study of either effect in a shopping setting was found.
 
 **Try this:** if an unfinished task keeps intruding, write down a specific plan for when and how you'll finish it. And when an app nags you to "complete" something, ask whether finishing it benefits you or the company.
 
