@@ -2,18 +2,11 @@
 
 # Fact-Check List for *The Price in Your Head*
 
-The book uses **167 entries**. Before publishing as the final edition, clear the **2 CHECK notes** written into the drafts and the **474 open research items** on the entries used.
+The book uses **296 entries**. Before publishing as the final edition, clear the **2 CHECK notes** written into the drafts and the **840 open research items** on the entries used.
 
 ## Not yet written
 
 - Introduction (book/drafts/00-introduction.md)
-- Chapter 7: The Crowd in Your Head (ch07)
-- Chapter 10: Emotion at the Till (ch10)
-- Chapter 11: The Senses and the Store (ch11)
-- Chapter 12: Motivation, Rewards and Habits (ch12)
-- Chapter 13: Trust and Risk (ch13)
-- Chapter 14: Loyalty and Keeping Customers (ch14)
-- Chapter 15: How Messages Change Minds (ch15)
 - Chapter 16: What Brain Scans Can and Can't Tell Us (ch16)
 - Chapter 17: Famous Effects That Didn't Hold Up (ch17)
 - Conclusion (book/drafts/99-conclusion.md)
@@ -849,6 +842,223 @@ The book uses **167 entries**. Before publishing as the final edition, clear the
 - [ ] Dolinski & Nawrat (1998) and Dolinska & Dolinski (2014): no abstracts; verify
 - [ ] Search again for independent replications (none found with 'fear-then-relief compliance' / 'replication independent')
 
+### Everybody's Doing It (SOC-01)
+
+- [ ] Read Scheibehenne, Jamil & Wagenmakers (2016) full text: their pooled conclusion about towel reuse is unverified (memory: moderate evidence for a descriptive-norm effect across seven studies); also read Carlsson et al. (2017) critique and the authors' reply (10.1177/0956797617724426, not checked)
+- [ ] Allcott (2011) has no abstract in the tool: the often-quoted ~2% Opower saving is unverified-memory and not used
+- [ ] Abrahamse & Steg (2013) has no abstract: extract effect sizes for social-norm feedback from full text (OA)
+- [ ] Goldstein et al. (2008) full text needed for reuse rates by condition (memory: ~44% vs ~35%; unverified, not used)
+- [ ] Bohner & Schlüter (2014) has a correction notice (10.1371/journal.pone.0106606): check its content
+- [ ] Commerce-section assignment rests on Melnyk et al. (2022), Richter et al. (2018) supermarket study and the hotel studies; section_hint was 'Public policy & prosocial'
+
+### What People Approve Of (SOC-02)
+
+- [ ] Bhanot (2021) OBHDP has no abstract: read full text; memory suggests injunctive smiley faces added little beyond comparisons in a California water field experiment (unverified-memory, not used)
+- [ ] Niemiec et al. (2020) concerns norms and intentions (correlational); used only as a meta-analysis listing
+- [ ] Kalny et al. (2026) is new: confirm print volume/issue/pages before publication
+
+### The Backfire of "Average" (SOC-03)
+
+- [ ] Check whether Kuang, Delea, Thulin & Bicchieri published the systematic review registered in 2020 (10.1186/s13643-020-01533-0) and add its findings
+- [ ] Allcott (2011) full text: memory says low users in Opower did not boomerang much; unverified-memory, not used
+- [ ] Schultz et al. (2007) full text: sample size and effect sizes
+
+### The Growing Trend (SOC-04)
+
+- [ ] Read Loschelder et al. (2019) full text (OA): confirm the café to-go-cup finding and effect size
+- [ ] Several student replications of Sparkman & Walton (2017) exist as OSF preprints (e.g. Kingston University 2022; Houghton College 2020; 10.17605/osf.io/mvkzh): not checked or cited; preprints cannot be sole support
+- [ ] PsyArXiv preprint Weikertova & Urban (2023, 10.31234/osf.io/qfn6y) reports dynamic norms do not promote vegetarian preferences: not checked with oa.py check; check if published
+- [ ] Confirm the 2026 meta-analysis volume/article number before print
+
+### Everyone Else Seems Fine With It (SOC-84)
+
+- [ ] Confirm the institution and sample sizes of Prentice & Miller (1993) in full text
+- [ ] Read Schroeder & Prentice (1998) for effect sizes
+
+### Everyone Thinks Like Me (SOC-80)
+
+- [ ] Ross et al. (1977) and Mullen et al. (1985): no abstracts; read full text for procedure and meta-analytic effect size
+- [ ] Marks & Miller (1987) and Krueger & Clement (1994) each have a correction notice in Crossref: check that it does not affect the cited claims
+- [ ] Check whether Many Labs 2 (10.1177/2515245918810225) included a false-consensus replication (from memory; the abstract does not list effects)
+
+### Going Along with the Group (SOC-05)
+
+- [ ] Asch (1956) monograph: no abstract; verify the ~one-third conformity figure, number of confederates and trials from full text (all classic_study details are unverified-memory)
+- [ ] Bond & Smith (1996): extract the overall effect size from full text
+- [ ] Search for a field study of conformity in real purchases (e.g. live-stream shopping) to strengthen the commerce evidence
+
+### Following the Crowd (SOC-06)
+
+- [ ] Salganik et al. (2006) full text: per-world ranking differences, if the book describes them
+- [ ] Anderson & Holt (1997) lab cascades not checked; add if needed
+- [ ] Leibenstein (1950) is theoretical: bandwagon effect is defined there but tested only through the later herding studies
+
+### The Wisdom of Crowds (SOC-10)
+
+- [ ] Galton (1907): all classic_study details are unverified-memory (memory: ~787 entries, median 1,207 lb vs true 1,198 lb); read the OA note
+- [ ] Surowiecki (2004) is a trade book by a journalist, not a researcher: not used as a source
+- [ ] Search for a Tier 1 test of aggregated sizing/fit feedback (the v0.1 commerce application is untested here)
+- [ ] No meta-analysis of the wisdom-of-crowds effect located; search further
+
+### The Power of Stars (SOC-07)
+
+- [ ] Luca (2016) Yelp revenue study is an HBS/SSRN working paper (10.2139/ssrn.1928601), not peer-reviewed: the "1 star = 5–9% revenue" claim from v0.1 is dropped unless a published version is found
+- [ ] Floyd et al. (2014) meta-analysis has no abstract: extract elasticities from full text
+- [ ] Check whether the meta-analyses report publication-bias corrections (needed to confirm Route 1)
+
+### Too Good to Be True (SOC-08)
+
+- [ ] Spiegel Research Center (2017) industry report removed as a source; the 4.2–4.5 claim is now cited to Maslowska, Malthouse & Bernritter (2017) only. Read full text to confirm the claim and check whether the inverted U appears in all four categories
+- [ ] Maslowska, Malthouse & Viswanathan (2017, DSS; the v0.1 source) has no abstract in the tool: read full text for its review-exposure and price moderators
+- [ ] "Near-perfect scores seem fake" as a mechanism is untested in these sources; search for a Tier 1 test of perceived manipulation
+
+### The Loud Ones Write Reviews (SOC-09)
+
+- [ ] Communications of the ACM is a peer-reviewed ACM magazine section ("Viewpoints/Contributed articles"); confirm its Tier 1 status or rely on Hu et al. (2017, MISQ) as the origin
+- [ ] Brandes et al. (2022): extract size of the reduction in extremity from full text (OA)
+- [ ] v0.1 cited Hu, Pavlou & Zhang (2009) with author order Hu, Pavlou, Zhang; Crossref order is Hu, Zhang, Pavlou
+
+### Us and Them (SOC-11)
+
+- [ ] Tajfel & Turner (1979) "An integrative theory of intergroup conflict" is a book chapter (no DOI/ISBN checked): add ISBN as Tier 2 if needed
+- [ ] Check whether Balliet et al. (2014) report publication-bias-corrected estimates
+- [ ] White & Dahl (dissociative reference groups, JCP 2006/2007): DOI tried from memory resolved to a different paper; re-resolve before use
+- [ ] Search for a field or sales study of ingroup favouritism in purchases (e.g. home-bias in brand choice)
+- [ ] [audit 2026-11] classic_study: "boys" and "anonymous" removed because they are not in the Tajfel et al. (1971) abstract; restore only after a full-text check.
+
+### Buying Who We Are (SOC-12)
+
+- [ ] Aguirre-Rodriguez et al. (2012) meta-analysis: no abstract; read full text for overall effect size and moderators (currently unverified-memory)
+- [ ] Reed et al. (2012) review: no abstract; read OA full text
+- [ ] Sirgy et al. (1991) JAMS: no abstract; confirm self- vs functional-congruity findings
+- [ ] by_the_numbers is empty: no quotable number verified from an abstract
+- [ ] Search for a field or sales study of self-congruity or identity-based targeting
+
+### Buy Local, Feel Loyal (SOC-62)
+
+- [ ] Read Balabanis & Siamagka (2022) full text (open access, no abstract) and add its main estimates
+- [ ] Two DOIs exist for Shimp & Sharma (1987) (10.2307/3151638 and 10.1177/002224378702400304); confirm the canonical one
+- [ ] Search for field/scanner evidence of ethnocentrism on actual sales
+
+### Showing Off (SOC-14)
+
+- [ ] Veblen (1899) The Theory of the Leisure Class: add an edition ISBN as Tier 2 origin if the book cites it
+- [ ] No meta-analysis of conspicuous consumption located; search further
+
+### Why We Share (SOC-15)
+
+- [ ] Berger (2013) Contagious (STEPPS) is a Tier 2 trade book by a researcher: ISBN not checked; STEPPS as a framework is not tested as a whole in any source here
+- [ ] Search for a meta-analysis of emotion and content sharing
+
+### Friends Bring Better Customers (SOC-16)
+
+- [ ] Check whether the Van den Bulte et al. (2018) data overlap with the Schmitt et al. (2011) bank data (independence of Route 2 evidence)
+- [ ] Confirm final pagination of Li, Belo & Li (2026)
+
+### The Gift and the Debt (SOC-24)
+
+- [ ] Mauss (1925) The Gift and Belk (1979) are the v0.1 origin sources: neither has a checked DOI/ISBN; add a Tier 2 ISBN for Mauss if cited
+- [ ] Waldfogel (1993) AER original: DOI not found via resolve; numbers here are taken from the 2000 comment/reply abstracts
+- [ ] Flynn & Adams (2009): no abstract; memory says givers wrongly think pricier gifts are more appreciated (unverified, not used)
+- [ ] Gino & Flynn (2011, 10.1016/j.jesp.2011.03.015) on wish lists was checked (not retracted per tool) but NOT used: F. Gino has established data-fabrication findings in other work; do not use as support without independent replication
+- [ ] Sherry (1983): no abstract
+
+### The One-Sided Friendship (SOC-17)
+
+- [ ] Horton & Wohl (1956): no abstract; read the essay to confirm definitions
+- [ ] Pan et al. (2025) does not mention parasocial relationships in the abstract; check full text for parasocial-specific results
+- [ ] Search for a field study linking parasocial bonds to actual sales (e.g. live-stream commerce)
+
+### Who Says It Matters (SOC-18)
+
+- [ ] Wilson & Sherrell (1993) and Ismagilova et al. (2020) meta-analyses: no abstracts; extract effect sizes from full text
+- [ ] Pornpitakpan (2004): list the specific conditions where credibility is a liability
+- [ ] Search for a field experiment on expert vs non-expert endorsement and sales
+
+### The Right Famous Face (SOC-19)
+
+- [ ] Knoll & Matthes (2017): extract the overall (unmoderated) effect from full text; it may support upgrading to A via Route 1
+- [ ] Kahle & Homer (1985, JCR) match-up origin not checked; add if cited
+- [ ] Kamins (1990) product details from full text
+
+### Beautiful Is Good (SOC-22)
+
+- [ ] Hamermesh & Biddle (1994) beauty premium in the labour market: only an NBER working paper DOI found; resolve the AER version before citing
+- [ ] Ahearne, Gruen & Jarvis (1999) salesperson attractiveness: DOI tried did not resolve; re-resolve
+- [ ] Search for a large cross-cultural replication of the halo effect (e.g. Psychological Science Accelerator) and a field study of attractive models and sales
+
+### The Sleeper Effect (SOC-20)
+
+- [ ] Hovland & Weiss (1951) delay length and effect sizes from full text
+- [ ] Kumkale & Albarracín (2004): extract the overall effect and whether an absolute sleeper effect was found
+- [ ] Search for a preregistered replication of the sleeper effect
+
+### The Chameleon Effect (SOC-21)
+
+- [ ] van Baaren et al. (2003) tipping study: no abstract; confirm the verbatim-repetition tipping result and size from full text
+- [ ] Jacob, Guéguen, Martin & Boulbry (2011): no abstract. Memory (unverified): several of N. Guéguen's papers have been retracted or questioned for data problems; check his record before using any Guéguen study, and do not rely on it as sole support
+- [ ] Trzmielewska & Rak (2026): confirm volume/pages; check whether publication bias was assessed
+- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
+
+### The Product With a Face (SOC-61)
+
+- [ ] Read Blut et al. (2021) full text (open access): extract the overall anthropomorphism → use-intention correlation
+- [ ] Read Kwak et al. (2015) full text for the panel-data effect size
+- [ ] Search for a meta-analysis on product/brand (not robot) anthropomorphism
+
+### Being Watched (SOC-23)
+
+- [ ] Northover et al. (2017): no abstract; the "do not increase generosity" conclusion is from the title only. Read full text for effect sizes
+- [ ] Zajonc (1965): no abstract; drive-theory details unverified
+- [ ] Argo et al. (2005): full text for which behaviours changed (memory: choice of brand/time in aisle; unverified)
+- [ ] Letters on Evolutionary Behavioral Science: confirm Tier 1 indexing
+- [ ] Dear et al. (2019) meta-analysis is small (15 experiments); check for publication-bias analysis
+
+### The Spotlight Effect (SOC-81)
+
+- [ ] Gilovich et al. (2002) and Brown & Stopa (2007): no abstracts; read full texts
+- [ ] Confirm the T-shirt percentages from the 2000 full text
+- [ ] Search for an independent preregistered replication (none found; the preprint 'reverse spotlight effect' 10.31234/osf.io/hgaqm was not checked)
+
+### The Hawthorne Effect (SOC-88)
+
+- [ ] No DOI'd primary Hawthorne report (Roethlisberger & Dickson, 1939) checked; book-only
+- [ ] Add field evidence on observation effects (e.g. Zwane et al., 2011, PNAS, 10.1073/pnas.1000776108, checked: being surveyed increased take-up of water treatment and health insurance) if the book covers it; note overlap with CMP-09
+
+### Social Loafing (SOC-82)
+
+- [ ] Read Karau & Williams (1993) for overall effect size
+- [ ] Search for post-1993 meta-analyses and preregistered replications (none found in this sweep)
+
+### The Bystander Effect (SOC-83)
+
+- [ ] Latané & Darley (1968): no abstract; confirm smoke-room details before use
+- [ ] Check historical critiques of the Kitty Genovese story before using it (not verified in this sweep)
+- [ ] Read Fischer et al. (2011) for any publication-bias analysis
+
+### Blaming the Person, Not the Situation (SOC-85)
+
+- [ ] Jones & Harris (1967): no abstract; read full text
+- [ ] Search for a meta-analysis or multi-lab replication of the attitude-attribution paradigm (none found)
+- [ ] Check cultural moderators (e.g. East Asian samples) before generalising
+
+### Fair Shares (SOC-86)
+
+- [ ] Search for critiques of the Fehr–Schmidt model (e.g. Binmore & Shaked, 2010; from memory, not checked)
+- [ ] Check whether Güth et al. (1982) ultimatum game origin has a DOI
+
+### I'll Chip In If You Do (SOC-87)
+
+- [ ] Fischbacher et al. (2001) and Frey & Meier (2004): no abstracts; read full texts for shares of conditional cooperators and field effect sizes
+- [ ] Search for a meta-analysis of conditional cooperation (none found)
+
+### Buy One, Help One (SOC-60)
+
+- [ ] Read Schamp et al. (2023) full text (open access): check for publication-bias corrections
+- [ ] Read Fan, Deng, Qian & Dong (2022) meta-analysis (no abstract) and compare with Schamp et al.
+- [ ] The 'warm glow' framing (Andreoni) is from memory: add a checked Tier 1 source before using the term as an explanation
+- [ ] Search for evidence on whether cause marketing crowds out direct donations
+
 ### The Power of the Pre-Ticked Box (CHO-01)
 
 - [ ] Read Johnson & Goldstein (2003) full text before quoting any country-level consent percentages
@@ -1001,4 +1211,540 @@ The book uses **167 entries**. Before publishing as the final edition, clear the
 - [ ] Read Müller (2013) IJRM conceptual replication (no abstract): its outcome decides between C and D
 - [ ] Read Mogilner & Aaker (2009) for the field study details
 - [ ] Complete the author list, volume and article number for the 2012 Frontiers fMRI paper (Crossref record lists only "Lehmann")
+
+### Fast Brain, Slow Brain (EMO-01)
+
+- [ ] Shiv & Fedorikhin (1999): load manipulation and choice shares need the full text
+- [ ] Kahneman (2011) ISBN is from memory (unverified-memory); verify before citing
+- [ ] Aydinli et al. (2014): extract field-data effect sizes from the full text (open access)
+- [ ] Kruglanski & Gigerenzer (2011) has a correction notice (10.1037/a0023709): read before quoting
+
+### Fear Makes You Careful, Anger Makes You Bold (EMO-03)
+
+- [ ] Lu et al. (2026) abstract is truncated at the start: confirm sample size from full text (open access)
+
+### Sad Shoppers Pay More (EMO-04)
+
+- [ ] Chaudhury & Garg (2023): sample size truncated in abstract; confirm from full text
+- [ ] Search for field evidence of incidental sadness on real purchases
+
+### Rose-Tinted Moods (EMO-05)
+
+- [ ] Yap et al. (2017) abstract truncated: confirm overall conclusion from full text
+- [ ] Schwarz & Clore (1983) abstract returned only a French summary: read full text before describing the weather study
+- [ ] Search for a meta-analysis of mood effects on consumer product evaluation
+
+### Retail Therapy (EMO-07)
+
+- [ ] Atalay & Meloy (2011) abstract truncated: confirm the 'no regret or guilt' finding from full text
+- [ ] Search for longer-term or field studies of retail therapy
+
+### Shopping to Feel Whole (EMO-60)
+
+- [ ] Read Sivanathan & Pettit (2010) full text (no abstract): commonly reported to include data linking low income/self-threat to status spending
+- [ ] Search for preregistered replications of Rucker & Galinsky (2008) power effects
+- [ ] The claim that power priming has had replication problems is general background from memory: verify with a Tier 1 source or remove
+
+### The Lipstick Effect (EMO-62)
+
+- [ ] Read MacDonald & Dildar (2020) full text (no abstract) for field evidence
+- [ ] Search for preregistered replications of the lipstick-effect experiments (none found with 'lipstick effect replication')
+- [ ] Find a checked source for alternative explanations (affordable-treat account) or keep them out of the book
+- [ ] Myth item's 'reality' is editorial framing; check whether any Tier 1 study tests lipstick sales as a recession indicator
+
+### The Fading Thrill (EMO-08)
+
+- [ ] Frederick & Loewenstein (1999) chapter (v0.1 source) has no DOI checked; locate ISBN if it is to be cited
+- [ ] Brickman et al. (1978): confirm details of the accident-victim comparison from full text
+
+### Experiences Over Things (EMO-09)
+
+- [ ] Lee et al. (2018) and Kousi et al. (2023) each have a correction notice: read them before quoting
+- [ ] Search for field studies with behavioural outcomes
+
+### Spend It on Someone Else (EMO-61)
+
+- [ ] Read Dunn et al. (2008) full text for the survey and windfall-study effect sizes
+- [ ] Note: Aknin, Dunn & Whillans (2022) describe the preregistered evidence as 'somewhat mixed'; a second reviewer should confirm grade B vs C
+- [ ] Search for a bias-corrected meta-analysis of prosocial spending experiments
+
+### Fun Purchases Need an Excuse (EMO-10)
+
+- [ ] Strahilevitz & Myers (1998): confirm field-study details from full text
+- [ ] Search for a meta-analysis of hedonic vs utilitarian effects
+
+### Earning the Right to Indulge (EMO-11)
+
+- [ ] Search for preregistered replications of the effort-luxury effect
+
+### Scare Tactics (EMO-12)
+
+- [ ] Check Tannenbaum et al. (2015) full text for publication-bias analyses
+- [ ] Search for fear appeals in commercial advertising with purchase outcomes
+
+### Funny Ads (EMO-13)
+
+- [ ] Read Eisend (2009) and Eisend (2011) full texts: extract effect sizes for attention, liking, persuasion and purchase intention; re-confirm grade
+- [ ] Search for field experiments of humour on sales
+
+### Fired Up and Sharing (EMO-06)
+
+- [ ] Berger (2011): abstract contains only background; confirm the original N and finding from full text (open access)
+- [ ] Berger & Milkman (2012): the 'three-month period' and data year need confirming in full text
+
+### The Good Old Days Effect (EMO-14)
+
+- [ ] Read the correction notice for Frankenbach et al. (2021)
+- [ ] Search for a direct replication of Lasaleta et al. (2014)
+
+### FOMO (EMO-15)
+
+- [ ] Read Przybylski et al. (2013) full text: confirm definition and scale findings
+- [ ] Read Fioravanti et al. (2021) full text
+- [ ] Akbari et al. (2021): Crossref lists no authors; author list taken from OpenAlex, verify against publisher page
+- [ ] Search for field experiments testing FOMO appeals on purchases
+
+### Never Shop Hungry (EMO-16)
+
+- [ ] Read Nisbett & Kanouse (1969), Gilbert et al. (2002) and Loewenstein (1996) full texts
+- [ ] Search for an independent replication of Xu et al. (2015)
+- [ ] Do not cite Tal & Wansink (2013) 'fattening fasting': Wansink has many retractions; it was not checked or used
+
+### Store Atmosphere (SEN-01)
+
+- [ ] Kotler (1973) 'Atmospherics as a marketing tool' (Journal of Retailing) has no DOI found; confirm citation details by hand if the book names it as the origin.
+- [ ] Read the Roschk et al. (2017) full text (open access) for bias-correction results and exact effect sizes.
+- [ ] Turley & Milliman (2000) review (10.1016/s0148-2963(99)00010-7) and Donovan et al. (1994) (10.1016/0022-4359(94)90037-x) were verified as existing but have no abstract; not used as evidence.
+
+### The Tempo Trick (SEN-02)
+
+- [ ] Read Milliman (1982) full text for the size of the sales effect before quoting any percentage.
+- [ ] Read Knoeferle et al. (2012) full text: confirm the tempo × mode finding.
+- [ ] Garlin & Owen (2006) meta-analysis of background music in retail: obtain full text and check whether it isolates tempo.
+
+### Music That Matches (SEN-03)
+
+- [ ] Read North et al. (1999) full text: bottle counts and statistical tests.
+- [ ] Areni & Kim (1993) classical vs Top-40 music in a wine store (Advances in Consumer Research) has no DOI found; check by hand before citing.
+- [ ] Read Mattila & Wirtz (2001) full text.
+- [ ] Search further for independent replications of musical-fit effects on product choice.
+
+### Scent Marketing (SEN-04)
+
+- [ ] Read Roschk et al. (2017) full text for scent-specific effect sizes.
+- [ ] Read Spangenberg et al. (1996) full text for which outcomes changed.
+
+### The Colour of Money (SEN-06)
+
+- [ ] Read Puccinelli et al. (2013) full text; its own abstract was unavailable and the classic-study summary is taken from the replication's abstract.
+- [ ] Read Labrecque & Milne (2012) full text before using brand-personality claims.
+- [ ] Note: Szocs et al. (2025) shares an author (Biswas) with a Wansink co-authored paper; not itself flagged.
+
+### Light and Warmth (SEN-08)
+
+- [ ] Biswas et al. (2017) is co-authored by Brian Wansink; not retracted per oa.py, but must not be the sole support. Check Retraction Watch and the journal page for any expression of concern.
+- [ ] Read Areni & Kim (1994) full text.
+- [ ] Williams & Bargh (2008) (10.1126/science.1162548) is the original warmth-priming paper referred to by the replications; not cited as support.
+
+### The Power of Touch (SEN-05)
+
+- [ ] Peck & Childers (2006) 'If I touch it I have to have it' (10.1016/j.jbusres.2006.01.014) has no abstract; read before citing for impulse-purchase claims.
+- [ ] Search for preregistered replications of the mere-touch effect.
+
+### When the Senses Cross Wires (SEN-07)
+
+- [ ] Read Spence (2011) full text (open access) for the definition.
+- [ ] Piqueras-Fiszman & Spence (2011) colour–flavour packaging study (10.1016/j.appet.2011.07.012) has no abstract; read before citing.
+- [ ] Read Zampini & Spence (2004) full text for sample size.
+
+### Too Busy to Shop (SEN-09)
+
+- [ ] Read Blut & Iyer (2020) full text (open access) to extract pooled effects; no quotable numbers are verified yet.
+- [ ] Read Eroglu et al. (2005) full text.
+
+### The Long Way Round (SEN-10)
+
+- [ ] Underhill, Why We Buy (1999) deliberately dropped as evidence (trade book).
+- [ ] Larson, Bradlow & Fader (2005) exploratory path study (10.1016/j.ijresmar.2005.09.005) has no abstract; read before citing.
+- [ ] Hui et al. (2013, JMR) video-tracking study (10.1509/jmr.12.0065) could be added as further support.
+
+### Tall Glasses and Big Packs (SEN-12)
+
+- [ ] Wansink (1996) 10.1177/002224299606000301 and Wansink & van Ittersum (2003) 10.1086/378621 were checked: not flagged as retracted by oa.py, but deliberately not used because of the author's retractions and established data problems. Check Retraction Watch for any notices.
+- [ ] Check whether Zlatevska et al. (2014) and Hollands et al. (2015) include retracted Wansink studies and whether results hold without them.
+- [ ] Cochrane metadata lists volume '2018(11)' from Crossref; confirm the correct citation form (CD011045.pub2).
+
+### Handle Facing Right (SEN-13)
+
+- [ ] Search further for preregistered or multi-lab replications of Elder & Krishna (2012); none found in this check (search: 'visual depiction effect product orientation replication').
+- [ ] Van Kerckhove & Pandelaere (2018) volume/issue/pages missing in Crossref; complete from the journal.
+
+### Eating With Your Eyes (SEN-14)
+
+- [ ] Killgore et al. (2003): no abstract; classic-study description is from memory and must be checked against the full text.
+- [ ] Read van der Laan et al. (2011) and van Meer et al. (2015) full texts (open access).
+- [ ] Section kept as Health: no Tier 1 commerce-setting study was checked; search for food-image effects on online food orders.
+
+### The Home-Stretch Push (MOT-01)
+
+- [ ] Read Kivetz et al. (2006) full text (open access): extract sample sizes and the size of the purchase acceleration before quoting any figure
+- [ ] Cryder, Loewenstein & Seltman (2013) has no abstract in Crossref/OpenAlex: read the full text to confirm the charity goal-gradient finding (currently unverified-memory)
+- [ ] Hull (1932) has no abstract: the description of the animal finding is taken from the Kivetz et al. (2006) abstract; confirm against Hull's full text if the book describes the maze studies
+- [ ] Harkin et al. (2016) is about progress monitoring in general, not the goal gradient; keep its number only as context
+- [ ] Search for independent large-scale loyalty-programme replications (none verified in this pass)
+
+### The Head-Start Trick (MOT-02)
+
+- [ ] Read Nunes & Drèze (2006) full text: confirm the car-wash setting and the completion rates (often quoted as 34% vs 19%; currently unverified-memory and NOT for publication)
+- [ ] Search for preregistered or large-sample replications of the endowed progress effect (none found via oa.py search)
+- [ ] Read Zhang & Huang (2010) to confirm the direction of the low-progress result described in 'why it happens'
+
+### Focus on the Smaller Number (MOT-03)
+
+- [ ] Read Koo & Fishbach (2012) full text: confirm study settings (a sushi-restaurant loyalty card field study is recalled from memory, unverified) and effect sizes
+- [ ] Toyama (2022, Personality and Individual Differences) has no abstract available: read it to see whether it supports or conflicts with the small-area hypothesis
+- [ ] Hwang & Choi (2026): confirm from full text which frame (to-go or to-date) helped at advanced stages
+- [ ] Search for a direct preregistered replication of the small-area hypothesis
+
+### Unfinished Business (MOT-05)
+
+- [ ] Confirm Zeigarnik (1927) bibliographic details: Crossref record for 10.1007/bf02409755 lists Kurt Lewin and the series title; confirm Zeigarnik as author of part III and the page range
+- [ ] Confirm Ovsiankina (1928) part title and that 10.1007/bf00410261 is her article
+- [ ] Classic-study content (design, recall ratio, waiter anecdote) is unverified-memory: check against the original or MacLeod (2020, open access)
+- [ ] Triage listed the meta-analysis as Ghibellini & Meier (2023); the verified publication is 2025 (Humanities and Social Sciences Communications, 12)
+- [ ] Read Ghibellini & Meier (2025) full text for the pooled effect sizes before quoting numbers
+
+### The Fresh Start Effect (MOT-04)
+
+- [ ] Beshears et al. (2021) has no abstract: read the full text (open access) to confirm the retirement-savings field experiment; if confirmed, consider Route 2 to grade A and a Personal finance angle
+- [ ] Read Wang et al. (2026) full text: check for publication-bias correction and whether any included studies are commerce purchases (which would move the section to Commerce & marketing)
+- [ ] Read Dai et al. (2014) full text for the size of the gym-visit increases before quoting any figure
+
+### Aim High, Be Specific (MOT-13)
+
+- [ ] 'Why it happens' mechanisms (attention, effort, persistence, strategy) are from memory: the Locke & Latham (2002) abstract mentions 'mechanisms' without naming them; verify in the full text
+- [ ] Mento, Steel & Karren (1987) has no abstract: read for its pooled effect size
+- [ ] Section set to Health because the best meta-analysis (Epton et al. 2017) concerns behaviour-change trials; confirm the behaviours are mostly health, or move to General / lab psychology
+- [ ] Search for consumer-finance goal-setting field experiments
+
+### Dream, Then Face the Obstacle (MOT-80)
+
+- [ ] Read Wang et al. (2021) for bias-corrected estimates
+- [ ] Frontiers in Psychology: confirm indexing (core flag is true in OpenAlex)
+
+### The Curiosity Gap (MOT-06)
+
+- [ ] No meta-analysis of curiosity/information-gap effects found; search again (e.g. 'curiosity information seeking meta-analysis')
+- [ ] Read Kang et al. (2009) for sample sizes before quoting any figure
+- [ ] No field study of curiosity marketing verified; check whether any exist before claiming real-world sales effects
+
+### The Slot-Machine Pull (MOT-07)
+
+- [ ] Ferster & Skinner (1957) is a book (APA PsycBooks DOI): the classic-study description is unverified-memory; check against the book or a scholarly review
+- [ ] Hogarth & Villeval (2014) and Pittenger et al. (1988) have no usable abstract: read to see whether human intermittent-reinforcement persistence findings support or qualify the record
+- [ ] Search for an independent replication of Shen, Fishbach & Hsee (2015)
+- [ ] Confirm from Shen, Hsee & Talloen (2019) full text what the field setting was
+
+### Wanting Isn't Liking (MOT-09)
+
+- [ ] Berridge & Robinson (1998) has no abstract: the classic-study content is unverified-memory
+- [ ] Read Havermans (2012) and Pool et al. (2016) (both open access) on how wanting and liking are measured in humans; the measurement caveat in 'when it doesn't' is unverified-memory until then
+- [ ] Garbinsky, Morewedge & Shiv (2014) has no abstract: read to see whether liking or wanting determined repeat consumption
+- [ ] Section is Commerce & marketing only because Litt et al. (2010) measured willingness to pay in a lab; if the editor prefers, Neuroscience is the domain of the best evidence
+
+### The Joy of Looking Forward (MOT-10)
+
+- [ ] Loewenstein (1987) survey examples (kiss from a film star, electric shock) are unverified-memory: check the full text before using
+- [ ] Mitchell et al. (1997) 'rosy view' has no abstract: read before citing for rosy anticipation
+- [ ] Search for a meta-analysis of savouring interventions
+
+### Choice, Skill and Belonging (MOT-11)
+
+- [ ] Read Ntoumanis et al. (2021) full text: effect sizes and any publication-bias analyses
+- [ ] Search for SDT tests with commerce outcomes (none with an abstract found in this pass)
+
+### When Rewards Backfire (MOT-12)
+
+- [ ] Classic-study details (felt-tip markers, 'Good Player Award', preschool) are unverified-memory: check Lepper et al. (1973) full text
+- [ ] Eisenberger, Pierce & Cameron (1999) comment has no abstract: read to summarise the critique accurately
+- [ ] Read Gneezy & Rustichini (2000) full text (open access) for the exact tasks before describing them
+- [ ] Search for a recent bias-corrected meta-analysis of the undermining effect
+
+### Don't Tell Me What to Do (MOT-25)
+
+- [ ] Brehm (1966) original book has no DOI in Crossref: if cited, use ISBN after checking; Brehm & Brehm (1981) chapter DOI is verified but publisher/subtitle are from memory
+- [ ] Rains (2013): Crossref abstract reads 'N = s4,942' (typo); confirm N = 4,942 from the full text
+- [ ] Bertini & Aydinli (2020) has no abstract: read before citing
+- [ ] PER-04 merged here; data/excluded/PER-04.json already records the merge
+
+### Feeling Secure Enough to Listen (MOT-81)
+
+- [ ] Section is 'Commerce & marketing' only because of the condom-purchase outcome (rule 8); editor may prefer 'Health'
+- [ ] Check Epton et al. (2015) for publication-bias analyses
+- [ ] Search for large preregistered self-affirmation replications (education literature has mixed results; not checked here)
+
+### Creatures of Habit (MOT-14)
+
+- [ ] The 'median 66 days' from Lally et al. (2010) is not in the abstract: confirm in the full text (open access) before quoting; the 59–66-day median range is verified from Singh et al. (2024)
+- [ ] Buyalskaya et al. (2023) has a published correction (10.1073/pnas.2312763120) changing the gym estimate from 4–7 months to about 2–3 months (68–78 days); the original abstract still says 'months'. Use the corrected figure and check the corrected full text
+- [ ] Singh et al. (2024) is in MDPI Healthcare: confirm venue indexing and read the risk-of-bias assessment
+- [ ] Lally et al. (2010) print year: Crossref gives print 2010, issued 2009
+
+### Turning Life into a Game (MOT-19)
+
+- [ ] Read Mazéas et al. (2022) full text: what did the publication-bias analyses show? If the effect survives correction, Route 1 to A may apply once a commerce field study is found
+- [ ] Nishi et al. (2024): the abstract's 'Findings' section is truncated; confirm the physical-activity result from the full text
+- [ ] Bai et al. (2020) and Tobon et al. (2020) have no abstract: read before citing
+- [ ] Search for a randomised field experiment of gamification on purchases or loyalty
+
+### Don't Break the Chain (MOT-20)
+
+- [ ] Triage cites Silverman & Barasch (2023): verified as Journal of Consumer Research 49(6), print 2023 (issued online 2022)
+- [ ] Silverman, Barasch & Small (2023, OBHDP) has no abstract: read before use
+- [ ] Check whether Aulagnon et al. (Peru streaks RCT) has been published in a peer-reviewed journal; if so, re-grade (possibly B)
+- [ ] Confirm from Silverman & Barasch full text whether any of the seven studies used field app data
+
+### Gold, Silver and the Fear of Falling (MOT-21)
+
+- [ ] Arbore & Estes (2013, grocery), Viswanathan et al. (2022, status effect in a multi-tier programme) and Belli et al. (2022, meta-analysis) have no abstract: read (two are open access) and add findings
+- [ ] Chen et al. (2026) Journal of Retailing has no volume/pages yet in Crossref; update the reference when assigned
+- [ ] Read Wagner et al. (2009) for the field study's industry and effect size
+
+### The IKEA Effect (MOT-17)
+
+- [ ] Dan Ariely (co-author of Norton et al. 2012 and Mochon et al. 2012) has had unrelated work retracted (2012 PNAS honesty paper, from memory): per curation plan §1 these papers should not be the sole support; Sarstedt et al. (2017) provides independent support. Reviewer to confirm
+- [ ] Kruger et al. (2004) effort heuristic has no abstract: read before describing it (effort as a cue to quality of others' work is from memory)
+- [ ] Mochon et al. (2012) has no abstract: read before citing the competence mechanism
+- [ ] Read Norton et al. (2012) full text for willingness-to-pay figures
+
+### Show Your Work (MOT-18)
+
+- [ ] Search for independent replications of the labour illusion (none found via oa.py search)
+- [ ] Read Buell & Norton (2011) full text for boundary conditions (e.g. when waits are too long) before writing 'when it doesn't work'
+- [ ] Buell & Choi (2025) is about trade-off transparency, not effort; keep it clearly labelled as related
+
+### Desire Versus Willpower (MOT-23)
+
+- [ ] Ego depletion should be flagged for the Replication watchlist (grade D) if it is catalogued separately; check with the coordinator whether another batch owns it
+- [ ] Baumeister (2002) is cited for the three causes of self-control failure; its depletion component is contradicted by Hagger et al. (2016) and Vohs et al. (2021)
+- [ ] Read Iyer et al. (2020) full text (open access) for effect sizes of specific marketing stimuli before quoting
+
+### I've Earned It (MOT-24)
+
+- [ ] Khan & Dhar (2006) scenarios (volunteering, designer jeans vs vacuum cleaner) are unverified-memory: check the full text
+- [ ] Urban et al. (2019) has no abstract: confirm details from the full text (open access)
+- [ ] Search for licensing effects in real purchase data (none verified)
+
+### Feeling Safe, Taking Risks (MOT-82)
+
+- [ ] Number audit: the Esmaeilikia et al. (2019) abstract gives 'Twenty-three' and 'Eighteen' in words; figures 23 and 18 are correct
+- [ ] Radun et al. (2018): no abstract; read (critiques a helmet risk-compensation claim)
+- [ ] Social Science Quarterly indexing: confirm
+- [ ] Peltzman's findings were disputed at the time (reply 1976); check the debate before presenting as settled
+
+### The Scarcity Mindset (MOT-22)
+
+- [ ] Read O'Donnell et al. (2021) full text and its 2022 correction: which of the 20 studies replicated (including Shah et al. 2012 and Mani et al. 2013 paradigms, if included)
+- [ ] Shah, Mullainathan & Shafir (2019) self-replication has no abstract: read before citing
+- [ ] From memory (unverified): Shah et al. (2012) was among studies replicated in Camerer et al. (2018, Nature Human Behaviour, 10.1038/s41562-018-0399-z, metadata checked; abstract does not list the studies); check before citing
+- [ ] Mani et al. (2020, JACR) on payday is by the original authors; read to see how they reconcile it with Carvalho et al. (2016)
+- [ ] Triage listed O'Donnell et al. (2021) as a 'failed replication'; the verified abstract describes mixed results (some successes, some failures)
+
+### Putting Your Money Where Your Mouth Is (TRU-01)
+
+- [ ] Spence (1973) abstract is a table of contents; read before describing the model in detail
+- [ ] Search for a meta-analysis of warranty or advertising-spending signals
+
+### No-Questions-Asked Returns (TRU-03)
+
+- [ ] Read Janakiraman et al. (2016) meta-analysis (no abstract) for effect sizes and the purchase-vs-returns comparison
+- [ ] TRU-02 merged here: its v0.1 sources Shimp & Bearden (1982) and Wood (2001) are both included
+- [ ] Confirm Luo et al. (2025) sample size for a possible Route 2 A grade
+- [ ] Confirm the EU distance-selling withdrawal right before print
+
+### The Little Padlock Badge (TRU-04)
+
+- [ ] Read Özpolat et al. (2013) for the size of the conversion effect
+- [ ] Kimery & McCord (2002, v0.1 source) could not be located with a DOI; their 2006 Journal of Electronic Commerce in Organizations paper (10.4018/jeco.2006100103) is cited instead. Check that the journal is Scopus/WoS-indexed (OpenAlex marks the source as core)
+- [ ] v0.1 claim 'strongest for unknown merchants' is not verified from any abstract here
+
+### First-Visit Trust (TRU-05)
+
+- [ ] McKnight, Choudhury & Kacmar (2002, Journal of Strategic Information Systems, 10.1016/s0963-8687(02)00020-3) has no abstract: read before citing its trust-building model results
+- [ ] Note that 'initial trust' studies mostly measure intentions; look for behavioural field tests
+
+### Fear of the Unknown Product (TRU-06)
+
+- [ ] Bauer (1960) 'perceived risk' is a conference paper without DOI; not cited
+- [ ] Search for randomised field experiments on product information (video, AR) and returns
+- [ ] Berger & Calabrese (1975) is interpersonal-communication theory; the book should not present it as tested in commerce
+
+### Show Your Workings (TRU-07)
+
+- [ ] Search for independent (non-Buell-lab) replications of the cost-transparency effect
+- [ ] Mejia & Parker (2021) concerns transparency about customers to providers, a different form than cost transparency; frame accordingly
+
+### The Recovery Bonus (TRU-08)
+
+- [ ] McCollough & Bharadwaj (1992), the v0.1 origin citation, appears to be a conference abstract without DOI; not located — cite only after finding a verifiable source
+
+### It's Not Just What You Get (TRU-09)
+
+- [ ] Read Orsingher et al. (2010) (no abstract) before using its results
+- [ ] Add behavioural (transaction-data) evidence if found
+
+### Gut Feelings About Risk (TRU-10)
+
+- [ ] Search for replications of Rottenstreich & Hsee (2001) (e.g. in replication projects) before presenting it as robust
+- [ ] No commerce test found for 'reassurance copy at payment'
+
+### Trusting the Machine (TRU-11)
+
+- [ ] Read Logg et al. (2019) (no abstract) before describing algorithm appreciation
+- [ ] Search for preregistered replications of Dietvorst et al. (2015) and for a meta-analysis (a HICSS 2025 meta-analysis on interventions exists but conference proceedings in IS are not Tier 1 by the guide's rule unless the field's main outlet)
+- [ ] Castelo et al. (2019): confirm the field studies' outcome measures (believed to be ad click-through; unverified-memory) before calling them commerce tests
+
+### Throwing Good Money After Bad (RET-02)
+
+- [ ] Arkes & Blumer (1985): no abstract; the theatre-ticket story is from memory and must be checked against the full text before use.
+- [ ] Read Roth et al. (2015) full text (open access) for the effect size and any bias correction.
+
+### Use It or Lose It (RET-11)
+
+- [ ] v0.1 claim 'usage prompts raise satisfaction and renewal' is unverified; search for a field test of usage reminders on renewal before using it.
+- [ ] Read Soman & Gourville (2001) full text for the theatre field-study numbers.
+
+### The Gift Card in the Drawer (RET-05)
+
+- [ ] Industry 'breakage' figures removed (not credible sources). Offenberg (2007, JEP, 10.1257/jep.21.2.227) discusses gift-card markets and could supply context after a full-text read.
+- [ ] Read Shu & Gneezy (2010) full text for redemption rates.
+
+### Sticking With What You've Got (RET-03)
+
+- [ ] Burnham, Frels & Mahajan (2003): no abstract; typology described from memory, read full text.
+
+### The Subscription You Forgot (RET-09)
+
+- [ ] v0.1 cited 'Einav et al. (2023, auto-renewal & newspaper subscriptions)': no such paper found. The 2023 Einav paper is Einav, Klopack & Mahoney, 'Selling Subscriptions' (NBER w31547, 2023), published in AER 2025 (cited here). The newspaper experiment is Miller, Sahni & Strulov-Shlain (SSRN 2022).
+- [ ] Miller, Sahni & Strulov-Shlain is a preprint (tier set to 2 only because the schema allows 1 or 2; it is NOT a scholarly book). Check for a peer-reviewed version before publication.
+- [ ] Sheil et al. (2024) is ACM CHI (peer-reviewed proceedings, Tier 1 per curation plan §1).
+
+### Points Make Prizes (RET-04)
+
+- [ ] Read Belli et al. (2022) meta-analysis full text (open access).
+- [ ] Taylor & Neslin (2005) (10.1016/j.jretai.2004.11.004) has no abstract; read before citing.
+- [ ] Sharp & Sharp (1997) (10.1016/s0167-8116(97)00022-0) has no abstract; often cited as finding weak loyalty effects; read before citing.
+- [ ] [audit 2026-11] Nunes & Drèze (2006) key_studies setting says "Field and lab", but the abstract does not say the studies were field studies; the grade route counts it as a field study. Confirm in the full text.
+
+### Surprise and Delight (RET-06)
+
+- [ ] Read Oliver, Rust & Varki (1997) full text; Crossref lists only 'R. Oliver' as author, so the APA entry needs the full author list (Oliver, R. L., Rust, R. T., & Varki, S.) confirmed from the journal.
+- [ ] Read Rust & Oliver (2000) full text.
+- [ ] A tourism/hospitality delight meta-analysis (10.30519/ahtr.986781) was found but not checked.
+
+### Expectations Set the Bar (RET-08)
+
+- [ ] Read Schiebler et al. full text to confirm the disconfirmation–satisfaction estimate and the bias-correction method before calling it 'significant after bias correction' in the book.
+- [ ] Szymanski & Henard (2001) meta-analysis (10.1177/0092070301291002) has no abstract; not used.
+
+### Double Jeopardy (RET-60)
+
+- [ ] Read Ehrenberg, Goodhardt & Barwise (1990) full text for the explanations and known exceptions; the why_it_happens mechanism is author summary
+- [ ] Find a double-jeopardy test from outside the Ehrenberg-Bass/Ehrenberg research school to confirm independence (e.g. Bandyopadhyay et al. 2005; Chaudhuri 1995, not checked)
+- [ ] Note: double jeopardy is a market regularity rather than a psychological bias; confirm the book wants it in this catalog
+
+### Two Roads to Persuasion (PER-01)
+
+- [ ] Petty & Cacioppo (1986) (v0.1 source; Communication and Persuasion, Springer, DOI 10.1007/978-1-4612-4964-1 seen in search) not checked: run oa.py check before citing
+- [ ] Petty & Cacioppo (1984): read full text
+
+### Shortcut or Scrutiny (PER-02)
+
+- [ ] Confirm from full text whether Chaiken & Maheswaran (1994) used a consumer product message; if so, section could move to Commerce & marketing
+
+### Spotting the Sales Pitch (PER-03)
+
+- [ ] Check both meta-analyses' full texts for publication-bias analyses and field-study subsets
+
+### The Persuasion Vaccine (PER-05)
+
+- [ ] Read McGuire & Papageorgis (1961) full text
+- [ ] Check Banas & Rains (2010) and Lu et al. (2023) for publication-bias corrections (could support grade A)
+- [ ] Search for inoculation against marketing persuasion tactics with purchase outcomes
+
+### Admitting the Downside (PER-06)
+
+- [ ] Read Eisend (2006) full text for advertising-specific effect sizes
+- [ ] Allen (1991): OpenAlex marks the venue as not core; confirm indexing
+
+### Lost in a Story (PER-07)
+
+- [ ] Read van Laer et al. (2014) full text (open access) for effect sizes on attitudes and intentions
+
+### Vivid Beats Dull, Sometimes (PER-16)
+
+- [ ] Read Taylor & Thompson (1982) and Collins et al. (1988) full texts
+- [ ] Check Blondé & Girandola (2016) for publication-bias analyses
+
+### The Power of a Precise Number (PER-15)
+
+- [ ] Locate Schindler & Yalch (2006) (v0.1 source) with oa.py resolve; not found in this session
+- [ ] Read Jerez-Fernandez et al. (2014) and Yalch & Elmore-Yalch (1984) full texts
+
+### Asking Instead of Telling (PER-17)
+
+- [ ] Read Petty et al. (1981) and Burnkrant & Howard (1984) full texts
+- [ ] Search for a meta-analysis of rhetorical questions
+
+### Seen It Too Often (PER-14)
+
+- [ ] Pechmann & Stewart (1988): OpenAlex marks venue as not core; confirm indexing
+- [ ] Search for field studies of advertising wear-out with sales data
+
+### Go-Getters and Safe-Keepers (PER-08)
+
+- [ ] Read Crowe & Higgins (1997) full text
+- [ ] Gorman et al. (2012) work meta-analysis (10.1016/j.jvb.2011.07.005) seen in search; not checked
+
+### Messages That Feel Right (PER-09)
+
+- [ ] Read Motyka et al. (2014) full text for effect sizes and publication-bias checks
+- [ ] Search for preregistered replications of regulatory fit persuasion effects
+
+### Made Just for You (PER-18)
+
+- [ ] Read Eckles et al. (2018) letter for specific arguments
+- [ ] Read Krebs et al. (2010) full text for computer-tailoring effect sizes
+
+### Helpful or Creepy? (PER-19)
+
+- [ ] Read Aguirre et al. (2015) full text (open access) and White et al. (2008)
+- [ ] Gerber et al. (2018) privacy-paradox review (10.1016/j.cose.2018.04.002) checked but no abstract; consider adding after reading
+
+### Does Sex Sell? (PER-60)
+
+- [ ] Read both meta-analyses for publication-bias analyses and product-relevance moderators
+- [ ] Search for field/sales evidence on sexual appeals
+
+### Naming the Competitor (PER-61)
+
+- [ ] Read Grewal et al. (1997) full text for effect sizes and number of studies
+- [ ] Find the original definition/first empirical study of comparative advertising (e.g. Prasad 1976 or Wilson 1976, not checked)
+- [ ] Search for a newer meta-analysis or field study of comparative ads
+
+### From Intention to Action (PER-10)
+
+- [ ] Read Sniehotta et al. (2014) full text: abstract contains only an epigraph
+
+### Useful and Easy (PER-11)
+
+- [ ] Read King & He (2006) and Legris et al. (2003) full texts
+- [ ] Gefen et al. (2003) abstract truncated: confirm trust finding from full text
+
+### Suffering for It (PER-13)
+
+- [ ] Read Aronson & Mills (1959) and Gerard & Mathewson (1966) full texts
+- [ ] Read Inzlicht et al. (2018) and Alessandri et al. (2008) full texts
+- [ ] Search for a preregistered replication of effort justification
+- [ ] Norton et al. (2012) is co-authored by Ariely; it is not retracted per tool check, but cross-check the Ariely retraction list before use
 
