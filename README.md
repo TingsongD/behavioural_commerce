@@ -11,6 +11,17 @@ A verified knowledge base of behavioural-science principles behind commerce, bui
 
 **Current state (2026-11-11):** 316 terms (32 A, 214 B, 63 C, 7 D) backed by 1,476 unique references, all checked against Crossref/OpenAlex. A further 20 terms were excluded or merged, and 58 gap-sweep candidates rejected. 903 fact-check items remain before publication, mostly full-text reads.
 
+## Writing the book
+
+**[`book/`](book/README.md)** is the book workspace:
+- an editable chapter outline (17 chapters in 9 parts, covering all 316 entries)
+- a generated research manuscript with footnoted citations, exported as Word and EPUB
+- a style guide
+- a readiness report per entry
+- a `drafts/` folder for your own prose
+
+Rebuild with `python3 scripts/build_book.py --export`.
+
 ## How it's built
 
 | Path | What |

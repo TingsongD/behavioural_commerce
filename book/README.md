@@ -1,0 +1,39 @@
+# Book Workspace
+
+Everything needed to turn the verified catalog into a consumer book.
+
+## What's here
+
+| Path | What it is | Edit it? |
+|---|---|---|
+| [`../data/book/outline.json`](../data/book/outline.json) | The book's structure: 9 parts, 17 chapters and 4 appendices, with every entry assigned to a chapter | **Yes.** Reorder, retitle, move entries, or add chapter intros. Then rebuild |
+| [`manuscript/`](manuscript/) | **Research manuscript**, generated from the catalog: one file per chapter, each entry written up in reader-facing order, with footnoted citations | No. It's regenerated on every build |
+| [`build/manuscript.docx`](build/manuscript.docx), [`build/manuscript.epub`](build/manuscript.epub) | The same manuscript as Word (with real footnotes) and EPUB | No. These are exports |
+| [`drafts/`](drafts/) | **Your book prose.** The build never touches this folder | **Yes** |
+| [`STYLE.md`](STYLE.md) | Voice, entry structure, evidence wording, citation rules and pre-print checklist | Yes, as your house style evolves |
+| [`READINESS.md`](READINESS.md) | Each entry's status (fact-check or thin) and how many items are open | No. It's generated |
+| [`metadata.yaml`](metadata.yaml) | Title, subtitle and author used by the exports | Yes |
+
+## How the research manuscript is built
+
+- **Only publishable material goes in.** Anything marked `unverified-memory` in the records is left out automatically. Anything with no recorded verification is kept but marked **‡**.
+- **Every study is footnoted** with its full APA reference and DOI. The bibliography appendix lists all references.
+- **The Myths part** (chapter 17) combines the grade-D entries with the replication watchlist.
+
+## Workflow
+
+1. Adjust the structure in `data/book/outline.json`, then rebuild:
+   ```bash
+   python3 scripts/build_book.py --export
+   ```
+2. Write each chapter in `book/drafts/`, using the research manuscript as source material and following [`STYLE.md`](STYLE.md).
+3. Before using an entry, check its status in [`READINESS.md`](READINESS.md) and its items in the [fact-check queue](../docs/catalog/fact-check-queue.md).
+4. Before print, follow the checklist at the end of [`STYLE.md`](STYLE.md).
+
+To work in Word or Google Docs instead, open `build/manuscript.docx`, or import it into Google Docs. If you then change research facts, change them in `data/principles/*.json` too, so the catalog stays the source of truth.
+
+## Current state (2026-11-11)
+
+- **Size:** 316 entries in 17 chapters, about 290,000 words of research material. That's raw material, roughly three to four times the length of a typical book, so expect to select and condense.
+- **Readiness:** 0 entries are fully clear yet. 285 have verified text but open fact-check items, and 31 are "thin": enough was left out as unverified that they need more research or should be cut.
+- **Strongest material for headline chapters:** the 32 grade-A entries, listed in the catalog index.

@@ -1,0 +1,519 @@
+{
+ "_how_to_edit": "Reorder, retitle, move entry IDs between chapters, or add 'intro' notes. Every admitted entry must appear exactly once; build_book.py warns otherwise. This file is never overwritten by the build.",
+ "title": "[Working title]",
+ "subtitle": "[Subtitle]",
+ "author": "[Author]",
+ "parts": [
+  {
+   "id": "p1",
+   "title": "Part I: How We Judge",
+   "chapters": [
+    {
+     "id": "ch01",
+     "title": "Mental Shortcuts",
+     "intro": "",
+     "entries": [
+      "HEU-01",
+      "HEU-02",
+      "HEU-03",
+      "HEU-04",
+      "HEU-05",
+      "HEU-07",
+      "HEU-08",
+      "HEU-09",
+      "HEU-11",
+      "HEU-12",
+      "HEU-13",
+      "HEU-14",
+      "HEU-15",
+      "HEU-16",
+      "HEU-17",
+      "HEU-18",
+      "HEU-19",
+      "HEU-20",
+      "HEU-21",
+      "HEU-22"
+     ]
+    },
+    {
+     "id": "ch02",
+     "title": "Blind Spots About Ourselves and the Future",
+     "intro": "",
+     "entries": [
+      "EMO-80",
+      "HEU-23",
+      "HEU-24",
+      "HEU-25",
+      "HEU-26",
+      "HEU-27",
+      "HEU-29",
+      "HEU-30",
+      "HEU-32",
+      "HEU-33",
+      "HEU-35",
+      "HEU-36",
+      "HEU-37",
+      "HEU-38",
+      "HEU-39",
+      "HEU-40",
+      "HEU-41",
+      "HEU-42",
+      "HEU-43",
+      "HEU-44",
+      "HEU-45",
+      "HEU-60",
+      "HEU-61",
+      "HEU-62",
+      "HEU-63",
+      "HEU-80",
+      "HEU-81",
+      "HEU-82",
+      "HEU-83",
+      "HEU-84",
+      "HEU-85",
+      "TIM-80"
+     ]
+    },
+    {
+     "id": "ch03",
+     "title": "Gains, Losses and Risk",
+     "intro": "",
+     "entries": [
+      "VAL-01",
+      "VAL-02",
+      "VAL-03",
+      "VAL-04",
+      "VAL-05",
+      "VAL-06",
+      "VAL-07",
+      "VAL-08",
+      "VAL-09",
+      "VAL-10",
+      "VAL-11",
+      "VAL-12",
+      "VAL-13",
+      "VAL-14",
+      "VAL-15",
+      "VAL-60",
+      "VAL-80"
+     ]
+    },
+    {
+     "id": "ch04",
+     "title": "Attention and Memory",
+     "intro": "",
+     "entries": [
+      "ATT-01",
+      "ATT-02",
+      "ATT-03",
+      "ATT-04",
+      "ATT-05",
+      "ATT-06",
+      "ATT-07",
+      "ATT-08",
+      "ATT-09",
+      "ATT-10",
+      "ATT-11",
+      "ATT-13",
+      "ATT-14",
+      "ATT-15",
+      "ATT-16",
+      "ATT-17",
+      "ATT-18",
+      "ATT-19",
+      "ATT-20",
+      "ATT-21",
+      "ATT-22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Part II: The Price Is the Message",
+   "chapters": [
+    {
+     "id": "ch05",
+     "title": "How Prices Get Inside Our Heads",
+     "intro": "",
+     "entries": [
+      "PRC-01",
+      "PRC-02",
+      "PRC-03",
+      "PRC-04",
+      "PRC-05",
+      "PRC-06",
+      "PRC-07",
+      "PRC-08",
+      "PRC-09",
+      "PRC-10",
+      "PRC-11",
+      "PRC-12",
+      "PRC-13",
+      "PRC-14",
+      "PRC-15",
+      "PRC-16",
+      "PRC-17",
+      "PRC-18",
+      "PRC-19",
+      "PRC-20",
+      "PRC-21",
+      "PRC-22",
+      "PRC-23",
+      "PRC-24",
+      "PRC-25",
+      "PRC-27",
+      "PRC-28",
+      "PRC-29",
+      "PRC-30",
+      "PRC-31",
+      "PRC-32",
+      "PRC-60",
+      "PRC-61"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Part III: Other People",
+   "chapters": [
+    {
+     "id": "ch06",
+     "title": "The Classic Levers of Influence",
+     "intro": "",
+     "entries": [
+      "CMP-01",
+      "CMP-02",
+      "CMP-03",
+      "CMP-04",
+      "CMP-05",
+      "CMP-06",
+      "CMP-07",
+      "CMP-08",
+      "CMP-09",
+      "CMP-10",
+      "CMP-60",
+      "INF-01",
+      "INF-02",
+      "INF-03",
+      "INF-04",
+      "INF-05",
+      "INF-06",
+      "INF-08",
+      "INF-09"
+     ]
+    },
+    {
+     "id": "ch07",
+     "title": "The Crowd in Your Head",
+     "intro": "",
+     "entries": [
+      "SOC-01",
+      "SOC-02",
+      "SOC-03",
+      "SOC-04",
+      "SOC-05",
+      "SOC-06",
+      "SOC-07",
+      "SOC-08",
+      "SOC-09",
+      "SOC-10",
+      "SOC-11",
+      "SOC-12",
+      "SOC-14",
+      "SOC-15",
+      "SOC-16",
+      "SOC-17",
+      "SOC-18",
+      "SOC-19",
+      "SOC-20",
+      "SOC-21",
+      "SOC-22",
+      "SOC-23",
+      "SOC-24",
+      "SOC-60",
+      "SOC-61",
+      "SOC-62",
+      "SOC-80",
+      "SOC-81",
+      "SOC-82",
+      "SOC-83",
+      "SOC-84",
+      "SOC-85",
+      "SOC-86",
+      "SOC-87",
+      "SOC-88"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Part IV: Choices Designed for You",
+   "chapters": [
+    {
+     "id": "ch08",
+     "title": "Choice Architecture",
+     "intro": "",
+     "entries": [
+      "CHO-01",
+      "CHO-03",
+      "CHO-04",
+      "CHO-05",
+      "CHO-06",
+      "CHO-07",
+      "CHO-08",
+      "CHO-09",
+      "CHO-10",
+      "CHO-11",
+      "CHO-12",
+      "CHO-13",
+      "CHO-14",
+      "CHO-15",
+      "CHO-16",
+      "CHO-17",
+      "CHO-18",
+      "CHO-60"
+     ]
+    },
+    {
+     "id": "ch09",
+     "title": "Time, Deadlines and Urgency",
+     "intro": "",
+     "entries": [
+      "TIM-01",
+      "TIM-03",
+      "TIM-05",
+      "TIM-06",
+      "TIM-07",
+      "TIM-08",
+      "TIM-81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "Part V: Feelings and Senses",
+   "chapters": [
+    {
+     "id": "ch10",
+     "title": "Emotion at the Till",
+     "intro": "",
+     "entries": [
+      "EMO-01",
+      "EMO-03",
+      "EMO-04",
+      "EMO-05",
+      "EMO-06",
+      "EMO-07",
+      "EMO-08",
+      "EMO-09",
+      "EMO-10",
+      "EMO-11",
+      "EMO-12",
+      "EMO-13",
+      "EMO-14",
+      "EMO-15",
+      "EMO-16",
+      "EMO-60",
+      "EMO-61",
+      "EMO-62"
+     ]
+    },
+    {
+     "id": "ch11",
+     "title": "The Senses and the Store",
+     "intro": "",
+     "entries": [
+      "SEN-01",
+      "SEN-02",
+      "SEN-03",
+      "SEN-04",
+      "SEN-05",
+      "SEN-06",
+      "SEN-07",
+      "SEN-08",
+      "SEN-09",
+      "SEN-10",
+      "SEN-12",
+      "SEN-13",
+      "SEN-14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title": "Part VI: Wanting, Trusting, Coming Back",
+   "chapters": [
+    {
+     "id": "ch12",
+     "title": "Motivation, Rewards and Habits",
+     "intro": "",
+     "entries": [
+      "MOT-01",
+      "MOT-02",
+      "MOT-03",
+      "MOT-04",
+      "MOT-05",
+      "MOT-06",
+      "MOT-07",
+      "MOT-09",
+      "MOT-10",
+      "MOT-11",
+      "MOT-12",
+      "MOT-13",
+      "MOT-14",
+      "MOT-17",
+      "MOT-18",
+      "MOT-19",
+      "MOT-20",
+      "MOT-21",
+      "MOT-22",
+      "MOT-23",
+      "MOT-24",
+      "MOT-25",
+      "MOT-80",
+      "MOT-81",
+      "MOT-82"
+     ]
+    },
+    {
+     "id": "ch13",
+     "title": "Trust and Risk",
+     "intro": "",
+     "entries": [
+      "TRU-01",
+      "TRU-03",
+      "TRU-04",
+      "TRU-05",
+      "TRU-06",
+      "TRU-07",
+      "TRU-08",
+      "TRU-09",
+      "TRU-10",
+      "TRU-11"
+     ]
+    },
+    {
+     "id": "ch14",
+     "title": "Loyalty and Keeping Customers",
+     "intro": "",
+     "entries": [
+      "RET-02",
+      "RET-03",
+      "RET-04",
+      "RET-05",
+      "RET-06",
+      "RET-08",
+      "RET-09",
+      "RET-11",
+      "RET-60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "title": "Part VII: Persuasion",
+   "chapters": [
+    {
+     "id": "ch15",
+     "title": "How Messages Change Minds",
+     "intro": "",
+     "entries": [
+      "PER-01",
+      "PER-02",
+      "PER-03",
+      "PER-05",
+      "PER-06",
+      "PER-07",
+      "PER-08",
+      "PER-09",
+      "PER-10",
+      "PER-11",
+      "PER-13",
+      "PER-14",
+      "PER-15",
+      "PER-16",
+      "PER-17",
+      "PER-18",
+      "PER-19",
+      "PER-60",
+      "PER-61"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "title": "Part VIII: Inside the Shopping Brain",
+   "chapters": [
+    {
+     "id": "ch16",
+     "title": "What Brain Scans Can and Can't Tell Us",
+     "intro": "",
+     "entries": [
+      "EMO-02",
+      "MOT-08",
+      "NEU-01",
+      "NEU-02",
+      "NEU-03",
+      "NEU-04",
+      "NEU-05",
+      "NEU-06",
+      "NEU-07",
+      "NEU-80",
+      "SOC-25",
+      "SOC-26",
+      "TIM-02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "title": "Part IX: Myths",
+   "chapters": [
+    {
+     "id": "ch17",
+     "title": "Famous Effects That Didn't Hold Up",
+     "intro": "",
+     "entries": [
+      "HEU-28",
+      "NEU-09",
+      "NEU-10",
+      "PER-12",
+      "SOC-13",
+      "TIM-04",
+      "TIM-09"
+     ]
+    }
+   ]
+  }
+ ],
+ "appendices": [
+  {
+   "id": "appA",
+   "title": "How the Evidence in This Book Was Checked",
+   "source": "methodology"
+  },
+  {
+   "id": "appB",
+   "title": "Persuasion, Ethics and the Law",
+   "source": "ethics"
+  },
+  {
+   "id": "appC",
+   "title": "Glossary of Terms",
+   "source": "glossary"
+  },
+  {
+   "id": "appD",
+   "title": "Bibliography",
+   "source": "bibliography"
+  }
+ ]
+}

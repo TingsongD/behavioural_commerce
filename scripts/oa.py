@@ -20,7 +20,7 @@ UA = "behavioural-commerce-catalog/0.2 (research tooling)"
 def _get(url, retries=5):
     os.makedirs(CACHE, exist_ok=True)
     key = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".json")
-    if os.path.exists(key):
+    if os.path.exists(key) and not os.environ.get("OA_NO_CACHE"):
         with open(key) as f:
             return json.load(f)
     delay = 2
