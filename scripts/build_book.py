@@ -160,7 +160,7 @@ def main():
     export = "--export" in sys.argv
     outline = json.load(open(os.path.join(ROOT, "data/book/outline.json")))
     recs = {}
-    for f in glob.glob(os.path.join(ROOT, "data/principles/*.json")):
+    for f in sorted(glob.glob(os.path.join(ROOT, "data/principles/*.json"))):
         r = json.load(open(f))
         recs[r["id"]] = r
     placed = Counter(i for p in outline["parts"] for c in p["chapters"] for i in c["entries"])
@@ -174,10 +174,11 @@ def main():
         shutil.rmtree(MS)
     os.makedirs(MS)
     files, ready_rows, all_refs = [], [], {}
-    for r in recs.values():
-        for x in as_list(r.get("references")):
+    # first record (by ID) to cite a DOI supplies its reference text, so output never depends on file order
+    for rid in sorted(recs):
+        for x in as_list(recs[rid].get("references")):
             if isinstance(x, dict) and x.get("doi"):
-                all_refs[x["doi"].lower()] = x
+                all_refs.setdefault(x["doi"].lower(), x)
 
     front = [GEN, f"# {outline.get('title')}", "", f"## {outline.get('subtitle')}", "", f"*{outline.get('author')}*", "",
              "# How to Read This Book", "",
