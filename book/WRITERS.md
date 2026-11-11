@@ -38,6 +38,7 @@ You are writing one chapter of *The Price in Your Head: The Science of Why We Bu
 - **Retracted work** appears only as a cautionary note.
 - **Keep it reader-friendly:** no entry IDs, grade letters, DOIs, effect-size statistics or academic jargon in the visible text. Explain a technical term in a clause the first time it appears.
 - **Use US English spelling.**
+- **Currency:** use `$` for illustrative examples. Amounts reported by a study stay in that study's currency (e.g. "£50", "€10").
 
 ## Don't
 
