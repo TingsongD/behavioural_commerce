@@ -1,0 +1,258 @@
+{
+ "id": "RET-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Use It or Lose It",
+  "display_subtitle": "How payment timing and reminders shape whether we use what we bought",
+  "scientific_name": "Payment–consumption coupling and usage reminders",
+  "aliases": [
+   "payment depreciation",
+   "transaction decoupling",
+   "consumption reminders",
+   "usage reminders"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & post-purchase",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "RET-02",
+    "name": "Sunk cost effect",
+    "relationship": "Recent, salient payments drive usage via sunk costs."
+   },
+   {
+    "id": "CHO-12",
+    "name": "Reminders / prompts",
+    "relationship": "General reminder research."
+   },
+   {
+    "id": "RET-03",
+    "name": "Switching costs & inertia",
+    "relationship": "Prompting attention can also trigger churn."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We use what we paid for more when the payment is recent and clearly tied to it, and simple reminders boost usage, but prompting customers to think can also make them leave.",
+  "plain_definition": "The pull of a payment fades over time, and bundled prices blur what each use cost us, so we use less. Reminders can bring usage back, but drawing attention to a contract can also prompt customers to reconsider it.",
+  "technical_definition": "Effects of the temporal and structural coupling of payments to consumption (payment depreciation, transaction decoupling) and of reminders on consumption of prepaid services, and the risk that attention-raising contacts increase churn.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Mental accounting links costs to benefits. As time passes, or when one payment covers many uses, the cost feels less tied to each use, so the motivation to 'get our money's worth' weakens. Limited attention means a simple reminder can restore behaviour.",
+  "sources": [
+   "10.1086/209533",
+   "10.1509/jmkr.38.1.30.18828",
+   "10.1287/mnsc.2016.2499"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.38.1.30.18828",
+  "headline": "The four-day ski pass",
+  "who_when": "Dilip Soman and John Gourville, Journal of Marketing Research, 2001",
+  "what_they_did": "Two lab studies on ski passes, a field study of theatre ticket holders, and a final study on mechanisms.",
+  "what_they_found": [
+   "A bundled four-day ski pass, versus four one-day tickets, made people less likely to ski on the final day.",
+   "In the field, multi-performance ticket holders were more likely to skip a performance than single-ticket holders.",
+   "Decoupling can be cognitively or motivationally driven."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Field-study attendance rates."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/209533",
+   "short_name": "Payment depreciation",
+   "who_when": "Gourville & Soman, Journal of Consumer Research, 1998",
+   "setting": "Prepaid consumer transactions",
+   "design": "Experiments",
+   "finding": "People gradually adapt to a past payment, so its sunk-cost pull on using the benefit decreases over time.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1287/mnsc.2016.2499",
+   "short_name": "Gym reminders",
+   "who_when": "Calzolari & Nardotto, Management Science, 2017",
+   "setting": "Gym",
+   "design": "Field experiment",
+   "finding": "Simple weekly reminders substantially increased gym attendance over an extended period, with immediate and recurrent responses; some habit formation persisted after treatment.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1509/jmr.13.0483",
+   "short_name": "When reminders backfire",
+   "who_when": "Ascarza, Iyengar & Schleicher, Journal of Marketing Research, 2016",
+   "setting": "Mobile phone service",
+   "design": "Large-scale field experiment",
+   "finding": "Contacting customers with plan recommendations raised churn from 6% to 10% over three months, partly by heightening sensitivity to usage among potential churners.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "6% vs 10% churn",
+     "provenance": "verified-abstract"
+    }
+   ]
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A proactive plan-recommendation campaign raised churn from 6% to 10% in a field experiment",
+   "doi": "10.1509/jmr.13.0483",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Payment is recent and tied to a specific use",
+    "doi": [
+     "10.1086/209533",
+     "10.1509/jmkr.38.1.30.18828"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Reminders are simple and recurrent (gym attendance)",
+    "doi": "10.1287/mnsc.2016.2499",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Prices are bundled across many uses",
+    "doi": "10.1509/jmkr.38.1.30.18828",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Contacts make customers reconsider their usage and contract, which can increase churn",
+    "doi": "10.1509/jmr.13.0483",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "'You haven't used X yet' reminders always improve retention.",
+   "reality": "Reminders increased usage in a gym field experiment, but a telecom campaign that drew attention to usage and plans increased churn; no study here tests usage reminders on renewal directly.",
+   "doi": [
+    "10.1287/mnsc.2016.2499",
+    "10.1509/jmr.13.0483"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'You have 3 classes left this month' emails",
+   "Season-ticket holders skipping games",
+   "Annual vs monthly gym billing"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Timing billing to keep payments salient",
+   "Usage-nudge emails"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If a reminder is the only reason you use something, ask whether to keep paying for it."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Usage reminders are lawful; using sunk-cost messages to block cancellation is covered under CHO-05 (sludge).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies with field components (Soman & Gourville 2001 field study; Calzolari & Nardotto 2017 field experiment). The specific v0.1 claim that usage prompts raise satisfaction and renewal is not directly tested in the sources checked, and one field experiment shows attention-raising contacts increase churn.",
+  "grade_for_readers": "Good evidence that payment timing and reminders affect usage; their effect on renewals is unclear.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "re-scoped to tested claims"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Do usage reminders increase or decrease subscription renewal?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.38.1.30.18828",
+   "apa": "Soman, D., & Gourville, J. T. (2001). Transaction Decoupling: How Price Bundling Affects the Decision to Consume. Journal of Marketing Research, 38(1), 30–44.",
+   "tier": 1,
+   "role": "origin (lab + field)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209533",
+   "apa": "Gourville, J. T., & Soman, D. (1998). Payment Depreciation: the Behavioral Effects of Temporally Separating Payments From Consumption. Journal of Consumer Research, 25(2), 160–174.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2016.2499",
+   "apa": "Calzolari, G., & Nardotto, M. (2017). Effective Reminders. Management Science, 63(9), 2915–2932.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.13.0483",
+   "apa": "Ascarza, E., Iyengar, R., & Schleicher, M. (2016). The Perils of Proactive Churn Prevention Using Plan Recommendations: Evidence from a Field Experiment. Journal of Marketing Research, 53(1), 46–60.",
+   "tier": 1,
+   "role": "field experiment (counter-evidence)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmr.13.0483",
+   "why": "Open-access field experiment with a surprising result"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "v0.1 claim 'usage prompts raise satisfaction and renewal' is unverified; search for a field test of usage reminders on renewal before using it.",
+   "Read Soman & Gourville (2001) full text for the theatre field-study numbers."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

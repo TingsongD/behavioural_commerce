@@ -1,0 +1,19 @@
+{
+ "id": "RET-07",
+ "term": "Customer effort",
+ "decision": "excluded",
+ "reason": "The claim that low customer effort predicts loyalty better than delight comes from a practitioner article (Dixon, Freeman & Toman, 2010, Harvard Business Review) and the industry 'Customer Effort Score'. No Tier 1 empirical test of that claim was found. Related peer-reviewed constructs (service convenience: Berry, Seiders & Grewal 2002, 10.1509/jmkg.66.3.1.18505; SERVCON scale: Seiders et al. 2007, 10.1007/s11747-006-0001-5) exist but do not test the effort-vs-delight claim; they could seed a separately scoped 'service convenience' entry.",
+ "searched": [
+  "customer effort score loyalty",
+  "customer effort service experience loyalty empirical",
+  "customer effort score predictive validity loyalty journal (Crossref)",
+  "Dixon Freeman Toman 2010 stop trying to delight your customers (Crossref: no DOI)",
+  "Berry Seiders Grewal 2002 understanding service convenience"
+ ],
+ "covered_by": [
+  "RET-06",
+  "RET-08",
+  "CHO-05"
+ ],
+ "checked": "2026-11-11"
+}

@@ -1,0 +1,268 @@
+{
+ "id": "RET-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Expectations Set the Bar",
+  "display_subtitle": "Why satisfaction depends on what you were promised",
+  "scientific_name": "Expectancy-disconfirmation model of satisfaction",
+  "aliases": [
+   "expectation–disconfirmation",
+   "expectancy disconfirmation",
+   "disconfirmation paradigm"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & post-purchase",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "RET-06",
+    "name": "Surprise and delight",
+    "relationship": "Exceeding expectations by a lot."
+   },
+   {
+    "id": "VAL-08",
+    "name": "Framing effect",
+    "relationship": "How a product is described shapes expectations."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Satisfaction isn't just about how good something is; it's how good it is compared with what you expected.",
+  "plain_definition": "We judge an experience by comparing it with our expectations. Falling short hurts more than exceeding expectations helps.",
+  "technical_definition": "Satisfaction as a function of prior expectations and of disconfirmation, the gap between perceived performance and expectations, with satisfaction in turn shaping attitudes and purchase intentions.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Expectations act as a reference point. Performance above them feels like a gain, performance below like a loss, and losses weigh more. The meta-analytic evidence suggests higher expectations themselves are, on average, associated with higher satisfaction (assimilation), not lower.",
+  "sources": [
+   "10.1287/mksc.12.2.125",
+   "10.1007/s11747-024-01078-x"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224378001700405",
+  "headline": "The flu-shot study",
+  "who_when": "Richard Oliver, Journal of Marketing Research, 1980",
+  "what_they_did": "A two-stage field study of consumers and non-consumers of a flu inoculation.",
+  "what_they_found": [
+   "Satisfaction was a function of expectation and expectancy disconfirmation.",
+   "Satisfaction in turn influenced attitude change and purchase intention."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s11747-024-01078-x",
+   "short_name": "Forty years, pooled",
+   "who_when": "Schiebler, Lee & Brodbeck, Journal of the Academy of Marketing Science, 2026",
+   "setting": "Consumer satisfaction research",
+   "design": "Meta-analytic path analysis",
+   "finding": "Expectations correlated positively with satisfaction (r = .29) with no evidence for contrast effects. An unexpected downward publication bias suggests the disconfirmation–satisfaction correlation is even higher than the (already high) estimate.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "150 records, N = 58,597",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "r = .29",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1287/mksc.12.2.125",
+   "short_name": "A national survey",
+   "who_when": "Anderson & Sullivan, Marketing Science, 1993",
+   "setting": "Sweden, many products and services",
+   "design": "Nationally representative survey of 22,300 customers",
+   "finding": "Satisfaction is best explained by perceived quality and disconfirmation; expectations did not directly affect satisfaction; quality below expectations had a bigger impact than quality above.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "22,300 customers",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1111/puar.13368",
+   "short_name": "Public services too",
+   "who_when": "Zhang, Chen, Petrovsky & Walker, Public Administration Review, 2022",
+   "setting": "Public services",
+   "design": "Meta-analysis",
+   "finding": "The expectancy-disconfirmation model of citizen satisfaction is supported across studies, though research design choices affect results.",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 150 records (N = 58,597) found expectations positively correlated with satisfaction (r = .29)",
+   "doi": "10.1007/s11747-024-01078-x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a survey of 22,300 Swedish customers, quality that fell short of expectations had a greater impact on satisfaction and repurchase intentions than quality that exceeded them",
+   "doi": "10.1287/mksc.12.2.125",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Quality falls short of expectations (asymmetric effect)",
+    "doi": "10.1287/mksc.12.2.125",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Quality is easy to evaluate (disconfirmation more likely)",
+    "doi": "10.1287/mksc.12.2.125",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Predictive (vs normative) expectations, services (vs goods)",
+    "doi": "10.1007/s11747-024-01078-x",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Longitudinal and experimental studies showed weaker expectation–satisfaction correlations than cross-sectional ones",
+    "doi": "10.1007/s11747-024-01078-x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Lowering expectations is the surest route to satisfied customers.",
+   "reality": "Across 150 records, higher expectations were associated with higher satisfaction, and no evidence for contrast effects was found.",
+   "doi": "10.1007/s11747-024-01078-x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Exceeding expectations matters as much as missing them.",
+   "reality": "Falling short had a bigger impact than exceeding expectations in a 22,300-customer survey.",
+   "doi": "10.1287/mksc.12.2.125",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A hotel that looked better in photos",
+   "A delivery promised in 5 days arriving in 3"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Managing promises in advertising",
+   "Under-promising delivery times"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When disappointed, ask whether the product is bad or just oversold."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Over-promising in ads can breach advertising standards; the model itself is descriptive.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 1: a meta-analysis (150 records, N = 58,597) whose publication-bias analysis indicates the disconfirmation–satisfaction link is, if anything, underestimated, plus a large field survey (Anderson & Sullivan 1993) and a field study (Oliver 1980). A second meta-analysis supports the model for public services.",
+  "grade_for_readers": "Strong evidence; one of the best-established ideas in consumer research.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 1"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s11747-024-01078-x",
+   "10.1111/puar.13368"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Most evidence is correlational; how strong are causal effects in experiments?",
+   "Do expectations have a direct effect on satisfaction (Schiebler et al.) or not (Anderson & Sullivan)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224378001700405",
+   "apa": "Oliver, R. L. (1980). A Cognitive Model of the Antecedents and Consequences of Satisfaction Decisions. Journal of Marketing Research, 17(4), 460–469.",
+   "tier": 1,
+   "role": "origin (field study)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-024-01078-x",
+   "apa": "Schiebler, T., Lee, N., & Brodbeck, F. C. (2026). Expectancy-disconfirmation and consumer satisfaction: A meta-analysis. Journal of the Academy of Marketing Science, 54(1), 91–112.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.12.2.125",
+   "apa": "Anderson, E. W., & Sullivan, M. W. (1993). The Antecedents and Consequences of Customer Satisfaction for Firms. Marketing Science, 12(2), 125–143.",
+   "tier": 1,
+   "role": "field survey",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/puar.13368",
+   "apa": "Zhang, J., Chen, W., Petrovsky, N., & Walker, R. M. (2022). The Expectancy‐Disconfirmation Model and Citizen Satisfaction with Public Services: A Meta‐analysis and an Agenda for Best Practice. Public Administration Review, 82(1), 147–159.",
+   "tier": 1,
+   "role": "meta-analysis (public services)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1007/s11747-024-01078-x",
+   "why": "Open-access, up-to-date meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Schiebler et al. full text to confirm the disconfirmation–satisfaction estimate and the bias-correction method before calling it 'significant after bias correction' in the book.",
+   "Szymanski & Henard (2001) meta-analysis (10.1177/0092070301291002) has no abstract; not used."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -26,7 +26,7 @@
 - Practitioner magazines (*Harvard Business Review* articles are editorially reviewed, not peer-reviewed research)
 - Popular and neuromarketing books not based on peer-reviewed work (e.g. Lindstrom, *Buyology*; Eyal, *Hooked*; Underhill, *Why We Buy*)
 - Blogs, Wikipedia, The Decision Lab, the Cognitive Bias Codex, Laws of UX
-- Preprints: allowed as *supporting* material only, never as the sole source
+- Preprints and working papers: allowed as *supporting* material only, never as the sole source. Recorded as `tier: 3` and never counted toward the gate or the grade
 - Journals on predatory-publisher lists, or journals not indexed in Web of Science or Scopus
 
 ### Automatic disqualifiers

@@ -1,0 +1,276 @@
+{
+ "id": "RET-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Points Make Prizes",
+  "display_subtitle": "How loyalty cards pull you back, faster as the reward nears",
+  "scientific_name": "Loyalty programme effects",
+  "aliases": [
+   "loyalty programs",
+   "frequency reward programs",
+   "points pressure",
+   "reward cards"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & post-purchase",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-01",
+    "name": "Goal-gradient effect",
+    "relationship": "Customers buy faster as they near a reward."
+   },
+   {
+    "id": "MOT-02",
+    "name": "Endowed progress effect",
+    "relationship": "Pre-filled stamps speed completion."
+   },
+   {
+    "id": "RET-05",
+    "name": "Breakage",
+    "relationship": "Unredeemed points."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Ten stamps for a free coffee: we speed up as the freebie gets close, and a head start makes us finish sooner.",
+  "plain_definition": "Loyalty programmes reward repeat buying. People buy more often as they near a reward, and giving them a head start makes them more likely to finish, though long-run loyalty gains are smaller than often assumed.",
+  "technical_definition": "Effects of frequency-reward and points programmes on purchase timing, quantity and retention, including goal-gradient acceleration, endowed-progress effects and heterogeneous long-run effects by customer segment.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "Effort rises as the remaining distance to a goal shrinks (the goal-gradient). Framing a card as already started makes the goal feel underway. Points may also be kept in a separate mental account from cash.",
+  "sources": [
+   "10.1509/jmkr.43.1.39",
+   "10.1086/500480",
+   "10.1509/jmr.12.0354"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.43.1.39",
+  "headline": "The coffee card",
+  "who_when": "Ran Kivetz, Oleg Urminsky and Yuhuang Zheng, Journal of Marketing Research, 2006",
+  "what_they_did": "Field experiments in a real café reward programme and on a song-rating website, plus customer data and models.",
+  "what_they_found": [
+   "Café customers bought coffee more often the closer they were to a free coffee.",
+   "Customers given a 12-stamp card with 2 'bonus' stamps completed the 10 purchases faster than those with a plain 10-stamp card.",
+   "A stronger tendency to accelerate predicted greater retention and faster re-engagement."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/500480",
+   "short_name": "The endowed progress effect",
+   "who_when": "Nunes & Drèze, Journal of Consumer Research, 2006",
+   "setting": "Field and lab",
+   "design": "Experiments including a reframed 8-step task as 10 steps with 2 done",
+   "finding": "Artificial advancement toward a goal increased the likelihood of completion and reduced completion time.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "eight steps reframed as 10 with two complete",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1509/jmkg.71.4.019",
+   "short_name": "Who really changes?",
+   "who_when": "Yuping Liu, Journal of Marketing, 2007",
+   "setting": "Convenience-store franchise",
+   "design": "Longitudinal customer data",
+   "finding": "Heavy buyers claimed most rewards but did not change their behaviour; light and moderate buyers gradually bought more and became more loyal.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Programmes may mostly reward people who would have bought anyway."
+  },
+  {
+   "doi": "10.1509/jmr.12.0354",
+   "short_name": "Why people hoard points",
+   "who_when": "Stourm, Bradlow & Fader, Journal of Marketing Research, 2015",
+   "setting": "International retailer",
+   "design": "Model of redemption choice estimated on programme data",
+   "finding": "Customers stockpile points mainly for cognitive and psychological reasons (they value points differently from cash), not economic ones.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1007/s11747-021-00804-z",
+   "short_name": "40 years of evidence",
+   "who_when": "Belli et al., Journal of the Academy of Marketing Science, 2022",
+   "setting": "Loyalty programmes",
+   "design": "Meta-analysis",
+   "finding": "UNVERIFIED (no abstract available): meta-analysis of loyalty-programme effectiveness.",
+   "provenance": "unverified-memory",
+   "action": "Read full text (open access) for pooled effects."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Customers with a 12-stamp card that came with 2 bonus stamps completed the 10 required purchases faster than those with a 10-stamp card",
+   "doi": "10.1509/jmkr.43.1.39",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Customers are close to the reward",
+    "doi": "10.1509/jmkr.43.1.39",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "For light and moderate buyers",
+    "doi": "10.1509/jmkg.71.4.019",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Heavy buyers claim rewards without changing behaviour",
+    "doi": "10.1509/jmkg.71.4.019",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The reason offered for an endowment and the currency of progress moderate the endowed-progress effect",
+    "doi": "10.1086/500480",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Loyalty programmes make your best customers more loyal.",
+   "reality": "In longitudinal data, heavy buyers claimed rewards but did not change purchase behaviour; gains came from light and moderate buyers.",
+   "doi": "10.1509/jmkg.71.4.019",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Coffee stamp cards",
+   "Airline status tiers",
+   "Supermarket points"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice, backed by the field studies above",
+  "points": [
+   "Pre-stamped cards",
+   "Thresholds that encourage a 'last push'"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Value points in cash terms before chasing a reward."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; programmes that devalue points or hide expiry terms can attract consumer-protection scrutiny.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed field studies support goal-gradient and endowed-progress effects in programmes (Kivetz et al. 2006; Nunes & Drèze 2006), plus a meta-analysis (abstract unavailable). Not A: long-run loyalty effects are mixed (Liu 2007), and the meta-analysis could not be checked.",
+  "grade_for_readers": "Good evidence programmes change purchase timing; long-term loyalty effects are more modest.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied; meta-analysis not readable"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s11747-021-00804-z"
+  ],
+  "replications": [],
+  "open_questions": [
+   "What does the Belli et al. (2022) meta-analysis find on long-run effects? (Could support an upgrade to A.)"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.43.1.39",
+   "apa": "Kivetz, R., Urminsky, O., & Zheng, Y. (2006). The Goal-Gradient Hypothesis Resurrected: Purchase Acceleration, Illusionary Goal Progress, and Customer Retention. Journal of Marketing Research, 43(1), 39–58.",
+   "tier": 1,
+   "role": "origin (field experiments)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/500480",
+   "apa": "Nunes, J. C., & Drèze, X. (2006). The Endowed Progress Effect: How Artificial Advancement Increases Effort. Journal of Consumer Research, 32(4), 504–512.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.71.4.019",
+   "apa": "Liu, Y. (2007). The Long-Term Impact of Loyalty Programs on Consumer Purchase Behavior and Loyalty. Journal of Marketing, 71(4), 19–35.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.12.0354",
+   "apa": "Stourm, V., Bradlow, E. T., & Fader, P. S. (2015). Stockpiling Points in Linear Loyalty Programs. Journal of Marketing Research, 52(2), 253–267.",
+   "tier": 1,
+   "role": "field data model",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-021-00804-z",
+   "apa": "Belli, A., O’Rourke, A.-M., Carrillat, F. A., Pupovac, L., Melnyk, V., & Napolova, E. (2022). 40 years of loyalty programs: how effective are they? Generalizations from a meta-analysis. Journal of the Academy of Marketing Science, 50(1), 147–173.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.43.1.39",
+   "why": "Open-access field study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Belli et al. (2022) meta-analysis full text (open access).",
+   "Taylor & Neslin (2005) (10.1016/j.jretai.2004.11.004) has no abstract; read before citing.",
+   "Sharp & Sharp (1997) (10.1016/s0167-8116(97)00022-0) has no abstract; often cited as finding weak loyalty effects; read before citing."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

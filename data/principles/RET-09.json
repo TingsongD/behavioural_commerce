@@ -1,0 +1,281 @@
+{
+ "id": "RET-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Subscription You Forgot",
+  "display_subtitle": "How auto-renewal keeps the payments coming",
+  "scientific_name": "Subscription inattention / auto-renewal inertia",
+  "aliases": [
+   "auto-renewal",
+   "automatic renewal",
+   "subscription inertia",
+   "inattention to subscriptions"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & post-purchase",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "RET-03",
+    "name": "Switching costs & inertia",
+    "relationship": "Auto-renewal is inertia applied to subscriptions."
+   },
+   {
+    "id": "CHO-01",
+    "name": "Default effect",
+    "relationship": "Renewal is the default."
+   },
+   {
+    "id": "CHO-05",
+    "name": "Sludge",
+    "relationship": "Hard-to-cancel flows."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Many of us keep paying for subscriptions we no longer use, simply because cancelling takes an active decision.",
+  "plain_definition": "When a subscription renews automatically, people often keep paying out of inattention, even after it has stopped being worth it. But many people know this about themselves and avoid auto-renewing offers.",
+  "technical_definition": "Continued payment for subscriptions after their flow benefit falls below price, attributed to inattention or inertia, and consumers' (partial) anticipation of that inertia when choosing contracts.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "Cancelling requires attention and effort at a moment when nothing prompts it. When something does force a decision, such as a replaced payment card, cancellations jump.",
+  "sources": [
+   "10.1257/aer.20231612"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1257/aer.20231612",
+  "headline": "When your card expires, you cancel",
+  "who_when": "Liran Einav, Ben Klopack and Neale Mahoney, American Economic Review, 2025 (NBER working paper 2023)",
+  "what_they_did": "Used comprehensive payment-card network data, focusing on cards replaced (e.g. on expiry), which force an active renewal decision, for ten subscriptions.",
+  "what_they_found": [
+   "Months in which cards are replaced have much higher cancellation rates.",
+   "Estimated inattention was higher for consumers who had taken cash advances, a proxy for low financial sophistication.",
+   "Compared with fully attentive consumers, inattention raises seller revenues by between 14% and more than 200%."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Which subscriptions, and the size of the cancellation spikes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.2139/ssrn.4065098",
+   "short_name": "Customers see it coming",
+   "who_when": "Miller, Sahni & Strulov-Shlain, SSRN working paper, 2022",
+   "setting": "European newspaper",
+   "design": "Field experiment with over a million readers offered auto-renewing or auto-cancelling contracts",
+   "finding": "Many consumers were inert, but most anticipated it: auto-renewal helped the firm short-term but lowered subscription take-up by 35% and total subscribers by 23% over 20 months.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "over a million readers",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "take-up down 35%, subscribers down 23% over 20 months",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Preprint (not yet peer-reviewed): supporting evidence only."
+  },
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "short_name": "Gym contracts",
+   "who_when": "DellaVigna & Malmendier, American Economic Review, 2006",
+   "setting": "Three US health clubs",
+   "design": "Field data on 7,752 members",
+   "finding": "Documented cancellation delays; overconfident agents overestimate the probability they will cancel automatically renewed contracts.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "7,752 members over three years",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1145/3613904.3642881",
+   "short_name": "The roach motel",
+   "who_when": "Sheil, Acar, Schraffenberger, Gellert & Malone, CHI 2024",
+   "setting": "News websites in four countries",
+   "design": "Audit of subscription and cancellation flows",
+   "finding": "Found cancellation flows with intentional barriers (e.g. forcing a phone call or typing a phrase) and subscription flows that did not adequately disclose recurring charges.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "How firms can amplify inertia by design."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Relative to fully attentive consumers, inattention raises subscription sellers' revenues by between 14% and more than 200%",
+   "doi": "10.1257/aer.20231612",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a field experiment with over a million newspaper readers, offering auto-renewal lowered take-up by 35% and total subscribers by 23% over 20 months (preprint)",
+   "doi": "10.2139/ssrn.4065098",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumers are less financially sophisticated (proxied by cash advances)",
+    "doi": "10.1257/aer.20231612",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Cancellation flows include intentional barriers",
+    "doi": "10.1145/3613904.3642881",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "An event forces an active renewal decision, such as a replaced card",
+    "doi": "10.1257/aer.20231612",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Consumers anticipate their own inertia and avoid auto-renewing offers (preprint evidence)",
+    "doi": "10.2139/ssrn.4065098",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Auto-renewal is always a money-maker for firms.",
+   "reality": "In a large newspaper field experiment, auto-renewal raised short-term revenue but reduced take-up and total subscribers because customers anticipated their own inertia (preprint, not yet peer-reviewed).",
+   "doi": "10.2139/ssrn.4065098",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "'Einav et al. (2023)' studied newspaper auto-renewal.",
+   "reality": "The Einav, Klopack & Mahoney paper (NBER 2023; AER 2025) uses payment-card data on ten subscriptions; the newspaper field experiment is Miller, Sahni & Strulov-Shlain.",
+   "doi": [
+    "10.1257/aer.20231612",
+    "10.2139/ssrn.4065098"
+   ],
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Streaming services you haven't watched in months",
+   "Free trials that roll into paid plans",
+   "Annual software renewals"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice, backed by the studies above",
+  "points": [
+   "Defaulting to auto-renewal",
+   "Making cancellation effortful (a regulated dark pattern in many places)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "advice consistent with Einav et al. (2025), not a tested intervention",
+  "tips": [
+   "Review card statements for recurring charges every few months.",
+   "Treat a card replacement as a chance to cancel what you don't use.",
+   "Set a reminder before any free trial ends."
+  ],
+  "evidence_note": "The card-replacement finding shows forced decisions raise cancellation; the tips themselves are untested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Automatic-renewal and 'click-to-cancel' rules exist in several jurisdictions; check the current status of each rule before stating specifics in the book. See CHO-05 (sludge).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed field studies (Einav et al. 2025, payment-card data; DellaVigna & Malmendier 2006, gym contracts). Not A: the large newspaper field experiment is still a preprint and points to consumer sophistication limiting the effect; upgrade to A Route 2 if it is published.",
+  "grade_for_readers": "Strong field evidence that inattention keeps subscriptions alive, though many people anticipate it.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory; misattributed citation"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "citation corrected; one key study is a preprint"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How much of subscription revenue comes from inattentive customers across industries?",
+   "Do click-to-cancel rules reduce inattention-driven revenue?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1257/aer.20231612",
+   "apa": "Einav, L., Klopack, B., & Mahoney, N. (2025). Selling Subscriptions. American Economic Review, 115(5), 1650–1671.",
+   "tier": 1,
+   "role": "origin (field data)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2139/ssrn.4065098",
+   "apa": "Miller, K., Sahni, N. S., & Strulov-Shlain, A. (2022). Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment. SSRN working paper.",
+   "tier": 3,
+   "role": "field experiment (preprint, supporting only)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "preprint; not peer-reviewed"
+  },
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "apa": "Della Vigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review, 96(3), 694–719.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1145/3613904.3642881",
+   "apa": "Sheil, A., Acar, G., Schraffenberger, H., Gellert, R., & Malone, D. (2024). Staying at the Roach Motel: Cross-Country Analysis of Manipulative Subscription and Cancellation Flows. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–24.",
+   "tier": 1,
+   "role": "audit study (CHI)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.20231612",
+   "why": "Open-access AER paper"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "v0.1 cited 'Einav et al. (2023, auto-renewal & newspaper subscriptions)': no such paper found. The 2023 Einav paper is Einav, Klopack & Mahoney, 'Selling Subscriptions' (NBER w31547, 2023), published in AER 2025 (cited here). The newspaper experiment is Miller, Sahni & Strulov-Shlain (SSRN 2022).",
+   "Miller, Sahni & Strulov-Shlain is a preprint (tier set to 2 only because the schema allows 1 or 2; it is NOT a scholarly book). Check for a peer-reviewed version before publication.",
+   "Sheil et al. (2024) is ACM CHI (peer-reviewed proceedings, Tier 1 per curation plan §1)."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

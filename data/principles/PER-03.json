@@ -1,0 +1,258 @@
+{
+ "id": "PER-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Spotting the Sales Pitch",
+  "display_subtitle": "What happens when we realise we're being persuaded",
+  "scientific_name": "Persuasion Knowledge Model",
+  "aliases": [
+   "PKM",
+   "persuasion knowledge",
+   "ulterior motive inference",
+   "sponsorship disclosure effects"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-25",
+    "name": "Autonomy & reactance",
+    "relationship": "Recognising a tactic can trigger resistance."
+   },
+   {
+    "id": "PER-05",
+    "name": "Inoculation",
+    "relationship": "Teaching people about tactics in advance."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Over a lifetime we learn how marketers try to persuade us, and when we spot a tactic we start to resist, but that knowledge dents persuasion rather than cancelling it.",
+  "plain_definition": "People build up knowledge about persuasion: what salespeople and advertisers are trying to do and how. When this knowledge is triggered, for instance by noticing an ulterior motive or a 'sponsored' label, people evaluate the message and marketer less favourably and push back. A large meta-analysis finds the effect is substantial but does not wipe out persuasion.",
+  "technical_definition": "A model of how people develop and use knowledge about persuasion agents' goals and tactics to cope with persuasion attempts, refining their attitudes toward products and marketers (Friestad & Wright, 1994).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "When we infer that a persuasion motive lies behind a marketer's behaviour, we interpret the behaviour differently and rate the agent as less sincere. Whether we use this knowledge depends on how accessible the motive is and how much mental capacity we have (Campbell & Kirmani, 2000).",
+  "sources": [
+   "10.1086/209380",
+   "10.1086/314309"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209380",
+  "headline": "The Persuasion Knowledge Model",
+  "who_when": "Marian Friestad and Peter Wright, Journal of Consumer Research, 1994",
+  "what_they_did": "Presented a model of how people develop and use persuasion knowledge to cope with persuasion attempts.",
+  "what_they_found": [
+   "People's knowledge about persuasion agents' goals and tactics had been ignored in persuasion research.",
+   "The model describes how consumers use marketers' advertising and selling attempts to refine attitudes toward products and marketers."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "This is a theory paper; describe it as such."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/jcpy.1258",
+   "short_name": "The meta-analysis",
+   "who_when": "Eisend & Tarrahi, Journal of Consumer Psychology, 2022",
+   "setting": "Meta-analysis",
+   "design": "148 papers, 171 distinct data sets",
+   "finding": "Persuasion knowledge effects are substantial, but cannot suppress or eliminate persuasion: they reach around 50% of the explanatory power of persuasion. Elements that help consumers understand marketers' benefits, such as personal communication, lead to less favourable effects for marketers.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The best estimate of how much awareness protects us."
+  },
+  {
+   "doi": "10.1080/00913367.2020.1765909",
+   "short_name": "Sponsored-content labels",
+   "who_when": "Eisend, van Reijmersdal, Boerman & Tarrahi, Journal of Advertising, 2020",
+   "setting": "Meta-analysis",
+   "design": "61 papers, 57 distinct data sets",
+   "finding": "Disclosing sponsored content reduced brand attitudes, credibility and source evaluation, and increased recognition, persuasion knowledge and resistance.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Directly relevant to influencer and native advertising."
+  },
+  {
+   "doi": "10.1086/314309",
+   "short_name": "When we notice the motive",
+   "who_when": "Campbell & Kirmani, Journal of Consumer Research, 2000",
+   "setting": "Salesperson scenarios",
+   "design": "Experiments varying motive accessibility and cognitive capacity",
+   "finding": "When an ulterior motive was highly accessible, everyone used persuasion knowledge; when less accessible, cognitively busy targets rated the salesperson as more sincere than unbusy observers did.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Being busy or distracted makes us less likely to spot a tactic."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Meta-analysis of 148 papers: persuasion knowledge reaches only around 50% of the explanatory power of persuasion itself",
+   "doi": "10.1002/jcpy.1258",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 61 papers found 'sponsored' disclosures reduce brand attitudes and credibility but increase recognition and resistance",
+   "doi": "10.1080/00913367.2020.1765909",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The ulterior motive is highly accessible",
+    "doi": "10.1086/314309",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Personal communication, unfamiliar products or experienced receivers help consumers see marketers' benefits",
+    "doi": "10.1002/jcpy.1258",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The consumer is cognitively busy and the motive is less accessible",
+    "doi": "10.1086/314309",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Once people know it's an ad, it stops working.",
+   "reality": "Persuasion knowledge reduces but does not eliminate persuasion effects.",
+   "doi": "10.1002/jcpy.1258",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Disclosure labels have no effect.",
+   "reality": "Meta-analytic evidence shows sponsorship disclosures increase recognition and resistance and lower brand attitudes.",
+   "doi": "10.1080/00913367.2020.1765909",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Discounting a salesperson's compliments",
+   "Trusting an influencer less once you see '#ad'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Native advertising and influencer posts designed to look like editorial content (illustrative)",
+   "Sponsorship disclosure requirements (regulatory)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When a message feels persuasive, ask: who benefits if I agree?",
+   "Slow down when distracted; busy people are less likely to notice ulterior motives (Campbell & Kirmani 2000)."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Disclosure of paid endorsements and native advertising is required in many jurisdictions; hiding persuasive intent can be a deceptive practice.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (Eisend & Tarrahi 2022; Eisend et al. 2020) plus independent experiments. Not A: no bias-corrected estimate or field study with sales outcomes verified.",
+  "grade_for_readers": "Strong evidence that recognising persuasion makes people more resistant, though not immune.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1002/jcpy.1258",
+   "10.1080/00913367.2020.1765909"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do disclosures change actual purchases in the field?",
+   "How does persuasion knowledge develop in children and older adults?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/209380",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Friestad, M., & Wright, P. (1994). The Persuasion Knowledge Model: How People Cope with Persuasion Attempts. Journal of Consumer Research, 21(1), 1–31.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/314309",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Campbell, M. C., & Kirmani, A. (2000). Consumers' Use of Persuasion Knowledge: The Effects of Accessibility and Cognitive Capacity on Perceptions of an Influence Agent. Journal of Consumer Research, 27(1), 69–83.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1258",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Eisend, M., & Tarrahi, F. (2022). Persuasion Knowledge in the Marketplace: A Meta‐Analysis. Journal of Consumer Psychology, 32(1), 3–22.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00913367.2020.1765909",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Eisend, M., van Reijmersdal, E. A., Boerman, S. C., & Tarrahi, F. (2020). A Meta-Analysis of the Effects of Disclosing Sponsored Content. Journal of Advertising, 49(3), 344–366.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/jcpy.1258",
+   "why": "Open-access meta-analysis"
+  },
+  {
+   "doi": "10.1080/00913367.2020.1765909",
+   "why": "Open-access meta-analysis on disclosures"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Check both meta-analyses' full texts for publication-bias analyses and field-study subsets"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

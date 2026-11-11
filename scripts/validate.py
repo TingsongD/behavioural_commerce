@@ -64,8 +64,8 @@ def validate_principle(rec, errors, warns):
             ref_dois.add(doi)
         elif not isbn:
             errors.append(f"reference without DOI or ISBN: {r.get('apa', '')[:60]}")
-        if r.get("tier") not in (1, 2):
-            errors.append(f"reference tier must be 1 or 2: {doi or isbn}")
+        if r.get("tier") not in (1, 2, 3):
+            errors.append(f"reference tier must be 1, 2 or 3 (3 = preprint/working paper, supporting only): {doi or isbn}")
         if r.get("tier") == 1 and doi:
             tier1 += 1
         if r.get("retracted") is True and r.get("role") not in ("retracted-original", "retracted"):

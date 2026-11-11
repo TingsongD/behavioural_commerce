@@ -21,7 +21,7 @@ python3 scripts/validate.py data/principles/XXX-NN.json --audit-numbers
 
 - Results are cached. Make search queries **specific**: name the effect and the domain (e.g. "anchoring effect willingness to pay", not "anchoring").
 - Crossref's `resolve` returns look-alikes. Match on **authors + year + venue + type** (`journal-article`), not on title alone.
-- If a classic source has no DOI (e.g. a pre-1950 article or a book), use the earliest DOI'd source that defines or tests the term. Books can be cited with an `isbn` and `tier: 2`, but every record still needs ≥1 Tier 1 DOI.
+- If a classic source has no DOI (e.g. a pre-1950 article or a book), use the earliest DOI'd source that defines or tests the term. Books can be cited with an `isbn` and `tier: 2`, but every record still needs ≥1 Tier 1 DOI. Preprints and working papers (SSRN, NBER, PsyArXiv) use `tier: 3`: they are supporting evidence only and never count toward the gate or the grade.
 
 ## Hard rules
 

@@ -1,0 +1,275 @@
+{
+ "id": "PER-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Admitting the Downside",
+  "display_subtitle": "Why a little honesty about flaws can win trust",
+  "scientific_name": "Two-sided messages",
+  "aliases": [
+   "two-sided persuasion",
+   "message sidedness",
+   "refutational two-sided messages",
+   "one-sided vs two-sided"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-05",
+    "name": "Inoculation",
+    "relationship": "Refutational two-sided messages share the logic of inoculation."
+   },
+   {
+    "id": "PER-03",
+    "name": "Persuasion Knowledge Model",
+    "relationship": "Admitting flaws reduces suspicion of motives."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Mentioning a product's weaknesses can make you more believable, but it only boosts persuasion when you also answer the objection.",
+  "plain_definition": "A one-sided message gives only the case for. A two-sided message also admits points against. Meta-analyses find that two-sided messages that refute the counterpoints are more persuasive than one-sided ones, while those that merely mention downsides are less persuasive outside advertising. In advertising, admitting a flaw tends to boost credibility without necessarily boosting persuasion.",
+  "technical_definition": "Messages that present arguments against the advocated position as well as for it; refutational two-sided messages also rebut the opposing arguments, nonrefutational ones merely acknowledge them (Allen, 1991; O'Keefe, 1999).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Admitting a drawback signals honesty, so the source seems more credible (attribution). Refuting the drawback then removes its sting (Allen, 1991; Eisend, 2007).",
+  "sources": [
+   "10.1080/10570319109374395",
+   "10.1002/mar.20176"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/10570319109374395",
+  "headline": "The first meta-analysis",
+  "who_when": "Mike Allen, Western Journal of Speech Communication, 1991",
+  "what_they_did": "A meta-analysis comparing the persuasiveness of one-sided and two-sided messages.",
+  "what_they_found": [
+   "There are two kinds of two-sided messages: refutational and nonrefutational.",
+   "Two-sided messages with refutation were more persuasive than one-sided messages.",
+   "One-sided messages were more persuasive than two-sided messages without refutation."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/23808985.1999.11678963",
+   "short_name": "Advertising is different",
+   "who_when": "O'Keefe, Annals of the International Communication Association, 1999",
+   "setting": "Meta-analysis",
+   "design": "Random-effects meta-analysis of sidedness effects",
+   "finding": "Outside advertising, refutational two-sided messages gained credibility and persuasiveness, while nonrefutational ones were less persuasive. In consumer advertising, nonrefutational two-sided messages gained credibility but not persuasiveness; refutational ones differed on neither (few studies).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The most nuanced summary, with an advertising-specific result."
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2005.11.001",
+   "short_name": "Two-sided advertising meta-analysis",
+   "who_when": "Eisend, International Journal of Research in Marketing, 2006",
+   "setting": "Meta-analysis",
+   "design": "Meta-analysis of two-sided advertising",
+   "finding": "UNVERIFIED (no abstract available).",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1002/mar.20176",
+   "short_name": "Why it works",
+   "who_when": "Eisend, Psychology & Marketing, 2007",
+   "setting": "Meta-analytic causal modelling",
+   "design": "Tested alternative theories of two-sided persuasion",
+   "finding": "A parsimonious model based on attribution theory had high generality; less-effortful processing seemed to rely on the number of arguments used.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Credibility from admitting flaws is the main mechanism."
+  },
+  {
+   "doi": "10.1086/209370",
+   "short_name": "A framework for marketers",
+   "who_when": "Crowley & Hoyer, Journal of Consumer Research, 1994",
+   "setting": "Conceptual",
+   "design": "Integrative framework",
+   "finding": "Explains when credibility gains are enhanced, when refutation is needed, how to structure the message, and which attributes to concede.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Practical guidance on what to admit."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Two-sided messages with refutation beat one-sided messages; without refutation they did worse (meta-analysis)",
+   "doi": "10.1080/10570319109374395",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The two-sided message refutes the opposing arguments",
+    "doi": "10.1080/10570319109374395",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In advertising, the goal is credibility: nonrefutational two-sided ads gained credibility",
+    "doi": "10.1080/23808985.1999.11678963",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The message merely mentions downsides without refuting them (outside advertising this reduced persuasiveness)",
+    "doi": "10.1080/23808985.1999.11678963",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Audience initial position and education appeared not to matter much",
+    "doi": "10.1080/23808985.1999.11678963",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Admitting a weakness always makes you more persuasive.",
+   "reality": "Without refutation, two-sided messages were less persuasive than one-sided ones outside advertising, and in ads they raised credibility without raising persuasion.",
+   "doi": [
+    "10.1080/10570319109374395",
+    "10.1080/23808985.1999.11678963"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Our coffee isn't cheap, but here's why'",
+   "A product page with honest 'who this isn't for' notes"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Honest FAQ sections and comparison tables that concede minor weaknesses (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Be aware that conceded flaws are often minor ones chosen to boost credibility.",
+   "Check whether the bigger downsides are mentioned at all."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; conceding minor flaws while hiding major ones may still mislead.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: multiple meta-analyses (Allen 1991; O'Keefe 1999; Eisend 2006) with known moderators. Not A: no bias-corrected estimate or field study verified; advertising-specific effects are on credibility rather than persuasion.",
+  "grade_for_readers": "Well supported, with the key caveat that you need to answer the objection.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/10570319109374395",
+   "10.1080/23808985.1999.11678963",
+   "10.1016/j.ijresmar.2005.11.001"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do two-sided product pages increase conversions in field tests?",
+   "How do two-sided online reviews work?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/10570319109374395",
+   "tier": 1,
+   "role": "origin / meta-analysis",
+   "apa": "Allen, M. (1991). Meta‐analysis comparing the persuasiveness of one‐sided and two‐sided messages. Western Journal of Speech Communication, 55(4), 390–404.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/23808985.1999.11678963",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "O’Keefe, D. J. (1999). How to Handle Opposing Arguments in Persuasive Messages: A Meta-Analytic Review of the Effects of One-Sided and Two-Sided Messages. Annals of the International Communication Association, 22(1), 209–249.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2005.11.001",
+   "tier": 1,
+   "role": "meta-analysis",
+   "status": "finding unverified",
+   "apa": "Eisend, M. (2006). Two-sided advertising: A meta-analysis. International Journal of Research in Marketing, 23(2), 187–198.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.20176",
+   "tier": 1,
+   "role": "mechanism",
+   "apa": "Eisend, M. (2007). Understanding two‐sided persuasion: An empirical assessment of theoretical approaches. Psychology & Marketing, 24(7), 615–640.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209370",
+   "tier": 1,
+   "role": "framework",
+   "apa": "Crowley, A. E., & Hoyer, W. D. (1994). An Integrative Framework for Understanding Two-Sided Persuasion. Journal of Consumer Research, 20(4), 561.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/23808985.1999.11678963",
+   "why": "The most nuanced summary"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Eisend (2006) full text for advertising-specific effect sizes",
+   "Allen (1991): OpenAlex marks the venue as not core; confirm indexing"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

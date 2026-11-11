@@ -1,0 +1,349 @@
+{
+ "id": "RET-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Throwing Good Money After Bad",
+  "display_subtitle": "Why we keep using things because we paid for them",
+  "scientific_name": "Sunk cost effect",
+  "aliases": [
+   "sunk cost fallacy",
+   "sunk-cost bias",
+   "Concorde fallacy",
+   "escalation of commitment (related)"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & post-purchase",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-06",
+    "name": "Mental accounting",
+    "relationship": "Sunk costs are tracked in mental accounts."
+   },
+   {
+    "id": "RET-11",
+    "name": "Consumption reminders",
+    "relationship": "Payment timing and bundling change attention to sunk costs."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Money already spent shouldn't change what we do next, but it does: we drive the expensive car more and sit through the bad film.",
+  "plain_definition": "Once we've paid for something, we feel we must 'get our money's worth', so past spending we can't recover still shapes our choices.",
+  "technical_definition": "The tendency for decisions to be influenced by unrecoverable prior investments of money, time or effort, in violation of the normative principle that only future costs and benefits should matter.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "People mentally track the costs and benefits of a purchase and want to close the account without a loss. Paying in advance creates a cost that feels 'wasted' unless the benefit is used, though this feeling fades over time.",
+  "sources": [
+   "10.1086/209533",
+   "10.1007/s40685-014-0014-8"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/0749-5978(85)90049-4",
+  "headline": "The theatre season tickets",
+  "who_when": "Hal Arkes and Catherine Blumer, Organizational Behavior and Human Decision Processes, 1985",
+  "what_they_did": "A series of experiments, including a field study with discounted theatre season tickets (per common accounts).",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): often reported as people who paid full price for season tickets attending more plays early in the season than those given discounts."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything: the abstract was not available."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s40685-014-0014-8",
+   "short_name": "The meta-analysis",
+   "who_when": "Roth, Robbert & Straus, Business Research, 2015",
+   "setting": "Economic decisions",
+   "design": "Meta-analysis of 98 effect sizes",
+   "finding": "Clear evidence that the sunk-cost effect emerges, but its size and moderators depend on decision type; it weakens with time in usage decisions, and older adults are less prone to it.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "98 effect sizes",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1287/mnsc.2016.2651",
+   "short_name": "The world's costliest cars",
+   "who_when": "Ho, Png & Reza, Management Science, 2018",
+   "setting": "Singapore car market",
+   "design": "Field data using policy-driven variation in the sunk cost of buying a car",
+   "finding": "Elasticity of driving with respect to sunk costs of 0.048; policy between 2009 and 2013 was associated with 86 km per month, or 5.6%, more driving.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "elasticity 0.048",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "86 kilometers per month, 5.6% more driving",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Large-scale field evidence in a major purchase."
+  },
+  {
+   "doi": "10.1086/209533",
+   "short_name": "Payment depreciation",
+   "who_when": "Gourville & Soman, Journal of Consumer Research, 1998",
+   "setting": "Consumer prepayment",
+   "design": "Experiments",
+   "finding": "People gradually adapt to a past payment, so its sunk-cost pull on using the benefit weakens over time.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1016/j.jebo.2022.06.028",
+   "short_name": "A reverse effect with real money",
+   "who_when": "Negrini, Riedl & Wibral, Journal of Economic Behavior & Organization, 2022",
+   "setting": "Lab investment task",
+   "design": "Incentivised experiment",
+   "finding": "No standard sunk-cost bias with real stakes; instead a robust reverse effect (larger initial investment, less continuation), even though the standard bias replicated in hypothetical scenarios.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The biggest caution: hypothetical vignettes may overstate the effect."
+  },
+  {
+   "doi": "10.5334/irsp.883",
+   "short_name": "Registered replication",
+   "who_when": "Petrov et al., International Review of Social Psychology, 2023",
+   "setting": "Online, US (MTurk)",
+   "design": "Registered Report replicating Soman (2001)",
+   "finding": "Sunk-cost effects for money replicated; the claimed difference between sunk time and sunk money replicated in one study but not another.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "N = 821",
+     "provenance": "verified-abstract"
+    }
+   ]
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Singapore drivers drove about 5.6% more (86 km per month) when policy raised the sunk cost of owning a car",
+   "doi": "10.1287/mnsc.2016.2651",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 98 effect sizes found clear evidence of a sunk-cost effect, weaker over time and in older adults",
+   "doi": "10.1007/s40685-014-0014-8",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Soon after payment: the effect is attenuated by time in usage decisions",
+    "doi": [
+     "10.1007/s40685-014-0014-8",
+     "10.1086/209533"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Younger rather than older adults",
+    "doi": "10.1007/s40685-014-0014-8",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Hypothetical scenarios",
+    "doi": "10.1016/j.jebo.2022.06.028",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Incentivised investment decisions with real money produced a reverse sunk-cost effect",
+    "doi": "10.1016/j.jebo.2022.06.028",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Purely behavioural (effort) investments: three replication attempts failed",
+    "doi": "10.1111/j.1551-6709.2010.01136.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Price bundling decouples payments from individual uses",
+    "doi": "10.1509/jmkr.38.1.30.18828",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The sunk-cost fallacy shows up everywhere, in every type of decision.",
+   "reality": "It is well supported in hypothetical choices and in field data on product use, but incentivised investment experiments found a reverse effect and behavioural-effort versions failed to replicate.",
+   "doi": [
+    "10.1016/j.jebo.2022.06.028",
+    "10.1111/j.1551-6709.2010.01136.x"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Finishing an overpriced meal when full",
+   "Going to the gym because the annual fee is paid",
+   "Using an expensive gadget you don't like"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Upfront fees that encourage usage",
+   "'You've already invested...' retention messages"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask: 'If I hadn't paid, would I still do this?'"
+  ],
+  "evidence_note": "No debiasing study is cited in this record."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Using sunk-cost reminders to discourage cancellation can shade into retention dark patterns; see CHO-05 (sludge).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (98 effect sizes) and a large-scale field study (Ho et al. 2018). Not A: no bias-corrected meta-analytic estimate reported, and incentivised and behavioural versions show mixed or reverse results.",
+  "grade_for_readers": "Real and documented in the field, but smaller and less universal than popular accounts suggest.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied; disconfirming evidence noted"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s40685-014-0014-8"
+  ],
+  "replications": [
+   "10.5334/irsp.883",
+   "10.1016/j.jebo.2022.06.028",
+   "10.1111/j.1551-6709.2010.01136.x"
+  ],
+  "open_questions": [
+   "Why do incentivised investment tasks show reverse effects while field usage data show standard effects?",
+   "How large is the effect after publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/0749-5978(85)90049-4",
+   "apa": "Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35(1), 124–140.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; finding unverified"
+  },
+  {
+   "doi": "10.1007/s40685-014-0014-8",
+   "apa": "Roth, S., Robbert, T., & Straus, L. (2015). On the sunk-cost effect in economic decision-making: a meta-analytic review. Business Research, 8(1), 99–138.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2016.2651",
+   "apa": "Ho, T.-H., Png, I. P. L., & Reza, S. (2018). Sunk Cost Fallacy in Driving the World’s Costliest Cars. Management Science, 64(4), 1761–1778.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209533",
+   "apa": "Gourville, J. T., & Soman, D. (1998). Payment Depreciation: the Behavioral Effects of Temporally Separating Payments From Consumption. Journal of Consumer Research, 25(2), 160–174.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jebo.2022.06.028",
+   "apa": "Negrini, M., Riedl, A., & Wibral, M. (2022). Sunk cost in investment decisions. Journal of Economic Behavior & Organization, 200, 1105–1135.",
+   "tier": 1,
+   "role": "critique (reverse effect)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.5334/irsp.883",
+   "apa": "Petrov, N. B., Chan, Y. K. M., Lau, C. N., Kwok, T. H., Chow, L. C. E., Lo, W. Y., Song, W., & Feldman, G. (2023). Sunk Cost Effects for Time Versus Money: Replication and Extensions Registered Report of Soman (2001). International Review of Social Psychology, 36(1), 17.",
+   "tier": 1,
+   "role": "replication (registered report)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1551-6709.2010.01136.x",
+   "apa": "Otto, A. R. (2010). Three Attempts to Replicate the Behavioral Sunk‐Cost Effect: A Note on Cunha and Caldieraro (2009). Cognitive Science, 34(8), 1379–1383.",
+   "tier": 1,
+   "role": "failed replication (behavioural variant)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.38.1.30.18828",
+   "apa": "Soman, D., & Gourville, J. T. (2001). Transaction Decoupling: How Price Bundling Affects the Decision to Consume. Journal of Marketing Research, 38(1), 30–44.",
+   "tier": 1,
+   "role": "experiments + field study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mnsc.2016.2651",
+   "why": "Open-access field study"
+  },
+  {
+   "doi": "10.1007/s40685-014-0014-8",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Arkes & Blumer (1985): no abstract; the theatre-ticket story is from memory and must be checked against the full text before use.",
+   "Read Roth et al. (2015) full text (open access) for the effect size and any bias correction."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

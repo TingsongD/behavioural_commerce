@@ -1,0 +1,249 @@
+{
+ "id": "PER-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Lost in a Story",
+  "display_subtitle": "Why a good story persuades without arguing",
+  "scientific_name": "Narrative transportation",
+  "aliases": [
+   "transportation",
+   "narrative persuasion",
+   "transportation-imagery model",
+   "storytelling"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-16",
+    "name": "Vividness",
+    "relationship": "Stories are often vivid; transportation is about absorption."
+   },
+   {
+    "id": "PER-01",
+    "name": "Elaboration Likelihood Model",
+    "relationship": "Narrative processing is a different route from argument scrutiny."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When a story absorbs us, we stop arguing back, and come away believing what the story implies.",
+  "plain_definition": "Transportation is the feeling of being swept into a story's world. The more transported people are, the more their beliefs shift toward the story's message and the fewer 'false notes' they notice. This works even when the story is labelled fiction. Meta-analyses confirm narratives have small but reliable effects on beliefs, attitudes and intentions.",
+  "technical_definition": "Absorption into a story, entailing imagery, affect and attentional focus, proposed as a mechanism by which narratives affect beliefs (Green & Brock, 2000).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Transported readers focus their attention on the story world, experience imagery and emotion, and find fewer 'false notes', so they counter-argue less (Green & Brock, 2000).",
+  "sources": [
+   "10.1037/0022-3514.79.5.701"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.79.5.701",
+  "headline": "The transportation studies",
+  "who_when": "Melanie Green and Timothy Brock, Journal of Personality and Social Psychology, 2000",
+  "what_they_did": "Developed a transportation scale and ran four experiments with stories.",
+  "what_they_found": [
+   "More transported readers held more story-consistent beliefs and evaluated protagonists more favourably.",
+   "Highly transported readers found fewer false notes in a story.",
+   "Directly reducing transportation reduced story-consistent beliefs.",
+   "Labelling the story as fact or fiction generally made little difference."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/673383",
+   "short_name": "The consumer meta-analysis",
+   "who_when": "van Laer, de Ruyter, Visconti & Wetzels, Journal of Consumer Research, 2014",
+   "setting": "Meta-analysis",
+   "design": "132 effect sizes from 76 published and unpublished articles",
+   "finding": "Tested an extended transportation-imagery model of the antecedents and consequences of narrative transportation (detailed effects need full text).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The key synthesis for marketing and storytelling."
+  },
+  {
+   "doi": "10.1080/03637751.2015.1128555",
+   "short_name": "Narratives persuade, modestly",
+   "who_when": "Braddock & Dillard, Communication Monographs, 2016",
+   "setting": "Meta-analysis",
+   "design": "Separate meta-analyses for beliefs, attitudes, intentions and behaviours",
+   "finding": "Narrative exposure was positively related to beliefs (r = .17), attitudes (r = .19), intentions (r = .17) and behaviours (r = .23, k = 5); unidentified moderators remained.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Gives readers an honest sense of size."
+  },
+  {
+   "doi": "10.1007/s11747-025-01095-4",
+   "short_name": "Stories vs arguments in marketing",
+   "who_when": "Orazi, Hamby, Herhausen, van Laer, Ludwig & Gonsalves, Journal of the Academy of Marketing Science, 2025",
+   "setting": "Meta-analysis, survey and experiment",
+   "design": "Multimethod study of analytical and narrative processing",
+   "finding": "Established differential effects of antecedents on analytical vs narrative processing, moderated by modality and hedonic/utilitarian type, and compared these with managers' expectations.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows when storytelling beats spec sheets (details in full text)."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Narrative exposure correlated with narrative-consistent attitudes at r = .19 (k = 40, N = 7,132)",
+   "doi": "10.1080/03637751.2015.1128555",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "The consumer meta-analysis pooled 132 effect sizes from 76 articles",
+   "doi": "10.1086/673383",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Readers are highly transported into the story",
+    "doi": "10.1037/0022-3514.79.5.701",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Transportation is reduced (e.g. by processing instructions)",
+    "doi": "10.1037/0022-3514.79.5.701",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Only 5 studies measured behaviour, so behavioural effects are less certain",
+    "doi": "10.1080/03637751.2015.1128555",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Stories only persuade if people think they're true.",
+   "reality": "Labelling a story as fact or fiction generally did not change transportation or beliefs.",
+   "doi": "10.1037/0022-3514.79.5.701",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A charity ad following one child rather than giving statistics",
+   "Brand 'origin stories'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Brand storytelling and customer-journey videos (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "After an absorbing ad, ask what claims it actually made.",
+   "Notice when a story is doing the work an argument should."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; stories that imply false product claims can still be misleading.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: multiple meta-analyses (van Laer et al. 2014; Braddock & Dillard 2016). Not A: no bias-corrected estimate or commerce field study with sales outcomes verified; behavioural evidence is thin (k = 5).",
+  "grade_for_readers": "Reliable but modest effects on beliefs and attitudes.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1086/673383",
+   "10.1080/03637751.2015.1128555",
+   "10.1007/s11747-025-01095-4"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do transporting ads increase purchases in the field?",
+   "How durable are narrative-induced beliefs?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.79.5.701",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Green, M. C., & Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. Journal of Personality and Social Psychology, 79(5), 701–721.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/673383",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "van Laer, T., de Ruyter, K., Visconti, L. M., & Wetzels, M. (2014). The Extended Transportation-Imagery Model: A Meta-Analysis of the Antecedents and Consequences of Consumers' Narrative Transportation. Journal of Consumer Research, 40(5), 797–817.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/03637751.2015.1128555",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Braddock, K., & Dillard, J. P. (2016). Meta-analytic evidence for the persuasive effect of narratives on beliefs, attitudes, intentions, and behaviors. Communication Monographs, 83(4), 446–467.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-025-01095-4",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Orazi, D. C., Hamby, A., Herhausen, D., van Laer, T., Ludwig, S., Gonsalves, C., & Grewal, D. (2025). Verbal persuasion in marketing: A multimethod meta-analysis of analytical and narrative processing. Journal of the Academy of Marketing Science, 53(6), 1600–1623.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/673383",
+   "why": "Open-access consumer meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read van Laer et al. (2014) full text (open access) for effect sizes on attitudes and intentions"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
