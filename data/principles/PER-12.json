@@ -1,0 +1,345 @@
+{
+ "id": "PER-12",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Itch of Inconsistency",
+  "display_subtitle": "Cognitive dissonance, buyer's remorse and why we justify our choices",
+  "scientific_name": "Cognitive dissonance",
+  "aliases": [
+   "cognitive dissonance theory",
+   "post-purchase dissonance",
+   "buyer's remorse",
+   "induced compliance",
+   "spreading of alternatives",
+   "free-choice paradigm",
+   "post-decision rationalisation"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Replication watchlist",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "RET-01",
+    "name": "Post-purchase dissonance (buyer's remorse)",
+    "relationship": "Merged into this record as an alias."
+   },
+   {
+    "id": "PER-13",
+    "name": "Effort justification",
+    "relationship": "A dissonance-based effect."
+   },
+   {
+    "id": "INF-02",
+    "name": "Commitment & consistency",
+    "relationship": "Related consistency pressure."
+   },
+   {
+    "id": "VAL-12",
+    "name": "Regret aversion",
+    "relationship": "Buyer's remorse overlaps with regret."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We dislike holding beliefs that clash with our actions, so we're said to change our attitudes to match what we've done, but the most famous experimental test failed a 39-lab replication.",
+  "plain_definition": "Cognitive dissonance is the discomfort of inconsistency: doing something that clashes with what you believe, or choosing one option and giving up a good alternative. The theory says we reduce it by changing our attitudes, for example by liking our purchase more and the rejected option less. After a purchase, doubts are called buyer's remorse. The idea is hugely influential, but its classic experimental paradigms face serious methodological and replication problems.",
+  "technical_definition": "The theory that cognitive inconsistency (e.g. counter-attitudinal behaviour or choosing between close alternatives) produces an aversive state that people are motivated to reduce, usually by changing attitudes to fit behaviour (Festinger & Carlsmith, 1959; Brehm, 1956). Post-purchase dissonance is the doubt or discomfort experienced after a purchase commitment, with cognitive and emotional components (Sweeney et al., 2000).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "The theory proposes that after a choice, everything favouring the rejected option is dissonant with the choice, and the closer the options, the greater the dissonance, so people make the chosen option seem better and the rejected one worse (Brehm, 1956). In consumer settings, dissonance after purchase has both cognitive and emotional components (Sweeney et al., 2000).",
+  "sources": [
+   "10.1037/h0041006",
+   "10.1002/(sici)1520-6793(200005)17:5<369::aid-mar1>3.0.co;2-g"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0041593",
+  "headline": "Paid $1 to lie",
+  "who_when": "Leon Festinger and James Carlsmith, Journal of Abnormal and Social Psychology, 1959",
+  "what_they_did": "Participants performed a boring task and were then paid either a small or large amount to tell the next participant it was enjoyable.",
+  "what_they_found": [
+   "UNVERIFIED (abstract shows only the introduction): widely reported that those paid $1 later rated the task as more enjoyable than those paid $20."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Full text needed for the result."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/25152459231213375",
+   "short_name": "The 39-lab replication",
+   "who_when": "Vaidis et al., Advances in Methods and Practices in Psychological Science, 2024",
+   "setting": "39 labs, 19 countries, 14 languages",
+   "design": "Multilab constructive replication of the induced-compliance paradigm (N = 4,898)",
+   "finding": "The core hypothesis was not supported: no significant attitude difference after a counter-attitudinal essay under high vs low choice. Writing a counter-attitudinal essay did shift attitudes compared with a neutral essay.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "39 labs, 19 countries, N = 4,898",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The flagship dissonance paradigm did not replicate."
+  },
+  {
+   "doi": "10.1037/a0020217",
+   "short_name": "The free-choice paradigm flaw",
+   "who_when": "Chen & Risen, Journal of Personality and Social Psychology, 2010",
+   "setting": "Mathematical proof and experiments",
+   "design": "Re-examined the free-choice ('spreading of alternatives') paradigm",
+   "finding": "The paradigm will measure spreading of alternatives even if preferences remain perfectly stable; experiments showed spreading even when it could not have been caused by choice.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Questions decades of evidence that choosing makes us like the chosen option more."
+  },
+  {
+   "doi": "10.1037/0022-3514.82.4.503",
+   "short_name": "Changeable decisions are less satisfying",
+   "who_when": "Gilbert & Ebert, Journal of Personality and Social Psychology, 2002",
+   "setting": "Photography students",
+   "design": "Experiments on reversible vs irreversible choices of prints",
+   "finding": "Students who could change their minds liked their prints less, because reversibility impaired post-decisional processes that normally promote satisfaction; most still wanted the option to change.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A post-purchase angle: lenient returns may reduce satisfaction."
+  },
+  {
+   "doi": "10.1002/(sici)1520-6793(200005)17:5<369::aid-mar1>3.0.co;2-g",
+   "short_name": "Measuring buyer's remorse",
+   "who_when": "Sweeney, Hausknecht & Soutar, Psychology and Marketing, 2000",
+   "setting": "Consumers immediately after purchase",
+   "design": "Scale development",
+   "finding": "Developed a 22-item scale for cognitive dissonance immediately after purchase, with cognitive and emotional components.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Defines post-purchase dissonance for consumer research (RET-01)."
+  },
+  {
+   "doi": "10.1108/ejm-01-2014-0036",
+   "short_name": "Slack-filled packaging",
+   "who_when": "Wilkins, Beckenuyte & Butt, European Journal of Marketing, 2016",
+   "setting": "UK FMCG consumers",
+   "design": "Image-based study of chocolate package fill",
+   "finding": "Higher pack-fill expectations were linked to post-purchase dissonance, which was linked to lower repurchase intentions and more negative post-purchase behaviours.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Post-purchase dissonance can hurt brands."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A replication across 39 labs in 19 countries (N = 4,898) did not support the core induced-compliance prediction",
+   "doi": "10.1177/25152459231213375",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A 22-item scale measures post-purchase dissonance",
+   "doi": "10.1002/(sici)1520-6793(200005)17:5<369::aid-mar1>3.0.co;2-g",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Decisions are irreversible, allowing post-decisional processes to work",
+    "doi": "10.1037/0022-3514.82.4.503",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Induced compliance with high vs low choice: the multilab replication found no difference",
+    "doi": "10.1177/25152459231213375",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Free-choice paradigm evidence may be an artefact of measurement",
+    "doi": "10.1037/a0020217",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The '$1 vs $20' experiment proves dissonance changes attitudes.",
+   "reality": "A 39-lab replication of the induced-compliance paradigm failed to support the core prediction.",
+   "doi": "10.1177/25152459231213375",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Choosing something automatically makes you like it more.",
+   "reality": "The classic free-choice evidence can arise even when preferences don't change.",
+   "doi": "10.1037/a0020217",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Reading glowing reviews of the car you just bought",
+   "Feeling a pang of doubt after a big purchase (buyer's remorse)"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Post-purchase confirmation emails reassuring buyers (illustrative; v0.1 RET-01 application, untested here)",
+   "Restrictive vs lenient return policies (see Gilbert & Ebert 2002 for a related satisfaction effect)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "After a big purchase, judge it on how it performs, not on reassuring messages.",
+   "Use return windows deliberately rather than talking yourself into keeping something."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; post-purchase reassurance is fine, but discouraging legitimate returns is not.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "D",
+  "grade_route": "D: a large preregistered multilab replication (Vaidis et al. 2024; 39 labs, N = 4,898) failed to support the core induced-compliance prediction, and the free-choice paradigm has a known methodological flaw (Chen & Risen 2010). Post-purchase dissonance (RET-01) has Tier 1 consumer studies (Sweeney et al. 2000; Wilkins et al. 2016) but they are correlational/scale-based.",
+  "grade_for_readers": "A famous idea whose best-known experiments have not held up; treat claims with caution.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A/B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "D",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/25152459231213375"
+  ],
+  "open_questions": [
+   "Which, if any, dissonance paradigms replicate under preregistration?",
+   "Does post-purchase reassurance actually reduce returns or remorse?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0041593",
+   "tier": 1,
+   "role": "origin / classic study",
+   "status": "abstract is introduction only; result unverified",
+   "apa": "Festinger, L., & Carlsmith, J. M. (1959). Cognitive consequences of forced compliance. The Journal of Abnormal and Social Psychology, 58(2), 203–210.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/h0041006",
+   "tier": 1,
+   "role": "origin (free-choice)",
+   "apa": "Brehm, J. W. (1956). Postdecision changes in the desirability of alternatives. The Journal of Abnormal and Social Psychology, 52(3), 384–389.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/25152459231213375",
+   "tier": 1,
+   "role": "failed multilab replication",
+   "apa": "Vaidis, D. C., Sleegers, W. W. A., van Leeuwen, F., DeMarree, K. G., Sætrevik, B., Ross, R. M., Schmidt, K., Protzko, J., Morvinski, C., Ghasemi, O., Roberts, A. J., Stone, J., Bran, A., Gourdon-Kanhukamwe, A., Gunsoy, C., Moussaoui, L. S., Smith, A. R., Nugier, A., Fayant, M.-P. ... Priolo, D. (2024). A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance. Advances in Methods and Practices in Psychological Science, 7(1).",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/25152459241268197",
+   "tier": 1,
+   "role": "replication commentary",
+   "apa": "Sleegers, W. W. A., van Leeuwen, F., Ross, R. M., DeMarree, K. G., van Beest, I., Priolo, D., Martinie, M.-A., Morvinski, C., Verschuere, B., & Vaidis, D. C. (2024). When Replication Fails: What to Conclude and Not to Conclude?. Advances in Methods and Practices in Psychological Science, 7(4).",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0020217",
+   "tier": 1,
+   "role": "critique",
+   "apa": "Chen, M. K., & Risen, J. L. (2010). How choice affects and reflects preferences: Revisiting the free-choice paradigm. Journal of Personality and Social Psychology, 99(4), 573–594.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2013.00041",
+   "tier": 1,
+   "role": "methodological review",
+   "apa": "Izuma, K., & Murayama, K. (2013). Choice-Induced Preference Change in the Free-Choice Paradigm: A Critical Methodological Review. Frontiers in Psychology, 4.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.82.4.503",
+   "tier": 1,
+   "role": "post-decision study",
+   "apa": "Gilbert, D. T., & Ebert, J. E. J. (2002). Decisions and revisions: The affective forecasting of changeable outcomes. Journal of Personality and Social Psychology, 82(4), 503–514.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/(sici)1520-6793(200005)17:5<369::aid-mar1>3.0.co;2-g",
+   "tier": 1,
+   "role": "post-purchase dissonance scale (RET-01)",
+   "apa": "Sweeney, J. C., Hausknecht, D., & Soutar, G. N. (2000). Cognitive dissonance after purchase: A multidimensional scale. Psychology and Marketing, 17(5), 369–385.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/ejm-01-2014-0036",
+   "tier": 1,
+   "role": "post-purchase commerce study",
+   "apa": "Wilkins, S., Beckenuyte, C., & Butt, M. M. (2016). Consumers’ behavioural intentions after experiencing deception or cognitive dissonance caused by deceptive packaging, package downsizing or slack filling. European Journal of Marketing, 50(1/2), 213–235.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/25152459231213375",
+   "why": "Open-access multilab replication"
+  },
+  {
+   "doi": "10.1177/25152459241268197",
+   "why": "Open-access commentary on what the failure means"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Festinger & Carlsmith (1959): confirm the $1/$20 result from full text",
+   "Festinger (1957) book (v0.1 source) has no ISBN checked; locate before citing",
+   "Search for experimental tests of post-purchase reassurance on remorse or returns",
+   "Sleegers et al. (2024) commentary: read for interpretation of the null"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "id": "PER-10",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "From Intention to Action",
+  "display_subtitle": "What predicts whether we'll do what we plan",
+  "scientific_name": "Theory of Planned Behaviour",
+  "aliases": [
+   "TPB",
+   "theory of reasoned action",
+   "reasoned action approach",
+   "intention-behaviour gap"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-11",
+    "name": "Technology Acceptance Model",
+    "relationship": "A TPB-like model for technology adoption."
+   },
+   {
+    "id": "INF-03",
+    "name": "Social proof",
+    "relationship": "Subjective norms are one TPB component."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Our attitudes, what we think others expect, and how much control we feel predict what we intend to do, but intentions only partly translate into action.",
+  "plain_definition": "The Theory of Planned Behaviour says three things shape our intentions: our attitude toward a behaviour, our sense of what important others think (subjective norms), and how much control we feel we have. Intentions, plus perceived control, then predict behaviour. It predicts intentions well; behaviour less so.",
+  "technical_definition": "A model in which intentions are predicted by attitudes toward the behaviour, subjective norms and perceived behavioural control, and intentions together with perceived control account for variance in behaviour (Ajzen, 1991).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "People act on what they intend, and they intend what they value, think others approve of, and feel able to do. But experimental evidence shows changing intentions changes behaviour by a smaller amount (Webb & Sheeran, 2006).",
+  "sources": [
+   "10.1016/0749-5978(91)90020-t",
+   "10.1037/0033-2909.132.2.249"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/0749-5978(91)90020-t",
+  "headline": "The theory of planned behaviour",
+  "who_when": "Icek Ajzen, Organizational Behavior and Human Decision Processes, 1991",
+  "what_they_did": "Reviewed research on the theory and discussed unresolved issues.",
+  "what_they_found": [
+   "Intentions can be predicted with high accuracy from attitudes, subjective norms and perceived behavioural control.",
+   "Intentions plus perceived control account for considerable variance in behaviour.",
+   "Whether past behaviour adds prediction (the theory's sufficiency) remained unresolved."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1348/014466601164939",
+   "short_name": "The meta-analysis",
+   "who_when": "Armitage & Conner, British Journal of Social Psychology, 2001",
+   "setting": "Meta-analysis",
+   "design": "185 independent studies published up to the end of 1997",
+   "finding": "The TPB accounted for 27% of the variance in behaviour and 39% in intention; subjective norms were generally a weak predictor; prediction was better for self-reported than observed behaviour.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "27% of variance in behaviour, 39% in intention, across 185 studies",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The classic benchmark."
+  },
+  {
+   "doi": "10.1080/17437199.2010.521684",
+   "short_name": "Prospective health behaviours",
+   "who_when": "McEachan, Conner, Taylor & Lawton, Health Psychology Review, 2011",
+   "setting": "Meta-analysis",
+   "design": "237 prospective tests from 206 articles",
+   "finding": "Physical activity and diet were better predicted (23.9% and 21.2% of variance) than risk, detection, safer sex and drug abstinence (13.8–15.3%); self-reports and shorter follow-ups were better predicted.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Prediction weakens with objective measures and longer time spans."
+  },
+  {
+   "doi": "10.1037/0033-2909.132.2.249",
+   "short_name": "Does changing intentions change behaviour?",
+   "who_when": "Webb & Sheeran, Psychological Bulletin, 2006",
+   "setting": "Meta-analysis of experiments",
+   "design": "47 experimental tests",
+   "finding": "A medium-to-large change in intention (d = 0.66) led to a small-to-medium change in behaviour (d = 0.36).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The 'intention–behaviour gap' in numbers."
+  },
+  {
+   "doi": "10.1108/ejm-07-2020-0563",
+   "short_name": "Sharing-economy consumers",
+   "who_when": "Ashaduzzaman et al., European Journal of Marketing, 2022",
+   "setting": "Meta-analytic path analysis",
+   "design": "37 studies of collaborative consumption",
+   "finding": "A TPB-based model with trust, attitude, perceived environmental responsibility and communication facilities predicted collaborative consumption behaviour.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A commerce application."
+  },
+  {
+   "doi": "10.1080/17437199.2013.869710",
+   "short_name": "Time to retire it?",
+   "who_when": "Sniehotta, Presseau & Araújo-Soares, Health Psychology Review, 2014",
+   "setting": "Editorial critique",
+   "design": "Critique of the TPB's validity and utility",
+   "finding": "Argues the TPB should be retired (abstract gives only the opening quotation; arguments need full text).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A prominent critique."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 185 studies the TPB explained 27% of the variance in behaviour and 39% in intentions",
+   "doi": "10.1348/014466601164939",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Experiments: a d = 0.66 change in intention produced only a d = 0.36 change in behaviour",
+   "doi": "10.1037/0033-2909.132.2.249",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Behaviour is self-reported rather than objectively measured",
+    "doi": "10.1348/014466601164939",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The behaviour is physical activity or diet, and follow-up is short",
+    "doi": "10.1080/17437199.2010.521684",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Behaviour is measured objectively or over longer periods",
+    "doi": "10.1080/17437199.2010.521684",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Subjective norms are generally a weak predictor of intentions",
+    "doi": "10.1348/014466601164939",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "If people say they'll buy it, they will.",
+   "reality": "Intentions predict behaviour only partly, and changing intentions changes behaviour by a smaller amount.",
+   "doi": [
+    "10.1348/014466601164939",
+    "10.1037/0033-2909.132.2.249"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Planning to go to the gym but not going",
+   "Saying you'll buy the eco option, then choosing the cheaper one"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Purchase-intent surveys (illustrative; intentions overstate behaviour)",
+   "Removing barriers to increase perceived control (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Turn intentions into concrete plans: when, where and how.",
+   "Treat your own 'I'll definitely buy it later' with scepticism."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; no specific regulatory issues.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: multiple meta-analyses support prediction of intentions and behaviour (Armitage & Conner 2001; McEachan et al. 2011). Not A: the evidence is mostly correlational, experimental effects on behaviour are smaller (Webb & Sheeran 2006), and the theory is actively critiqued (Sniehotta et al. 2014). Commerce section because of a Tier 1 collaborative-consumption meta-analysis.",
+  "grade_for_readers": "Good at predicting intentions; weaker at predicting what people actually do.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1348/014466601164939",
+   "10.1080/17437199.2010.521684",
+   "10.1037/0033-2909.132.2.249",
+   "10.1108/ejm-07-2020-0563"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How well does the TPB predict objectively measured purchases?",
+   "Which interventions close the intention–behaviour gap?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/0749-5978(91)90020-t",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Ajzen, I. (1991). The theory of planned behavior. Organizational Behavior and Human Decision Processes, 50(2), 179–211.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1348/014466601164939",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Armitage, C. J., & Conner, M. (2001). Efficacy of the Theory of Planned Behaviour: A meta‐analytic review. British Journal of Social Psychology, 40(4), 471–499.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17437199.2010.521684",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "McEachan, R. R. C., Conner, M., Taylor, N. J., & Lawton, R. J. (2011). Prospective prediction of health-related behaviours with the Theory of Planned Behaviour: a meta-analysis. Health Psychology Review, 5(2), 97–144.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.132.2.249",
+   "tier": 1,
+   "role": "meta-analysis (experimental)",
+   "apa": "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence. Psychological Bulletin, 132(2), 249–268.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/ejm-07-2020-0563",
+   "tier": 1,
+   "role": "commerce meta-analysis",
+   "apa": "Ashaduzzaman, M., Jebarajakirthy, C., Weaven, S. K., Maseeh, H. I., Das, M., & Pentecost, R. (2022). Predicting collaborative consumption behaviour: a meta-analytic path analysis on the theory of planned behaviour. European Journal of Marketing, 56(4), 968–1013.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17437199.2013.869710",
+   "tier": 1,
+   "role": "critique",
+   "apa": "Sniehotta, F. F., Presseau, J., & Araújo-Soares, V. (2014). Time to retire the theory of planned behaviour. Health Psychology Review, 8(1), 1–7.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/0749-5978(91)90020-t",
+   "why": "Open-access original"
+  },
+  {
+   "doi": "10.1080/17437199.2013.869710",
+   "why": "Open-access critique"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Sniehotta et al. (2014) full text: abstract contains only an epigraph"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
