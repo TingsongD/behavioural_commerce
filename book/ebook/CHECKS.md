@@ -2,14 +2,7 @@
 
 # Fact-Check List for *The Price in Your Head*
 
-The book uses **296 entries**. Before publishing as the final edition, clear the **2 CHECK notes** written into the drafts and the **840 open research items** on the entries used.
-
-## Not yet written
-
-- Introduction (book/drafts/00-introduction.md)
-- Chapter 16: What Brain Scans Can and Can't Tell Us (ch16)
-- Chapter 17: Famous Effects That Didn't Hold Up (ch17)
-- Conclusion (book/drafts/99-conclusion.md)
+The book uses **316 entries**. Before publishing as the final edition, clear the **3 CHECK notes** written into the drafts and the **908 open research items** on the entries used.
 
 ## CHECK notes in the drafts
 
@@ -17,6 +10,10 @@ The book uses **296 entries**. Before publishing as the final edition, clear the
 
 - [ ] **The Pratfall Effect** (HEU-39): the manuscript gives no source or footnote for the 1960s pratfall study; add a citation or cut the description
 - [ ] **The Mozart Effect** (HEU-85): the manuscript gives no footnote for the 1993 original Mozart-effect report; add a citation
+
+### Chapter 16: What Brain Scans Can and Can't Tell Us
+
+- [ ] **The Brain's Sweet Spot for Choice** (NEU-07): the manuscript gives no footnote or verified details for the fMRI study of choice-set size; add a citation or cut this sentence
 
 ## Open research items on the entries used
 
@@ -1747,4 +1744,132 @@ The book uses **296 entries**. Before publishing as the final edition, clear the
 - [ ] Read Inzlicht et al. (2018) and Alessandri et al. (2008) full texts
 - [ ] Search for a preregistered replication of effort justification
 - [ ] Norton et al. (2012) is co-authored by Ariely; it is not retracted per tool check, but cross-check the Ariely retraction list before use
+
+### The Brain's Common Currency (NEU-06)
+
+- [ ] Read Bartra et al. (2013) and Rangel, Camerer & Montague (2008) full texts (both open access)
+- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
+- [ ] Section follows rule 8: Chib et al. (2009) used real purchasing decisions; triage hint was Neuroscience. Editor may prefer Neuroscience for this theory-level record.
+
+### Your Brain at the Checkout (NEU-01)
+
+- [ ] Read Knutson et al. (2007) full text (open access): the classic-study findings are currently unverified-memory
+- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
+- [ ] Search for an independent (non-Knutson-lab) replication of the SHOP task
+- [ ] Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together.
+
+### Brains That Predict Hits (NEU-04)
+
+- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
+- [ ] Sample sizes in Berns & Moore (2012) and Falk et al. (2012) are small: confirm from full text before quoting
+- [ ] Search for a meta-analysis of neuroforecasting accuracy (none found; review by Yao & Wang 2024 in Journal of Consumer Behaviour seen but not checked)
+- [ ] Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together.
+
+### The Pepsi Paradox (NEU-02)
+
+- [ ] Read McClure et al. (2004) full text: classic-study findings currently unverified-memory
+- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
+- [ ] Lesion study used small patient groups: confirm sample sizes from full text
+- [ ] Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together.
+
+### The Price Tag Tastes Better (NEU-03)
+
+- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
+- [ ] Read Plassmann et al. (2008) full text for sample size (small fMRI sample from memory) and exact prices before quoting
+- [ ] Shiv et al. (2005) behavioural effect: search for replications
+- [ ] Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together.
+
+### Better Than Expected (MOT-08)
+
+- [ ] Schultz et al. (1997) classic monkey/juice description is from memory: verify against the full text before narrating it
+- [ ] Garrison et al. (2013) and Corlett et al. (2022) meta-analyses have no abstract: read to confirm they support the RPE account
+- [ ] Check whether the Rutledge et al. (2014) replication was via a smartphone app (recalled from memory)
+
+### Losses Hit the Brain Harder (NEU-05)
+
+- [ ] Read Botvinik-Nezer et al. (2020) (open access): summarise which loss-related hypotheses were consistently supported; may lower grade to C
+- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
+- [ ] Tom et al. (2007) did not report amygdala effects in the abstract; do not claim amygdala involvement from that study
+
+### So Close! (NEU-80)
+
+- [ ] Number audit: the Kassinove & Schare (2001) abstract says 'One hundred eighty' in words; 180 is correct
+- [ ] Reid (1986): no abstract; read
+- [ ] Check gambling regulations on near-miss frequency (e.g. UK, Australia) before stating them
+- [ ] Search for a meta-analysis of near-miss effects (none found)
+
+### Gut Feelings (EMO-02)
+
+- [ ] Read Dunn, Dalgleish & Lawrence (2006) full text and summarise its conclusions; currently unverified-memory
+- [ ] Coles et al. (2022) Many Smiles multi-lab test (10.1038/s41562-022-01458-9) had no abstract via tool; read before deciding whether to add
+
+### Likes Feel Like Money (SOC-25)
+
+- [ ] Izuma, Saito & Sadato (2008): no abstract in the tool; read the OA full text to verify the classic-study description
+- [ ] Sescousse et al. (2013) meta-analysis: no abstract; extract whether social (secondary) rewards share regions with money
+- [ ] Sample sizes of Lin et al. (2012) and Sherman et al. (2016) from full text
+- [ ] v0.1 entry NEU-08 points here; no change made to that entry
+
+### The Brain's "You're Out of Step" Signal (SOC-26)
+
+- [ ] Klucharev et al. (2009): no abstract in the tool; read OA full text to verify the classic-study description
+- [ ] Wu, Luo & Feng (2016) ALE meta-analysis: no abstract; extract consistent regions
+- [ ] Search for an independent replication of the Klucharev et al. (2011) TMS result
+- [ ] v0.1 entry NEU-08 points here; no change made to that entry
+
+### The "Two Systems" Brain Story of Impatience (TIM-02)
+
+- [ ] Read Kable & Glimcher (2007) Nature Neuroscience (open access) for the original single-system evidence
+- [ ] Search for a coordinate-based neuroimaging meta-analysis of intertemporal choice ("neuroimaging meta-analysis delay discounting intertemporal choice" found none suitable)
+
+### The Brain's Sweet Spot for Choice (NEU-07)
+
+- [ ] Read Reutskaja et al. (2018) full text: all findings in the classic study, including the ~8–15 peak, are unverified-memory
+- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
+- [ ] Search for an independent replication of the neural inverted-U
+
+### The Identifiable Victim Effect (HEU-28)
+
+- [ ] Read Small et al. (2007) full text: the "Rokia" story is unverified-memory
+- [ ] Read Jenni & Loewenstein (1997) (open access) to confirm it coins the term
+- [ ] Check the Lee & Feeley (2016) correction notice (10.1080/15534510.2017.1340136) for changed figures
+- [ ] Note: Smith, MacInnes & Hornsey (2026) PsyArXiv preprint reconsidering the effect exists (10.31234/osf.io/6we7y_v1); preprint only, not checked
+
+### The "Trust Hormone" Myth (NEU-09)
+
+- [ ] Read Declerck et al. (2020) (open access) and confirm the null result and sample size before citing
+- [ ] Read Kosfeld et al. (2005) for the original design
+- [ ] Walum, Waldman & Young (2016) has no abstract: confirm its power/methodology critique before citing
+
+### The Mirror-Neuron Hype (NEU-10)
+
+- [ ] Rubric mismatch: D assigned per watchlist decision; editor to confirm (alternative: excluded record for the marketing claim, with the neuroscience noted)
+- [ ] Hickok (2014) trade book "The Myth of Mirror Neurons" (Tier 2) not cited: ISBN not tool-verified
+- [ ] Molenberghs et al. (2012) and Mukamel et al. (2010) have no abstracts: read before citing
+- [ ] Searched "mirror neurons marketing consumer": only non-Tier 1 or conceptual sources found
+
+### The Itch of Inconsistency (PER-12)
+
+- [ ] Festinger & Carlsmith (1959): confirm the $1/$20 result from full text
+- [ ] Festinger (1957) book (v0.1 source) has no ISBN checked; locate before citing
+- [ ] Search for experimental tests of post-purchase reassurance on remorse or returns
+- [ ] Sleegers et al. (2024) commentary: read for interpretation of the null
+
+### "Be a Voter", Not "Vote" (SOC-13)
+
+- [ ] Check correction notices for Gerber, Huber & Fang (10.1111/pops.12931) and Bryan, Yeager & O'Brien (10.1073/pnas.2111799118)
+- [ ] Confirm F1000Research (post-publication peer review) counts as Tier 1 under the curation plan
+- [ ] Original Bryan et al. (2011) sample sizes from full text
+- [ ] Search for any commerce test of noun vs verb wording ("be a member" vs "join")
+
+### Near and Far Thinking (TIM-04)
+
+- [ ] Check the correction notice to Trope & Liberman (2010) (10.1037/a0020319)
+- [ ] Search for verified commerce tests (e.g. desirability vs feasibility in product messaging) before the book mentions any
+
+### Decision Deferral (TIM-09)
+
+- [ ] Read Evangelidis et al. (2023) (open access): confirm whether the studies were preregistered and summarise which original effects failed
+- [ ] Read Dhar (1997) full text (no abstract)
+- [ ] Check whether Evangelidis et al. (2023) state whether any effects did replicate
 

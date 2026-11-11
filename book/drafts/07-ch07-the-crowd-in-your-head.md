@@ -124,7 +124,7 @@ You'll see this in the gift you were sure they would love, the election result t
 
 **Try this:** before assuming others share your view, look for real data, such as surveys, sales figures or reviews. And ask a few people who differ from you.
 
-*How sure are we?* Studies show this effect consistently over decades, including in a recent preregistered replication and in studies of real marketing managers.
+*How sure are we?* Studies have found this effect over decades, including in a recent preregistered replication and in studies of real marketing managers.
 
 So far we have looked at messages about the crowd, and at the crowd we imagine. Next we turn to what happens when we can see the group itself and its choices.
 
