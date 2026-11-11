@@ -149,10 +149,10 @@ We read numbers from left to right and start forming an impression of their size
 
 ## Related terms
 
-- Anchoring: The left digit acts as an anchor for the whole number.
-- Round vs. precise prices: The flip side: when round prices work better.
-- Price ending signals: Popular claim that .99 cheapens a product; the meta-analysis below does not support it.
-- Reference price: Left-digit effects are strongest when a comparison price is nearby.
+- [Anchoring](HEU-01.md): The left digit acts as an anchor for the whole number.
+- [Round vs. precise prices](PRC-02.md): The flip side: when round prices work better.
+- [Price ending signals](PRC-32.md): Popular claim that .99 cheapens a product; the meta-analysis below does not support it.
+- [Reference price](PRC-04.md): Left-digit effects are strongest when a comparison price is nearby.
 
 ## References
 

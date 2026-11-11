@@ -308,8 +308,10 @@ def main():
                 L.append("## What the research shows\n")
                 for x in res:
                     if isinstance(x, dict):
-                        L.append(f"- **{x.get('apa') or x.get('citation', '')}** {doi_link(x.get('doi'))}: "
-                                 f"{x.get('finding') or x.get('verified_finding') or x.get('summary', '')}")
+                        fnd = x.get('finding') or x.get('verified_finding') or x.get('verified_findings') or x.get('summary', '')
+                        if isinstance(fnd, list):
+                            fnd = " ".join(f.get('fact', f.get('finding', str(f))) if isinstance(f, dict) else str(f) for f in fnd)
+                        L.append(f"- **{x.get('apa') or x.get('citation', '')}** {doi_link(x.get('doi'))}: {fnd}")
                 L.append("")
             pats = as_list(eth.get("dark_patterns") or eth.get("patterns"))
             if pats:
