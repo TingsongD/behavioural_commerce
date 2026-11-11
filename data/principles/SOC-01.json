@@ -200,7 +200,7 @@
  "myths_and_misconceptions": [
   {
    "myth": "The hotel towel sign is a guaranteed, replicable trick.",
-   "reality": "Some replications succeed (Reese et al., 2014), but a German replication found norm messages no better than a standard environmental appeal. Treat it as a promising tactic to test, not a sure thing.",
+   "reality": "Some replications succeed (Reese et al.), but a German replication found norm messages no better than a standard environmental appeal. Treat it as a promising tactic to test, not a sure thing.",
    "doi": [
     "10.1080/00224545.2013.855623",
     "10.1371/journal.pone.0104086"
@@ -209,7 +209,7 @@
   },
   {
    "myth": "Norm messages always nudge behaviour in the intended direction.",
-   "reality": "A field test of supermarket signs found a boomerang effect: sustainable seafood choices fell when other shoppers' choices were described. Messages can backfire (see SOC-03).",
+   "reality": "A field test of supermarket signs found a boomerang effect: sustainable seafood choices fell when other shoppers' choices were described. Messages can backfire (see the Boomerang effect entry).",
    "doi": "10.3390/su10082848",
    "provenance": "verified-abstract"
   },

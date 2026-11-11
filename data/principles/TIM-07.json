@@ -1,0 +1,259 @@
+{
+ "id": "TIM-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Speed and Patience Online",
+  "display_subtitle": "How long will we wait for a screen to load?",
+  "scientific_name": "System response time effects",
+  "aliases": [
+   "Doherty threshold (practitioner term)",
+   "web page delay",
+   "tolerable waiting time",
+   "response latency"
+  ],
+  "naming_note": "The v0.1 name \"Doherty threshold\" (a ~400 ms rule from a 1982 IBM technical report) has no Tier 1 source; the record covers peer-reviewed response-time research instead."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Service experience",
+  "commerce_tag": "adjacent",
+  "commerce_note": "Tier 1 studies test task performance, attitudes and intentions with websites and work systems; none verified here measures actual purchases. Industry speed-conversion figures are not credible sources.",
+  "related_terms": [
+   {
+    "id": "TIM-06",
+    "name": "Psychology of waiting",
+    "relationship": "The offline counterpart; feedback during waits matters in both."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Slow systems make people less productive and less happy, but the famous precise thresholds are shakier than the folklore.",
+  "plain_definition": "When a website or computer system responds slowly, people get less done, like it less and are less inclined to come back. Feedback such as a progress indicator makes people willing to wait longer. Exact \"magic numbers\" vary from study to study.",
+  "technical_definition": "Effects of system response time (delay between user action and system response) on user performance, attitudes, behavioural intentions and tolerable waiting time (Barber & Lucas, 1983; Galletta et al., 2004; Nah, 2004).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Delays interrupt the flow of a task and make the wait itself salient. How much they matter depends on the kind of interaction: for direct-control tasks, immediate responses matter; for \"conversational\" exchanges, some delay is tolerated, depending on task complexity and expectations.",
+  "sources": [
+   "10.1016/j.intcom.2011.05.008"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1145/182.358464",
+  "headline": "Operators at their terminals",
+  "who_when": "Raymond Barber and Henry Lucas, Communications of the ACM, 1983",
+  "what_they_did": "Studied how online system response time affected the productivity and job satisfaction of terminal operators in an organisation.",
+  "what_they_found": [
+   "Total and productive transactions decreased as response time increased.",
+   "Errors decreased with longer response times up to 12 seconds, then increased.",
+   "Longer response times were related to lower job satisfaction."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample and setting details."
+ },
+ "key_studies": [
+  {
+   "doi": "10.17705/1jais.00044",
+   "short_name": "How tolerant are web users?",
+   "who_when": "Galletta, Henry, McCoy & Polak, Journal of the Association for Information Systems, 2004",
+   "setting": "196 undergraduates doing search tasks on familiar and unfamiliar sites",
+   "design": "Experiment with delays of 0 to 12 seconds",
+   "finding": "Delays reduced performance, attitudes and behavioural intentions, but explained only about 2%, 5% and 7% of variance; declines flattened beyond about 4 seconds (performance, intentions) and 8 seconds (attitudes).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Delay matters, but its effect on these measures was modest."
+  },
+  {
+   "doi": "10.1080/01449290410001669914",
+   "short_name": "Tolerable waiting time",
+   "who_when": "Nah, Behaviour & Information Technology, 2004",
+   "setting": "Web information retrieval",
+   "design": "Experiment on abandonment with and without feedback",
+   "finding": "Feedback prolonged how long users were willing to wait; tolerable waiting time for information retrieval was about 2 seconds.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Progress feedback buys patience."
+  },
+  {
+   "doi": "10.1016/j.intcom.2011.05.008",
+   "short_name": "Forty years of response-time research",
+   "who_when": "Dabrowski & Munson, Interacting with Computers, 2011",
+   "setting": "Review",
+   "design": "Narrative review",
+   "finding": "Guidelines have depended on task complexity and interaction type; immediate responses matter for control tasks, while conversational tasks may need some delay for good pacing.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "There is no single universal threshold."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In a 196-person experiment, delays of up to 12 seconds explained about 2% of performance and 7% of behavioural-intention variance",
+   "doi": "10.17705/1jais.00044",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Web users' tolerable waiting time for information retrieval was approximately 2 seconds, and feedback extended it",
+   "doi": "10.1080/01449290410001669914",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Familiar websites: delay explained more variance in attitudes and intentions (about 16%)",
+    "doi": "10.17705/1jais.00044",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Direct-control tasks needing immediate response",
+    "doi": "10.1016/j.intcom.2011.05.008",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Feedback is shown during the wait",
+    "doi": "10.1080/01449290410001669914",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Beyond about 4–8 seconds, further delay changed outcomes little",
+    "doi": "10.17705/1jais.00044",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Productivity soars once response time drops below 400 milliseconds (the \"Doherty threshold\").",
+   "reality": "This figure comes from a 1982 IBM technical report, not a peer-reviewed study; peer-reviewed reviews conclude that ideal response times depend on task type and expectations.",
+   "doi": "10.1016/j.intcom.2011.05.008",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Every 0.1 second of page speed raises conversions by 8%.",
+   "reality": "This widely repeated figure traces to industry reports (e.g. Deloitte/Google), not peer-reviewed experiments; a journal article repeats it without its own test. Do not cite it as research.",
+   "provenance": "unverified-memory"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Abandoning a slow-loading shop page",
+   "Tapping a button twice because nothing seemed to happen"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (not tested on sales in these studies)",
+  "points": [
+   "Investing in page speed",
+   "Progress bars and skeleton screens to keep users informed"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance",
+  "tips": [
+   "Slow checkout pages are not a reason to rush: double-check before tapping \"buy\" twice."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Deliberately slowing cancellation flows (\"sludge\") is a separate dark-pattern concern.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 studies show response-time effects on performance, attitudes and tolerance (Barber & Lucas 1983, field; Galletta et al. 2004; Nah 2004). The specific Doherty 400 ms threshold and industry speed-conversion figures have no Tier 1 support and are excluded.",
+  "grade_for_readers": "Speed matters to users; the precise numbers often quoted do not come from peer-reviewed research.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B / P",
+    "basis": "IBM report and industry speed studies"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "re-sourced to peer-reviewed response-time studies"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is there a peer-reviewed field experiment linking page speed to actual purchases?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1145/182.358464",
+   "apa": "Barber, R. E., & Lucas, H. C. (1983). System response time operator productivity, and job satisfaction. Communications of the ACM, 26(11), 972–986.",
+   "tier": 1,
+   "role": "field study (origin of research line)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.17705/1jais.00044",
+   "apa": ", Galletta, D., Henry, R., , McCoy, S., , Polak, P., &  (2004). Web Site Delays: How Tolerant are Users? Journal of the Association for Information Systems, 5(1), 1–28.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/01449290410001669914",
+   "apa": "Nah, F. F. H. (2004). A study on tolerable waiting time: how long are Web users willing to wait? Behaviour &amp; Information Technology, 23(3), 153–163.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.intcom.2011.05.008",
+   "apa": "Dabrowski, J., & Munson, E. V. (2011). 40years of searching for the best computer system response time. Interacting with Computers, 23(5), 555–564.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3390/jtaer16050077",
+   "apa": "Nichifor, E., Lixăndroiu, R. C., Chițu, I. B., Brătucu, G., & Trifan, A. (2021). How Does Mobile Page Speed Shape in-between Touchpoints in the Customer Journey? A Research Regarding the Most Trusted Retailers in Romania. Journal of Theoretical and Applied Electronic Commerce Research, 16(5), 1369–1389.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not used for claims; repeats an industry conversion figure without testing it"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.17705/1jais.00044",
+   "why": "Open-access experiment on web delays"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Doherty & Thadani (1982) IBM technical report: not peer-reviewed; mention only as the source of a practitioner rule",
+   "Trace the \"0.1 s = 8% conversion\" figure to its industry source and label it as such, or drop it",
+   "Search for a peer-reviewed field experiment on page speed and sales (\"website speed page load time conversion sales field experiment\" found none)",
+   "Confirm Barber & Lucas (1983) co-author from the reference (check output)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
