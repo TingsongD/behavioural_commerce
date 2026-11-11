@@ -42,7 +42,7 @@ Whatever we are thinking about feels as though it will matter more to our happin
 
 The classic study, by David Schkade and Daniel Kahneman, compared students in the Midwest with students in Southern California.[^ch02-20] Large samples of students rated either their own life satisfaction or that of a similar student in one of the two regions.[^ch02-20] Students in both places turned out to be equally satisfied with their lives.[^ch02-20] But people rating someone else expected Californians to be more satisfied, and they rated climate as more important for someone living in the other region than in their own.[^ch02-20] From a distance, the weather looked like the whole story. Up close, it was one small part of life.
 
-The same trap applies to money. A review by Kahneman and colleagues found that people with above-average incomes are relatively satisfied with their lives but barely happier from moment to moment, tend to be more tense, and that the effect of income on life satisfaction seems to fade.[^ch02-21] People, the authors concluded, exaggerate how much income contributes to happiness.[^ch02-21] That helps explain why the next pay rise, or the next big purchase, rarely feels as good as we expected.
+The same trap applies to money. A review by Kahneman and colleagues found that people with above-average incomes are relatively satisfied with their lives but barely happier from moment to moment, tend to be more tense, and that the effect of income on life satisfaction seems to fade.[^ch02-21] People, the authors concluded, exaggerate how much income contributes to happiness.[^ch02-21] That helps explain why the next raise, or the next big purchase, rarely feels as good as we expected.
 
 Can we be talked out of it? Sometimes. Ubel, Loewenstein and Jepson ran three experiments with 852, 698 and 312 participants.[^ch02-22] For the California question, both drawing people's attention away from the focus and asking them to reflect on how people adapt lowered their predictions of how satisfied Californians would be.[^ch02-22] But when people judged quality of life with a disability, reducing the focus did not change their estimates; only reflecting on adaptation did.[^ch02-22] Picturing the rest of your week, as the football fans did, helps with some judgments but not all.[^ch02-3]
 
@@ -395,7 +395,7 @@ You will meet it on product pages with one great feature and ten trivial ones, i
 
 Would you give more to help 1,000 children than to help 10? Logically, you should. Emotionally, the two appeals may feel almost the same.
 
-How much we care, or will pay, barely changes with how much is at stake. Our feelings respond to whether something is there, not to how much of it there is. Here the heading is already the research name.
+How much we care, or will pay, barely changes with how much is at stake. Our feelings respond to whether something is there, not to how much of it there is.
 
 Hsee and Rottenstreich explored this in experiments with the memorable title "Music, Pandas, and Muggers."[^ch02-23] When people valued something by feeling, they were sensitive to whether it was present but largely insensitive to how much of it there was; when they calculated, their sensitivity to quantity was more consistent.[^ch02-23] Emotional appeals make numbers matter less.
 
@@ -469,7 +469,7 @@ The Veblen effect is the idea that for some luxury goods, a higher price can *in
 
 For such a famous idea, the direct evidence is surprisingly thin. In a lab test, Amaldoss and Jain found support for demand rising with price, but only among some consumers, those with a desire for uniqueness.[^ch02-36] A set of eight experiments reported that the effect exists but varies between different kinds of luxury goods, depending on whether people buy for their own enjoyment or for outside reasons, and noted that research had neglected the effect for decades.[^ch02-37] Research on loud logos shows that status signaling through visible luxury is real; people who cannot afford the real thing even use counterfeits to imitate the wealthy.[^ch02-34] But that study is about logos, not price.
 
-You will see the idea in annual price rises on luxury lines and in brands that never discount, to protect their exclusivity.
+You will see the idea in annual price increases on luxury lines and in brands that never discount, to protect their exclusivity.
 
 **Try this:** ask whether you would want the item at half the price. If not, you are paying for the signal.
 
@@ -497,7 +497,7 @@ You will meet this shortcut in brand-name painkillers, and in choosing a familia
 
 "Swiss made." "Italian leather." "Designed in California." Before you know anything else about a product, those words have already told you something about its quality, or seem to.
 
-Where a product comes from, or appears to come from, changes how good we think it is and whether we buy it. The heading is already the research name.
+Where a product comes from, or appears to come from, changes how good we think it is and whether we buy it.
 
 The best evidence is a 2022 meta-analysis by De Nisco and Oduro, which pooled 82 samples with 25,827 observations and 1,239 separate results.[^ch02-62] It found a significant positive influence of country of origin on consumer behavior, larger on intention to buy than on how people rated the product or brand.[^ch02-62] Interestingly, the country the *brand* comes from had the largest effect, more than where the product was made or where its parts came from.[^ch02-62] The effects depended on the type of cue, culture, product category and how studies were designed.[^ch02-62] Evidence from real sales was not part of what was checked for this chapter.
 
@@ -512,7 +512,7 @@ You will see this in companies that highlight the brand's home country while man
 
 Look at your retirement savings. How much is in your own employer's shares, or in companies from your own country? For many people, the answer is "more than is wise."
 
-People put money into companies and places they know, often more than spreading their risk would advise. *Researchers call this familiarity bias.*
+People put money into companies and places they know, often more than spreading their risk would advise.
 
 Gur Huberman studied the shareholders of the US regional Bell phone companies.[^ch02-58] Shareholders of each company tended to live in the area it served, and its customers tended to hold its shares rather than those of the other regional Bells.[^ch02-58] That fits wider patterns: concentrated household portfolios, employees owning their employer's stock, and a preference for home-country shares.[^ch02-58] Benartzi found that about a third of the assets in large retirement plans were in company stock.[^ch02-61] Employees of the firms with the worst ten-year performance put 10.37% of their discretionary contributions into company stock, against 39.70% at the best performers, yet those allocations did not predict future performance.[^ch02-61] Betting your savings on your employer means your job and your nest egg ride on the same company.
 
