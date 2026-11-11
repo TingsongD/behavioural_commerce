@@ -484,7 +484,7 @@ A familiar brand saves us thinking, and we pay for that. *Researchers call this 
 
 The most telling study looked at what experts buy. Bart Bronnenberg, Jean-Pierre Dubé, Matthew Gentzkow and Jesse Shapiro used household purchase data to compare informed shoppers with everyone else in categories where store brands are physically identical to national ones.[^ch02-64] Pharmacists chose national-brand headache remedies only 9 percent of the time, compared with 26 percent for the average consumer.[^ch02-64] Chefs devoted 12 percentage points less of their spending on pantry staples, like salt and sugar, to national brands than similar non-chefs.[^ch02-64] Misinformation explained a sizable share of the brand premium for health products, but a much smaller share for most food and drink.[^ch02-64] For those, brands may reflect real differences or genuine preferences.
 
-How we feel about brands does show up in what we buy. Across 290 brands in 25 packaged-goods categories and ten years of scanner data, sales-based brand strength was fairly strongly linked to consumers' ratings of a brand's relevance, esteem and familiarity, though slightly negatively to a measure the researchers call "energized differentiation."[^ch02-65]
+How we feel about brands does show up in what we buy. Across 290 brands in 25 packaged-goods categories and ten years of scanner data, sales-based brand strength was fairly strongly linked to consumers' ratings of a brand's relevance, esteem and knowledge, though slightly negatively to a measure the researchers call "energized differentiation."[^ch02-65]
 
 You will meet this shortcut in brand-name painkillers, and in choosing a familiar hotel chain in a strange city.
 

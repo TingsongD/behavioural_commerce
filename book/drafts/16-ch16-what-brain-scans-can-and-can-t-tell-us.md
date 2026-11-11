@@ -2,22 +2,22 @@
 
 You are scrolling past an advert for a new pair of running shoes. A banner across the top reads: "Neuroscience-tested. Lights up the brain's pleasure center." Below it is a picture of a brain with a glowing orange blob, somewhere near the middle.
 
-It is a persuasive picture. It looks like proof. Somebody put people in a scanner, showed them the shoes, and their brains lit up with pleasure. What more could you want?
+It looks like proof. Somebody put people in a scanner, showed them the shoes, and their brains lit up with pleasure.
 
-Quite a lot, as it turns out. Here is the problem in plain words. A brain scanner doesn't read thoughts. It measures changes in activity in different regions while a person does something, and it shows the regions where activity went up. Researchers then have to work out what that activity means. And most brain regions do many different jobs. The same small area might be busy when you are enjoying a song, when you are expecting a reward, when something surprises you, when you are paying close attention, or when you are about to make a choice. So "this region lit up" doesn't tell you "this person felt pleasure," any more than a light on in a neighbor's kitchen tells you they are baking a cake. They might be making toast, washing up or looking for the cat.
+Here is the problem in plain words. A brain scanner doesn't read thoughts. It measures changes in activity in different regions while a person does something, and it shows the regions where activity went up. Researchers then have to work out what that activity means. And most brain regions do many different jobs. The same small area might be busy when you enjoy a song, expect a reward, feel surprised or pay close attention. So "this region lit up" doesn't tell you "this person felt pleasure," any more than a light on in a neighbor's kitchen tells you they are baking a cake. They might be making toast, washing up or looking for the cat.
 
-Going backward from "region X was active" to "so the person felt Y" is a tempting leap. Researchers call this leap *reverse inference*, and it is only as good as the link between that region and that one feeling. For most regions, that link is loose. Seeing a region light up doesn't prove a particular thought or feeling is happening, because the same region does many jobs.
+Going backward from "region X was active" to "so the person felt Y" is a tempting leap. Researchers call this leap *reverse inference*, and it is only as good as the link between that region and that one feeling. For most regions, that link is loose.
 
-That doesn't make brain research useless. Far from it. Used carefully, it has taught us real things about how we value products, why a price tag can change how wine tastes, and why almost winning keeps people gambling. Some of it even helps predict what people, and whole markets, will buy. But the careful version is much less dramatic than the glowing blob in the advert, and this chapter tries to keep both halves in view.
+That doesn't make brain research useless. Used carefully, it has taught us real things about how we value products, why a price tag can change how wine tastes, and why almost winning keeps people gambling. Some of it even helps predict what people, and whole markets, will buy. But the careful version is much less dramatic than the glowing blob in the advert, and this chapter tries to keep both halves in view.
 
 Here is the route. We begin with value: the idea that the brain turns very different things into a single common currency, the signals that help predict whether you will buy, and the bolder claim that a few brain scans can forecast a hit. Then we look at how expectations shape experience, from the Pepsi paradox to the wine that tastes better because it costs more, and the brain's "better than expected" signal. Next come losses and gambles: why losses loom large in the brain, why near-misses keep us playing, and whether your gut really knows before you do. After that we turn to other people, and how approval and disagreement register in the brain. We finish with two famous brain stories that have wobbled under closer examination.
 
-As always, we tell you how strong the evidence is. In this chapter, that matters more than usual. Brain studies are expensive, so many of them involve a few dozen people, and a striking picture can travel a long way before anyone checks it.
+As always, we tell you how strong the evidence is, and here that matters more than usual. Brain studies are expensive, so many of them involve a few dozen people, and a striking picture can travel a long way before anyone checks it.
 
 ## The Brain's Common Currency
 <!-- NEU-06 -->
 
-How do you decide whether a concert ticket is worth a week of lunches? Or whether to spend $40 on a jacket, a dinner or a bet? These things have almost nothing in common. Yet you compare them all the time, and usually quite quickly.
+Is a concert ticket worth a week of lunches? Should $40 go on a jacket, a dinner or a bet? These things have almost nothing in common, yet you compare them all the time.
 
 To compare different kinds of things, you need a shared scale, the way money lets a shop compare apples with gadgets. Brain-imaging studies suggest the brain does something similar: one area near the front, just behind the eyes, seems to track how much you value very different things, as if converting them all into one currency. That area is the ventromedial prefrontal cortex, which we will shorten to "the front-of-brain value area." *Researchers call this a common neural value signal.*
 
@@ -25,7 +25,7 @@ The classic test came from a team led by Chib, with Rangel, Shimojo and O'Dohert
 
 Later work supported the broad picture and added some detail. A large meta-analysis, a study that pools the results of many earlier studies, mapped which regions are involved when people work out the value of something.[^ch16-26] It found that the front-of-brain value area, the ventral striatum (a reward-related area deeper in the brain) and a region toward the back of the brain's midline were central to value across many tasks, types of reward and stages of a decision.[^ch16-26] But it was not one identical spot for everything. There was a gradient, with concrete rewards represented further back and abstract ones further forward.[^ch16-26]
 
-Notice what this research does and doesn't say. It shows where value seems to be calculated. It doesn't show that a marketer can read your "value score" from a scan, and the meta-analysis itself makes no claim about shopping. Its direct business use is close to nothing; it is background theory.
+This research shows where value seems to be calculated. It doesn't show that a marketer can read your "value score" from a scan; for business, it is background theory only.
 
 **Try this:** do on purpose what your brain does quietly. Convert options into the same unit before you choose. Hours of work is a good one: is this jacket worth five hours of your pay?
 
@@ -38,7 +38,7 @@ You spot a gadget you love. Then you see the price, and something in you winces.
 
 To some extent, yes. In brain-scanning studies, activity in reward-related areas when people see a product they like, together with activity in other areas when the price feels too high, helps predict whether they will buy. The order matters as well. *Researchers call these neural predictors of purchase.*
 
-The most useful study for shoppers is about order. Karmarkar, Shiv and Knutson showed people products and prices in a scanner, sometimes with the product first and sometimes with the price first.[^ch16-11] Seeing the price first changed activity in the front of the brain before people decided.[^ch16-11] When the product came first, people's evaluations tracked how much they wanted it. When the price came first, their evaluations tracked whether it was worth the money.[^ch16-11] And showing the price first could increase purchases of bargain products whose worth was easy to recognize.[^ch16-11] In other words, the question in your head shifted from "do I want it?" to "is it worth it?"
+The most useful study for shoppers is about order. Karmarkar, Shiv and Knutson showed people products and prices in a scanner, sometimes with the product first and sometimes with the price first.[^ch16-11] Seeing the price first changed activity in the front of the brain before people decided.[^ch16-11] When the product came first, people's evaluations tracked how much they wanted it. When the price came first, their evaluations tracked whether it was worth the money.[^ch16-11] And showing the price first could increase purchases of bargain products whose worth was easy to recognize.[^ch16-11]
 
 Independent studies have found similar brain patterns outside the shop. In a crowdfunding study with 30 people in the scanner, replicated in a second study, activity in the nucleus accumbens (a small reward-related area) and in the front-of-brain value area predicted, choice by choice, whether each person would fund a project.[^ch16-12] In a study of online videos, more activity in those same two areas and less activity in the anterior insula, an area deeper in the side of the brain, at the moment a video began predicted whether a person chose to watch it.[^ch16-13]
 
@@ -53,7 +53,7 @@ You'll meet the order effect in shops that put the price in big print before you
 ## Brains That Predict Hits
 <!-- NEU-04 -->
 
-Every year, studios and brands spend fortunes asking focus groups what they think of a trailer or an advert. People say they love it, and then it flops. What if you could skip what people say, and look at what their brains do instead?
+Focus groups say they love an advert, and then it flops. What if you could skip what people say, and look at what their brains do instead?
 
 That is the promise here. In several studies, the brain responses of a few dozen people to songs, ads, crowdfunding projects or videos predicted how those items later did in the market, sometimes better than the people's own ratings. *Researchers call this neuroforecasting.*
 
@@ -63,7 +63,7 @@ Other studies followed. When smokers watched three anti-smoking TV campaigns, ac
 
 Why would a few brains forecast a crowd? One proposal from Knutson and Genevsky is that the quick emotional part of a choice is more similar from person to person than the later weighing-up, so it generalizes better to a whole market.[^ch16-19]
 
-That is the promising side. Now the limits. The evidence comes from a handful of small studies, and brain signals added predictive power in some cases, not certainty.[^ch16-19] The method is also costly.
+Now the limits. The evidence comes from a handful of small studies, and brain signals added predictive power in some cases, not certainty.[^ch16-19] The method is also costly.
 
 **Try this:** if a product boasts that brain scans "proved" people would love it, treat that as marketing. At best, a scan nudged a forecast; it didn't settle anything.
 
@@ -80,7 +80,7 @@ Many people can't. In blind taste tests, many prefer Pepsi. Show them the labels
 
 Koenigs and Tranel tested where in the brain this happens, using a clever approach.[^ch16-14] Instead of scanning healthy people, they studied patients with damage to the front-of-brain value area, and compared them with people who had damage elsewhere and with people who had no brain damage.[^ch16-14] Everyone did a blind taste test and a test where they could see the brands.[^ch16-14] Blind, all three groups preferred Pepsi.[^ch16-14] With brand information, the comparison groups shifted toward Coke: the "Pepsi paradox."[^ch16-14] The patients with front-of-brain damage did not shift. They kept preferring Pepsi.[^ch16-14] The authors concluded that this region is an important part of the machinery that turns commercial images into brand preferences.[^ch16-14]
 
-This is a stronger kind of evidence than a scan alone. A scan shows that a region is active. A damaged region that changes behavior suggests the region is actually needed. Even so, the groups were small, and the study tells us that this region is involved, not exactly what it is doing.
+This is stronger evidence than a scan alone: a scan shows that a region is active, while damage that changes behavior suggests the region is needed. Even so, the groups were small, and the study tells us that this region is involved, not exactly what it is doing.
 
 A critical review of brain research on brands, by Plassmann, Ramsøy and Milosavljevic, gives a balanced picture of what the field has learned and identifies problems with earlier work, along with ways to fix them.[^ch16-15] It is a useful reminder that "branding the brain" is a young and imperfect science.
 
@@ -99,7 +99,7 @@ The research suggests the experience itself can change, not just what you say ab
 
 The classic study, by Plassmann, O'Doherty, Shiv and Rangel, put people in a brain scanner and gave them sips of wine.[^ch16-18] They believed they were tasting different wines sold at different prices, but in reality some were identical.[^ch16-18] Raising the stated price raised how pleasant people said the wine tasted.[^ch16-18] It also raised activity in the medial orbitofrontal cortex, an area thought to encode how pleasant an experience is.[^ch16-18]
 
-That brain finding is what made the study famous. But notice the word "thought." Here the scan is used to support what people reported, rather than to reveal a hidden feeling, which is a more modest and more defensible use.
+Notice the word "thought." Here the scan backs up what people reported rather than revealing a hidden feeling, a more modest and more defensible use.
 
 A later study by Schmidt and colleagues repeated the idea with identical wines and different price cues.[^ch16-16] It found that the brain's valuation system, working with an area at the very front of the brain, carried the effect of price on taste pleasantness.[^ch16-16] It also found that people who were more sensitive to monetary rewards were more affected.[^ch16-16]
 
@@ -141,15 +141,13 @@ Expectations are one thing the brain weighs. Losses are another, and the brain s
 
 Someone offers you a coin flip: heads, you win $10; tails, you lose $10. It's a fair bet. Most people turn it down. Losing $10 feels worse than winning $10 feels good.
 
-This is loss aversion, which earlier chapters met in shopping and pricing. The brain research asks how it shows up inside the head. Brain scans suggest that reward areas ramp up with possible gains and ramp down more steeply with possible losses. *Researchers call this neural loss aversion.*
+This is loss aversion, which earlier chapters met in shopping and pricing. Brain scans suggest that reward areas ramp up with possible gains and ramp down more steeply with possible losses. *Researchers call this neural loss aversion.*
 
 In the classic study, Tom, Fox, Trepel and Poldrack asked people in a scanner whether they would accept 50/50 gambles that offered a gain or a loss.[^ch16-23] Many areas, including reward-related regions, became more active as the possible gain grew.[^ch16-23] Possible losses showed up as falling activity in several of the same areas.[^ch16-23] And the steepness of that difference in each person's brain predicted how loss-averse they were in their actual choices, in regions including the ventral striatum and the front of the brain.[^ch16-23]
 
 A second line of evidence comes from two very rare people. De Martino, Camerer and Adolphs studied two individuals with damage on both sides of the brain to the amygdala, a small structure deep in the brain.[^ch16-24] Compared with matched controls, both responded normally to the expected value and risk of gambles, but showed a dramatic reduction in loss aversion.[^ch16-24] The authors proposed that the amygdala produces loss aversion by holding back potentially harmful actions.[^ch16-24]
 
-Two people is a tiny sample, of course, and the scanner study was small too. The findings can also depend on how researchers choose to analyze the data. So it is fair to say there is good evidence for a brain basis for loss aversion. It is not fair to say a scan can measure your personal "fear of loss."
-
-The neural work also adds nothing new for shoppers beyond what the behavioral research already shows. When a message says "don't miss out," it is drawing on loss aversion; the brain studies are background on how that works.
+Two people is a tiny sample, the scanner study was small too, and the findings can depend on how researchers analyze the data. There is good evidence for a brain basis for loss aversion, but no scan can measure your personal "fear of loss." When a message says "don't miss out," it draws on loss aversion; the brain studies are only background on how that works.
 
 You'll see it when you refuse a fair bet, or feel a $20 fine more than a $20 windfall.
 
@@ -166,11 +164,9 @@ On a slot machine, two cherries with a third just above the line pays exactly th
 
 Luke Clark and colleagues had people play a simple slot machine during brain scanning, and asked how they felt after wins, near-misses and full misses.[^ch16-29] Near-misses were less pleasant than full misses, yet they increased the desire to play, but only when players had control over arranging the gamble.[^ch16-29] In the brain, near-misses recruited reward-related areas and the insula, areas that also responded to wins, and insula activity was linked to a measure of how inclined people were to gamble.[^ch16-29] One reading is that these areas signal "you are getting close," even in a game of pure chance.
 
-The behavior had been seen before the brain scans. In an experiment with 180 students, near-misses increased how long people kept playing after the wins stopped.[^ch16-30] A near-miss rate of 30% kept people playing longest, compared with 15% and 45%.[^ch16-30] A big early win had no significant effect.[^ch16-30] There seems to be a sweet spot.
+In an experiment with 180 students, near-misses increased how long people kept playing after the wins stopped.[^ch16-30] A near-miss rate of 30% kept people playing longest, compared with 15% and 45%.[^ch16-30] A big early win had no significant effect.[^ch16-30] There seems to be a sweet spot.
 
 The effect has held up in tougher tests. A series of preregistered online experiments, meaning the researchers published their plans before collecting data, found that near-misses increased motivation to continue, sped up gambling and led to larger bets compared with full misses.[^ch16-31] Unexpectedly, people rated them more positively.[^ch16-31] Those researchers describe near-misses as a feature that can be engineered into a game.[^ch16-31] A brain-scan study also found that near-misses activated win-related regions in pathological gamblers, but loss-related regions in other gamblers.[^ch16-32] That suggests near-misses may be especially potent for people with gambling problems, which makes their deliberate design a real concern about harm.
-
-Here the brain findings line up with behavior measured in other ways, which is exactly what makes them believable.
 
 You'll see near-misses on scratch cards, slot reels stopping one position short, and mobile games flashing "so close!", along with loot boxes and reward animations.
 
@@ -187,7 +183,7 @@ That is the claim of a famous theory. It says signals from the body, like a swea
 
 The idea came from Antonio Damasio, who argued that emotional "marker" signals from the body bias how we respond to options, sometimes without our awareness, and that a region at the front of the brain plays a critical role.[^ch16-1] The key test was a card game.[^ch16-2] Antoine Bechara, Hanna Damasio, Daniel Tranel and Antonio Damasio had healthy people and patients with damage to the front of the brain play it, while recording their choices, tiny changes in skin sweating, and what they said they knew.[^ch16-2] Healthy players began choosing well before they realized which strategy worked best.[^ch16-2] They also showed a sweat response before risky choices, before they knew explicitly the choice was risky; the patients never did.[^ch16-2] The patients kept choosing badly even after they knew the right strategy.[^ch16-2]
 
-It is a lovely story, and the patient findings are striking. But the "body knows first" part has been seriously challenged. Maia and McClelland re-ran the game and asked players about it more carefully.[^ch16-3] The players knew much more about the game than earlier work suggested, and they reported the winning strategy more reliably than they actually followed it.[^ch16-3] If people already know, you don't need a hidden body signal to explain their good choices.[^ch16-3]
+The patient findings are striking. But the "body knows first" part has been seriously challenged. Maia and McClelland re-ran the game and asked players about it more carefully.[^ch16-3] The players knew much more about the game than earlier work suggested, and they reported the winning strategy more reliably than they actually followed it.[^ch16-3] If people already know, you don't need a hidden body signal to explain their good choices.[^ch16-3]
 
 A related idea, that your body shapes your feelings, has had a rough time too. A famous study had people hold a pen in their mouth to force a smile or a pout, then rate cartoons. It reported a difference of 0.82 units in funniness; when 17 labs repeated it, the difference was 0.03 units.[^ch16-4] That tested facial feedback, not somatic markers directly. A meta-analysis of 138 studies later found that facial feedback does have an effect on emotion, but a small one, with signs that striking results were more likely to be published.[^ch16-5]
 
@@ -231,7 +227,7 @@ The fastest evidence comes from brainwave recordings. In a study by Shestakova a
 
 A more direct test came from Klucharev and colleagues.[^ch16-37] They used magnetic stimulation through the scalp to briefly dampen activity in a region toward the top and middle of the frontal brain, called the posterior medial frontal cortex.[^ch16-37] Compared with fake stimulation and stimulation of another area, this reduced both how often and how much people shifted toward the group's opinion.[^ch16-37] It was the first evidence that this region plays a causal role in going along with the crowd.[^ch16-37]
 
-That led to a tidy story: the brain treats being out of step as an error, using the same machinery it uses to learn from mistakes. It is a neat idea, and here the evidence is mixed. When Levorsen and colleagues tested it directly, the same group of people did both a conformity task and a learning task in the scanner.[^ch16-38] The two tasks activated overlapping areas.[^ch16-38] But a finer analysis, which compares the detailed patterns of activity rather than just where activity rises, found the patterns for social conflict and for learning errors were largely distinct.[^ch16-38] This is a good example of why "the same region lit up" is weak evidence that the same thing is happening.
+That led to a tidy story: the brain treats being out of step as an error, using its machinery for learning from mistakes. Here the evidence is mixed. When Levorsen and colleagues tested it directly, the same group of people did both a conformity task and a learning task in the scanner.[^ch16-38] The two tasks activated overlapping areas.[^ch16-38] But a finer analysis, which compares the detailed patterns of activity rather than just where activity rises, found the patterns for social conflict and for learning errors were largely distinct.[^ch16-38] This is a good example of why "the same region lit up" is weak evidence that the same thing is happening.
 
 You'll see this when you revise your opinion of a product after seeing its average rating. Shops can put group ratings next to a product before you've formed a view, although these studies didn't test that.
 
@@ -246,7 +242,7 @@ We end with two brain stories that became popular because they were tidy, and th
 
 "Get it today!" says the banner, and you feel the pull. Waiting a week for the cheaper option suddenly seems unbearable. It is tempting to picture a battle in your head: an impulsive, emotional part shouting "now!" against a calm, planning part saying "later."
 
-That picture got a big boost from a brain-scan study. It suggested an emotional "now" system competes with a patient "later" system. *Researchers call this the dual-system account of impatience.*
+A famous brain-scan study gave that picture a big boost. *Researchers call this the dual-system account of impatience.*
 
 In 2004, Samuel McClure, David Laibson, George Loewenstein and Jonathan Cohen scanned people choosing between sums of money available at different delays.[^ch16-39] Areas linked to emotion and reward were more active for choices involving a reward available right now.[^ch16-39] Planning areas at the front and side of the brain were active for all these choices, whatever the delay.[^ch16-39] And when the planning areas were relatively more active, people tended to choose the longer-term option.[^ch16-39] Three years later, the same team found the same pattern with small drinks delivered minutes apart instead of money.[^ch16-41]
 
@@ -267,13 +263,13 @@ You stand in front of a wall of 40 jams. You feel stuck, and you walk away with 
 
 One brain-imaging study reported that activity in reward-related areas was highest for a medium-sized set of options and lower for very small or very large sets.<!-- CHECK: the manuscript gives no footnote or verified details for the fMRI study of choice-set size; add a citation or cut this sentence --> The proposal is that more options add potential value but also add mental effort, so the overall value signal peaks somewhere in the middle. *Researchers call this the inverted-U of choice-set size.*
 
-That would fit neatly with the popular idea of "too much choice." The trouble is that the behavioral evidence for too much choice is itself mixed. The details of that single brain study haven't been verified for this book, so we lean on the much larger body of work on behavior.
+That fits the popular idea of "too much choice." But the details of that single study haven't been verified for this book, and the behavioral evidence for too much choice is itself mixed.
 
 A meta-analysis by Scheibehenne, Greifeneder and Todd pooled 63 conditions from 50 experiments, involving 5,036 people.[^ch16-28] The average "choice overload" effect was virtually zero.[^ch16-28] Results varied a lot from study to study, and the researchers could not identify conditions that reliably produced it.[^ch16-28]
 
 A later meta-analysis by Chernev, Böckenholt and Goodman, with 99 observations involving 7,202 people, looked harder for those conditions.[^ch16-27] It found four factors that reliably drive choice overload: complex sets of options, difficult tasks, uncertain preferences and a goal of minimizing effort.[^ch16-27] With those factors included, the overall effect was significant.[^ch16-27] So too much choice can backfire, but only in certain situations.
 
-Put together, the claim that neuroscience has found the ideal number of products to stock goes far beyond the evidence. There is one brain study, and the behavioral research shows the effect depends heavily on context.[^ch16-28] Shops sometimes justify cutting their range by pointing to choice overload, but that rests on conditional evidence.
+So the claim that neuroscience has found the ideal number of products to stock goes far beyond the evidence: there is one brain study, and the behavioral research shows the effect depends heavily on context.[^ch16-28] Shops sometimes justify cutting their range by pointing to choice overload, but that rests on conditional evidence.
 
 **Try this:** narrow the field with your own criteria first. Decide on your price limit and your two must-have features, and then choose among the few options that are left.
 
