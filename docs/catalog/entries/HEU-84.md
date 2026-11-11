@@ -116,7 +116,7 @@ Explaining good outcomes by our own abilities and bad ones by outside factors pr
 
 ## Related terms
 
-- Correspondence bias: How we explain other people's behaviour; self-serving bias is about our own.
+- [Correspondence bias](SOC-85.md): How we explain other people's behaviour; self-serving bias is about our own.
 - [Bias blind spot](HEU-83.md): People see self-serving attributions in others but not in themselves.
 
 ## References

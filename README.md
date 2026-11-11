@@ -7,6 +7,9 @@ A verified knowledge base of behavioural-science principles behind commerce, bui
 - **[The catalog](docs/catalog/README.md)**: all admitted terms, grouped by domain section, with evidence grades. Each term has its own page with the classic study, key studies, quotable numbers, myths, reader tips and full references.
 - [Excluded terms](docs/catalog/excluded.md) · [Replication watchlist](docs/catalog/watchlist.md) · [Ethics & regulation](docs/catalog/ethics.md) · [Fact-check queue](docs/catalog/fact-check-queue.md)
 - [`data/catalog.csv`](data/catalog.csv): a one-row-per-term spreadsheet view.
+- [Open decisions](docs/open-decisions.md) · [Independent audit](docs/audit-report.md)
+
+**Current state (2026-11-11):** 316 terms (32 A, 214 B, 63 C, 7 D) backed by 1,476 unique references, all checked against Crossref/OpenAlex. A further 20 terms were excluded or merged, and 58 gap-sweep candidates rejected. 903 fact-check items remain before publication, mostly full-text reads.
 
 ## How it's built
 

@@ -2,7 +2,7 @@
 
 **Goal:** rebuild `principles-catalog.md` so that it lists only terms whose existence and evidence trace back to credible scholarly sources: peer-reviewed journals and scholarly books. Every inclusion decision should be checkable by someone else.
 
-**Status:** plan (v1.1), with the owner's decisions recorded in §8. Nothing in the catalog has been changed yet. A single-term trial is in [`test-run-PRC-01.md`](test-run-PRC-01.md).
+**Status:** v1.2. Full run completed 2026-11-11: 316 terms admitted (see [docs/catalog](catalog/README.md)). Open judgment calls are in [open-decisions.md](open-decisions.md), and the independent audit is in [audit-report.md](audit-report.md).
 
 ---
 

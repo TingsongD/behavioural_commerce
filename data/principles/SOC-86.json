@@ -1,0 +1,255 @@
+{
+ "id": "SOC-86",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fair Shares",
+  "display_subtitle": "Why people turn down free money that feels unfair",
+  "scientific_name": "Inequity aversion",
+  "aliases": [
+   "inequality aversion",
+   "Fehr–Schmidt preferences",
+   "ultimatum game rejections"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Social preferences",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "PRC-28",
+    "name": "Perceived price fairness",
+    "relationship": "Fairness concerns also shape reactions to prices."
+   },
+   {
+    "id": "SOC-87",
+    "name": "Conditional cooperation",
+    "relationship": "Fair-minded people cooperate when others do, and punish free riders."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Many people will pay to avoid an unfair split, even rejecting money rather than accept a lopsided deal.",
+  "plain_definition": "In the ultimatum game, one person proposes how to split a sum and the other can accept or reject; if rejected, both get nothing. Pure self-interest says accept anything. In practice proposers offer about 40%, and a sizeable share of low offers are rejected.",
+  "technical_definition": "A preference in which people dislike outcomes that are unequal, both disadvantageous and (to a lesser degree) advantageous, so that they will sacrifice material payoff to reduce inequality (Fehr & Schmidt, 1999).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Fehr and Schmidt showed that if some people care about equity, puzzling results such as rejected offers and costly punishment of free riders can be explained. Fehr and Gächter found that free riding triggers strong negative emotions, which make threats of punishment credible.",
+  "sources": [
+   "10.1162/003355399556151",
+   "10.1257/aer.90.4.980"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1162/003355399556151",
+  "headline": "A theory of fairness",
+  "who_when": "Fehr & Schmidt, The Quarterly Journal of Economics, 1999",
+  "what_they_did": "Ernst Fehr and Klaus Schmidt built a model in which some people dislike inequality, and used it to explain why people exploit bargaining power in competitive markets but not in bilateral bargaining, and why cooperation survives when free riders can be punished.",
+  "what_they_found": [
+   "If some people care about equity, the puzzling evidence from markets, bargaining and cooperation games can be reconciled.",
+   "The economic environment determines whether fair or selfish types dominate behaviour."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1023/b:exec.0000026978.14316.74",
+   "short_name": "Ultimatum games worldwide",
+   "who_when": "Oosterbeek, Sloof & Van De Kuilen, Experimental Economics, 2004",
+   "setting": "37 papers with 75 results",
+   "design": "Meta-analysis",
+   "finding": "Proposers offered on average 40% of the pie, and 16% of offers were rejected; rejection rates fell for larger pies and larger offers, and responder behaviour differed across regions.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Average offer 40% of the pie",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "16% of offers rejected",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "People reject 'free money' that feels unfair, in many countries."
+  },
+  {
+   "doi": "10.1257/aer.90.4.980",
+   "short_name": "Paying to punish free riders",
+   "who_when": "Fehr & Gächter, American Economic Review, 2000",
+   "setting": "Laboratory public goods game",
+   "design": "Experiment with and without costly punishment",
+   "finding": "Free riders were heavily punished even when punishment was costly; with a punishment option, almost complete cooperation was achieved and maintained.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Fairness concerns can sustain cooperation without any formal enforcement."
+  },
+  {
+   "doi": "10.1007/s10683-010-9257-1",
+   "short_name": "Survey of public goods experiments",
+   "who_when": "Chaudhuri, Experimental Economics, 2011",
+   "setting": "Laboratory public goods literature",
+   "design": "Selective review",
+   "finding": "Costly punishment, expressions of disapproval, advice and assortative matching can all sustain cooperation among conditional cooperators.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 75 ultimatum-game results, proposers offered 40% of the pie on average and 16% of offers were rejected",
+   "doi": "10.1023/b:exec.0000026978.14316.74",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Smaller stakes: rejection rates were lower for larger pies",
+    "doi": "10.1023/b:exec.0000026978.14316.74",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Responders evaluate offers with the strategy method",
+    "doi": "10.1023/b:exec.0000026978.14316.74",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Larger offers and larger pies",
+    "doi": "10.1023/b:exec.0000026978.14316.74",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Competitive markets, where fair types cannot change outcomes",
+    "doi": "10.1162/003355399556151",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Economic experiments show people are purely selfish.",
+   "reality": "Across 75 ultimatum-game results, 16% of offers were rejected even though rejecting meant getting nothing.",
+   "doi": "10.1023/b:exec.0000026978.14316.74",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Walking away from a deal that feels exploitative even if it would benefit you",
+   "Resentment when a colleague with the same job earns more",
+   "Tipping norms"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Note: commerce applications (price fairness, wage fairness) are covered under PRC-28; this record's evidence is from lab games"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When rejecting an offer out of principle, check whether you are only hurting yourself.",
+   "Use fairness concerns deliberately in negotiation: explain why a split is fair."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "A preference, not a tactic.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: a meta-analysis of ultimatum games (75 results) plus foundational experiments; evidence is mostly lab-based, so not A.",
+  "grade_for_readers": "Robust in lab games around the world; how much it drives real-world economic choices is debated.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1023/b:exec.0000026978.14316.74"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How much of real-world behaviour (wages, prices) does inequity aversion explain versus reputation or reciprocity?",
+   "Do lab rejection rates hold with very large stakes?"
+  ],
+  "disconfirming_searches": [
+   "ultimatum game meta-analysis",
+   "inequity aversion critique"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1162/003355399556151",
+   "apa": "Fehr, E., & Schmidt, K. M. (1999). A Theory of Fairness, Competition, and Cooperation. The Quarterly Journal of Economics, 114(3), 817–868.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1023/b:exec.0000026978.14316.74",
+   "apa": "Oosterbeek, H., Sloof, R., & Van De Kuilen, G. (2004). Cultural Differences in Ultimatum Game Experiments: Evidence from a Meta-Analysis. Experimental Economics, 7(2), 171–188.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.90.4.980",
+   "apa": "Fehr, E., & Gächter, S. (2000). Cooperation and Punishment in Public Goods Experiments. American Economic Review, 90(4), 980–994.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s10683-010-9257-1",
+   "apa": "Chaudhuri, A. (2011). Sustaining cooperation in laboratory public goods experiments: a selective survey of the literature. Experimental Economics, 14(1), 47–83.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1162/003355399556151",
+   "why": "Open-access foundational paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for critiques of the Fehr–Schmidt model (e.g. Binmore & Shaked, 2010; from memory, not checked)",
+   "Check whether Güth et al. (1982) ultimatum game origin has a DOI"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

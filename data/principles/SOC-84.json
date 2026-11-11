@@ -1,0 +1,276 @@
+{
+ "id": "SOC-84",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Everyone Else Seems Fine With It",
+  "display_subtitle": "When most people privately disagree with a norm they think others support",
+  "scientific_name": "Pluralistic ignorance",
+  "aliases": [
+   "misperceived social norms",
+   "norm misperception"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Social norms",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-01",
+    "name": "Descriptive social norms",
+    "relationship": "Correcting misperceived norms is the basis of 'social norms marketing'."
+   },
+   {
+    "id": "SOC-80",
+    "name": "False consensus effect",
+    "relationship": "The reverse error: thinking others agree with us when they do not."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Most people in a group can privately dislike something while each assumes everyone else is comfortable with it.",
+  "plain_definition": "College students often believe their classmates are much more comfortable with heavy drinking than they are themselves. Because everyone thinks this, the 'norm' carries on even though few people actually like it. Telling people the real norm can help, though the effects of such campaigns are small.",
+  "technical_definition": "A situation in which most members of a group privately reject a norm but incorrectly assume that most others accept it (Prentice & Miller, 1993).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "We see other people's public behaviour, not their private doubts, and we assume their behaviour reflects what they really think. Since everyone hides their discomfort, the visible norm looks stronger than it is.",
+  "sources": [
+   "10.1037/0022-3514.64.2.243",
+   "10.1146/annurev-psych-010814-015013"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.64.2.243",
+  "headline": "Drinking on campus",
+  "who_when": "Prentice & Miller, Journal of Personality and Social Psychology, 1993",
+  "what_they_did": "Deborah Prentice and Dale Miller ran four studies comparing Princeton students' own attitudes to alcohol use with their estimates of other students' attitudes.",
+  "what_they_found": [
+   "Students believed they were more uncomfortable with campus alcohol practices than the average student.",
+   "Over a semester, male students shifted their attitudes toward what they mistakenly believed was the norm; female students did not.",
+   "Feeling deviant was linked to feeling alienated from campus, even though the deviance was illusory."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1559-1816.1998.tb01365.x",
+   "short_name": "Teaching students about it",
+   "who_when": "Schroeder & Prentice, Journal of Applied Social Psychology, 1998",
+   "setting": "Entering college students",
+   "design": "Field experiment comparing discussion formats",
+   "finding": "Students in a peer-oriented discussion about pluralistic ignorance reported drinking significantly less 4 to 6 months later than students in an individual-oriented discussion.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Revealing the hidden norm changed real behaviour months later."
+  },
+  {
+   "doi": "10.15288/jsa.2005.66.470",
+   "short_name": "A national survey",
+   "who_when": "Perkins, Haines & Rice, Journal of Studies on Alcohol, 2005",
+   "setting": "76,145 students at 130 US colleges",
+   "design": "Analysis of national health survey data",
+   "finding": "A large percentage of students overestimated their peers' drinking regardless of the actual campus norm; perceived norms were the strongest predictor of personal consumption, much stronger than the actual norm.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "76,145 students from 130 colleges",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The misperception is widespread, not a quirk of one campus."
+  },
+  {
+   "doi": "10.1002/14651858.cd006748.pub4",
+   "short_name": "Cochrane review of norms interventions",
+   "who_when": "Foxcroft, Moreira, Santimano & Smith, Cochrane Database of Systematic Reviews, 2015",
+   "setting": "70 trials with 44,958 students",
+   "design": "Systematic review and meta-analysis",
+   "finding": "Social norms interventions produced small reductions: e.g. binge drinking SMD -0.06 (about 2.7% fewer binge drinkers) and drinking quantity SMD -0.08 (about 0.9 fewer drinks a week) at four or more months, with moderate or low quality evidence.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "About 0.9 fewer drinks a week at four or more months",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Correcting misperceived norms helps, but the effect is small."
+  },
+  {
+   "doi": "10.1146/annurev-psych-010814-015013",
+   "short_name": "Annual Review: changing norms",
+   "who_when": "Miller & Prentice, Annual Review of Psychology, 2016",
+   "setting": "Norm-based interventions (drinking, energy use)",
+   "design": "Review",
+   "finding": "Reviews when giving people information about peers' behaviour and attitudes is most likely to change behaviour.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 130 colleges, students' perceived drinking norm predicted their drinking far better than the actual norm",
+   "doi": "10.15288/jsa.2005.66.470",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Social norms interventions led to about 2.7% fewer binge drinkers at four or more months (small effect)",
+   "doi": "10.1002/14651858.cd006748.pub4",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Men responded to perceived deviance by shifting toward the misperceived norm",
+    "doi": "10.1037/0022-3514.64.2.243",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Interventions to correct the misperception have small average effects",
+    "doi": "10.1002/14651858.cd006748.pub4",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Telling students the real drinking norm transforms campus drinking.",
+   "reality": "A Cochrane review of 63 meta-analysed trials found only small reductions, based on moderate or low quality evidence.",
+   "doi": "10.1002/14651858.cd006748.pub4",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Nobody asks a question in class because everyone assumes others understand",
+   "Staying late at work because colleagues seem to want to",
+   "Going along with heavy drinking at parties"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Health campaigns that publicise real norms ('most students have fewer than four drinks')",
+   "Note: no commerce outcome tested in this record"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask yourself whether others' behaviour reflects what they think or what they think others expect.",
+   "Voice doubts: you may find you are not alone."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Norm-correction campaigns should report true norms; inflating or faking them would be deceptive.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: classic studies, a field intervention and a national survey support the misperception; a Cochrane meta-analysis shows interventions based on it have small effects.",
+  "grade_for_readers": "Well established that people misread norms; fixing the misperception helps only a little.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1002/14651858.cd006748.pub4"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do norm-correction effects last beyond a few months?",
+   "Does pluralistic ignorance drive consumer trends (e.g. vaping, fashion)?"
+  ],
+  "disconfirming_searches": [
+   "social norms information for alcohol misuse Cochrane",
+   "pluralistic ignorance alcohol"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.64.2.243",
+   "apa": "Prentice, D. A., & Miller, D. T. (1993). Pluralistic ignorance and alcohol use on campus: Some consequences of misperceiving the social norm. Journal of Personality and Social Psychology, 64(2), 243–256.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1559-1816.1998.tb01365.x",
+   "apa": "Schroeder, C. M., & Prentice, D. A. (1998). Exposing Pluralistic Ignorance to Reduce Alcohol Use Among College Students1. Journal of Applied Social Psychology, 28(23), 2150–2180.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.15288/jsa.2005.66.470",
+   "apa": "Perkins, H. W., Haines, M. P., & Rice, R. (2005). Misperceiving the college drinking norm and related problems: a nationwide study of exposure to prevention information, perceived norms and student alcohol misuse. Journal of Studies on Alcohol, 66(4), 470–478.",
+   "tier": 1,
+   "role": "field survey",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/14651858.cd006748.pub4",
+   "apa": "Foxcroft, D. R., Moreira, M. T., Santimano, N. M. A., & Smith, L. A. (2015). Social norms information for alcohol misuse in university and college students. Cochrane Database of Systematic Reviews, 2015(12).",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1146/annurev-psych-010814-015013",
+   "apa": "Miller, D. T., & Prentice, D. A. (2016). Changing Norms to Change Behavior. Annual Review of Psychology, 67(1), 339–361.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1146/annurev-psych-010814-015013",
+   "why": "Open-access review of norm-change interventions"
+  },
+  {
+   "doi": "10.1002/14651858.cd006748.pub4",
+   "why": "Open-access Cochrane review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Confirm the institution and sample sizes of Prentice & Miller (1993) in full text",
+   "Read Schroeder & Prentice (1998) for effect sizes"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

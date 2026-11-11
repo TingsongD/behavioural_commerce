@@ -142,7 +142,7 @@ In everyday life, choosing, practising and paying attention really do improve re
 ## Related terms
 
 - [Representativeness heuristic](HEU-03.md): Covers the gambler's fallacy and hot-hand beliefs, the other big misreadings of chance.
-- Near-miss effect: Near-misses feel more motivating mainly when the player had personal control over the gamble.
+- [Near-miss effect](NEU-80.md): Near-misses feel more motivating mainly when the player had personal control over the gamble.
 - [Overconfidence / optimism bias](HEU-22.md): Both inflate expected success; the illusion of control is specific to chance tasks dressed up with skill cues.
 
 ## References

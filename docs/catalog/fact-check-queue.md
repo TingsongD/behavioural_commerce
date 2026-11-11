@@ -5,6 +5,8 @@
 
 Everything a human fact-checker still needs to do before publication, by entry.
 
+> **Applies to every entry (from the [audit](../audit-report.md)):** in the audited sample, 4.3% of claims marked `verified-abstract` went beyond what the abstract says. The usual cause was a whole `why_it_happens` or `classic_study` block labelled verified when part of it came from memory. Before publication, check those two sections of every entry against the source, not just the items listed below.
+
 ## [ATT-01 The Standout Effect](entries/ATT-01.md)
 
 - [ ] Read von Restorff (1933) and Hunt (1995) in full to write the classic-study story accurately
@@ -396,6 +398,13 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Search for preregistered replications of the lipstick-effect experiments (none found with 'lipstick effect replication')
 - [ ] Find a checked source for alternative explanations (affordable-treat account) or keep them out of the book
 - [ ] Myth item's 'reality' is editorial framing; check whether any Tier 1 study tests lipstick sales as a recession indicator
+
+## [EMO-80 Overestimating How Much It Will Hurt (or Help)](entries/EMO-80.md)
+
+- [ ] Mathieu & Gosling (2012): no abstract; read
+- [ ] Levine et al. (2012) has a correction notice: check it
+- [ ] Check overlap with HEU-26 (focusing illusion) so the book does not double-count focalism
+- [ ] Search for affective forecasting studies with purchase outcomes
 
 ## [HEU-01 Anchoring](entries/HEU-01.md)
 
@@ -899,6 +908,24 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Bertini & Aydinli (2020) has no abstract: read before citing
 - [ ] PER-04 merged here; data/excluded/PER-04.json already records the merge
 
+## [MOT-80 Dream, Then Face the Obstacle](entries/MOT-80.md)
+
+- [ ] Read Wang et al. (2021) for bias-corrected estimates
+- [ ] Frontiers in Psychology: confirm indexing (core flag is true in OpenAlex)
+
+## [MOT-81 Feeling Secure Enough to Listen](entries/MOT-81.md)
+
+- [ ] Section is 'Commerce & marketing' only because of the condom-purchase outcome (rule 8); editor may prefer 'Health'
+- [ ] Check Epton et al. (2015) for publication-bias analyses
+- [ ] Search for large preregistered self-affirmation replications (education literature has mixed results; not checked here)
+
+## [MOT-82 Feeling Safe, Taking Risks](entries/MOT-82.md)
+
+- [ ] Number audit: the Esmaeilikia et al. (2019) abstract gives 'Twenty-three' and 'Eighteen' in words; figures 23 and 18 are correct
+- [ ] Radun et al. (2018): no abstract; read (critiques a helmet risk-compensation claim)
+- [ ] Social Science Quarterly indexing: confirm
+- [ ] Peltzman's findings were disputed at the time (reply 1976); check the debate before presenting as settled
+
 ## [NEU-01 Your Brain at the Checkout](entries/NEU-01.md)
 
 - [ ] Read Knutson et al. (2007) full text (open access): the classic-study findings are currently unverified-memory
@@ -957,6 +984,13 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Hickok (2014) trade book "The Myth of Mirror Neurons" (Tier 2) not cited: ISBN not tool-verified
 - [ ] Molenberghs et al. (2012) and Mukamel et al. (2010) have no abstracts: read before citing
 - [ ] Searched "mirror neurons marketing consumer": only non-Tier 1 or conceptual sources found
+
+## [NEU-80 So Close!](entries/NEU-80.md)
+
+- [ ] Number audit: the Kassinove & Schare (2001) abstract says 'One hundred eighty' in words; 180 is correct
+- [ ] Reid (1986): no abstract; read
+- [ ] Check gambling regulations on near-miss frequency (e.g. UK, Australia) before stating them
+- [ ] Search for a meta-analysis of near-miss effects (none found)
 
 ## [PER-01 Two Roads to Persuasion](entries/PER-01.md)
 
@@ -1560,6 +1594,55 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Two DOIs exist for Shimp & Sharma (1987) (10.2307/3151638 and 10.1177/002224378702400304); confirm the canonical one
 - [ ] Search for field/scanner evidence of ethnocentrism on actual sales
 
+## [SOC-80 Everyone Thinks Like Me](entries/SOC-80.md)
+
+- [ ] Ross et al. (1977) and Mullen et al. (1985): no abstracts; read full text for procedure and meta-analytic effect size
+- [ ] Marks & Miller (1987) and Krueger & Clement (1994) each have a correction notice in Crossref: check that it does not affect the cited claims
+- [ ] Check whether Many Labs 2 (10.1177/2515245918810225) included a false-consensus replication (from memory; the abstract does not list effects)
+
+## [SOC-81 The Spotlight Effect](entries/SOC-81.md)
+
+- [ ] Gilovich et al. (2002) and Brown & Stopa (2007): no abstracts; read full texts
+- [ ] Confirm the T-shirt percentages from the 2000 full text
+- [ ] Search for an independent preregistered replication (none found; the preprint 'reverse spotlight effect' 10.31234/osf.io/hgaqm was not checked)
+
+## [SOC-82 Social Loafing](entries/SOC-82.md)
+
+- [ ] Read Karau & Williams (1993) for overall effect size
+- [ ] Search for post-1993 meta-analyses and preregistered replications (none found in this sweep)
+
+## [SOC-83 The Bystander Effect](entries/SOC-83.md)
+
+- [ ] Latané & Darley (1968): no abstract; confirm smoke-room details before use
+- [ ] Check historical critiques of the Kitty Genovese story before using it (not verified in this sweep)
+- [ ] Read Fischer et al. (2011) for any publication-bias analysis
+
+## [SOC-84 Everyone Else Seems Fine With It](entries/SOC-84.md)
+
+- [ ] Confirm the institution and sample sizes of Prentice & Miller (1993) in full text
+- [ ] Read Schroeder & Prentice (1998) for effect sizes
+
+## [SOC-85 Blaming the Person, Not the Situation](entries/SOC-85.md)
+
+- [ ] Jones & Harris (1967): no abstract; read full text
+- [ ] Search for a meta-analysis or multi-lab replication of the attitude-attribution paradigm (none found)
+- [ ] Check cultural moderators (e.g. East Asian samples) before generalising
+
+## [SOC-86 Fair Shares](entries/SOC-86.md)
+
+- [ ] Search for critiques of the Fehr–Schmidt model (e.g. Binmore & Shaked, 2010; from memory, not checked)
+- [ ] Check whether Güth et al. (1982) ultimatum game origin has a DOI
+
+## [SOC-87 I'll Chip In If You Do](entries/SOC-87.md)
+
+- [ ] Fischbacher et al. (2001) and Frey & Meier (2004): no abstracts; read full texts for shares of conditional cooperators and field effect sizes
+- [ ] Search for a meta-analysis of conditional cooperation (none found)
+
+## [SOC-88 The Hawthorne Effect](entries/SOC-88.md)
+
+- [ ] No DOI'd primary Hawthorne report (Roethlisberger & Dickson, 1939) checked; book-only
+- [ ] Add field evidence on observation effects (e.g. Zwane et al., 2011, PNAS, 10.1073/pnas.1000776108, checked: being surveyed increased take-up of water treatment and health insurance) if the book covers it; note overlap with CMP-09
+
 ## [TIM-01 Present Bias](entries/TIM-01.md)
 
 - [ ] Read Imai et al. (2021) full text (open access): extract the bias-corrected β estimate to decide between A and B
@@ -1615,6 +1698,18 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Read Evangelidis et al. (2023) (open access): confirm whether the studies were preregistered and summarise which original effects failed
 - [ ] Read Dhar (1997) full text (no abstract)
 - [ ] Check whether Evangelidis et al. (2023) state whether any effects did replicate
+
+## [TIM-80 The End-of-History Illusion](entries/TIM-80.md)
+
+- [ ] Read Harris & Busseri (2019) and Busseri & Harris (2020) full texts (no abstracts) and the Quoidbach et al. (2020) reply; summarise the debate accurately
+- [ ] Confirm the overpayment study design (concert ticket example) in the Science full text
+- [ ] The mechanism in why_it_happens is editorial; check the authors' own explanation
+
+## [TIM-81 Small Sums Can't Wait, Debts Can't Either](entries/TIM-81.md)
+
+- [ ] Thaler (1981), Green et al. (1997) and Estle et al. (2006): no abstracts; read full texts
+- [ ] The $15/$20 and $1,500/$2,000 examples in plain_definition are illustrative, not from a study
+- [ ] why_it_happens explanations are from memory; verify against Frederick et al. (2002) full text
 
 ## [TRU-01 Putting Your Money Where Your Mouth Is](entries/TRU-01.md)
 
@@ -1757,3 +1852,8 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Amar et al. (2011) is co-authored by Dan Ariely (other work retracted/under concern); it is not retracted, but confirm independent replication before relying on it as the origin study
 - [ ] Read Gal & McShane (2012) full text: the data are observational; check controls for selection
 - [ ] Search for further Tier 1 tests (e.g. Hamilton 2022, Southern Economic Journal, 'pecuniary costs of debt account aversion'; not yet checked)
+
+## [VAL-80 Checking Your Portfolio Too Often](entries/VAL-80.md)
+
+- [ ] Check 'Myopic loss aversion: potential causes of replication failures' (Judgment and Decision Making, 2013, 10.1017/s1930297500003703) and Larson, List & Metcalfe (NBER w22605) field experiment
+- [ ] Read Beshears et al. (2017) for sample and design details

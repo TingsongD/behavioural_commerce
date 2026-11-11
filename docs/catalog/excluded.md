@@ -32,32 +32,61 @@ Terms considered but not admitted to the catalog, with the reason for each.
 
 | Term | Reason |
 |---|---|
+| 'A fine is a price' (motivation crowding) | Covered: MOT-12 (aliases include crowding out, motivation crowding). |
+| Base-rate neglect | Covered: alias of HEU-03. Candidate evidence for HEU-03: Koehler 1996 (10.1017/s0140525x00041157) critique; McDowell & Jacobs 2017 natural-frequency meta-analysis (10.1037/bul0000126). |
+| Better-than-average effect | Covered: HEU-22 (aliases include overplacement). |
 | Brand-name sound symbolism | Covered by SEN-07 (crossmodal correspondences). |
+| Conjunction fallacy | Covered: alias of HEU-03 (Representativeness heuristic). Evidence found (Tversky & Kahneman 1983; Chandrashekar et al. 2021 preregistered replication, 10.15626/mp.2020.2474) could be added there. |
 | Counterfeit self / red sneakers effect | Key papers co-authored by Francesca Gino (established data-fabrication concerns in this line of work); cannot be sole support. Signalling aspects covered by SOC-14. |
+| Decision fatigue (hungry judges) | Already in data/watchlist.json. |
+| Ego depletion | Already in data/watchlist.json ('Willpower as a battery that runs down'). |
 | Ego depletion and consumer self-control | Covered by MOT-23 (alias 'ego depletion (disputed)'). |
 | Face value effect / currency numerosity | Merged into PRC-60 (money illusion) as an alias, not a separate record. |
+| Facial feedback hypothesis | Already in data/watchlist.json ('Smiling makes you happier'). |
 | Feature fatigue | Thompson, Hamilton & Rust (2005, 10.1509/jmkr.2005.42.4.431) passes the gate, but the only follow-up found shares the lead author (Thompson & Norton 2011); no independent consumer test found. |
+| Gambler's fallacy | Covered: alias of HEU-03. Field evidence checked and available for HEU-03: Clotfelter & Cook 1993 lottery (10.1287/mnsc.39.12.1521), Chen, Moskowitz & Shue 2016 (10.1093/qje/qjw017), Sundali & Croson 2006 casino (10.1017/s1930297500000309). |
 | Giver-recipient mismatch in gifting | Covered by SOC-24 (alias 'giver-recipient mismatch'). |
+| Group polarization | Deferred: passes gate (Isenberg 1986 meta-analysis, 10.1037/0022-3514.50.6.1141; Myers & Lamm 1976) but abstracts are truncated or missing, so no verifiable numbers; low consumer link. Candidate for a later sweep. |
 | Health halo | Covered by HEU-05 (alias 'health halo'). |
 | Hedonic editing (integration/segregation) | Part of mental accounting (PRC-06). |
+| Home bias in investing | Covered by HEU-42 familiarity bias and SOC-62 consumer ethnocentrism (buy-domestic); not pursued separately. |
+| Hot-hand belief / hot-hand fallacy | Covered by HEU-03 (includes the Miller & Sanjurjo 2018 reversal). Additional checked evidence: Green & Zwiebel 2018 baseball hot hand (10.1287/mnsc.2017.2804); Guryan & Kearney 2008 'lucky store' lottery sales (10.1257/aer.98.1.458). |
+| Illusory correlation | Deferred: passes gate (Hamilton & Gifford 1976; Mullen & Johnson 1990 meta-analysis, 10.1111/j.2044-8309.1990.tb00883.x) but mainly about stereotype formation with weak consumer link; candidate for a later sweep. |
+| Mere-measurement effect | Covered: CMP-09 (question-behaviour effect). |
 | Mere-ownership effect | Near-synonym of the endowment effect / psychological ownership; covered by VAL-03 (alias 'ownership effect on value') and VAL-04. Meta-analysis exists (Białek et al. 2022, 10.1002/ejsp.2889) and could be added to VAL-03. |
+| Money illusion | Duplicate: PRC-60 (written in parallel consumer sweep). Checked evidence that could strengthen PRC-60: Shafir, Diamond & Tversky 1997 (10.1162/003355397555208), Fehr & Tyran 2001 (10.1257/aer.91.5.1239), Petersen & Winn 2014 comment (10.1257/aer.104.3.1047, critique), Brunnermeier & Julliard 2008 housing (10.1093/rfs/hhm043). |
+| Money priming | Already in data/watchlist.json ('Thinking about money makes you selfish'); Many Labs 1 (10.1027/1864-9335/a000178) confirms currency priming did not replicate. |
+| Moral licensing variants (moral cleansing, moral credentials) | Covered: MOT-24 (aliases include moral licensing, self-licensing, moral credentials). |
+| Naive diversification (1/n heuristic) | Covered: HEU-14 diversification bias. |
 | Package downsizing / shrinkflation | Overlaps SEN-12 (pack size cues) and PRC-04; deferred, not searched in depth. Candidate for a later sweep if SEN-12 does not cover price-per-unit insensitivity. |
 | Pay-it-forward pricing | Covered by PRC-27 (pay-what-you-want / reciprocity pricing; v0.1 lists 'pay it forward'). |
+| Peak-end rule variants | Covered: ATT-03 and ATT-04 (duration neglect). |
 | Peanuts effect | Lab gambles only (Weber & Chapman 2005, no abstract; Hogarth & Einhorn 1990; Shimizu & Udagawa 2018); low commerce relevance and thin verified support. |
 | Placebo effects of marketing actions (Shiv, Carmon & Ariely 2005) | Covered by PRC-03 and NEU-03 (alias 'marketing placebo effect'). |
 | Positive contagion / celebrity contagion | Merged into HEU-60 (consumer contagion) as aliases. |
 | Post-promotion dip / purchase acceleration | Market-response regularity rather than a named behavioural effect; reference-price aspects covered by PRC-31. |
+| Power posing | Already in data/watchlist.json. |
 | Presenter's paradox | Merged into HEU-63 (dilution effect) as an alias. |
+| Professor / intelligence priming | Covered in spirit by watchlist behavioural-priming entries ('Reading old words makes you walk slower'); not written separately. |
+| Prosocial spending | Duplicate: EMO-61 (parallel sweep). Checked: Dunn, Aknin & Norton 2008 (10.1126/science.1150952); Aknin et al. 2020 RRR (10.1037/pspa0000191; Exp 1 replicated, Exp 2 null). |
 | Pseudo-set framing | Passes the gate (Barasz, John, Keenan & Norton 2017, JEP:General, 10.1037/xge0000337, includes field data), but only one Tier 1 paper found and no independent test; not admitted pending independent replication. Revisit. |
 | Pseudocertainty effect | Near-synonym of the certainty effect (VAL-06). |
+| Pseudocertainty effect | Covered as a variant of the certainty effect (VAL-06); no separate meta-analysis or multi-lab test found to justify its own record. |
 | Purchase-quantity limits / multiple-unit pricing anchors | Key source is Wansink, Kent & Hoch (1998); Wansink work carries retractions and concerns, and the anchoring mechanism is covered by HEU-01. |
+| Reactive devaluation | Not admitted: targeted search found no Tier 1 meta-analysis or replication; original studies (Ross & Stillinger 1991; Maoz et al. 2002) not verified. |
 | Rebate slippage | Near-synonym of breakage (RET-05). |
+| Restraint bias | Not admitted in this sweep: rests mainly on Nordgren et al. (2009); no meta-analysis or independent replication found; close to HEU-25 (hot-cold empathy gap). |
 | Sales-promotion effects on post-promotion brand preference | Covered by PRC-31, which already cites DelVecchio, Henard & Freling (2006) meta-analysis. |
 | Scarcity of time / time famine | Covered by TIM-05 (time vs money) and MOT-22 (scarcity mindset); no distinct commerce term isolated. |
 | Self-gifting | Covered by EMO-07 (retail therapy). |
 | Similarity effect (Tversky 1972) | Gate likely passes (Tversky 1972, 10.1037/h0032955; Trueblood et al. 2013, 10.1177/0956797612464241), but checked abstracts verify it only in perceptual tasks or as unnamed 'context effects' in consumer choice; low commerce value. Could be added as an alias/section of HEU-07. |
 | Small-stakes risk aversion / over-insuring modest risks | Covered by VAL-07 (probability weighting), which cites Barseghyan et al. (2013) insurance evidence; Sydnor (2010, 10.1257/app.2.4.177) and Abito & Salant (2019, 10.1093/restud/rdy045) could be added there. |
 | Sponsorship / advertising disclosure effects | Covered by PER-03 (Persuasion Knowledge Model: 'disclosed ads are discounted'). |
+| Stereotype threat | Not pursued: outside consumer scope for this sweep; known publication-bias and replication concerns would make it a watchlist candidate. |
+| Survivorship bias | Not admitted: a statistical selection artefact in data (e.g. fund-performance studies) rather than a tested cognitive effect; no Tier 1 study testing it as a judgment bias in people found. |
 | Tax salience (Chetty, Looney & Kroft 2009) | Covered by PRC-14/PRC-15 (shrouded attributes, price salience of fees) and CHO-06 (salience). |
+| Unconscious-thought advantage | Already in data/watchlist.json ('Sleep on it' for complex choices). |
 | Unit bias | Overlaps SEN-12 (packaging & product size cues / portion size); not pursued separately. |
+| Unit bias | Not pursued: overlaps SEN-12 (packaging and product-size cues; portion-size effects) and evidence rests mainly on one paper (Geier, Rozin & Doros 2006, not checked); deferred to SEN-12 owner. |
 | Variety seeking | Covered by HEU-14 (diversification bias, 'simultaneous-choice variety seeking'). |
+| Warm-glow giving (impure altruism) | Overlap: 'warm glow' is an alias in SOC-60 (cause-related marketing) and EMO-61. Checked evidence available for those records: Andreoni 1990 (10.2307/2234133), Harbaugh, Mayr & Burghart 2007 (10.1126/science.1140738), Ottoni-Wilhelm et al. 2017 (10.1257/aer.20141222), DellaVigna, List & Malmendier 2012 social pressure (10.1093/qje/qjr050). |

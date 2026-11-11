@@ -1,0 +1,280 @@
+{
+ "id": "SOC-87",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "I'll Chip In If You Do",
+  "display_subtitle": "Why most people cooperate only when they think others are cooperating",
+  "scientific_name": "Conditional cooperation",
+  "aliases": [
+   "conditional cooperators",
+   "reciprocal contribution to public goods"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Social preferences",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-01",
+    "name": "Descriptive social norms",
+    "relationship": "Telling people what others give is the main way conditional cooperation is triggered in the field."
+   },
+   {
+    "id": "SOC-86",
+    "name": "Inequity aversion",
+    "relationship": "A fairness preference that helps explain why people match others' contributions."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Many people are happy to contribute to the common good, but only if they believe others are doing their share.",
+  "plain_definition": "In public goods experiments, a large share of people contribute more when they expect others to contribute more. In the field, donors give more when told that previous donors gave generously, but not when the comparison is implausibly high.",
+  "technical_definition": "A pattern in which individuals' contributions to a public good are positively correlated with their beliefs about others' contributions (Fischbacher, Gächter & Fehr, 2001; Chaudhuri, 2011).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "People dislike being the 'sucker' who pays while others free ride, and they treat others' behaviour as a cue to what is fair. Reviews show that conditional cooperators can sustain high contributions when free riders can be punished or disapproved of, but cooperation decays when they see others free ride.",
+  "sources": [
+   "10.1007/s10683-010-9257-1"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/s0165-1765(01)00394-9",
+  "headline": "Are people conditionally cooperative?",
+  "who_when": "Fischbacher, Gächter & Fehr, Economics Letters, 2001",
+  "what_they_did": "Urs Fischbacher, Simon Gächter and Ernst Fehr asked participants how much they would contribute to a public good for each possible average contribution of their group members.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): about half of participants were conditional cooperators and about a third were free riders."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All findings: no abstract. Confirm the shares before quoting."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s10683-010-9257-1",
+   "short_name": "Survey of the literature",
+   "who_when": "Chaudhuri, Experimental Economics, 2011",
+   "setting": "Laboratory public goods experiments",
+   "design": "Selective review",
+   "finding": "Many participants are conditional cooperators whose contributions track their beliefs about the average group contribution; punishment, disapproval, advice and assortative matching can sustain cooperation.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.1111/j.1468-0297.2009.02267.x",
+   "short_name": "Public radio fundraising",
+   "who_when": "Shang & Croson, The Economic Journal, 2009",
+   "setting": "Two field experiments with donors to a public radio station",
+   "design": "Randomised social-information treatments",
+   "finding": "Telling callers about a high previous contribution (90th to 95th percentile) raised contributions by 12% on average and up to 29% for first-time donors, without crowding out future giving.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Contributions up 12% ($13) for all donors in the best condition",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Up to 29% for first-time donors",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "What others give shapes what we give, in real fundraising."
+  },
+  {
+   "doi": "10.1111/j.1465-7295.2012.00468.x",
+   "short_name": "Limits of social information",
+   "who_when": "Croson & Shang, Economic Inquiry, 2013",
+   "setting": "Field experiments in fundraising",
+   "design": "Randomised field experiments",
+   "finding": "When the social information is too extreme, it stops influencing contributions.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An implausible 'others gave this much' can backfire or be ignored."
+  },
+  {
+   "doi": "10.1257/0002828043052187",
+   "short_name": "University donations in Zurich",
+   "who_when": "Frey & Meier, American Economic Review, 2004",
+   "setting": "Students asked to contribute to university social funds",
+   "design": "Field experiment",
+   "finding": "UNVERIFIED (no abstract): students told that more others contributed were somewhat more likely to contribute.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Social information on a high previous gift raised public-radio donations by 12% on average",
+   "doi": "10.1111/j.1468-0297.2009.02267.x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "For first-time donors the increase was up to 29%",
+   "doi": "10.1111/j.1468-0297.2009.02267.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The reference contribution is high but plausible (90th to 95th percentile)",
+    "doi": "10.1111/j.1468-0297.2009.02267.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "First-time donors",
+    "doi": "10.1111/j.1468-0297.2009.02267.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Free riders can be punished or face disapproval",
+    "doi": "10.1007/s10683-010-9257-1",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The social information is too extreme to be believable",
+    "doi": "10.1111/j.1465-7295.2012.00468.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People are either selfish or generous, full stop.",
+   "reality": "Many people's contributions depend on what they believe others contribute.",
+   "doi": "10.1007/s10683-010-9257-1",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Tipping more when the tip jar is full",
+   "Recycling more when neighbours do",
+   "Paying taxes honestly when you believe others do"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "partly tested (fundraising field experiments above); other applications illustrative",
+  "points": [
+   "Fundraisers quoting typical previous gifts (tested in Shang & Croson, 2009)",
+   "Crowdfunding pages showing how many have already backed a project"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When a fundraiser tells you what 'others gave', decide your own amount first.",
+   "Check whether quoted 'typical' gifts are real."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Using true social information is legitimate; inventing it would be deceptive.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: a large lab literature reviewed by Chaudhuri (2011) plus independent field experiments (Shang & Croson, 2009; Croson & Shang, 2013). Only one field study's results are verified from abstracts, so A Route 2 is not met.",
+  "grade_for_readers": "Well supported in lab and fundraising experiments.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1111/j.1468-0297.2009.02267.x",
+   "10.1111/j.1465-7295.2012.00468.x"
+  ],
+  "open_questions": [
+   "How stable are conditional-cooperation types across contexts?",
+   "Does it explain tax compliance and environmental behaviour at scale?"
+  ],
+  "disconfirming_searches": [
+   "conditional cooperation public goods review",
+   "social information charitable giving limits"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/s0165-1765(01)00394-9",
+   "apa": "Fischbacher, U., Gächter, S., & Fehr, E. (2001). Are people conditionally cooperative? Evidence from a public goods experiment. Economics Letters, 71(3), 397–404.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s10683-010-9257-1",
+   "apa": "Chaudhuri, A. (2011). Sustaining cooperation in laboratory public goods experiments: a selective survey of the literature. Experimental Economics, 14(1), 47–83.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1468-0297.2009.02267.x",
+   "apa": "Shang, J., & Croson, R. (2009). A Field Experiment in Charitable Contribution: The Impact of Social Information on the Voluntary Provision of Public Goods. The Economic Journal, 119(540), 1422–1439.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1465-7295.2012.00468.x",
+   "apa": "Croson, R., & Shang, J. (2013). LIMITS OF THE EFFECT OF SOCIAL INFORMATION ON THE VOLUNTARY PROVISION OF PUBLIC GOODS: EVIDENCE FROM FIELD EXPERIMENTS. Economic Inquiry, 51(1), 473–477.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/0002828043052187",
+   "apa": "Frey, B. S., & Meier, S. (2004). Social Comparisons and Pro-social Behavior: Testing “Conditional Cooperation” in a Field Experiment. American Economic Review, 94(5), 1717–1722.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1007/s10683-010-9257-1",
+   "why": "Open-access review of public goods experiments"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Fischbacher et al. (2001) and Frey & Meier (2004): no abstracts; read full texts for shares of conditional cooperators and field effect sizes",
+   "Search for a meta-analysis of conditional cooperation (none found)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

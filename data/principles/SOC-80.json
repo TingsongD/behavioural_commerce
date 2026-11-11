@@ -1,0 +1,317 @@
+{
+ "id": "SOC-80",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Everyone Thinks Like Me",
+  "display_subtitle": "Why we overestimate how many people share our tastes and views",
+  "scientific_name": "False consensus effect",
+  "aliases": [
+   "false-consensus effect",
+   "truly false consensus effect",
+   "consensus bias",
+   "egocentric projection of preferences"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social perception",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-29",
+    "name": "Curse of knowledge",
+    "relationship": "Another way our own perspective leaks into how we model other people."
+   },
+   {
+    "id": "SOC-84",
+    "name": "Pluralistic ignorance",
+    "relationship": "The mirror image: wrongly believing that others differ from us."
+   },
+   {
+    "id": "SOC-01",
+    "name": "Descriptive social norms",
+    "relationship": "Our sense of 'what most people do' is coloured by what we do."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We assume our own choices and opinions are more common than they really are, and marketers do it about their customers too.",
+  "plain_definition": "If you like a product, you tend to think more people like it than really do. If you dislike it, you think fewer do. This is the false consensus effect. It persists even when people are told about it or shown real data, and marketing managers fall for it when predicting what customers want.",
+  "technical_definition": "The tendency to overuse self-related knowledge when estimating the prevalence of attributes, choices or opinions in a population, so that people who hold a view estimate it as more common than people who do not (Ross, Greene & House, 1977; Krueger & Clement, 1994).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Our own preferences are the most available data point we have about people, and we tend to mix with others who share them. Reviews consider selective exposure and availability, among other explanations. Krueger and Clement argue that, even when projecting from oneself is statistically reasonable, people overweight their own response relative to better information.",
+  "sources": [
+   "10.1037/0033-2909.102.1.72",
+   "10.1037/0022-3514.67.4.596"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/0022-1031(77)90049-x",
+  "headline": "The sandwich-board study",
+  "who_when": "Ross, Greene & House, Journal of Experimental Social Psychology, 1977",
+  "what_they_did": "Lee Ross, David Greene and Pamela House asked students whether they would walk around campus wearing a sandwich board, and to estimate how many other students would agree.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): students who agreed estimated that most others would also agree, while those who refused estimated that most would refuse."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All details: no abstract. Confirm the procedure and percentages before use."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0022-3514.67.4.596",
+   "short_name": "An ineradicable bias",
+   "who_when": "Krueger & Clement, Journal of Personality and Social Psychology, 1994",
+   "setting": "Laboratory: personality inventory statements",
+   "design": "Three experiments",
+   "finding": "People showed consensus bias even after being educated about it, after feedback about actual consensus, and in the presence of unanimous information from 20 randomly chosen others.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Simply knowing about the bias does not switch it off."
+  },
+  {
+   "doi": "10.1027/1864-9335/a000448",
+   "short_name": "Preregistered replication across politics",
+   "who_when": "Blanchar et al., Social Psychology, 2021",
+   "setting": "US adults (N = 1,005)",
+   "design": "Close, preregistered replication",
+   "finding": "Liberals, moderates and conservatives all overestimated how much their in-group agreed with them (truly false consensus); the bias was strongest among conservatives.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A modern preregistered test confirms the basic effect."
+  },
+  {
+   "doi": "10.1509/jmr.13.0296",
+   "short_name": "Empathetic managers project more",
+   "who_when": "Hattula, Herzog, Dahl & Reinecke, Journal of Marketing Research, 2015",
+   "setting": "480 experienced marketing managers",
+   "design": "Four empirical studies",
+   "finding": "Taking the consumer's perspective made managers rely more on their own preferences when predicting consumer preferences, and less likely to use market research, across product development, communication, pricing and endorsement decisions.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "'Put yourself in the customer's shoes' can backfire: managers end up designing for themselves."
+  },
+  {
+   "doi": "10.1177/0022243721998378",
+   "short_name": "Suppression can backfire",
+   "who_when": "Herzog, Hattula & Dahl, Journal of Marketing Research, 2021",
+   "setting": "Marketers predicting consumer preferences",
+   "design": "Two pilot studies and four experiments",
+   "finding": "Most marketers know about the false consensus effect and try to ignore their own preferences, but this tactic can increase the effect for marketers who are uncertain about their preferences.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the effect in real marketing judgment and that naive fixes may not work."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Even unanimous information from 20 randomly chosen others did not remove the bias",
+   "doi": "10.1037/0022-3514.67.4.596",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Four studies with 480 experienced marketing managers found empathy increased self-referential predictions",
+   "doi": "10.1509/jmr.13.0296",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Managers deliberately take the consumer's perspective",
+    "doi": "10.1509/jmr.13.0296",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Marketers try to suppress their preferences while being unsure of them",
+    "doi": "10.1177/0022243721998378",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Estimates concern one's own in-group (here, political in-groups)",
+    "doi": "10.1027/1864-9335/a000448",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Marketers are explicitly instructed to suppress their private consumer identity while perspective-taking",
+    "doi": "10.1509/jmr.13.0296",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Marketers with high certainty about their preferences suppress them",
+    "doi": "10.1177/0022243721998378",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Once people know about the false consensus effect, they stop making it.",
+   "reality": "Participants educated about the bias, or given feedback on actual consensus, still showed it.",
+   "doi": "10.1037/0022-3514.67.4.596",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Empathy for customers protects managers from projecting their own tastes.",
+   "reality": "In four studies, managerial empathy increased self-referential predictions of consumer preferences.",
+   "doi": "10.1509/jmr.13.0296",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Assuming 'everyone' loves the restaurant you love",
+   "Being surprised by an election result",
+   "Founders building a product they personally want"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice, backed by the marketing studies above",
+  "points": [
+   "Marketers projecting their own preferences onto target customers (documented in Hattula et al., 2015; Herzog et al., 2021)",
+   "Under-using market research because 'I know my customers'"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before assuming others agree, look for real data: surveys, sales, reviews.",
+   "Ask people who differ from you.",
+   "In business, test with actual customers rather than imagining them."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Not a manipulation tactic; a judgment error that can lead firms to misread markets.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: an early meta-analysis (Mullen et al., 1985; abstract unavailable), independent experiments and a preregistered replication (N = 1,005) support it, plus commerce evidence with marketing managers. No bias-corrected meta-analysis found, so not A.",
+  "grade_for_readers": "Robust across decades of studies, including a recent preregistered replication and studies of real marketers.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/0022-1031(85)90020-4"
+  ],
+  "replications": [
+   "10.1027/1864-9335/a000448"
+  ],
+  "open_questions": [
+   "How large is the effect after correcting for publication bias?",
+   "Which debiasing methods work for managers?"
+  ],
+  "disconfirming_searches": [
+   "false consensus effect replication preregistered",
+   "Mullen 1985 false consensus effect meta-analysis"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/0022-1031(77)90049-x",
+   "apa": "Ross, L., Greene, D., & House, P. (1977). The “false consensus effect”: An egocentric bias in social perception and attribution processes. Journal of Experimental Social Psychology, 13(3), 279–301.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0022-1031(85)90020-4",
+   "apa": "Mullen, B., Atkins, J. L., Champion, D. S., Edwards, C., Hardy, D., Story, J. E., & Vanderklok, M. (1985). The false consensus effect: A meta-analysis of 115 hypothesis tests. Journal of Experimental Social Psychology, 21(3), 262–283.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "abstract unavailable"
+  },
+  {
+   "doi": "10.1037/0033-2909.102.1.72",
+   "apa": "Marks, G., & Miller, N. (1987). Ten years of research on the false-consensus effect: An empirical and theoretical review. Psychological Bulletin, 102(1), 72–90.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "notices": [
+    "correction"
+   ]
+  },
+  {
+   "doi": "10.1037/0022-3514.67.4.596",
+   "apa": "Krueger, J., & Clement, R. W. (1994). The truly false consensus effect: An ineradicable and egocentric bias in social perception. Journal of Personality and Social Psychology, 67(4), 596–610.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "notices": [
+    "correction"
+   ]
+  },
+  {
+   "doi": "10.1027/1864-9335/a000448",
+   "apa": "Blanchar, J. C., Alonzo, M., Ayoh, C., Blain, K., Espinoza, L., Estrada, M., Gillen, J., Marquez, A., Miao, J., Overbeck, V., Slosky, C., Srivatsan, S., Talley, E., & Tucker, J. (2021). A Replication of Stern, West, and Schmitt (2014) Indicates Less False Consensus Among Liberals Than Conservatives, But No False Uniqueness. Social Psychology, 52(3), 197–202.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.13.0296",
+   "apa": "Hattula, J. D., Herzog, W., Dahl, D. W., & Reinecke, S. (2015). Managerial Empathy Facilitates Egocentric Predictions of Consumer Preferences. Journal of Marketing Research, 52(2), 235–252.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022243721998378",
+   "apa": "Herzog, W., Hattula, J. D., & Dahl, D. W. (2021). Marketers Project Their Personal Preferences onto Consumers: Overcoming the Threat of Egocentric Decision Making. Journal of Marketing Research, 58(3), 456–475.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/0022243721998378",
+   "why": "Open-access study on how marketers can avoid the bias"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Ross et al. (1977) and Mullen et al. (1985): no abstracts; read full text for procedure and meta-analytic effect size",
+   "Marks & Miller (1987) and Krueger & Clement (1994) each have a correction notice in Crossref: check that it does not affect the cited claims",
+   "Check whether Many Labs 2 (10.1177/2515245918810225) included a false-consensus replication (from memory; the abstract does not list effects)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

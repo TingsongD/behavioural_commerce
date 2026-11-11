@@ -1,0 +1,223 @@
+{
+ "id": "SOC-88",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Hawthorne Effect",
+  "display_subtitle": "Does being watched change what we do, and did it happen at Hawthorne?",
+  "scientific_name": "Hawthorne effect",
+  "aliases": [
+   "research participation effect",
+   "observer effect (in behavioural research)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Myths and debunked claims",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-23",
+    "name": "Social facilitation and audience effects",
+    "relationship": "Being observed can change behaviour; the Hawthorne label is a loose umbrella for this."
+   },
+   {
+    "id": "CMP-09",
+    "name": "Question-behaviour effect",
+    "relationship": "Being surveyed can itself change later behaviour."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The famous story that factory workers worked harder whenever the lights were changed, simply because they were being studied, turns out to be largely fiction.",
+  "plain_definition": "The 'Hawthorne effect' is named after 1920s experiments at a factory near Chicago, where productivity supposedly rose no matter how the lighting changed. When economists found and analysed the original data, the dramatic patterns were not there. Being studied can change behaviour, but we know little about when and how much.",
+  "technical_definition": "Changes in behaviour caused by awareness of being studied or observed, named after the Hawthorne Works studies of the 1920s; now often reframed as 'research participation effects' (McCambridge, Witton & Elbourne, 2014).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "When people know they are being watched or measured, they may try harder, behave more desirably or simply pay more attention to the behaviour in question. A systematic review found effects exist but that little can be known securely about their conditions, mechanisms or size.",
+  "sources": [
+   "10.1016/j.jclinepi.2013.08.015"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1257/app.3.1.224",
+  "headline": "Finding the lost Hawthorne data",
+  "who_when": "Levitt & List, American Economic Journal: Applied Economics, 2011",
+  "what_they_did": "Steven Levitt and John List located data from the first and most influential Hawthorne study, the Illumination Experiment, long thought destroyed, and analysed them formally for the first time.",
+  "what_they_found": [
+   "Existing descriptions of remarkable data patterns proved to be entirely fictional.",
+   "More subtle signs of possible Hawthorne effects were found, and a new way to test for them was proposed."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jclinepi.2013.08.015",
+   "short_name": "Systematic review",
+   "who_when": "McCambridge, Witton & Elbourne, Journal of Clinical Epidemiology, 2014",
+   "setting": "19 studies, mostly in health sciences",
+   "design": "Systematic review",
+   "finding": "Most studies reported some evidence of an effect of being studied, but methods were heterogeneous and biases likely; little can be known securely about conditions, mechanisms or magnitude.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Being studied matters, but the 'Hawthorne effect' is not a precise, well-measured phenomenon."
+  },
+  {
+   "doi": "10.1371/journal.pone.0025223",
+   "short_name": "Do baseline assessments bias trials?",
+   "who_when": "McCambridge, Butor-Bhavsar, Witton & Elbourne, PLoS ONE, 2011",
+   "setting": "Ten Solomon four-group studies with behavioural outcomes in applied settings",
+   "design": "Systematic review",
+   "finding": "Evidence that baseline research assessments themselves change behaviour was inconsistent, with sparse evidence of interactions with interventions.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Even the narrower claim that being measured changes behaviour has inconsistent support."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Analysis of the rediscovered Hawthorne illumination data found the famous dramatic patterns were 'entirely fictional'",
+   "doi": "10.1257/app.3.1.224",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [],
+  "weaker_or_absent_when": [
+   {
+    "condition": "When the original Hawthorne data are analysed formally, only subtle effects appear",
+    "doi": "10.1257/app.3.1.224",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Baseline assessments in applied trials showed inconsistent main effects",
+    "doi": "10.1371/journal.pone.0025223",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "At Hawthorne, productivity rose whatever the lighting, just because workers were watched.",
+   "reality": "Levitt and List found that existing descriptions of remarkable data patterns were entirely fictional.",
+   "doi": "10.1257/app.3.1.224",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The Hawthorne effect is a well-measured, predictable effect.",
+   "reality": "A systematic review concluded that little can be securely known about its conditions, mechanisms or magnitude.",
+   "doi": "10.1016/j.jclinepi.2013.08.015",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Working harder when the boss walks past",
+   "Eating better in the week you keep a food diary for a study",
+   "Driving more carefully when you notice a camera"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Note: no commerce study in this record. Related evidence on surveys changing consumer behaviour is under CMP-09"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When a company 'trial' shows big improvements, ask whether people just knew they were being watched."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "A research-methods concern, not a tactic.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: a systematic review finds evidence that research participation changes behaviour, but heterogeneous and likely biased; the founding Hawthorne data do not show the famous pattern.",
+  "grade_for_readers": "Being watched can change behaviour, but the famous Hawthorne story is largely a myth.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "C",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jclinepi.2013.08.015"
+  ],
+  "replications": [
+   "10.1257/app.3.1.224"
+  ],
+  "open_questions": [
+   "Under what conditions does being studied change behaviour, and by how much?"
+  ],
+  "disconfirming_searches": [
+   "Hawthorne effect systematic review",
+   "Levitt List Hawthorne plant illumination"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1257/app.3.1.224",
+   "apa": "Levitt, S. D., & List, J. A. (2011). Was There Really a Hawthorne Effect at the Hawthorne Plant? An Analysis of the Original Illumination Experiments. American Economic Journal: Applied Economics, 3(1), 224–238.",
+   "tier": 1,
+   "role": "origin data re-analysis / critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jclinepi.2013.08.015",
+   "apa": "McCambridge, J., Witton, J., & Elbourne, D. R. (2014). Systematic review of the Hawthorne effect: New concepts are needed to study research participation effects. Journal of Clinical Epidemiology, 67(3), 267–277.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0025223",
+   "apa": "McCambridge, J., Butor-Bhavsar, K., Witton, J., & Elbourne, D. (2011). Can Research Assessments Themselves Cause Bias in Behaviour Change Trials? A Systematic Review of Evidence from Solomon 4-Group Studies. PLoS ONE, 6(10), e25223.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/app.3.1.224",
+   "why": "Open-access debunking of the original story"
+  },
+  {
+   "doi": "10.1016/j.jclinepi.2013.08.015",
+   "why": "Open-access systematic review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "No DOI'd primary Hawthorne report (Roethlisberger & Dickson, 1939) checked; book-only",
+   "Add field evidence on observation effects (e.g. Zwane et al., 2011, PNAS, 10.1073/pnas.1000776108, checked: being surveyed increased take-up of water treatment and health insurance) if the book covers it; note overlap with CMP-09"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

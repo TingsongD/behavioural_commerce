@@ -1,0 +1,294 @@
+{
+ "id": "MOT-82",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Feeling Safe, Taking Risks",
+  "display_subtitle": "Do safety measures make people behave more recklessly?",
+  "scientific_name": "Risk compensation",
+  "aliases": [
+   "Peltzman effect",
+   "risk homeostasis",
+   "offsetting behaviour"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Risk behaviour",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-22",
+    "name": "Overconfidence / optimism bias",
+    "relationship": "Feeling protected can feed overconfidence."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The idea that people 'use up' extra safety by taking more risks: sometimes true, often overstated.",
+  "plain_definition": "An economist argued in 1975 that car safety rules had not saved lives because drivers drove more dangerously. The idea is popular, but much of the evidence does not support it: seatbelt laws and helmets generally make people safer. There is some evidence that people take more sexual risks when using HIV prevention drugs.",
+  "technical_definition": "The hypothesis that people adjust their behaviour in response to perceived changes in risk, taking more risks when they feel better protected, which can partly or fully offset the intended benefits of safety measures (Peltzman, 1975; Hedlund, 2000).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "If people aim for a level of risk they are comfortable with, then extra protection could lead them to take more chances. Hedlund's review discusses the theory and evidence for and against it.",
+  "sources": [
+   "10.1136/ip.6.2.82"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/260352",
+  "headline": "Did car safety rules save lives?",
+  "who_when": "Peltzman, Journal of Political Economy, 1975",
+  "what_they_did": "Sam Peltzman analysed US highway deaths before and after mandatory safety devices on cars.",
+  "what_they_found": [
+   "Technological studies implied deaths would be 20 percent higher without the devices, but offsetting driver responses were virtually complete, so regulation had not decreased highway deaths.",
+   "Time-series data suggested some saving of occupants' lives at the expense of more pedestrian deaths and non-fatal accidents."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1540-6237.2007.00510.x",
+   "short_name": "Seatbelt laws and fatalities",
+   "who_when": "Houston & Richardson, Social Science Quarterly, 2007",
+   "setting": "US state data, 1985 to 2002",
+   "design": "Fixed-effects panel analysis",
+   "finding": "Contrary to risk compensation, both occupants and non-occupants were safer under mandatory seatbelt laws and higher belt use.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Seatbelt laws do not appear to make drivers more dangerous to others."
+  },
+  {
+   "doi": "10.1016/j.trf.2018.10.026",
+   "short_name": "Bicycle helmets",
+   "who_when": "Esmaeilikia, Radun, Grzebieta & Olivier, Transportation Research Part F: Traffic Psychology and Behaviour, 2019",
+   "setting": "23 studies",
+   "design": "Systematic review",
+   "finding": "18 studies found no evidence that helmet use was associated with risky behaviour, three were mixed, and only two from the same lab supported risk compensation.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "18 of 23 studies found no support",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Wearing a helmet does not make cyclists reckless."
+  },
+  {
+   "doi": "10.1093/cid/ciy182",
+   "short_name": "HIV prevention pills",
+   "who_when": "Traeger et al., Clinical Infectious Diseases, 2018",
+   "setting": "17 studies of men who have sex with men",
+   "design": "Systematic review and meta-analysis",
+   "finding": "PrEP use was associated with increased rectal chlamydia (OR 1.59) and most studies showed more condomless sex among users.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Odds ratio 1.59 for rectal chlamydia among PrEP users",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "In some settings, people do compensate for added protection."
+  },
+  {
+   "doi": "10.1136/ip.6.2.82",
+   "short_name": "Risky business",
+   "who_when": "Hedlund, Injury Prevention, 2000",
+   "setting": "Review lecture",
+   "design": "Review",
+   "finding": "Surveys the history, theory and evidence for and against risk compensation and its relevance for injury prevention.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Of 23 studies on bicycle helmets, 18 found no link between helmet use and risky behaviour",
+   "doi": "10.1016/j.trf.2018.10.026",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "PrEP use was linked to higher rectal chlamydia (odds ratio 1.59)",
+   "doi": "10.1093/cid/ciy182",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Protection directly lowers the perceived cost of a risky behaviour the person wants to do (e.g. condomless sex with PrEP)",
+    "doi": "10.1093/cid/ciy182",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Seatbelt laws: occupants and non-occupants were safer",
+    "doi": "10.1111/j.1540-6237.2007.00510.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Bicycle helmets: most studies find no association with risky behaviour",
+    "doi": "10.1016/j.trf.2018.10.026",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Safety measures are pointless because people just take more risks.",
+   "reality": "Seatbelt laws made both occupants and non-occupants safer, contrary to risk compensation.",
+   "doi": "10.1111/j.1540-6237.2007.00510.x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Helmets make cyclists ride recklessly.",
+   "reality": "A systematic review found little to no support for risk compensation among helmet wearers.",
+   "doi": "10.1016/j.trf.2018.10.026",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Driving faster in a car with good brakes",
+   "Skiing harder with a helmet",
+   "Taking more sun with high-factor sunscreen"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Safety-feature marketing ('drive with confidence')",
+   "Note: no commerce outcome tested in this record"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat safety gear as a margin for error, not a licence for more risk."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Policy-relevant: the evidence mostly does not justify opposing safety rules on risk-compensation grounds.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: the influential original analysis and some health evidence (PrEP) support it, but systematic reviews and panel studies of helmets and seatbelts find little or no compensation; evidence is mixed and domain-specific.",
+  "grade_for_readers": "Mixed: true in some situations, but safety measures generally still work.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "C",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1093/cid/ciy182",
+   "10.1016/j.trf.2018.10.026"
+  ],
+  "replications": [],
+  "open_questions": [
+   "In which domains does compensation occur, and how large is it?",
+   "Do new technologies (driver assistance) produce compensation?"
+  ],
+  "disconfirming_searches": [
+   "risk compensation bicycle helmets systematic review",
+   "risk compensation seatbelts",
+   "PrEP risk compensation meta-analysis"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/260352",
+   "apa": "Peltzman, S. (1975). The Effects of Automobile Safety Regulation. Journal of Political Economy, 83(4), 677–725.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1136/ip.6.2.82",
+   "apa": "Hedlund, J. (2000). Risky business: safety regulations, risk compensation, and individual behavior. Injury Prevention, 6(2), 82–89.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1540-6237.2007.00510.x",
+   "apa": "Houston, D. J., & Richardson, L. E. (2007). Risk Compensation or Risk Reduction? Seatbelts, State Laws, and Traffic Fatalities*. Social Science Quarterly, 88(4), 913–936.",
+   "tier": 1,
+   "role": "field evidence / critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.trf.2018.10.026",
+   "apa": "Esmaeilikia, M., Radun, I., Grzebieta, R., & Olivier, J. (2019). Bicycle helmets and risky behaviour: A systematic review. Transportation Research Part F: Traffic Psychology and Behaviour, 60, 299–310.",
+   "tier": 1,
+   "role": "systematic review / critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/cid/ciy182",
+   "apa": "Traeger, M. W., Schroeder, S. E., Wright, E. J., Hellard, M. E., Cornelisse, V. J., Doyle, J. S., & Stoové, M. A. (2018). Effects of Pre-exposure Prophylaxis for the Prevention of Human Immunodeficiency Virus Infection on Sexual Risk Behavior in Men Who Have Sex With Men: A Systematic Review and Meta-analysis. Clinical Infectious Diseases, 67(5), 676–686.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.trf.2018.06.038",
+   "apa": "Radun, I., Radun, J., Esmaeilikia, M., & Lajunen, T. (2018). Risk compensation and bicycle helmets: A false conclusion and uncritical citations. Transportation Research Part F: Traffic Psychology and Behaviour, 58, 548–555.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.trf.2018.10.026",
+   "why": "Open-access systematic review on helmets"
+  },
+  {
+   "doi": "10.1136/ip.6.2.82",
+   "why": "Open-access balanced review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Number audit: the Esmaeilikia et al. (2019) abstract gives 'Twenty-three' and 'Eighteen' in words; figures 23 and 18 are correct",
+   "Radun et al. (2018): no abstract; read (critiques a helmet risk-compensation claim)",
+   "Social Science Quarterly indexing: confirm",
+   "Peltzman's findings were disputed at the time (reply 1976); check the debate before presenting as settled"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

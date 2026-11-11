@@ -337,7 +337,11 @@ def main():
     open(os.path.join(OUT, "ethics.md"), "w").write("\n".join(L) + "\n")
 
     L = [HEADER, "# Fact-Check Queue\n",
-         "Everything a human fact-checker still needs to do before publication, by entry.\n"]
+         "Everything a human fact-checker still needs to do before publication, by entry.\n",
+         "> **Applies to every entry (from the [audit](../audit-report.md)):** in the audited sample, 4.3% of claims marked "
+         "`verified-abstract` went beyond what the abstract says. The usual cause was a whole `why_it_happens` or `classic_study` "
+         "block labelled verified when part of it came from memory. Before publication, check those two sections of every "
+         "entry against the source, not just the items listed below.\n"]
     for r in sorted(recs, key=lambda r: r["id"]):
         out = as_list(g(r, "verification.outstanding"))
         if out:

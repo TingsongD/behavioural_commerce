@@ -5,7 +5,7 @@
 
 Every term below passed the [curation plan](../curation-plan.md) gate: defined in a peer-reviewed journal or scholarly book, tested in at least one peer-reviewed study, and not resting on retracted work. Each reference was checked against Crossref/OpenAlex.
 
-**299 terms** · **1407 unique references** · grades: A = 32, B = 203, C = 57, D = 7 · **856 fact-check items outstanding** ([queue](fact-check-queue.md))
+**316 terms** · **1476 unique references** · grades: A = 32, B = 214, C = 63, D = 7 · **903 fact-check items outstanding** ([queue](fact-check-queue.md))
 
 Grades: **A** strong · **B** solid but context-dependent · **C** mixed or contested · **D** failed replication or retracted.
 
@@ -13,12 +13,12 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 
 ## Sections
 
-- [Commerce & marketing](#commerce--marketing) (222)
-- [Personal finance](#personal-finance) (8)
-- [Health](#health) (8)
-- [Public policy & prosocial](#public-policy--prosocial) (9)
-- [Neuroscience](#neuroscience) (7)
-- [General / lab psychology](#general--lab-psychology) (38)
+- [Commerce & marketing](#commerce--marketing) (225)
+- [Personal finance](#personal-finance) (10)
+- [Health](#health) (11)
+- [Public policy & prosocial](#public-policy--prosocial) (12)
+- [Neuroscience](#neuroscience) (8)
+- [General / lab psychology](#general--lab-psychology) (43)
 - [Replication watchlist](#replication-watchlist) (7)
 
 ## Commerce & marketing
@@ -60,6 +60,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Earning the Right to Indulge](entries/EMO-11.md) | Guilt and justification in indulgence | B | Guilt holds us back from luxuries, so anything that gives us a reason, 'I worked hard', 'it's for charity', makes indulging easier, although the guilt may be more anticipated than felt. |
 | [Easy Feels True](entries/HEU-17.md) | Processing fluency | B | When something is easy to read, say or picture, we tend to like it more and believe it more. |
 | [Everybody's Doing It](entries/SOC-01.md) | Descriptive social norms | A | Tell people what most others like them do, and many will quietly fall in line. |
+| [Everyone Thinks Like Me](entries/SOC-80.md) | False consensus effect | B | We assume our own choices and opinions are more common than they really are, and marketers do it about their customers too. |
 | [Expectations Set the Bar](entries/RET-08.md) | Expectancy-disconfirmation model of satisfaction | A | Satisfaction isn't just about how good something is; it's how good it is compared with what you expected. |
 | [Experiences Over Things](entries/EMO-09.md) | Experiential advantage (experiential vs material purchases) | B | On average, money spent on doing makes people a bit happier than money spent on having, but the advantage is smaller than first thought and depends on who you are. |
 | [Eye-Catching Packaging](entries/ATT-14.md) | Visual salience bias in choice | B | When we choose quickly, the item that pops out visually can win over the one we actually like best. |
@@ -68,6 +69,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Fear Makes You Careful, Anger Makes You Bold](entries/EMO-03.md) | Appraisal-tendency framework | C | Fear and anger are both 'negative', yet fearful people see more risk while angry people see less, because each emotion carries its own way of reading the world. |
 | [Fear of the Unknown](entries/VAL-11.md) | Ambiguity aversion | B | Given a choice between known odds and unknown odds, most of us pick the known, even when the unknown might be better. |
 | [Fear of the Unknown Product](entries/TRU-06.md) | Uncertainty reduction / product uncertainty | B | When you can't tell how a product will perform or whether it'll fit you, you pay less for it and are more likely to send it back; good information reduces that uncertainty. |
+| [Feeling Secure Enough to Listen](entries/MOT-81.md) | Self-affirmation (health message acceptance) | B | When people first reflect on something they value about themselves, they become less defensive about bad news on their health. |
 | [Fewer Products, Same Choice](entries/CHO-60.md) | Assortment perception and SKU reduction | C | Shoppers judge a shop's range by quick cues, like whether their favourite is there and how much shelf space the category gets, so many items can go unnoticed. |
 | [Fired Up and Sharing](entries/EMO-06.md) | Arousal and social transmission | C | Content that fires people up, with awe, anger or anxiety, gets shared more online than content that makes them sad, but whether arousal itself causes sharing is now in doubt. |
 | [First and Last Impressions](entries/CHO-08.md) | Serial position effect (primacy and recency) | B | When things come one after another, we remember (and often prefer) the first ones and the last ones; the middle gets lost. |
@@ -168,6 +170,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Deadline Effect](entries/TIM-03.md) | Deadline effects on procrastination and redemption | B | Deadlines make us act, and long or open-ended windows make us put things off, sometimes forever. |
 | [The Decoy Effect](entries/HEU-07.md) | Asymmetric dominance effect (attraction effect) | C | Add a clearly worse option next to one product, and that product suddenly looks like the smart pick. |
 | [The Denomination Effect](entries/PRC-10.md) | Denomination effect | B | We're more reluctant to spend money when it's in one big note than when the same amount is in small change. |
+| [The End-of-History Illusion](entries/TIM-80.md) | End-of-history illusion | C | At every age, people admit they changed a lot in the past decade but predict they will change little in the next. |
 | [The Endowment Effect](entries/VAL-03.md) | Endowment effect (WTA–WTP gap) | C | Once something is ours, we tend to ask more to give it up than we would have paid to get it, though how robust this is remains disputed. |
 | [The Fading Thrill](entries/EMO-08.md) | Hedonic adaptation | B | The buzz from a new phone, car or kitchen fades as we get used to it, and we tend not to see that coming. But not everything fades: some big life changes leave a lasting mark. |
 | [The Flat-Rate Bias](entries/PRC-23.md) | Flat-rate bias (tariff-choice bias) | A | Many people choose a flat-rate plan even when they'd pay less per use, and they're often happy about it. |
@@ -252,9 +255,11 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 
 | Term | Scientific name | Grade | In one line |
 |---|---|---|---|
+| [Checking Your Portfolio Too Often](entries/VAL-80.md) | Myopic loss aversion | C | If you check your investments every day, you see lots of small losses, and loss-averse minds respond by taking too little risk. |
 | [Familiarity Bias](entries/HEU-42.md) | Familiarity bias | B | People put their money into companies and places they know, often more than diversification would advise. |
 | [Playing With the House's Money](entries/VAL-15.md) | House-money effect | B | After a win or a windfall, we take more risks and spend more freely, as if that money weren't really ours. |
 | [Selling Winners, Keeping Losers](entries/VAL-14.md) | Disposition effect | A | Investors tend to sell shares that have gone up and hang on to shares that have gone down, often at a cost. |
+| [Small Sums Can't Wait, Debts Can't Either](entries/TIM-81.md) | Sign effect and magnitude effect in intertemporal choice | B | We are much less patient about small amounts than large ones, and we discount future gains more than future losses. |
 | [Smallest Debt First](entries/VAL-60.md) | Debt account aversion | C | With several debts, many of us pay off the smallest one first to reduce the number of debts, even when a bigger one charges more interest. |
 | [The Minimum Payment Trap](entries/PRC-61.md) | Minimum-payment anchoring (credit card minimum payment effect) | A | The minimum payment on a credit card statement pulls repayments down towards it, so people pay less and owe more interest. |
 | [The Ostrich Effect](entries/HEU-35.md) | Ostrich effect | B | When news might be bad, many of us simply stop looking. |
@@ -268,11 +273,14 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Aim High, Be Specific](entries/MOT-13.md) | Goal-setting theory | B | A specific, challenging goal usually beats 'do your best', but goals can also backfire when they become the only thing that matters. |
 | [Audiobooks Only at the Gym](entries/CHO-15.md) | Temptation bundling | B | Save your favourite podcast, show or audiobook for the treadmill and you'll show up at the gym more often, at least for a while. |
 | [Choice, Skill and Belonging](entries/MOT-11.md) | Self-determination theory | B | People stay motivated when they feel in charge, capable and connected, and lose steam when those needs are thwarted. |
+| [Dream, Then Face the Obstacle](entries/MOT-80.md) | Mental contrasting (with implementation intentions) | B | Imagining a happy future and then the obstacles in your way builds stronger commitment than just daydreaming. |
 | [Eating With Your Eyes](entries/SEN-14.md) | Food cue reactivity (visual food cues) | B | Seeing tempting food, even in a picture, sparks craving, and craving predicts eating more. |
+| [Everyone Else Seems Fine With It](entries/SOC-84.md) | Pluralistic ignorance | B | Most people in a group can privately dislike something while each assumes everyone else is comfortable with it. |
 | [Gain vs Loss Messages](entries/VAL-09.md) | Gain/loss message framing (goal framing in persuasion) | C | Telling people what they'll lose by not acting is often assumed to be more persuasive than telling them what they'll gain, but the evidence shows tiny differences either way. |
 | [If-Then Planning](entries/CHO-13.md) | Implementation intentions | B | 'I'll get a flu shot' often fails; 'I'll get it Tuesday at 9 on my way to work' much more often succeeds. |
 | [Scare Tactics](entries/EMO-12.md) | Fear appeals | B | Frightening messages can change attitudes and behaviour, especially when they also tell people exactly what to do, but researchers disagree about how much the fear itself helps. |
 | [The Fresh Start Effect](entries/MOT-04.md) | Fresh start effect | B | A new week, month or year draws a line under our past failures, so we feel freer to start again. |
+| [The Hawthorne Effect](entries/SOC-88.md) | Hawthorne effect | C | The famous story that factory workers worked harder whenever the lights were changed, simply because they were being studied, turns out to be largely fiction. |
 
 ## Public policy & prosocial
 
@@ -280,12 +288,15 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 |---|---|---|---|
 | [Ask for One First](entries/CMP-60.md) | Unit asking | B | Asking people first how much they would give to help one person, then asking for a donation for the whole group, raises what they give. |
 | [Even a Penny Helps](entries/CMP-05.md) | Legitimisation of paltry contributions (LPC / legitimization of paltry favors) | B | Saying 'even a penny will help' gets more people to give, without most of them giving only a penny. |
+| [Feeling Safe, Taking Risks](entries/MOT-82.md) | Risk compensation | C | The idea that people 'use up' extra safety by taking more risks: sometimes true, often overstated. |
+| [I'll Chip In If You Do](entries/SOC-87.md) | Conditional cooperation | B | Many people are happy to contribute to the common good, but only if they believe others are doing their share. |
 | [Keep It Simple](entries/CHO-10.md) | Simplification | B | Cutting jargon and clutter from a letter can get thousands more people to claim money they're owed, but it can't fix everything. |
 | [Keeping Up with the Neighbours](entries/CHO-17.md) | Social comparison feedback | A | Telling households they use more energy than their neighbours makes many cut back, but telling low users they're below average can make them use more. |
 | [Living Up to a Label](entries/CMP-08.md) | Labelling technique (social labelling) | C | Tell someone they're a certain kind of person, and they may start acting like one. |
 | [Make Me Choose](entries/CHO-03.md) | Active choice | B | Sometimes the best nudge is no default at all, just a form that won't let you skip the question. |
 | [Scope Insensitivity](entries/HEU-27.md) | Scope insensitivity | C | How much we care, or will pay, barely changes with how much is at stake. |
 | [Seeing Your Own Numbers](entries/CHO-16.md) | Feedback interventions | A | Showing people their own usage tends to nudge it in the right direction, but in a third of studies feedback actually made performance worse. |
+| [The Bystander Effect](entries/SOC-83.md) | Bystander effect | B | The more people who see an emergency, the less likely any one of them is to step in, though someone usually does. |
 | [The Persuasion Vaccine](entries/PER-05.md) | Inoculation theory | B | Just as a vaccine uses a weakened virus, exposing people to a weakened version of an argument, with a rebuttal, makes them more resistant when the real thing arrives. |
 
 ## Neuroscience
@@ -296,6 +307,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Gut Feelings](entries/EMO-02.md) | Somatic marker hypothesis | C | A famous theory says bodily signals, like a sweaty palm, steer you away from bad choices before you consciously know why, but the key evidence has been seriously challenged. |
 | [Likes Feel Like Money](entries/SOC-25.md) | Neural processing of social reward | B | Being liked or approved of engages brain regions that also respond to money. |
 | [Losses Hit the Brain Harder](entries/NEU-05.md) | Neural loss aversion | B | The brain responds more steeply to potential losses than to equal gains, and that asymmetry tracks how loss-averse people are. |
+| [So Close!](entries/NEU-80.md) | Near-miss effect | B | A losing result that looks almost like a win feels worse, yet makes people want to play again. |
 | [The "Two Systems" Brain Story of Impatience](entries/TIM-02.md) | β–δ neural systems (dual-system account of intertemporal choice) | C | A famous brain-scan study suggested an emotional "now" system battles a patient "later" system; later work found a single valuation system instead. |
 | [The Brain's "You're Out of Step" Signal](entries/SOC-26.md) | Neural mechanisms of social conformity | C | Disagreeing with the group triggers a quick "conflict" response in the brain, and dampening that region makes people conform less. |
 | [The Brain's Sweet Spot for Choice](entries/NEU-07.md) | Choice-set size inverted-U in striatum and anterior cingulate | C | One brain study suggests reward-related activity peaks at a moderate number of options, but the behavioural evidence for choice overload is mixed. |
@@ -307,9 +319,11 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | ['But You Are Free'](entries/CMP-06.md) | But-you-are-free technique (BYAF) | C | Adding 'but of course, you're free to refuse' to a request was claimed to boost compliance, but the most careful studies find little or no effect. |
 | [Beautiful Means Usable](entries/ATT-10.md) | Aesthetic–usability effect | B | People judge good-looking interfaces as easier to use, even when they are not. |
 | [Bite-Sized Steps](entries/CHO-11.md) | Chunking (working-memory capacity) | B | We can only juggle a handful of things in mind at once, so grouping information into meaningful chunks makes it far easier to handle. |
+| [Blaming the Person, Not the Situation](entries/SOC-85.md) | Correspondence bias | B | We assume people's actions reveal who they are, even when the situation forced their hand. |
 | [Choice-Supportive Bias](entries/HEU-45.md) | Choice-supportive memory distortion | B | After choosing, we remember more good things about our pick and more bad things about the option we passed up. |
 | [Distinction Bias](entries/HEU-13.md) | Distinction bias | C | When we compare options side by side, we overestimate how much the differences will matter once we live with just one of them. |
 | [Duration Neglect](entries/ATT-04.md) | Duration neglect | B | When we look back, how long something lasted barely changes how good or bad we remember it being. |
+| [Fair Shares](entries/SOC-86.md) | Inequity aversion | B | Many people will pay to avoid an unfair split, even rejecting money rather than accept a lopsided deal. |
 | [Fear, Then Relief](entries/CMP-10.md) | Fear-then-relief technique | C | When a scare is suddenly lifted, people are briefly more compliant, apparently because they stop thinking carefully. |
 | [Fitts's Law](entries/ATT-08.md) | Fitts's law | B | The time it takes to point at something depends on how far away it is and how big it is. |
 | [Gut Feelings About Risk](entries/TRU-10.md) | Risk-as-feelings hypothesis | B | We can know a risk is tiny and still feel it's huge, and when head and gut disagree, the gut often wins. |
@@ -317,7 +331,9 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Harm by Doing vs Not Doing](entries/VAL-13.md) | Omission bias | B | Harm caused by doing something feels worse than the same harm caused by doing nothing. |
 | [Hick's Law](entries/ATT-07.md) | Hick–Hyman law | B | In simple reaction-time tasks, the time to respond grows with the logarithm of the number of equally likely alternatives. |
 | [Judging by Resemblance](entries/HEU-03.md) | Representativeness heuristic | B | We judge how likely something is by how much it looks like our mental picture of it, and forget the actual odds. |
+| [Overestimating How Much It Will Hurt (or Help)](entries/EMO-80.md) | Impact bias (affective forecasting) | C | We predict that a promotion, a break-up or a new car will change how we feel far more, and for far longer, than it actually does. |
 | [Shortcut or Scrutiny](entries/PER-02.md) | Heuristic–Systematic Model | B | We judge messages either by thinking them through or by applying quick rules like 'experts are usually right', and the two can work together, with the shortcut colouring how we read the facts. |
+| [Social Loafing](entries/SOC-82.md) | Social loafing | B | When our individual effort disappears into a group total, we quietly do less. |
 | [Speed and Patience Online](entries/TIM-07.md) | System response time effects | B | Slow systems make people less productive and less happy, but the famous precise thresholds are shakier than the folklore. |
 | [Spend It on Someone Else](entries/EMO-61.md) | Prosocial spending effect | B | Spending money on other people tends to make us a little happier than spending the same money on ourselves. |
 | [Suffering for It](entries/PER-13.md) | Effort justification | C | The harder something was to get, the more we tend to say we like it, possibly because admitting it wasn't worth the effort would feel bad. |
@@ -338,6 +354,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Planning Fallacy](entries/HEU-23.md) | Planning fallacy | B | We plan for the best case, picture the steps going smoothly, and forget how long things took last time. |
 | [The Power of 'Because'](entries/HEU-20.md) | Placebic information / reason-giving effect | C | A request with a reason, even an empty one, is said to get more 'yes' answers; the evidence is thinner than the story. |
 | [The Pratfall Effect](entries/HEU-39.md) | Pratfall effect | C | A highly competent person who makes a small, clumsy mistake is said to become more likeable, but only sometimes, and the evidence is old. |
+| [The Spotlight Effect](entries/SOC-81.md) | Spotlight effect | C | We think others notice our appearance, slips and successes far more than they do. |
 | [The Standout Effect](entries/ATT-01.md) | Von Restorff (isolation) effect | B | In a list of similar things, the one item that is different gets remembered best. |
 | [Things That Belong Together](entries/ATT-17.md) | Gestalt principles of perceptual grouping | B | We automatically see elements that are close together, look alike or share a boundary as belonging to one group. |
 | [Unfinished Business](entries/MOT-05.md) | Zeigarnik effect | C | Leave a task half-done and you'll probably want to go back to it, but, contrary to popular belief, you won't necessarily remember it better. |

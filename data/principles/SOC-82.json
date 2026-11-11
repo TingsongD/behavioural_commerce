@@ -1,0 +1,235 @@
+{
+ "id": "SOC-82",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Social Loafing",
+  "display_subtitle": "Why many hands make light work, and lighter effort",
+  "scientific_name": "Social loafing",
+  "aliases": [
+   "Ringelmann effect",
+   "collective effort loss"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Group behaviour",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-23",
+    "name": "Social facilitation and audience effects",
+    "relationship": "Being watched individually tends to raise effort; being one of many hides it."
+   },
+   {
+    "id": "SOC-83",
+    "name": "Bystander effect",
+    "relationship": "Another case of responsibility diluted by numbers."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When our individual effort disappears into a group total, we quietly do less.",
+  "plain_definition": "People clapping or shouting in groups put in less effort each than when alone. The drop happens on top of any coordination problems, and it appears across many kinds of tasks. It shrinks when each person's contribution can be evaluated, when the task matters, or when people expect teammates to do poorly.",
+  "technical_definition": "The tendency for individuals to expend less effort when working collectively than when working individually (Karau & Williams, 1993), first labelled by Latané, Williams & Harkins (1979).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "If no one can see what I contribute, and the outcome does not depend much on me, effort feels less worthwhile. Karau and Williams' Collective Effort Model explains loafing through expectancy-value logic: people work hard when they expect their effort to matter for outcomes they value.",
+  "sources": [
+   "10.1037/0022-3514.65.4.681"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.37.6.822",
+  "headline": "Clapping and shouting",
+  "who_when": "Latané, Williams & Harkins, Journal of Personality and Social Psychology, 1979",
+  "what_they_did": "Bibb Latané, Kipling Williams and Stephen Harkins asked people to clap and shout as loudly as they could, alone or in groups.",
+  "what_they_found": [
+   "People showed a sizable decrease in individual effort when performing in groups compared with alone.",
+   "The decrease came on top of losses due to poor coordination; the authors called it social loafing."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0022-3514.65.4.681",
+   "short_name": "78 studies",
+   "who_when": "Karau & Williams, Journal of Personality and Social Psychology, 1993",
+   "setting": "Lab and applied group tasks",
+   "design": "Meta-analysis",
+   "finding": "Social loafing is robust and generalises across tasks and populations. Evaluation potential, expectations of co-worker performance, task meaningfulness and culture had especially strong moderating effects.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Meta-analysis of 78 studies",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "It is one of the most general findings about groups, and we know what reduces it."
+  },
+  {
+   "doi": "10.1177/0273475308322283",
+   "short_name": "Student group projects",
+   "who_when": "Aggarwal & O'Brien, Journal of Marketing Education, 2008",
+   "setting": "Business-school student project groups",
+   "design": "Survey study of project set-up factors",
+   "finding": "Social loafing increased with project scope and group size; multiple peer evaluations during the project reduced it.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Smaller groups and regular peer feedback are practical fixes."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 78 studies found social loafing robust across tasks and populations",
+   "doi": "10.1037/0022-3514.65.4.681",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Individual contributions cannot be evaluated",
+    "doi": "10.1037/0022-3514.65.4.681",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The task feels meaningless",
+    "doi": "10.1037/0022-3514.65.4.681",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Each person's contribution can be identified and evaluated",
+    "doi": "10.1037/0022-3514.65.4.681",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Groups are smaller and peers evaluate each other several times during a project",
+    "doi": "10.1177/0273475308322283",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The task is meaningful",
+    "doi": "10.1037/0022-3514.65.4.681",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Culture: the effect varied with cultural background (details in full text)",
+    "doi": "10.1037/0022-3514.65.4.681",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Groups always work harder than individuals because of team spirit.",
+   "reality": "On collective tasks, individuals generally put in less effort than when working alone, unless effort is identifiable or the task is meaningful.",
+   "doi": "10.1037/0022-3514.65.4.681",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Group school projects",
+   "Office collections where nobody's share is visible",
+   "Tug-of-war"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Making individual contributions visible in team targets",
+   "Note: no commerce outcome tested in this record"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "In group tasks, agree who does what so contributions are visible.",
+   "If you rely on a group to act (e.g. a shared bill), name one person responsible."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "A group-dynamics effect, not a persuasion tactic.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: classic experiments plus a meta-analysis of 78 studies. No bias-corrected re-analysis or field study checked, so not A.",
+  "grade_for_readers": "Solid: a large meta-analysis finds it across many tasks.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0022-3514.65.4.681"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How large is social loafing in modern remote and online teams?",
+   "Does a bias-corrected meta-analysis change the estimate?"
+  ],
+  "disconfirming_searches": [
+   "social loafing meta-analytic review",
+   "social loafing replication"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.37.6.822",
+   "apa": "Latané, B., Williams, K., & Harkins, S. (1979). Many hands make light the work: The causes and consequences of social loafing. Journal of Personality and Social Psychology, 37(6), 822–832.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.65.4.681",
+   "apa": "Karau, S. J., & Williams, K. D. (1993). Social loafing: A meta-analytic review and theoretical integration. Journal of Personality and Social Psychology, 65(4), 681–706.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0273475308322283",
+   "apa": "Aggarwal, P., & O'Brien, C. L. (2008). Social Loafing on Group Projects. Journal of Marketing Education, 30(3), 255–264.",
+   "tier": 1,
+   "role": "applied study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Karau & Williams (1993) for overall effect size",
+   "Search for post-1993 meta-analyses and preregistered replications (none found in this sweep)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

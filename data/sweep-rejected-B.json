@@ -1,0 +1,248 @@
+[
+ {
+  "term": "Conjunction fallacy",
+  "reason": "Covered: alias of HEU-03 (Representativeness heuristic). Evidence found (Tversky & Kahneman 1983; Chandrashekar et al. 2021 preregistered replication, 10.15626/mp.2020.2474) could be added there.",
+  "searched": [
+   "conjunction fallacy Linda problem",
+   "Tversky Kahneman 1983 conjunction fallacy"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Base-rate neglect",
+  "reason": "Covered: alias of HEU-03. Candidate evidence for HEU-03: Koehler 1996 (10.1017/s0140525x00041157) critique; McDowell & Jacobs 2017 natural-frequency meta-analysis (10.1037/bul0000126).",
+  "searched": [
+   "base-rate neglect",
+   "Bar-Hillel 1980 base-rate fallacy",
+   "McDowell Jacobs 2017 natural frequencies meta-analysis"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Gambler's fallacy",
+  "reason": "Covered: alias of HEU-03. Field evidence checked and available for HEU-03: Clotfelter & Cook 1993 lottery (10.1287/mnsc.39.12.1521), Chen, Moskowitz & Shue 2016 (10.1093/qje/qjw017), Sundali & Croson 2006 casino (10.1017/s1930297500000309).",
+  "searched": [
+   "gambler's fallacy",
+   "Clotfelter Cook 1993 gambler's fallacy lottery",
+   "Chen Moskowitz Shue 2016"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Hot-hand belief / hot-hand fallacy",
+  "reason": "Covered by HEU-03 (includes the Miller & Sanjurjo 2018 reversal). Additional checked evidence: Green & Zwiebel 2018 baseball hot hand (10.1287/mnsc.2017.2804); Guryan & Kearney 2008 'lucky store' lottery sales (10.1257/aer.98.1.458).",
+  "searched": [
+   "hot hand fallacy basketball",
+   "Miller Sanjurjo 2018",
+   "Guryan Kearney lucky stores"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Money illusion",
+  "reason": "Duplicate: PRC-60 (written in parallel consumer sweep). Checked evidence that could strengthen PRC-60: Shafir, Diamond & Tversky 1997 (10.1162/003355397555208), Fehr & Tyran 2001 (10.1257/aer.91.5.1239), Petersen & Winn 2014 comment (10.1257/aer.104.3.1047, critique), Brunnermeier & Julliard 2008 housing (10.1093/rfs/hhm043).",
+  "searched": [
+   "Shafir Diamond Tversky 1997 money illusion",
+   "Fehr Tyran does money illusion matter",
+   "Petersen Winn 2014 comment"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Prosocial spending",
+  "reason": "Duplicate: EMO-61 (parallel sweep). Checked: Dunn, Aknin & Norton 2008 (10.1126/science.1150952); Aknin et al. 2020 RRR (10.1037/pspa0000191; Exp 1 replicated, Exp 2 null).",
+  "searched": [
+   "Dunn Aknin Norton 2008",
+   "Aknin 2020 registered replication report prosocial spending"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Warm-glow giving (impure altruism)",
+  "reason": "Overlap: 'warm glow' is an alias in SOC-60 (cause-related marketing) and EMO-61. Checked evidence available for those records: Andreoni 1990 (10.2307/2234133), Harbaugh, Mayr & Burghart 2007 (10.1126/science.1140738), Ottoni-Wilhelm et al. 2017 (10.1257/aer.20141222), DellaVigna, List & Malmendier 2012 social pressure (10.1093/qje/qjr050).",
+  "searched": [
+   "Andreoni 1990 warm-glow",
+   "Harbaugh 2007 neural taxation voluntary giving",
+   "DellaVigna List Malmendier 2012"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Ego depletion",
+  "reason": "Already in data/watchlist.json ('Willpower as a battery that runs down').",
+  "searched": [
+   "checked watchlist"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Power posing",
+  "reason": "Already in data/watchlist.json.",
+  "searched": [
+   "checked watchlist"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Facial feedback hypothesis",
+  "reason": "Already in data/watchlist.json ('Smiling makes you happier').",
+  "searched": [
+   "checked watchlist"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Money priming",
+  "reason": "Already in data/watchlist.json ('Thinking about money makes you selfish'); Many Labs 1 (10.1027/1864-9335/a000178) confirms currency priming did not replicate.",
+  "searched": [
+   "Klein 2014 Many Labs"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Unconscious-thought advantage",
+  "reason": "Already in data/watchlist.json ('Sleep on it' for complex choices).",
+  "searched": [
+   "checked watchlist"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Decision fatigue (hungry judges)",
+  "reason": "Already in data/watchlist.json.",
+  "searched": [
+   "checked watchlist"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Mere-measurement effect",
+  "reason": "Covered: CMP-09 (question-behaviour effect).",
+  "searched": [
+   "checked catalog aliases"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Peak-end rule variants",
+  "reason": "Covered: ATT-03 and ATT-04 (duration neglect).",
+  "searched": [
+   "checked catalog aliases"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Moral licensing variants (moral cleansing, moral credentials)",
+  "reason": "Covered: MOT-24 (aliases include moral licensing, self-licensing, moral credentials).",
+  "searched": [
+   "checked catalog aliases"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Pseudocertainty effect",
+  "reason": "Covered as a variant of the certainty effect (VAL-06); no separate meta-analysis or multi-lab test found to justify its own record.",
+  "searched": [
+   "pseudocertainty effect"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Better-than-average effect",
+  "reason": "Covered: HEU-22 (aliases include overplacement).",
+  "searched": [
+   "checked catalog aliases"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Naive diversification (1/n heuristic)",
+  "reason": "Covered: HEU-14 diversification bias.",
+  "searched": [
+   "checked catalog aliases"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Home bias in investing",
+  "reason": "Covered by HEU-42 familiarity bias and SOC-62 consumer ethnocentrism (buy-domestic); not pursued separately.",
+  "searched": [
+   "checked catalog aliases"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "'A fine is a price' (motivation crowding)",
+  "reason": "Covered: MOT-12 (aliases include crowding out, motivation crowding).",
+  "searched": [
+   "checked catalog aliases"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Survivorship bias",
+  "reason": "Not admitted: a statistical selection artefact in data (e.g. fund-performance studies) rather than a tested cognitive effect; no Tier 1 study testing it as a judgment bias in people found.",
+  "searched": [
+   "survivorship bias"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Unit bias",
+  "reason": "Not pursued: overlaps SEN-12 (packaging and product-size cues; portion-size effects) and evidence rests mainly on one paper (Geier, Rozin & Doros 2006, not checked); deferred to SEN-12 owner.",
+  "searched": [
+   "unit bias portion"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Restraint bias",
+  "reason": "Not admitted in this sweep: rests mainly on Nordgren et al. (2009); no meta-analysis or independent replication found; close to HEU-25 (hot-cold empathy gap).",
+  "searched": [
+   "restraint bias"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Reactive devaluation",
+  "reason": "Not admitted: targeted search found no Tier 1 meta-analysis or replication; original studies (Ross & Stillinger 1991; Maoz et al. 2002) not verified.",
+  "searched": [
+   "reactive devaluation negotiation concession"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Group polarization",
+  "reason": "Deferred: passes gate (Isenberg 1986 meta-analysis, 10.1037/0022-3514.50.6.1141; Myers & Lamm 1976) but abstracts are truncated or missing, so no verifiable numbers; low consumer link. Candidate for a later sweep.",
+  "searched": [
+   "Isenberg 1986 group polarization meta-analysis",
+   "Myers Lamm 1976"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Illusory correlation",
+  "reason": "Deferred: passes gate (Hamilton & Gifford 1976; Mullen & Johnson 1990 meta-analysis, 10.1111/j.2044-8309.1990.tb00883.x) but mainly about stereotype formation with weak consumer link; candidate for a later sweep.",
+  "searched": [
+   "Hamilton Gifford 1976 illusory correlation",
+   "Mullen Johnson 1990 meta-analysis"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Stereotype threat",
+  "reason": "Not pursued: outside consumer scope for this sweep; known publication-bias and replication concerns would make it a watchlist candidate.",
+  "searched": [
+   "not searched in depth"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Professor / intelligence priming",
+  "reason": "Covered in spirit by watchlist behavioural-priming entries ('Reading old words makes you walk slower'); not written separately.",
+  "searched": [
+   "checked watchlist"
+  ],
+  "checked": "2026-11-11"
+ }
+]

@@ -1,0 +1,219 @@
+{
+ "id": "MOT-81",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Feeling Secure Enough to Listen",
+  "display_subtitle": "Reflecting on your values makes threatening health advice easier to accept",
+  "scientific_name": "Self-affirmation (health message acceptance)",
+  "aliases": [
+   "self-affirmation effect",
+   "values affirmation",
+   "self-affirmation theory"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion and defensiveness",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-12",
+    "name": "Fear appeals",
+    "relationship": "Threatening health messages often trigger defensiveness that self-affirmation can reduce."
+   },
+   {
+    "id": "PER-04",
+    "name": "Psychological reactance",
+    "relationship": "Another source of resistance to messages."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When people first reflect on something they value about themselves, they become less defensive about bad news on their health.",
+  "plain_definition": "Messages saying your habits are risky can feel like an attack, so people dismiss them. If you first write about a value that matters to you, such as family or kindness, the threat feels smaller and you are more open to the message. The effect is small but consistent.",
+  "technical_definition": "Reflecting on important values, attributes or relationships reduces defensive resistance to self-threatening information, increasing acceptance of health-risk messages, intentions to change and subsequent behaviour (Sherman, Nelson & Steele, 2000; Epton et al., 2015).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Self-affirmation theory holds that people want to see themselves as good and competent. A health warning threatens that image. Affirming the self in another domain restores a sense of worth, so the warning no longer needs to be rejected.",
+  "sources": [
+   "10.1177/01461672002611003",
+   "10.1037/hea0000116"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/01461672002611003",
+  "headline": "Caffeine and condoms",
+  "who_when": "Sherman, Nelson & Steele, Personality and Social Psychology Bulletin, 2000",
+  "what_they_did": "David Sherman, Leif Nelson and Claude Steele had women read an article linking caffeine to breast cancer, and sexually active students watch an AIDS education video, after a self-affirmation task or a control task.",
+  "what_they_found": [
+   "Women for whom the caffeine article was highly relevant rejected it more, unless they had been affirmed, in which case they accepted it and intended to change.",
+   "Affirmed participants saw themselves at greater risk for HIV and purchased condoms more often than non-affirmed participants."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/hea0000116",
+   "short_name": "Meta-analysis of 144 tests",
+   "who_when": "Epton et al., Health Psychology, 2015",
+   "setting": "Health-behaviour change experiments",
+   "design": "Meta-analysis",
+   "finding": "Small but reliable effects on message acceptance (d = .17), intentions (d = .14) and behaviour (d = .32), holding across a range of health problems.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Behaviour change d = .32 across 46 tests (N = 2,715)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A cheap add-on to health messages with a consistent, small benefit."
+  },
+  {
+   "doi": "10.1177/01461672002611003",
+   "short_name": "Buying condoms",
+   "who_when": "Sherman, Nelson & Steele, Personality and Social Psychology Bulletin, 2000",
+   "setting": "Sexually active students after an AIDS video",
+   "design": "Experiment with a purchase outcome",
+   "finding": "Affirmed participants purchased condoms more often than non-affirmed participants.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The effect reached actual buying behaviour, not just attitudes."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 144 experimental tests, self-affirmation increased health behaviour change (d = .32)",
+   "doi": "10.1037/hea0000116",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Effects on accepting the message were small (d = .17)",
+   "doi": "10.1037/hea0000116",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The health message is personally relevant and threatening",
+    "doi": "10.1177/01461672002611003",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Effects on message acceptance and intention are small (d = .17 and d = .14)",
+    "doi": "10.1037/hea0000116",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Self-affirmation is a powerful persuasion trick.",
+   "reality": "Meta-analytic effects are small, though comparable to other health-behaviour interventions.",
+   "doi": "10.1037/hea0000116",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Being told by a doctor to cut down on alcohol",
+   "Reading a warning label about a favourite food",
+   "Hearing a friend criticise your spending"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "partly tested (condom purchase in one experiment); other points illustrative",
+  "points": [
+   "Health campaigns adding a values-reflection step before risk information",
+   "Purchase outcome tested only for condoms in Sherman et al. (2000)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When you feel defensive about advice, pause to remind yourself of what you value; then reread the advice.",
+   "Notice when a seller flatters you just before a pitch: lowered defences cut both ways."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mostly used for health promotion; any persuasion use should be transparent.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis of 144 experimental tests with small reliable effects, plus the founding experiments. No bias-corrected estimate or large field study checked, so not A.",
+  "grade_for_readers": "Small but consistent benefits across many health studies.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/hea0000116"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do effects persist in large preregistered trials?",
+   "Does self-affirmation also lower resistance to commercial persuasion?"
+  ],
+  "disconfirming_searches": [
+   "self-affirmation health behavior meta-analysis",
+   "self-affirmation replication"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/01461672002611003",
+   "apa": "Sherman, D. A. K., Nelson, L. D., & Steele, C. M. (2000). Do Messages about Health Risks Threaten the Self? Increasing the Acceptance of Threatening Health Messages Via Self-Affirmation. Personality and Social Psychology Bulletin, 26(9), 1046–1058.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/hea0000116",
+   "apa": "Epton, T., Harris, P. R., Kane, R., van Koningsbruggen, G. M., & Sheeran, P. (2015). The impact of self-affirmation on health-behavior change: A meta-analysis. Health Psychology, 34(3), 187–196.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/hea0000116",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Section is 'Commerce & marketing' only because of the condom-purchase outcome (rule 8); editor may prefer 'Health'",
+   "Check Epton et al. (2015) for publication-bias analyses",
+   "Search for large preregistered self-affirmation replications (education literature has mixed results; not checked here)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

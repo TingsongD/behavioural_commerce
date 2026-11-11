@@ -1,0 +1,293 @@
+{
+ "id": "TIM-81",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Small Sums Can't Wait, Debts Can't Either",
+  "display_subtitle": "Why we discount small amounts and future gains more steeply",
+  "scientific_name": "Sign effect and magnitude effect in intertemporal choice",
+  "aliases": [
+   "sign effect",
+   "magnitude effect",
+   "gain-loss asymmetry in discounting",
+   "amount effect in discounting"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Personal finance",
+  "family": "Time preference",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "The main discounting anomaly; sign and magnitude effects are two more."
+   },
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "One explanation for why future losses are discounted less than future gains."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We are much less patient about small amounts than large ones, and we discount future gains more than future losses.",
+  "plain_definition": "Many people would rather have $15 today than $20 in a month, yet would wait a month for $2,000 rather than take $1,500 now. That is the magnitude effect. We also treat a future bill differently from a future windfall: people discount gains more steeply than losses, and often prefer to get a loss over with. That is the sign effect.",
+  "technical_definition": "Two anomalies of the discounted-utility model: the magnitude effect (implied discount rates decrease as the amount at stake increases) and the sign effect (gains are discounted more steeply than losses) (Thaler, 1981; Frederick, Loewenstein & O'Donoghue, 2002).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Explanations are debated. For the sign effect, dreading a future loss may add to its cost, which makes delaying it less attractive. For the magnitude effect, people may think about larger sums as investments and small sums as spending money.",
+  "sources": [
+   "10.1257/jel.40.2.351"
+  ],
+  "provenance": "unverified-memory"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/0165-1765(81)90067-7",
+  "headline": "Some empirical evidence on dynamic inconsistency",
+  "who_when": "Thaler, Economics Letters, 1981",
+  "what_they_did": "Richard Thaler asked people how much money they would need in the future to be indifferent to receiving amounts now, varying the amount, delay and whether the outcome was a gain or a loss.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): implied discount rates fell with longer delays and larger amounts, and were lower for losses than for gains."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All findings: no abstract. Confirm before use."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1257/jel.40.2.351",
+   "short_name": "Critical review of time discounting",
+   "who_when": "Frederick, Loewenstein & O’donoghue, Journal of Economic Literature, 2002",
+   "setting": "Three decades of intertemporal choice research",
+   "design": "Review",
+   "finding": "Reviews the empirical regularities ('anomalies') inconsistent with the discounted utility model and the spectacular variation in implied discount rates across studies.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The standard reference for discounting anomalies."
+  },
+  {
+   "doi": "10.1037/a0016433",
+   "short_name": "Gains vs losses in money, environment and health",
+   "who_when": "Hardisty & Weber, Journal of Experimental Psychology: General, 2009",
+   "setting": "Hypothetical choices with delays of 1 or 10 years",
+   "design": "Three studies",
+   "finding": "In all three domains, gains were discounted more than losses; discount rates depended more on whether outcomes were gains or losses than on the domain.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The sign effect is not just about money: it shows up for environmental and health outcomes too."
+  },
+  {
+   "doi": "10.1111/ecca.12028",
+   "short_name": "Danish field experiment",
+   "who_when": "Andersen, Harrison, Lau & Rutström, Economica, 2013",
+   "setting": "Field experiment with a sample of the Danish population",
+   "design": "Experiment with real money",
+   "finding": "There is a statistically significant magnitude effect, but much smaller than claimed, and it appears only when controlling for unobserved individual differences.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "With real stakes and careful analysis, the magnitude effect is real but modest."
+  },
+  {
+   "doi": "10.3758/bf03211314",
+   "short_name": "Discounting decreases with amount",
+   "who_when": "Green, Myerson & Mcfadden, Memory & Cognition, 1997",
+   "setting": "Laboratory",
+   "design": "Choice experiments",
+   "finding": "UNVERIFIED (no abstract): rate of temporal discounting decreased with the amount of reward.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.3758/bf03193437",
+   "short_name": "Amount effects for gains and losses",
+   "who_when": "Estle, Green, Myerson & Holt, Memory & Cognition, 2006",
+   "setting": "Laboratory",
+   "design": "Choice experiments on temporal and probability discounting",
+   "finding": "UNVERIFIED (no abstract): amount affected the discounting of delayed gains differently from delayed losses.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Outcomes are gains rather than losses (steeper discounting)",
+    "doi": "10.1037/a0016433",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Health gains (discounted more than money or environmental gains)",
+    "doi": "10.1037/a0016433",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Real-money field experiments that control for individual differences: magnitude effect much smaller",
+    "doi": "10.1111/ecca.12028",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Health losses (discounted less)",
+    "doi": "10.1037/a0016433",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Everyone has a single 'discount rate'.",
+   "reality": "Implied discount rates vary enormously across studies and depend on the sign and size of the outcome.",
+   "doi": "10.1257/jel.40.2.351",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The magnitude effect is huge.",
+   "reality": "A real-money field experiment found it statistically significant but much smaller than claimed.",
+   "doi": "10.1111/ecca.12028",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Spending small windfalls immediately but saving a large bonus",
+   "Wanting to pay off a bill now rather than later",
+   "Ignoring a small recurring saving"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Offering 'pay now and save' deals on small amounts",
+   "Note: no commerce test in this record"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat small sums the way you treat large ones: add up what small, frequent costs amount to over a year.",
+   "Compare future costs and benefits with the same yardstick."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Not a tactic; relevant to how prices and payment plans are framed.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: a major JEL review documents both anomalies; the sign effect is supported by Hardisty & Weber (2009) and the magnitude effect by a real-money field experiment (Andersen et al., 2013), which finds it smaller than claimed.",
+  "grade_for_readers": "Well-documented quirks of how we value time, though the magnitude effect is smaller than early studies suggested.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1111/ecca.12028"
+  ],
+  "open_questions": [
+   "Do these effects hold with real, not hypothetical, losses?",
+   "How much do they matter for real savings and debt behaviour?"
+  ],
+  "disconfirming_searches": [
+   "magnitude effect discounting field experiment",
+   "gain-loss asymmetry discounting"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/0165-1765(81)90067-7",
+   "apa": "Thaler, R. (1981). Some empirical evidence on dynamic inconsistency. Economics Letters, 8(3), 201–207.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/jel.40.2.351",
+   "apa": "Frederick, S., Loewenstein, G., & O’donoghue, T. (2002). Time Discounting and Time Preference: A Critical Review. Journal of Economic Literature, 40(2), 351–401.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0016433",
+   "apa": "Hardisty, D. J., & Weber, E. U. (2009). Discounting future green: Money versus the environment. Journal of Experimental Psychology: General, 138(3), 329–340.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/ecca.12028",
+   "apa": "Andersen, S., Harrison, G. W., Lau, M. I., & Rutström, E. E. (2013). Discounting Behaviour and the Magnitude Effect: Evidence from a Field Experiment in Denmark. Economica, 80(320), 670–697.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/bf03211314",
+   "apa": "Green, L., Myerson, J., & Mcfadden, E. (1997). Rate of temporal discounting decreases with amount of reward. Memory & Cognition, 25(5), 715–723.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.3758/bf03193437",
+   "apa": "Estle, S. J., Green, L., Myerson, J., & Holt, D. D. (2006). Differential effects of amount on temporal and probability discounting of gains and losses. Memory & Cognition, 34(4), 914–928.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/a0016433",
+   "why": "Open-access study of gains vs losses across domains"
+  },
+  {
+   "doi": "10.1111/ecca.12028",
+   "why": "Open-access field test"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Thaler (1981), Green et al. (1997) and Estle et al. (2006): no abstracts; read full texts",
+   "The $15/$20 and $1,500/$2,000 examples in plain_definition are illustrative, not from a study",
+   "why_it_happens explanations are from memory; verify against Frederick et al. (2002) full text"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
