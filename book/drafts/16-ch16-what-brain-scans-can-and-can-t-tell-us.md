@@ -42,9 +42,9 @@ The most useful study for shoppers is about order. Karmarkar, Shiv and Knutson s
 
 Independent studies have found similar brain patterns outside the shop. In a crowdfunding study with 30 people in the scanner, replicated in a second study, activity in the nucleus accumbens (a small reward-related area) and in the front-of-brain value area predicted, choice by choice, whether each person would fund a project.[^ch16-12] In a study of online videos, more activity in those same two areas and less activity in the anterior insula, an area deeper in the side of the brain, at the moment a video began predicted whether a person chose to watch it.[^ch16-13]
 
-Keep the caution from the start of the chapter in mind here. These areas don't contain a "buy" button. The prediction is better than chance, not a reading of your mind, and the insula and accumbens do many jobs besides weighing prices.
+These areas don't contain a "buy" button. The prediction is better than chance, not mind-reading, and both areas do many jobs besides weighing prices.
 
-You'll meet the order effect in shops that put the price in big print before you see the product, especially for bargain lines. Neuromarketing pre-testing exists too, as an expensive niche.
+You'll meet the order effect in shops that show the price before the product for bargain lines.
 
 **Try this:** when you shop, try looking at the price first and asking "is it worth it?" before you let yourself want the product.
 
@@ -74,15 +74,13 @@ If the brain helps decide what something is worth, the next question is what fee
 ## The Pepsi Paradox
 <!-- NEU-02 -->
 
-You are sure you prefer one cola. Would you pick it out with your eyes closed?
-
-Many people can't. In blind taste tests, many prefer Pepsi. Show them the labels, and their preferences shift toward Coke. The brand, not the taste, seems to be doing much of the work. *Researchers call this a brand effect on how rewarding something feels.*
+You are sure you prefer one cola. Would you pick it out with your eyes closed? In blind taste tests, many prefer Pepsi. Show them the labels, and their preferences shift toward Coke. The brand, not the taste, seems to be doing much of the work. *Researchers call this a brand effect on how rewarding something feels.*
 
 Koenigs and Tranel tested where in the brain this happens, using a clever approach.[^ch16-14] Instead of scanning healthy people, they studied patients with damage to the front-of-brain value area, and compared them with people who had damage elsewhere and with people who had no brain damage.[^ch16-14] Everyone did a blind taste test and a test where they could see the brands.[^ch16-14] Blind, all three groups preferred Pepsi.[^ch16-14] With brand information, the comparison groups shifted toward Coke: the "Pepsi paradox."[^ch16-14] The patients with front-of-brain damage did not shift. They kept preferring Pepsi.[^ch16-14] The authors concluded that this region is an important part of the machinery that turns commercial images into brand preferences.[^ch16-14]
 
 This is stronger evidence than a scan alone: a scan shows that a region is active, while damage that changes behavior suggests the region is needed. Even so, the groups were small, and the study tells us that this region is involved, not exactly what it is doing.
 
-A critical review of brain research on brands, by Plassmann, Ramsøy and Milosavljevic, gives a balanced picture of what the field has learned and identifies problems with earlier work, along with ways to fix them.[^ch16-15] It is a useful reminder that "branding the brain" is a young and imperfect science.
+A critical review of brain research on brands, by Plassmann, Ramsøy and Milosavljevic, gives a balanced picture of what the field has learned and identifies problems with earlier work, along with ways to fix them.[^ch16-15]
 
 You'll see the Pepsi paradox whenever you prefer a branded drink you couldn't pick out blind, or pay more for the "real" brand of painkiller.
 
@@ -93,7 +91,7 @@ You'll see the Pepsi paradox whenever you prefer a branded drink you couldn't pi
 ## The Price Tag Tastes Better
 <!-- NEU-03 -->
 
-You are at a dinner party, and your host mentions that the wine cost a small fortune. Suddenly it seems richer and smoother. Is that snobbery, or does the price really change what you taste?
+Your host mentions that the wine cost a small fortune, and suddenly it seems richer and smoother. Is that snobbery, or does price change what you taste?
 
 The research suggests the experience itself can change, not just what you say about it. A price creates an expectation of quality, and expectations shape experience. *Researchers call this the marketing placebo effect.*
 
@@ -116,7 +114,7 @@ You'll see it when an expensive restaurant meal feels more special, or a discoun
 ## Better Than Expected
 <!-- MOT-08 -->
 
-You booked an ordinary hotel room and at the desk you are handed a free upgrade. It feels wonderful. A friend who booked the same suite at full price feels nothing special at all. Same room, very different feelings.
+At the hotel desk you are handed a free upgrade, and it feels wonderful. A friend who booked the same suite at full price feels nothing special.
 
 The difference is expectation. Your brain doesn't just respond to rewards; it responds to how a reward compares with what you expected. The gap between what you expected and what you got is a learning signal: better than expected means "do that again"; worse means "adjust." *Researchers call this a reward prediction error.*
 
@@ -198,7 +196,7 @@ So far, the brain has been weighing things on its own. But shopping is social, a
 ## Likes Feel Like Money
 <!-- SOC-25 -->
 
-You post a photo and check back an hour later. Forty-seven likes. You feel a little glow. Why should strangers tapping a heart feel anything like getting paid?
+You post a photo and an hour later it has forty-seven likes. Why should strangers tapping a heart feel anything like getting paid?
 
 Brain-imaging studies find that social rewards, such as smiles, praise or likes, activate many of the same reward regions as winning money. *Researchers call this neural processing of social reward.*
 
@@ -219,7 +217,7 @@ You'll see social reward in like counts, public leaderboards, badges, praise fro
 ## The Brain's "You're Out of Step" Signal
 <!-- SOC-26 -->
 
-You loved a film. Then you check the reviews and everyone else hated it. There's a small jolt, almost like discovering you've made a mistake. Before long, you are wondering whether it was that good after all.
+You loved a film, then find that everyone else hated it. There's a small jolt, almost like discovering a mistake, and soon you wonder whether it was that good after all.
 
 When our opinion differs from the group's, brain regions involved in noticing conflict and errors respond within a fraction of a second, and we then tend to shift our view toward the group. *Researchers call these the neural mechanisms of social conformity.*
 
@@ -240,7 +238,7 @@ We end with two brain stories that became popular because they were tidy, and th
 ## The "Two Systems" Brain Story of Impatience
 <!-- TIM-02 -->
 
-"Get it today!" says the banner, and you feel the pull. Waiting a week for the cheaper option suddenly seems unbearable. It is tempting to picture a battle in your head: an impulsive, emotional part shouting "now!" against a calm, planning part saying "later."
+"Get it today!" says the banner, and waiting a week for the cheaper option suddenly seems unbearable. It is tempting to picture a battle in your head: an impulsive, emotional part shouting "now!" against a calm, planning part saying "later."
 
 A famous brain-scan study gave that picture a big boost. *Researchers call this the dual-system account of impatience.*
 
@@ -259,7 +257,7 @@ You'll see it whenever an "available today" banner tugs at you.
 ## The Brain's Sweet Spot for Choice
 <!-- NEU-07 -->
 
-You stand in front of a wall of 40 jams. You feel stuck, and you walk away with none. Is there a "just right" number of options that the brain prefers?
+Faced with a wall of 40 jams, you feel stuck and walk away with none. Is there a "just right" number of options that the brain prefers?
 
 One brain-imaging study reported that activity in reward-related areas was highest for a medium-sized set of options and lower for very small or very large sets.<!-- CHECK: the manuscript gives no footnote or verified details for the fMRI study of choice-set size; add a citation or cut this sentence --> The proposal is that more options add potential value but also add mental effort, so the overall value signal peaks somewhere in the middle. *Researchers call this the inverted-U of choice-set size.*
 
