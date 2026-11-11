@@ -1,0 +1,245 @@
+{
+ "id": "TRU-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fear of the Unknown Product",
+  "display_subtitle": "Why more (and better) product information makes buying online feel safer",
+  "scientific_name": "Uncertainty reduction / product uncertainty",
+  "aliases": [
+   "uncertainty reduction theory",
+   "perceived risk",
+   "product uncertainty",
+   "product fit uncertainty"
+  ],
+  "naming_note": "Uncertainty reduction theory originated in interpersonal communication; the consumer evidence here is on product uncertainty online."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Trust & risk",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TRU-03",
+    "name": "Return-policy leniency",
+    "relationship": "Another way to reduce the risk of an uncertain purchase."
+   },
+   {
+    "id": "TRU-05",
+    "name": "Initial trust",
+    "relationship": "Trust in the seller versus certainty about the product."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When you can't tell how a product will perform or whether it'll fit you, you pay less for it and are more likely to send it back; good information reduces that uncertainty.",
+  "plain_definition": "Uncertainty about a product (what exactly it is, how it will perform, whether it will fit) makes shoppers hesitant and more likely to return things. Detailed descriptions, third-party inspections, visual tools and forums reduce that uncertainty.",
+  "technical_definition": "Buyers' difficulty in assessing product characteristics and predicting future performance (description, performance and fit uncertainty), distinct from uncertainty about the seller, which reduces price premiums and increases returns; information signals reduce it.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Berger and Calabrese proposed that people seek information to reduce uncertainty in new relationships. In online markets, Dimoka, Hong and Pavlou showed that product uncertainty, separate from doubts about the seller, lowered what buyers paid, and that diagnostic descriptions and third-party assurances reduced it.",
+  "sources": [
+   "10.1111/j.1468-2958.1975.tb00258.x",
+   "10.2307/41703461"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/41703461",
+  "headline": "Used cars on eBay Motors",
+  "who_when": "Dimoka, Hong & Pavlou, MIS Quarterly, 2012",
+  "what_they_did": "Matched eBay Motors transaction data with survey data from 331 buyers who bid on used cars.",
+  "what_they_found": [
+   "Product uncertainty is distinct from, though shaped by, uncertainty about the seller.",
+   "Product uncertainty had a stronger effect on price premiums than seller uncertainty.",
+   "Diagnostic product descriptions and third-party product assurances were among the signals that reduced product uncertainty."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/isre.2014.0520",
+   "short_name": "Will it fit?",
+   "who_when": "Hong & Pavlou, Information Systems Research, 2014",
+   "setting": "Buy-it-now online auctions",
+   "design": "Secondary transaction data matched with consumer survey data",
+   "finding": "Product fit uncertainty was distinct from quality uncertainty and had a significantly stronger effect on product returns; visualisation tools and product forums were used to reduce it.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Fit uncertainty, not just quality doubts, drives returns."
+  },
+  {
+   "doi": "10.1086/208894",
+   "short_name": "Warranties reduce perceived risk",
+   "who_when": "Shimp & Bearden, Journal of Consumer Research, 1982",
+   "setting": "Innovative product concepts",
+   "design": "Five experiments",
+   "finding": "Warranties consistently reduced consumers' perceived financial risk.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Classic evidence that risk-reducing information matters."
+  },
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "short_name": "Risk-reducing offers convert hesitant shoppers",
+   "who_when": "Luo, Wang, Wu & Moriguchi, Manufacturing & Service Operations Management, 2025",
+   "setting": "Online retail retargeting",
+   "design": "Field experiment",
+   "finding": "Free-shipping and free-return offers raised purchases among shoppers who had left without buying, while plain product reminders did not; the authors emphasise addressing perceived risk.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Reducing risk at the last step works better than repeating the product."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Survey and transaction data from 331 used-car bidders on eBay Motors showed product uncertainty mattered more for price premiums than seller uncertainty",
+   "doi": "10.2307/41703461",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Experience goods and unfamiliar products, where fit uncertainty is greatest",
+    "doi": "10.1287/isre.2014.0520",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Products that cannot be easily described online, such as used cars",
+    "doi": "10.2307/41703461",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": []
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Online shoppers mainly worry about whether the seller is honest.",
+   "reality": "In eBay Motors data, uncertainty about the product itself had a stronger effect on price premiums than uncertainty about the seller.",
+   "doi": "10.2307/41703461",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Size guides and 'fits true to size' notes",
+   "Product videos and 360° images",
+   "Vehicle inspection reports"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Detailed descriptions, inspections and visualisation tools (supported by field data)",
+   "Delivery ETAs and FAQs (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "For fit-sensitive items, check measurements, not just size labels.",
+   "Prefer listings with third-party inspections for big-ticket used goods."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Better information benefits consumers; misleading product images are the main risk.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed empirical studies in commerce (Dimoka et al. 2012; Hong & Pavlou 2014), with classic experiments on perceived risk (Shimp & Bearden 1982). Not A: no meta-analysis found, and the main studies combine transaction data with surveys rather than randomising information.",
+  "grade_for_readers": "Good evidence from online markets; few randomised tests.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric: no meta-analysis or randomised field tests found"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Which kinds of product information (video, AR try-on, reviews) most reduce returns in randomised tests?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.1468-2958.1975.tb00258.x",
+   "apa": "Berger, C. R., & Calabrese, R. J. (1975). SOME EXPLORATIONS IN INITIAL INTERACTION AND BEYOND: TOWARD A DEVELOPMENTAL THEORY OF INTERPERSONAL COMMUNICATION. Human Communication Research, 1(2), 99–112.",
+   "tier": 1,
+   "role": "origin (theory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/41703461",
+   "apa": "Dimoka, A., Hong, Y., & Pavlou, P. A. (2012). On Product Uncertainty in Online Markets: Theory and Evidence1. MIS Quarterly, 36(2), 395–426.",
+   "tier": 1,
+   "role": "field data and survey (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/isre.2014.0520",
+   "apa": "Hong, Y. (., & Pavlou, P. A. (2014). Product Fit Uncertainty in Online Markets: Nature, Effects, and Antecedents. Information Systems Research, 25(2), 328–344.",
+   "tier": 1,
+   "role": "field data and survey (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/208894",
+   "apa": "Shimp, T. A., & Bearden, W. O. (1982). Warranty and Other Extrinsic Cue Effects on Consumers' Risk Perceptions. Journal of Consumer Research, 9(1), 38.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "apa": "Luo, X., Wang, L., Wu, Q., & Moriguchi, T. (2025). From Stopping to Shopping: A Field Experiment on Free Return and Free Shipping Retargeting Policies in Online Retail Operations. Manufacturing & Service Operations Management, 27(4), 1224–1241.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.2307/41703461",
+   "why": "Clear account of product uncertainty in online markets"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Bauer (1960) 'perceived risk' is a conference paper without DOI; not cited",
+   "Search for randomised field experiments on product information (video, AR) and returns",
+   "Berger & Calabrese (1975) is interpersonal-communication theory; the book should not present it as tested in commerce"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "id": "SOC-16",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Friends Bring Better Customers",
+  "display_subtitle": "Why referred customers stay longer and spend more",
+  "scientific_name": "Customer referral effects",
+  "aliases": [
+   "referral programs",
+   "referral reward programs",
+   "refer-a-friend",
+   "customer referral value"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social proof and reviews",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-15",
+    "name": "Social currency / word of mouth",
+    "relationship": "Referral programmes reward a specific kind of word of mouth."
+   },
+   {
+    "id": "SOC-11",
+    "name": "Social identity",
+    "relationship": "Referred customers share a tie with someone already inside."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Customers who arrive through a friend's referral are worth more: they churn less, and they refer others too.",
+  "plain_definition": "When a company pays existing customers to bring in friends, the new customers tend to be a better fit and stay longer, partly because the friend knows both sides and partly because the friendship keeps them attached. Making a referral can also make the person who recommends more loyal.",
+  "technical_definition": "Differences in profitability, retention and further referral activity between customers acquired via customer referral programmes and otherwise similar customers, attributed to better referrer-referral matching and social enrichment; plus loyalty effects on referrers.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Two mechanisms have support. Better matching: referrers know what the firm offers and who among their friends would suit it. Social enrichment: the tie to the referrer keeps the new customer engaged, and referred customers churn less only as long as their referrer stays. For the referrer, recommending publicly appears to strengthen their own commitment.",
+  "sources": [
+   "10.1509/jmr.14.0653",
+   "10.1509/jm.11.0423"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jm.75.1.46",
+  "headline": "Tracking 10,000 bank customers",
+  "who_when": "Philipp Schmitt, Bernd Skiera and Christophe Van den Bulte, Journal of Marketing, 2011",
+  "what_they_did": "They tracked approximately 10,000 customers of a leading German bank for almost three years, comparing those acquired through a referral programme with similar non-referred customers.",
+  "what_they_found": [
+   "Referred customers had a higher contribution margin, though the gap eroded over time.",
+   "They had a higher retention rate, and this difference persisted.",
+   "A referred customer was worth at least 16% more on average, but the gap varied across segments."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Segment-level results."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jm.11.0423",
+   "short_name": "Referrers become more loyal",
+   "who_when": "Garnefeld, Eggert, Helm & Tax, Journal of Marketing, 2013",
+   "setting": "A global cellular telecommunications provider",
+   "design": "Large-scale customer data, a field experiment and a lab experiment",
+   "finding": "In the field experiment, recommenders' defection rates fell from 19% to 7% within a year and their average monthly revenue grew by 11.4% compared with a matched control group; the effect was strongest for newer customers.",
+   "why_it_matters_for_readers": "Recommending a product binds the recommender to it."
+  },
+  {
+   "doi": "10.1177/00222437241257886",
+   "short_name": "Referral contagion",
+   "who_when": "Gershon & Jiang, Journal of Marketing Research, 2025",
+   "setting": "Large-scale field data, preregistered lab experiments and a field experiment",
+   "design": "Mixed methods",
+   "finding": "Referred customers made 31%–57% more referrals than non-referred customers; reminding them they joined through a referral raised referral likelihood by 21%.",
+   "why_it_matters_for_readers": "Referred customers keep the chain going."
+  },
+  {
+   "doi": "10.1509/jmr.14.0653",
+   "short_name": "Matching and social enrichment",
+   "who_when": "Van den Bulte, Bayer, Skiera & Schmitt, Journal of Marketing Research, 2018",
+   "setting": "Customer referral programme data",
+   "design": "Analysis of referrer-referral dyads",
+   "finding": "Referrer and referral share unobserved margin traits; experienced referrers bring higher-margin referrals; referrals churn less only while their referrer remains a customer.",
+   "why_it_matters_for_readers": "The friendship itself is part of what keeps referred customers."
+  },
+  {
+   "doi": "10.1287/mnsc.2024.05685",
+   "short_name": "Uncertain rewards for referrers",
+   "who_when": "Li, Belo & Li, Management Science, 2026",
+   "setting": "A telecommunications operator in China",
+   "design": "Randomised field experiment with over 160,000 users",
+   "finding": "Uncertain rewards for senders increased total referrals by 20.9%; uncertain rewards for recipients decreased them by 12.3%.",
+   "why_it_matters_for_readers": "How the reward is structured, and for whom, changes how well the programme works."
+  },
+  {
+   "doi": "10.1509/jmkg.71.1.84",
+   "short_name": "Who should get the reward?",
+   "who_when": "Ryu & Feick, Journal of Marketing, 2007",
+   "setting": "Consumer referral decisions",
+   "design": "Four experiments",
+   "finding": "Rewards increase referral likelihood, especially to weak ties and for weaker brands; for strong ties and stronger brands, giving some reward to the receiver works better.",
+   "why_it_matters_for_readers": "Two-sided rewards suit strong brands and close friends."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Referred bank customers were worth at least 16% more than similar non-referred customers",
+   "doi": "10.1509/jm.75.1.46",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "After joining a referral programme, recommenders' defection rates fell from 19% to 7% within a year and monthly revenue rose 11.4%",
+   "doi": "10.1509/jm.11.0423",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Referred customers made 31%–57% more referrals than non-referred customers",
+   "doi": "10.1177/00222437241257886",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a field experiment with over 160,000 users, uncertain sender rewards raised total referrals by 20.9%",
+   "doi": "10.1287/mnsc.2024.05685",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Referrers are experienced customers",
+    "doi": "10.1509/jmr.14.0653",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The referrer remains a customer",
+    "doi": "10.1509/jmr.14.0653",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "For the referrer's loyalty: the customer relationship is new",
+    "doi": "10.1509/jm.11.0423",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The margin advantage of referred customers erodes over time",
+    "doi": "10.1509/jm.75.1.46",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The value gap varies by customer segment",
+    "doi": "10.1509/jm.75.1.46",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Recipients face uncertain rewards: referrals fell 12.3%",
+    "doi": "10.1287/mnsc.2024.05685",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Referred customers are only better because they were paid to join.",
+   "reality": "Evidence points to better matching and social ties: referred customers churn less only while their referrer stays.",
+   "doi": "10.1509/jmr.14.0653",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"Give £20, get £20\" offers from banks and apps",
+   "Being nudged to invite friends after a purchase"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Two-sided referral rewards",
+   "Targeting experienced customers as referrers",
+   "Reminding referred customers how they joined"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "A friend's referral is real information, but the reward is an incentive: ask whether they'd recommend it unpaid.",
+   "Check whether the sign-up bonus hides worse ongoing terms."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low to medium",
+  "note": "Referral programmes are lawful; undisclosed incentivised recommendations on public channels may count as advertising requiring disclosure.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies/experiments with consistent results (Schmitt et al. 2011, ~10,000 bank customers; Garnefeld et al. 2013 telecom field experiment; Gershon & Jiang 2025 large field dataset and field experiment).",
+  "grade_for_readers": "Strong real-world evidence from banks and telecoms.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1509/jmr.14.0653",
+   "10.1177/00222437241257886"
+  ],
+  "open_questions": [
+   "Do referral advantages hold outside banking and telecoms (e.g. retail, subscriptions)?",
+   "Do generous rewards attract lower-quality referrals?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jm.75.1.46",
+   "apa": "Schmitt, P., Skiera, B., & Van den Bulte, C. (2011). Referral Programs and Customer Value. Journal of Marketing, 75(1), 46–59.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.11.0423",
+   "apa": "Garnefeld, I., Eggert, A., Helm, S. V., & Tax, S. S. (2013). Growing Existing Customers’ Revenue Streams through Customer Referral Programs. Journal of Marketing, 77(4), 17–32.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222437241257886",
+   "apa": "Gershon, R., & Jiang, Z. (2025). Referral Contagion: Downstream Benefits of Customer Referrals. Journal of Marketing Research, 62(1), 97–116.",
+   "tier": 1,
+   "role": "field evidence and field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.14.0653",
+   "apa": "Van Den Bulte, C., Bayer, E., Skiera, B., & Schmitt, P. (2018). How Customer Referral Programs Turn Social Capital into Economic Capital. Journal of Marketing Research, 55(1), 132–146.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2024.05685",
+   "apa": "Li, A. T., Belo, R., & Li, T. (2026). Can Reward Uncertainty Encourage Social Referrals? Evidence from a Large-Scale Field Experiment. Management Science, 72(11), 9389–9407.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.71.1.84",
+   "apa": "Ryu, G., & Feick, L. (2007). A Penny for Your Thoughts: Referral Reward Programs and Referral Likelihood. Journal of Marketing, 71(1), 84–94.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jm.75.1.46",
+   "why": "Open-access original study"
+  },
+  {
+   "doi": "10.1177/00222437241257886",
+   "why": "Open-access recent study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check whether the Van den Bulte et al. (2018) data overlap with the Schmitt et al. (2011) bank data (independence of Route 2 evidence)",
+   "Confirm final pagination of Li, Belo & Li (2026)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

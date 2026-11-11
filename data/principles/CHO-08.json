@@ -1,0 +1,251 @@
+{
+ "id": "CHO-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "First and Last Impressions",
+  "display_subtitle": "Why the beginning and end of a list stick in memory",
+  "scientific_name": "Serial position effect (primacy and recency)",
+  "aliases": [
+   "primacy effect",
+   "recency effect",
+   "serial position curve",
+   "order effects in sequential evaluation"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & memory",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-07",
+    "name": "Ordering / position effects",
+    "relationship": "Position effects in visible lists; serial position covers items experienced one after another."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When things come one after another, we remember (and often prefer) the first ones and the last ones; the middle gets lost.",
+  "plain_definition": "Give people a list to remember and they recall the first few and the last few items best. A similar pattern shows up when people taste, watch or judge things in sequence: the first item, and sometimes the last, has an advantage.",
+  "technical_definition": "The U-shaped relationship between an item's position in a sequentially presented list and its probability of recall (primacy for early items, recency for late items), and analogous position-dependent advantages in sequential evaluation and choice.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Early items get more rehearsal and attention, so they are stored more durably; the last items are still fresh in short-term memory when we recall or decide. Classic experiments found distinct primacy and recency components to the recall curve. In sequential tasting, the first option may set the standard that later ones are compared with.",
+  "sources": [
+   "10.1037/h0045106",
+   "10.1111/j.1467-9280.2009.02453.x"
+  ],
+  "provenance": "unverified-memory"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0045106",
+  "headline": "The serial position curve",
+  "who_when": "Bennet Murdock, Journal of Experimental Psychology, 1962",
+  "what_they_did": "Measured free recall of word lists, plotting how well each word was recalled by its position in the list (the serial position curve).",
+  "what_they_found": [
+   "Recall showed a steep primacy effect over the first 3 or 4 words.",
+   "An S-shaped recency effect extended over the last 8 words.",
+   "Words in between were recalled at a flat, lower level."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "List lengths and presentation rates"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1467-9280.2009.02453.x",
+   "short_name": "The wine-tasting experiment",
+   "who_when": "Mantonakis, Rodero, Lesschaeve & Hastie, Psychological Science, 2009",
+   "setting": "Wine tasting with sets of two to five wines",
+   "design": "Large-scale experiment",
+   "finding": "The first wine tasted had a large advantage in the final choice; participants knowledgeable about wine showed a recency effect in longer sequences.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Order shapes product preferences, not just memory."
+  },
+  {
+   "doi": "10.1016/j.actpsy.2004.08.005",
+   "short_name": "Song contests and figure skating",
+   "who_when": "Wändi Bruine de Bruin, Acta Psychologica, 2005",
+   "setting": "Eurovision Song Contest and figure-skating judging",
+   "design": "Analysis of real competition scores",
+   "finding": "UNVERIFIED (no abstract available): reported that later performers receive higher scores.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows order effects in expert real-world judgments.",
+   "action": "Full-text read required before any use in the book."
+  },
+  {
+   "doi": "10.1016/s0022-5371(66)80044-0",
+   "short_name": "Two memory stores",
+   "who_when": "Glanzer & Cunitz, Journal of Verbal Learning and Verbal Behavior, 1966",
+   "setting": "Free-recall experiments",
+   "design": "Lab experiments",
+   "finding": "UNVERIFIED (no abstract available): commonly cited as showing that a delay before recall removes recency but not primacy.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why the beginning and end behave differently.",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Primacy extended over the first 3 or 4 words in a list; recency over the last 8",
+   "doi": "10.1037/h0045106",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Primacy in choice: the first wine in a tasting sequence had a large advantage",
+    "doi": "10.1111/j.1467-9280.2009.02453.x",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Recency rather than primacy appeared for wine-knowledgeable participants in longer sequences",
+    "doi": "10.1111/j.1467-9280.2009.02453.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Going first is always best (or always worst).",
+   "reality": "Which end wins depends on the task and the people: in wine tasting the first option dominated overall, but experts showed recency in longer sequences.",
+   "doi": "10.1111/j.1467-9280.2009.02453.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Remembering the first and last items of a shopping list",
+   "Product demos and pitch competitions",
+   "Tasting flights and menu specials read aloud"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Putting key benefits at the start and end of copy and carousels (untested advice)",
+   "Choosing a slot in a sequence of pitches or tastings"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When sampling in sequence, revisit the middle options before deciding.",
+   "Write down impressions of each option as you go, so memory doesn't decide for you."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Ordinary presentation choice; no regulatory issue.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Murdock 1962 recall; Mantonakis et al. 2009 sequential product choice). Not A: no meta-analysis or multi-lab replication verified in this record, and the commerce evidence is a single experiment; Bruine de Bruin (2005) field data are unverified.",
+  "grade_for_readers": "Rock-solid in memory research; in shopping the evidence is thinner.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric: no verified meta-analysis; commerce evidence limited"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "When does primacy versus recency dominate in real purchase sequences (e.g. scrolling product feeds)?",
+   "Does serial position in recall translate into what people buy?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0045106",
+   "apa": "Murdock, B. B. (1962). The serial position effect of free recall. Journal of Experimental Psychology, 64(5), 482–488.",
+   "tier": 1,
+   "role": "origin (memory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0022-5371(66)80044-0",
+   "apa": "Glanzer, M., & Cunitz, A. R. (1966). Two storage mechanisms in free recall. Journal of Verbal Learning and Verbal Behavior, 5(4), 351–360.",
+   "tier": 1,
+   "role": "classic (mechanism)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2009.02453.x",
+   "apa": "Mantonakis, A., Rodero, P., Lesschaeve, I., & Hastie, R. (2009). Order in Choice. Psychological Science, 20(11), 1309–1312.",
+   "tier": 1,
+   "role": "experiment (product choice)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.actpsy.2004.08.005",
+   "apa": "Bruine de Bruin, W. (2005). Save the last dance for me: unwanted serial position effects in jury evaluations. Acta Psychologica, 118(3), 245–260.",
+   "tier": 1,
+   "role": "field data",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/j.jbusres.2020.02.035",
+   "apa": "Philp, M., & Mantonakis, A. (2020). Guiding the consumer evaluation process and the probability of order-effects-in-choice. Journal of Business Research, 112, 13–22.",
+   "tier": 1,
+   "role": "experiments (consumer)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1111/j.1467-9280.2009.02453.x",
+   "why": "Short, vivid wine-tasting study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Murdock (1962) abstract is truncated in OpenAlex; read the full text",
+   "Read Bruine de Bruin (2005) and Glanzer & Cunitz (1966) before using their findings",
+   "Philp & Mantonakis (2020, 10.1016/j.jbusres.2020.02.035) has no abstract: read for boundary conditions on order effects in consumer choice",
+   "Search for a meta-analysis of serial-position effects in recall to support an A grade",
+   "[audit 2026-11] why_it_happens downgraded to unverified-memory: the rehearsal/short-term-memory mechanism and the \"first option sets the standard\" account are not stated in the Murdock (1962) or Mantonakis et al. (2009) abstracts; verify in full text (e.g. Glanzer & Cunitz 1966) before use.",
+   "[audit 2026-11] classic_study.what_they_did rewritten: the earlier text (participants \"heard\" lists and recalled \"in any order\") is not in the truncated Murdock (1962) abstract; confirm the procedure in the full text before restoring detail."
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

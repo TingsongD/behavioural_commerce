@@ -1,0 +1,293 @@
+{
+ "id": "MOT-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Unfinished Business",
+  "display_subtitle": "We don't remember interrupted tasks better, but we do want to go back to them",
+  "scientific_name": "Zeigarnik effect",
+  "aliases": [
+   "Ovsiankina effect",
+   "interrupted-task effect",
+   "resumption tendency"
+  ],
+  "naming_note": "The famous memory claim (Zeigarnik) is weak; the related resumption tendency (Ovsiankina) is better supported. The record covers both."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "MOT-02",
+    "name": "Endowed progress effect",
+    "relationship": "Framing a task as already started and incomplete increases completion."
+   },
+   {
+    "id": "MOT-06",
+    "name": "Curiosity / information gap",
+    "relationship": "Another account of why open loops pull at us."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Leave a task half-done and you'll probably want to go back to it, but, contrary to popular belief, you won't necessarily remember it better.",
+  "plain_definition": "The Zeigarnik effect is the old claim that we remember unfinished tasks better than finished ones. A recent meta-analysis found no general memory advantage. What does hold up is a related tendency, the Ovsiankina effect: people tend to go back and resume tasks that were interrupted.",
+  "technical_definition": "Zeigarnik effect: superior recall of interrupted relative to completed tasks. Ovsiankina effect: the tendency to spontaneously resume interrupted tasks. A meta-analysis (Ghibellini & Meier, 2025) found no memory advantage for unfinished tasks but a general tendency to resume them.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Unfinished goals seem to stay active in the mind. In experiments by Masicampo and Baumeister, unfinished goals caused intrusive thoughts and made goal-related words more accessible, and these effects disappeared when people made a specific plan for finishing the goal. Whether that activation actually improves memory for the task is a different question, and there the evidence is weak: the memory advantage has proven hard to replicate and may depend on things like the experimenter's authority and how involved people are in the task.",
+  "sources": [
+   "10.1037/a0024192",
+   "10.1057/s41599-025-05000-w"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1007/bf02409755",
+  "headline": "The waiter who forgot paid bills",
+  "who_when": "Bluma Zeigarnik, working in Kurt Lewin's group in Berlin; published in Psychologische Forschung, 1927",
+  "what_they_did": "Participants worked on a series of small tasks; some were interrupted before completion. Afterwards they were asked to recall the tasks.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract; German original): participants recalled interrupted tasks more often than completed ones. The popular origin story about waiters remembering unpaid orders is also unverified."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything in this block: design, the recall ratio and the waiter anecdote must be checked in the 1927 original or a scholarly history such as MacLeod (2020)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1057/s41599-025-05000-w",
+   "short_name": "The meta-analysis",
+   "who_when": "Ghibellini & Meier, Humanities and Social Sciences Communications, 2025",
+   "setting": "Experimental studies of task interruption",
+   "design": "Meta-analysis of Zeigarnik (recall) and Ovsiankina (resumption) studies",
+   "finding": "No memory advantage for unfinished tasks, but a general tendency to resume them; the Zeigarnik effect may depend on situational factors (e.g. experimenter authority, task involvement) that were more common historically.",
+   "why_it_matters_for_readers": "Overturns one of pop psychology's favourite 'facts'."
+  },
+  {
+   "doi": "10.1177/17470218241269310",
+   "short_name": "Large anagram study",
+   "who_when": "Ghibellini & Meier, Quarterly Journal of Experimental Psychology, 2025",
+   "setting": "Online/lab anagram task",
+   "design": "Over 1,000 adults solved 12 anagrams; unsolved ones were shown the solution after 60 seconds; free recall measured",
+   "finding": "Overall, people recalled more unsolved than solved anagrams, but only those high in 'hope of success' showed a greater tendency to remember unsolved ones.",
+   "why_it_matters_for_readers": "Any memory advantage may depend on personality and on how much people care about succeeding."
+  },
+  {
+   "doi": "10.1037/a0024192",
+   "short_name": "Making a plan quiets the mind",
+   "who_when": "Masicampo & Baumeister, Journal of Personality and Social Psychology, 2011",
+   "setting": "Laboratory",
+   "design": "Several studies activating unfulfilled goals, with or without a chance to make specific plans",
+   "finding": "Unfinished goals caused intrusive thoughts, higher accessibility of goal-related words and poorer performance on an unrelated anagram task; making specific plans eliminated these effects.",
+   "why_it_matters_for_readers": "If an unfinished task is nagging at you, writing down a plan may be enough to let it go."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis found no memory advantage for unfinished tasks, but a general tendency to resume them",
+   "doi": "10.1057/s41599-025-05000-w",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a study of more than 1,000 adults solving 12 anagrams, only people high in 'hope of success' showed a greater tendency to remember the unsolved ones",
+   "doi": "10.1177/17470218241269310",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People are high in 'hope of success' (achievement motivation)",
+    "doi": "10.1177/17470218241269310",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Possibly when the experimenter has authority, the task is demanding and people are highly involved (proposed explanations, not yet tested directly)",
+    "doi": "10.1057/s41599-025-05000-w",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "In general: the memory advantage did not survive meta-analysis",
+    "doi": "10.1057/s41599-025-05000-w",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People make a specific plan for the unfinished goal, which removes intrusive thoughts and interference",
+    "doi": "10.1037/a0024192",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "We remember unfinished tasks better than finished ones (the Zeigarnik effect is a solid fact).",
+   "reality": "A recent meta-analysis found no memory advantage for unfinished tasks; the memory advantage has proven particularly hard to replicate.",
+   "doi": "10.1057/s41599-025-05000-w",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Cliffhangers and 'incomplete profile' nags work because of the Zeigarnik memory effect.",
+   "reality": "If they work, the better-supported explanation is the tendency to resume interrupted tasks (Ovsiankina effect), not superior memory. No commerce test of either was found.",
+   "doi": "10.1057/s41599-025-05000-w",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Wanting to finish a TV series after a cliffhanger",
+   "Going back to a half-done crossword",
+   "An unfinished email nagging at you at bedtime"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; not tested in a commerce study in this record",
+  "points": [
+   "'Your profile is 70% complete' prompts",
+   "'Pick up where you left off' buttons",
+   "Episode cliffhangers and auto-play"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance; the planning tip is based on Masicampo & Baumeister (2011), other tips are untested",
+  "tips": [
+   "If an unfinished task keeps intruding, write a specific plan for when and how you'll finish it.",
+   "Ask whether 'finishing' a profile or checklist benefits you or the company."
+  ],
+  "evidence_note": "The planning study was a lab study about intrusive thoughts, not about resisting marketing prompts."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Completion prompts are mostly benign; auto-play designed to exploit the urge to resume can contribute to overuse.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: Tier 1 evidence exists, but the meta-analysis (Ghibellini & Meier 2025) found no memory advantage for unfinished tasks, and replications are mixed (Ghibellini & Meier 2025 QJEP: effect only in people high in hope of success). The resumption tendency (Ovsiankina) is supported by the same meta-analysis. Not D because no single registered replication report was found.",
+  "grade_for_readers": "The famous memory version is not supported; the urge to go back to interrupted tasks is.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "strict rubric; meta-analysis null for memory, positive for resumption"
+   }
+  ],
+  "meta_analyses": [
+   "10.1057/s41599-025-05000-w"
+  ],
+  "replications": [
+   "10.1177/17470218241269310"
+  ],
+  "open_questions": [
+   "Does the resumption tendency translate into measurable effects on real-world behaviour such as app use or purchases?",
+   "Which situational factors, if any, restore the memory advantage?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1007/bf02409755",
+   "apa": "Zeigarnik, B. (1927). Das Behalten erledigter und unerledigter Handlungen [part III of 'Untersuchungen zur Handlungs- und Affektpsychologie', ed. K. Lewin]. Psychologische Forschung, 9(1), 1–85.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "Crossref lists Kurt Lewin (series editor) as author and the series title; Zeigarnik authorship and part title are from memory and must be confirmed"
+  },
+  {
+   "doi": "10.1007/bf00410261",
+   "apa": "Ovsiankina, M. (1928). Die Wiederaufnahme unterbrochener Handlungen [in 'Untersuchungen zur Handlungs- und Affektpsychologie']. Psychologische Forschung, 11(1), 302–379.",
+   "tier": 1,
+   "role": "origin (resumption effect)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "Crossref title is the series title; part title from memory"
+  },
+  {
+   "doi": "10.1057/s41599-025-05000-w",
+   "apa": "Ghibellini, R., & Meier, B. (2025). Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications, 12(1).",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/17470218241269310",
+   "apa": "Ghibellini, R., & Meier, B. (2025). Hope of success relates to the memory for unsolved compared to solved anagrams. Quarterly Journal of Experimental Psychology, 78(7), 1274–1279.",
+   "tier": 1,
+   "role": "replication (large sample)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0024192",
+   "apa": "Masicampo, E. J., & Baumeister, R. F. (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. Journal of Personality and Social Psychology, 101(4), 667–683.",
+   "tier": 1,
+   "role": "mechanism (goal activation)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jesp.2010.10.011",
+   "apa": "Masicampo, E., & Baumeister, R. F. (2011). Unfulfilled goals interfere with tasks that require executive functions. Journal of Experimental Social Psychology, 47(2), 300–311.",
+   "tier": 1,
+   "role": "related experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified; no abstract"
+  },
+  {
+   "doi": "10.3758/s13421-020-01033-5",
+   "apa": "MacLeod, C. M. (2020). Zeigarnik and von Restorff: The memory effects and the stories behind them. Memory & Cognition, 48(6), 1073–1088.",
+   "tier": 1,
+   "role": "historical review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not yet read"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1057/s41599-025-05000-w",
+   "why": "Open-access meta-analysis"
+  },
+  {
+   "doi": "10.3758/s13421-020-01033-5",
+   "why": "Open-access history of the Zeigarnik effect and the story behind it"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Confirm Zeigarnik (1927) bibliographic details: Crossref record for 10.1007/bf02409755 lists Kurt Lewin and the series title; confirm Zeigarnik as author of part III and the page range",
+   "Confirm Ovsiankina (1928) part title and that 10.1007/bf00410261 is her article",
+   "Classic-study content (design, recall ratio, waiter anecdote) is unverified-memory: check against the original or MacLeod (2020, open access)",
+   "Triage listed the meta-analysis as Ghibellini & Meier (2023); the verified publication is 2025 (Humanities and Social Sciences Communications, 12)",
+   "Read Ghibellini & Meier (2025) full text for the pooled effect sizes before quoting numbers"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

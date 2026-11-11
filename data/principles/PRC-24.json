@@ -1,0 +1,262 @@
+{
+ "id": "PRC-24",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Paying Not to Go to the Gym",
+  "display_subtitle": "Why we buy memberships for the person we hope to become",
+  "scientific_name": "Overconfidence in contract choice (projection of future usage)",
+  "aliases": [
+   "paying not to go to the gym",
+   "overestimating future usage",
+   "naive present bias in contracts",
+   "contract-choice overconfidence"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing tactics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-23",
+    "name": "Flat-rate bias",
+    "relationship": "Overestimating usage favours flat-rate plans."
+   },
+   {
+    "id": "PRC-09",
+    "name": "Payment depreciation",
+    "relationship": "Prepaid memberships lose their pull over time."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We sign up for the gym membership our future, disciplined selves would use, then pay for visits we never make.",
+  "plain_definition": "When people choose a contract, they tend to overestimate how often they'll use it. In a famous study of three US gyms, members on monthly contracts paid more per visit than they would have with a 10-visit pass and were slow to cancel. People also over-predict future attendance when asked directly.",
+  "technical_definition": "Consumers choosing among contracts overestimate future usage (and future self-control), leading them to choose contracts, such as flat-fee memberships, that cost more than alternatives given their realised usage, and to delay cancellation.",
+  "word_count_target": 1300
+ },
+ "why_it_happens": {
+  "explanation": "The leading explanation is overconfidence about future self-control or efficiency: people partly naive about their present bias expect to go more than they will, and also overestimate how promptly they'll cancel auto-renewing contracts.",
+  "sources": [
+   "10.1257/aer.96.3.694",
+   "10.1287/mnsc.2014.2091"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1257/aer.96.3.694",
+  "headline": "Paying not to go to the gym",
+  "who_when": "Stefano DellaVigna and Ulrike Malmendier, American Economic Review, 2006",
+  "what_they_did": "Analysed contract choices and day-to-day attendance of 7,752 members of three US health clubs over three years.",
+  "what_they_found": [
+   "Members choosing a flat monthly fee of over $70 attended on average 4.3 times a month, paying more than $17 per expected visit when a 10-visit pass cost $10 per visit.",
+   "On average these users forgo savings of $600 during their membership.",
+   "Monthly members were 17 percent more likely than annual members to stay enrolled beyond a year.",
+   "Overconfidence about future self-control or efficiency is the leading explanation."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.2014.2091",
+   "short_name": "Over-predicting attendance",
+   "who_when": "Acland & Levy, Management Science, 2015",
+   "setting": "Gym-attendance incentive experiment",
+   "design": "Field intervention plus elicited predictions of future attendance",
+   "finding": "Subjects greatly over-predicted their future attendance, consistent with partial naiveté about present bias; attendance rose after the intervention (habit formation), which subjects did not predict.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Direct evidence that people overestimate how often they'll go."
+  },
+  {
+   "doi": "10.1016/j.jhealeco.2018.02.010",
+   "short_name": "Incentives for new gym members",
+   "who_when": "Carrera, Royer, Stehr & Sydnor, Journal of Health Economics, 2018",
+   "setting": "New gym members",
+   "design": "No abstract available",
+   "finding": "UNVERIFIED (no abstract available). Title indicates a field experiment on financial incentives for new gym members.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Read before use."
+  },
+  {
+   "doi": "10.1509/jmkr.37.4.397.18788",
+   "short_name": "Usage estimation model",
+   "who_when": "Nunes, Journal of Marketing Research, 2000",
+   "setting": "Consumer studies",
+   "design": "Descriptive model",
+   "finding": "Consumers habitually overestimate the likelihood of using enough to justify a flat fee.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The same overestimation in marketing research."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "7,752 gym members tracked over three years",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Members on a $70+ monthly contract attended 4.3 times a month, paying over $17 per expected visit vs. $10 with a 10-visit pass",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "On average, these members forgo $600 in savings over their membership",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Monthly members were 17 percent more likely than annual members to stay enrolled beyond one year",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Contracts renew automatically (cancellation delays)",
+    "doi": "10.1257/aer.96.3.694",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People are asked to predict future attendance in advance",
+    "doi": "10.1287/mnsc.2014.2091",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": []
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People who buy gym memberships are just lazy.",
+   "reality": "The evidence points to overconfidence about future self-control: people expect to go much more than they do.",
+   "doi": [
+    "10.1257/aer.96.3.694",
+    "10.1287/mnsc.2014.2091"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "January gym sign-ups",
+   "Language-app annual plans",
+   "Unused magazine and streaming subscriptions"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Flat monthly memberships with automatic renewal",
+   "Annual plans that rely on breakage (paid but unused capacity)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Start with a pay-per-visit or short trial and track actual use for a month.",
+   "Set a calendar reminder before renewal dates."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Memberships are lawful; auto-renewal with hard cancellation is a growing regulatory concern (see subscription-trap entries). Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies: a large field dataset (DellaVigna & Malmendier 2006, 7,752 members) and a field experiment showing over-prediction (Acland & Levy 2015). Not A: only one large-scale study of contract choice itself; the Carrera et al. (2018) field experiment could not be verified from an abstract.",
+  "grade_for_readers": "Strong evidence from real gym data; the general pattern needs more large studies outside gyms.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "one large field study + one field experiment verified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1287/mnsc.2014.2091"
+  ],
+  "open_questions": [
+   "Does the pattern hold in other subscription markets with modern cancellation rules?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "apa": "Della Vigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review, 96(3), 694–719.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2014.2091",
+   "apa": "Acland, D., & Levy, M. R. (2015). Naiveté, Projection Bias, and Habit Formation in Gym Attendance. Management Science, 61(1), 146–160.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jhealeco.2018.02.010",
+   "apa": "Carrera, M., Royer, H., Stehr, M., & Sydnor, J. (2018). Can financial incentives help people trying to establish new habits? Experimental evidence with new gym members. Journal of Health Economics, 58, 202–214.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1509/jmkr.37.4.397.18788",
+   "apa": "Nunes, J. C. (2000). A Cognitive Model of People's Usage Estimations. Journal of Marketing Research, 37(4), 397–409.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "why": "Open-access classic study"
+  },
+  {
+   "doi": "10.1287/mnsc.2014.2091",
+   "why": "Open-access field experiment"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Carrera et al. (2018) full text (open access): check whether it also documents over-prediction",
+   "Search for large-scale replications in subscription data outside gyms; would support an upgrade to A via Route 2"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

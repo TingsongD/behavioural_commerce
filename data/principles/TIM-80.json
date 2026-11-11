@@ -1,0 +1,217 @@
+{
+ "id": "TIM-80",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The End-of-History Illusion",
+  "display_subtitle": "Why we think we've finished changing",
+  "scientific_name": "End-of-history illusion",
+  "aliases": [
+   "end of history illusion"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Predicting the future self",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-24",
+    "name": "Projection bias",
+    "relationship": "Assuming future preferences will match current ones; the end-of-history illusion is about the whole self."
+   },
+   {
+    "id": "EMO-80",
+    "name": "Impact bias",
+    "relationship": "Another error in forecasting our future selves."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "At every age, people admit they changed a lot in the past decade but predict they will change little in the next.",
+  "plain_definition": "Ask people how much their personality, values and tastes changed over the last ten years, and they say: a lot. Ask how much they will change in the next ten, and they say: not much. Everyone seems to feel they have just become their final self, and they pay for it.",
+  "technical_definition": "The tendency for people of all ages to underestimate how much their personalities, values and preferences will change in the future, relative to how much they report having changed in the past (Quoidbach, Gilbert & Wilson, 2013).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Remembering how we have changed is easy; imagining how we will change is hard. Because future change is hard to picture, people may mistake that difficulty for evidence that little change will happen.",
+  "sources": [
+   "10.1126/science.1229294"
+  ],
+  "provenance": "editorial"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.1229294",
+  "headline": "19,000 people predict their future selves",
+  "who_when": "Quoidbach, Gilbert & Wilson, Science, 2013",
+  "what_they_did": "Jordi Quoidbach, Daniel Gilbert and Timothy Wilson measured the personalities, values and preferences of more than 19,000 people aged 18 to 68 and asked them how much they had changed in the past decade or would change in the next.",
+  "what_they_found": [
+   "Young, middle-aged and older people all believed they had changed a lot in the past but would change relatively little in the future.",
+   "The illusion had practical consequences: people overpaid for future opportunities to indulge their current preferences."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The overpayment study (reportedly concert tickets for a current versus former favourite band) needs full-text confirmation."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1126/science.1229294",
+   "short_name": "Paying for your current self",
+   "who_when": "Quoidbach, Gilbert & Wilson, Science, 2013",
+   "setting": "Online participants",
+   "design": "Willingness-to-pay study",
+   "finding": "People overpaid for future opportunities to indulge their current preferences.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "We buy for the person we are now, not the person we will be."
+  },
+  {
+   "doi": "10.1016/j.jrp.2019.103869",
+   "short_name": "Life satisfaction over three waves",
+   "who_when": "Harris & Busseri, Journal of Research in Personality, 2019",
+   "setting": "Longitudinal study",
+   "design": "Three-wave longitudinal design",
+   "finding": "UNVERIFIED (no abstract): tests whether an end-of-history illusion exists for life satisfaction when actual change is measured.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.1016/j.jrp.2020.104013",
+   "short_name": "Reply and debate",
+   "who_when": "Busseri & Harris, Journal of Research in Personality, 2020",
+   "setting": "Journal exchange",
+   "design": "Commentary",
+   "finding": "UNVERIFIED (no abstract): a reply in a debate with Quoidbach, Gilbert and Wilson about life-satisfaction evidence.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Over 19,000 people aged 18 to 68 all predicted less future change than they reported past change",
+   "doi": "10.1126/science.1229294",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Possibly for life satisfaction measured longitudinally (under debate; see outstanding)",
+    "doi": "10.1016/j.jrp.2019.103869",
+    "provenance": "unverified-memory"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The person you are today is basically who you will always be.",
+   "reality": "People at every age report having changed a lot in the past decade, which suggests they will keep changing.",
+   "doi": "10.1126/science.1229294",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Getting a tattoo of a current favourite band",
+   "Buying a long-term membership based on current enthusiasm",
+   "Choosing a career purely on today's interests"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Long lock-in contracts and prepaid packages sold on current enthusiasm",
+   "Note: only the willingness-to-pay finding in Quoidbach et al. (2013) is tested; other points are illustrative"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Prefer flexible or cancellable options when buying for your future self.",
+   "Ask: would I have wanted this ten years ago? If not, will I want it in ten years?"
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Long, hard-to-exit contracts can exploit it; see subscription and auto-renewal entries.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: one large, high-profile study (Science, N > 19,000) supports it, but later longitudinal work on life satisfaction has challenged parts of it in a published debate; no meta-analysis or multi-lab replication found.",
+  "grade_for_readers": "A striking finding from one large study, still being debated.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "C",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1016/j.jrp.2019.103869"
+  ],
+  "open_questions": [
+   "Does the illusion hold when actual future change is measured in the same people?",
+   "How big is the willingness-to-pay effect in real purchases?"
+  ],
+  "disconfirming_searches": [
+   "end of history illusion replication life satisfaction",
+   "Quoidbach Gilbert Wilson reply end of history illusion"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.1229294",
+   "apa": "Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2013). The End of History Illusion. Science, 339(6115), 96–98.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jrp.2019.103869",
+   "apa": "Harris, H., & Busseri, M. A. (2019). Is there an ‘end of history illusion’ for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/j.jrp.2020.104013",
+   "apa": "Busseri, M., & Harris, H. (2020). Life satisfaction and the ‘end of history illusion’: A reply to Quoidbach, Gilbert, and Wilson (2020). Journal of Research in Personality, 88, 104013.",
+   "tier": 1,
+   "role": "critique / reply",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Harris & Busseri (2019) and Busseri & Harris (2020) full texts (no abstracts) and the Quoidbach et al. (2020) reply; summarise the debate accurately",
+   "Confirm the overpayment study design (concert ticket example) in the Science full text",
+   "The mechanism in why_it_happens is editorial; check the authors' own explanation"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

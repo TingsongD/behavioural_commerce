@@ -1,0 +1,276 @@
+{
+ "id": "PER-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Useful and Easy",
+  "display_subtitle": "The two questions behind whether we adopt new technology",
+  "scientific_name": "Technology Acceptance Model",
+  "aliases": [
+   "TAM",
+   "TAM2",
+   "perceived usefulness",
+   "perceived ease of use"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-10",
+    "name": "Theory of Planned Behaviour",
+    "relationship": "TAM is a technology-specific relative of the TPB."
+   },
+   {
+    "id": "CHO-11",
+    "name": "Chunking / progressive disclosure",
+    "relationship": "Design that raises ease of use."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Whether we take up a new app or system depends mostly on two judgments: will it help me, and is it easy to use? Usefulness usually matters more.",
+  "plain_definition": "The Technology Acceptance Model says people adopt technology when they see it as useful and easy to use. In the original studies, usefulness was more strongly linked to usage than ease of use, and ease of use may work mainly by making a system seem more useful. Extensions add social influence and, for online shopping, trust.",
+  "technical_definition": "A model in which perceived usefulness and perceived ease of use are fundamental determinants of user acceptance of information technology (Davis, 1989), extended (TAM2) to explain perceived usefulness and intentions through social influence and cognitive instrumental processes (Venkatesh & Davis, 2000).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "People weigh expected benefits against effort. Davis (1989) found ease of use may be a causal antecedent of usefulness rather than a separate driver; Venkatesh and Davis (2000) added social influence (norms, voluntariness, image) and job relevance.",
+  "sources": [
+   "10.2307/249008",
+   "10.1287/mnsc.46.2.186.11926"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/249008",
+  "headline": "Perceived usefulness and ease of use",
+  "who_when": "Fred Davis, MIS Quarterly, 1989",
+  "what_they_did": "Developed and validated scales for perceived usefulness and ease of use in two studies with 152 users and four applications.",
+  "what_they_found": [
+   "Usefulness correlated with self-reported current usage (r = .63) and predicted future usage (r = .85).",
+   "Ease of use correlated with current (r = .45) and future usage (r = .59).",
+   "Usefulness had a significantly greater correlation with usage than ease of use."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.46.2.186.11926",
+   "short_name": "Four field studies",
+   "who_when": "Venkatesh & Davis, Management Science, 2000",
+   "setting": "Four organisations",
+   "design": "Longitudinal field data (N = 156) across voluntary and mandatory systems",
+   "finding": "TAM2 accounted for 40%–60% of the variance in usefulness perceptions and 34%–52% in usage intentions; social influence and cognitive instrumental processes both mattered.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the model in real workplaces over time."
+  },
+  {
+   "doi": "10.2307/30036519",
+   "short_name": "Online shopping",
+   "who_when": "Gefen, Karahanna & Straub, MIS Quarterly, 2003",
+   "setting": "Experienced repeat online shoppers",
+   "design": "Integrated trust and TAM model",
+   "finding": "Online purchase intentions depended on both TAM beliefs (usefulness, ease of use) and trust in the e-vendor; consumer trust was as important as the TAM factors (abstract truncated).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "TAM applied to e-commerce."
+  },
+  {
+   "doi": "10.1016/j.im.2006.05.003",
+   "short_name": "Meta-analysis",
+   "who_when": "King & He, Information & Management, 2006",
+   "setting": "Meta-analysis",
+   "design": "Meta-analysis of TAM studies",
+   "finding": "UNVERIFIED (no abstract available).",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1016/s0378-7206(01)00143-4",
+   "short_name": "A critical review",
+   "who_when": "Legris, Ingham & Collerette, Information & Management, 2003",
+   "setting": "Critical review",
+   "design": "Review of TAM research",
+   "finding": "UNVERIFIED (no abstract available): commonly cited for the criticism that TAM explains only part of usage variance and relies on self-reports.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Usefulness correlated r = .63 with current usage and r = .85 with predicted future usage (152 users)",
+   "doi": "10.2307/249008",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "TAM2 explained 40%–60% of variance in usefulness perceptions and 34%–52% in usage intentions across four organisations",
+   "doi": "10.1287/mnsc.46.2.186.11926",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Usefulness is high: it correlated more strongly with usage than ease of use",
+    "doi": "10.2307/249008",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Social influence processes (subjective norm, image) are present",
+    "doi": "10.1287/mnsc.46.2.186.11926",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Ease of use alone: it may act mainly through perceived usefulness",
+    "doi": "10.2307/249008",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Making an app easier to use is the key to adoption.",
+   "reality": "In the original studies usefulness was more strongly related to usage than ease of use.",
+   "doi": "10.2307/249008",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Sticking with a clunky banking app because it's the only way to do something you need",
+   "Dropping a slick app that doesn't do much"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Onboarding that demonstrates usefulness first (illustrative)",
+   "Building trust signals into online shops (Gefen et al. 2003)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether a new subscription app actually solves a problem you have."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; no specific regulatory issues.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies including longitudinal field studies (Davis 1989; Venkatesh & Davis 2000; Gefen et al. 2003) and a meta-analysis (King & He 2006, unverified). Not A: evidence relies largely on self-reported intentions and usage.",
+  "grade_for_readers": "Robust as a prediction model, though mostly based on self-reports.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.im.2006.05.003"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How well does TAM predict objectively logged usage?",
+   "Does it still apply to AI tools?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/249008",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Davis, F. D. (1989). Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology. MIS Quarterly, 13(3), 319–340.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.46.2.186.11926",
+   "tier": 1,
+   "role": "field studies",
+   "apa": "Venkatesh, V., & Davis, F. D. (2000). A Theoretical Extension of the Technology Acceptance Model: Four Longitudinal Field Studies. Management Science, 46(2), 186–204.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/30036519",
+   "tier": 1,
+   "role": "commerce application",
+   "apa": "Gefen, D., Karahanna, E., & Straub, D. W. (2003). Trust and TAM in Online Shopping: An Integrated Model1. MIS Quarterly, 27(1), 51–90.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.im.2006.05.003",
+   "tier": 1,
+   "role": "meta-analysis",
+   "status": "finding unverified",
+   "apa": "King, W. R., & He, J. (2006). A meta-analysis of the technology acceptance model. Information & Management, 43(6), 740–755.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0378-7206(01)00143-4",
+   "tier": 1,
+   "role": "critique",
+   "status": "finding unverified",
+   "apa": "Legris, P., Ingham, J., & Collerette, P. (2003). Why do people use information technology? A critical review of the technology acceptance model. Information & Management, 40(3), 191–204.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.2307/249008",
+   "why": "Open-access original"
+  },
+  {
+   "doi": "10.1287/mnsc.46.2.186.11926",
+   "why": "Open-access TAM2"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read King & He (2006) and Legris et al. (2003) full texts",
+   "Gefen et al. (2003) abstract truncated: confirm trust finding from full text"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

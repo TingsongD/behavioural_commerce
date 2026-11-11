@@ -1,0 +1,304 @@
+{
+ "id": "HEU-85",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Mozart Effect",
+  "display_subtitle": "Does classical music make you smarter?",
+  "scientific_name": "Mozart effect",
+  "aliases": [
+   "Mozart effect on spatial reasoning",
+   "music-listening IQ boost"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Myths and debunked claims",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "EMO-06",
+    "name": "Arousal effects",
+    "relationship": "The best explanation for the short-lived boost is arousal and mood, not Mozart."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A short-lived lab finding about spatial puzzles turned into a global belief that Mozart makes babies smarter.",
+  "plain_definition": "In 1993 a short report suggested that students did slightly better on spatial tasks after listening to a Mozart sonata. Later studies often failed to find the effect, and when they did, it appeared to come from being in a good, alert mood. Any music or story people enjoy can do the same.",
+  "technical_definition": "The claimed short-term enhancement of spatial-temporal reasoning after listening to a Mozart piano sonata (Rauscher, Shaw & Ky, 1993), later attributed to arousal and mood or to preference.",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Enjoyable, energetic music raises arousal and improves mood, which can briefly help performance. When arousal and mood are controlled statistically the 'Mozart effect' disappears, and a story people like works as well as music.",
+  "sources": [
+   "10.1111/1467-9280.00345",
+   "10.1111/1467-9280.00170"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1038/365611a0",
+  "headline": "A one-page letter in Nature",
+  "who_when": "Rauscher, Shaw & Ky, Nature, 1993",
+  "what_they_did": "Frances Rauscher, Gordon Shaw and Catherine Ky had students listen to a Mozart sonata, relaxation instructions or silence before spatial reasoning tasks.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): a short-lived improvement in spatial reasoning after Mozart, often reported as about 8 to 9 IQ points lasting 10–15 minutes."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All details: no abstract. Confirm what was measured before quoting any number."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/1467-9280.00169",
+   "short_name": "Failure to replicate",
+   "who_when": "Steele, Bass & Crook, Psychological Science, 1999",
+   "setting": "Laboratory",
+   "design": "Replication following the original authors' procedural instructions",
+   "finding": "Produced neither a statistically significant Mozart effect nor an effect size of practical significance, consistent with other labs' failures.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Even following the original recipe, the effect did not appear."
+  },
+  {
+   "doi": "10.1111/1467-9280.00170",
+   "short_name": "An artefact of preference",
+   "who_when": "Nantais & Schellenberg, Psychological Science, 1999",
+   "setting": "Laboratory",
+   "design": "Two experiments comparing music, a narrated story and silence",
+   "finding": "The music advantage disappeared when the control condition was a narrated story; performance followed listeners' preference.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "It is enjoyment that matters, not Mozart."
+  },
+  {
+   "doi": "10.1111/1467-9280.00345",
+   "short_name": "Arousal and mood",
+   "who_when": "Thompson, Schellenberg & Husain, Psychological Science, 2001",
+   "setting": "Laboratory",
+   "design": "Mozart vs a slow, sad Albinoni piece vs silence",
+   "finding": "Only the pleasant, energetic Mozart improved spatial performance; when arousal and mood differences were held constant, the effect disappeared.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Upbeat music can perk you up briefly; it does not raise intelligence."
+  },
+  {
+   "doi": "10.1016/j.intell.2010.03.001",
+   "short_name": "Mozart effect – Shmozart effect",
+   "who_when": "Pietschnig, Voracek & Formann, Intelligence, 2010",
+   "setting": "Studies of music and spatial task performance",
+   "design": "Meta-analysis",
+   "finding": "UNVERIFIED (no abstract): reported to find small effects driven largely by the original lab, with publication bias.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.1038/s41598-023-30206-w",
+   "short_name": "Mozart and epilepsy",
+   "who_when": "Oberleiter & Pietschnig, Scientific Reports, 2023",
+   "setting": "Medical studies of Mozart KV448",
+   "design": "Multiverse meta-analysis (k = 8, N = 207)",
+   "finding": "Non-significant trivial-to-small summary effects (g from 0.09 to 0.43), likely inflated; little reason to suspect a specific Mozart effect on epilepsy.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The myth has spread into medicine, and the evidence there is weak too."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A multiverse meta-analysis of Mozart and epilepsy found non-significant, trivial-to-small effects (g from 0.09 to 0.43)",
+   "doi": "10.1038/s41598-023-30206-w",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The music is pleasant and energetic, raising arousal and mood",
+    "doi": "10.1111/1467-9280.00345",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Listeners prefer the music to the control condition",
+    "doi": "10.1111/1467-9280.00170",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Arousal and mood are controlled",
+    "doi": "10.1111/1467-9280.00345",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The comparison is an enjoyable story instead of silence",
+    "doi": "10.1111/1467-9280.00170",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Independent labs follow the original procedure",
+    "doi": "10.1111/1467-9280.00169",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Playing Mozart to babies makes them smarter.",
+   "reality": "The original claim concerned a brief effect on spatial tasks in college students; replications failed or traced any boost to arousal and mood.",
+   "doi": "10.1111/1467-9280.00345",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Mozart's music has special healing effects for epilepsy.",
+   "reality": "A multiverse meta-analysis found non-significant, likely inflated effects and concluded there is little reason to suspect a specific Mozart effect.",
+   "doi": "10.1038/s41598-023-30206-w",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Baby genius' CDs and videos",
+   "Playing classical music while studying for an exam"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Products marketed with 'Mozart effect' brain-boosting claims",
+   "Note: no Tier 1 study here tests sales or marketing effects"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Be sceptical of products promising to raise intelligence with music.",
+   "If music helps you study, it is probably mood: choose what you enjoy."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Selling products on the back of the Mozart effect can mislead parents; claims of cognitive benefit may fall under advertising-standards rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: the original effect has supporting studies, but independent replications failed and controlled studies show it disappears when arousal, mood or preference are accounted for. No single large preregistered replication found, so D is not applied.",
+  "grade_for_readers": "A myth: the small, brief lab effect is explained by mood and arousal.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "C",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.intell.2010.03.001",
+   "10.1038/s41598-023-30206-w"
+  ],
+  "replications": [
+   "10.1111/1467-9280.00169",
+   "10.1111/1467-9280.00170",
+   "10.1111/1467-9280.00345"
+  ],
+  "open_questions": [
+   "Does any music-specific effect remain in large preregistered tests?"
+  ],
+  "disconfirming_searches": [
+   "Mozart effect meta-analysis spatial",
+   "Mozart effect failure to replicate"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1038/365611a0",
+   "apa": "Rauscher, F. H., Shaw, G. L., & Ky, C. N. (1993). Music and spatial task performance. Nature, 365(6447), 611–611.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/1467-9280.00169",
+   "apa": "Steele, K. M., Bass, K. E., & Crook, M. D. (1999). The Mystery of the Mozart Effect: Failure to Replicate. Psychological Science, 10(4), 366–369.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/1467-9280.00170",
+   "apa": "Nantais, K. M., & Schellenberg, E. G. (1999). The Mozart Effect: An Artifact of Preference. Psychological Science, 10(4), 370–373.",
+   "tier": 1,
+   "role": "critique / replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/1467-9280.00345",
+   "apa": "Thompson, W. F., Schellenberg, E. G., & Husain, G. (2001). Arousal, Mood, and The Mozart Effect. Psychological Science, 12(3), 248–251.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.intell.2010.03.001",
+   "apa": "Pietschnig, J., Voracek, M., & Formann, A. K. (2010). Mozart effect–Shmozart effect: A meta-analysis. Intelligence, 38(3), 314–323.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/23608",
+   "apa": "Chabris, C. F. (1999). Prelude or requiem for the ‘Mozart effect’? Nature, 400(6747), 826–827.",
+   "tier": 1,
+   "role": "meta-analysis / critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/s41598-023-30206-w",
+   "apa": "Oberleiter, S., & Pietschnig, J. (2023). Unfounded authority, underpowered studies, and non-transparent reporting perpetuate the Mozart effect myth: a multiverse meta-analysis. Scientific Reports, 13(1).",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1038/s41598-023-30206-w",
+   "why": "Open-access modern meta-analysis on medical Mozart claims"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Rauscher et al. (1993): no abstract; confirm procedure and size of effect before quoting",
+   "Pietschnig et al. (2010) and Chabris (1999): no abstracts; read for summary effect sizes",
+   "Confirm whether a large preregistered replication exists (none found)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

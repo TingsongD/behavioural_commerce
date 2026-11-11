@@ -1,0 +1,292 @@
+{
+ "id": "CHO-10",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Keep It Simple",
+  "display_subtitle": "Plainer letters and shorter forms get more people to act",
+  "scientific_name": "Simplification",
+  "aliases": [
+   "information simplification",
+   "plain language",
+   "reducing complexity"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Choice architecture",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CHO-04",
+    "name": "Friction",
+    "relationship": "Complexity is a form of friction."
+   },
+   {
+    "id": "CHO-06",
+    "name": "Salience",
+    "relationship": "Simplified messages often also make the key benefit more salient."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Cutting jargon and clutter from a letter can get thousands more people to claim money they're owed, but it can't fix everything.",
+  "plain_definition": "Simplification means making information and forms easier to understand: shorter, plainer, with the key point up front. In large field experiments, simpler mailings increased claims and registrations, though not always the final outcome.",
+  "technical_definition": "Reducing the informational complexity of a communication or process (length, jargon, number of steps) to increase comprehension and take-up.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Low awareness, confusion and the effort of understanding complex documents stop people acting. In an IRS experiment, simplification and making the benefit salient raised claiming, whereas trying to reduce perceived stigma or audit fears did not, suggesting confusion, not stigma, was the main barrier.",
+  "sources": [
+   "10.1257/aer.20121493"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1257/aer.20121493",
+  "headline": "The IRS letters",
+  "who_when": "Saurabh Bhargava & Dayanand Manoli, American Economic Review, 2015",
+  "what_they_did": "The IRS sent experimental mailings to 35,050 tax filers who had not claimed the Earned Income Tax Credit despite an initial notice, varying simplicity and content.",
+  "what_they_found": [
+   "Receiving any mailing, a simplified mailing, and a mailing that made the benefit more salient all led to substantial additional claiming.",
+   "Attempts to reduce perceived stigma, application costs or audit fears did not.",
+   "The study points to low awareness and informational complexity as reasons for low take-up."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact claiming rates by letter version"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1017/bpp.2022.1",
+   "short_name": "California scholarships",
+   "who_when": "Linos, Reddy & Rothstein, Behavioural Public Policy, 2024",
+   "setting": "High-school seniors in California",
+   "design": "Two large-scale field experiments (N = 265,570)",
+   "finding": "Simplified communication increased scholarship registrations by 9% and belonging messages by 11%, but neither changed whether students ultimately received the scholarship; a simplified letter that also made cost comparisons salient raised enrolment in the lowest net-cost option by 10.4%.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "+9% registrations from simplified communication",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Simplification moves the first step more reliably than the final outcome."
+  },
+  {
+   "doi": "10.1257/pol.20200603",
+   "short_name": "When letters don't work",
+   "who_when": "Linos, Prohofsky, Ramesh, Rothstein & Unrath, American Economic Journal: Economic Policy, 2022",
+   "setting": "Low-income Californians who did not file tax returns",
+   "design": "Six pre-registered large-scale field experiments (N = 1 million)",
+   "finding": "Varying content, design, messenger and mode of messages produced no evidence of any effect on filing or claiming the EITC.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Simplified outreach cannot overcome every barrier, especially for people outside the system."
+  },
+  {
+   "doi": "10.1002/pam.70005",
+   "short_name": "Systematic review of take-up nudges",
+   "who_when": "Daigneault et al., Journal of Policy Analysis and Management, 2025",
+   "setting": "93 interventions from 35 field-experiment studies",
+   "design": "Systematic review (no meta-analysis because of heterogeneity)",
+   "finding": "Most studies reported positive effects on take-up but not on applications; providing and framing information, and providing assistance, stood out.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Puts single studies in context."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "An IRS field experiment mailed 35,050 tax filers who had missed a benefit; simplified and more salient letters led to substantial additional claiming",
+   "doi": "10.1257/aer.20121493",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Simplifying scholarship communication raised registrations by 9% across experiments with 265,570 students, but did not change scholarship receipt",
+   "doi": "10.1017/bpp.2022.1",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Six pre-registered experiments with 1 million households found no evidence that behaviourally designed letters increased EITC claims among non-filers",
+   "doi": "10.1257/pol.20200603",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People are already in the system (tax filers who missed a credit)",
+    "doi": "10.1257/aer.20121493",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Simplification is combined with salient cost comparisons",
+    "doi": "10.1017/bpp.2022.1",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Target households do not file tax returns at all",
+    "doi": "10.1257/pol.20200603",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The outcome is the final step (receiving aid) rather than registration",
+    "doi": "10.1017/bpp.2022.1",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Messages target stigma or perceived audit risk",
+    "doi": "10.1257/aer.20121493",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A better-designed letter can fix low take-up.",
+   "reality": "Six pre-registered experiments with 1 million households found no effect of behaviourally designed letters on EITC claiming among non-filers.",
+   "doi": "10.1257/pol.20200603",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "One-page summaries of insurance policies",
+   "Plain-language terms and conditions",
+   "Pre-filled tax returns"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Shorter checkout forms and plain-language plan descriptions (illustrative; commerce tests not found)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If a document is confusing, ask for a plain summary; confusion is a signal, not your fault.",
+   "For benefits and rebates, look for help services rather than relying on mailings."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Simplification is generally benign. Over-simplification can hide important terms.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent large field experiments support it (Bhargava & Manoli 2015; Linos et al. 2024). Not A: a set of six pre-registered field experiments (Linos et al. 2022, N = 1 million) found no effect of low-touch outreach for non-filers, and effects often stop at the first step.",
+  "grade_for_readers": "Reliable for getting people to take a first step; weaker for final outcomes.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "null pre-registered field results limit the A grade"
+   }
+  ],
+  "meta_analyses": [
+   "10.1002/pam.70005"
+  ],
+  "replications": [
+   "10.1017/bpp.2022.1",
+   "10.1257/pol.20200603"
+  ],
+  "open_questions": [
+   "Why do simplified letters move registration but not final receipt?",
+   "Does simplification work in commerce settings (contracts, plan choice) as it does in public programmes?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1257/aer.20121493",
+   "apa": "Bhargava, S., & Manoli, D. (2015). Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment. American Economic Review, 105(11), 3489–3529.",
+   "tier": 1,
+   "role": "origin (field experiment)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qjs017",
+   "apa": "Bettinger, E. P., Long, B. T., Oreopoulos, P., & Sanbonmatsu, L. (2012). The Role of Application Assistance and Information in College Decisions: Results from the H&R Block Fafsa Experiment*. The Quarterly Journal of Economics, 127(3), 1205–1242.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/bpp.2022.1",
+   "apa": "Linos, E., Reddy, V., & Rothstein, J. (2024). Demystifying college costs: how nudges can and can't help. Behavioural Public Policy, 8(3), 497–518.",
+   "tier": 1,
+   "role": "field experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/pol.20200603",
+   "apa": "Linos, E., Prohofsky, A., Ramesh, A., Rothstein, J., & Unrath, M. (2022). Can Nudges Increase Take-Up of the EITC? Evidence from Multiple Field Experiments. American Economic Journal: Economic Policy, 14(4), 432–452.",
+   "tier": 1,
+   "role": "critique (pre-registered null field experiments)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/pam.70005",
+   "apa": "Daigneault, P., Ouimet, M., Fortier‐Chouinard, A., Tadida, E. Z. N., & Baby‐Bouchard, A. (2025). How effective are behavioral interventions to increase the take‐up of social benefits? A systematic review of field experiments. Journal of Policy Analysis and Management, 44(3), 997–1059.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3982/ecta18709",
+   "apa": "DellaVigna, S., & Linos, E. (2022). RCTs to Scale: Comprehensive Evidence From Two Nudge Units. Econometrica, 90(1), 81–116.",
+   "tier": 1,
+   "role": "critique (nudges at scale)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/pol.20200603",
+   "why": "Open-access, honest account of nudges that didn't work"
+  },
+  {
+   "doi": "10.1017/bpp.2022.1",
+   "why": "Open-access, shows what simplification can and can't do"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Bhargava & Manoli (2015) for claiming rates by letter version",
+   "Search for commerce tests of simplification (e.g. simplified price plans or contracts)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

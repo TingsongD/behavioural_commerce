@@ -1,0 +1,8 @@
+{
+ "id": "TRU-02",
+ "term": "Risk reversal / guarantees",
+ "decision": "merged",
+ "merged_into": "TRU-03",
+ "reason": "Duplicate/near-duplicate of TRU-03; becomes an alias there",
+ "checked": "2026-11-10"
+}

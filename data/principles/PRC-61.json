@@ -1,0 +1,275 @@
+{
+ "id": "PRC-61",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "The Minimum Payment Trap",
+  "display_subtitle": "How the smallest number on your card statement shapes what you pay",
+  "scientific_name": "Minimum-payment anchoring (credit card minimum payment effect)",
+  "aliases": [
+   "minimum payment anchoring",
+   "minimum repayment anchor",
+   "minimum payment default effect",
+   "credit card minimum payment effect",
+   "autopay-the-minimum"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Personal finance",
+  "family": "Pricing psychology",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "The minimum payment works as an anchor for the repayment."
+   },
+   {
+    "id": "CHO-01",
+    "name": "Default effect",
+    "relationship": "Autopaying the minimum becomes a sticky default."
+   },
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "Paying less now feels better, despite the interest later."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The minimum payment on a credit card statement pulls repayments down towards it, so people pay less and owe more interest.",
+  "plain_definition": "Card statements must show a minimum payment. It was meant to protect people, but it also acts as a suggestion: people who see it tend to pay less than they otherwise would. And once people set up automatic payment of the minimum, they often stop making the occasional bigger payments they made before.",
+  "technical_definition": "Anchoring of credit card repayment amounts on the disclosed minimum payment, and default effects when automatic minimum repayment is chosen, leading to lower repayments and higher interest costs.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "The minimum is the most prominent number on the statement and acts as a psychological anchor (Stewart, 2009). Autopaying the minimum also draws attention away from the balance due, so people neglect larger repayments (Sakaguchi et al., 2022).",
+  "sources": [
+   "10.1111/j.1467-9280.2008.02255.x",
+   "10.1177/00222437211070589"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/j.1467-9280.2008.02255.x",
+  "headline": "The anchor on your statement",
+  "who_when": "Neil Stewart, Psychological Science, 2009",
+  "what_they_did": "A survey of 248 UK credit-card holders plus an experiment that manipulated whether minimum-repayment information was shown.",
+  "what_they_found": [
+   "In the survey, minimum repayment size was strongly correlated with actual repayment size.",
+   "In the experiment, including minimum-repayment information causally lowered repayments."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes in the experiment; the abstract is the introduction of a short report."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/00222437211070589",
+   "short_name": "Autopay the minimum",
+   "who_when": "Sakaguchi, Stewart, Gathergood, Adams, Guttman-Kenney, Hayes & Hunt, Journal of Marketing Research, 2022",
+   "setting": "Detailed UK credit card transaction data plus an experiment",
+   "design": "Field data analysis and an experiment",
+   "finding": "After setting the minimum automatic repayment as the default, people stopped making the occasional larger repayments they made before; about 8% of all interest ever paid was due to this effect. Prompts for full repayment produced large counter-effects in an experiment.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A real-world measure of what the minimum payment costs."
+  },
+  {
+   "doi": "10.1162/rest_a_01264",
+   "short_name": "The debt puzzle",
+   "who_when": "Vihriälä, Review of Economics and Statistics, 2025",
+   "setting": "Households co-holding expensive card debt and cash savings",
+   "design": "Field data and a natural experiment",
+   "finding": "People who regularly paid at or near the minimum accounted for 59% of individual co-holding of high-cost debt and low-yield savings, suggesting anchoring to the minimum contributes to the puzzle.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why people keep paying interest while holding savings."
+  },
+  {
+   "doi": "10.1287/mnsc.2020.01995",
+   "short_name": "Round numbers and the minimum",
+   "who_when": "Sakaguchi, Gathergood & Stewart, Management Science, 2026",
+   "setting": "Credit card repayments",
+   "design": "Natural experiment using minimum payments as a floor",
+   "finding": "Half of manual payments were at a small set of round numbers; when the minimum just ruled out a round number, payments at the next round number jumped by 15%–20%. Rounding-based nudges could deliver interest savings of up to 40%.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Small presentation choices around the minimum have big effects."
+  },
+  {
+   "doi": "10.1016/j.jfineco.2018.09.009",
+   "short_name": "US card data",
+   "who_when": "Keys & Wang, Journal of Financial Economics, 2019",
+   "setting": "US credit card accounts",
+   "design": "Field data (abstract unavailable)",
+   "finding": "UNVERIFIED (no abstract). Commonly reported as showing that a sizeable share of US cardholders anchor on the minimum payment and respond to changes in the minimum formula.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Independent US evidence, needs a full-text check."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "About 8% of all credit card interest ever paid was due to people autopaying only the minimum",
+   "doi": "10.1177/00222437211070589",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Near-minimum payers accounted for 59% of co-holding of card debt and savings",
+   "doi": "10.1162/rest_a_01264",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Half of manual card payments were at a small set of round-number values",
+   "doi": "10.1287/mnsc.2020.01995",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Minimum-payment information is shown at the moment of payment",
+    "doi": "10.1177/00222437211070589",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The minimum is set as an automatic repayment default",
+    "doi": "10.1177/00222437211070589",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "A prompt for full repayment, or asking low payers to pay more, offsets the effect (experiment)",
+    "doi": "10.1177/00222437211070589",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Paying the minimum keeps your card debt under control.",
+   "reality": "Repayments anchored on the minimum are lower and cost more interest; autopaying the minimum accounted for about 8% of all interest paid in UK data.",
+   "doi": "10.1177/00222437211070589",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Paying exactly the minimum because it is the figure on the statement",
+   "Setting up a 'minimum payment' direct debit and forgetting about it",
+   "Paying a round figure just above the minimum"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Card issuers display a minimum payment because regulation requires it; how it is presented is a design choice (illustrative)",
+   "Offering autopay options with the minimum as the first choice (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Set your automatic payment to the full balance or a fixed amount you choose, not the minimum.",
+   "Ignore the minimum when deciding what to pay: start from the full balance and work down.",
+   "If you hold savings and card debt, compare the interest rates."
+  ],
+  "evidence_note": "Sakaguchi et al. (2022) found prompts for full repayment raised payments in an experiment; an unpublished field trial (not cited as Tier 1) found an active-choice nudge did not reduce debt, so treat tips as advice."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Regulators have studied minimum-payment presentation (e.g. the UK Financial Conduct Authority worked with the researchers above). Presenting the minimum as the default autopay choice may count as sludge where it predictably raises costs.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Sakaguchi et al. 2022, UK transaction data; Vihriälä 2025, field data and natural experiment; Sakaguchi et al. 2026, natural experiment; Keys & Wang 2019, abstract unavailable), plus the causal experiment of Stewart (2009).",
+  "grade_for_readers": "Strong real-world evidence that the minimum pulls payments down; fixing it is harder than it looks.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "A",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Do nudges that break the anchor actually reduce debt, or do people simply choose slightly higher fixed amounts?",
+   "Would removing the minimum from statements help or hurt people who would otherwise miss payments?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.1467-9280.2008.02255.x",
+   "apa": "Stewart, N. (2009). The Cost of Anchoring on Credit-Card Minimum Repayments. Psychological Science, 20(1), 39–41.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222437211070589",
+   "apa": "Sakaguchi, H., Stewart, N., Gathergood, J., Adams, P., Guttman-Kenney, B., Hayes, L., & Hunt, S. (2022). Default Effects of Credit Card Minimum Payments. Journal of Marketing Research, 59(4), 775–796.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/rest_a_01264",
+   "apa": "Vihriälä, E. (2025). Intra-Household Frictions, Anchoring, and the Credit Card Debt Puzzle. Review of Economics and Statistics, 107(2), 510–522.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2020.01995",
+   "apa": "Sakaguchi, H., Gathergood, J., & Stewart, N. (2026). Round Number Preferences and Left-Digit Bias: Evidence from Credit Card Repayments. Management Science, 72(5), 4385–4397.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jfineco.2018.09.009",
+   "apa": "Keys, B. J., & Wang, J. (2019). Minimum payments and debt paydown in consumer credit cards. Journal of Financial Economics, 131(3), 528–548.",
+   "tier": 1,
+   "role": "field evidence (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/00222437211070589",
+   "why": "Open access; the autopay-the-minimum study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Keys & Wang (2019) full text (no abstract) before using any US figures",
+   "Disconfirming evidence on remedies: Guttman-Kenney, Adams, Hunt, Laibson, Stewart & Leary, 'The Semblance of Success in Nudging Consumers to Pay Down Credit Card Debt' (NBER working paper 10.3386/w31926; not Tier 1) reports an active-choice nudge cut minimum-autopay enrolment from 36.9% to 9.6% without reducing debt after seven cycles; check for a peer-reviewed version",
+   "Read Stewart (2009) full text for the experimental effect size"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

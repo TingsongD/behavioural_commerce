@@ -1,0 +1,281 @@
+{
+ "id": "HEU-15",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Mere Exposure Effect",
+  "display_subtitle": "Familiarity breeds liking",
+  "scientific_name": "Mere exposure effect",
+  "aliases": [
+   "mere exposure",
+   "familiarity effect",
+   "exposure effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Familiarity and fluency",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "Fluency is a leading explanation."
+   },
+   {
+    "id": "HEU-16",
+    "name": "Illusory truth",
+    "relationship": "Repetition also makes claims seem true."
+   },
+   {
+    "id": "HEU-42",
+    "name": "Familiarity bias",
+    "relationship": "Preference for the known."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The more often we see something, the more we tend to like it, up to a point.",
+  "plain_definition": "Simply being exposed to a logo, a face or a tune, even without noticing, can make us like it more. Too much exposure can wear the effect out.",
+  "technical_definition": "Enhancement of attitudes toward a stimulus as a result of repeated exposure alone, without reinforcement; meta-analytic evidence indicates an inverted-U relation between exposure frequency and liking.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Repeated things are easier to process, and that ease feels pleasant or familiar. Consumer studies on banner ads point to a spontaneous positive feeling arising from that fluency.",
+  "sources": [
+   "10.1037/h0025848",
+   "10.1086/513050",
+   "10.1086/321945"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0025848",
+  "headline": "Attitudinal effects of mere exposure",
+  "who_when": "Robert Zajonc, JPSP monograph, 1968",
+  "what_they_did": "Reviewed correlational evidence and ran experiments manipulating how often people saw nonsense words and symbols.",
+  "what_they_found": [
+   "Mere repeated exposure, making a stimulus accessible to perception, enhances attitudes toward it.",
+   "Experimentally manipulated exposure frequency changed the rated affective meaning of nonsense words and symbols."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/bul0000085",
+   "short_name": "The re-examination",
+   "who_when": "Montoya, Horton, Vevea, Citkowicz & Lauber, Psychological Bulletin, 2017",
+   "setting": "81 articles",
+   "design": "Meta-analysis of 268 curve estimates",
+   "finding": "Liking rises with exposure and then falls (inverted U), for visual but not auditory stimuli; existing models do not adequately account for the findings.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "There is a sweet spot; more exposure is not always better."
+  },
+  {
+   "doi": "10.1037/0033-2909.106.2.265",
+   "short_name": "The first meta-analysis",
+   "who_when": "Bornstein, Psychological Bulletin, 1989",
+   "setting": "Research 1968–1987",
+   "design": "Meta-analysis",
+   "finding": "Analysed how stimulus type, complexity, exposure duration and participant variables moderate the effect, and discussed applications in advertising.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Established the effect as a reliable finding.",
+   "note": "Abstract returned is a French-language summary without effect sizes."
+  },
+  {
+   "doi": "10.1086/513050",
+   "short_name": "Banner ads",
+   "who_when": "Fang, Singh & Ahluwalia, Journal of Consumer Research, 2007",
+   "setting": "Banner advertising",
+   "design": "Two studies under incidental exposure",
+   "finding": "The classic mere exposure effect replicated for banner ads; results pointed to a spontaneous affective reaction to fluency as the link to liking.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Ads you barely notice can still increase liking."
+  },
+  {
+   "doi": "10.1126/science.7352271",
+   "short_name": "Liking without recognising",
+   "who_when": "Kunst-Wilson & Zajonc, Science, 1980",
+   "setting": "Lab",
+   "design": "Degraded exposures",
+   "finding": "Preferences developed even when exposures were so degraded that recognition was impossible.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Liking can grow from exposure we don't remember."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 268 curve estimates from 81 articles found an inverted-U: liking rises, then falls, with repeated exposure",
+   "doi": "10.1037/bul0000085",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Visual stimuli and very short (under 10 s) or longer (over 1 min) exposure durations",
+    "doi": "10.1037/bul0000085",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Incidental exposure, such as banner ads",
+    "doi": "10.1086/513050",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Auditory stimuli did not show the inverted-U pattern",
+    "doi": "10.1037/bul0000085",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Too many exposures: liking declines after a peak",
+    "doi": "10.1037/bul0000085",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The more you see an ad, the more you'll like the brand.",
+   "reality": "The meta-analysis shows an inverted U: liking peaks and then declines with further exposure.",
+   "doi": "10.1037/bul0000085",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Growing to like a song after hearing it on the radio a few times",
+   "Preferring a brand you've 'seen around' without remembering where"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Retargeting and repeated brand cues",
+   "Logo consistency across touchpoints",
+   "Frequency caps to avoid wear-out (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether you actually know anything about a brand, or have just seen it a lot.",
+   "Notice when a product feels 'right' only because it is familiar."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; heavy retargeting raises privacy rather than exposure concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (Bornstein 1989; Montoya et al. 2017) and commerce studies (Fang et al. 2007; Janiszewski & Meyvis 2001). A requires bias-corrected significance and a field study, neither confirmed from abstracts.",
+  "grade_for_readers": "Good evidence that familiarity increases liking, with a clear peak.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: two meta-analyses (no bias correction reported in abstracts), consumer ad studies; no field study located"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.106.2.265",
+   "10.1037/bul0000085"
+  ],
+  "replications": [],
+  "open_questions": [
+   "What is the exposure peak for real ad campaigns?",
+   "Does the meta-analytic effect survive publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0025848",
+   "apa": "Zajonc, R. B. (1968). Attitudinal effects of mere exposure. Journal of Personality and Social Psychology, 9(2, Pt.2), 1–27.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.106.2.265",
+   "apa": "Bornstein, R. F. (1989). Exposure and affect: Overview and meta-analysis of research, 1968–1987. Psychological Bulletin, 106(2), 265–289.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000085",
+   "apa": "Montoya, R. M., Horton, R. S., Vevea, J. L., Citkowicz, M., & Lauber, E. A. (2017). A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking. Psychological Bulletin, 143(5), 459–498.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/513050",
+   "apa": "Fang, X., Singh, S., & Ahluwalia, R. (2007). An Examination of Different Explanations for the Mere Exposure Effect. Journal of Consumer Research, 34(1), 97–103.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/321945",
+   "apa": "Janiszewski, C., & Meyvis, T. (2001). Effects of Brand Logo Complexity, Repetition, and Spacing on Processing Fluency and Judgment. Journal of Consumer Research, 28(1), 18–32.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.7352271",
+   "apa": "Kunst-Wilson, W. R., & Zajonc, R. B. (1980). Affective Discrimination of Stimuli That Cannot Be Recognized. Science, 207(4430), 557–558.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/513050",
+   "why": "Open-access consumer study with banner ads"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check Montoya et al. (2017) and Bornstein (1989) full texts for overall effect sizes and any publication-bias correction (needed for A)",
+   "Search for a field study of ad repetition and sales to support an A grade"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

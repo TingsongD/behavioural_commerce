@@ -1,0 +1,232 @@
+{
+ "id": "HEU-43",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Country-of-Origin Effect",
+  "display_subtitle": "Why \"Swiss made\" and \"Italian leather\" sell",
+  "scientific_name": "Country-of-origin effect",
+  "aliases": [
+   "COO effect",
+   "made-in effect",
+   "country-of-brand effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Brand & quality cues",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-44",
+    "name": "Brand as heuristic",
+    "relationship": "Origin and brand are both shortcuts for judging quality."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Where a product comes from, or seems to come from, changes how good we think it is and whether we buy it.",
+  "plain_definition": "A watch labelled \"Swiss made\" or a bag in \"Italian leather\" seems better before we know anything else about it. Origin cues act as a shortcut for quality, though shoppers often don't know where brands actually come from.",
+  "technical_definition": "The influence of a product's (or brand's) country of origin on consumers' product evaluations, brand evaluations and purchase intentions; partitioned into country-of-brand, -design, -manufacture/assembly and -parts (De Nisco & Oduro, 2022).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Countries have reputations for certain things, and when we lack other information we use them as a quality signal. Feelings about a country (pride, admiration, hostility) can also carry over to its products.",
+  "sources": [],
+  "provenance": "unverified-memory"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/s0167-4870(99)00023-9",
+  "headline": "Pulling the research together",
+  "who_when": "Peeter Verlegh and Jan-Benedict Steenkamp, Journal of Economic Psychology, 1999",
+  "what_they_did": "UNVERIFIED (no abstract available). A review and meta-analysis of country-of-origin research.",
+  "what_they_found": [
+   "UNVERIFIED: commonly cited as finding that country of origin has a larger effect on perceived quality than on purchase intention."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All findings (open access)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/08961530.2021.2022062",
+   "short_name": "A 2022 meta-analysis",
+   "who_when": "De Nisco & Oduro, Journal of International Consumer Marketing, 2022",
+   "setting": "82 independent samples from 64 papers over 30 years",
+   "design": "Meta-analysis (25,827 observations, 1,239 effect sizes)",
+   "finding": "Partitioned country of origin has a significant positive influence on consumer behaviour, larger on purchase intention than on product or brand evaluation. Country-of-brand has the largest effect, and effects depend on context and study design.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Where the brand is \"from\" matters more than where it was assembled."
+  },
+  {
+   "doi": "10.1057/palgrave.jibs.8490824",
+   "short_name": "An early meta-analysis",
+   "who_when": "Peterson & Jolibert, Journal of International Business Studies, 1995",
+   "setting": "Country-of-origin studies",
+   "design": "Meta-analysis",
+   "finding": "UNVERIFIED (no abstract). Commonly cited as finding larger effects on quality perceptions than on purchase intentions, and larger effects in single-cue studies.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1057/palgrave.jibs.8400145",
+   "short_name": "Do shoppers even know?",
+   "who_when": "Samiee, Shimp & Sharma, Journal of International Business Studies, 2005",
+   "setting": "Consumers' knowledge of brand origins",
+   "design": "Survey",
+   "finding": "UNVERIFIED (no abstract). The title indicates a study of brand-origin recognition accuracy and consumers' cognitive limitations.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required; often cited as showing many consumers misidentify brand origins."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 82 samples (25,827 observations, 1,239 effect sizes) found a significant positive country-of-origin effect, strongest on purchase intention",
+   "doi": "10.1080/08961530.2021.2022062",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The origin cue is the country of the brand (rather than of manufacture or parts)",
+    "doi": "10.1080/08961530.2021.2022062",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Effects vary with cues, culture, product category and study design",
+    "doi": "10.1080/08961530.2021.2022062",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "\"Made in\" labels drive most buying decisions.",
+   "reality": "Meta-analytic effects depend strongly on context and study design, and the brand's perceived country matters more than the country of manufacture.",
+   "doi": "10.1080/08961530.2021.2022062",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"Swiss made\" watches",
+   "\"Designed in California\"",
+   "Foreign-sounding brand names for domestic products"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (not tested in these studies)",
+  "points": [
+   "Highlighting the brand's home country while manufacturing elsewhere",
+   "Origin-themed packaging and names"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check where a product is actually made and who owns the brand; the name may not tell you."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Origin labelling is regulated in many markets (e.g. \"Made in USA\", protected geographical indications); misleading origin claims can be unlawful.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: multiple meta-analyses (De Nisco & Oduro 2022 verified; Peterson & Jolibert 1995 and Verlegh & Steenkamp 1999 unverified). Not A: no bias-corrected estimate or field sales study verified, and most evidence is survey/lab purchase intention.",
+  "grade_for_readers": "A well-documented effect on how people rate and intend to buy products; real-sales evidence was not verified.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "meta-analyses of mostly lab/survey studies; no field study verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/08961530.2021.2022062",
+   "10.1016/s0167-4870(99)00023-9",
+   "10.1057/palgrave.jibs.8490824"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How large is the effect on actual sales rather than stated intentions?",
+   "How does it hold up when consumers often do not know brand origins (Samiee et al. 2005)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/s0167-4870(99)00023-9",
+   "apa": "Verlegh, P. W., & Steenkamp, J. B. E. (1999). A review and meta-analysis of country-of-origin research. Journal of Economic Psychology, 20(5), 521–546.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1057/palgrave.jibs.8490824",
+   "apa": "Peterson, R. A., & Jolibert, A. J. P. (1995). A Meta-Analysis of Country-of-Origin Effects. Journal of International Business Studies, 26(4), 883–900.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1080/08961530.2021.2022062",
+   "apa": "De Nisco, A., & Oduro, S. (2022). Partitioned Country-of-Origin Effect on Consumer Behavior: A Meta-Analysis. Journal of International Consumer Marketing, 34(5), 592–615.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1057/palgrave.jibs.8400145",
+   "apa": "Samiee, S., Shimp, T. A., & Sharma, S. (2005). Brand origin recognition accuracy: its antecedents and consumers’ cognitive limitations. Journal of International Business Studies, 36(4), 379–397.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/08961530.2021.2022062",
+   "why": "Open-access recent meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Verlegh & Steenkamp (1999) (open access) and Peterson & Jolibert (1995) to verify their findings",
+   "Read Samiee et al. (2005) for brand-origin recognition rates",
+   "Mechanism (\"countries have reputations\"; affect transfer) is unverified-memory",
+   "Find a field/sales study of origin labelling to support a possible A grade"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

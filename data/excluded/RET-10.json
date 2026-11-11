@@ -1,0 +1,17 @@
+{
+ "id": "RET-10",
+ "term": "Pause instead of cancel",
+ "decision": "excluded",
+ "reason": "Industry practice only. No Tier 1 empirical study of pause or downgrade options as churn reducers was found. A peer-reviewed audit of cancellation flows (Sheil et al., CHI 2024, 10.1145/3613904.3642881) documents obstructive cancellation design but does not test pause options. The proposed mechanism (compromise effect) is covered by HEU-08.",
+ "searched": [
+  "subscription pause option churn",
+  "downgrade option cancellation retention subscription experiment",
+  "automatic renewal subscription cancellation inertia"
+ ],
+ "covered_by": [
+  "HEU-08",
+  "RET-09",
+  "CHO-05"
+ ],
+ "checked": "2026-11-11"
+}

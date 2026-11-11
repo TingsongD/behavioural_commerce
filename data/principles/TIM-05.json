@@ -1,0 +1,254 @@
+{
+ "id": "TIM-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Time vs. Money Framing",
+  "display_subtitle": "\"Make time for it\" vs \"save $20\": which message works?",
+  "scientific_name": "Time versus money effect",
+  "aliases": [
+   "time vs. money effect",
+   "time priming",
+   "money priming (related)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion & messaging",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TIM-04",
+    "name": "Construal level theory",
+    "relationship": "Another mindset-priming account, also under replication pressure."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Reminding people of time, rather than money, is said to make them feel closer to products and like them more, but the priming literature it belongs to has replication problems.",
+  "plain_definition": "In a set of 2009 experiments, getting people to think about time (for example \"spend time with...\") rather than money made them feel more personally connected to products and rate them more favourably. For prestige products, the reverse could happen.",
+  "technical_definition": "A favourable shift in product attitudes and decisions when time (vs money) is activated, mediated by greater personal connection with the product through a focus on experience; reversed when ownership itself reflects the self (prestige possessions, highly materialistic consumers) (Mogilner & Aaker, 2009).",
+  "word_count_target": 800
+ },
+ "why_it_happens": {
+  "explanation": "Thinking about time draws attention to the experience of using a product; thinking about money draws attention to owning it. Experiences feel more personal, so time focus increases connection, except where owning the item is the point.",
+  "sources": [
+   "10.1086/597161"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/597161",
+  "headline": "The lemonade stand and other tests",
+  "who_when": "Cassie Mogilner and Jennifer Aaker, Journal of Consumer Research, 2009",
+  "what_they_did": "Five field and laboratory experiments activated time or money, implicitly or explicitly, and measured product attitudes and decisions.",
+  "what_they_found": [
+   "Activating time (vs money) shifted product attitudes and decisions favourably, via greater personal connection.",
+   "For prestige possessions or highly materialistic consumers, the reverse could occur."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The field study (often described as a lemonade stand with signs mentioning time or money; unverified) and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.3389/fpsyg.2012.00372",
+   "short_name": "A small fMRI replication",
+   "who_when": "Lehmann and colleagues, Frontiers in Psychology, 2012",
+   "setting": "fMRI laboratory",
+   "design": "Time vs money primes before product evaluation",
+   "finding": "Replicated the behavioural finding that mentioning \"time\" rather than \"money\" led to more positive product evaluations, and linked it to insula activation.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "One independent replication of the basic effect."
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2013.01.002",
+   "short_name": "A conceptual replication",
+   "who_when": "Müller, Lehmann & Sarstedt, International Journal of Research in Marketing, 2013",
+   "setting": "Replication",
+   "design": "Conceptual replication",
+   "finding": "UNVERIFIED (no abstract). Result not known.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required: may support or contradict the effect."
+  },
+  {
+   "doi": "10.1037/xge0000570",
+   "short_name": "Money priming meta-analysis",
+   "who_when": "Lodder, Ong, Grasman & Wicherts, Journal of Experimental Psychology: General, 2019",
+   "setting": "246 money-priming experiments",
+   "design": "Meta-analysis with publication-bias tests",
+   "finding": "A significant overall effect (g = .31), but publication bias and related biases are likely; the authors call for powerful preregistered replications.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The broader money-priming literature looks inflated."
+  },
+  {
+   "doi": "10.1027/1864-9335/a000178",
+   "short_name": "Many Labs: currency priming failed",
+   "who_when": "Klein et al., Social Psychology, 2014",
+   "setting": "36 samples, 6,344 participants",
+   "design": "Multi-lab replication of 13 effects",
+   "finding": "Currency priming influencing system justification did not replicate (10 of the 13 effects did).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Money-priming effects can vanish in large replications. This tests a different money-priming effect, not the time vs money effect."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 246 money-priming experiments the average effect was g = .31, but publication bias is likely",
+   "doi": "10.1037/xge0000570",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Products valued for the experience of using them",
+    "doi": "10.1086/597161",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Prestige possessions or highly materialistic consumers (effect can reverse)",
+    "doi": "10.1086/597161",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Mentioning money in an ad reliably changes how people think and act.",
+   "reality": "The money-priming literature shows likely publication bias, and a currency-priming effect failed in a multi-lab replication.",
+   "doi": [
+    "10.1037/xge0000570",
+    "10.1027/1864-9335/a000178"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"Time well spent\" coffee ads",
+   "\"Save £20 today\" banners"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (not independently validated at scale)",
+  "points": [
+   "Experience-focused, time-themed advertising for everyday products",
+   "Price-focused messaging for status goods"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance",
+  "tips": [
+   "Notice when an ad sells you the feeling of time well spent; ask what you are actually paying."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "No specific concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: one Tier 1 multi-study paper (Mogilner & Aaker 2009) plus one small fMRI replication (Lehmann et al. 2012); a conceptual replication could not be checked. The related money-priming literature shows likely publication bias and a failed multi-lab replication of currency priming.",
+  "grade_for_readers": "Interesting but fragile: a small evidence base in a research area known for replication problems.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "small evidence base; related priming literature biased"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/xge0000570"
+  ],
+  "replications": [
+   "10.3389/fpsyg.2012.00372",
+   "10.1016/j.ijresmar.2013.01.002"
+  ],
+  "open_questions": [
+   "Has the time vs money effect been tested in a large preregistered replication?",
+   "What did Müller (2013) find?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/597161",
+   "apa": "Mogilner, C., & Aaker, J. (2009). “The Time vs. Money Effect”: Shifting Product Attitudes and Decisions through Personal Connection. Journal of Consumer Research, 36(2), 277–291.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2012.00372",
+   "apa": "Lehmann [full author list missing from Crossref record] (2012). Neural correlates of time versus money in product evaluation. Frontiers in Psychology.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2013.01.002",
+   "apa": "Müller, H., Lehmann, S., & Sarstedt, M. (2013). The time vs. money effect. A conceptual replication. International Journal of Research in Marketing, 30(2), 199–200.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1037/xge0000570",
+   "apa": "Lodder, P., Ong, H. H., Grasman, R. P. P. P., & Wicherts, J. M. (2019). A comprehensive meta-analysis of money priming. Journal of Experimental Psychology: General, 148(4), 688–712.",
+   "tier": 1,
+   "role": "meta-analysis (related: money priming)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1027/1864-9335/a000178",
+   "apa": "Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Bahník, Š., Bernstein, M. J., Bocian, K., Brandt, M. J., Brooks, B., Brumbaugh, C. C., Cemalcilar, Z., Chandler, J., Cheong, W., Davis, W. E., Devos, T., Eisner, M., Frankowska, N., Furrow, D., Galliani, E. M., . . . Nosek, B. A. (2014). Investigating Variation in Replicability. Social Psychology, 45(3), 142–152.",
+   "tier": 1,
+   "role": "multi-lab replication (related)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/597161",
+   "why": "Open-access original"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Müller (2013) IJRM conceptual replication (no abstract): its outcome decides between C and D",
+   "Read Mogilner & Aaker (2009) for the field study details",
+   "Complete the author list, volume and article number for the 2012 Frontiers fMRI paper (Crossref record lists only \"Lehmann\")"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

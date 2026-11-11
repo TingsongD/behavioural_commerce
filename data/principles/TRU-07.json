@@ -1,0 +1,246 @@
+{
+ "id": "TRU-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Show Your Workings",
+  "display_subtitle": "Why revealing costs and effort can make customers value you more",
+  "scientific_name": "Operational and cost transparency",
+  "aliases": [
+   "cost transparency",
+   "operational transparency",
+   "labor illusion",
+   "transparency effects"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Trust & risk",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TRU-01",
+    "name": "Signalling theory",
+    "relationship": "Disclosing costs is a costly, trust-building signal."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Telling customers what it costs to make a product, or letting them see the work behind a service, can raise trust and sales.",
+  "plain_definition": "Firms usually hide their costs and processes. Research shows that revealing them, such as the cost of a bowl of soup or a website showing it's working hard on your search, can make customers trust the firm more, value the service more and buy more.",
+  "technical_definition": "Voluntary disclosure of a firm's production costs (cost transparency) or of the operating processes behind a service (operational transparency), which increases perceived effort, trust and willingness to purchase.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Disclosing something sensitive, like costs, is read as an act of openness that builds trust. Seeing effort makes people feel the provider worked for them, which triggers appreciation and reciprocity, even when they have to wait longer.",
+  "sources": [
+   "10.1287/mksc.2019.1200",
+   "10.1287/mnsc.1110.1376"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mksc.2019.1200",
+  "headline": "The cost of chicken noodle soup",
+  "who_when": "Mohan, Buell & John, Marketing Science, 2020",
+  "what_they_did": "A pre-registered field experiment in a cafeteria showed diners signs listing a soup's ingredients, with or without the cafeteria's costs of making it, followed by five online experiments.",
+  "what_they_found": [
+   "Diners were 21.1% more likely to buy the soup when the sign also revealed its costs.",
+   "Online experiments replicated the effect and pointed to trust as the mechanism."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.1110.1376",
+   "short_name": "The labor illusion",
+   "who_when": "Buell & Norton, Management Science, 2011",
+   "setting": "Simulated online travel and dating searches",
+   "design": "Five experiments",
+   "finding": "When websites showed they were working on a request, people could prefer longer waits to instant results, because perceived effort induced reciprocity and higher valuation.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Showing effort can make waiting feel worthwhile."
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2411",
+   "short_name": "Cooks and customers who can see each other",
+   "who_when": "Buell, Kim & Tsay, Management Science, 2017",
+   "setting": "Food-service settings",
+   "design": "Two field and two lab experiments",
+   "finding": "Making operations visible to customers, and customers visible to staff, raised customer-reported quality by 22.2% and cut throughput times by 19.2%.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "+22.2% customer-reported quality; −19.2% throughput time",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Transparency can improve the service itself, not just perceptions."
+  },
+  {
+   "doi": "10.1287/mnsc.2019.3525",
+   "short_name": "When transparency fails",
+   "who_when": "Mejia & Parker, Management Science, 2021",
+   "setting": "A major ridesharing platform in Washington, DC",
+   "design": "Field experiment manipulating rider names and photos",
+   "finding": "After platforms hid rider information at the request stage, racial and LGBT-related bias persisted at cancellation once the rider's picture was shown.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "More information is not always better: transparency about customers can enable bias."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Diners were 21.1% more likely to buy soup when the sign revealed what it cost to make",
+   "doi": "10.1287/mksc.2019.1200",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Process and customer transparency raised customer-reported quality by 22.2% and cut throughput times by 19.2%",
+   "doi": "10.1287/mnsc.2015.2411",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The disclosure is seen as sensitive and voluntary, fostering trust",
+    "doi": "10.1287/mksc.2019.1200",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Customers can see the effort being exerted on their behalf",
+    "doi": "10.1287/mnsc.1110.1376",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Transparency reveals customer characteristics to biased service providers",
+    "doi": "10.1287/mnsc.2019.3525",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Customers always want the fastest possible result.",
+   "reality": "When websites signalled effort, people could prefer longer waits over instant results.",
+   "doi": "10.1287/mnsc.1110.1376",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Brands publishing a cost breakdown for each product",
+   "Open kitchens in restaurants",
+   "Progress messages like 'searching 300 airlines…'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Cost breakdowns ('radical transparency') on product pages",
+   "Showing work in progress during searches or order preparation"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "A cost breakdown is a marketing choice: check it adds up and compare prices anyway.",
+   "A progress animation doesn't mean more work is being done; judge the result, not the wait."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Generally benign if disclosures are accurate; fake 'labour' animations can mislead about effort.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies including field experiments (Mohan et al. 2020 pre-registered field experiment; Buell et al. 2017 field experiments; Buell & Norton 2011 experiments). Not A: the field experiments are single-site and come from overlapping authors; no meta-analysis.",
+  "grade_for_readers": "Promising, with field evidence, but from a small group of researchers.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does cost transparency still work when every brand does it?",
+   "Do labour-illusion effects survive repeated use of the same service?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mksc.2019.1200",
+   "apa": "Mohan, B., Buell, R. W., & John, L. K. (2020). Lifting the Veil: The Benefits of Cost Transparency. Marketing Science, 39(6), 1105–1121.",
+   "tier": 1,
+   "role": "origin (field experiment)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.1110.1376",
+   "apa": "Buell, R. W., & Norton, M. I. (2011). The Labor Illusion: How Operational Transparency Increases Perceived Value. Management Science, 57(9), 1564–1579.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2411",
+   "apa": "Buell, R. W., Kim, T., & Tsay, C.-J. (2017). Creating Reciprocal Value Through Operational Transparency. Management Science, 63(6), 1673–1695.",
+   "tier": 1,
+   "role": "field and lab experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2019.3525",
+   "apa": "Mejia, J., & Parker, C. (2021). When Transparency Fails: Bias and Financial Incentives in Ridesharing Platforms. Management Science, 67(1), 166–184.",
+   "tier": 1,
+   "role": "field experiment (boundary condition)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mksc.2019.1200",
+   "why": "Open-access, vivid soup experiment"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for independent (non-Buell-lab) replications of the cost-transparency effect",
+   "Mejia & Parker (2021) concerns transparency about customers to providers, a different form than cost transparency; frame accordingly"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

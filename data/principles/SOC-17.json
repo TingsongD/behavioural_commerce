@@ -1,0 +1,317 @@
+{
+ "id": "SOC-17",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The One-Sided Friendship",
+  "display_subtitle": "Why we trust influencers and presenters we have never met",
+  "scientific_name": "Parasocial relationships and parasocial interaction",
+  "aliases": [
+   "parasocial interaction",
+   "PSI",
+   "PSR",
+   "influencer intimacy",
+   "para-social relationship"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Messengers and credibility",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-18",
+    "name": "Source credibility",
+    "relationship": "Parasocial bonds raise how credible an influencer seems."
+   },
+   {
+    "id": "SOC-19",
+    "name": "Celebrity endorsement & match-up",
+    "relationship": "Traditional celebrity endorsement, without the sense of a personal bond."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Watch someone often enough and they start to feel like a friend, and we listen to friends' recommendations.",
+  "plain_definition": "A parasocial relationship is the sense of knowing and being close to a media figure (a TV presenter, YouTuber or streamer) who doesn't know you exist. These one-sided bonds feel real, and they make the person's product recommendations more persuasive.",
+  "technical_definition": "Parasocial interaction (PSI): the within-viewing illusion of mutual awareness with a media figure. Parasocial relationship (PSR): the enduring, cross-situational one-sided bond that results. Both predict persuasive outcomes.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Horton and Wohl (1956) described how mass media create an illusion of face-to-face relationship with performers. A meta-analysis of four decades of research finds parasocial bonds behave like an extension of ordinary social relationships: they are strongly linked to factors that build interpersonal bonds, such as perceived similarity, and to persuasion. Followers with strong bonds also seem to put their guard down: they report less evaluative scepticism about sponsored posts.",
+  "sources": [
+   "10.1080/00332747.1956.11023049",
+   "10.1093/joc/jqaa034",
+   "10.1080/02650487.2021.1881237"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/00332747.1956.11023049",
+  "headline": "Naming the illusion of intimacy",
+  "who_when": "Donald Horton and R. Richard Wohl, Psychiatry, 1956",
+  "what_they_did": "An essay on how radio, television and film give audiences the illusion of a face-to-face relationship with performers.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract in the tool): coined \"para-social interaction\" for this one-sided, performer-controlled sense of intimacy."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All content of the essay."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/joc/jqaa034",
+   "short_name": "Four decades of parasocial research",
+   "who_when": "Tukachinsky, Walter & Saucier, Journal of Communication, 2020",
+   "setting": "Media audiences",
+   "design": "Meta-analysis (k = 120)",
+   "finding": "No significant link between social deficiencies (e.g. loneliness) and parasocial relationships. Parasocial relationships correlate strongly with homophily, identification, transportation and persuasive outcomes.",
+   "why_it_matters_for_readers": "Parasocial bonds are not a sign of loneliness; they are ordinary and persuasive."
+  },
+  {
+   "doi": "10.1108/jstp-05-2025-0205",
+   "short_name": "Parasocial bonds and purchase intentions",
+   "who_when": "Nadroo, Vinoi & Shankar, Journal of Service Theory and Practice, 2026",
+   "setting": "Parasocial relationship studies on purchase intention",
+   "design": "Meta-analysis",
+   "finding": "Perceived similarity, engagement, trustworthiness and brand credibility positively influence attitudes, which drive purchase intentions. Attractiveness had a negative effect; expertise and sponsorship disclosure showed no significant effect.",
+   "why_it_matters_for_readers": "Feeling that an influencer is \"like me\" matters more than their expertise."
+  },
+  {
+   "doi": "10.1080/02650487.2021.1881237",
+   "short_name": "Followers versus non-followers",
+   "who_when": "Breves, Amrehn, Heidenreich, Liebers & Schramm, International Journal of Advertising, 2021",
+   "setting": "Sponsored Instagram posts",
+   "design": "Two experiments (N = 144; N = 157) using real followers",
+   "finding": "Followers with strong parasocial relationships reported lower evaluative persuasion knowledge and higher purchase intentions and brand evaluations, especially when posts carried advertising disclosures.",
+   "why_it_matters_for_readers": "Ad labels don't protect fans: they may even help the influencer."
+  },
+  {
+   "doi": "10.1007/s11747-024-01052-7",
+   "short_name": "Influencer marketing meta-analysis",
+   "who_when": "Pan, Blut, Ghiassaleh & Lee, Journal of the Academy of Marketing Science, 2025",
+   "setting": "Influencer marketing studies",
+   "design": "Meta-analysis of 1,531 effect sizes from 251 papers",
+   "finding": "Post, follower and influencer characteristics drive outcomes, including purchase behaviour and sales; influencer communication has the strongest effects on purchase behaviour. Effects work partly through source credibility and persuasion knowledge.",
+   "why_it_matters_for_readers": "Influencer effects extend to actual purchases, not only attitudes."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 120 studies found no significant link between loneliness-type social deficiencies and parasocial relationships",
+   "doi": "10.1093/joc/jqaa034",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "An influencer-marketing meta-analysis synthesised 1,531 effect sizes from 251 papers",
+   "doi": "10.1007/s11747-024-01052-7",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The audience perceives the figure as similar to them (homophily)",
+    "doi": [
+     "10.1093/joc/jqaa034",
+     "10.1108/jstp-05-2025-0205"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The viewer already follows the influencer",
+    "doi": "10.1080/02650487.2021.1881237",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Physical attractiveness had a negative effect on attitudes; expertise had no significant effect",
+    "doi": "10.1108/jstp-05-2025-0205",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Parasocial interaction scales can confuse in-the-moment interaction with general liking, so findings depend on the measure",
+    "doi": "10.1111/hcre.12063",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Parasocial relationships are for lonely people.",
+   "reality": "A meta-analysis of 120 studies found no significant relationship between social deficiencies and parasocial relationships.",
+   "doi": "10.1093/joc/jqaa034",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "\"#ad\" labels protect fans from influencer persuasion.",
+   "reality": "In two experiments, followers with strong parasocial bonds showed higher purchase intentions especially when posts carried disclosures, and a meta-analysis found no significant effect of sponsorship disclosure.",
+   "doi": [
+    "10.1080/02650487.2021.1881237",
+    "10.1108/jstp-05-2025-0205"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Feeling you \"know\" a YouTuber you watch daily",
+   "Buying a product a streamer uses on camera",
+   "Trusting a podcast host's ad read"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Host-read ads and influencer partnerships",
+   "Live-stream shopping with chat interaction",
+   "Creators speaking directly to the camera to build intimacy"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Remember the relationship is one-way: the creator is paid, and doesn't know you.",
+   "Ask whether you'd buy the product if a stranger recommended it."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium to high",
+  "note": "Influencer advertising must be disclosed in many jurisdictions (e.g. FTC, UK ASA/CMA), but evidence suggests disclosure does little to reduce persuasion among loyal followers. Particular concern applies to children.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analyses (Tukachinsky et al. 2020, k = 120; Nadroo et al. 2026) plus experiments (Breves et al. 2021). Mostly correlational and intention-based; no field study of sales attributed to parasocial bonds verified.",
+  "grade_for_readers": "Good evidence that parasocial bonds make messages more persuasive; evidence on actual sales is thinner.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "meta-analyses verified from abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1093/joc/jqaa034",
+   "10.1108/jstp-05-2025-0205",
+   "10.1007/s11747-024-01052-7"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How much do parasocial bonds causally raise purchases, not just intentions?",
+   "Do disclosure rules need redesigning for loyal followers?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/00332747.1956.11023049",
+   "apa": "Horton, D., & Richard Wohl, R. (1956). Mass Communication and Para-Social Interaction: Observations on Intimacy at a Distance. Psychiatry, 19(3), 215–229.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; content unverified"
+  },
+  {
+   "doi": "10.1111/j.1468-2958.1985.tb00071.x",
+   "apa": "RUBIN, A. M., PERSE, E. M., & POWELL, R. A. (1985). LONELINESS, PARASOCIAL INTERACTION, AND LOCAL TELEVISION NEWS VIEWING. Human Communication Research, 12(2), 155–180.",
+   "tier": 1,
+   "role": "survey study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "note": "Loneliness and parasocial interaction were not correlated (N = 329); not used in text"
+  },
+  {
+   "doi": "10.1093/joc/jqaa034",
+   "apa": "Tukachinsky, R., Walter, N., & Saucier, C. J. (2020). Antecedents and Effects of Parasocial Relationships: A Meta-Analysis. Journal of Communication, 70(6), 868–894.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/jstp-05-2025-0205",
+   "apa": "Nadroo, Z. M., Vinoi, N., & Shankar, A. (2026). How parasocial relationships drive purchase intentions: a meta-analysis. Journal of Service Theory and Practice, 36(4), 619–654.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-024-01052-7",
+   "apa": "Pan, M., Blut, M., Ghiassaleh, A., & Lee, Z. W. Y. (2025). Influencer marketing effectiveness: A meta-analytic review. Journal of the Academy of Marketing Science, 53(1), 52–78.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/02650487.2021.1881237",
+   "apa": "Breves, P., Amrehn, J., Heidenreich, A., Liebers, N., & Schramm, H. (2021). Blind trust? The importance and interplay of parasocial relationships and advertising disclosures in explaining influencers’ persuasive effects on their followers. International Journal of Advertising, 40(7), 1209–1229.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/hcre.12063",
+   "apa": "Dibble, J. L., Hartmann, T., & Rosaen, S. F. (2016). Parasocial Interaction and Parasocial Relationship: Conceptual Clarification and a Critical Assessment of Measures. Human Communication Research, 42(1), 21–44.",
+   "tier": 1,
+   "role": "measurement critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretconser.2019.01.011",
+   "apa": "Sokolova, K., & Kefi, H. (2020). Instagram and YouTube bloggers promote it, why should I buy? How credibility and parasocial interaction influence purchase intentions. Journal of Retailing and Consumer Services, 53, 101742.",
+   "tier": 1,
+   "role": "survey study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1007/s11747-024-01052-7",
+   "why": "Open-access meta-analysis of influencer marketing"
+  },
+  {
+   "doi": "10.1111/hcre.12063",
+   "why": "Open-access clarification of the concepts"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Horton & Wohl (1956): no abstract; read the essay to confirm definitions",
+   "Pan et al. (2025) does not mention parasocial relationships in the abstract; check full text for parasocial-specific results",
+   "Search for a field study linking parasocial bonds to actual sales (e.g. live-stream commerce)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

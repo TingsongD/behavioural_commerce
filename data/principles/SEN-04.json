@@ -1,0 +1,290 @@
+{
+ "id": "SEN-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Scent Marketing",
+  "display_subtitle": "Why the shop smells of vanilla",
+  "scientific_name": "Ambient scent effects",
+  "aliases": [
+   "ambient scent",
+   "olfactory cues",
+   "scent branding"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-01",
+    "name": "Store atmosphere",
+    "relationship": "Scent is one atmospheric cue."
+   },
+   {
+    "id": "SEN-07",
+    "name": "Crossmodal correspondences",
+    "relationship": "Scent interacts with other senses."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A pleasant smell in the air can make a shop, and what it sells, seem a little better.",
+  "plain_definition": "Pleasant background scents, especially ones that fit the product, can lift mood and improve how people judge a store and its products.",
+  "technical_definition": "Effects of ambient scents (scents present in the environment rather than emanating from a product) on consumers' affective, cognitive and behavioural responses.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Pleasant scents can trigger emotional reactions that colour later judgments. Bosmans (2006) found that scents which fit the product keep influencing evaluations even when people notice them, whereas ill-fitting scents are corrected for when people become aware of them.",
+  "sources": [
+   "10.1509/jmkg.70.3.32"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224299606000205",
+  "headline": "Retailers were scenting stores before anyone tested it",
+  "who_when": "Spangenberg, Crowley & Henderson, Journal of Marketing, 1996",
+  "what_they_did": "Reviewed environmental psychology and olfaction research and ran a study in a simulated store, scented versus unscented.",
+  "what_they_found": [
+   "Evaluations of, and behaviours in, the scented store differed from those in the unscented store.",
+   "They noted that retailers had adopted scenting despite no scholarly research supporting it."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Which evaluations and behaviours changed, and by how much."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "short_name": "Meta-analysis across music, scent and colour",
+   "who_when": "Roschk, Loureiro & Breitsohl, Journal of Retailing, 2017",
+   "setting": "Retail and service settings",
+   "design": "Meta-analysis",
+   "finding": "Scent present (vs. absent) yields higher pleasure, satisfaction and behavioural-intention ratings; scent–pleasure effects were larger in samples with more women; effects stronger in services than retail.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "66 studies, 135 effects, N = 15,621",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1108/ijrdm-08-2023-0508",
+   "short_name": "Retail vs hospitality",
+   "who_when": "Fong, Wang, Ricaforte & Costa, International Journal of Retail & Distribution Management, 2024",
+   "setting": "Retail and hospitality",
+   "design": "Meta-regression of 55 articles, 102 effect sizes",
+   "finding": "Pleasant ambient scent had a positive effect on all responses in both sectors; cognitive and behavioural effects were stronger in hospitality than in retail, and hospitality results varied with study methods.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "55 articles, 102 effect sizes",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1509/jmkg.70.3.32",
+   "short_name": "When fit matters",
+   "who_when": "Anick Bosmans, Journal of Marketing, 2006",
+   "setting": "Lab",
+   "design": "Three experiments on scent congruence, salience and motivation to correct",
+   "finding": "Congruent scents keep affecting product evaluations even when salient or when people are motivated to correct; non-congruent scents are corrected for when salient or when motivation is high.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1177/0022243718820585",
+   "short_name": "The cookie-scent paradox",
+   "who_when": "Biswas & Szocs, Journal of Marketing Research, 2019",
+   "setting": "Supermarket and school cafeteria field studies plus experiments",
+   "design": "Experiments including field studies",
+   "finding": "Extended exposure (more than two minutes) to an indulgent food scent such as cookie led to fewer unhealthy purchases than no scent or a non-indulgent scent; with brief exposure (under 30 seconds) the effect reversed.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Scent effects depend on timing and can run in surprising directions."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 66 studies and 135 effects (N = 15,621) found that shops with music or scent produce higher pleasure, satisfaction and behavioural-intention ratings than shops without",
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-regression of 55 articles and 102 effect sizes found positive effects of pleasant scent in both retail and hospitality",
+   "doi": "10.1108/ijrdm-08-2023-0508",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Smelling an indulgent food scent for more than two minutes reduced unhealthy food purchases; brief exposure under 30 seconds reversed the effect",
+   "doi": "10.1177/0022243718820585",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The scent is congruent with the product",
+    "doi": "10.1509/jmkg.70.3.32",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In hospitality and service settings rather than retail",
+    "doi": [
+     "10.1016/j.jretai.2016.10.001",
+     "10.1108/ijrdm-08-2023-0508"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Samples with a higher proportion of women (scent–pleasure link)",
+    "doi": "10.1016/j.jretai.2016.10.001",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The scent does not fit the product and people notice it or are motivated to correct for it",
+    "doi": "10.1509/jmkg.70.3.32",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Brief vs prolonged exposure can reverse the effect of indulgent food scents",
+    "doi": "10.1177/0022243718820585",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any nice smell boosts sales.",
+   "reality": "Fit matters: incongruent scents are discounted when noticed, and food scents can even reduce indulgent purchases after prolonged exposure.",
+   "doi": [
+    "10.1509/jmkg.70.3.32",
+    "10.1177/0022243718820585"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Hotel lobbies with a signature scent",
+   "Bakery smells near a supermarket entrance"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Scent diffusers matched to brand or product category"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If a scent is making you feel good, separate that feeling from the product itself."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; some customers have scent sensitivities, which is an accessibility consideration.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (Roschk et al. 2017; Fong et al. 2024) plus independent experiments and field studies. Not A: bias-corrected estimates are not reported in the abstracts, and results depend on setting and method.",
+  "grade_for_readers": "Good evidence for modest effects, especially when the scent fits.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2016.10.001",
+   "10.1108/ijrdm-08-2023-0508"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do scent effects on actual sales (not ratings) hold up after publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224299606000205",
+   "apa": "Spangenberg, E. R., Crowley, A. E., & Henderson, P. W. (1996). Improving the Store Environment: Do Olfactory Cues Affect Evaluations and Behaviors? Journal of Marketing, 60(2), 67–80.",
+   "tier": 1,
+   "role": "origin (experiment)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "apa": "Roschk, H., Loureiro, S. M. C., & Breitsohl, J. (2017). Calibrating 30 Years of Experimental Research: A Meta-Analysis of the Atmospheric Effects of Music, Scent, and Color. Journal of Retailing, 93(2), 228–240.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/ijrdm-08-2023-0508",
+   "apa": "Fong, L. H. N., Wang, E. Y., Ricaforte, B. G. R., & Costa, R. A. (2024). A meta-analytic comparison of scent effect between retailing and hospitality. International Journal of Retail & Distribution Management, 52(4), 461–476.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.70.3.32",
+   "apa": "Bosmans, A. (2006). Scents and Sensibility:When Do (In)Congruent Ambient Scents Influence Product Evaluations? Journal of Marketing, 70(3), 32–43.",
+   "tier": 1,
+   "role": "experiments (moderators)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022243718820585",
+   "apa": "Biswas, D., & Szocs, C. (2019). The Smell of Healthy Choices: Cross-Modal Sensory Compensation Effects of Ambient Scent on Food Purchases. Journal of Marketing Research, 56(1), 123–141.",
+   "tier": 1,
+   "role": "field studies",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Roschk et al. (2017) full text for scent-specific effect sizes.",
+   "Read Spangenberg et al. (1996) full text for which outcomes changed."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "id": "SOC-60",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Buy One, Help One",
+  "display_subtitle": "Why a donation tied to your purchase feels good, and how much it really sells",
+  "scientific_name": "Cause-related marketing (warm-glow purchasing)",
+  "aliases": [
+   "cause-related marketing",
+   "cause marketing",
+   "CRM",
+   "cause-related marketing promotions",
+   "purchase-linked donations",
+   "warm glow",
+   "facilitated giving",
+   "checkout charity"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-24",
+    "name": "Licensing effect",
+    "relationship": "A donation can license an indulgent purchase."
+   },
+   {
+    "id": "EMO-11",
+    "name": "Guilt & justification",
+    "relationship": "Giving to charity reduces guilt about hedonic buying."
+   },
+   {
+    "id": "HEU-05",
+    "name": "Halo effect",
+    "relationship": "A good cause can halo onto the brand."
+   },
+   {
+    "id": "PRC-27",
+    "name": "Pay-what-you-want",
+    "relationship": "Another way of mixing purchases and prosocial motives."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When a company promises to donate part of the price to a good cause, we like the brand more and buy a bit more, but the boost is smaller than ads suggest.",
+  "plain_definition": "Cause-related marketing links a company's donation to your purchase ('10p from every pack goes to charity'). It makes people feel good and improves attitudes towards the brand. Sales go up too, though modestly, and only if shoppers actually notice the offer.",
+  "technical_definition": "Marketing in which a firm's contribution to a cause is tied to consumer purchases. Meta-analytic evidence shows a moderate attitudinal effect and a weaker behavioural effect, both highly heterogeneous; in retail scanner data, CM promotions produce a modest average sales lift contingent on point-of-sale noticeability and brand consideration.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Buying becomes partly an act of giving, which can feel good (economists call this 'warm glow') and ease guilt. In the meta-analysis, attitudinal effects hinge mostly on emotional attachment to the cause, and behaviour on emotional attachment and signals of sincerity (Schamp et al., 2023).",
+  "sources": [
+   "10.1177/00222437221109782"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224298805200306",
+  "headline": "Defining cause-related marketing",
+  "who_when": "P. Rajan Varadarajan and Anil Menon, Journal of Marketing, 1988",
+  "what_they_did": "Outlined the concept of cause-related marketing, where it sits among non-profit marketing, promotion, philanthropy and CSR, and how both for-profit and non-profit organisations can benefit.",
+  "what_they_found": [
+   "Defined cause-related marketing as a distinct marketing tool linking corporate giving and marketing strategy."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Not an empirical study; use only for the definition and history."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/00222437221109782",
+   "short_name": "The big meta-analysis",
+   "who_when": "Schamp, Heitmann, Bijmolt & Katzenstein, Journal of Marketing Research, 2023",
+   "setting": "237 studies of consumer responses to cause-related marketing",
+   "design": "Meta-analysis with multivariate meta-regression",
+   "finding": "Cause-related marketing had a moderate effect on attitudes (d = .458) and a weak effect on behaviour (d = .283), with high heterogeneity. Poor execution and communication of the donation appeal can even harm attitudes; the visual prominence of the donation was the most important single moderator for behaviour.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The best summary of how well it works, and when it backfires."
+  },
+  {
+   "doi": "10.1177/00222437231200807",
+   "short_name": "Real supermarket sales",
+   "who_when": "Schamp, Heitmann, Peers & Leeflang, Journal of Marketing Research, 2024",
+   "setting": "63 cause-related promotions across 20 fast-moving consumer goods categories",
+   "design": "Field analysis of retail sales",
+   "finding": "Promotions ran 11 weeks on average and donated 3.2% of price, yielding an average weekly sales lift of 4.9%. The impact could more than double for category leaders, brands priced below average, or categories with smaller assortments and less price dispersion.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "In real shops the effect is real but modest, and depends on being noticed."
+  },
+  {
+   "doi": "10.1016/j.euroecorev.2026.105424",
+   "short_name": "The opera house ask",
+   "who_when": "Adena & Huck, European Economic Review, 2026",
+   "setting": "Ticket sales at an opera house with a donation ask",
+   "design": "Two large field experiments with over 50,000 customers",
+   "finding": "A very pervasive donation ask briefly reduced ticket purchases by non-donors, but there was no effect on total revenue from tickets and donations in the short or long run.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Asking customers to give at checkout is not free: pushy asks can briefly cost sales."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Meta-analysis of 237 studies: d = .458 on attitudes, d = .283 on behaviour",
+   "doi": "10.1177/00222437221109782",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 63 real promotions, donating 3.2% of price lifted weekly sales by 4.9% on average",
+   "doi": "10.1177/00222437231200807",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Two field experiments with over 50,000 opera customers found no effect on total revenue",
+   "doi": "10.1016/j.euroecorev.2026.105424",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumers feel emotionally attached to the cause, and the offer signals sincerity",
+    "doi": "10.1177/00222437221109782",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The donation is visually prominent",
+    "doi": "10.1177/00222437221109782",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The brand is a category leader or priced below the category average; the category has a smaller assortment",
+    "doi": "10.1177/00222437231200807",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The donation appeal is poorly executed or communicated (can harm attitudes)",
+    "doi": "10.1177/00222437221109782",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Shoppers don't notice it at the point of sale or weren't already considering the brand",
+    "doi": "10.1177/00222437231200807",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A very pervasive donation ask can briefly deter non-donors from buying",
+    "doi": "10.1016/j.euroecorev.2026.105424",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Cause marketing dramatically boosts sales.",
+   "reality": "In real retail data the average lift was 4.9% per week; the meta-analytic behavioural effect is weak (d = .283).",
+   "doi": [
+    "10.1177/00222437231200807",
+    "10.1177/00222437221109782"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'1% of every purchase goes to ocean clean-up'",
+   "Pink-ribbon versions of everyday products",
+   "'Round up for charity?' at the checkout"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Making the donation prominent on pack and at the shelf (supported by the meta-analysis and field data)",
+   "Combining cause promotions with price promotions to win consideration (suggested by the field study)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check how much actually goes to the cause: a few per cent of the price is typical in the field data.",
+   "If you care about the cause, giving directly is usually more efficient than buying a product to give (author view).",
+   "Don't let a donation justify buying something you didn't need."
+  ],
+  "evidence_note": "The tips are advice; no study in this record tests them."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Vague or exaggerated donation claims can be misleading ('a portion of proceeds'). Many jurisdictions regulate commercial co-ventures with charities; claims should state the amount and cap.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one large meta-analysis (Schamp et al. 2023, 237 studies) plus independent field evidence (Schamp et al. 2024, 63 promotions; Adena & Huck 2026, null on revenue). Not A: bias-corrected meta-analytic estimates are not reported in the abstract, and field evidence is not consistent (positive sales lift vs. no revenue effect).",
+  "grade_for_readers": "Clear evidence it improves attitudes; the effect on sales is real but small and depends on execution.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/00222437221109782"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does cause marketing increase total giving, or does it replace donations people would have made anyway?",
+   "How much of the meta-analytic effect survives publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224298805200306",
+   "apa": "Varadarajan, P. R., & Menon, A. (1988). Cause-Related Marketing: A Coalignment of Marketing Strategy and Corporate Philanthropy. Journal of Marketing, 52(3), 58–74.",
+   "tier": 1,
+   "role": "origin (conceptual)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222437221109782",
+   "apa": "Schamp, C., Heitmann, M., Bijmolt, T. H. A., & Katzenstein, R. (2023). The Effectiveness of Cause-Related Marketing: A Meta-Analysis on Consumer Responses. Journal of Marketing Research, 60(1), 189–215.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222437231200807",
+   "apa": "Schamp, C., Heitmann, M., Peers, Y., & Leeflang, P. S. H. (2024). Cause-Related Marketing as Sales Promotion. Journal of Marketing Research, 61(5), 955–974.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.euroecorev.2026.105424",
+   "apa": "Adena, M., & Huck, S. (2026). The double-edged sword of facilitated giving: Field evidence on sales and donations. European Economic Review, 189, 105424.",
+   "tier": 1,
+   "role": "field experiment (counter-evidence)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s10551-020-04639-6",
+   "apa": "Fan, X., Deng, N., Qian, Y., & Dong, X. (2022). Factors Affecting the Effectiveness of Cause-Related Marketing: A Meta-Analysis. Journal of Business Ethics, 175(2), 339–360.",
+   "tier": 1,
+   "role": "meta-analysis (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/00222437221109782",
+   "why": "Open access meta-analysis"
+  },
+  {
+   "doi": "10.1177/00222437231200807",
+   "why": "Open access field study in real supermarkets"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Schamp et al. (2023) full text (open access): check for publication-bias corrections",
+   "Read Fan, Deng, Qian & Dong (2022) meta-analysis (no abstract) and compare with Schamp et al.",
+   "The 'warm glow' framing (Andreoni) is from memory: add a checked Tier 1 source before using the term as an explanation",
+   "Search for evidence on whether cause marketing crowds out direct donations"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "id": "SOC-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Following the Crowd",
+  "display_subtitle": "Why bestsellers keep selling and a queue attracts a longer queue",
+  "scientific_name": "Herding and information cascades",
+  "aliases": [
+   "herd behaviour",
+   "informational cascades",
+   "observational learning",
+   "bandwagon effect",
+   "social influence bias"
+  ],
+  "merged_note": "HEU-31 (Bandwagon effect) is merged here as an alias; its v0.1 source Leibenstein (1950) is included as a reference.",
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence and norms",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-31",
+    "name": "Bandwagon effect",
+    "relationship": "Merged into this record as an alias."
+   },
+   {
+    "id": "SOC-05",
+    "name": "Conformity",
+    "relationship": "Herding can be rational learning; conformity can also be social pressure."
+   },
+   {
+    "id": "SOC-07",
+    "name": "Reviews and ratings effects",
+    "relationship": "Ratings are a main channel through which herding happens online."
+   },
+   {
+    "id": "SOC-10",
+    "name": "Wisdom of crowds",
+    "relationship": "Herding destroys the independence that makes crowds wise."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we can see what others chose, we often copy them, and small early leads can snowball into runaway hits.",
+  "plain_definition": "Herding is following other people's choices instead of relying on our own information. It can be sensible: if a restaurant is full, the food is probably good. But when everyone copies everyone else, early choices get amplified, so popularity can end up reflecting luck as much as quality.",
+  "technical_definition": "Sequential decision-making in which individuals infer information from predecessors' observable actions and follow them, possibly ignoring their own private information (an informational cascade), which can make aggregate outcomes inefficient, fragile and path-dependent.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Economists Banerjee and Bikhchandani, Hirshleifer and Welch showed in 1992 that copying can be rational: others may know something you don't. But once people start ignoring their own information, the crowd stops adding new information, so mass behaviour can be wrong and fragile. Lab data suggest real people actually under-use others' information compared with the rational benchmark, while field data show strong copying when popularity is displayed.",
+  "sources": [
+   "10.2307/2118364",
+   "10.1086/261849",
+   "10.1257/aer.100.5.2340"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.1121066",
+  "headline": "The MusicLab experiment",
+  "who_when": "Matthew Salganik, Peter Dodds and Duncan Watts, Science, 2006",
+  "what_they_did": "They built an artificial music market where 14,341 participants downloaded previously unknown songs, either seeing or not seeing how many times others had downloaded each one.",
+  "what_they_found": [
+   "Stronger social influence made success more unequal and less predictable.",
+   "Quality only partly determined success: the best songs rarely did poorly and the worst rarely did well, but any other result was possible."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "How rankings differed across the parallel \"worlds\"."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1257/aer.99.3.864",
+   "short_name": "Most-popular dishes in a restaurant",
+   "who_when": "Cai, Chen & Fang, American Economic Review, 2009",
+   "setting": "Restaurant dining in China",
+   "design": "Randomised natural field experiment",
+   "finding": "Showing customers the five most popular dishes raised demand for them by 13 to 20 percent; simply listing sample dishes (salience alone) had no significant effect.",
+   "quotable_numbers": [
+    {
+     "fact": "Demand for the top-five dishes rose 13 to 20 percent",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A clean real-world test: \"most popular\" labels work because people learn from them, not just because they draw attention."
+  },
+  {
+   "doi": "10.1126/science.1240466",
+   "short_name": "Up-votes on a news site",
+   "who_when": "Muchnik, Aral & Taylor, Science, 2013",
+   "setting": "A social news aggregation website",
+   "design": "Large-scale randomised experiment manipulating the first rating on comments",
+   "finding": "A single fake up-vote made positive ratings 32% more likely and raised final ratings by 25% on average; negative manipulations were corrected by users.",
+   "quotable_numbers": [
+    {
+     "fact": "One positive vote raised the chance of further positive votes by 32% and final ratings by 25%",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Early ratings snowball, but only upward: a fake early boost sticks."
+  },
+  {
+   "doi": "10.1287/mnsc.1110.1312",
+   "short_name": "Wedding vendors and popularity",
+   "who_when": "Tucker & Zhang, Management Science, 2011",
+   "setting": "A website listing wedding service vendors",
+   "design": "Field experiment introducing popularity information",
+   "finding": "After popularity information was introduced, narrow-appeal (niche) vendors received more visits than equally popular broad-appeal vendors.",
+   "why_it_matters_for_readers": "Popularity information doesn't only help the mainstream: being popular despite being niche signals quality."
+  },
+  {
+   "doi": "10.1287/mksc.1090.0500",
+   "short_name": "Refused kidneys",
+   "who_when": "Zhang, Marketing Science, 2010",
+   "setting": "US kidney transplant waiting list",
+   "design": "Dynamic structural model of sequential accept/refuse decisions",
+   "finding": "Patients inferred low quality from earlier refusals and became more likely to refuse, a self-reinforcing chain that led to poor use of scarce kidneys.",
+   "why_it_matters_for_readers": "Herding can be costly: silence about why others refused spreads a negative cascade."
+  },
+  {
+   "doi": "10.1257/aer.100.5.2340",
+   "short_name": "Do we follow others when we should?",
+   "who_when": "Weizsäcker, American Economic Review, 2010",
+   "setting": "13 lab experiments on cascade games",
+   "design": "Meta-dataset analysis",
+   "finding": "Players relied on their own information far more than rational expectations imply, contradicting their own signal only when odds were over 2:1 against it; where following others was optimal, they earned only 53% of possible payoffs.",
+   "why_it_matters_for_readers": "In the lab, people under-follow; the strong copying seen in markets comes from displayed popularity and fast choices."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "\"Top five dishes\" information raised demand for those dishes by 13 to 20 percent",
+   "doi": "10.1257/aer.99.3.864",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "One artificial up-vote increased the likelihood of positive ratings by 32% and final ratings by 25% on average",
+   "doi": "10.1126/science.1240466",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "14,341 people took part in the MusicLab artificial music market",
+   "doi": "10.1126/science.1121066",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Customers are infrequent and know less (modest evidence)",
+    "doi": "10.1257/aer.99.3.864",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Social influence is strong and visible (download counts shown)",
+    "doi": "10.1126/science.1121066",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The early signal is positive; negative manipulations tend to be corrected",
+    "doi": "10.1126/science.1240466",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People hold their own clear private information: in cascade experiments they over-weight it",
+    "doi": "10.1257/aer.100.5.2340",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Products have broad appeal: popularity helped niche vendors more",
+    "doi": "10.1287/mnsc.1110.1312",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Bestsellers are bestsellers because they are the best.",
+   "reality": "In MusicLab, success was only partly determined by quality; with social influence, outcomes became more unequal and unpredictable.",
+   "doi": "10.1126/science.1121066",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "People blindly follow the herd.",
+   "reality": "In controlled cascade games people actually under-use others' information. Herding is strongest when popularity is displayed and choices are quick.",
+   "doi": "10.1257/aer.100.5.2340",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Choosing the busier of two restaurants",
+   "\"Bestseller\" and \"most popular\" tags",
+   "Trending lists on music and video platforms",
+   "Waitlist counters for new products"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Displaying popularity rankings and \"top sellers\"",
+   "Seeding early reviews or ratings (fake seeding is deceptive and in many places illegal)",
+   "Showing live counts of buyers or viewers"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask what the crowd knew that you don't, or whether they were simply following each other.",
+   "Look for independent signals (expert tests, detailed reviews) rather than counts.",
+   "Be wary of early ratings: a few votes can snowball."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Genuine popularity data is legitimate. Fake sales counts, bought ratings and planted early reviews exploit herding and are deceptive practices.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field experiments with consistent results (Cai, Chen & Fang 2009 restaurant field experiment; Muchnik, Aral & Taylor 2013 large randomised web experiment; Tucker & Zhang 2011 field experiment), plus the MusicLab experiment (14,341 participants).",
+  "grade_for_readers": "Strong real-world evidence: visible popularity changes what people choose.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2, field experiments verified from abstracts; HEU-31 merged"
+   }
+  ],
+  "meta_analyses": [
+   "10.1257/aer.100.5.2340"
+  ],
+  "replications": [
+   "10.1287/mnsc.1110.1312",
+   "10.1126/science.1240466"
+  ],
+  "open_questions": [
+   "How much of online herding is learning versus attention or fear of missing out?",
+   "Do platforms that hide counts until you have rated reduce harmful cascades?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/2118364",
+   "apa": "Banerjee, A. V. (1992). A Simple Model of Herd Behavior. The Quarterly Journal of Economics, 107(3), 797–817.",
+   "tier": 1,
+   "role": "origin (theory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/261849",
+   "apa": "Bikhchandani, S., Hirshleifer, D., & Welch, I. (1992). A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades. Journal of Political Economy, 100(5), 992–1026.",
+   "tier": 1,
+   "role": "origin (theory)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/1882692",
+   "apa": "Leibenstein, H. (1950). Bandwagon, Snob, and Veblen Effects in the Theory of Consumers' Demand. The Quarterly Journal of Economics, 64(2), 183.",
+   "tier": 1,
+   "role": "origin (bandwagon, from HEU-31)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "theoretical; abstract is a table of contents"
+  },
+  {
+   "doi": "10.1126/science.1121066",
+   "apa": "Salganik, M. J., Dodds, P. S., & Watts, D. J. (2006). Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market. Science, 311(5762), 854–856.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.99.3.864",
+   "apa": "Cai, H., Chen, Y., & Fang, H. (2009). Observational Learning: Evidence from a Randomized Natural Field Experiment. American Economic Review, 99(3), 864–882.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.1240466",
+   "apa": "Muchnik, L., Aral, S., & Taylor, S. J. (2013). Social Influence Bias: A Randomized Experiment. Science, 341(6146), 647–651.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.1110.1312",
+   "apa": "Tucker, C., & Zhang, J. (2011). How Does Popularity Information Affect Choices? A Field Experiment. Management Science, 57(5), 828–842.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.1090.0500",
+   "apa": "Zhang, J. (2010). The Sound of Silence: Observational Learning in the U.S. Kidney Market. Marketing Science, 29(2), 315–335.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.100.5.2340",
+   "apa": "Weizsäcker, G. (2010). Do We Follow Others when We Should? A Simple Test of Rational Expectations. American Economic Review, 100(5), 2340–2360.",
+   "tier": 1,
+   "role": "meta-analysis (lab)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.99.3.864",
+   "why": "Open-access restaurant field experiment"
+  },
+  {
+   "doi": "10.1086/261849",
+   "why": "Open-access classic theory of fads and cascades"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Salganik et al. (2006) full text: per-world ranking differences, if the book describes them",
+   "Anderson & Holt (1997) lab cascades not checked; add if needed",
+   "Leibenstein (1950) is theoretical: bandwagon effect is defined there but tested only through the later herding studies"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

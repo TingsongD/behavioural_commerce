@@ -1,0 +1,273 @@
+{
+ "id": "SEN-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Power of Touch",
+  "display_subtitle": "Pick it up and it already feels like yours",
+  "scientific_name": "Haptic effects on product evaluation and perceived ownership",
+  "aliases": [
+   "need for touch",
+   "mere touch effect",
+   "haptics",
+   "haptic imagery"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "VAL-03",
+    "name": "Endowment effect",
+    "relationship": "Touch raises perceived ownership, which feeds the endowment effect."
+   },
+   {
+    "id": "VAL-04",
+    "name": "Psychological ownership",
+    "relationship": "The mechanism linking touch to value."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Simply touching a product makes it feel more like ours, and things that feel like ours seem worth more.",
+  "plain_definition": "Handling a product gives us information and confidence, and can create a feeling that it already belongs to us. Some people crave touch much more than others.",
+  "technical_definition": "Effects of haptic (touch) input, and of imagined touch, on product judgments, confidence and perceived ownership, moderated by individual differences in need for touch (NFT).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Touch provides information about texture, hardness, temperature and weight, and barriers to touch reduce confidence. Touch, and even vividly imagining touch, also creates a sense of control over an object, which increases feelings of ownership.",
+  "sources": [
+   "10.1509/jmkg.67.2.35.18612",
+   "10.1016/j.jcps.2012.09.001"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/598614",
+  "headline": "Mere touch creates ownership",
+  "who_when": "Joann Peck and Suzanne Shu, Journal of Consumer Research, 2009",
+  "what_they_did": "Experiments in which buyers and sellers touched, or imagined touching, objects before reporting perceived ownership and valuation.",
+  "what_they_found": [
+   "Merely touching an object increased perceived ownership of it.",
+   "For buyers, imagery encouraging touch also increased perceived ownership.",
+   "Valuation depended on both perceived ownership and how pleasant the touch felt."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample sizes, objects used and valuation effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/378619",
+   "short_name": "Measuring the need for touch",
+   "who_when": "Peck & Childers, Journal of Consumer Research, 2003",
+   "setting": "Lab",
+   "design": "Scale development plus two experiments",
+   "finding": "Developed the 12-item Need for Touch scale (autotelic and instrumental dimensions); NFT moderated the link between direct experience and confidence in judgment.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "12-item scale",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1509/jmkg.67.2.35.18612",
+   "short_name": "Barriers to touch",
+   "who_when": "Peck & Childers, Journal of Marketing, 2003",
+   "setting": "Lab",
+   "design": "Two experiments",
+   "finding": "Barriers such as a display case reduced use of haptic information, lowered confidence in evaluations and increased frustration among people more motivated to touch.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1016/j.jcps.2012.09.001",
+   "short_name": "Imagined touch works too",
+   "who_when": "Peck, Barger & Webb, Journal of Consumer Psychology, 2013",
+   "setting": "Lab",
+   "design": "Experiments on haptic imagery",
+   "finding": "Imagining touching an object raised perceived ownership like physical touch, via perceived control; more vivid imagery gave stronger effects.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.10.003",
+   "short_name": "Touchscreens and ownership",
+   "who_when": "Brasel & Gips, Journal of Consumer Psychology, 2014",
+   "setting": "Lab",
+   "design": "Two laboratory studies with touch interfaces",
+   "finding": "Touchscreen interfaces increased perceived psychological ownership, which magnified the endowment effect; effects were stronger for products high in haptic importance.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Independent lab; extends the idea to online shopping on tablets."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "The Need for Touch scale has 12 items with two dimensions: autotelic (touch for pleasure) and instrumental (touch for information)",
+   "doi": "10.1086/378619",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Products vary in material properties such as texture, hardness, temperature and weight",
+    "doi": "10.1509/jmkg.67.2.35.18612",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People score high on need for touch",
+    "doi": [
+     "10.1086/378619",
+     "10.1509/jmkg.67.2.35.18612"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Haptic imagery is vivid",
+    "doi": "10.1016/j.jcps.2012.09.001",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The touch experience is unpleasant: valuation depends on its valence as well as ownership",
+    "doi": "10.1086/598614",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Online shoppers can never get the benefits of touch.",
+   "reality": "Imagined touch and touchscreen interfaces both raised perceived ownership in lab studies.",
+   "doi": [
+    "10.1016/j.jcps.2012.09.001",
+    "10.1016/j.jcps.2013.10.003"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Open phone display tables",
+   "'Try me' buttons and fabric swatches",
+   "Ads inviting you to imagine holding a product"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Removing barriers so products can be handled",
+   "Encouraging haptic imagery in copy",
+   "Free returns as a substitute for in-store touch"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before buying something you have just handled, put it down and walk away for a minute."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful and transparent.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 supporting peer-reviewed studies, including an independent lab (Brasel & Gips 2014). Most evidence comes from one research group and from lab studies with valuations or intentions; no meta-analysis or large field test found.",
+  "grade_for_readers": "Good lab evidence; real-world sales effects are less well documented.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Has the mere-touch ownership effect been tested in a preregistered replication?",
+   "Does in-store touch change actual purchases in field data?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/598614",
+   "apa": "Peck, J., & Shu, S. B. (2009). The Effect of Mere Touch on Perceived Ownership. Journal of Consumer Research, 36(3), 434–447.",
+   "tier": 1,
+   "role": "origin (experiments)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/378619",
+   "apa": "Peck, J., & Childers, T. L. (2003). Individual Differences in Haptic Information Processing: The “Need for Touch” Scale. Journal of Consumer Research, 30(3), 430–442.",
+   "tier": 1,
+   "role": "scale development",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.67.2.35.18612",
+   "apa": "Peck, J., & Childers, T. L. (2003). To have and to Hold: The Influence of Haptic Information on Product Judgments. Journal of Marketing, 67(2), 35–48.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2012.09.001",
+   "apa": "Peck, J., Barger, V. A., & Webb, A. (2013). In search of a surrogate for touch: The effect of haptic imagery on perceived ownership. Journal of Consumer Psychology, 23(2), 189–196.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.10.003",
+   "apa": "Brasel, S. A., & Gips, J. (2014). Tablets, touchscreens, and touchpads: How varying touch interfaces trigger psychological ownership and endowment. Journal of Consumer Psychology, 24(2), 226–233.",
+   "tier": 1,
+   "role": "independent experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/598614",
+   "why": "Open-access classic study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Peck & Childers (2006) 'If I touch it I have to have it' (10.1016/j.jbusres.2006.01.014) has no abstract; read before citing for impulse-purchase claims.",
+   "Search for preregistered replications of the mere-touch effect."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

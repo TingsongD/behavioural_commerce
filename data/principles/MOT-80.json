@@ -1,0 +1,269 @@
+{
+ "id": "MOT-80",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Dream, Then Face the Obstacle",
+  "display_subtitle": "Why contrasting your wish with reality beats positive fantasy",
+  "scientific_name": "Mental contrasting (with implementation intentions)",
+  "aliases": [
+   "mental contrasting",
+   "MCII",
+   "WOOP",
+   "fantasy realization theory"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Goals and self-regulation",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CHO-13",
+    "name": "Implementation intentions",
+    "relationship": "MCII combines mental contrasting with if-then plans."
+   },
+   {
+    "id": "MOT-13",
+    "name": "Goal-setting theory",
+    "relationship": "Mental contrasting is a way of deciding which goals to commit to."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Imagining a happy future and then the obstacles in your way builds stronger commitment than just daydreaming.",
+  "plain_definition": "People who only fantasise about a goal tend to feel good but act less. Mental contrasting asks you to imagine the outcome you want and then the main obstacle inside you that stands in the way, often followed by an if-then plan. Meta-analyses find small to moderate benefits for goals, including health behaviours.",
+  "technical_definition": "A self-regulation strategy in which people contrast a desired future with present reality, which makes goal commitment depend on expectations of success; often combined with implementation intentions (MCII) (Oettingen, Pak & Schnetter, 2001).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Contrasting the dream with the obstacle signals that action is needed, and people then commit strongly when success seems likely and let go when it does not. Fantasising alone, or dwelling only on reality, produces moderate commitment regardless of expectations.",
+  "sources": [
+   "10.1037/0022-3514.80.5.736",
+   "10.1080/17437199.2019.1594332"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.80.5.736",
+  "headline": "Turning fantasies into binding goals",
+  "who_when": "Oettingen, Pak & Schnetter, Journal of Personality and Social Psychology, 2001",
+  "what_they_did": "Gabriele Oettingen, Hyeon-ju Pak and Karoline Schnetter ran four experiments in various life domains comparing mental contrasting with indulging in positive fantasies or only reflecting on reality.",
+  "what_they_found": [
+   "Mental contrasting made goal commitment depend on expectations: strong commitment when expectations were favourable, weak when unfavourable.",
+   "Fantasy alone or reality alone produced moderate commitment regardless of expectations, measured in plans, feelings, effort and performance."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.3389/fpsyg.2021.565202",
+   "short_name": "Meta-analysis of MCII",
+   "who_when": "Wang, Wang & Gai, Frontiers in Psychology, 2021",
+   "setting": "21 studies, 24 effect sizes, 15,907 participants",
+   "design": "Meta-analysis",
+   "finding": "MCII was effective for goal attainment with a small to medium effect (g = 0.336), stronger with experimenter-led interventions (g = 0.465) than with written materials (g = 0.277); publication bias means true effects may be smaller.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Overall g = 0.336 across 15,907 participants",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A brief exercise with a real but modest effect."
+  },
+  {
+   "doi": "10.1080/17437199.2019.1594332",
+   "short_name": "Mental contrasting for health",
+   "who_when": "Cross & Sheffield, Health Psychology Review, 2019",
+   "setting": "Health behaviour studies (N = 1528)",
+   "design": "Systematic review and meta-analysis",
+   "finding": "Mental contrasting had an adjusted g = 0.28 on health outcomes up to four weeks and g = 0.38 up to three months; adding implementation intentions did not clearly add benefit in the small subset tested.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Adjusted g = 0.28 on health behaviour at up to four weeks",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Works for health habits like diet and exercise, at least in the short term."
+  },
+  {
+   "doi": "10.1002/ejsp.730",
+   "short_name": "Fighting unhealthy snacking",
+   "who_when": "Adriaanse et al., European Journal of Social Psychology, 2010",
+   "setting": "Two experiments (N = 51 and N = 59)",
+   "design": "Randomised experiments",
+   "finding": "MCII reduced unhealthy snacking compared with control, and was more effective than mental contrasting or implementation intentions alone in Study 2.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A concrete example: breaking a snacking habit."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 15,907 participants found MCII improved goal attainment (g = 0.336)",
+   "doi": "10.3389/fpsyg.2021.565202",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "For health behaviour, mental contrasting had an adjusted effect of g = 0.28 up to four weeks",
+   "doi": "10.1080/17437199.2019.1594332",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Delivered through interaction with an experimenter rather than written materials",
+    "doi": "10.3389/fpsyg.2021.565202",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Expectations of success are favourable",
+    "doi": "10.1037/0022-3514.80.5.736",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Delivered through documents only",
+    "doi": "10.3389/fpsyg.2021.565202",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Publication bias may inflate estimates",
+    "doi": "10.3389/fpsyg.2021.565202",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Positive visualisation of your goal is the best way to achieve it.",
+   "reality": "Fantasy alone produced only moderate commitment regardless of expectations; contrasting with reality made commitment track the chances of success.",
+   "doi": "10.1037/0022-3514.80.5.736",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "WOOP works wonders.",
+   "reality": "Meta-analytic effects are small to moderate and may be smaller after accounting for publication bias.",
+   "doi": "10.3389/fpsyg.2021.565202",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Planning a new exercise routine",
+   "Saving for a holiday",
+   "Cutting down on snacks"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Coaching and wellness apps using the WOOP method",
+   "Note: no commerce test in this record"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When setting a goal, write the wish, the best outcome, your main inner obstacle, and an if-then plan for when it shows up."
+  ],
+  "evidence_note": "This advice follows the tested MCII procedure, but the effects are modest."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "A self-help technique.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two meta-analyses (general goals and health behaviour) find small to moderate effects; publication bias is acknowledged, so not A.",
+  "grade_for_readers": "A modest but real effect across many studies.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.3389/fpsyg.2021.565202",
+   "10.1080/17437199.2019.1594332"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do effects last beyond three months?",
+   "Does it help with financial goals such as saving?"
+  ],
+  "disconfirming_searches": [
+   "mental contrasting meta-analysis",
+   "mental contrasting implementation intentions meta-analysis publication bias"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.80.5.736",
+   "apa": "Oettingen, G., Pak, H. J., & Schnetter, K. (2001). Self-regulation of goal-setting: Turning free fantasies about the future into binding goals. Journal of Personality and Social Psychology, 80(5), 736–753.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2021.565202",
+   "apa": "Wang, G., Wang, Y., & Gai, X. (2021). A Meta-Analysis of the Effects of Mental Contrasting With Implementation Intentions on Goal Attainment. Frontiers in Psychology, 12.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17437199.2019.1594332",
+   "apa": "Cross, A., & Sheffield, D. (2019). Mental contrasting for health behaviour change: a systematic review and meta-analysis of effects and moderator variables. Health Psychology Review, 13(2), 209–225.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/ejsp.730",
+   "apa": "Adriaanse, M. A., Oettingen, G., Gollwitzer, P. M., Hennes, E. P., de Ridder, D. T. D., & de Wit, J. B. F. (2010). When planning is not enough: Fighting unhealthy snacking habits by mental contrasting with implementation intentions (MCII). European Journal of Social Psychology, 40(7), 1277–1293.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3389/fpsyg.2021.565202",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Wang et al. (2021) for bias-corrected estimates",
+   "Frontiers in Psychology: confirm indexing (core flag is true in OpenAlex)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

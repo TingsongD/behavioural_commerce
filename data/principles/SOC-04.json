@@ -1,0 +1,309 @@
+{
+ "id": "SOC-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Growing Trend",
+  "display_subtitle": "Why \"more and more people are…\" can persuade even when most people aren't",
+  "scientific_name": "Dynamic norms",
+  "aliases": [
+   "trending norms",
+   "trending minority norms",
+   "dynamic descriptive norms"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence and norms",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-01",
+    "name": "Descriptive norms",
+    "relationship": "The static version: what most people do now."
+   },
+   {
+    "id": "SOC-06",
+    "name": "Herding",
+    "relationship": "Both rely on inferring where the crowd is heading."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When a behaviour is still rare, saying it is spreading can be more persuasive than saying how rare it is.",
+  "plain_definition": "A dynamic norm describes how others' behaviour is changing (\"more and more people are cutting back on meat\") instead of what most people do today. It is designed for situations where the desired behaviour is still a minority habit, so a normal \"most people\" message would work against it.",
+  "technical_definition": "Information about change over time in others' behaviour or attitudes. Proposed mechanisms include \"preconformity\" (anticipating that the behaviour will become the norm) and the inference that the behaviour matters to other people.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "People don't just copy what others do now; they anticipate where the group is heading and conform in advance. Sparkman and Walton found that dynamic norms led people to expect less meat eating in the future and to infer that cutting back mattered to others. Mortensen and colleagues likewise found that people conform to a trend because they predict it will continue.",
+  "sources": [
+   "10.1177/0956797617719950",
+   "10.1177/1948550617734615"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/0956797617719950",
+  "headline": "More and more people are eating less meat",
+  "who_when": "Gregg Sparkman and Gregory Walton, Psychological Science, 2017",
+  "what_they_did": "Three online and two field experiments. Most told people that, although many Americans eat a lot of meat, more and more are cutting back. One field study was at a café; another used a natural comparison during a drought to look at laundry and water use.",
+  "what_they_found": [
+   "Dynamic norms increased interest in eating less meat despite the prevailing static norm.",
+   "At a café, the dynamic-norm message doubled meatless orders.",
+   "A positive dynamic norm was associated with reduced laundry loads and water use over 3 weeks during a drought."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample sizes and order counts in the café experiment."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jenvp.2026.103060",
+   "short_name": "Dynamic-norms meta-analysis",
+   "who_when": "Reintgen Kamphuisen, Bouman & van der Werff, Journal of Environmental Psychology, 2026",
+   "setting": "Pro-environmental behaviour",
+   "design": "Meta-analysis of 79 studies from 49 articles",
+   "finding": "Overall effects of dynamic norms were very small and inconsistent, varying with how the message was worded. They worked better with general reference groups, shorter timeframes, a focus on people, and when descriptive and approval appeals were combined.",
+   "quotable_numbers": [
+    {
+     "fact": "Overall effect r = .03 to .10 (very small)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The best summary of the evidence: real but very small, and highly dependent on wording."
+  },
+  {
+   "doi": "10.3390/su13158315",
+   "short_name": "UK direct replication",
+   "who_when": "Aldoh, Sparks & Harris, Sustainability, 2021",
+   "setting": "British adults, online",
+   "design": "Double-blind direct replication of Sparkman & Walton (2017) with dynamic norm (n = 276), static norm (n = 284) and no norm (n = 286) conditions",
+   "finding": "No effect of dynamic norm information on any outcome, including predictions about future norms.",
+   "why_it_matters_for_readers": "The original effect did not reappear outside the US in this direct replication."
+  },
+  {
+   "doi": "10.1177/1948550617734615",
+   "short_name": "Trending minority norms",
+   "who_when": "Mortensen, Neel, Cialdini, Jaeger, Jacobson & Ringel, Social Psychological and Personality Science, 2019",
+   "setting": "Experiments on conformity",
+   "design": "Experiments plus an internal meta-analysis of all their data on the topic",
+   "finding": "People conformed more to trending minority norms than to a minority norm alone or no norm, because they predicted the trend would continue.",
+   "why_it_matters_for_readers": "Independent support for the idea from a separate team."
+  },
+  {
+   "doi": "10.1016/j.jenvp.2021.101592",
+   "short_name": "Op-ed field test",
+   "who_when": "Sparkman, Macdonald, Caldwell, Kateman & Boese, Journal of Environmental Psychology, 2021",
+   "setting": "Readers of an op-ed using dynamic-norm messaging about meat",
+   "design": "Multi-wave longitudinal survey experiments",
+   "finding": "A \"reduce\" appeal with dynamic-norm information reduced self-reported meat consumption five months later; an \"eliminate\" appeal did not. Effects were concentrated in younger, more liberal, more educated and less wealthy groups.",
+   "why_it_matters_for_readers": "Shows how much the effect depends on the message and the audience."
+  },
+  {
+   "doi": "10.1016/j.joep.2019.02.002",
+   "short_name": "Café to-go cups",
+   "who_when": "Loschelder, Siepelmeyer, Fischer & Rubel, Journal of Economic Psychology, 2019",
+   "setting": "Café customers",
+   "design": "Field study of norm-based nudges (abstract not available)",
+   "finding": "UNVERIFIED (no abstract): title reports that dynamic norms helped café customers avoid disposable to-go cups.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read (open access) required before any use."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A dynamic-norm message doubled meatless orders at a café",
+   "doi": "10.1177/0956797617719950",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 79 studies, the overall effect of dynamic norms on pro-environmental behaviour was very small (r = .03 to .10)",
+   "doi": "10.1016/j.jenvp.2026.103060",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A UK direct replication (dynamic norm n = 276, static norm n = 284, no norm n = 286) found no effect of dynamic norms on any outcome",
+   "doi": "10.3390/su13158315",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The message refers to a general group of people rather than a specific one, and to change over shorter timeframes",
+    "doi": "10.1016/j.jenvp.2026.103060",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Descriptive and approval (injunctive) elements are combined",
+    "doi": "10.1016/j.jenvp.2026.103060",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The appeal asks people to cut back rather than quit entirely, and targets younger, more liberal and more educated audiences",
+    "doi": "10.1016/j.jenvp.2021.101592",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Tested in a UK direct replication: no effect",
+    "doi": "10.3390/su13158315",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "\"More and more people are doing it\" is a reliable way to make a minority behaviour take off.",
+   "reality": "A recent meta-analysis of 79 studies finds the average effect is very small and inconsistent, and a direct UK replication found no effect at all.",
+   "doi": [
+    "10.1016/j.jenvp.2026.103060",
+    "10.3390/su13158315"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"Join the growing number of people who…\" in charity appeals",
+   "\"Fastest-growing\" or \"trending now\" labels on products",
+   "News stories about a rising trend (e.g. plant-based diets)"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "\"Trending\" badges and \"rising fast\" lists on retail and streaming sites",
+   "Growth claims in advertising (\"3x more people switched this year\")"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "A trend is not a majority, and a claim of growth may not be sourced.",
+   "Ask whether the trend is relevant to your needs, not just whether it exists."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low to medium",
+  "note": "Fabricated or unverifiable \"trending\" claims can mislead; see entries on fake social proof.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting evidence exists (Sparkman & Walton 2017; Mortensen et al. 2019), but a direct replication failed (Aldoh et al. 2021) and a meta-analysis of 79 studies finds very small, inconsistent effects (Reintgen Kamphuisen et al. 2026).",
+  "grade_for_readers": "An appealing idea with some support, but in practice the effect is small and unreliable.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "failed direct replication and very small meta-analytic effect"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jenvp.2026.103060"
+  ],
+  "replications": [
+   "10.3390/su13158315",
+   "10.1177/1948550617734615"
+  ],
+  "open_questions": [
+   "Which wordings of a dynamic norm reliably work, and do they work for purchases?",
+   "Do the unpublished student replications of Sparkman & Walton (on OSF) change the picture?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/0956797617719950",
+   "apa": "Sparkman, G., & Walton, G. M. (2017). Dynamic Norms Promote Sustainable Behavior, Even if It Is Counternormative. Psychological Science, 28(11), 1663–1674.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1948550617734615",
+   "apa": "Mortensen, C. R., Neel, R., Cialdini, R. B., Jaeger, C. M., Jacobson, R. P., & Ringel, M. M. (2019). Trending Norms: A Lever for Encouraging Behaviors Performed by the Minority. Social Psychological and Personality Science, 10(2), 201–210.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jenvp.2026.103060",
+   "apa": "Reintgen Kamphuisen, F. M., Bouman, T., & van der Werff, E. (2026). Unpacking dynamic norms: Identifying key elements of dynamic norms and a meta-analysis of their effects on pro-environmental behaviour. Journal of Environmental Psychology, 114, 103060.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3390/su13158315",
+   "apa": "Aldoh, A., Sparks, P., & Harris, P. R. (2021). Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption. Sustainability, 13(15), 8315.",
+   "tier": 1,
+   "role": "replication (failed)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jenvp.2021.101592",
+   "apa": "Sparkman, G., Macdonald, B. N., Caldwell, K. D., Kateman, B., & Boese, G. D. (2021). Cut back or give it up? The effectiveness of reduce and eliminate appeals and dynamic norm messaging to curb meat consumption. Journal of Environmental Psychology, 75, 101592.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.joep.2019.02.002",
+   "apa": "Loschelder, D. D., Siepelmeyer, H., Fischer, D., & Rubel, J. A. (2019). Dynamic norms drive sustainable consumption: Norm-based nudging helps café customers to avoid disposable to-go-cups. Journal of Economic Psychology, 75, 102146.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract returned; finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jenvp.2026.103060",
+   "why": "Open-access meta-analysis"
+  },
+  {
+   "doi": "10.3390/su13158315",
+   "why": "Open-access replication with a null result"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Loschelder et al. (2019) full text (OA): confirm the café to-go-cup finding and effect size",
+   "Several student replications of Sparkman & Walton (2017) exist as OSF preprints (e.g. Kingston University 2022; Houghton College 2020; 10.17605/osf.io/mvkzh): not checked or cited; preprints cannot be sole support",
+   "PsyArXiv preprint Weikertova & Urban (2023, 10.31234/osf.io/qfn6y) reports dynamic norms do not promote vegetarian preferences: not checked with oa.py check; check if published",
+   "Confirm the 2026 meta-analysis volume/article number before print"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "id": "TIM-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Decision Deferral",
+  "display_subtitle": "\"I'll think about it\": do hard choices really make us walk away?",
+  "scientific_name": "Choice deferral under decision conflict",
+  "aliases": [
+   "decision deferral",
+   "choice deferral",
+   "no-choice option",
+   "decision avoidance"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Replication watchlist",
+  "family": "Choice architecture",
+  "commerce_tag": "commerce-tested",
+  "commerce_note": "Original and replication studies use consumer product choices (e.g. Dhar, 1997, JCR; Evangelidis et al., 2023).",
+  "related_terms": [
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "Another reason we postpone."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The classic finding that a difficult trade-off makes people put off choosing did not hold up in 40 large replications.",
+  "plain_definition": "Classic studies found that when two options each have pros and cons, people are more likely to choose neither and wait, than when there is only one option or one clearly better one. A large replication project in 2023 found little support for this.",
+  "technical_definition": "The hypothesis that decision conflict (difficult trade-offs between options) increases the likelihood of deferring choice, searching for alternatives or choosing the default, contrary to value maximization (Tversky & Shafir, 1992; Dhar, 1997).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "The proposed explanation is that conflict is unpleasant, and postponing avoids having to give something up. People may also defer because the decision feels important, which is a separate reason that does not depend on conflict.",
+  "sources": [
+   "10.1111/j.1467-9280.1992.tb00047.x",
+   "10.1017/s1930297500005556"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/j.1467-9280.1992.tb00047.x",
+  "headline": "Choice under conflict",
+  "who_when": "Amos Tversky and Eldar Shafir, Psychological Science, 1992",
+  "what_they_did": "Several studies compared how often people deferred a decision, searched for new alternatives or took the default when the offered set was enlarged or improved.",
+  "what_they_found": [
+   "The tendency to defer, search or choose the default could increase when the offered set was enlarged or improved, contrary to value maximization."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Scenarios and percentages (e.g. the often-told CD-player example)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.2022.4484",
+   "short_name": "40 replications cast doubt",
+   "who_when": "Evangelidis, Levav & Simonson, Management Science, 2023",
+   "setting": "Re-analysis of published data plus new studies",
+   "design": "40 well-powered direct and conceptual replications (total n = 26,703)",
+   "finding": "The results cast doubt on the replicability of prior research linking decision conflict to choice deferral, including Tversky & Shafir (1992), Dhar (1997) and Luce (1998).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "One of the textbook findings of consumer psychology did not replicate at scale."
+  },
+  {
+   "doi": "10.1017/s1930297500005556",
+   "short_name": "Important decisions get deferred",
+   "who_when": "Krijnen, Zeelenberg & Breugelmans, Judgment and Decision Making, 2015",
+   "setting": "Seven experiments",
+   "design": "Manipulating decision importance and choice-set composition",
+   "finding": "People deferred important decisions more than unimportant ones, independent of choice-set composition and potential conflict, even when deferring was costly; the exception was when one option clearly dominated.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "We may postpone because a choice feels important, not because it is hard."
+  },
+  {
+   "doi": "10.1086/651235",
+   "short_name": "Choice overload meta-analysis",
+   "who_when": "Scheibehenne, Greifeneder & Todd, Journal of Consumer Research, 2010",
+   "setting": "63 conditions from 50 experiments (N = 5,036)",
+   "design": "Meta-analysis",
+   "finding": "The mean effect of more options on choice outcomes (including motivation to choose) was virtually zero, with considerable variance between studies.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Related \"too much choice makes us walk away\" claims are also weak on average."
+  },
+  {
+   "doi": "10.1016/j.jcps.2014.08.002",
+   "short_name": "When overload does happen",
+   "who_when": "Chernev, Böckenholt & Goodman, Journal of Consumer Psychology, 2015",
+   "setting": "99 observations (N = 7,202)",
+   "design": "Meta-analysis",
+   "finding": "Choice overload, measured among other things by choice deferral, is more likely with complex choice sets, difficult tasks, uncertain preferences and an effort-minimising goal.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Deferral can happen under specific conditions, not as a general rule."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "40 well-powered replications with a total of 26,703 participants cast doubt on the link between decision conflict and choice deferral",
+   "doi": "10.1287/mnsc.2022.4484",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 50 experiments (N = 5,036) found a mean choice-overload effect of virtually zero",
+   "doi": "10.1086/651235",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The decision feels important (independent of conflict)",
+    "doi": "10.1017/s1930297500005556",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Choice sets are complex, tasks difficult, preferences uncertain (choice-overload moderators)",
+    "doi": "10.1016/j.jcps.2014.08.002",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Experimental manipulations of trade-off conflict alone, in large replications",
+    "doi": "10.1287/mnsc.2022.4484",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "One option clearly dominates",
+    "doi": "10.1017/s1930297500005556",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Adding a second attractive option makes shoppers more likely to walk away (Tversky & Shafir, 1992; Dhar, 1997).",
+   "reality": "40 well-powered replications (n = 26,703) cast doubt on this link.",
+   "doi": "10.1287/mnsc.2022.4484",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "More choice always paralyses shoppers.",
+   "reality": "On average the choice-overload effect is close to zero; it appears only under specific conditions.",
+   "doi": [
+    "10.1086/651235",
+    "10.1016/j.jcps.2014.08.002"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Leaving a shop to \"think about it\"",
+   "Abandoning an online basket"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (not supported by the replication evidence as a conflict effect)",
+  "points": [
+   "Recommendations and \"best for most people\" labels",
+   "\"Save for later\" with reminders"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you are postponing, ask whether the decision is genuinely important or just uncomfortable; set a decision date."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "No specific concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "D",
+  "grade_route": "D: a large set of well-powered direct and conceptual replications (40 studies, n = 26,703; Evangelidis, Levav & Simonson 2023) cast doubt on the core conflict-deferral effect. Deferral driven by decision importance (Krijnen et al. 2015) and conditional choice overload (Chernev et al. 2015) are separate, narrower findings.",
+  "grade_for_readers": "Watchlist: a textbook finding that failed large-scale replication.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "D",
+    "basis": "40 well-powered replications cast doubt"
+   }
+  ],
+  "meta_analyses": [
+   "10.1086/651235",
+   "10.1016/j.jcps.2014.08.002"
+  ],
+  "replications": [
+   "10.1287/mnsc.2022.4484"
+  ],
+  "open_questions": [
+   "Under what conditions, if any, does decision conflict increase deferral?",
+   "Should \"decision importance\" deferral be catalogued as its own term?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.1467-9280.1992.tb00047.x",
+   "apa": "Tversky, A., & Shafir, E. (1992). Choice under Conflict: The Dynamics of Deferred Decision. Psychological Science, 3(6), 358–361.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209506",
+   "apa": "Dhar, R. (1997). Consumer Preference for a No‐Choice Option. Journal of Consumer Research, 24(2), 215–231.",
+   "tier": 1,
+   "role": "origin (consumer)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract; failed to replicate per Evangelidis et al. 2023"
+  },
+  {
+   "doi": "10.1287/mnsc.2022.4484",
+   "apa": "Evangelidis, I., Levav, J., & Simonson, I. (2023). A Reexamination of the Impact of Decision Conflict on Choice Deferral. Management Science, 69(5), 2691–2712.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s1930297500005556",
+   "apa": "Krijnen, J. M. T., Zeelenberg, M., & Breugelmans, S. M. (2015). Decision importance as a cue for deferral. Judgment and Decision Making, 10(5), 407–415.",
+   "tier": 1,
+   "role": "experiments (alternative cause)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/651235",
+   "apa": "Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425.",
+   "tier": 1,
+   "role": "meta-analysis (related)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2014.08.002",
+   "apa": "Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta‐analysis. Journal of Consumer Psychology, 25(2), 333–358.",
+   "tier": 1,
+   "role": "meta-analysis (related)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.129.1.139",
+   "apa": "Anderson, C. J. (2003). The psychology of doing nothing: Forms of decision avoidance result from reason and emotion. Psychological Bulletin, 129(1), 139–167.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mnsc.2022.4484",
+   "why": "Open-access replication project"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Evangelidis et al. (2023) (open access): confirm whether the studies were preregistered and summarise which original effects failed",
+   "Read Dhar (1997) full text (no abstract)",
+   "Check whether Evangelidis et al. (2023) state whether any effects did replicate"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "id": "SEN-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Colour of Money",
+  "display_subtitle": "What reds, blues and price tags do to shoppers",
+  "scientific_name": "Colour effects in marketing",
+  "aliases": [
+   "colour psychology",
+   "color in marketing",
+   "red prices",
+   "warm vs cool colours"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-01",
+    "name": "Store atmosphere",
+    "relationship": "Colour is one atmospheric cue."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Colour changes how stimulated or calm a shop feels, and red price tags may whisper 'bargain', at least to some shoppers.",
+  "plain_definition": "The colours around us and on labels affect how aroused or relaxed we feel and can change how we read prices and products.",
+  "technical_definition": "Effects of hue (and related properties) in environments, packaging and price displays on arousal, satisfaction, price perceptions and choice.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Warm colours tend to be arousing and cool colours calming. Colours also carry learned associations: in some contexts red is linked with discounts, in others with indulgent food.",
+  "sources": [
+   "10.1016/j.jretai.2016.10.001",
+   "10.1002/jcpy.1445"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.jretai.2013.01.002",
+  "headline": "Are men seduced by red?",
+  "who_when": "Puccinelli, Chandrashekaran, Grewal & Suri, Journal of Retailing, 2013",
+  "what_they_did": "Tested whether prices printed in red rather than black change perceived savings.",
+  "what_they_found": [
+   "As summarised by a later replication: men, but not women, perceived greater savings when prices in print flyers were red rather than black."
+  ],
+  "provenance": "verified-abstract",
+  "source_of_summary": "10.1002/col.22147",
+  "full_text_needed_for": "The original abstract was not available; confirm details from the full text."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "short_name": "Warm vs cool colours",
+   "who_when": "Roschk, Loureiro & Breitsohl, Journal of Retailing, 2017",
+   "setting": "Retail and service settings",
+   "design": "Meta-analysis of music, scent and colour",
+   "finding": "Warm colours produce higher arousal than cool colours; cool colours produce higher satisfaction. Average effects are small to medium.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "66 studies, 135 effects",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1002/col.22147",
+   "short_name": "Red prices online",
+   "who_when": "Van Droogenbroeck, Van Hove & Cordemans, Color Research & Application, 2018",
+   "setting": "Online store, Belgium",
+   "design": "Replication of Puccinelli et al.'s main experiment",
+   "finding": "Men again perceived the store with red prices as offering better value, but red prices did not make men feel more positive, unlike the original.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A partial replication in a new setting."
+  },
+  {
+   "doi": "10.1002/jcpy.1445",
+   "short_name": "Red walls and fast food",
+   "who_when": "Szocs, Abell, Ruzeviciute, Kim & Biswas, Journal of Consumer Psychology, 2025",
+   "setting": "Restaurants and cafeterias",
+   "design": "Experiments",
+   "finding": "Consumers associate ambient red with unhealthy restaurants, and red (vs. blue, gray or white) surroundings increased preference for unhealthy food options.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1007/s11747-010-0245-y",
+   "short_name": "Colour and brand personality",
+   "who_when": "Labrecque & Milne, Journal of the Academy of Marketing Science, 2012",
+   "setting": "Brand logos",
+   "design": "Experiments (per title)",
+   "finding": "UNVERIFIED (no abstract available). Often summarised as: hues map onto brand personality traits (e.g. red = exciting, blue = competent).",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Warm colours raise arousal and cool colours raise satisfaction, across 66 studies and 135 effects in a meta-analysis",
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Men viewing red prices: the perceived-savings effect was found for men in the original and the online replication",
+    "doi": "10.1002/col.22147",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Women did not show the red-price savings effect",
+    "doi": "10.1002/col.22147",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Product-related red (e.g. on labels) can lead to avoidance of unhealthy foods, unlike ambient red",
+    "doi": "10.1002/jcpy.1445",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Each colour has one fixed psychological meaning.",
+   "reality": "The meaning depends on placement: red on a nutrition label signals avoid, but red walls signal indulgence.",
+   "doi": "10.1002/jcpy.1445",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Red 'SALE' tags",
+   "Blue logos in banking and tech",
+   "Red interiors in fast-food chains"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Colour-coding price promotions",
+   "Choosing interior colours to match the desired mood"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ignore the colour of a price tag and compare the number."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; colour must not be used to make a price look discounted when it is not.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Roschk et al. 2017) for warm/cool environmental colour, plus independent experiments. The specific 'red = savings' claim rests on one study and one partial replication.",
+  "grade_for_readers": "Colour affects mood in shops; claims about specific colours are weaker and context-dependent.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "meta-analysis found for environmental colour"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2016.10.001"
+  ],
+  "replications": [
+   "10.1002/col.22147"
+  ],
+  "open_questions": [
+   "Does the red-price effect replicate in larger, preregistered samples and across cultures?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.jretai.2013.01.002",
+   "apa": "Puccinelli, N. M., Chandrashekaran, R., Grewal, D., & Suri, R. (2013). Are Men Seduced by Red? The Effect of Red Versus Black Prices on Price Perceptions. Journal of Retailing, 89(2), 115–125.",
+   "tier": 1,
+   "role": "origin (experiment)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; finding summarised via replication"
+  },
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "apa": "Roschk, H., Loureiro, S. M. C., & Breitsohl, J. (2017). Calibrating 30 Years of Experimental Research: A Meta-Analysis of the Atmospheric Effects of Music, Scent, and Color. Journal of Retailing, 93(2), 228–240.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/col.22147",
+   "apa": "Van Droogenbroeck, E., Van Hove, L., & Cordemans, S. (2018). Do red prices also work online?: An extension of Puccinelli et al. (2013). Color Research & Application, 43(1), 110–113.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1445",
+   "apa": "Szocs, C., Abell, A., Ruzeviciute, R., Kim, Y., & Biswas, D. (2025). Contextual effects of color on food choices: Red ambient color induces indulgence. Journal of Consumer Psychology, 35(4), 602–616.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-010-0245-y",
+   "apa": "Labrecque, L. I., & Milne, G. R. (2012). Exciting red and competent blue: the importance of color in marketing. Journal of the Academy of Marketing Science, 40(5), 711–727.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Puccinelli et al. (2013) full text; its own abstract was unavailable and the classic-study summary is taken from the replication's abstract.",
+   "Read Labrecque & Milne (2012) full text before using brand-personality claims.",
+   "Note: Szocs et al. (2025) shares an author (Biswas) with a Wansink co-authored paper; not itself flagged."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

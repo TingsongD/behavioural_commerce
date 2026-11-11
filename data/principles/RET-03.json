@@ -1,0 +1,247 @@
+{
+ "id": "RET-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Sticking With What You've Got",
+  "display_subtitle": "Why switching providers feels harder than it is",
+  "scientific_name": "Switching costs and consumer inertia",
+  "aliases": [
+   "switching costs",
+   "consumer inertia",
+   "state dependence",
+   "lock-in"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & post-purchase",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "VAL-05",
+    "name": "Status quo bias",
+    "relationship": "Inertia is status quo bias in repeated choices."
+   },
+   {
+    "id": "RET-09",
+    "name": "Auto-renewal inertia",
+    "relationship": "A specific case."
+   },
+   {
+    "id": "CHO-01",
+    "name": "Default effect",
+    "relationship": "The current provider acts as a default."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We keep buying the same brand and staying with the same insurer even when switching would pay.",
+  "plain_definition": "The effort, risk and lost benefits of switching, plus plain habit, keep customers with their current provider or brand.",
+  "technical_definition": "Persistence in choice beyond what preferences and prices justify, arising from procedural, financial and relational switching costs and from structural state dependence.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Switching takes time and attention, can mean losing benefits, and feels risky. Economists also find 'state dependence': having bought something before makes you more likely to buy it again, consistent with a form of loyalty rather than search or learning.",
+  "sources": [
+   "10.1111/j.1756-2171.2010.00106.x",
+   "10.1257/aer.103.7.2643"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/0092070302250897",
+  "headline": "A typology of switching costs",
+  "who_when": "Burnham, Frels & Mahajan, Journal of the Academy of Marketing Science, 2003",
+  "what_they_did": "Developed and tested a typology of consumer switching costs (per title).",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): often summarised as procedural, financial and relational switching costs, each with antecedents and consequences for intention to stay."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "The typology and findings."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1257/aer.103.7.2643",
+   "short_name": "Health-insurance inertia",
+   "who_when": "Benjamin Handel, American Economic Review, 2013",
+   "setting": "Employer health insurance at a large firm",
+   "design": "Natural experiment plus structural choice model",
+   "finding": "Identified substantial inertia; nudging people toward better choices reduced inertia but worsened adverse selection, doubling the existing welfare loss from adverse selection.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Inertia is large, and fixing it can have side-effects."
+  },
+  {
+   "doi": "10.1111/j.1756-2171.2010.00106.x",
+   "short_name": "Brand inertia in groceries",
+   "who_when": "Dubé, Hitsch & Rossi, RAND Journal of Economics, 2010",
+   "setting": "Consumer packaged goods purchase data",
+   "design": "Econometric analysis of household purchases",
+   "finding": "Inertia in brand choice is robust to flexible controls for preference heterogeneity and is consistent with loyalty, not search or learning.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1509/jmr.13.0483",
+   "short_name": "Waking customers up backfires",
+   "who_when": "Ascarza, Iyengar & Schleicher, Journal of Marketing Research, 2016",
+   "setting": "Mobile phone service",
+   "design": "Large-scale field experiment",
+   "finding": "Recommending cheaper plans raised churn from 6% to 10% over three months, partly by lowering customers' inertia.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "6% churn in control vs 10% in treatment",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Shows how much firms benefit from inertia."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Encouraging customers to switch to cheaper plans raised churn from 6% to 10% in a field experiment",
+   "doi": "10.1509/jmr.13.0483",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Customers are not prompted to reconsider their plan",
+    "doi": "10.1509/jmr.13.0483",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Firms or policies prompt an active decision, which reduces inertia",
+    "doi": [
+     "10.1509/jmr.13.0483",
+     "10.1257/aer.103.7.2643"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Customers who stay are always satisfied customers.",
+   "reality": "Field data show substantial inertia, and prompting customers to review plans increased churn.",
+   "doi": [
+    "10.1257/aer.103.7.2643",
+    "10.1509/jmr.13.0483"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Staying with the same bank for decades",
+   "Renewing car insurance without comparing",
+   "Buying the same brand of coffee"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Loyalty benefits that would be lost on switching",
+   "Making account migration effortful"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Set a yearly reminder to compare your main contracts."
+  ],
+  "evidence_note": "Not tested here; see CHO-12 (reminders)."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Deliberately raising switching costs can attract competition and consumer-protection scrutiny (e.g. data portability and number-portability rules).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Handel 2013, employer insurance; Dubé, Hitsch & Rossi 2010, grocery purchase data; Ascarza et al. 2016, telecom field experiment).",
+  "grade_for_readers": "Strong real-world evidence that inertia keeps customers in place.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How much of inertia is rational (switching costs) versus inattention?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/0092070302250897",
+   "apa": "Burnham, T. A., Frels, J. K., & Mahajan, V. (2003). Consumer Switching Costs: A Typology, Antecedents, and Consequences. Journal of the Academy of Marketing Science, 31(2), 109–126.",
+   "tier": 1,
+   "role": "origin (typology)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; finding unverified"
+  },
+  {
+   "doi": "10.1257/aer.103.7.2643",
+   "apa": "Handel, B. R. (2013). Adverse Selection and Inertia in Health Insurance Markets: When Nudging Hurts. American Economic Review, 103(7), 2643–2682.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1756-2171.2010.00106.x",
+   "apa": "Dubé, J.-P., Hitsch, G. J., & Rossi, P. E. (2010). State dependence and alternative explanations for consumer inertia. The RAND Journal of Economics, 41(3), 417–445.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.13.0483",
+   "apa": "Ascarza, E., Iyengar, R., & Schleicher, M. (2016). The Perils of Proactive Churn Prevention Using Plan Recommendations: Evidence from a Field Experiment. Journal of Marketing Research, 53(1), 46–60.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmr.13.0483",
+   "why": "Open-access field experiment"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Burnham, Frels & Mahajan (2003): no abstract; typology described from memory, read full text."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

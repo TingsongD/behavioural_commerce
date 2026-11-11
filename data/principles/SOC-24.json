@@ -1,0 +1,281 @@
+{
+ "id": "SOC-24",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Gift and the Debt",
+  "display_subtitle": "Why gifts create obligations, and why givers and receivers often disagree about what makes a good one",
+  "scientific_name": "Gift-giving and social obligation",
+  "aliases": [
+   "gift exchange",
+   "gift-giving behaviour",
+   "reciprocal obligation",
+   "deadweight loss of gifts",
+   "giver-recipient mismatch"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Reciprocity and exchange",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-16",
+    "name": "Referral effects",
+    "relationship": "Referral rewards are gifts that come with an implied favour."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A gift is never quite free: it creates a feeling that we owe something back, and givers often pick gifts that please at the moment of giving rather than over time.",
+  "plain_definition": "Gifts carry social meaning. Receiving one makes us feel we should return the favour, which is why charities and businesses enclose small presents. At the same time, givers and receivers judge gifts differently: givers focus on the moment of unwrapping, receivers on how useful the gift will be afterwards.",
+  "technical_definition": "The social and economic functions of gift exchange, including reciprocal obligation (gifts increasing return behaviour), and systematic giver-recipient discrepancies in gift valuation and choice.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Anthropologists since Mauss have described gifts as creating obligations to reciprocate. In consumer research, a review proposes that many giver-recipient mismatches arise because givers focus on the moment of exchange while recipients focus on the value of owning the gift.",
+  "sources": [
+   "10.1177/0963721416656937",
+   "10.1002/jcpy.1318"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/j.1468-0262.2007.00800.x",
+  "headline": "Postcards in the post",
+  "who_when": "Armin Falk, Econometrica, 2007",
+  "what_they_did": "With a charity, he sent roughly 10,000 solicitation letters to potential donors: a third contained no gift, a third a small gift and a third a large gift, assigned at random.",
+  "what_they_found": [
+   "Compared with no gift, the frequency of donations rose by 17 percent with a small gift and 75 percent with a large gift.",
+   "The results confirm the economic importance of gift exchange in a natural setting."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "What the gifts were (memory: postcards; unverified) and net revenue after gift costs."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/jcpy.1318",
+   "short_name": "Integrative review of gift-giving",
+   "who_when": "Givi, Birg, Lowrey & Galak, Journal of Consumer Psychology, 2023",
+   "setting": "Gift-giving research in consumer behaviour and marketing",
+   "design": "Review",
+   "finding": "Reviews five aspects of gift-giving: givers' motivations, givers' inputs, giver-recipient mismatches, value creation and reduction, and the wider context.",
+   "why_it_matters_for_readers": "The best single overview of what research knows about gifts."
+  },
+  {
+   "doi": "10.1177/0963721416656937",
+   "short_name": "Great to give, not to get",
+   "who_when": "Galak, Givi & Williams, Current Directions in Psychological Science, 2016",
+   "setting": "Gift-giving research",
+   "design": "Review and framework",
+   "finding": "Givers focus on the moment of exchange, recipients on the gift's value once owned, explaining many giver errors.",
+   "why_it_matters_for_readers": "Explains why we buy flashy gifts when practical ones would be more appreciated."
+  },
+  {
+   "doi": "10.1257/aer.90.1.325",
+   "short_name": "The deadweight loss of Christmas debate",
+   "who_when": "Solnick & Hemenway, American Economic Review, 2000 (reply in an exchange about Waldfogel, 1993)",
+   "setting": "Surveys of gift recipients",
+   "design": "Comparison of survey methods",
+   "finding": "Waldfogel found recipients valued gifts at only 87 percent of their cost; Solnick and Hemenway's adult sample reported valuing gifts at more than twice their estimated cost. Question wording changed estimated values by 15 to 20 percent.",
+   "why_it_matters_for_readers": "Whether gifts \"waste\" money depends heavily on how you ask."
+  },
+  {
+   "doi": "10.1257/aer.90.1.319",
+   "short_name": "Comment on the deadweight loss",
+   "who_when": "Ruffle & Tykocinski, American Economic Review, 2000",
+   "setting": "Christmas gift surveys",
+   "design": "Comment reconciling two surveys",
+   "finding": "Two previous surveys reached opposite conclusions; Waldfogel (1993) found a welfare reduction of 13 percent or more.",
+   "why_it_matters_for_readers": "The famous \"Christmas is wasteful\" figure is contested."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Including a small gift in charity letters raised the frequency of donations by 17 percent; a large gift by 75 percent",
+   "doi": "10.1111/j.1468-0262.2007.00800.x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In Waldfogel's survey, recipients valued gifts at only 87 percent of their cost; another adult sample valued them at more than twice their cost",
+   "doi": "10.1257/aer.90.1.325",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The gift is larger (17 percent vs 75 percent increase in donation frequency)",
+    "doi": "10.1111/j.1468-0262.2007.00800.x",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Valuation of gifts shifts by 15 to 20 percent depending on question wording",
+    "doi": "10.1257/aer.90.1.325",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Economists proved that Christmas gifts waste a large share of the money spent on them.",
+   "reality": "Waldfogel's student survey found recipients valued gifts at 87 percent of cost, but another survey of adults found values above twice the cost; wording alone changed estimates by 15 to 20 percent.",
+   "doi": [
+    "10.1257/aer.90.1.325",
+    "10.1257/aer.90.1.319"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Feeling obliged to return a dinner invitation",
+   "Free samples in shops",
+   "Return address labels or pens enclosed in charity letters",
+   "Wish lists and gift registries"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Free samples and enclosed gifts in mailings",
+   "Gift cards and gift-wrapping services",
+   "Wish lists that let recipients state what they want"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "A free gift is still a sales technique: decide as if you hadn't received it.",
+   "When giving, think about how useful the gift will be after it's unwrapped."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low to medium",
+  "note": "Gifts to create obligation are lawful in consumer marketing, but regulated in professional contexts (e.g. gifts to doctors from pharmaceutical firms).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting peer-reviewed sources: a large field experiment on gift exchange (Falk 2007, ~10,000 letters) and reviews of consumer gift-giving (Galak et al. 2016; Givi et al. 2023). Deadweight-loss estimates are contested.",
+  "grade_for_readers": "Good evidence that gifts create obligations; the economics of gift \"waste\" is disputed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1257/aer.90.1.319",
+   "10.1257/aer.90.1.325"
+  ],
+  "open_questions": [
+   "Do enclosed gifts raise net revenue, after their cost and possible annoyance?",
+   "Do wish lists reduce giver-recipient mismatches in real gifting?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/j.1468-0262.2007.00800.x",
+   "apa": "Falk, A. (2007). Gift Exchange in the Field. Econometrica, 75(5), 1501–1511.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1318",
+   "apa": "Givi, J., Birg, L., Lowrey, T. M., & Galak, J. (2023). An integrative review of gift‐giving research in consumer behavior and marketing. Journal of Consumer Psychology, 33(3), 529–545.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0963721416656937",
+   "apa": "Galak, J., Givi, J., & Williams, E. F. (2016). Why Certain Gifts Are Great to Give but Not to Get: A Framework for Understanding Errors in Gift Giving. Current Directions in Psychological Science, 25(6), 380–385.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.90.1.325",
+   "apa": "Solnick, S. J., & Hemenway, D. (2000). The Deadweight Loss of Christmas: Reply. American Economic Review, 90(1), 325–325.",
+   "tier": 1,
+   "role": "reply in debate",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.90.1.319",
+   "apa": "Ruffle, B. J., & Tykocinski, O. (2000). The Deadweight Loss of Christmas: Comment. American Economic Review, 90(1), 319–324.",
+   "tier": 1,
+   "role": "comment in debate",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/208956",
+   "apa": "Sherry, Jr., J. F. (1983). Gift Giving in Anthropological Perspective. Journal of Consumer Research, 10(2), 157.",
+   "tier": 1,
+   "role": "origin (consumer research)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; content unverified"
+  },
+  {
+   "doi": "10.1016/j.jesp.2008.11.003",
+   "apa": "Flynn, F. J., & Adams, G. S. (2009). Money can’t buy love: Asymmetric beliefs about gift price and feelings of appreciation. Journal of Experimental Social Psychology, 45(2), 404–409.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/jcpy.1318",
+   "why": "Comprehensive review of gift-giving research"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Mauss (1925) The Gift and Belk (1979) are the v0.1 origin sources: neither has a checked DOI/ISBN; add a Tier 2 ISBN for Mauss if cited",
+   "Waldfogel (1993) AER original: DOI not found via resolve; numbers here are taken from the 2000 comment/reply abstracts",
+   "Flynn & Adams (2009): no abstract; memory says givers wrongly think pricier gifts are more appreciated (unverified, not used)",
+   "Gino & Flynn (2011, 10.1016/j.jesp.2011.03.015) on wish lists was checked (not retracted per tool) but NOT used: F. Gino has established data-fabrication findings in other work; do not use as support without independent replication",
+   "Sherry (1983): no abstract"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

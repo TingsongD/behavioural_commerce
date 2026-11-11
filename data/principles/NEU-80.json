@@ -1,0 +1,271 @@
+{
+ "id": "NEU-80",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "So Close!",
+  "display_subtitle": "Why almost winning keeps us playing",
+  "scientific_name": "Near-miss effect",
+  "aliases": [
+   "near-miss effect in gambling",
+   "near-win effect",
+   "near misses"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Reward and gambling",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "MOT-07",
+    "name": "Variable-ratio reinforcement",
+    "relationship": "Slot machines combine unpredictable rewards with engineered near-misses."
+   },
+   {
+    "id": "MOT-08",
+    "name": "Reward prediction error",
+    "relationship": "Near-misses recruit reward circuitry even though nothing is won."
+   },
+   {
+    "id": "HEU-80",
+    "name": "Illusion of control",
+    "relationship": "Near-misses motivated more when players had personal control over the gamble."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A losing result that looks almost like a win feels worse, yet makes people want to play again.",
+  "plain_definition": "On a slot machine, two cherries and a third just above the line pays the same as three random symbols: nothing. But near-misses increase the urge to keep playing, speed up play and raise bet sizes. Brain scans show they activate some of the same reward areas as real wins.",
+  "technical_definition": "The finding that unsuccessful outcomes that are close to a win increase gambling motivation and persistence relative to equivalent full misses, despite no monetary reinforcement (Reid, 1986; Clark et al., 2009).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Near-misses recruit striatal and insula circuitry that also responds to wins, which may signal 'you are getting close' even in a game of pure chance. The effect was stronger when players had personal control over the gamble.",
+  "sources": [
+   "10.1016/j.neuron.2008.12.031"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.neuron.2008.12.031",
+  "headline": "Near-misses in the scanner",
+  "who_when": "Clark, Lawrence, Astley-Jones & Gray, Neuron, 2009",
+  "what_they_did": "Luke Clark and colleagues had people play a simplified slot machine during brain scanning and rated how they felt after wins, near-misses and full misses.",
+  "what_they_found": [
+   "Near-misses were less pleasant than full misses but increased the desire to play, only when the player had control over arranging the gamble.",
+   "Near-misses recruited striatal and insula circuitry that also responded to wins; insula activity correlated with a measure of gambling propensity."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Reid (1986) is the earlier conceptual paper; no abstract available."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0893-164x.15.2.155",
+   "short_name": "Near-misses and persistence",
+   "who_when": "Kassinove & Schare, Psychology of Addictive Behaviors, 2001",
+   "setting": "180 undergraduates on a computerised slot machine",
+   "design": "Randomised factorial experiment",
+   "finding": "Near-misses increased persistence in play after wins stopped; a 30% near-miss rate produced the greatest persistence compared with 15% and 45%. A big early win had no significant effect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "30% near-miss rate produced more persistence than 15% or 45%",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "There is a 'sweet spot' frequency of near-misses."
+  },
+  {
+   "doi": "10.1037/adb0000999",
+   "short_name": "Preregistered online replications",
+   "who_when": "Palmer, Ferrari & Clark, Psychology of Addictive Behaviors, 2024",
+   "setting": "Online slot machine simulation",
+   "design": "Series of preregistered experiments",
+   "finding": "Near-misses increased motivation to continue, led to faster gambling and to larger bets compared with full misses; unexpectedly they were rated more positively.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The effect holds in online gambling designs, not just old lab machines."
+  },
+  {
+   "doi": "10.1901/jeab.2010.93-313",
+   "short_name": "Pathological gamblers' brains",
+   "who_when": "Habib & Dixon, Journal of the Experimental Analysis of Behavior, 2010",
+   "setting": "22 pathological and non-pathological gamblers",
+   "design": "fMRI study",
+   "finding": "Near-misses activated win-related brain regions in pathological gamblers but loss-related regions in non-pathological gamblers.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Near-misses may be especially potent for people with gambling problems."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In an experiment with 180 students, a 30% near-miss rate produced the most persistent slot play",
+   "doi": "10.1037/0893-164x.15.2.155",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The player has personal control over arranging the gamble",
+    "doi": "10.1016/j.neuron.2008.12.031",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Near-misses occur at a moderate rate (30% beat 15% and 45%)",
+    "doi": "10.1037/0893-164x.15.2.155",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Pathological gamblers",
+    "doi": "10.1901/jeab.2010.93-313",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Very frequent or very rare near-misses",
+    "doi": "10.1037/0893-164x.15.2.155",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A near-miss means a win is coming.",
+   "reality": "Near-misses on slot machines are objectively equivalent to full misses; they are not reinforced with money.",
+   "doi": "10.1016/j.neuron.2008.12.031",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Scratch cards with two matching symbols out of three",
+   "Slot reels stopping one position short",
+   "Mobile games with 'so close!' messages"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive (structural feature of gambling products), supported by the studies above",
+  "points": [
+   "Gambling products engineer near-miss frequency (Palmer et al., 2024, describe near-misses as an engineerable structural feature)",
+   "Loot boxes and reward animations in games"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "A near-miss is a loss: count it as one.",
+   "Set a time or money limit before playing, and stop when it is reached regardless of 'almost' wins."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Deliberately engineering near-misses in gambling products is a harm concern and is regulated in some jurisdictions (not checked here).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: several independent experiments (Kassinove & Schare, 2001; Clark et al., 2009) and a series of preregistered conceptual replications (Palmer et al., 2024) support it. No meta-analysis or field study with real gambling spend checked, so not A.",
+  "grade_for_readers": "Consistent across lab, brain-imaging and preregistered online studies.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1037/adb0000999"
+  ],
+  "open_questions": [
+   "How much do near-misses increase real gambling spend?",
+   "Do near-miss mechanics in video games have similar effects?"
+  ],
+  "disconfirming_searches": [
+   "near-miss effect gambling meta-analysis",
+   "near-miss effect online slot machine conceptual replications"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1007/bf01019932",
+   "apa": "Reid, R. L. (1986). The psychology of the near miss. Journal of Gambling Behavior, 2(1), 32–39.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.neuron.2008.12.031",
+   "apa": "Clark, L., Lawrence, A. J., Astley-Jones, F., & Gray, N. (2009). Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry. Neuron, 61(3), 481–490.",
+   "tier": 1,
+   "role": "neuroscience experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0893-164x.15.2.155",
+   "apa": "Kassinove, J. I., & Schare, M. L. (2001). Effects of the \"near miss\" and the \"big win\" on persistence at slot machine gambling. Psychology of Addictive Behaviors, 15(2), 155–158.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/adb0000999",
+   "apa": "Palmer, L., Ferrari, M. A., & Clark, L. (2024). The near-miss effect in online slot machine gambling: A series of conceptual replications. Psychology of Addictive Behaviors, 38(6), 716–727.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1901/jeab.2010.93-313",
+   "apa": "Habib, R., & Dixon, M. R. (2010). NEUROBEHAVIORAL EVIDENCE FOR THE “NEAR‐MISS” EFFECT IN PATHOLOGICAL GAMBLERS. Journal of the Experimental Analysis of Behavior, 93(3), 313–328.",
+   "tier": 1,
+   "role": "neuroscience experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.neuron.2008.12.031",
+   "why": "Open-access landmark study"
+  },
+  {
+   "doi": "10.1037/adb0000999",
+   "why": "Open-access replications in online gambling"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Number audit: the Kassinove & Schare (2001) abstract says 'One hundred eighty' in words; 180 is correct",
+   "Reid (1986): no abstract; read",
+   "Check gambling regulations on near-miss frequency (e.g. UK, Australia) before stating them",
+   "Search for a meta-analysis of near-miss effects (none found)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

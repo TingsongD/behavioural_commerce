@@ -1,0 +1,239 @@
+[
+ {
+  "term": "Mere-ownership effect",
+  "reason": "Near-synonym of the endowment effect / psychological ownership; covered by VAL-03 (alias 'ownership effect on value') and VAL-04. Meta-analysis exists (Białek et al. 2022, 10.1002/ejsp.2889) and could be added to VAL-03.",
+  "searched": [
+   "mere ownership effect"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Pay-it-forward pricing",
+  "reason": "Covered by PRC-27 (pay-what-you-want / reciprocity pricing; v0.1 lists 'pay it forward').",
+  "searched": [
+   "triage PRC-27 mechanism check"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Placebo effects of marketing actions (Shiv, Carmon & Ariely 2005)",
+  "reason": "Covered by PRC-03 and NEU-03 (alias 'marketing placebo effect').",
+  "searched": [
+   "names/aliases grep 'placebo'"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Unit bias",
+  "reason": "Overlaps SEN-12 (packaging & product size cues / portion size); not pursued separately.",
+  "searched": [
+   "triage SEN-12 mechanism check"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Package downsizing / shrinkflation",
+  "reason": "Overlaps SEN-12 (pack size cues) and PRC-04; deferred, not searched in depth. Candidate for a later sweep if SEN-12 does not cover price-per-unit insensitivity.",
+  "searched": [],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Pseudo-set framing",
+  "reason": "Passes the gate (Barasz, John, Keenan & Norton 2017, JEP:General, 10.1037/xge0000337, includes field data), but only one Tier 1 paper found and no independent test; not admitted pending independent replication. Revisit.",
+  "searched": [
+   "pseudo-set framing completion",
+   "pseudo-set (since 2018)"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Sales-promotion effects on post-promotion brand preference",
+  "reason": "Covered by PRC-31, which already cites DelVecchio, Henard & Freling (2006) meta-analysis.",
+  "searched": [
+   "grep PRC-31 for DelVecchio"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Scarcity of time / time famine",
+  "reason": "Covered by TIM-05 (time vs money) and MOT-22 (scarcity mindset); no distinct commerce term isolated.",
+  "searched": [
+   "names grep 'scarcity','time'"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Similarity effect (Tversky 1972)",
+  "reason": "Gate likely passes (Tversky 1972, 10.1037/h0032955; Trueblood et al. 2013, 10.1177/0956797612464241), but checked abstracts verify it only in perceptual tasks or as unnamed 'context effects' in consumer choice; low commerce value. Could be added as an alias/section of HEU-07.",
+  "searched": [
+   "similarity effect choice context effects replication",
+   "Trueblood 2013 not just for consumers",
+   "Berkowitsch 2014 MDFT"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Peanuts effect",
+  "reason": "Lab gambles only (Weber & Chapman 2005, no abstract; Hogarth & Einhorn 1990; Shimizu & Udagawa 2018); low commerce relevance and thin verified support.",
+  "searched": [
+   "peanuts effect small stakes risk",
+   "Weber Chapman 2005 playing for peanuts"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Small-stakes risk aversion / over-insuring modest risks",
+  "reason": "Covered by VAL-07 (probability weighting), which cites Barseghyan et al. (2013) insurance evidence; Sydnor (2010, 10.1257/app.2.4.177) and Abito & Salant (2019, 10.1093/restud/rdy045) could be added there.",
+  "searched": [
+   "Sydnor 2010 overinsuring modest risks",
+   "Barseghyan 2013",
+   "Abito Salant extended warranty"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Feature fatigue",
+  "reason": "Thompson, Hamilton & Rust (2005, 10.1509/jmkr.2005.42.4.431) passes the gate, but the only follow-up found shares the lead author (Thompson & Norton 2011); no independent consumer test found.",
+  "searched": [
+   "feature fatigue product",
+   "feature overload product capability usability consumer evaluation"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Health halo",
+  "reason": "Covered by HEU-05 (alias 'health halo').",
+  "searched": [
+   "names grep 'halo'"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Sponsorship / advertising disclosure effects",
+  "reason": "Covered by PER-03 (Persuasion Knowledge Model: 'disclosed ads are discounted').",
+  "searched": [
+   "triage PER-03 mechanism check"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Brand-name sound symbolism",
+  "reason": "Covered by SEN-07 (crossmodal correspondences).",
+  "searched": [
+   "triage SEN-07 check"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Giver-recipient mismatch in gifting",
+  "reason": "Covered by SOC-24 (alias 'giver-recipient mismatch').",
+  "searched": [
+   "names grep 'gift'"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Ego depletion and consumer self-control",
+  "reason": "Covered by MOT-23 (alias 'ego depletion (disputed)').",
+  "searched": [
+   "names grep 'depletion'"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Tax salience (Chetty, Looney & Kroft 2009)",
+  "reason": "Covered by PRC-14/PRC-15 (shrouded attributes, price salience of fees) and CHO-06 (salience).",
+  "searched": [
+   "names grep 'salience'"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Rebate slippage",
+  "reason": "Near-synonym of breakage (RET-05).",
+  "searched": [
+   "triage RET-05 check"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Purchase-quantity limits / multiple-unit pricing anchors",
+  "reason": "Key source is Wansink, Kent & Hoch (1998); Wansink work carries retractions and concerns, and the anchoring mechanism is covered by HEU-01.",
+  "searched": [
+   "coordinator note on Wansink"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Counterfeit self / red sneakers effect",
+  "reason": "Key papers co-authored by Francesca Gino (established data-fabrication concerns in this line of work); cannot be sole support. Signalling aspects covered by SOC-14.",
+  "searched": [
+   "coordinator note on Gino"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Hedonic editing (integration/segregation)",
+  "reason": "Part of mental accounting (PRC-06).",
+  "searched": [
+   "names grep 'mental accounting'"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Self-gifting",
+  "reason": "Covered by EMO-07 (retail therapy).",
+  "searched": [
+   "triage EMO-07 check"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Variety seeking",
+  "reason": "Covered by HEU-14 (diversification bias, 'simultaneous-choice variety seeking').",
+  "searched": [
+   "names grep 'variety'"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Pseudocertainty effect",
+  "reason": "Near-synonym of the certainty effect (VAL-06).",
+  "searched": [
+   "triage VAL-06"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Post-promotion dip / purchase acceleration",
+  "reason": "Market-response regularity rather than a named behavioural effect; reference-price aspects covered by PRC-31.",
+  "searched": [],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Face value effect / currency numerosity",
+  "reason": "Merged into PRC-60 (money illusion) as an alias, not a separate record.",
+  "searched": [
+   "Raghubir Srivastava 2002",
+   "Wertenbroch Soman Chattopadhyay 2007"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Positive contagion / celebrity contagion",
+  "reason": "Merged into HEU-60 (consumer contagion) as aliases.",
+  "searched": [
+   "celebrity contagion",
+   "consumer contamination products touched by others"
+  ],
+  "checked": "2026-11-11"
+ },
+ {
+  "term": "Presenter's paradox",
+  "reason": "Merged into HEU-63 (dilution effect) as an alias.",
+  "searched": [
+   "Weaver Garcia Schwarz 2012 presenter's paradox"
+  ],
+  "checked": "2026-11-11"
+ }
+]

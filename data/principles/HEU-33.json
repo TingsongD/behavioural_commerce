@@ -1,0 +1,229 @@
+{
+ "id": "HEU-33",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Veblen Effect",
+  "display_subtitle": "When a higher price makes people want something more",
+  "scientific_name": "Veblen effect",
+  "aliases": [
+   "Veblen goods",
+   "conspicuous consumption (price signalling)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence & status",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-32",
+    "name": "Snob effect",
+    "relationship": "Leibenstein's companion concept: demand falling as others buy."
+   },
+   {
+    "id": "HEU-44",
+    "name": "Brand as heuristic",
+    "relationship": "Price and brand can both signal quality and status."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "For status goods, a high price can be part of the appeal.",
+  "plain_definition": "Normally, raising a price lowers demand. The Veblen effect is the idea that for some luxury goods, a higher price can increase demand, because the price itself shows others what you can afford.",
+  "technical_definition": "An increase in demand for a good resulting from an increase in its price, because the price is part of the good's conspicuous, status-signalling value (Leibenstein, 1950, after Veblen, 1899).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "If a product is valued for what it says about its owner, a high price is a feature: it proves the owner could afford it and keeps it out of reach of others. Consumers who want to be unique may also value the exclusivity that a high price creates.",
+  "sources": [
+   "10.1509/jmkr.42.1.30.56883"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/1882692",
+  "headline": "Naming the effect",
+  "who_when": "Harvey Leibenstein, Quarterly Journal of Economics, 1950 (building on Thorstein Veblen's The Theory of the Leisure Class, 1899)",
+  "what_they_did": "A theoretical paper separating \"functional\" demand from \"non-functional\" demand driven by others' consumption and by price.",
+  "what_they_found": [
+   "The paper contains sections defining the bandwagon, snob and Veblen effects (from the table-of-contents abstract)."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Leibenstein's exact definition of the Veblen effect."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkr.42.1.30.56883",
+   "short_name": "A lab test of rising demand with price",
+   "who_when": "Amaldoss & Jain, Journal of Marketing Research, 2005",
+   "setting": "Conspicuous goods",
+   "design": "Duopoly model plus laboratory test",
+   "finding": "Identifies when a desire for uniqueness can increase demand among some consumers as price rises, and finds lab support for that claim.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows the effect can occur, but for a subset of consumers."
+  },
+  {
+   "doi": "10.1504/lrj.2021.116292",
+   "short_name": "Eight experiments on luxury prices",
+   "who_when": "Dahm, Luxury Research Journal, 2021",
+   "setting": "Luxury product categories",
+   "design": "Eight experiments",
+   "finding": "Reports that the Veblen effect exists but varies between hard and soft luxury goods depending on intrinsic or extrinsic purchase motivations. Notes the effect has been neglected by research for decades.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Suggests the effect is category-specific.",
+   "note": "Venue indexing in Web of Science/Scopus not confirmed; treat as provisional."
+  },
+  {
+   "doi": "10.1509/jmkg.74.4.015",
+   "short_name": "Loud and quiet luxury",
+   "who_when": "Han, Nunes & Drèze, Journal of Marketing, 2010",
+   "setting": "Luxury goods and counterfeits",
+   "design": "Field experiments and market data",
+   "finding": "Consumers high in need for status prefer conspicuously branded luxury goods; those who cannot afford them use loud counterfeits to emulate the wealthy.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Status signalling through visible luxury is real, though this study is about logos, not price per se."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumers have a strong desire for uniqueness",
+    "doi": "10.1509/jmkr.42.1.30.56883",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Varies by luxury category (hard vs soft luxury) and by purchase motivation",
+    "doi": "10.1504/lrj.2021.116292",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Luxury brands can raise prices indefinitely and sell more.",
+   "reality": "The lab evidence shows rising demand with price only for some consumers (those seeking uniqueness) and in some categories.",
+   "doi": [
+    "10.1509/jmkr.42.1.30.56883",
+    "10.1504/lrj.2021.116292"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Designer handbags and watches with famous price tags",
+   "Expensive wine bought for a dinner party"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (not tested in these studies)",
+  "points": [
+   "Annual price increases on luxury lines",
+   "Avoiding discounts to protect exclusivity"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether you would want the item at half the price. If not, you are paying for the signal."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful pricing practice.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: one secure Tier 1 lab test (Amaldoss & Jain 2005) plus a second set of experiments in a venue whose indexing is unconfirmed (Dahm 2021); no field evidence of market demand rising with price was found. Conspicuous-signalling evidence (Han et al. 2010) is related but does not test price.",
+  "grade_for_readers": "A famous idea with surprisingly thin direct evidence; it seems to apply only to some buyers and categories.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "only lab evidence; no field demand-curve test found"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is there any field evidence of an upward-sloping demand curve for a real product?",
+   "How much of the \"Veblen effect\" is really a price-quality inference?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/1882692",
+   "apa": "Leibenstein, H. (1950). Bandwagon, Snob, and Veblen Effects in the Theory of Consumers' Demand. The Quarterly Journal of Economics, 64(2), 183.",
+   "tier": 1,
+   "role": "origin (term)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.42.1.30.56883",
+   "apa": "Amaldoss, W., & Jain, S. (2005). Pricing of Conspicuous Goods: A Competitive Analysis of Social Effects. Journal of Marketing Research, 42(1), 30–42.",
+   "tier": 1,
+   "role": "model and lab test",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1504/lrj.2021.116292",
+   "apa": "Fassnacht, M., & Dahm, J. M. (2021). Growing luxury brands by increasing the price: does the Veblen effect exist. Luxury Research J., 2(1/2), 99.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "venue indexing unconfirmed"
+  },
+  {
+   "doi": "10.1509/jmkg.74.4.015",
+   "apa": "Han, Y. J., Nunes, J. C., & Drèze, X. (2010). Signaling Status with Luxury Goods: The Role of Brand Prominence. Journal of Marketing, 74(4), 15–30.",
+   "tier": 1,
+   "role": "related field experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkg.74.4.015",
+   "why": "Readable study of loud and quiet luxury"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Confirm that Luxury Research Journal (Inderscience) is indexed in Scopus/WoS; if not, downgrade it to supporting material",
+   "Read Leibenstein (1950) full text for the definition",
+   "Veblen (1899), The Theory of the Leisure Class, is a book with no checked ISBN here; add one if cited",
+   "Search further for field evidence (e.g. price increases and luxury sales); searches \"Veblen effect price increases demand luxury experiment\" and \"conspicuous consumption Veblen goods upward sloping demand evidence\" found none in Tier 1"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

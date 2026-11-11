@@ -1,0 +1,264 @@
+{
+ "id": "MOT-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Choice, Skill and Belonging",
+  "display_subtitle": "The three needs behind motivation that lasts",
+  "scientific_name": "Self-determination theory",
+  "aliases": [
+   "SDT",
+   "basic psychological needs",
+   "autonomy, competence and relatedness",
+   "autonomous vs. controlled motivation"
+  ],
+  "naming_note": "A broad theoretical framework rather than a single effect."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Intrinsic motivation and autonomy",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "MOT-12",
+    "name": "Overjustification effect",
+    "relationship": "SDT's cognitive evaluation theory explains when rewards undermine intrinsic motivation."
+   },
+   {
+    "id": "MOT-25",
+    "name": "Autonomy & reactance",
+    "relationship": "Threats to autonomy produce resistance."
+   },
+   {
+    "id": "MOT-19",
+    "name": "Gamification",
+    "relationship": "Gamification research often uses SDT's needs as its explanatory framework."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "People stay motivated when they feel in charge, capable and connected, and lose steam when those needs are thwarted.",
+  "plain_definition": "Self-determination theory says we have three basic psychological needs: autonomy (feeling our actions are our own), competence (feeling capable) and relatedness (feeling connected to others). When these are met, people are more self-motivated and healthier; when they're blocked, motivation and well-being drop.",
+  "technical_definition": "A macro-theory of human motivation positing three innate psychological needs (competence, autonomy and relatedness) whose satisfaction yields enhanced self-motivation and mental health and whose thwarting diminishes motivation and well-being (Ryan & Deci, 2000); motivation is arranged along a continuum of relative autonomy from amotivation through controlled to autonomous forms.",
+  "word_count_target": 1300
+ },
+ "why_it_happens": {
+  "explanation": "Ryan and Deci argue that humans are naturally inclined to be curious and engaged, but that this depends on the social conditions around them. When our need for autonomy, competence and relatedness is supported, we act out of genuine interest or personal value. When we feel pressured or controlled, we may still act, but motivation is more fragile and well-being suffers.",
+  "sources": [
+   "10.1037/0003-066x.55.1.68"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0003-066x.55.1.68",
+  "headline": "The three needs",
+  "who_when": "Richard Ryan and Edward Deci, American Psychologist, 2000",
+  "what_they_did": "Summarised research on the social conditions that support or undermine intrinsic motivation, self-regulation and well-being.",
+  "what_they_found": [
+   "The findings led to the postulate of three innate psychological needs: competence, autonomy and relatedness.",
+   "Satisfying these needs yields enhanced self-motivation and mental health; thwarting them diminishes motivation and well-being.",
+   "The framework applies across health care, education, work, sport, religion and psychotherapy."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Not needed for the core claims; the theory's origins in Deci & Ryan (1985, book, Tier 2) are in the references."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1745691612447309",
+   "short_name": "SDT in health care",
+   "who_when": "Ng et al., Perspectives on Psychological Science, 2012",
+   "setting": "Health care and health promotion",
+   "design": "Meta-analysis of 184 independent data sets",
+   "finding": "Practitioner support for autonomy was related to patients' need satisfaction, and need satisfaction and autonomous motivation were positively related to beneficial health outcomes.",
+   "why_it_matters_for_readers": "How a doctor talks to you may affect whether you stick with treatment."
+  },
+  {
+   "doi": "10.1080/17437199.2020.1718529",
+   "short_name": "SDT-based interventions",
+   "who_when": "Ntoumanis et al., Health Psychology Review, 2021",
+   "setting": "Health promotion and disease management",
+   "design": "Meta-analysis of 73 experimental intervention studies",
+   "finding": "SDT-based interventions produced small-to-medium changes in motivation and health behaviours, including at follow-up, and small positive changes in physical and psychological health; effects were modest and heterogeneous.",
+   "why_it_matters_for_readers": "Experimental evidence that supporting autonomy changes behaviour, not just attitudes."
+  },
+  {
+   "doi": "10.1037/bul0000125",
+   "short_name": "Is motivation really a continuum?",
+   "who_when": "Howard, Gagné & Bureau, Psychological Bulletin, 2017",
+   "setting": "Studies using validated motivation scales",
+   "design": "Meta-analysis of 486 samples (over 205,000 participants)",
+   "finding": "Results largely supported a continuum-like structure of motivation, but did not support separating integrated regulation or three subtypes of intrinsic motivation.",
+   "why_it_matters_for_readers": "The core idea holds up, though some of the theory's finer categories don't."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of seventy-three experimental studies found SDT-based health interventions produced small-to-medium improvements in health behaviours",
+   "doi": "10.1080/17437199.2020.1718529",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Data from 486 samples and over 205,000 participants largely supported SDT's continuum of motivation",
+   "doi": "10.1037/bul0000125",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "184 independent data sets linked autonomy support and need satisfaction with better health outcomes",
+   "doi": "10.1177/1745691612447309",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Interventions increase need support and autonomous motivation (controlled motivation did not predict behaviour change)",
+    "doi": "10.1080/17437199.2020.1718529",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Effects of SDT-based interventions are modest and vary widely between studies",
+    "doi": "10.1080/17437199.2020.1718529",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Finer distinctions (integrated regulation; three types of intrinsic motivation) were not supported",
+    "doi": "10.1037/bul0000125",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Applying SDT transforms behaviour dramatically.",
+   "reality": "In health interventions, effects are real but modest and heterogeneous.",
+   "doi": "10.1080/17437199.2020.1718529",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Sticking with a hobby you chose vs one you were pushed into",
+   "A coach who explains 'why' rather than ordering",
+   "Joining a running club for the company"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; not tested in a commerce study in this record",
+  "points": [
+   "Customisation and choice (autonomy)",
+   "Tutorials and skill levels (competence)",
+   "Communities and social features (relatedness)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether a product supports your goals or just makes you feel controlled into using it."
+  ],
+  "evidence_note": "No study in this record tests this tip."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Need-supportive design is generally user-friendly; 'community' and 'mastery' features can also be used to increase lock-in.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: several meta-analyses support the framework (Ng et al. 2012; Ntoumanis et al. 2021, 73 experimental intervention studies; Howard et al. 2017), but effects are modest and heterogeneous, no bias correction was confirmed from the abstracts, and no commerce field study was found, so Route 1 to A is not met.",
+  "grade_for_readers": "Well-supported framework, with modest effects when used to change behaviour.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analyses but no bias-correction or commerce field evidence verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/1745691612447309",
+   "10.1080/17437199.2020.1718529",
+   "10.1037/bul0000125"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do SDT-based designs change consumer behaviour (e.g. retention, satisfaction) in field tests?",
+   "Do intervention effects survive publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0003-066x.55.1.68",
+   "apa": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78.",
+   "tier": 1,
+   "role": "origin (review)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1745691612447309",
+   "apa": "Ng, J. Y. Y., Ntoumanis, N., Thøgersen-Ntoumani, C., Deci, E. L., Ryan, R. M., Duda, J. L., & Williams, G. C. (2012). Self-Determination Theory Applied to Health Contexts. Perspectives on Psychological Science, 7(4), 325–340.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17437199.2020.1718529",
+   "apa": "Ntoumanis, N., Ng, J. Y., Prestwich, A., Quested, E., Hancox, J. E., Thøgersen-Ntoumani, C., Deci, E. L., Ryan, R. M., Lonsdale, C., & Williams, G. C. (2021). A meta-analysis of self-determination theory-informed intervention studies in the health domain: effects on motivation, health behavior, physical, and psychological health. Health Psychology Review, 15(2), 214–244.",
+   "tier": 1,
+   "role": "meta-analysis (interventions)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000125",
+   "apa": "Howard, J. L., Gagné, M., & Bureau, J. S. (2017). Testing a continuum structure of self-determined motivation: A meta-analysis. Psychological Bulletin, 143(12), 1346–1377.",
+   "tier": 1,
+   "role": "meta-analysis (structure)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/978-1-4899-2271-7",
+   "apa": "Deci, E. L., & Ryan, R. M. (1985). Intrinsic motivation and self-determination in human behavior. Springer (Plenum).",
+   "tier": 2,
+   "role": "origin (book)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/17437199.2020.1718529",
+   "why": "Open-access meta-analysis of SDT-based health interventions"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Ntoumanis et al. (2021) full text: effect sizes and any publication-bias analyses",
+   "Search for SDT tests with commerce outcomes (none with an abstract found in this pass)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

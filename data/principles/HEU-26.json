@@ -1,0 +1,240 @@
+{
+ "id": "HEU-26",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Focusing Illusion",
+  "display_subtitle": "Nothing is as important as it seems while you are thinking about it",
+  "scientific_name": "Focusing illusion",
+  "aliases": [
+   "focalism"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Judgment & forecasting",
+  "commerce_tag": "adjacent",
+  "commerce_note": "Tested on life satisfaction, income, climate, disability and sports outcomes; no Tier 1 commerce test found in this pass.",
+  "related_terms": [
+   {
+    "id": "HEU-24",
+    "name": "Projection bias",
+    "relationship": "Both distort predictions of future satisfaction."
+   },
+   {
+    "id": "HEU-25",
+    "name": "Hot–cold empathy gap",
+    "relationship": "Another affective-forecasting error."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Whatever we are focusing on feels like it will matter more to our happiness than it really will.",
+  "plain_definition": "When we compare two lives, two places or two products, the obvious, easy-to-see difference grabs our attention and we overestimate how much it will affect us. We forget all the other things that will fill our days.",
+  "technical_definition": "The tendency to give a focal, salient attribute or event more weight in judgments of (future) well-being than it will actually have, because attention to it crowds out other determinants of experience (Schkade & Kahneman, 1998; related to \"focalism\", Wilson et al., 2000).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Judging how happy something will make us requires imagining a whole future life, which is hard. Instead we focus on the one feature that differs (sunshine, income, a game result) and forget that, once we have it, our attention moves on to commutes, friends and chores.",
+  "sources": [
+   "10.1111/1467-9280.00066",
+   "10.1037/0022-3514.78.5.821"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/1467-9280.00066",
+  "headline": "Does living in California make people happy?",
+  "who_when": "David Schkade and Daniel Kahneman, Psychological Science, 1998",
+  "what_they_did": "Large samples of students in the Midwest and Southern California rated their own life satisfaction, or that of a similar student in one of the two regions.",
+  "what_they_found": [
+   "Self-reported life satisfaction was the same in both regions.",
+   "People rating someone else expected Californians to be more satisfied.",
+   "Climate was rated as more important for someone living in the other region than in one's own."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample sizes and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1126/science.1129688",
+   "short_name": "Would you be happier if you were richer?",
+   "who_when": "Kahneman, Krueger, Schkade, Schwarz & Stone, Science, 2006",
+   "setting": "Survey and experience-sampling data on income and well-being",
+   "design": "Review of evidence",
+   "finding": "People with above-average income are relatively satisfied with their lives but barely happier in moment-to-moment experience, tend to be more tense, and the effect of income on life satisfaction seems transient. People exaggerate income's contribution to happiness.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains why the next pay rise or big purchase rarely feels as good as expected."
+  },
+  {
+   "doi": "10.1037/0022-3514.78.5.821",
+   "short_name": "Football fans and focalism",
+   "who_when": "Wilson, Wheatley, Meyers, Gilbert & Axsom, JPSP, 2000",
+   "setting": "College football fans",
+   "design": "Five experiments",
+   "finding": "Fans who first thought about other future activities were less likely to overpredict how long a game's result would affect their happiness.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A simple fix: picture the rest of your week."
+  },
+  {
+   "doi": "10.1037/1076-898x.11.2.111",
+   "short_name": "Can we de-focus people?",
+   "who_when": "Ubel, Loewenstein & Jepson, Journal of Experimental Psychology: Applied, 2005",
+   "setting": "Predictions about disability and climate",
+   "design": "Three experiments (852, 698 and 312 participants)",
+   "finding": "Reducing focusing illusions did not change quality-of-life estimates for disability, but asking people to reflect on adaptation did. For the California climate case, both approaches lowered predicted life satisfaction of peers living there.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "De-focusing helps for some judgments but not all."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 852 adults, reducing focusing illusions did not raise quality-of-life estimates for living with a disability",
+   "doi": "10.1037/1076-898x.11.2.111",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Judging a life or situation you do not live in (another region, someone else)",
+    "doi": "10.1111/1467-9280.00066",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People first think about the other activities that will fill their time",
+    "doi": "10.1037/0022-3514.78.5.821",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "For disability judgments, de-focusing alone did not help; reflecting on adaptation did",
+    "doi": "10.1037/1076-898x.11.2.111",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Richer people are much happier day to day.",
+   "reality": "Above-average earners report higher life satisfaction but are barely happier in moment-to-moment experience.",
+   "doi": "10.1126/science.1129688",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Picking a phone because of one standout camera feature",
+   "Believing a bigger house or a move somewhere sunny will transform your mood",
+   "Overweighting one bad review detail"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested in these studies)",
+  "points": [
+   "Feature-led advertising that spotlights a single attribute",
+   "Comparison tables that highlight the one row where a product wins"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance, partly based on Wilson et al. (2000)",
+  "tips": [
+   "Before a big purchase, picture an ordinary Tuesday with it: how much of the day involves the feature you are excited about?",
+   "List the other things that will affect your happiness alongside the one you are focused on."
+  ],
+  "evidence_note": "The \"think about other activities\" idea follows Wilson et al. (2000); it has not been tested for purchases."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Highlighting a product's best feature is ordinary marketing.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 studies support it (Schkade & Kahneman 1998; Wilson et al. 2000; Ubel et al. 2005), plus a Science review. No meta-analysis or multi-lab replication found.",
+  "grade_for_readers": "Supported by several studies; its effect on shopping has not been directly tested.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "≥2 independent studies verified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1037/1076-898x.11.2.111"
+  ],
+  "open_questions": [
+   "Has the California study been directly replicated with a preregistered design?",
+   "Does the focusing illusion drive feature-led product choice and later dissatisfaction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/1467-9280.00066",
+   "apa": "Schkade, D. A., & Kahneman, D. (1998). Does Living in California Make People Happy? A Focusing Illusion in Judgments of Life Satisfaction. Psychological Science, 9(5), 340–346.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.1129688",
+   "apa": "Kahneman, D., Krueger, A. B., Schkade, D., Schwarz, N., & Stone, A. A. (2006). Would You Be Happier If You Were Richer? A Focusing Illusion. Science, 312(5782), 1908–1910.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.78.5.821",
+   "apa": "Wilson, T. D., Wheatley, T., Meyers, J. M., Gilbert, D. T., & Axsom, D. (2000). Focalism: A source of durability bias in affective forecasting. Journal of Personality and Social Psychology, 78(5), 821–836.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/1076-898x.11.2.111",
+   "apa": "Ubel, P. A., Loewenstein, G., & Jepson, C. (2005). Disability and Sunshine: Can Hedonic Predictions Be Improved by Drawing Attention to Focusing Illusions or Emotional Adaptation? Journal of Experimental Psychology: Applied, 11(2), 111–123.",
+   "tier": 1,
+   "role": "experiment / debiasing",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1126/science.1129688",
+   "why": "Short, open-access Science article on income and happiness"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a commerce test of the focusing illusion (e.g. product-feature focus and post-purchase satisfaction); none found with \"focusing illusion consumer product evaluation purchase\"",
+   "Search for direct replications of Schkade & Kahneman (1998)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

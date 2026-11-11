@@ -1,0 +1,276 @@
+{
+ "id": "TIM-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Deadline Effect",
+  "display_subtitle": "Why \"expires Friday\" gets you moving, and \"no rush\" means never",
+  "scientific_name": "Deadline effects on procrastination and redemption",
+  "aliases": [
+   "urgency effect",
+   "expiration-date effect",
+   "deadline effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Time & self-control",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "Deadlines counter procrastination caused by present bias."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Deadlines make us act, and long or open-ended windows make us put things off, sometimes forever.",
+  "plain_definition": "Give people a voucher with a long expiry date and many never use it. Give them a short deadline and more of them act. Redemptions also bunch up just before a deadline.",
+  "technical_definition": "Changes in the timing and probability of action caused by deadlines: expiration dates induce a spike in action just before the deadline (Inman & McAlister, 1994), short deadlines reduce procrastination and raise completion relative to long or no deadlines (Shu & Gneezy, 2010; Altmann et al., 2022).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "With a long window, there is always a reason to wait until later, even for something enjoyable, and then we forget or the moment passes. A deadline creates a clear moment to act and a reminder; field evidence suggests limits on memory and attention are part of the story.",
+  "sources": [
+   "10.1509/jmkr.47.5.933",
+   "10.1287/mnsc.2021.4227"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.47.5.933",
+  "headline": "Gift cards that never get spent",
+  "who_when": "Suzanne Shu and Ayelet Gneezy, Journal of Marketing Research, 2010",
+  "what_they_did": "Combined a multi-city field study of residents and visitors visiting local landmarks with experiments on redeeming gift certificates and gift cards with short or long deadlines.",
+  "what_they_found": [
+   "People with unlimited time windows delayed visiting desirable landmarks; procrastination fell when the window was constrained.",
+   "People procrastinated more on gift certificates and cards with long deadlines than short ones, leading to lower overall redemption rates.",
+   "These results ran counter to participants' own predictions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Redemption percentages by deadline (often quoted, unverified here)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/002224379403100310",
+   "short_name": "Coupons redeemed at the last minute",
+   "who_when": "Inman & McAlister, Journal of Marketing Research, 1994",
+   "setting": "A.C. Nielsen panel data on spaghetti-sauce coupons in two cities",
+   "design": "Coupon redemption model with an expiration effect",
+   "finding": "Expiration dates induced a second peak in redemptions just before the expiry date, as predicted by regret theory.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The deadline itself prompts action."
+  },
+  {
+   "doi": "10.1287/mnsc.2021.4227",
+   "short_name": "Dental check-up deadlines",
+   "who_when": "Altmann, Traxler & Weinschenk, Management Science, 2022",
+   "setting": "Dental clinic",
+   "design": "Two natural field experiments varying deadlines and rewards for booking check-ups",
+   "finding": "Deadlines made patients act earlier and at a persistently higher frequency than without a deadline, even when the deadline was not tied to a reward. Memory and attention limits seemed to shape responses.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A deadline works even with no prize attached."
+  },
+  {
+   "doi": "10.1177/09567976261460772",
+   "short_name": "The classic self-imposed deadline study failed to replicate",
+   "who_when": "Hyndman & Bisin, Psychological Science, 2026",
+   "setting": "US public university students",
+   "design": "Replication of Study 2 of Ariely & Wertenbroch (2002)",
+   "finding": "Changing deadlines had a negligible effect on performance and survey measures, and evenly spaced external deadlines did not stand out in reducing procrastination. The original article has since been retracted.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A widely retold deadline story should no longer be cited."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The deadline is short rather than long",
+    "doi": "10.1509/jmkr.47.5.933",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Acting depends on remembering to act (memory and attention limits)",
+    "doi": "10.1287/mnsc.2021.4227",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Students' performance on course assignments with varied deadline schedules (failed replication of the retracted study)",
+    "doi": "10.1177/09567976261460772",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Experiments by Ariely and Wertenbroch (2002) proved self-imposed deadlines beat procrastination.",
+   "reality": "That article was retracted, and a replication of its Study 2 found deadlines had a negligible effect on performance.",
+   "doi": [
+    "10.1111/1467-9280.00441",
+    "10.1177/09567976261460772"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Longer deadlines are kinder and lead to more use.",
+   "reality": "Long deadlines on gift cards led to more procrastination and lower overall redemption.",
+   "doi": "10.1509/jmkr.47.5.933",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Unused gift cards in a drawer",
+   "Rushing to use a voucher on its last day",
+   "Free trials that roll into paid plans"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (partly supported above)",
+  "points": [
+   "Coupon and offer expiration dates",
+   "Long gift-card validity that increases breakage (unredeemed value)",
+   "Countdown timers on offers"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When you get a voucher or gift card, put a \"use by\" date in your calendar well before expiry.",
+   "Ask whether an expiring offer is something you would buy anyway."
+  ],
+  "evidence_note": "Not tested as interventions."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Fake countdown timers and false urgency are treated as dark patterns by several regulators; gift-card expiry is regulated in some jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 field studies support deadline effects (Shu & Gneezy 2010; Inman & McAlister 1994; Altmann et al. 2022). Not A pending verification of scale and consistency from full texts. The self-imposed-deadline strand rests on a retracted paper (Ariely & Wertenbroch 2002) whose replication failed; it is excluded from support.",
+  "grade_for_readers": "Good real-world evidence that deadlines make people act; a famous study on self-imposed deadlines has been retracted.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory, included Ariely & Wertenbroch (2002)"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "key cited paper retracted; field evidence verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/09567976261460772"
+  ],
+  "open_questions": [
+   "How large are the deadline effects in Shu & Gneezy (2010) and Altmann et al. (2022) (sample sizes and percentages)? If both are large-scale, Route 2 A may apply.",
+   "Do self-imposed deadlines help at all, now that the classic study is retracted?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.47.5.933",
+   "apa": "Shu, S. B., & Gneezy, A. (2010). Procrastination of Enjoyable Experiences. Journal of Marketing Research, 47(5), 933–944.",
+   "tier": 1,
+   "role": "field evidence and experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224379403100310",
+   "apa": "Inman, J. J., & McAlister, L. (1994). Do Coupon Expiration Dates Affect Consumer Behavior? Journal of Marketing Research, 31(3), 423–428.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2021.4227",
+   "apa": "Altmann, S., Traxler, C., & Weinschenk, P. (2022). Deadlines and Memory Limitations. Management Science, 68(9), 6733–6750.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/09567976261460772",
+   "apa": "Hyndman, K., & Bisin, A. (2026). Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”. Psychological Science, 37(8), 557–571.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/1467-9280.00441",
+   "apa": "Ariely, D., & Wertenbroch, K. (2002). RETRACTED: Procrastination, Deadlines, and Performance: Self-Control by Precommitment. Psychological Science, 13(3), 219–224.",
+   "tier": 1,
+   "role": "retracted",
+   "retracted": true,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/09567976261488042",
+   "apa": "Retraction: Procrastination, deadlines, and performance: Self-control by precommitment. (2026). Psychological Science, 37(9), 665.",
+   "tier": 1,
+   "role": "retracted",
+   "retracted": true,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "retraction notice"
+  },
+  {
+   "doi": "10.1016/j.geb.2019.11.010",
+   "apa": "Bisin, A., & Hyndman, K. (2020). Present-bias, procrastination and deadlines in a field experiment. Games and Economic Behavior, 119, 339–357.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.47.5.933",
+   "why": "Open-access gift-card study"
+  },
+  {
+   "doi": "10.1287/mnsc.2021.4227",
+   "why": "Open-access dental-clinic field experiments"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Shu & Gneezy (2010) (open access) for redemption rates by deadline",
+   "Read Altmann et al. (2022) (open access) for sample sizes and effect sizes",
+   "Read Bisin & Hyndman (2020) (no abstract) on self-imposed deadlines in the field",
+   "Read the retraction notice (10.1177/09567976261488042) for the stated reason before describing it in the book",
+   "Note: Inman & McAlister (1994) has two DOIs (10.2307/3152229 JSTOR; 10.1177/002224379403100310 SAGE); SAGE DOI used"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "id": "HEU-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Distinction Bias",
+  "display_subtitle": "Comparing makes small differences look big",
+  "scientific_name": "Distinction bias",
+  "aliases": [
+   "joint-evaluation misprediction"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Evaluation modes",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-12",
+    "name": "Evaluability",
+    "relationship": "The underlying theory."
+   },
+   {
+    "id": "HEU-26",
+    "name": "Focusing illusion",
+    "relationship": "Another affective-forecasting error."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we compare options side by side, we overestimate how much the differences will matter once we live with just one of them.",
+  "plain_definition": "In the shop, the slightly bigger screen or slightly higher salary looks important. At home you experience only the one you chose, and the difference you paid for may make little difference to your happiness.",
+  "technical_definition": "Overprediction, in joint evaluation, of the difference that quantitatively different attribute values will make to experience in single evaluation.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Decisions are made comparing options; experiences happen one at a time. People use their comparison-mode preferences to predict experiences that will be lived without the comparison.",
+  "sources": [
+   "10.1037/0022-3514.86.5.680"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.86.5.680",
+  "headline": "Naming distinction bias",
+  "who_when": "Christopher Hsee and Jiao Zhang, JPSP, 2004",
+  "what_they_did": "Studies comparing predicted happiness in joint evaluation with experienced or predicted happiness in single evaluation.",
+  "what_they_found": [
+   "People in joint evaluation overpredict the difference different attribute values (e.g. salaries) will make to their happiness.",
+   "The research specifies when the bias occurs and when it does not."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0022-3514.86.5.680",
+   "short_name": "The original studies",
+   "who_when": "Hsee & Zhang, JPSP, 2004",
+   "setting": "Hypothetical scenarios (e.g. salaries)",
+   "design": "Predictions made in joint versus single evaluation",
+   "finding": "People in joint evaluation overpredicted the difference that quantitatively different values would make to happiness in single evaluation.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows the gap between choosing and living with a choice."
+  },
+  {
+   "doi": "10.1016/j.jesp.2020.104052",
+   "short_name": "A mixed replication",
+   "who_when": "Anvari, Olsen, Hung & Feldman, Journal of Experimental Social Psychology, 2021",
+   "setting": "Online participants (824 MTurk)",
+   "design": "Replication and extension of Hsee & Zhang Studies 1 and 2",
+   "finding": "Study 1 replicated: people in joint evaluation overpredicted happiness for quantitatively different scenarios (selling 80 vs 160 books) but not qualitatively different ones (0 vs 80). Study 2 failed to replicate. Overall: mixed support.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The bias is real in some setups but not reliably in others."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A replication with 824 participants reproduced one of two original studies, giving mixed support",
+   "doi": "10.1016/j.jesp.2020.104052",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Options differ quantitatively (e.g. 80 vs 160 books sold)",
+    "doi": "10.1016/j.jesp.2020.104052",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Options differ qualitatively (e.g. 0 vs 80 books sold)",
+    "doi": "10.1016/j.jesp.2020.104052",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Some scenarios (copying 10 vs 25 words) failed to show the bias in replication",
+    "doi": "10.1016/j.jesp.2020.104052",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Distinction bias is an established, robust effect.",
+   "reality": "An independent replication found mixed support: one study replicated, the other did not.",
+   "doi": "10.1016/j.jesp.2020.104052",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Paying extra for a phone with a slightly better camera you never notice",
+   "Agonising over two flats that differ by a few square metres"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Side-by-side comparison tables that highlight small spec differences (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask: 'Will I notice this difference when I only have one of them?'",
+   "Imagine living with each option alone for a month."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "No specific regulation; upselling on trivial spec differences is lawful.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: original support, but an independent replication gave mixed results (Anvari et al. 2021).",
+  "grade_for_readers": "Mixed evidence: plausible and sometimes replicated, but not reliably.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "Verified abstracts: original plus mixed replication"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1016/j.jesp.2020.104052"
+  ],
+  "open_questions": [
+   "Does distinction bias show up in real product choices and later satisfaction?",
+   "Which kinds of attributes produce the bias reliably?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.86.5.680",
+   "apa": "Hsee, C. K., & Zhang, J. (2004). Distinction Bias: Misprediction and Mischoice Due to Joint Evaluation. Journal of Personality and Social Psychology, 86(5), 680–695.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jesp.2020.104052",
+   "apa": "Anvari, F., Olsen, J., Hung, W. Y., & Feldman, G. (2021). Misprediction of affective outcomes due to different evaluation modes: Replication and extension of two distinction bias experiments by Hsee and Zhang (2004). Journal of Experimental Social Psychology, 92, 104052.",
+   "tier": 1,
+   "role": "replication (mixed)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jesp.2020.104052",
+   "why": "Open-access replication that shows where it works and where it doesn't"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a commerce test (product choice and later satisfaction) before moving to Commerce & marketing",
+   "Read Hsee & Zhang (2004) full text (OA) for original effect sizes"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

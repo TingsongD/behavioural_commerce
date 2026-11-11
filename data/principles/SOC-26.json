@@ -1,0 +1,249 @@
+{
+ "id": "SOC-26",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Brain's \"You're Out of Step\" Signal",
+  "display_subtitle": "What happens in the brain when our opinion differs from the group's",
+  "scientific_name": "Neural mechanisms of social conformity",
+  "aliases": [
+   "neural conformity",
+   "conformity prediction error",
+   "posterior medial frontal cortex and conformity",
+   "social conflict signal"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Social brain",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-05",
+    "name": "Conformity",
+    "relationship": "The behaviour these brain studies try to explain."
+   },
+   {
+    "id": "SOC-25",
+    "name": "Social reward (neural)",
+    "relationship": "Companion work on reward circuitry in social situations."
+   },
+   {
+    "id": "NEU-08",
+    "name": "Social reward & conformity",
+    "relationship": "v0.1 cross-reference to this entry."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Disagreeing with the group triggers a quick \"conflict\" response in the brain, and dampening that region makes people conform less.",
+  "plain_definition": "When we find our opinion differs from everyone else's, brain regions involved in detecting conflict and errors respond within a fraction of a second, and we then tend to shift our view toward the group. Temporarily dampening one of these regions with magnetic stimulation reduced conformity. Whether this is the same \"error\" signal the brain uses for learning is disputed.",
+  "technical_definition": "Neural responses to conflict with group opinion, involving the posterior medial frontal cortex (pMFC), anterior insula and striatum, proposed to reflect a reinforcement-learning-like prediction-error signal that drives conformal adjustment.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "One proposal is that the brain treats being out of step with the group like a mistake, using the same machinery that signals errors in learning. EEG evidence shows a conflict with a group opinion evokes a response resembling the \"feedback-related negativity\" linked to performance monitoring, followed by a later response reflecting the conforming adjustment.",
+  "sources": [
+   "10.1093/scan/nss064"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.neuron.2008.11.027",
+  "headline": "A learning signal predicts conformity",
+  "who_when": "Vasily Klucharev, Kaisa Hytönen, Mark Rijpkema, Ale Smidts and Guillén Fernández, Neuron, 2009",
+  "what_they_did": "UNVERIFIED (no abstract in the tool): an fMRI study in which participants rated faces, then saw a group rating that agreed or disagreed with theirs, and later re-rated the faces.",
+  "what_they_found": [
+   "UNVERIFIED: the title reports that a reinforcement-learning signal predicts social conformity; memory says conflict with the group engaged the rostral cingulate zone and reduced ventral striatum activity, resembling a prediction error."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All findings (open access)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1523/jneurosci.1869-11.2011",
+   "short_name": "Switching off conformity with TMS",
+   "who_when": "Klucharev, Munneke, Smidts & Fernández, Journal of Neuroscience, 2011",
+   "setting": "Lab, theta-burst transcranial magnetic stimulation",
+   "design": "Interventional experiment with sham and control-site stimulation",
+   "finding": "Transient downregulation of the posterior medial frontal cortex reduced both the extent and probability of conformal adjustments, compared with sham and a control site.",
+   "why_it_matters_for_readers": "The first evidence that this brain region plays a causal role in going along with the group."
+  },
+  {
+   "doi": "10.1093/scan/nss064",
+   "short_name": "Conflict signal in EEG",
+   "who_when": "Shestakova et al., Social Cognitive and Affective Neuroscience, 2013",
+   "setting": "Facial attractiveness judgments",
+   "design": "EEG (event-related potentials)",
+   "finding": "A mismatch with group opinion triggered an error-like negative deflection peaking at 200 ms, followed by a later component (peaking at 380 ms) reflecting the conforming adjustment.",
+   "why_it_matters_for_readers": "The brain registers disagreement with the group within a fifth of a second."
+  },
+  {
+   "doi": "10.1002/hbm.25296",
+   "short_name": "Testing the learning hypothesis directly",
+   "who_when": "Levorsen, Ito, Suzuki & Izuma, Human Brain Mapping, 2021",
+   "setting": "Same participants (n = 25) doing conformity and reinforcement-learning tasks in fMRI",
+   "design": "Univariate and multivoxel pattern analysis",
+   "finding": "Activation overlapped in pMFC, insula and striatum, but pattern analysis found no evidence of a shared mechanism: activation patterns for social conflict and prediction error were largely distinct.",
+   "why_it_matters_for_readers": "The tidy \"conformity is just error-learning\" story is not supported by a direct test."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Conflict with a group opinion triggered an error-like brain response peaking at 200 ms, followed by a conformity-related response at 380 ms",
+   "doi": "10.1093/scan/nss064",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The posterior medial frontal cortex is functioning normally (downregulating it reduced conformity)",
+    "doi": "10.1523/jneurosci.1869-11.2011",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Tested with multivoxel pattern analysis, social conflict and learning prediction-error signals were largely distinct",
+    "doi": "10.1002/hbm.25296",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Neuroscience has shown that conformity is the brain correcting an \"error\".",
+   "reality": "Activation overlaps with error-learning regions, but a direct multivariate test found largely distinct patterns, so the shared-mechanism claim is unproven.",
+   "doi": "10.1002/hbm.25296",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "The uneasy feeling when everyone else rates a film differently from you",
+   "Revising your opinion of a product after seeing its average rating"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative link only; no commerce test in this record",
+  "points": [
+   "Displaying group ratings next to a product before the shopper forms an opinion (illustrative; not tested in these studies)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "That jolt of discomfort when you disagree with the crowd is normal; it is not evidence that you are wrong."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Basic research; applications in marketing are speculative.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting evidence exists (Klucharev et al. 2011 TMS; Shestakova et al. 2013 EEG; Klucharev et al. 2009 fMRI), but much of it comes from one research group, and a direct independent test of the central reinforcement-learning interpretation found distinct neural patterns (Levorsen et al. 2021). The Wu et al. (2016) meta-analysis abstract was not available.",
+  "grade_for_readers": "The brain clearly responds to disagreeing with a group; what that signal means is still debated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "mechanism challenged by direct multivariate test"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.neubiorev.2016.08.038"
+  ],
+  "replications": [
+   "10.1002/hbm.25296",
+   "10.1093/scan/nss064"
+  ],
+  "open_questions": [
+   "Has the TMS result been replicated by an independent lab?",
+   "Do these neural signals predict conformity in real purchases or online ratings?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.neuron.2008.11.027",
+   "apa": "Klucharev, V., Hytönen, K., Rijpkema, M., Smidts, A., & Fernández, G. (2009). Reinforcement Learning Signal Predicts Social Conformity. Neuron, 61(1), 140–151.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings unverified"
+  },
+  {
+   "doi": "10.1523/jneurosci.1869-11.2011",
+   "apa": "Klucharev, V., Munneke, M. A. M., Smidts, A., & Fernández, G. (2011). Downregulation of the Posterior Medial Frontal Cortex Prevents Social Conformity. The Journal of Neuroscience, 31(33), 11934–11940.",
+   "tier": 1,
+   "role": "TMS experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/scan/nss064",
+   "apa": "Shestakova, A., Rieskamp, J., Tugin, S., Ossadtchi, A., Krutitskaya, J., & Klucharev, V. (2013). Electrophysiological precursors of social conformity. Social Cognitive and Affective Neuroscience, 8(7), 756–763.",
+   "tier": 1,
+   "role": "EEG experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/hbm.25296",
+   "apa": "Levorsen, M., Ito, A., Suzuki, S., & Izuma, K. (2021). Testing the reinforcement learning hypothesis of social conformity. Human Brain Mapping, 42(5), 1328–1342.",
+   "tier": 1,
+   "role": "independent test (disconfirming mechanism)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.neubiorev.2016.08.038",
+   "apa": "Wu, H., Luo, Y., & Feng, C. (2016). Neural signatures of social conformity: A coordinate-based activation likelihood estimation meta-analysis of functional brain imaging studies. Neuroscience & Biobehavioral Reviews, 71, 101–111.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/hbm.25296",
+   "why": "Open-access direct test of the learning hypothesis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Klucharev et al. (2009): no abstract in the tool; read OA full text to verify the classic-study description",
+   "Wu, Luo & Feng (2016) ALE meta-analysis: no abstract; extract consistent regions",
+   "Search for an independent replication of the Klucharev et al. (2011) TMS result",
+   "v0.1 entry NEU-08 points here; no change made to that entry"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

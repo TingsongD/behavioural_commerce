@@ -1,0 +1,301 @@
+{
+ "id": "CHO-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "First on the List",
+  "display_subtitle": "How where an option appears changes how often it's chosen",
+  "scientific_name": "Order / position effects in choice",
+  "aliases": [
+   "position effects",
+   "ranking effects",
+   "ballot order effect",
+   "menu position",
+   "primacy in choice"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & presentation",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-08",
+    "name": "Serial position (primacy/recency)",
+    "relationship": "The memory-based cousin: items first and last in a sequence are remembered and chosen more."
+   },
+   {
+    "id": "CHO-18",
+    "name": "Availability / proximity",
+    "relationship": "Physical placement works like list position."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The top of the list, the ends of a menu section and the first name on a ballot all get a boost just for being there.",
+  "plain_definition": "When options are presented in a list, the ones at the beginning (and sometimes the end) get chosen more often. In online stores, ranking mainly changes which products people look at.",
+  "technical_definition": "Systematic variation in choice share or search as a function of an option's position in a presented list, holding option attributes constant.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Looking at options takes effort, so people examine the top of a list first and often stop there. In the Expedia field experiment, rankings worked by lowering search costs for top-ranked hotels: they changed what people clicked on, not what they bought once they had looked. In elections, name-order effects appear among voters with little information or mixed feelings about the candidates.",
+  "sources": [
+   "10.1287/mksc.2017.1072",
+   "10.1093/poq/nfu013"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1017/s1930297500001947",
+  "headline": "The restaurant menu experiment",
+  "who_when": "Eran Dayan & Maya Bar-Hillel, Judgment and Decision Making, 2011",
+  "what_they_did": "Two studies, one in the lab and one in a real restaurant, moved the same dishes and drinks to different positions within their menu sections.",
+  "what_they_found": [
+   "Items at the beginning or end of their category list were up to twice as popular as when placed in the middle."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mksc.2017.1072",
+   "short_name": "Expedia's randomised rankings",
+   "who_when": "Raluca Ursu, Marketing Science, 2018",
+   "setting": "Hotel search on Expedia",
+   "design": "Field experiment with randomised rankings plus a search model",
+   "finding": "Rankings affected which hotels consumers searched but, once a hotel had been examined, did not affect whether it was booked; the average position effect was worth $1.92, lower than earlier non-experimental estimates.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Average position effect of $1.92",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Top placement buys attention, not automatic sales."
+  },
+  {
+   "doi": "10.1093/poq/nfu013",
+   "short_name": "California ballots",
+   "who_when": "Pasek, Schneider, Krosnick et al., Public Opinion Quarterly, 2014",
+   "setting": "402 candidates in 76 statewide California elections",
+   "design": "Quasi-randomised natural experiments",
+   "finding": "A small primacy effect appeared consistently, larger for lower-visibility offices, in high-turnout years and in races that were not close.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Order matters most when people know least."
+  },
+  {
+   "doi": "10.1177/00222429221119086",
+   "short_name": "Health-insurance shopping",
+   "who_when": "Dellaert, Johnson, Duncan & Baker, Journal of Marketing, 2024",
+   "setting": "Online health-insurance exchanges",
+   "design": "One field study and three experiments",
+   "finding": "Ordering options best-to-worst combined with partitioning improved insurance choices; when the best options were not at the top, partitioning discouraged search.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Ordering is a tool that can help consumers, if the ranking is good."
+  },
+  {
+   "doi": "10.1017/s0007114516001653",
+   "short_name": "Food placement review",
+   "who_when": "Bucher et al., British Journal of Nutrition, 2016",
+   "setting": "18 studies of food order or proximity",
+   "design": "Systematic review",
+   "finding": "Manipulating food product order or proximity can influence food choice, but higher-quality studies are needed.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Evidence extends beyond menus to cafeterias and shops."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Menu items placed first or last in their section were up to twice as popular as when placed in the middle",
+   "doi": "10.1017/s1930297500001947",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "On Expedia, the causal value of a higher ranking position averaged $1.92",
+   "doi": "10.1287/mksc.2017.1072",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Decision-makers have little information or feel ambivalent (lower-visibility offices)",
+    "doi": "10.1093/poq/nfu013",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Options are ranked by a good model of what users need, and the set is partitioned",
+    "doi": "10.1177/00222429221119086",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Once consumers have examined an option, its rank no longer affected purchase on Expedia",
+    "doi": "10.1287/mksc.2017.1072",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Major-party candidates in statewide races: earlier studies challenged order effects there",
+    "doi": "10.1093/poq/nfu013",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Being ranked first makes people buy your product.",
+   "reality": "On Expedia, rankings changed what people looked at but not what they bought after looking.",
+   "doi": "10.1287/mksc.2017.1072",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Ranking effects are huge.",
+   "reality": "Experimental estimates of the position effect on Expedia were lower than earlier non-experimental estimates.",
+   "doi": "10.1287/mksc.2017.1072",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Search results and 'sponsored' top slots",
+   "Restaurant menus with highlighted first items",
+   "Streaming-service rows"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Selling top-of-page placements in search results",
+   "Placing high-margin dishes at the start or end of a menu section",
+   "Ordering plans best-to-worst for the customer (a helpful use)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Re-sort search results by the attribute you care about (price, rating).",
+   "Scroll past the first screen before deciding.",
+   "Read a whole menu section before choosing."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Paid placement that looks like neutral ranking can mislead; disclosure of sponsored results is generally required (jurisdiction details unverified).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent position effects (Expedia field experiment, Ursu 2018; 402 candidates in 76 California elections, Pasek et al. 2014), plus a real-restaurant study (Dayan & Bar-Hillel 2011) and a systematic review of food placement (Bucher et al. 2016).",
+  "grade_for_readers": "Strong real-world evidence that position shifts attention and choice; effects on purchases after inspection can be small.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 verified from abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1017/s0007114516001653"
+  ],
+  "replications": [
+   "10.1093/poq/nfu013"
+  ],
+  "open_questions": [
+   "How much do position effects in online marketplaces translate into sales rather than clicks?",
+   "Do position effects shrink as consumers learn that top slots are paid?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1017/s1930297500001947",
+   "apa": "Dayan, E., & Bar-Hillel, M. (2011). Nudge to nobesity II: Menu positions influence food orders. Judgment and Decision Making, 6(4), 333–342.",
+   "tier": 1,
+   "role": "origin (menu study)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/297848",
+   "apa": "Miller, J. M., & Krosnick, J. A. (1998). The Impact of Candidate Name Order on Election Outcomes. Public Opinion Quarterly, 62(3), 291.",
+   "tier": 1,
+   "role": "classic (ballot order)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/poq/nfu013",
+   "apa": "Pasek, J., Schneider, D., Krosnick, J. A., Tahk, A., Ophir, E., & Milligan, C. (2014). Prevalence and Moderators of the Candidate Name-Order Effect. Public Opinion Quarterly, 78(2), 416–439.",
+   "tier": 1,
+   "role": "natural experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.2017.1072",
+   "apa": "Ursu, R. M. (2018). The Power of Rankings: Quantifying the Effect of Rankings on Online Consumer Search and Purchase Decisions. Marketing Science, 37(4), 530–552.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222429221119086",
+   "apa": "Dellaert, B. G. C., Johnson, E. J., Duncan, S., & Baker, T. (2024). Choice Architecture for Healthier Insurance Decisions: Ordering and Partitioning Together Can Improve Consumer Choice. Journal of Marketing, 88(1), 15–30.",
+   "tier": 1,
+   "role": "field study and experiments (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s0007114516001653",
+   "apa": "Bucher, T., Collins, C., Rollo, M. E., McCaffrey, T. A., De Vlieger, N., Van der Bend, D., Truby, H., & Perez-Cueto, F. J. A. (2016). Nudging consumers towards healthier choices: a systematic review of positional influences on food choice. British Journal of Nutrition, 115(12), 2252–2263.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1017/s1930297500001947",
+   "why": "Short open-access menu study"
+  },
+  {
+   "doi": "10.1287/mksc.2017.1072",
+   "why": "Open-access Expedia field experiment"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Miller & Krosnick (1998) has no usable abstract; read before quoting its ballot-order magnitudes",
+   "Dayan & Bar-Hillel (2011): check whether 'up to twice as popular' refers to the real-restaurant study or the lab study"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

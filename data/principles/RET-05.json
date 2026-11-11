@@ -1,0 +1,257 @@
+{
+ "id": "RET-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Gift Card in the Drawer",
+  "display_subtitle": "Why so much prepaid value never gets used",
+  "scientific_name": "Non-redemption (breakage / slippage)",
+  "aliases": [
+   "breakage",
+   "slippage",
+   "rebate non-redemption",
+   "gift card non-redemption"
+  ],
+  "naming_note": "'Breakage' is an industry accounting term; the research literature studies it as non-redemption or 'slippage'."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & post-purchase",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "Present bias can generate slippage."
+   },
+   {
+    "id": "RET-04",
+    "name": "Loyalty programmes",
+    "relationship": "Unredeemed points."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We buy rebates, gift cards and memberships meaning to use them, and then we don't.",
+  "plain_definition": "A lot of prepaid or promised value, such as gift cards, mail-in rebates and memberships, is never claimed or used, often because people put it off.",
+  "technical_definition": "Systematic failure to redeem prepaid value or delayed incentives, explained by procrastination, present bias and underweighting of future effort.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "When choosing, we underweight the future effort needed to claim a reward, so a rebate looks better than it will feel later. We also procrastinate on pleasant things when deadlines are distant.",
+  "sources": [
+   "10.1177/002224379803500402",
+   "10.1509/jmkr.47.5.933"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.47.5.933",
+  "headline": "Procrastinating on fun",
+  "who_when": "Suzanne Shu and Ayelet Gneezy, Journal of Marketing Research, 2010",
+  "what_they_did": "Field data and experiments, including a multi-city study of landmark visits and studies of gift-certificate and gift-card redemption.",
+  "what_they_found": [
+   "People with unlimited time windows delayed visiting desirable landmarks.",
+   "People procrastinated more in redeeming gift certificates and cards with long deadlines than short ones, producing lower overall redemption.",
+   "These results ran counter to participants' own predictions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Redemption rates by deadline."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/002224379803500402",
+   "short_name": "The illusion of delayed incentives",
+   "who_when": "Dilip Soman, Journal of Marketing Research, 1998",
+   "setting": "Rebates",
+   "design": "Experiments plus an analytical model",
+   "finding": "At the time of choice, future redemption effort is underweighted relative to the savings, so delayed incentives look more attractive than they turn out to be.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1287/mksc.1080.0391",
+   "short_name": "Slippage and present bias",
+   "who_when": "Scott Gilpatric, Marketing Science, 2009",
+   "setting": "Mail-in rebates",
+   "design": "Theoretical model",
+   "finding": "Present-biased consumers can generate slippage, but rebates profit from it only with very high slippage rates.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Theory, not data: explains why firms might offer rebates."
+  },
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "short_name": "Paying not to go to the gym",
+   "who_when": "DellaVigna & Malmendier, American Economic Review, 2006",
+   "setting": "Three US health clubs",
+   "design": "Field data on contracts and attendance",
+   "finding": "Members on a flat monthly fee of over $70 attended 4.3 times per month, paying more than $17 per visit when a 10-visit pass cost $10 per visit; on average they forgo savings of $600.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "7,752 members over three years",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "4.3 visits per month",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "$600 forgone savings",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Prepaid value left unused at scale."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Gym members on flat monthly fees over $70 attended 4.3 times a month, paying more than $17 per visit when a 10-visit pass cost $10 a visit",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 7,752 gym members, those on monthly contracts forwent about $600 in savings on average",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Deadlines are long or absent",
+    "doi": "10.1509/jmkr.47.5.933",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Redemption requires effort and is delayed",
+    "doi": "10.1177/002224379803500402",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The window of opportunity is short",
+    "doi": "10.1509/jmkr.47.5.933",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Unused gift cards are just forgetfulness.",
+   "reality": "Procrastination plays a systematic role: longer deadlines led to lower redemption.",
+   "doi": "10.1509/jmkr.47.5.933",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Gift cards forgotten in a drawer",
+   "Mail-in rebates never posted",
+   "Unused gym memberships"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Mail-in rebates rather than instant discounts",
+   "Gift cards and prepaid credit with long or no expiry"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "advice consistent with Shu & Gneezy (2010), not a tested intervention",
+  "tips": [
+   "Give yourself a short deadline to use a gift card.",
+   "Prefer instant discounts to rebates."
+  ],
+  "evidence_note": "Shorter deadlines raised redemption in the study; self-imposed deadlines were not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Gift-card expiry and fees, and unclaimed-property rules, are regulated in many jurisdictions; check local rules before stating specifics.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Shu & Gneezy 2010 field + experiments; Soman 1998 experiments; DellaVigna & Malmendier 2006 field data). No meta-analysis; firm-level breakage rates are not documented in the Tier 1 sources checked.",
+  "grade_for_readers": "Good evidence that people systematically fail to redeem prepaid value.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "industry accounting + one study"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "re-sourced to Tier 1"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "What share of gift-card value goes unredeemed, according to peer-reviewed data?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.47.5.933",
+   "apa": "Shu, S. B., & Gneezy, A. (2010). Procrastination of Enjoyable Experiences. Journal of Marketing Research, 47(5), 933–944.",
+   "tier": 1,
+   "role": "origin (field + experiments)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224379803500402",
+   "apa": "Soman, D. (1998). The Illusion of Delayed Incentives: Evaluating Future Effort–Money Transactions. Journal of Marketing Research, 35(4), 427–437.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.1080.0391",
+   "apa": "Gilpatric, S. M. (2009). Slippage in Rebate Programs and Present-Biased Preferences. Marketing Science, 28(2), 229–238.",
+   "tier": 1,
+   "role": "theory",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "apa": "Della Vigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review, 96(3), 694–719.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.47.5.933",
+   "why": "Open-access, readable study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Industry 'breakage' figures removed (not credible sources). Offenberg (2007, JEP, 10.1257/jep.21.2.227) discusses gift-card markets and could supply context after a full-text read.",
+   "Read Shu & Gneezy (2010) full text for redemption rates."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "id": "PRC-17",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Free-Shipping Threshold",
+  "display_subtitle": "'Spend $12 more for free delivery'",
+  "scientific_name": "Free-shipping threshold (contingent free shipping)",
+  "aliases": [
+   "contingent free shipping",
+   "free-shipping minimum",
+   "shipping-fee schedules"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing tactics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-16",
+    "name": "Zero-price effect",
+    "relationship": "Free shipping draws on the appeal of free."
+   },
+   {
+    "id": "PRC-13",
+    "name": "Partitioned pricing",
+    "relationship": "Shipping is a separately priced component."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "People are very sensitive to shipping fees, and a free-shipping threshold can push them to add more to the basket.",
+  "plain_definition": "Online shoppers react strongly to delivery charges. Offering free shipping, or free shipping above a minimum order, gets more people to order and can make baskets bigger. But it isn't automatically profitable: the lost shipping revenue can outweigh the extra sales.",
+  "technical_definition": "A contingent free-shipping policy waives shipping fees for orders above a threshold value; its effects on order incidence and basket size reflect consumers' high sensitivity to shipping charges.",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Shipping fees feel like a separate, unwelcome cost that adds nothing to the product. Removing them taps into the appeal of 'free' (PRC-16), and a threshold creates a goal that can lead people to add items to reach it.",
+  "sources": [
+   "10.1287/mksc.1050.0150"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mksc.1050.0150",
+  "headline": "Shipping-fee experiments at an online retailer",
+  "who_when": "Michael Lewis, Vishal Singh and Scott Fay, Marketing Science, 2006",
+  "what_they_did": "Analysed data from an online retailer that had experimented with many different shipping-fee schedules, using a model of order incidence and order size.",
+  "what_they_found": [
+   "Consumers were very sensitive to shipping charges; fees influenced both whether people ordered and how much.",
+   "Free shipping and free shipping above a threshold were very effective at generating additional sales.",
+   "But lost shipping revenue and non-responding segments made these promotions unprofitable for that retailer."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "short_name": "Free shipping to win back abandoners",
+   "who_when": "Luo, Wang, Wu & Moriguchi, Manufacturing & Service Operations Management, 2025",
+   "setting": "Online retail",
+   "design": "Field experiment on retargeting visitors who left without buying",
+   "finding": "Simple product reminders did not significantly boost purchases, but free-shipping retargeting late in the shopping process raised purchase rates by 18.6% and targeting profitability by 28.2%.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Free-shipping retargeting raised purchase rates by 18.6%",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "and targeting profitability by 28.2%",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A modern field experiment confirming the pull of free shipping."
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.859",
+   "short_name": "Shipping charges and disclosure",
+   "who_when": "Brown, Hossain & Morgan, Quarterly Journal of Economics, 2010",
+   "setting": "Online auctions",
+   "design": "Field and natural experiments",
+   "finding": "Shipping charges and their disclosure affected revenues; higher hidden shipping charges boosted revenues.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shipping fees are processed differently from the item price."
+  },
+  {
+   "doi": "10.1016/j.jretai.2005.11.005",
+   "short_name": "Shipping fees and customer acquisition",
+   "who_when": "Lewis, Journal of Retailing, 2006",
+   "setting": "Online retailer",
+   "design": "No abstract available",
+   "finding": "UNVERIFIED (no abstract available). Title indicates effects of shipping fees on acquisition, retention and purchase quantities.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Read before use."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Free-shipping retargeting raised purchase rates by 18.6% in a field experiment, while simple reminders did not significantly help",
+   "doi": "10.1287/msom.2024.0779",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Shipping-fee promotions are used: consumers are very sensitive to shipping charges",
+    "doi": "10.1287/mksc.1050.0150",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The offer comes late in the shopping process (retargeting)",
+    "doi": "10.1287/msom.2024.0779",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Profitability: lost shipping revenue and non-responsive segments can make free-shipping promotions unprofitable",
+    "doi": "10.1287/mksc.1050.0150",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Free-shipping thresholds always pay for themselves.",
+   "reality": "In the classic retailer study, free-shipping promotions boosted sales but were unprofitable because of lost shipping revenue.",
+   "doi": "10.1287/mksc.1050.0150",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Adding a small item to reach the free-delivery minimum",
+   "Free delivery for members",
+   "Abandoned-cart emails offering free shipping"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Free shipping above an order threshold",
+   "Free shipping offered to cart abandoners"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare the cost of the 'filler' item with the shipping fee.",
+   "Combine orders with others or wait until you need more items."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful when terms are clear. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 supporting studies: a large retailer dataset with varied shipping schedules (Lewis et al. 2006) and a field experiment on free-shipping offers (Luo et al. 2025). Only Lewis et al. tests thresholds specifically. Industry data cited in v0.1 dropped (not credible under §1).",
+  "grade_for_readers": "Good real-world evidence that free shipping drives orders; thresholds specifically have less research.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory; partly industry data"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "Tier 1 only; industry claim dropped"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How much does a threshold increase basket size, and how much of it is returned?",
+   "What threshold level maximises profit?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mksc.1050.0150",
+   "apa": "Lewis, M., Singh, V., & Fay, S. (2006). An Empirical Study of the Impact of Nonlinear Shipping and Handling Fees on Purchase Incidence and Expenditure Decisions. Marketing Science, 25(1), 51–64.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "apa": "Luo, X., Wang, L., Wu, Q., & Moriguchi, T. (2025). From Stopping to Shopping: A Field Experiment on Free Return and Free Shipping Retargeting Policies in Online Retail Operations. Manufacturing & Service Operations Management, 27(4), 1224–1241.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.859",
+   "apa": "Brown, J., Hossain, T., & Morgan, J. (2010). Shrouded Attributes and Information Suppression: Evidence from the Field. Quarterly Journal of Economics, 125(2), 859–876.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2005.11.005",
+   "apa": "LEWIS, M. (2006). The effect of shipping fees on customer acquisition, customer retention, and purchase quantities. Journal of Retailing, 82(1), 13–23.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/msom.2024.0779",
+   "why": "Open-access field experiment"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "v0.1 'industry data' claim removed; do not reintroduce without a Tier 1 source",
+   "Read Lewis (2006, J. Retailing) full text (no abstract)",
+   "Read Lewis et al. (2006) for the size of the threshold effect on basket size"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

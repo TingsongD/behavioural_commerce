@@ -1,0 +1,281 @@
+{
+ "id": "NEU-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Brains That Predict Hits",
+  "display_subtitle": "Can a few brain scans forecast what the market will buy?",
+  "scientific_name": "Neuroforecasting (neural forecasting of aggregate choice)",
+  "aliases": [
+   "neuroforecasting",
+   "neural focus groups",
+   "brain-as-predictor"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "NEU-01",
+    "name": "Neural predictors of purchase",
+    "relationship": "Individual-level predictions that neuroforecasting scales up."
+   }
+  ],
+  "section_note": "Owner decision 2026-11-11: neuroscience terms are kept together in the Neuroscience section, even when they have commerce evidence."
+ },
+ "summary": {
+  "one_liner": "Brain activity from a small group of people can sometimes forecast market success better than what they say they like.",
+  "plain_definition": "In several studies, brain responses of a few dozen people to songs, ads, crowdfunding projects or videos predicted how those items later did in the market, sometimes better than the people's own ratings. It is promising but expensive, and results come from a handful of studies.",
+  "technical_definition": "The use of group-level neural activity, typically in reward-related regions such as the nucleus accumbens, measured in a small sample to forecast aggregate market outcomes (sales, funding, views) out of sample.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Knutson & Genevsky (2018) propose that affective components of choice, such as nucleus accumbens activity, generalise better across people than integrative components, so they forecast aggregate choice even when they are not the best predictors of individual choice.",
+  "sources": [
+   "10.1177/0963721417737877"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.jcps.2011.05.001",
+  "headline": "Predicting hit songs",
+  "who_when": "Berns & Moore, Journal of Consumer Psychology, 2012",
+  "what_they_did": "Scanned a small group of adolescents listening to songs by largely unknown artists, then tracked the songs' sales for three years.",
+  "what_they_found": [
+   "Subjective likability ratings did not predict sales.",
+   "Ventral striatum activity correlated significantly with the number of units sold."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0956797611434964",
+   "short_name": "Anti-smoking campaigns",
+   "who_when": "Falk, Berkman & Lieberman, Psychological Science, 2012",
+   "setting": "Health campaigns promoting a quit-smoking hotline",
+   "design": "fMRI of smokers viewing three TV campaigns; outcome = change in call volume",
+   "finding": "Medial prefrontal activity predicted the population response; self-reports did not.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Neural signals forecast a real population outcome."
+  },
+  {
+   "doi": "10.1509/jmr.13.0593",
+   "short_name": "TV ads and sales",
+   "who_when": "Venkatraman et al., Journal of Marketing Research, 2015",
+   "setting": "30-second TV ads",
+   "design": "Six measurement methods compared against market-level advertising elasticities",
+   "finding": "fMRI measures explained the most variance in advertising elasticities beyond traditional measures; ventral striatum activity was the strongest predictor.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The most direct marketing test: brain data added predictive value for ad sales response."
+  },
+  {
+   "doi": "10.1523/jneurosci.1633-16.2017",
+   "short_name": "Crowdfunding",
+   "who_when": "Genevsky, Yoon & Knutson, Journal of Neuroscience, 2017",
+   "setting": "Internet crowdfunding",
+   "design": "fMRI (30 participants), replicated in a second study",
+   "finding": "Only NAcc activity forecast market funding outcomes weeks later; behavioural measures from the same sample did not.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Brain data beat stated choices in forecasting the market."
+  },
+  {
+   "doi": "10.1073/pnas.1905178117",
+   "short_name": "YouTube views",
+   "who_when": "Tong et al., PNAS, 2020",
+   "setting": "Online video engagement",
+   "design": "fMRI; out-of-sample forecasts of YouTube view frequency and duration",
+   "finding": "Group NAcc (up) and AIns (down) activity at video onset forecast aggregate views and duration beyond conventional measures.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Extends neuroforecasting to attention markets."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Song likability ratings did not predict sales, but ventral striatum activity did",
+   "doi": "10.1016/j.jcps.2011.05.001",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Nucleus accumbens activity from 30 people forecast crowdfunding outcomes weeks later, while their stated choices did not",
+   "doi": "10.1523/jneurosci.1633-16.2017",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Signals reflect affective components such as nucleus accumbens activity",
+    "doi": "10.1177/0963721417737877",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Integrative choice signals (e.g. MPFC) predicted individual but not market choices",
+    "doi": "10.1523/jneurosci.1633-16.2017",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Seeing a brain region \"light up\" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire).",
+   "reality": "This is reverse inference: most regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). Predicting behaviour from activity is a different, more defensible use.",
+   "doi": "10.1016/j.tics.2005.12.004",
+   "provenance": "unverified-memory"
+  },
+  {
+   "myth": "Brain scans can tell you which product will be a hit.",
+   "reality": "Evidence comes from a handful of small studies; neural signals added predictive power in some cases, not certainty.",
+   "doi": "10.1177/0963721417737877",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Film trailers or ads pre-tested with brain or biometric measures (illustrative)"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Neuromarketing pre-testing of ads (Venkatraman et al., 2015 shows added predictive value; costly)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat claims that a product was \"scientifically proven by brain scans\" to be loved as marketing."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Low direct consumer risk; data-protection and consent issues apply to biometric research.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed field-forecast studies with consistent direction (Berns & Moore, 2012; Falk et al., 2012; Venkatraman et al., 2015; Genevsky et al., 2017; Tong et al., 2020). Small samples and a few labs prevent A; no meta-analysis verified.",
+  "grade_for_readers": "Promising: several studies show brain data can add to market forecasts. Samples are small and the method is costly.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B/C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1523/jneurosci.1633-16.2017"
+  ],
+  "open_questions": [
+   "How reliable are neuroforecasts across independent labs and products?",
+   "Is the added value worth the cost compared with large online surveys?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.jcps.2011.05.001",
+   "apa": "Berns, G. S., & Moore, S. E. (2012). A neural predictor of cultural popularity. Journal of Consumer Psychology, 22(1), 154–160.",
+   "tier": 1,
+   "role": "field forecast (music sales)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797611434964",
+   "apa": "Falk, E. B., Berkman, E. T., & Lieberman, M. D. (2012). From Neural Responses to Population Behavior. Psychological Science, 23(5), 439–445.",
+   "tier": 1,
+   "role": "field forecast (health campaign)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.13.0593",
+   "apa": "Venkatraman, V., Dimoka, A., Pavlou, P. A., Vo, K., Hampton, W., Bollinger, B., Hershfield, H. E., Ishihara, M., & Winer, R. S. (2015). Predicting Advertising success beyond Traditional Measures: New Insights from Neurophysiological Methods and Market Response Modeling. Journal of Marketing Research, 52(4), 436–452.",
+   "tier": 1,
+   "role": "field forecast (advertising)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1523/jneurosci.1633-16.2017",
+   "apa": "Genevsky, A., Yoon, C., & Knutson, B. (2017). When Brain Beats Behavior: Neuroforecasting Crowdfunding Outcomes. The Journal of Neuroscience, 37(36), 8625–8634.",
+   "tier": 1,
+   "role": "field forecast with internal replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1905178117",
+   "apa": "Tong, L. C., Acikalin, M. Y., Genevsky, A., Shiv, B., & Knutson, B. (2020). Brain activity forecasts video engagement in an internet attention market. Proceedings of the National Academy of Sciences, 117(12), 6936–6941.",
+   "tier": 1,
+   "role": "field forecast (online video)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0963721417737877",
+   "apa": "Knutson, B., & Genevsky, A. (2018). Neuroforecasting Aggregate Choice. Current Directions in Psychological Science, 27(2), 110–115.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tics.2005.12.004",
+   "apa": "POLDRACK, R. (2006). Can cognitive processes be inferred from neuroimaging data?. Trends in Cognitive Sciences, 10(2), 59–63.",
+   "tier": 1,
+   "role": "methodological caveat (reverse inference)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/0963721417737877",
+   "why": "Open-access short review"
+  },
+  {
+   "doi": "10.1523/jneurosci.1633-16.2017",
+   "why": "Open-access crowdfunding study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "Sample sizes in Berns & Moore (2012) and Falk et al. (2012) are small: confirm from full text before quoting",
+   "Search for a meta-analysis of neuroforecasting accuracy (none found; review by Yao & Wang 2024 in Journal of Consumer Behaviour seen but not checked)",
+   "Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together."
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

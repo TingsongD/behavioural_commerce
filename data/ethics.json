@@ -1,0 +1,608 @@
+{
+  "disclaimer": "This is not legal advice. Regulatory statements were checked on the date shown using web search (news, law-firm and some official sources); official texts could not be opened from this session. Laws change frequently: confirm with official sources or a qualified lawyer before relying on any item.",
+  "checked": "2026-11-11",
+  "note_on_date": "Coordinator requested checked = 2026-11-10; web checks were actually run on 2026-11-11.",
+  "research": [
+    {
+      "apa": "Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & Narayanan, A. (2019). Dark Patterns at Scale. Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), 1–32. https://doi.org/10.1145/3359183",
+      "doi": "10.1145/3359183",
+      "retracted": false,
+      "open_access_url": "https://lirias.kuleuven.be/handle/123456789/659030",
+      "verified_by_tool": true,
+      "design": "Automated crawl and expert review of shopping websites",
+      "verified_findings": [
+        "Analysed ~53K product pages from ~11K shopping websites and found 1,818 dark-pattern instances representing 15 types in 7 broader categories.",
+        "Found 183 websites engaging in deceptive practices and 22 third-party entities offering dark patterns as a turnkey solution."
+      ],
+      "provenance": "verified-abstract"
+    },
+    {
+      "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006",
+      "doi": "10.1093/jla/laaa006",
+      "retracted": false,
+      "open_access_url": "https://academic.oup.com/jla/article-pdf/13/1/43/36669915/laaa006.pdf",
+      "verified_by_tool": true,
+      "design": "Two large-scale experiments with representative samples of US consumers",
+      "verified_findings": [
+        "Users exposed to mild dark patterns were more than twice as likely to sign up for a dubious service as controls; aggressive dark patterns made them almost four times as likely.",
+        "Aggressive dark patterns produced consumer backlash; mild ones did not.",
+        "Less educated participants were significantly more susceptible to mild dark patterns.",
+        "Hidden information, trick questions and obstruction were particularly effective; loaded language and bandwagon cues worked moderately; \"must act now\" messages did not increase purchase.",
+        "Where dark patterns were used, the price of the service became immaterial to sign-up."
+      ],
+      "provenance": "verified-abstract"
+    },
+    {
+      "apa": "Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., & Toombs, A. L. (2018). The Dark (Patterns) Side of UX Design. Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems, 1–14. https://doi.org/10.1145/3173574.3174108",
+      "doi": "10.1145/3173574.3174108",
+      "retracted": false,
+      "open_access_url": "https://dl.acm.org/doi/pdf/10.1145/3173574.3174108",
+      "verified_by_tool": true,
+      "design": "Qualitative content analysis of practitioner-collected examples",
+      "verified_findings": [
+        "Content analysis of a corpus of practitioner-identified dark-pattern examples revealed a wide range of ethical issues conflated under the term \"dark patterns\"."
+      ],
+      "provenance": "verified-abstract",
+      "note": "Gray et al. (2018) is the widely used five-category taxonomy (nagging, obstruction, sneaking, interface interference, forced action); that taxonomy detail is unverified-memory, not in the abstract."
+    },
+    {
+      "apa": "Gray, C. M., Chamorro, L. S., Obi, I., & Duane, J. (2023). Mapping the Landscape of Dark Patterns Scholarship: A Systematic Literature Review. Designing Interactive Systems Conference, 188–193. https://doi.org/10.1145/3563703.3596635",
+      "doi": "10.1145/3563703.3596635",
+      "retracted": false,
+      "open_access_url": "https://dl.acm.org/doi/pdf/10.1145/3563703.3596635",
+      "verified_by_tool": true,
+      "design": "Systematic literature review",
+      "verified_findings": [
+        "Systematic review of 79 empirical dark-patterns papers (2014–2022) characterising context, presence, impact and methods."
+      ],
+      "provenance": "verified-abstract"
+    },
+    {
+      "apa": "Gray, C. M., Santos, C. T., Bielova, N., & Mildner, T. (2024). An Ontology of Dark Patterns Knowledge: Foundations, Definitions, and a Pathway for Shared Knowledge-Building. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–22. https://doi.org/10.1145/3613904.3642436",
+      "doi": "10.1145/3613904.3642436",
+      "retracted": false,
+      "open_access_url": "https://arxiv.org/pdf/2309.09640",
+      "verified_by_tool": true,
+      "design": "Ontology / taxonomy synthesis",
+      "verified_findings": [
+        "Harmonises ten regulatory and academic taxonomies into a three-level ontology with standardized definitions for 64 dark-pattern types."
+      ],
+      "provenance": "verified-abstract"
+    },
+    {
+      "apa": "Mathur, A., Kshirsagar, M., & Mayer, J. (2021). What Makes a Dark Pattern.. Dark?. Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems, 1–18. https://doi.org/10.1145/3411764.3445610",
+      "doi": "10.1145/3411764.3445610",
+      "retracted": false,
+      "open_access_url": "https://arxiv.org/pdf/2101.04843",
+      "verified_by_tool": true,
+      "design": "Conceptual review",
+      "verified_findings": [
+        "Argues the dark-patterns literature has been mainly descriptive and lacks a conceptual foundation for what makes a design a dark pattern."
+      ],
+      "provenance": "verified-abstract"
+    },
+    {
+      "apa": "Geronimo, L. D., Braz, L., Fregnan, E., Palomba, F., & Bacchelli, A. (2020). UI Dark Patterns and Where to Find Them. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–14. https://doi.org/10.1145/3313831.3376600",
+      "doi": "10.1145/3313831.3376600",
+      "retracted": false,
+      "open_access_url": "https://dl.acm.org/doi/pdf/10.1145/3313831.3376600",
+      "verified_by_tool": true,
+      "design": "App audit plus online experiment",
+      "verified_findings": [
+        "95% of 240 popular mobile apps contained one or more dark patterns; on average at least seven types per app.",
+        "In an online experiment (589 users) most users did not recognise dark patterns, but did better when informed."
+      ],
+      "provenance": "verified-abstract"
+    },
+    {
+      "apa": "OECD. (2022). Dark commercial patterns (OECD Digital Economy Papers). OECD Publishing. https://doi.org/10.1787/44f5e846-en",
+      "doi": "10.1787/44f5e846-en",
+      "retracted": false,
+      "open_access_url": "https://www.oecd-ilibrary.org/deliver/44f5e846-en.pdf?itemId=%2Fcontent%2Fpaper%2F44f5e846-en&mimeType=pdf",
+      "verified_by_tool": true,
+      "design": "Policy report (OECD Digital Economy Papers No. 336 — number unverified)",
+      "verified_findings": [
+        "Proposes a working definition of dark commercial patterns and sets out evidence on prevalence, effectiveness and harms, plus policy responses."
+      ],
+      "provenance": "verified-abstract",
+      "note": "Report, not peer-reviewed (Tier 2). Number of the paper in series not verified."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Fake scarcity / fake low-stock messages",
+      "abused_principle_ids": [
+        "INF-06"
+      ],
+      "ethical_alternative": "Real inventory counts only",
+      "research_support": [
+        {
+          "doi": "10.1145/3359183",
+          "apa": "Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & Narayanan, A. (2019). Dark Patterns at Scale. Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), 1–32. https://doi.org/10.1145/3359183",
+          "supports": "Scarcity-type messages (low-stock / high-demand) are among the dark-pattern types catalogued on shopping sites; the specific type list is not in the abstract.",
+          "provenance": "unverified-memory",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Fake countdown timers",
+      "abused_principle_ids": [
+        "TIM-03"
+      ],
+      "ethical_alternative": "Real deadlines",
+      "research_support": [
+        {
+          "doi": "10.1093/jla/laaa006",
+          "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006",
+          "supports": "\"Must act now\" urgency messages did not make consumers more likely to buy a costly service in Luguri & Strahilevitz Study 2.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        },
+        {
+          "doi": "10.1145/3359183",
+          "apa": "Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & Narayanan, A. (2019). Dark Patterns at Scale. Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), 1–32. https://doi.org/10.1145/3359183",
+          "supports": "Countdown timers catalogued as a dark-pattern type; detail not in abstract.",
+          "provenance": "unverified-memory",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Fake social proof (\"Jane just bought…\" fabricated)",
+      "abused_principle_ids": [
+        "INF-03"
+      ],
+      "ethical_alternative": "Real, verifiable activity",
+      "research_support": [
+        {
+          "doi": "10.1093/jla/laaa006",
+          "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006",
+          "supports": "Bandwagon-effect dark patterns worked moderately well.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Fake or incentivised-only-positive reviews",
+      "abused_principle_ids": [
+        "SOC-07"
+      ],
+      "ethical_alternative": "Verified reviews; disclose incentives",
+      "research_support": [
+        {
+          "doi": "10.1287/mnsc.2015.2304",
+          "apa": "Luca, M., & Zervas, G. (2016). Fake It Till You Make It: Reputation, Competition, and Yelp Review Fraud. Management Science, 62(12), 3412–3427. https://doi.org/10.1287/mnsc.2015.2304",
+          "supports": "About 16% of Yelp restaurant reviews were filtered as suspicious; review fraud is more likely when a restaurant's reputation is weak or competition increases.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Confirmshaming (\"No thanks, I hate saving money\")",
+      "abused_principle_ids": [
+        "VAL-01",
+        "INF-02"
+      ],
+      "ethical_alternative": "Neutral decline text",
+      "research_support": [
+        {
+          "doi": "10.1093/jla/laaa006",
+          "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006",
+          "supports": "Loaded-language dark patterns (the category that includes confirmshaming) worked moderately well; mapping confirmshaming to \"loaded language\" is editorial.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Sneak into basket / pre-ticked paid add-ons",
+      "abused_principle_ids": [
+        "CHO-01"
+      ],
+      "ethical_alternative": "Opt-in for paid extras",
+      "research_support": [
+        {
+          "doi": "10.1126/science.1091721",
+          "apa": "Johnson, E. J., & Goldstein, D. (2003). Do Defaults Save Lives?. Science, 302(5649), 1338–1339. https://doi.org/10.1126/science.1091721",
+          "supports": "Defaults produce large effects on choice (organ-donation data); general evidence for the power of pre-set options, not a test of add-ons.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        },
+        {
+          "doi": "10.1145/3359183",
+          "apa": "Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & Narayanan, A. (2019). Dark Patterns at Scale. Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), 1–32. https://doi.org/10.1145/3359183",
+          "supports": "Sneak-into-basket catalogued as a dark-pattern type; detail not in abstract.",
+          "provenance": "unverified-memory",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Drip pricing / hidden fees",
+      "abused_principle_ids": [
+        "PRC-13",
+        "PRC-14"
+      ],
+      "ethical_alternative": "All-in pricing from the start",
+      "research_support": [
+        {
+          "doi": "10.1287/mksc.2020.1261",
+          "apa": "Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price Salience and Product Choice. Marketing Science, 40(4), 619–636. https://doi.org/10.1287/mksc.2020.1261",
+          "supports": "Large StubHub field experiment: disclosing fees upfront reduced both the quantity and quality of purchases (i.e., hiding fees increases spending).",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        },
+        {
+          "doi": "10.1093/jla/laaa006",
+          "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006",
+          "supports": "Hidden-information dark patterns were particularly effective.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Roach motel / hard to cancel",
+      "abused_principle_ids": [
+        "CHO-04",
+        "CHO-05",
+        "VAL-05"
+      ],
+      "ethical_alternative": "Cancel as easy as sign-up",
+      "research_support": [
+        {
+          "doi": "10.1093/jla/laaa006",
+          "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006",
+          "supports": "Obstruction strategies were particularly likely to manipulate consumers successfully.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Forced continuity (silent trial-to-paid)",
+      "abused_principle_ids": [
+        "RET-09"
+      ],
+      "ethical_alternative": "Reminder before charge",
+      "research_support": [],
+      "research_gap": "No Tier 1 study verified this session; RET-09 record may supply one."
+    },
+    {
+      "pattern": "Nagging",
+      "abused_principle_ids": [
+        "HEU-15"
+      ],
+      "ethical_alternative": "Respect \"no\"",
+      "research_support": [],
+      "research_gap": "No Tier 1 study verified this session. v0.1 linked nagging to \"mere exposure, attrition\"; the attrition mechanism has no principle ID."
+    },
+    {
+      "pattern": "Trick questions / double negatives",
+      "abused_principle_ids": [
+        "VAL-08",
+        "ATT-05"
+      ],
+      "ethical_alternative": "Plain language",
+      "research_support": [
+        {
+          "doi": "10.1093/jla/laaa006",
+          "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006",
+          "supports": "Trick-question dark patterns were particularly effective.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Disguised ads",
+      "abused_principle_ids": [
+        "PER-03"
+      ],
+      "ethical_alternative": "Clear labels",
+      "research_support": [
+        {
+          "doi": "10.1080/00913367.2015.1115380",
+          "apa": "Wojdynski, B. W., & Evans, N. J. (2016). Going Native: Effects of Disclosure Position and Language on the Recognition and Evaluation of Online Native Advertising. Journal of Advertising, 45(2), 157–168. https://doi.org/10.1080/00913367.2015.1115380",
+          "supports": "Middle/bottom disclosure positions and the words \"advertising\" or \"sponsored\" increased recognition of native ads; recognition generally led to more negative evaluations.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Bait-and-switch / low-ball",
+      "abused_principle_ids": [
+        "CMP-03"
+      ],
+      "ethical_alternative": "Honour the advertised offer",
+      "research_support": [],
+      "research_gap": "No dark-pattern-specific Tier 1 study verified this session; see CMP-03 record."
+    },
+    {
+      "pattern": "Privacy zuckering (manipulative consent / data-sharing defaults)",
+      "abused_principle_ids": [
+        "CHO-01"
+      ],
+      "ethical_alternative": "Privacy-protective defaults",
+      "research_support": [
+        {
+          "doi": "10.1145/3313831.3376321",
+          "apa": "Nouwens, M., Liccardi, I., Veale, M., Karger, D., & Kagal, L. (2020). Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–13. https://doi.org/10.1145/3313831.3376321",
+          "supports": "Only 11.8% of consent pop-ups on top UK sites met minimal EU-law requirements; removing the opt-out button from the first page increased consent by 22–23 percentage points.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        },
+        {
+          "doi": "10.1145/3319535.3354212",
+          "apa": "Utz, C., Degeling, M., Fahl, S., Schaub, F., & Holz, T. (2019). (Un)informed Consent. Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security, 973–990. https://doi.org/10.1145/3319535.3354212",
+          "supports": "Experiments with >80,000 users showed nudging in consent notices has a large effect on choices.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    },
+    {
+      "pattern": "Pressured selling via manipulative gamification (e.g., paid loot boxes)",
+      "abused_principle_ids": [
+        "MOT-07",
+        "MOT-19"
+      ],
+      "ethical_alternative": "Transparent odds; age gates",
+      "research_support": [
+        {
+          "doi": "10.1371/journal.pone.0206767",
+          "apa": "Zendle, D., & Cairns, P. (2018). Video game loot boxes are linked to problem gambling: Results of a large-scale survey. PLOS ONE, 13(11), e0206767. https://doi.org/10.1371/journal.pone.0206767",
+          "supports": "Survey (n = 7,422): loot-box spending linked to problem-gambling severity (η² = 0.054), more than other in-game spending (η² = 0.004); correlational, direction unclear.",
+          "provenance": "verified-abstract",
+          "retracted": false,
+          "verified_by_tool": true
+        }
+      ]
+    }
+  ],
+  "regulation": [
+    {
+      "jurisdiction": "EU",
+      "instrument": "Unfair Commercial Practices Directive 2005/29/EC + Commission guidance on its interpretation (2021), incl. dark patterns",
+      "status": "In force (Directive since 2005; guidance published Dec 2021)",
+      "effective_date": "Guidance: December 2021 (date unverified)",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2005/29/oj",
+      "source_type": "official (URL is the official text; the page itself could not be fetched from this session — network blocked — facts confirmed via search results)",
+      "verification": "unverified",
+      "checked": "2026-11-11",
+      "notes": "The existence and dark-pattern content of the 2021 guidance was not confirmed in this session."
+    },
+    {
+      "jurisdiction": "EU",
+      "instrument": "Omnibus (\"Better Enforcement and Modernisation\") Directive (EU) 2019/2161: price-reduction announcements must use the lowest price in the prior ≥30 days; bans fake reviews and requires reasonable steps to verify reviews",
+      "status": "In force; national rules applicable",
+      "effective_date": "2022-05-28 (application of national transposing measures); entry into force of the Directive 2020-01-07",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2019/2161/oj",
+      "source_type": "official (URL is the official text; the page itself could not be fetched from this session — network blocked — facts confirmed via search results)",
+      "verification": "verified (secondary sources)",
+      "checked": "2026-11-11",
+      "secondary_sources": [
+        "https://www.mondaq.com/uk/dodd-frank-consumer-protection-act/1197348/european-commission-publishes-revised-guidance-on-the-omnibus-directive"
+      ]
+    },
+    {
+      "jurisdiction": "EU",
+      "instrument": "Consumer Rights Directive 2011/83/EU Art. 22: no pre-ticked boxes for additional payments",
+      "status": "In force",
+      "effective_date": "2014-06-13 (from memory)",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2011/83/oj",
+      "source_type": "official (URL is the official text; the page itself could not be fetched from this session — network blocked — facts confirmed via search results)",
+      "verification": "unverified",
+      "checked": "2026-11-11",
+      "notes": "Not re-checked in this session."
+    },
+    {
+      "jurisdiction": "EU",
+      "instrument": "Digital Services Act, Regulation (EU) 2022/2065, Art. 25: online platforms must not design interfaces that deceive, manipulate or materially impair users' free and informed decisions; does not apply to practices covered by the UCPD or GDPR",
+      "status": "In force",
+      "effective_date": "2024-02-17 for platforms generally (date unverified this session; earlier for very large platforms)",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+      "source_type": "official (URL is the official text; the page itself could not be fetched from this session — network blocked — facts confirmed via search results)",
+      "verification": "partly verified: content and scope (platforms only; UCPD/GDPR carve-out) confirmed via secondary/academic sources; application date unverified",
+      "checked": "2026-11-11",
+      "secondary_sources": [
+        "https://www.springlex.eu/en/packages/dsa/dsa-regulation/article-25/"
+      ],
+      "notes": "Art. 25 covers online platforms only, not all traders (a gap the Digital Fairness Act is meant to fill)."
+    },
+    {
+      "jurisdiction": "EU",
+      "instrument": "GDPR / ePrivacy consent rules applied to cookie banners and consent design",
+      "status": "In force",
+      "effective_date": "GDPR: 2018-05-25 (from memory)",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "source_type": "official (URL is the official text; the page itself could not be fetched from this session — network blocked — facts confirmed via search results)",
+      "verification": "unverified",
+      "checked": "2026-11-11",
+      "notes": "Not re-checked in this session."
+    },
+    {
+      "jurisdiction": "EU",
+      "instrument": "Digital Fairness Act (proposed): would add dark patterns, addictive design, subscription traps (e.g., an easy \"terminate the contract here\" button, explicit consent before free trials convert), personalised pricing and influencer marketing to EU consumer law",
+      "status": "Commission proposal reported as scheduled for presentation on 2026-11-11 (MLex, 9 Nov 2026); adoption of the proposal NOT confirmed as of check. Contents known only from leaked drafts. Must then pass Parliament and Council; one law firm does not expect it in force before end-2028.",
+      "effective_date": "Not yet adopted",
+      "source_url": "https://commission.europa.eu/",
+      "source_type": "placeholder (Commission homepage; specific press release not found)",
+      "verification": "unverified (status) — reported by reputable trade press (MLex, Euronews via search snippets); official Commission page not reachable from this session",
+      "checked": "2026-11-11",
+      "secondary_sources": [
+        "https://www.mlex.com/mlex/articles/2546584",
+        "https://cms.law/en/aut/legal-updates/inside-the-eu-s-planned-digital-fairness-act-digital-design-subscription-traps-and-influencer-marketing",
+        "https://www.sidley.com/en/insights/newsupdates/2025/07/eu-consults-on-digital-fairness-act-big-changes-ahead-for-consumer-facing-platforms"
+      ],
+      "notes": "v0.1 said \"in consultation\". Consultation ran mid-2025 (Sidley, Lewis Silkin, July 2025); by 2026-11-11 the proposal was due to be presented. Re-check the Commission press corner before publication."
+    },
+    {
+      "jurisdiction": "UK",
+      "instrument": "Digital Markets, Competition and Consumers Act 2024 (Part 4, consumer protection): CMA direct enforcement and fining powers; replaces the Consumer Protection from Unfair Trading Regulations 2008; bans fake reviews (and concealing incentivised reviews); requires mandatory fees to be included in headline prices (drip pricing)",
+      "status": "In force",
+      "effective_date": "2025-04-06 (Commencement No. 2 Regulations 2025, SI 2025/272)",
+      "source_url": "https://www.legislation.gov.uk/uksi/2025/272/contents",
+      "source_type": "official (URL is the official text; the page itself could not be fetched from this session — network blocked — facts confirmed via search results)",
+      "verification": "verified (multiple law-firm sources)",
+      "checked": "2026-11-11",
+      "secondary_sources": [
+        "https://cms.law/en/gbr/legal-updates/the-dmcc-act-consumer-elements-come-into-force-from-6-april-2025",
+        "https://www.cooley.com/news/insight/2025/2025-04-14-new-uk-consumer-law-regime-comes-into-force"
+      ],
+      "notes": "CMA gave a ~3-month grace period on fake reviews and said it would initially act only on clear drip-pricing breaches pending final guidance."
+    },
+    {
+      "jurisdiction": "UK",
+      "instrument": "DMCC Act 2024 subscription contracts regime (reminders, easy exit, cooling-off)",
+      "status": "Not yet in force. Government announced (9–10 Aug 2026) that it will apply from January 2027 (reported as 1 January 2027), brought forward from spring 2027; secondary legislation/guidance still awaited as of Oct 2026.",
+      "effective_date": "2027-01-01 (announced; reported by law firms)",
+      "source_url": "https://www.gov.uk/",
+      "source_type": "placeholder (gov.uk; specific page \"PM starts roll out of everyday fixes on the cost of living\" not fetched)",
+      "verification": "verified (secondary sources); official gov.uk announcement not fetched",
+      "checked": "2026-11-11",
+      "secondary_sources": [
+        "https://www.stephensonharwood.com/insights/subscription-reforms-brought-forward-to-january-2027-is-your-business-ready/",
+        "https://connectontech.bakermckenzie.com/uk-government-accelerates-dmcca-subscription-reforms-to-january-2027/",
+        "https://dwfgroup.com/en/news-and-insights/insights/2026/10/dmcca-subscription-contracts-regime-preparing-for-the-new-restrictions"
+      ],
+      "notes": "v0.1 said subscription rules were \"being phased in\"; in fact none were in force as of check."
+    },
+    {
+      "jurisdiction": "US",
+      "instrument": "FTC Act §5 (unfair or deceptive acts or practices)",
+      "status": "In force",
+      "effective_date": "1914 / amended 1938 (from memory)",
+      "source_url": "https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act",
+      "source_type": "official (URL is the official text; the page itself could not be fetched from this session — network blocked — facts confirmed via search results)",
+      "verification": "unverified",
+      "checked": "2026-11-11",
+      "notes": "General background; not re-checked."
+    },
+    {
+      "jurisdiction": "US",
+      "instrument": "FTC staff report \"Bringing Dark Patterns to Light\"",
+      "status": "Published",
+      "effective_date": "2022-09 (from memory)",
+      "source_url": "https://www.ftc.gov/",
+      "source_type": "placeholder",
+      "verification": "unverified",
+      "checked": "2026-11-11",
+      "notes": "Not re-checked in this session."
+    },
+    {
+      "jurisdiction": "US",
+      "instrument": "FTC Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465 (bans fake/AI-generated reviews, buying reviews, certain review suppression, fake social-media indicators)",
+      "status": "In force",
+      "effective_date": "2024-10-21 (published 89 FR 68034, 2024-08-22)",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm",
+      "source_type": "secondary",
+      "verification": "verified (Federal Register via search result)",
+      "checked": "2026-11-11"
+    },
+    {
+      "jurisdiction": "US",
+      "instrument": "FTC Rule on Unfair or Deceptive Fees, 16 CFR Part 464 (total price incl. mandatory fees shown upfront for live-event tickets and short-term lodging)",
+      "status": "In force (no repeal or amendment found as of check)",
+      "effective_date": "2025-05-12",
+      "source_url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
+      "source_type": "secondary",
+      "verification": "verified (FTC page and secondary sources via search)",
+      "checked": "2026-11-11"
+    },
+    {
+      "jurisdiction": "US",
+      "instrument": "FTC amended Negative Option Rule (\"click-to-cancel\", 2024)",
+      "status": "Vacated in its entirety by the 8th Circuit on 2025-07-08 (procedural grounds), days before its 2025-07-14 compliance date. FTC then restored the pre-2024 Prenotification Negative Option Rule (reported effective 2026-02-12, 91 FR 6507) and issued a new ANPRM (announced 2026-03-11, published 2026-03-13). No proposed or final rule found as of check.",
+      "effective_date": "N/A (vacated); new rulemaking at ANPRM stage",
+      "source_url": "https://www.federalregister.gov/",
+      "source_type": "placeholder (Federal Register; specific notices not fetched)",
+      "verification": "verified (multiple law-firm sources); Federal Register citations unverified",
+      "checked": "2026-11-11",
+      "secondary_sources": [
+        "https://www.cov.com/en/news-and-insights/insights/2026/03/ftc-launches-new-rulemaking-on-the-negative-option-rule",
+        "https://www.cooley.com/news/insight/2026/2026-03-19-ftc-issues-new-advance-notice-of-proposed-rulemaking-on-negative-option-marketing",
+        "https://www.gtlaw.com/en/insights/2025/7/eighth-circuit-vacates-ftcs-click-to-cancel-rule"
+      ],
+      "notes": "v0.1 statement (vacated July 2025) is correct but now incomplete: rulemaking was restarted in March 2026."
+    },
+    {
+      "jurisdiction": "US",
+      "instrument": "Restore Online Shoppers' Confidence Act (ROSCA)",
+      "status": "In force",
+      "effective_date": "2010 (from memory)",
+      "source_url": "https://www.ftc.gov/",
+      "source_type": "placeholder",
+      "verification": "unverified",
+      "checked": "2026-11-11",
+      "notes": "Not re-checked; secondary sources note FTC continues negative-option enforcement under Section 5."
+    },
+    {
+      "jurisdiction": "US (California)",
+      "instrument": "Automatic Renewal Law as amended by AB 2863 (express affirmative consent; click-to-cancel online; annual reminders; notice of price changes)",
+      "status": "In force",
+      "effective_date": "2025-07-01 (applies to contracts entered, amended or extended on/after this date)",
+      "source_url": "https://leginfo.legislature.ca.gov/",
+      "source_type": "placeholder (California legislature site; bill page not fetched)",
+      "verification": "verified (secondary sources)",
+      "checked": "2026-11-11",
+      "secondary_sources": [
+        "https://dwt.com/insights/2024/10/ab-2863-updates-california-automatic-renewal-law"
+      ],
+      "notes": "More than half of US states have automatic-renewal laws (secondary source)."
+    },
+    {
+      "jurisdiction": "US (California)",
+      "instrument": "CCPA as amended by CPRA: agreement obtained through dark patterns is not consent (Civ. Code §1798.140(h)); dark pattern defined in §1798.140(l); regulations 11 CCR §7004",
+      "status": "In force",
+      "effective_date": "2023-01-01 (CPRA operative date, from memory)",
+      "source_url": "https://www.cppa.ca.gov/pdf/enfadvisory202402.pdf",
+      "source_type": "official (CPPA)",
+      "verification": "verified (CPPA enforcement advisory and statute summaries via search); subsection letters unverified",
+      "checked": "2026-11-11"
+    },
+    {
+      "jurisdiction": "Belgium",
+      "instrument": "Belgian Gaming Commission finding (2018) that paid loot boxes in certain games are illegal gambling",
+      "status": "Ruling reported 2018; current enforcement status unverified",
+      "effective_date": "2018",
+      "source_url": "https://www.gamingcommission.be/",
+      "source_type": "placeholder (regulator homepage)",
+      "verification": "partly verified (news reports 2018); current status unverified",
+      "checked": "2026-11-11",
+      "secondary_sources": [
+        "https://gamedeveloper.com/business/belgian-gaming-commission-declares-loot-boxes-illegal"
+      ]
+    }
+  ],
+  "house_rule": {
+    "text": "Use behavioural principles to reduce friction and confusion for the customer's own goals, never to create false beliefs or exploit inattention. Thaler's test: be transparent and never misleading, make opting out easy, and believe the behaviour you encourage improves the person's welfare.",
+    "provenance": "editorial (Thaler attribution unverified-memory)"
+  },
+  "v01_corrections": [
+    "UK subscription rules were not \"being phased in\"; none were in force as of 2026-11-11 (announced start January 2027).",
+    "FTC click-to-cancel: vacatur (July 2025) correct, but FTC restored the old rule and opened a new ANPRM in March 2026.",
+    "EU Digital Fairness Act moved beyond consultation; proposal reportedly scheduled for 2026-11-11 (unconfirmed).",
+    "DSA Art. 25 applies only to online platforms and excludes practices covered by UCPD/GDPR.",
+    "Luguri & Strahilevitz: \"must act now\" (urgency) messages did not raise purchases, so fake timers are not supported by that study as an effective tactic."
+  ]
+}

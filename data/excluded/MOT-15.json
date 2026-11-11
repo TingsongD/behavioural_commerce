@@ -1,0 +1,21 @@
+{
+ "id": "MOT-15",
+ "term": "Fogg Behavior Model (B = MAP)",
+ "decision": "excluded",
+ "reason": "Origin is a Persuasive Technology conference paper (Fogg 2009, 10.1145/1541948.1541999, checked with oa.py; a conceptual model with no empirical test in the paper). No Tier 1 study was found that tests the model's distinctive claim (behaviour occurs only when motivation, ability and a prompt converge at the same moment, versus alternatives such as COM-B). What exists are applications: a cross-sectional survey using FBM-based measures (Agha et al. 2024, Vaccines, 10.3390/vaccines12010084: motivation and ability associated with HPV vaccination intention) and FBM-informed health interventions summarised in a scoping review of six studies (Duarte-Anselmi et al. 2025, BMC Public Health, 10.1186/s12889-025-24525-y), which itself calls for more methodological rigour and comparison with other models. These show that interventions designed with the framework can work, not that the model is correct. Admit later only if a test of the convergence/threshold claim is found.",
+ "searched": [
+  "Fogg behavior model motivation ability prompt empirical test",
+  "Fogg behavior model B=MAP evaluation",
+  "oa.py check 10.1145/1541948.1541999 (Fogg 2009)",
+  "oa.py check 10.3390/vaccines12010084 (Agha et al. 2024)",
+  "oa.py check 10.1186/s12889-025-24525-y (Duarte-Anselmi et al. 2025 scoping review)"
+ ],
+ "candidate_sources_found": [
+  {"doi": "10.1145/1541948.1541999", "note": "Fogg (2009) origin; conference proceedings, conceptual"},
+  {"doi": "10.3390/vaccines12010084", "note": "Cross-sectional application in an MDPI journal; does not test the convergence claim"},
+  {"doi": "10.1186/s12889-025-24525-y", "note": "Scoping review of six FBM-informed health interventions"}
+ ],
+ "covered_by": ["MOT-14", "MOT-13"],
+ "reviewer_note": "Borderline: a human reviewer may decide that FBM-informed intervention trials count as 'tested'. If so, the scoping review's six studies need full-text checks before any record is written.",
+ "checked": "2026-11-11"
+}

@@ -1,0 +1,247 @@
+{
+ "id": "ATT-19",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Hearing Your Own Name",
+  "display_subtitle": "Why your name cuts through the noise",
+  "scientific_name": "Cocktail-party effect (attention capture by personally relevant cues)",
+  "aliases": [
+   "cocktail party phenomenon",
+   "own-name effect",
+   "personal relevance"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & perception",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-20",
+    "name": "Self-reference effect",
+    "relationship": "Self-relevant information is also remembered better."
+   },
+   {
+    "id": "CHO-02",
+    "name": "Smart / personalised defaults",
+    "relationship": "Another form of personalisation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Even when we tune out a conversation, our own name can occasionally break through.",
+  "plain_definition": "At a noisy party you can follow one conversation and ignore the rest, yet sometimes you hear your name from across the room. Personally relevant cues can grab attention, though less often than the legend suggests. In email marketing, simply adding the recipient's name to the subject line raised open rates.",
+  "technical_definition": "Selective auditory attention to one message among several (Cherry, 1953), and the occasional capture of attention by highly personally relevant content, such as one's own name, in an unattended channel (Moray, 1959).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "We can filter out unattended speech, but the filter is not complete for very important signals. Wood & Cowan (1995) found that people who noticed their name in an ignored channel showed attention shifts right after it, suggesting they briefly monitored that channel.",
+  "sources": [
+   "10.1121/1.1907229",
+   "10.1037/0278-7393.21.1.255"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/17470215908416289",
+  "headline": "Your name in the other ear",
+  "who_when": "Neville Moray, Quarterly Journal of Experimental Psychology, 1959",
+  "what_they_did": "Participants repeated aloud (shadowed) a message in one ear while another message played in the other ear.",
+  "what_they_found": [
+   "People could report almost none of the content of the rejected message.",
+   "Even a short list of words repeated many times left no trace on a recognition test."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The own-name finding is commonly attributed to Moray (1959) but is not in the abstract; confirm in the full text."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1121/1.1907229",
+   "short_name": "Two speakers, two ears",
+   "who_when": "Cherry, Journal of the Acoustical Society of America, 1953",
+   "setting": "Laboratory listening",
+   "design": "Objective experiments presenting two speech messages",
+   "finding": "Studied how listeners separate and recognise one message among two, using continuous speech.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The origin of the \"cocktail party problem\"."
+  },
+  {
+   "doi": "10.1037/0278-7393.21.1.255",
+   "short_name": "The legend, re-tested",
+   "who_when": "Wood & Cowan, JEP: Learning, Memory, and Cognition, 1995",
+   "setting": "Dichotic listening with 34 undergraduates",
+   "design": "Direct replication with improved controls",
+   "finding": "Only 34.6% of participants recalled hearing their name in the ignored channel; only they showed attention shifts, lasting about two items after the name.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Your name breaks through for only about a third of people."
+  },
+  {
+   "doi": "10.1287/mksc.2017.1066",
+   "short_name": "Your name in the subject line",
+   "who_when": "Sahni, Wheeler & Chintagunta, Marketing Science, 2018",
+   "setting": "Email marketing for three companies",
+   "design": "Randomised field experiments with millions of recipients",
+   "finding": "Adding the recipient's name to the subject line raised the probability of opening by 20% (9.05% to 10.80%), sales leads by 31% (0.39% to 0.51%), and cut unsubscribes by 17% (1.2% to 1.0%).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Personal cues work in real marketing, though the mechanism here is extra processing effort, not necessarily the cocktail-party effect itself."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Only 34.6% of participants recalled hearing their own name in an ignored audio channel",
+   "doi": "10.1037/0278-7393.21.1.255",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Adding the recipient's name to an email subject line raised opens by 20% (from 9.05% to 10.80%)",
+   "doi": "10.1287/mksc.2017.1066",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "The same personalisation increased sales leads by 31% and reduced unsubscribes by 17%",
+   "doi": "10.1287/mksc.2017.1066",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The cue is one's own name",
+    "doi": "10.1037/0278-7393.21.1.255",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Email subject lines in marketing campaigns",
+    "doi": "10.1287/mksc.2017.1066",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Most listeners (about two-thirds) did not notice their name in the ignored channel",
+    "doi": "10.1037/0278-7393.21.1.255",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Everyone always hears their own name across a noisy room.",
+   "reality": "In a controlled replication only about a third of people noticed their name in the ignored channel.",
+   "doi": "10.1037/0278-7393.21.1.255",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Turning your head when someone across a café says your name",
+   "Opening an email because your name is in the subject line"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Personalising email subject lines with the recipient's name (Sahni et al., 2018)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Remember that your name in a subject line is automated: it says nothing about relevance to you."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Using a customer's name is lawful with appropriate data-protection consent; it is not deceptive in itself.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies (Moray, 1959; Wood & Cowan, 1995 replication) plus large randomised field experiments in marketing (Sahni et al., 2018). The field evidence comes from one research team, so not counted as Route 2.",
+  "grade_for_readers": "The attention-capture effect is real but smaller than the legend; personalised subject lines reliably raise email opens in field tests.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1037/0278-7393.21.1.255"
+  ],
+  "open_questions": [
+   "Does name personalisation keep working as consumers get used to it?",
+   "Is the email effect driven by attention capture or by greater processing effort?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1121/1.1907229",
+   "apa": "Cherry, E. C. (1953). Some Experiments on the Recognition of Speech, with One and with Two Ears. The Journal of the Acoustical Society of America, 25(5), 975–979.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17470215908416289",
+   "apa": "Moray, N. (1959). Attention in Dichotic Listening: Affective Cues and the Influence of Instructions. Quarterly Journal of Experimental Psychology, 11(1), 56–60.",
+   "tier": 1,
+   "role": "origin (own name)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0278-7393.21.1.255",
+   "apa": "Wood, N., & Cowan, N. (1995). The cocktail party phenomenon revisited: How frequent are attention shifts to one's name in an irrelevant auditory channel?. Journal of Experimental Psychology: Learning, Memory, and Cognition, 21(1), 255–260.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.2017.1066",
+   "apa": "Sahni, N. S., Wheeler, S. C., & Chintagunta, P. (2018). Personalization in Email Marketing: The Role of Noninformative Advertising Content. Marketing Science, 37(2), 236–258.",
+   "tier": 1,
+   "role": "commerce field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mksc.2017.1066",
+   "why": "Open-access field experiments on personalised email"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Confirm in Moray (1959) full text that the own-name finding is reported there and with what frequency",
+   "Search for a preregistered replication of the own-name effect (search \"Röer Cowan cocktail party preregistered replication own name\" found none)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

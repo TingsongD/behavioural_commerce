@@ -1,0 +1,246 @@
+{
+ "id": "PER-15",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Power of a Precise Number",
+  "display_subtitle": "Why '47 hours' sounds more convincing than 'long-lasting'",
+  "scientific_name": "Message specificity and numerical precision",
+  "aliases": [
+   "numerical precision",
+   "specific claims",
+   "precise numbers in advertising",
+   "message quantification"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-01",
+    "name": "Charm pricing",
+    "relationship": "Another way specific numbers shape perception."
+   },
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "Precise numbers are said to be stronger anchors."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Precise figures can make a claim, and the company behind it, seem more competent, but the effect depends on the audience and has not held up everywhere.",
+  "plain_definition": "Specific, precise numbers ('reduces energy use by 23.7%') can sound more scientific than vague claims or round numbers. Experiments in green advertising found precise numbers made companies seem more competent, but only to less sceptical consumers. A large test in a public-sector setting found no precision effect at all.",
+  "technical_definition": "The proposal that specific and numerically precise claims are perceived as more informative, credible or competent than vague or round claims (Xie & Kronrod, 2012); numerical information can also change how messages are processed (Yalch & Elmore-Yalch, 1984).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Precise numbers are seen as more informative and scientific, which signals the advertiser's competence (Xie & Kronrod, 2012).",
+  "sources": [
+   "10.1080/00913367.2012.10672460"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/00913367.2012.10672460",
+  "headline": "Is the devil in the details?",
+  "who_when": "Guang-Xin Xie and Ann Kronrod, Journal of Advertising, 2012",
+  "what_they_did": "Four experiments testing how numerical precision in green advertising claims affects perceived company competence.",
+  "what_they_found": [
+   "Consumers low in advertising scepticism saw companies as more competent when shown precise numbers.",
+   "Highly sceptical consumers were less affected, unless they knew little about the topic."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.30636/jbpa.11.19",
+   "short_name": "No precision effect for citizens",
+   "who_when": "Olsen, Journal of Behavioral Public Administration, 2018",
+   "setting": "Political-administrative setting",
+   "design": "Set of experiments (n = 1,505)",
+   "finding": "No convincing evidence of a precision effect: citizens' evaluations of performance numbers were largely unaffected by roundness or precision.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The effect may not generalise."
+  },
+  {
+   "doi": "10.1086/208988",
+   "short_name": "Numbers and the route to persuasion",
+   "who_when": "Yalch & Elmore-Yalch, Journal of Consumer Research, 1984",
+   "setting": "Experiment",
+   "design": "Tested a message quantification strategy",
+   "finding": "Tested hypotheses about the effects of quantifying a message on persuasion (results not in abstract).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An early consumer study of numbers in messages."
+  },
+  {
+   "doi": "10.1177/0956797613504301",
+   "short_name": "Precision signals confidence",
+   "who_when": "Jerez-Fernandez, Angulo & Oppenheimer, Psychological Science, 2014",
+   "setting": "Lab",
+   "design": "Short report",
+   "finding": "UNVERIFIED (no abstract available): the title suggests precision is a cue to others' confidence.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A set of experiments with 1,505 people found no convincing precision effect for public-sector performance numbers",
+   "doi": "10.30636/jbpa.11.19",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumers are low in advertising scepticism, or sceptical but uninformed about the topic",
+    "doi": "10.1080/00913367.2012.10672460",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Consumers are highly sceptical and knowledgeable",
+    "doi": "10.1080/00913367.2012.10672460",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Political-administrative performance numbers",
+    "doi": "10.30636/jbpa.11.19",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Precise numbers always make claims more believable.",
+   "reality": "The effect depended on scepticism in advertising experiments and was absent in a public-sector test.",
+   "doi": [
+    "10.1080/00913367.2012.10672460",
+    "10.30636/jbpa.11.19"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Kills 99.9% of germs'",
+   "'Battery lasts up to 47 hours'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Precise performance claims in ads and on packaging (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "A precise number is not more true; ask how it was measured.",
+   "Watch for 'up to' in front of a precise figure."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Specific performance claims must be substantiated under advertising law; precision can create a false impression of rigour.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supported in Tier 1 advertising experiments (Xie & Kronrod 2012), but evidence is limited and a larger test in another domain found no effect (Olsen 2018). The v0.1 source Schindler & Yalch (2006) could not be located with oa.py.",
+  "grade_for_readers": "Some support in advertising studies, but not a reliable general rule.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.30636/jbpa.11.19"
+  ],
+  "open_questions": [
+   "Does precision raise purchases or trust in field settings?",
+   "When do precise claims backfire as 'too good to be true'?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/00913367.2012.10672460",
+   "tier": 1,
+   "role": "origin / key study",
+   "apa": "Xie, G.-X., & Kronrod, A. (2012). Is the Devil in the Details?. Journal of Advertising, 41(4), 103–117.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.30636/jbpa.11.19",
+   "tier": 1,
+   "role": "failed generalisation",
+   "apa": "Olsen, A. L. (2018). Precise performance: Do citizens rely on numerical precision as a cue of confidence?. Journal of Behavioral Public Administration, 1(1).",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/208988",
+   "tier": 1,
+   "role": "early study",
+   "apa": "Yalch, R. F., & Elmore-Yalch, R. (1984). The Effect of Numbers on the Route to Persuasion. Journal of Consumer Research, 11(1), 522.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797613504301",
+   "tier": 1,
+   "role": "related study",
+   "status": "finding unverified",
+   "apa": "Jerez-Fernandez, A., Angulo, A. N., & Oppenheimer, D. M. (2014). Show Me the Numbers. Psychological Science, 25(2), 633–635.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.30636/jbpa.11.19",
+   "why": "Open-access null result"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Locate Schindler & Yalch (2006) (v0.1 source) with oa.py resolve; not found in this session",
+   "Read Jerez-Fernandez et al. (2014) and Yalch & Elmore-Yalch (1984) full texts"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

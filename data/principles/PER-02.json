@@ -1,0 +1,218 @@
+{
+ "id": "PER-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Shortcut or Scrutiny",
+  "display_subtitle": "When we judge the messenger instead of the message",
+  "scientific_name": "Heuristic–Systematic Model",
+  "aliases": [
+   "HSM",
+   "heuristic processing",
+   "systematic processing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Persuasion",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "PER-01",
+    "name": "Elaboration Likelihood Model",
+    "relationship": "The sister model; the HSM allows both modes to run at once."
+   },
+   {
+    "id": "INF-04",
+    "name": "Authority",
+    "relationship": "Credibility is a classic heuristic cue."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We judge messages either by thinking them through or by applying quick rules like 'experts are usually right', and the two can work together, with the shortcut colouring how we read the facts.",
+  "plain_definition": "The Heuristic–Systematic Model says people process persuasive messages in two ways: systematically, by examining the content, or heuristically, by using simple rules such as 'likable people can be trusted'. Unlike some models, it allows both to happen at the same time, and a heuristic can bias how the content is read.",
+  "technical_definition": "A dual-process model in which high involvement leads recipients to process systematically, so that message-based cognitions mediate persuasion, while low involvement leads them to use heuristic decision rules (e.g. based on source cues) (Chaiken, 1980); the modes can co-occur, and heuristic cues can bias systematic processing (Chaiken & Maheswaran, 1994).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Systematic processing takes effort, so people use it only when the task matters. Otherwise they apply simple heuristics. When content is ambiguous, a heuristic such as source credibility can even steer how people interpret the arguments (Chaiken & Maheswaran, 1994).",
+  "sources": [
+   "10.1037/0022-3514.39.5.752",
+   "10.1037/0022-3514.66.3.460"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.39.5.752",
+  "headline": "Likable or logical?",
+  "who_when": "Shelly Chaiken, Journal of Personality and Social Psychology, 1980",
+  "what_they_did": "Participants read a message from a likable or unlikable communicator presenting six or two arguments, under high or low involvement.",
+  "what_they_found": [
+   "Highly involved participants changed their opinion more with six arguments, regardless of communicator likability.",
+   "Less involved participants changed more with a likable communicator, regardless of arguments.",
+   "Opinion change based on content persisted longer than change based on the source."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0022-3514.66.3.460",
+   "short_name": "Heuristics can bias scrutiny",
+   "who_when": "Chaiken & Maheswaran, Journal of Personality and Social Psychology, 1994",
+   "setting": "Lab",
+   "design": "Task importance × message strength/ambiguity × source credibility",
+   "finding": "Under low task importance, the credibility cue alone determined attitudes. Under high importance with ambiguous messages, both modes influenced attitudes and source credibility biased systematic processing.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the two modes interacting rather than competing."
+  },
+  {
+   "doi": "10.1111/hcre.12054",
+   "short_name": "Meta-analysis of the dual-process prediction",
+   "who_when": "Carpenter, Human Communication Research, 2015",
+   "setting": "Meta-analysis",
+   "design": "k = 134 tests of argument quality × processing type",
+   "finding": "Data were generally consistent with the dual-process prediction that argument quality matters more under central/systematic processing (framed in ELM terms).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Supports the shared core prediction of the ELM and HSM."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 134 tests generally supported the core dual-process prediction about argument quality",
+   "doi": "10.1111/hcre.12054",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Involvement or task importance is high, so arguments drive attitudes",
+    "doi": "10.1037/0022-3514.39.5.752",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The message is ambiguous, so heuristic cues bias systematic processing",
+    "doi": "10.1037/0022-3514.66.3.460",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Content clearly contradicts the heuristic: systematic processing then dominates",
+    "doi": "10.1037/0022-3514.66.3.460",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "You either think or you use shortcuts, never both.",
+   "reality": "Heuristic and systematic processing can jointly influence attitudes, especially with ambiguous messages.",
+   "doi": "10.1037/0022-3514.66.3.460",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Trusting a well-known brand's claims without checking",
+   "Reading reviews but being swayed by which reviewer seems most credible"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Using credible sources (experts, trusted brands) as cues alongside arguments (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "For important choices, separate who is speaking from what is being claimed."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; false claims of expertise are regulated.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting Tier 1 experiments (Chaiken 1980; Chaiken & Maheswaran 1994) and meta-analytic support for the shared dual-process prediction (Carpenter 2015, framed in ELM terms). No HSM-specific meta-analysis or field study found.",
+  "grade_for_readers": "Well-established in lab experiments.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is there a meta-analysis specific to HSM predictions (e.g. co-occurrence)?",
+   "How do heuristic cues work in online shopping?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.39.5.752",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Chaiken, S. (1980). Heuristic versus systematic information processing and the use of source versus message cues in persuasion. Journal of Personality and Social Psychology, 39(5), 752–766.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.66.3.460",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Chaiken, S., & Maheswaran, D. (1994). Heuristic processing can bias systematic processing: Effects of source credibility, argument ambiguity, and task importance on attitude judgment. Journal of Personality and Social Psychology, 66(3), 460–473.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/hcre.12054",
+   "tier": 1,
+   "role": "meta-analysis (related model)",
+   "apa": "Carpenter, C. J. (2015). A Meta-Analysis of the ELM's Argument Quality × Processing Type Predictions. Human Communication Research, 41(4), 501–534.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0022-3514.39.5.752",
+   "why": "The founding study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Confirm from full text whether Chaiken & Maheswaran (1994) used a consumer product message; if so, section could move to Commerce & marketing"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

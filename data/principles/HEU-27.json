@@ -1,0 +1,290 @@
+{
+ "id": "HEU-27",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Scope Insensitivity",
+  "display_subtitle": "Why saving 2,000 birds doesn't feel much better than saving 200",
+  "scientific_name": "Scope insensitivity",
+  "aliases": [
+   "scope neglect",
+   "embedding effect",
+   "insensitivity to scope"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Judgment & valuation",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-28",
+    "name": "Identifiable victim effect",
+    "relationship": "Both arise when feelings, not numbers, drive valuation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "How much we care, or will pay, barely changes with how much is at stake.",
+  "plain_definition": "Ask people what they would pay to save a number of animals, and the answer hardly changes whether the number is small or ten times larger. Our feelings respond to whether something is there, not to how much of it there is.",
+  "technical_definition": "Insufficient sensitivity of stated value (e.g. willingness to pay in contingent valuation) to the quantity or magnitude of the good being valued; in affect-based valuation value approximates a step function of scope (Hsee & Rottenstreich, 2004).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "When we value something by how it makes us feel, we react to an image (one oiled bird, a panda) and the feeling is about the same whatever the number. When we calculate, we become more sensitive to quantity. Another view is that people are paying for the good feeling of contributing, which does not scale with the size of the cause.",
+  "sources": [
+   "10.1037/0096-3445.133.1.23"
+  ],
+  "provenance": "unverified-memory",
+  "note": "The \"moral satisfaction\" account is from Kahneman & Knetsch (1992); no abstract available, so it is unverified-memory."
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/b978-0-444-81469-2.50009-2",
+  "headline": "2,000, 20,000 or 200,000 birds",
+  "who_when": "William Desvousges and colleagues, in Contingent Valuation: A Critical Assessment (book chapter), 1993",
+  "what_they_did": "UNVERIFIED (no abstract available). Commonly described as: people were asked what they would pay to prevent migrating birds drowning in oil ponds, with the number of birds varied between groups.",
+  "what_they_found": [
+   "UNVERIFIED: average willingness to pay was roughly the same (about $80, $78 and $88) across the three numbers of birds."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All details and figures; this widely-told story must be checked against the chapter before use."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0096-3445.133.1.23",
+   "short_name": "Music, pandas and muggers",
+   "who_when": "Hsee & Rottenstreich, Journal of Experimental Psychology: General, 2004",
+   "setting": "Laboratory valuation tasks",
+   "design": "Experiments contrasting valuation by feeling and by calculation",
+   "finding": "When people rely on feeling, they are sensitive to whether something is present but largely insensitive to how much; when they calculate, sensitivity to scope is more constant.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Emotional appeals make numbers matter less."
+  },
+  {
+   "doi": "10.1007/s10640-020-00470-9",
+   "short_name": "Oil spills in Arctic Norway",
+   "who_when": "Lopes & Kipperberg, Environmental and Resource Economics, 2020",
+   "setting": "Contingent valuation survey, oil spills of four sizes",
+   "design": "Survey analysis testing confounds",
+   "finding": "Baseline scope sensitivity was ambiguous: willingness to pay differed only between very large and small spills (NOK 1869 vs NOK 1086). Sensitivity improved after controlling for confounds such as respondents' beliefs that the good would really be delivered.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Some apparent insensitivity comes from how surveys are designed and understood, not purely from bias."
+  },
+  {
+   "doi": "10.1007/s10640-021-00577-7",
+   "short_name": "How elastic is scope?",
+   "who_when": "Dugstad, Grimsrud, Kipperberg, Lindhjem & Navrud, Environmental and Resource Economics, 2021",
+   "setting": "Review and new discrete choice experiment data",
+   "design": "Scope elasticity analysis",
+   "finding": "Scope tests are uncommon in discrete choice studies; when flexible models are used, scope sensitivity tends to be inelastic (willingness to pay rises less than proportionally with quantity).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "People do respond to scale, just much less than proportionally."
+  },
+  {
+   "doi": "10.1016/0095-0696(92)90019-s",
+   "short_name": "Buying moral satisfaction",
+   "who_when": "Kahneman & Knetsch, Journal of Environmental Economics and Management, 1992 (critique: Harrison, 1992)",
+   "setting": "Contingent valuation",
+   "design": "Survey experiments on embedding",
+   "finding": "UNVERIFIED (no abstract available). Commonly cited as showing that stated willingness to pay for public goods reflects the purchase of moral satisfaction, so it is similar for a good and a larger good that contains it.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required; Harrison (1992) published a critique in the same journal."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In a Norwegian survey, willingness to pay differed significantly only between very large and small oil spills: NOK 1869 vs NOK 1086",
+   "doi": "10.1007/s10640-020-00470-9",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Valuation is driven by feelings or vivid images",
+    "doi": "10.1037/0096-3445.133.1.23",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People calculate rather than feel",
+    "doi": "10.1037/0096-3445.133.1.23",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Surveys control for respondents' doubts about delivery and screen out confused responses",
+    "doi": "10.1007/s10640-020-00470-9",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People completely ignore numbers when they value causes.",
+   "reality": "Contingent valuation studies often find some scope sensitivity, typically inelastic, and part of the measured insensitivity reflects survey confounds.",
+   "doi": [
+    "10.1007/s10640-020-00470-9",
+    "10.1007/s10640-021-00577-7"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Feeling about as good donating to help 10 children as 1,000",
+   "Bulk packs feeling less exciting than the per-unit saving suggests"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested in these studies)",
+  "points": [
+   "Charity and cause-marketing appeals built around one vivid image rather than totals",
+   "Bundles described by one hero item rather than the full quantity"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance (partly based on Hsee & Rottenstreich, 2004)",
+  "tips": [
+   "Switch from feeling to calculating: work out the value per unit or per person helped.",
+   "When giving, compare charities by impact per pound or dollar."
+  ],
+  "evidence_note": "Calculation increased scope sensitivity in lab studies; these tips are not tested as interventions."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mostly a concern for public-policy valuation (environmental damages, cost-benefit analysis).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 lab evidence (Hsee & Rottenstreich 2004) but the contingent-valuation literature is mixed: scope sensitivity is often present but inelastic, and apparent insensitivity is partly explained by survey confounds (Lopes & Kipperberg 2020; Dugstad et al. 2021). Classic demonstrations could not be verified from abstracts.",
+  "grade_for_readers": "The tendency is real in lab studies, but how strong it is in real valuation surveys is debated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "mixed evidence in valuation literature; classic studies unverified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.reseneeco.2011.03.002"
+  ],
+  "replications": [],
+  "open_questions": [
+   "What does the Ojea & Loureiro (2011) meta-analysis conclude (no abstract available)?",
+   "Does scope insensitivity appear in real (not hypothetical) payments?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/b978-0-444-81469-2.50009-2",
+   "apa": "DESVOUSGES, W. H., JOHNSON, F. R., DUNFORD, R. W., HUDSON, S. P., WILSON, K. N., & BOYLE, K. J. (1993). Measuring Natural Resource Damages with Contingent Valuation: Tests of Validity and Reliability. Contributions to Economic Analysis, 91–164.",
+   "tier": 2,
+   "role": "origin (classic study)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/0095-0696(92)90019-s",
+   "apa": "Kahneman, D., & Knetsch, J. L. (1992). Valuing public goods: The purchase of moral satisfaction. Journal of Environmental Economics and Management, 22(1), 57–70.",
+   "tier": 1,
+   "role": "origin (embedding)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1016/0095-0696(92)90003-f",
+   "apa": "Harrison, G. W. (1992). Valuing public goods with the contingent valuation method: A critique of kahneman and knetsch. Journal of Environmental Economics and Management, 23(3), 248–257.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  },
+  {
+   "doi": "10.1037/0096-3445.133.1.23",
+   "apa": "Hsee, C. K., & Rottenstreich, Y. (2004). Music, Pandas, and Muggers: On the Affective Psychology of Value. Journal of Experimental Psychology: General, 133(1), 23–30.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s10640-020-00470-9",
+   "apa": "Lopes, A. F., & Kipperberg, G. (2020). Diagnosing Insensitivity to Scope in Contingent Valuation. Environmental and Resource Economics, 77(1), 191–216.",
+   "tier": 1,
+   "role": "field survey / critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s10640-021-00577-7",
+   "apa": "Dugstad, A., Grimsrud, K. M., Kipperberg, G., Lindhjem, H., & Navrud, S. (2021). Scope Elasticity of Willingness to pay in Discrete Choice Experiments. Environmental and Resource Economics, 80(1), 21–57.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.reseneeco.2011.03.002",
+   "apa": "Ojea, E., & Loureiro, M. L. (2011). Identifying the scope effect on a meta-analysis of biodiversity valuation studies. Resource and Energy Economics, 33(3), 706–724.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; conclusion unverified"
+  },
+  {
+   "doi": "10.1080/135753098348239",
+   "apa": "Frederick, S., & Fischhoff, B. (1998). Scope (in)sensitivity in elicited valuations. Risk Decision and Policy , 3(2), 109–123.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0096-3445.133.1.23",
+   "why": "Open-access lab paper with memorable examples"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Desvousges et al. (1993) chapter: confirm the 2,000/20,000/200,000 birds and ~$80/$78/$88 figures before use",
+   "Read Kahneman & Knetsch (1992) and Harrison (1992) for the moral-satisfaction claim and critique",
+   "Read Ojea & Loureiro (2011) meta-analysis and Frederick & Fischhoff (1998) to settle the grade",
+   "Check Desvousges, Mathews & Train (2012) Ecological Economics (10.1016/j.ecolecon.2012.10.003, checked, no abstract) on adequacy of scope",
+   "[audit 2026-11] why_it_happens downgraded to unverified-memory: only the feeling-vs-calculation contrast is in the Hsee & Rottenstreich (2004) abstract; the image examples (oiled bird, panda) and the Kahneman & Knetsch moral-satisfaction account are not. Split or verify before use."
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

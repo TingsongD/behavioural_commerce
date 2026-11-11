@@ -1,0 +1,202 @@
+{
+ "id": "CMP-10",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fear, Then Relief",
+  "display_subtitle": "A sudden end to anxiety leaves us more likely to say yes",
+  "scientific_name": "Fear-then-relief technique",
+  "aliases": [
+   "fear-then-relief",
+   "seesaw of emotions",
+   "emotional seesaw"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Compliance techniques",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CMP-07",
+    "name": "Disrupt-then-reframe",
+    "relationship": "A cognitive analogue; an emotional DTR has been tested."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When a scare is suddenly lifted, people are briefly more compliant, apparently because they stop thinking carefully.",
+  "plain_definition": "In the original experiments, people who felt a sudden fright (say, believing they'd got a parking ticket) that turned out to be nothing were more likely to agree to a request moments later. The research comes almost entirely from one lab.",
+  "technical_definition": "A compliance technique in which a state of anxiety is induced and then abruptly removed, increasing compliance with a subsequent request, attributed to a temporary state of mindlessness.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Dolinski and colleagues found that making people think carefully removed the effect, and that people in a fear-then-relief state were slower to read emotions and worse at mental arithmetic, consistent with mindlessness.",
+  "sources": [
+   "10.1002/ejsp.100"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1006/jesp.1997.1341",
+  "headline": "The parking ticket that wasn't",
+  "who_when": "Dariusz Dolinski and Richard Nawrat, Journal of Experimental Social Psychology, 1998",
+  "what_they_did": "UNVERIFIED (no abstract): field experiments inducing brief fear (e.g. a fake ticket-like note on a car) and then relief, followed by a request.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract): people experiencing relief complied more than controls."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything; no abstract available."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/ejsp.100",
+   "short_name": "Mindlessness",
+   "who_when": "Dolinski, Ciszek, Godlewski & Zawadzki, European Journal of Social Psychology, 2002",
+   "setting": "Lab and field",
+   "design": "Four studies",
+   "finding": "When participants were made to think carefully, fear-then-relief compliance fell to control levels; the relief state slowed emotion recognition and impaired mental arithmetic.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains the mechanism, and the antidote: slowing down."
+  },
+  {
+   "doi": "10.3200/socp.147.5.556-572",
+   "short_name": "Seesaw of emotions",
+   "who_when": "Nawrat & Dolinski, Journal of Social Psychology, 2007",
+   "setting": "Experiments",
+   "design": "Three experiments",
+   "finding": "A sudden withdrawal of positive emotions also increased compliance, suggesting any abrupt emotional change can cause mindless compliance.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Generalises the idea beyond fear."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People are not prompted to think carefully",
+    "doi": "10.1002/ejsp.100",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People are made to process thoughtfully",
+    "doi": "10.1002/ejsp.100",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Only fear followed by relief has this effect.",
+   "reality": "A sudden withdrawal of positive emotions produced similar increases in compliance.",
+   "doi": "10.3200/socp.147.5.556-572",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Agreeing to something right after a near-miss or false alarm"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Mostly unethical in commerce (e.g. scare-then-reassure sales scripts); described here as something to recognise, not use"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "After a fright or sudden relief, postpone decisions for a few minutes."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Deliberately frightening consumers to gain compliance is an aggressive commercial practice under EU/UK unfair-practice rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: Tier 1 support exists (Dolinski & Nawrat 1998; Dolinski et al. 2002; Nawrat & Dolinski 2007; Dolinska & Dolinski 2014), but all from one research group; no independent replication or meta-analysis found.",
+  "grade_for_readers": "Interesting but unconfirmed outside one lab.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1016/j.erap.2013.04.002"
+  ],
+  "open_questions": [
+   "Will an independent, preregistered replication reproduce the effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1006/jesp.1997.1341",
+   "apa": "Dolinski, D., & Nawrat, R. (1998). “Fear-Then-Relief” Procedure for Producing Compliance: Beware When the Danger Is Over. Journal of Experimental Social Psychology, 34(1), 27–50.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/ejsp.100",
+   "apa": "Dolinski, D., Ciszek, M., Godlewski, K., & Zawadzki, M. (2002). Fear‐then‐relief, mindlessness, and cognitive deficits. European Journal of Social Psychology, 32(4), 435–447.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3200/socp.147.5.556-572",
+   "apa": "Nawrat, R., & Dolinski, D. (2007). \"Seesaw of Emotions\" and Compliance: Beyond the Fear-Then-Relief Rule. The Journal of Social Psychology, 147(5), 556–571.",
+   "tier": 1,
+   "role": "experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.erap.2013.04.002",
+   "apa": "Dolinska, B., & Dolinski, D. (2014). Fear-then-relief, legitimizing a paltry contribution, and charity. European Review of Applied Psychology, 64(1), 29–34.",
+   "tier": 1,
+   "role": "same-lab extension",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Dolinski & Nawrat (1998) and Dolinska & Dolinski (2014): no abstracts; verify",
+   "Search again for independent replications (none found with 'fear-then-relief compliance' / 'replication independent')"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

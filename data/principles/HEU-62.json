@@ -1,0 +1,297 @@
+{
+ "id": "HEU-62",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Healthy Must Mean Boring",
+  "display_subtitle": "The belief that what's good for you can't taste good",
+  "scientific_name": "Unhealthy = tasty intuition (healthy = less tasty intuition)",
+  "aliases": [
+   "unhealthy = tasty intuition",
+   "UTI",
+   "healthy = less tasty",
+   "healthy-tasty trade-off belief",
+   "tasty-unhealthy lay belief"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Heuristics & judgment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-05",
+    "name": "Halo effect",
+    "relationship": "The 'health halo' is the opposite direction: healthy cues making food seem better overall."
+   },
+   {
+    "id": "EMO-10",
+    "name": "Hedonic vs utilitarian goods",
+    "relationship": "Indulgent goals make the 'tasty' side of the trade-off matter more."
+   },
+   {
+    "id": "MOT-23",
+    "name": "Self-control & temptation",
+    "relationship": "If healthy means less tasty, choosing healthy feels like a sacrifice."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Many of us assume that the less healthy a food is, the better it tastes, and that assumption changes how food actually tastes to us.",
+  "plain_definition": "Tell people a snack is unhealthy and they expect it to taste better, enjoy it more and choose it more often when they want a treat. The belief can work without our noticing it. But it is not universal: some cultures and groups hold the opposite belief.",
+  "technical_definition": "A lay belief that healthiness and tastiness are negatively correlated, such that portraying a food as less healthy increases inferred taste, experienced enjoyment and choice under hedonic goals; it operates partly at an implicit level.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "People learn from experience and culture that 'treat' foods tend to be rich and 'diet' foods are sold on health rather than taste. Raghunathan, Naylor & Hoyer (2006) showed the association operates at an implicit level and affects enjoyment even among people who don't report the belief.",
+  "sources": [
+   "10.1509/jmkg.70.4.170",
+   "10.1509/jppm.14.006"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkg.70.4.170",
+  "headline": "Unhealthy food tastes better (if you're told it's unhealthy)",
+  "who_when": "Raj Raghunathan, Rebecca Walker Naylor and Wayne Hoyer, Journal of Marketing, 2006",
+  "what_they_did": "Four experiments varying how healthy the same food items were portrayed to be.",
+  "what_they_found": [
+   "The less healthy an item was portrayed, the better its inferred taste.",
+   "It was enjoyed more during actual consumption.",
+   "It was preferred more in choice when a hedonic goal was salient.",
+   "The effects appeared, more weakly, even in people who said they did not hold the belief, and the association was implicit."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Stimuli, sample sizes and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jppm.14.006",
+   "short_name": "Can health consciousness fix it?",
+   "who_when": "Mai & Hoffmann, Journal of Public Policy & Marketing, 2015",
+   "setting": "Food choice, body mass and real food products",
+   "design": "Three studies including an Implicit Association Test",
+   "finding": "Health consciousness weakened the intuition only through controlled, deliberate processes; the intuition partly worked implicitly and independently of health consciousness.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Simply telling people to care about health may not undo the gut-level belief."
+  },
+  {
+   "doi": "10.1093/jcr/ucad048",
+   "short_name": "Parents pass it on",
+   "who_when": "Briers, Huh, Chan & Mukhopadhyay, Journal of Consumer Research, 2024",
+   "setting": "Parents and children; cross-cultural survey plus studies",
+   "design": "Survey and experiments",
+   "finding": "Parents who believe tasty food is unhealthy were more likely to use extrinsic rewards to get children to eat healthily, which backfired: rewards increased children's unhealthy food consumption and, in turn, body mass index.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The belief has consequences beyond our own plate."
+  },
+  {
+   "doi": "10.1016/j.foodqual.2012.07.007",
+   "short_name": "The French exception",
+   "who_when": "Werle, Trendel & Ardito, Food Quality and Preference, 2013",
+   "setting": "French consumers",
+   "design": "Experiment (abstract unavailable)",
+   "finding": "UNVERIFIED (no abstract). The title reports a 'healthy = tasty' intuition among French consumers, the reverse of the US finding.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Suggests the belief is cultural, not built in."
+  },
+  {
+   "doi": "10.1016/j.foodqual.2020.103939",
+   "short_name": "Dutch families on a budget",
+   "who_when": "van der Heijden, te Molder, de Graaf & Jager, Food Quality and Preference, 2020",
+   "setting": "37 parent-child dyads recruited at Dutch food banks",
+   "design": "Implicit association tests and questionnaires",
+   "finding": "Children and parents implicitly associated healthy foods with tastiness (D = −0.19 and D = −0.46), contrary to the hypothesis; explicitly, children rated unhealthy food pictures as tastier.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Implicit and explicit beliefs can point in different directions."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Four experiments: portraying food as less healthy raised its inferred taste, enjoyment and choice under hedonic goals",
+   "doi": "10.1509/jmkg.70.4.170",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In 37 Dutch parent-child pairs, the implicit association ran the other way (healthy = tasty)",
+   "doi": "10.1016/j.foodqual.2020.103939",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "A hedonic goal is salient (choosing a treat)",
+    "doi": "10.1509/jmkg.70.4.170",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The person explicitly believes health and taste trade off (but it also appears, more weakly, without that belief)",
+    "doi": "10.1509/jmkg.70.4.170",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Some populations hold the reverse belief (French consumers per the title; Dutch low-income families implicitly)",
+    "doi": [
+     "10.1016/j.foodqual.2012.07.007",
+     "10.1016/j.foodqual.2020.103939"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Deliberate thinking by health-conscious consumers dampens its explicit form, though not its implicit form",
+    "doi": "10.1509/jppm.14.006",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Everyone believes healthy food tastes worse.",
+   "reality": "The intuition varies by culture and group; some samples show the opposite association.",
+   "doi": [
+    "10.1016/j.foodqual.2012.07.007",
+    "10.1016/j.foodqual.2020.103939"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Bribing children to eat vegetables helps them eat better.",
+   "reality": "In studies of parents who hold the intuition, extrinsic rewards increased children's unhealthy food consumption.",
+   "doi": "10.1093/jcr/ucad048",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ordering the 'indulgent' dessert because the light one 'won't taste of anything'",
+   "Low-fat labels making a yoghurt seem less appealing",
+   "Promising a child a sweet for finishing their greens"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Food brands leading with taste rather than health claims for healthier products (illustrative)",
+   "Hiding 'better-for-you' reformulations rather than advertising them (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Taste before you judge: try the healthier option without reading the label first.",
+   "Notice when a 'light' label lowers your expectations of taste."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Health claims on food are regulated; a brand that downplays health to avoid taste penalties is not misleading as long as claims are accurate.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence exists (Raghunathan et al. 2006; Mai & Hoffmann 2015; Briers et al. 2024), but tests in other populations are mixed, with reversed associations in French (Werle et al. 2013, title only) and Dutch low-SEP samples (van der Heijden et al. 2020). No meta-analysis found.",
+  "grade_for_readers": "Real in some groups, especially US samples, but not universal; it depends on culture.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "C",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is the intuition mainly American, or does it appear widely once measured implicitly?",
+   "Does it respond to changing food environments, as the ecological view suggests?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkg.70.4.170",
+   "apa": "Raghunathan, R., Naylor, R. W., & Hoyer, W. D. (2006). The Unhealthy = Tasty Intuition and Its Effects on Taste Inferences, Enjoyment, and Choice of Food Products. Journal of Marketing, 70(4), 170–184.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jppm.14.006",
+   "apa": "Mai, R., & Hoffmann, S. (2015). How to Combat the Unhealthy = Tasty Intuition: The Influencing Role of Health Consciousness. Journal of Public Policy & Marketing, 34(1), 63–83.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucad048",
+   "apa": "Briers, B., Huh, Y. E., Chan, E., & Mukhopadhyay, A. (2024). Intergenerational Effects of Lay Beliefs: How Parents’ Unhealthy = Tasty Intuition Influences Their Children’s Food Consumption and Body Mass Index. Journal of Consumer Research, 50(6), 1074–1096.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.foodqual.2012.07.007",
+   "apa": "Werle, C. O. C., Trendel, O., & Ardito, G. (2013). Unhealthy food is not tastier for everybody: The “healthy=tasty” French intuition. Food Quality and Preference, 28(1), 116–121.",
+   "tier": 1,
+   "role": "counter-evidence (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.foodqual.2020.103939",
+   "apa": "van der Heijden, A., te Molder, H., de Graaf, C., & Jager, G. (2020). Healthy is (not) tasty? Implicit and explicit associations between food healthiness and tastiness in primary school-aged children and parents with a lower socioeconomic position. Food Quality and Preference, 84, 103939.",
+   "tier": 1,
+   "role": "counter-evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.foodqual.2019.01.024",
+   "apa": "Haasova, S., & Florack, A. (2019). Practicing the (un)healthy = tasty intuition: Toward an ecological view of the relationship between health and taste in consumer judgments. Food Quality and Preference, 75, 39–53.",
+   "tier": 1,
+   "role": "theory (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/jcr/ucad048",
+   "why": "Open access; how parents' beliefs shape children's eating"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Werle, Trendel & Ardito (2013) full text (no abstract): confirm the reversed French intuition",
+   "Read Haasova & Florack (2019) full text (no abstract) for the ecological account cited in why_it_happens",
+   "Search for a meta-analysis or multi-site test of the intuition (none found with 'unhealthy = tasty intuition meta-analysis')"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

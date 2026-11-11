@@ -1,0 +1,289 @@
+{
+ "id": "PER-19",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Helpful or Creepy?",
+  "display_subtitle": "The fine line between personalised and intrusive",
+  "scientific_name": "Personalisation–privacy paradox",
+  "aliases": [
+   "privacy paradox",
+   "personalization paradox",
+   "ad transparency",
+   "privacy control"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-18",
+    "name": "Message tailoring",
+    "relationship": "The benefits that privacy concerns can cancel."
+   },
+   {
+    "id": "MOT-25",
+    "name": "Autonomy & reactance",
+    "relationship": "Feeling watched can provoke resistance."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Personalisation can make ads more effective, but when people feel their data is being used in ways they didn't expect, the same personalisation can backfire, while giving them a sense of control can restore it.",
+  "plain_definition": "Companies need data to personalise, but customers who care about privacy are less willing to share it. Field evidence shows that giving users more control over their privacy roughly doubled clicks on personalised ads, and that revealing how ads were targeted helps when the data use seems acceptable and hurts when it doesn't.",
+  "technical_definition": "The tension whereby personalisation requires consumer information, yet consumers who value information transparency are less willing to be profiled (Awad & Krishnan, 2006); personalised advertising's effectiveness depends on perceived privacy control and whether information flows match norms (Tucker, 2014; Kim et al., 2019).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "People hold norms about how their information should flow. When ads reveal flows that violate these norms, such as data obtained from other websites or inferred by the firm, privacy concern outweighs the desire for personalisation (Kim et al., 2019). Perceived control over personal information makes personalised ads more acceptable (Tucker, 2014).",
+  "sources": [
+   "10.1093/jcr/ucy039",
+   "10.1509/jmr.10.0355"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/25148715",
+  "headline": "The paradox named",
+  "who_when": "Naveen Farag Awad and M. S. Krishnan, MIS Quarterly, 2006",
+  "what_they_did": "Surveyed over 400 online consumers about information transparency and willingness to be profiled for personalisation.",
+  "what_they_found": [
+   "Customers who desire greater information transparency are less willing to be profiled online.",
+   "Firms face a dilemma: the consumers who most value transparency features are least willing to participate in personalisation."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmr.10.0355",
+   "short_name": "Privacy controls double clicks",
+   "who_when": "Tucker, Journal of Marketing Research, 2014",
+   "setting": "Social networking site",
+   "design": "Randomised field experiment spanning a privacy-policy change",
+   "finding": "Before the change, personalised ads did not perform particularly well; after users gained more control over their personal information, they were nearly twice as likely to click on personalised ads.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Control, not less personalisation, made the difference."
+  },
+  {
+   "doi": "10.1093/jcr/ucy039",
+   "short_name": "Why am I seeing this ad?",
+   "who_when": "Kim, Barasz & John, Journal of Consumer Research, 2019",
+   "setting": "Lab and loyalty-programme field studies",
+   "design": "Studies of ad transparency",
+   "finding": "Revealing unacceptable information flows reduced ad effectiveness; on a trusted platform, revealing acceptable flows increased effectiveness, including in field studies.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Transparency helps or hurts depending on what it reveals."
+  },
+  {
+   "doi": "10.1287/mnsc.1100.1246",
+   "short_name": "EU privacy rules and ad effectiveness",
+   "who_when": "Goldfarb & Tucker, Management Science, 2011",
+   "setting": "Online display advertising",
+   "design": "3.3 million survey takers exposed to 9,596 campaigns",
+   "finding": "After EU privacy regulation restricted data use, display advertising became far less effective at changing stated purchase intent, relative to other countries.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows personalisation's value is real, which is why the trade-off matters."
+  },
+  {
+   "doi": "10.1016/j.jretai.2014.09.005",
+   "short_name": "Unraveling the personalization paradox",
+   "who_when": "Aguirre, Mahr, Grewal, de Ruyter & Wetzels, Journal of Retailing, 2015",
+   "setting": "Online ads",
+   "design": "Experiments on information collection and trust-building",
+   "finding": "UNVERIFIED (no abstract available): commonly reported that covert data collection reduces click-through for personalised ads and that trust-building strategies help.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "After a social network gave users more privacy control, they were nearly twice as likely to click personalised ads",
+   "doi": "10.1509/jmr.10.0355",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "EU privacy rules reduced display-ad effectiveness, based on 3.3 million survey takers and 9,596 campaigns",
+   "doi": "10.1287/mnsc.1100.1246",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Users perceive control over their personal information",
+    "doi": "10.1509/jmr.10.0355",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The platform is trusted and information flows are acceptable",
+    "doi": "10.1093/jcr/ucy039",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Ads reveal information obtained from other sites or inferred by the firm",
+    "doi": "10.1093/jcr/ucy039",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Consumers who value information transparency are less willing to be profiled",
+    "doi": "10.2307/25148715",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People say they care about privacy but don't act on it, so it doesn't matter to marketers.",
+   "reality": "Field evidence shows privacy control and transparency measurably change how people respond to personalised ads.",
+   "doi": [
+    "10.1509/jmr.10.0355",
+    "10.1093/jcr/ucy039"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "An ad mentioning something you only searched for privately",
+   "'Why am I seeing this ad?' links"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Privacy dashboards and ad-transparency notices (Tucker 2014; Kim et al. 2019)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Use 'Why am I seeing this?' features to understand targeting.",
+   "Adjust privacy settings; control can change what you're shown."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Collection and use of personal data for targeting is regulated (e.g. GDPR, ePrivacy, US state privacy laws); covert tracking may be unlawful.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 studies including field experiments (Tucker 2014; Kim et al. 2019) and large-scale field data (Goldfarb & Tucker 2011). Not A: the studies test related but different mechanisms (control, transparency, regulation), so they are not replications of one effect.",
+  "grade_for_readers": "Good field evidence that privacy perceptions shape how personalisation works.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How do privacy concerns affect personalised pricing and recommendations?",
+   "Does the paradox hold for AI-driven personalisation?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/25148715",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Awad, N. F., & Krishnan, M. S. (2006). The Personalization Privacy Paradox: An Empirical Evaluation of Information Transparency and the Willingness to be Profiled Online for Personalization1. MIS Quarterly, 30(1), 13–28.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.10.0355",
+   "tier": 1,
+   "role": "field experiment",
+   "apa": "Tucker, C. E. (2014). Social Networks, Personalized Advertising, and Privacy Controls. Journal of Marketing Research, 51(5), 546–562.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucy039",
+   "tier": 1,
+   "role": "experiments incl. field",
+   "apa": "Kim, T., Barasz, K., & John, L. K. (2019). Why Am I Seeing This Ad? The Effect of Ad Transparency on Ad Effectiveness. Journal of Consumer Research, 45(5), 906–932.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.1100.1246",
+   "tier": 1,
+   "role": "field data",
+   "apa": "Goldfarb, A., & Tucker, C. E. (2011). Privacy Regulation and Online Advertising. Management Science, 57(1), 57–71.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2014.09.005",
+   "tier": 1,
+   "role": "key study",
+   "status": "finding unverified",
+   "apa": "Aguirre, E., Mahr, D., Grewal, D., de Ruyter, K., & Wetzels, M. (2015). Unraveling the Personalization Paradox: The Effect of Information Collection and Trust-Building Strategies on Online Advertisement Effectiveness. Journal of Retailing, 91(1), 34–49.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11002-007-9027-9",
+   "tier": 1,
+   "role": "related study",
+   "status": "no abstract; not used for claims",
+   "apa": "White, T. B., Zahay, D. L., Thorbjørnsen, H., & Shavitt, S. (2008). Getting too personal: Reactance to highly personalized email solicitations. Marketing Letters, 19(1), 39–50.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/jcr/ucy039",
+   "why": "Open-access study on ad transparency"
+  },
+  {
+   "doi": "10.1287/mnsc.1100.1246",
+   "why": "Open-access field data"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Aguirre et al. (2015) full text (open access) and White et al. (2008)",
+   "Gerber et al. (2018) privacy-paradox review (10.1016/j.cose.2018.04.002) checked but no abstract; consider adding after reading"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

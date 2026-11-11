@@ -1,0 +1,195 @@
+{
+ "id": "HEU-83",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Bias Blind Spot",
+  "display_subtitle": "Everyone is biased except me",
+  "scientific_name": "Bias blind spot",
+  "aliases": [
+   "blind spot bias",
+   "bias blindspot"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Self-perception",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-82",
+    "name": "Dunning–Kruger effect",
+    "relationship": "Another case of poor insight into one's own judgment."
+   },
+   {
+    "id": "HEU-22",
+    "name": "Overconfidence / optimism bias",
+    "relationship": "The better-than-average effect is one bias people deny in themselves."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We easily spot bias in other people's judgments but believe our own views are objective.",
+  "plain_definition": "Asked how much the average person is swayed by biases, people give high ratings. Asked about themselves, they give much lower ratings, even right after learning how the bias works.",
+  "technical_definition": "The tendency to perceive cognitive and motivational biases as operating more strongly in others than in oneself (Pronin, Lin & Ross, 2002); measured as a stable individual difference by Scopelliti et al. (2015).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "We judge others by their behaviour but judge ourselves by our inner thoughts, which feel reasonable. Pronin and colleagues traced the effect to availability biases plus self-enhancement motives, and later work describes it as a 'metabias' rooted in naïve realism: the sense that we see the world as it is.",
+  "sources": [
+   "10.1177/0146167202286008",
+   "10.1287/mnsc.2014.2096"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/0146167202286008",
+  "headline": "Others are biased, I am not",
+  "who_when": "Pronin, Lin & Ross, Personality and Social Psychology Bulletin, 2002",
+  "what_they_did": "Emily Pronin, Daniel Lin and Lee Ross ran three studies: surveys comparing self and others on various biases, a follow-up with people who had shown a better-than-average bias, and a study on judging self-serving attributions.",
+  "what_they_found": [
+   "People rated themselves as less subject to biases than the average American, classmates and fellow airport travellers.",
+   "Participants who showed the better-than-average bias insisted their self-assessments were accurate even after reading how the bias could have affected them.",
+   "People saw a peer's self-serving attributions as biased but their own similar attributions as unbiased."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.2014.2096",
+   "short_name": "A scale for the blind spot",
+   "who_when": "Scopelliti et al., Management Science, 2015",
+   "setting": "Validation studies of an individual-differences measure",
+   "design": "Scale development and behavioural tests",
+   "finding": "The bias blind spot is a stable, measurable trait, distinct from intelligence and decision-making ability; people high on it were more likely to ignore others' advice and judged their abilities as better than average for easy tasks.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "People who most believe they are unbiased are also less likely to take advice."
+  },
+  {
+   "doi": "10.1177/0146167202286008",
+   "short_name": "Airport and classroom surveys",
+   "who_when": "Pronin, Lin & Ross, Personality and Social Psychology Bulletin, 2002",
+   "setting": "US students and airport travellers",
+   "design": "Survey and experiments",
+   "finding": "Self-ratings of bias were lower than ratings of others in all three surveys.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The blind spot shows up among ordinary people, not just students."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People already showed a bias (better-than-average) and were then asked to evaluate it",
+    "doi": "10.1177/0146167202286008",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Individual differences: some people show much less blind spot than others",
+    "doi": "10.1287/mnsc.2014.2096",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Learning about biases makes you immune to them.",
+   "reality": "Participants still insisted they were objective after reading how a bias could have affected them.",
+   "doi": "10.1177/0146167202286008",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Advertising doesn't work on me'",
+   "Believing the news you read is neutral but your friend's is slanted",
+   "Thinking reviews sway others but not you"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Note: no commerce study in this record. A related idea, the 'third-person effect' of advertising, is outside this record's evidence"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Assume you are as susceptible to sales tactics as anyone else.",
+   "Ask someone you trust to review big decisions.",
+   "Notice when you dismiss advice; the blind spot predicts doing exactly that."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Not a tactic in itself, but it can make people less likely to use protections against persuasion.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: two independent peer-reviewed sources (Pronin et al., 2002; Scopelliti et al., 2015, from a different lab) with consistent results. No meta-analysis or multi-lab replication found.",
+  "grade_for_readers": "Consistent findings from several studies; no large replication project yet.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does the bias blind spot predict real consumer losses, e.g. to scams?",
+   "Can it be reduced by training?"
+  ],
+  "disconfirming_searches": [
+   "bias blind spot replication",
+   "Pronin Lin Ross 2002 bias blind spot"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/0146167202286008",
+   "apa": "Pronin, E., Lin, D. Y., & Ross, L. (2002). The Bias Blind Spot: Perceptions of Bias in Self Versus Others. Personality and Social Psychology Bulletin, 28(3), 369–381.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2014.2096",
+   "apa": "Scopelliti, I., Morewedge, C. K., McCormick, E., Min, H. L., Lebrecht, S., & Kassam, K. S. (2015). Bias Blind Spot: Structure, Measurement, and Consequences. Management Science, 61(10), 2468–2486.",
+   "tier": 1,
+   "role": "measurement / extension",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check the preregistered replication preprint of Pronin et al. (2002) (PsyArXiv 10.31234/osf.io/gavh9) once peer reviewed",
+   "Read Scopelliti et al. (2015) for effect sizes"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

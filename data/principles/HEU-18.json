@@ -1,0 +1,218 @@
+{
+ "id": "HEU-18",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "When Deciding Feels Hard",
+  "display_subtitle": "Why difficulty makes us put off buying",
+  "scientific_name": "Preference fluency",
+  "aliases": [
+   "preference fluency",
+   "choice difficulty and deferral",
+   "decision difficulty"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Familiarity and fluency",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "The broader family."
+   },
+   {
+    "id": "HEU-08",
+    "name": "Compromise effect",
+    "relationship": "Difficulty pushes choice to the middle."
+   },
+   {
+    "id": "HEU-09",
+    "name": "Choice overload",
+    "relationship": "Overload works partly through difficulty."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "If forming a preference feels hard, for any reason, we're more likely to put off choosing or pick the safe middle option.",
+  "plain_definition": "Even a hard-to-read font or being asked for many reasons can make a decision feel difficult. We read that difficulty as a sign the choice is hard, so we delay or play safe.",
+  "technical_definition": "The subjective ease or difficulty of forming a preference, which influences choice deferral and selection of compromise options independently of the attributes of the alternatives.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "People use the feeling of difficulty as information about the decision. If it feels hard, the options must be close or risky, so deferring or compromising seems sensible. Sela and Berger (2012) show the same cue can make trivial decisions feel important.",
+  "sources": [
+   "10.1509/jmkr.44.3.347",
+   "10.1086/662997"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.44.3.347",
+  "headline": "Fonts and reasons",
+  "who_when": "Nathan Novemsky, Ravi Dhar, Norbert Schwarz and Itamar Simonson, Journal of Marketing Research, 2007",
+  "what_they_did": "Four studies made preference formation feel harder through an easy- or hard-to-read font, or by asking for few versus many reasons.",
+  "what_they_found": [
+   "Subjective difficulty increased choice deferral and selection of a compromise option.",
+   "The effects disappeared when consumers could attribute the difficulty to an unrelated cause.",
+   "Effects occurred without changing the alternatives or the choice set."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/662997",
+   "short_name": "Decision quicksand",
+   "who_when": "Sela & Berger, Journal of Consumer Research, 2012",
+   "setting": "Consumer decisions",
+   "design": "Four studies",
+   "finding": "Unexpected difficulty, even from incidental causes, makes people infer a decision is important and spend more time and effort on it, especially for decisions that seemed unimportant.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains getting stuck choosing a toothbrush."
+  },
+  {
+   "doi": "10.1093/jcr/ucaf062",
+   "short_name": "Disfluency and intuitive choice",
+   "who_when": "Mohsenin & Munz, Journal of Consumer Research, 2026",
+   "setting": "Consumer choices",
+   "design": "11 preregistered experiments (N = 9,042)",
+   "finding": "Consumers mistook perceptual disfluency for choice difficulty and relied more on intuitively appealing information (familiar brand, recommendation) than on numeric specifications.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Large preregistered evidence that difficulty cues change how we choose."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "11 preregistered experiments (N = 9,042) show perceptual disfluency is mistaken for choice difficulty",
+   "doi": "10.1093/jcr/ucaf062",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The decision initially seemed unimportant, so difficulty is unexpected",
+    "doi": "10.1086/662997",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People can attribute the difficulty to an unrelated cause",
+    "doi": "10.1509/jmkr.44.3.347",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Only the options themselves determine whether a decision is hard.",
+   "reality": "Incidental difficulty (a hard-to-read font) increased deferral and compromise choices without changing the options.",
+   "doi": "10.1509/jmkr.44.3.347",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Leaving a basket unpurchased because the page was confusing",
+   "Spending ages choosing a cheap kitchen item"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Reducing friction in product pages",
+   "Recommendation engines and 'our pick' labels that make preferences easy to form (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If a choice feels hard, ask whether the options are actually hard to compare, or just the presentation.",
+   "Set a time limit for small decisions."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; deliberately adding friction to cancellation or comparison is a sludge/dark-pattern concern.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Novemsky et al. 2007; Sela & Berger 2012; Mohsenin & Munz 2026 preregistered). No direct replication of the original deferral finding or meta-analysis found.",
+  "grade_for_readers": "Good evidence that difficulty feelings shape choice, though the exact effect (deferral vs. relying on intuition) depends on the setting.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: original plus independent consumer studies including a large preregistered series"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Has the original font-deferral finding been directly replicated?",
+   "Do disfluency effects lead to deferral or to intuitive choice, and when?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.44.3.347",
+   "apa": "Novemsky, N., Dhar, R., Schwarz, N., & Simonson, I. (2007). Preference Fluency in Choice. Journal of Marketing Research, 44(3), 347–356.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/662997",
+   "apa": "Sela, A., & Berger, J. (2012). Decision Quicksand: How Trivial Choices Suck Us In. Journal of Consumer Research, 39(2), 360–370.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucaf062",
+   "apa": "Mohsenin, S., & Munz, K. P. (2026). How Perceptual Disfluency Affects Consumer Choices. Journal of Consumer Research, 53(3), 535–559.",
+   "tier": 1,
+   "role": "key study (preregistered)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/662997",
+   "why": "Open-access and relatable ('decision quicksand')"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a direct replication of Novemsky et al. (2007) Study 1 (font and deferral); note that font-disfluency manipulations failed to replicate for reasoning (Meyer et al. 2015, see HEU-17)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

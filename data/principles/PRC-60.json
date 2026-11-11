@@ -1,0 +1,330 @@
+{
+ "id": "PRC-60",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "The Money Illusion",
+  "display_subtitle": "Why a pay rise in an inflation year can feel better than it is",
+  "scientific_name": "Money illusion (nominal bias; face-value effect)",
+  "aliases": [
+   "money illusion",
+   "nominal illusion",
+   "nominal bias",
+   "face value effect",
+   "currency numerosity effect",
+   "foreign currency face-value bias"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "Face-value effects are anchoring on the nominal number with too little adjustment."
+   },
+   {
+    "id": "PRC-22",
+    "name": "Price presentation cues",
+    "relationship": "How a number is shown changes how big it feels."
+   },
+   {
+    "id": "PRC-10",
+    "name": "Denomination effect",
+    "relationship": "Another way the form of money changes spending."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We think in the numbers printed on money rather than what that money can actually buy, both with inflation and when spending foreign currency.",
+  "plain_definition": "A 2% raise when prices are rising 4% is really a pay cut, but it often doesn't feel like one. In the same way, when we travel, a price of 400 in a currency where 4 units equal a dollar can feel expensive, while a price of 40 in a currency worth more than a dollar can feel cheap. We anchor on the face value and don't adjust enough.",
+  "technical_definition": "A tendency to evaluate economic quantities in nominal rather than real terms; in consumer settings, valuations in an unfamiliar foreign currency are biased towards face value with insufficient adjustment for the exchange rate.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "People hold both nominal and real representations of money, and the nominal one is easier and more salient, which biases evaluation towards it (Shafir, Diamond & Tversky, 1997). With foreign currencies, people anchor on the face value and adjust insufficiently for the exchange rate (Raghubir & Srivastava, 2002); which way the bias goes depends on the reference point, such as a budget (Wertenbroch, Soman & Chattopadhyay, 2007).",
+  "sources": [
+   "10.1162/003355397555208",
+   "10.1086/344430",
+   "10.1086/513041"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1162/003355397555208",
+  "headline": "Thinking in nominal terms",
+  "who_when": "Eldar Shafir, Peter Diamond and Amos Tversky, Quarterly Journal of Economics, 1997",
+  "what_they_did": "Reviewed survey questions on how people react to changes in inflation and prices.",
+  "what_they_found": [
+   "Defined money illusion as a tendency to think in nominal rather than real monetary values.",
+   "Proposed that people represent transactions in both nominal and real terms, and that their interaction produces a bias towards nominal evaluation."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The specific survey questions (e.g. the raise-versus-inflation scenarios) and response percentages."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/344430",
+   "short_name": "Spending abroad",
+   "who_when": "Raghubir & Srivastava, Journal of Consumer Research, 2002",
+   "setting": "Product valuation in foreign currencies, samples from two countries",
+   "design": "Six studies",
+   "finding": "Valuations in an unfamiliar currency were biased towards face value: people underspent when the foreign currency's face value was a multiple of the home currency (e.g. 4 ringgits = 1 dollar) and overspent when it was a fraction (e.g. .4 dinar = 1 dollar). Time pressure and experience moderated the effect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A practical trap for travellers and cross-border shoppers."
+  },
+  {
+   "doi": "10.1086/513041",
+   "short_name": "It depends on the reference",
+   "who_when": "Wertenbroch, Soman & Chattopadhyay, Journal of Consumer Research, 2007",
+   "setting": "Valuations in different currencies",
+   "design": "Series of experiments",
+   "finding": "Consumers anchored on the numerosity of the nominal difference between prices and salient referents such as budgets; this framework identifies when face-value effects push valuations up or down.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why research found both overspending and underspending."
+  },
+  {
+   "doi": "10.1257/aer.91.5.1239",
+   "short_name": "Sticky prices in the lab",
+   "who_when": "Fehr & Tyran, American Economic Review, 2001",
+   "setting": "Experimental markets with a nominal shock",
+   "design": "Laboratory price-setting experiment",
+   "finding": "A small amount of individual money illusion caused considerable aggregate nominal inertia after a negative shock, with asymmetric effects: inertia was large after negative shocks and small after positive ones.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows how a small individual bias can ripple through a whole market."
+  },
+  {
+   "doi": "10.1257/aer.104.3.1047",
+   "short_name": "The critique",
+   "who_when": "Petersen & Winn, American Economic Review, 2014",
+   "setting": "Re-run of the Fehr & Tyran design",
+   "design": "Laboratory experiment",
+   "finding": "Found no evidence that participants chose high nominal over high real payoffs; most nominal inertia came from the cognitive difficulty of the task, with money illusion a second-order effect. Fehr & Tyran's reply disputed this interpretation.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The size of money illusion's effect on markets is still debated."
+  },
+  {
+   "doi": "10.1093/rfs/hhm043",
+   "short_name": "Housing and inflation",
+   "who_when": "Brunnermeier & Julliard, Review of Financial Studies, 2008",
+   "setting": "Housing markets (price-rent ratios)",
+   "design": "Time-series decomposition of mispricing",
+   "finding": "Inflation and nominal interest rates explained a large share of the variation in housing mispricing, consistent with buyers comparing nominal mortgage payments and rents.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Money illusion may affect the biggest purchase most people make."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Six studies: travellers underspend when 4 units of currency = 1 dollar and overspend when .4 units = 1 dollar",
+   "doi": "10.1086/344430",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The foreign currency is unfamiliar and its face value is far from 1:1 with the home currency",
+    "doi": "10.1086/344430",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "After a negative nominal shock rather than a positive one (market experiments)",
+    "doi": "10.1257/aer.91.5.1239",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People have more experience with the currency, or no time pressure",
+    "doi": "10.1086/344430",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "When the task's cognitive difficulty is accounted for, money illusion looks second-order (disputed)",
+    "doi": [
+     "10.1257/aer.104.3.1047",
+     "10.1257/aer.104.3.1063"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Money illusion is settled economics with a known, large effect on markets.",
+   "reality": "Its macro importance is disputed: a re-analysis found it second-order, and the original authors replied that this interpretation was misleading.",
+   "doi": [
+    "10.1257/aer.104.3.1047",
+    "10.1257/aer.104.3.1063"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Strong currencies always make tourists overspend.",
+   "reality": "The direction depends on the face-value ratio and on reference points such as budgets.",
+   "doi": [
+    "10.1086/344430",
+    "10.1086/513041"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A 3% pay rise in a year of 5% inflation",
+   "Holiday prices in yen or forints feeling huge",
+   "Comparing a mortgage payment with rent without thinking about inflation"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Quoting prices in a customer's home currency at checkout (dynamic currency conversion), which changes what they compare against (illustrative)",
+   "Wage negotiations framed in nominal terms (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Convert foreign prices to your home currency before deciding, and set your phone's calculator to the exchange rate.",
+   "Judge pay rises and savings rates against inflation, not against zero."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Not a dark pattern in itself. Dynamic currency conversion at card terminals, which exploits confusion about exchange rates and fees, is regulated in some jurisdictions (e.g. EU disclosure rules).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed lines of support (Shafir et al. 1997; Raghubir & Srivastava 2002; Wertenbroch et al. 2007; Fehr & Tyran 2001; Brunnermeier & Julliard 2008 field data). Not A: no meta-analysis, the market-level importance is contested (Petersen & Winn 2014), and field evidence is correlational.",
+  "grade_for_readers": "Well established in consumer studies; how much it moves whole markets is debated.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1257/aer.104.3.1047"
+  ],
+  "open_questions": [
+   "Does money illusion strengthen in high-inflation periods, when the stakes are larger?",
+   "Do card terminals and apps that show home-currency prices remove the face-value effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1162/003355397555208",
+   "apa": "Shafir, E., Diamond, P., & Tversky, A. (1997). Money Illusion. The Quarterly Journal of Economics, 112(2), 341–374.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/344430",
+   "apa": "Raghubir, P., & Srivastava, J. (2002). Effect of Face Value on Product Valuation in Foreign Currencies. Journal of Consumer Research, 29(3), 335–347.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/513041",
+   "apa": "Wertenbroch, K., Soman, D., & Chattopadhyay, A. (2007). On the Perceived Value of Money: The Reference Dependence of Currency Numerosity Effects. Journal of Consumer Research, 34(1), 1–10.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.91.5.1239",
+   "apa": "Fehr, E., & Tyran, J.-R. (2001). Does Money Illusion Matter?. American Economic Review, 91(5), 1239–1262.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.104.3.1047",
+   "apa": "Petersen, L., & Winn, A. (2014). Does Money Illusion Matter?: Comment. American Economic Review, 104(3), 1047–1062.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.104.3.1063",
+   "apa": "Fehr, E., & Tyran, J.-R. (2014). Does Money Illusion Matter?: Reply. American Economic Review, 104(3), 1063–1071.",
+   "tier": 1,
+   "role": "reply to critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/rfs/hhm043",
+   "apa": "Brunnermeier, M. K., & Julliard, C. (2008). Money Illusion and Housing Frenzies. Review of Financial Studies, 21(1), 135–180.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2011.11.001",
+   "apa": "Raghubir, P., Morwitz, V. G., & Santana, S. (2012). Europoly Money: How Do Tourists Convert Foreign Currencies to Make Spending Decisions?. Journal of Retailing, 88(1), 7–19.",
+   "tier": 1,
+   "role": "supporting evidence (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.91.5.1239",
+   "why": "Open access; the classic market experiment"
+  },
+  {
+   "doi": "10.1093/rfs/hhm043",
+   "why": "Open access; money illusion and house prices"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Shafir, Diamond & Tversky (1997) full text for the survey scenarios and percentages before quoting any",
+   "Read Raghubir, Morwitz & Santana (2012) (no abstract) on how tourists convert currencies",
+   "Search for a field test of face-value effects in actual tourist spending"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

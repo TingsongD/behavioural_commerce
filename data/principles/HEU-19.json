@@ -1,0 +1,209 @@
+{
+ "id": "HEU-19",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Rhyme as Reason",
+  "display_subtitle": "Why slogans that rhyme sound truer",
+  "scientific_name": "Rhyme-as-reason effect",
+  "aliases": [
+   "rhyme as reason",
+   "Keats heuristic"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Familiarity and fluency",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "Rhyme increases fluency."
+   },
+   {
+    "id": "HEU-16",
+    "name": "Illusory truth",
+    "relationship": "Another fluency route to perceived truth."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Sayings and slogans that rhyme are judged more accurate than the same idea said without a rhyme.",
+  "plain_definition": "'What sobriety conceals, alcohol reveals' sounds wiser than 'What sobriety conceals, alcohol unmasks', though they mean the same. Rhyme makes a phrase easier to process, and we mistake that ease for truth.",
+  "technical_definition": "Greater judged accuracy or persuasiveness of rhyming statements relative to semantically equivalent non-rhyming versions, attributed to misattributed processing fluency.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Rhyme, like repetition, makes a statement flow more easily, and that fluency can be misattributed to conviction about its truth (McGlone & Tofighbakhsh 2000).",
+  "sources": [
+   "10.1111/1467-9280.00282"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1111/1467-9280.00282",
+  "headline": "Birds of a feather flock conjointly",
+  "who_when": "Matthew McGlone and Jessica Tofighbakhsh, Psychological Science, 2000",
+  "what_they_did": "Participants judged the accuracy of unfamiliar aphorisms in their original rhyming form or a modified non-rhyming form.",
+  "what_they_found": [
+   "Rhyming aphorisms were judged more accurate than equivalent non-rhyming versions.",
+   "The advantage shrank when people were warned to separate poetic quality from content."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/sjop.12069",
+   "short_name": "Rhyming ad slogans",
+   "who_when": "Filkuková & Klempe, Scandinavian Journal of Psychology, 2013",
+   "setting": "Newly created commercial and social advertising slogans",
+   "design": "Three experiments (between- and within-subjects)",
+   "finding": "Rhyming commercial slogans were rated more likeable, original, memorable, persuasive and trustworthy; for social advertising the advantage appeared only when rhymes and non-rhymes were compared directly.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Extends the effect to advertising, with a boundary for social messages."
+  },
+  {
+   "doi": "10.1111/1467-9280.00282",
+   "short_name": "The original experiment",
+   "who_when": "McGlone & Tofighbakhsh, Psychological Science, 2000",
+   "setting": "Aphorisms",
+   "design": "Lab experiment",
+   "finding": "Rhyming versions judged more accurate; warnings attenuated the effect.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows a simple, testable fluency effect."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Commercial slogans evaluated separately",
+    "doi": "10.1111/sjop.12069",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People are cautioned to separate poetic form from content",
+    "doi": "10.1111/1467-9280.00282",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Social-advertising messages rated separately (rhymes and non-rhymes both favourable)",
+    "doi": "10.1111/sjop.12069",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A rhyming slogan is persuasive in every context.",
+   "reality": "For social advertising messages, rhyming and non-rhyming versions were rated similarly unless compared directly.",
+   "doi": "10.1111/sjop.12069",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'If it doesn't fit, you must acquit'",
+   "Health and safety slogans that rhyme"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Rhyming taglines and jingles (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Rewrite the slogan without the rhyme and see if it still convinces you."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; rhyme doesn't change advertising-substantiation rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (McGlone & Tofighbakhsh 2000; Filkuková & Klempe 2013). No preregistered or direct replication found, so the grade rests on small, older studies.",
+  "grade_for_readers": "Moderate evidence: two independent research groups found it, but there are no large replications.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: original plus independent advertising extension; no failed replication found; upgraded one step under the explicit rubric"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does the effect replicate in a large preregistered study?",
+   "Does rhyme change real purchase behaviour?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1111/1467-9280.00282",
+   "apa": "McGlone, M. S., & Tofighbakhsh, J. (2000). Birds of a Feather Flock Conjointly (?): Rhyme as Reason in Aphorisms. Psychological Science, 11(5), 424–428.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0304-422x(99)00003-0",
+   "apa": "McGlone, M. S., & Tofighbakhsh, J. (1999). The Keats heuristic: Rhyme as reason in aphorism interpretation. Poetics, 26(4), 235–244.",
+   "tier": 1,
+   "role": "origin (companion)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; same authors"
+  },
+  {
+   "doi": "10.1111/sjop.12069",
+   "apa": "Filkuková, P., & Klempe, S. H. (2013). Rhyme as reason in commercial and social advertising. Scandinavian Journal of Psychology, 54(5), 423–431.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1111/sjop.12069",
+   "why": "Open-access study of rhyming ad slogans"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search further for a direct or preregistered replication of McGlone & Tofighbakhsh (2000) (searches 'rhyme as reason replication' found none)",
+   "Original sample sizes and effect sizes need full-text read"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

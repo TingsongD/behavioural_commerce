@@ -1,0 +1,314 @@
+{
+ "id": "MOT-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Aim High, Be Specific",
+  "display_subtitle": "Why 'save $200 a month' beats 'save more'",
+  "scientific_name": "Goal-setting theory",
+  "aliases": [
+   "specific difficult goals",
+   "SMART goals (practitioner term)",
+   "goal difficulty effect"
+  ],
+  "naming_note": "'SMART goals' is a practitioner acronym, not the scientific term."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "MOT-01",
+    "name": "Goal-gradient effect",
+    "relationship": "Once a goal is set, effort tends to increase as it gets closer."
+   },
+   {
+    "id": "MOT-04",
+    "name": "Fresh start effect",
+    "relationship": "Landmark dates are moments when people are more willing to set goals."
+   },
+   {
+    "id": "MOT-03",
+    "name": "Small-area hypothesis",
+    "relationship": "How progress towards a goal is displayed affects motivation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A specific, challenging goal usually beats 'do your best', but goals can also backfire when they become the only thing that matters.",
+  "plain_definition": "Setting a clear, demanding goal tends to improve performance compared with vague intentions. Goals work best when they're difficult, public or shared with a group, but they can also narrow attention and encourage cutting corners.",
+  "technical_definition": "The theory, developed from decades of empirical research by Locke & Latham (2002), that specific, difficult goals lead to higher performance than easy, vague or 'do your best' goals, through mechanisms such as effort, persistence and attention, moderated by factors such as task complexity, feedback and commitment.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Locke and Latham describe goals as working through a few mechanisms: they direct attention, increase effort and persistence, and prompt people to find strategies. A clear target also makes it obvious whether you're on track. These mechanisms help less when the task is complex and the right strategy isn't obvious.",
+  "sources": [
+   "10.1037/0003-066x.57.9.705",
+   "10.1037/0021-9010.72.3.416"
+  ],
+  "provenance": "unverified-memory"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0003-066x.57.9.705",
+  "headline": "A 35-year odyssey",
+  "who_when": "Edwin Locke and Gary Latham, American Psychologist, 2002",
+  "what_they_did": "Summarised 35 years of empirical research on goal setting.",
+  "what_they_found": [
+   "They described the core findings of the theory, the mechanisms by which goals operate, moderators of goal effects, and the relation of goals to satisfaction and incentives.",
+   "They argued for the theory's external validity and practical significance, and also described its limitations."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The specific core findings and mechanisms (the abstract names them only in general terms)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/ccp0000260",
+   "short_name": "Goal setting in randomised trials",
+   "who_when": "Epton, Currie & Armitage, Journal of Consulting and Clinical Psychology, 2017",
+   "setting": "Behaviour-change interventions",
+   "design": "Systematic review and meta-analysis of randomised controlled trials: 141 papers, 384 effect sizes, N = 16,523",
+   "finding": "Goal setting had a small positive unique effect on behaviour change (d = .34), especially when goals were difficult, set publicly or shared by a group.",
+   "why_it_matters_for_readers": "The best estimate of how much goal setting itself changes behaviour."
+  },
+  {
+   "doi": "10.1037/0021-9010.72.3.416",
+   "short_name": "Goals help most on simple tasks",
+   "who_when": "Wood, Mento & Locke, Journal of Applied Psychology, 1987",
+   "setting": "Goal-setting studies from 1966 to 1985",
+   "design": "Meta-analysis of 125 studies examining task complexity as a moderator",
+   "finding": "Goal-setting effects were strongest for easy tasks (d = .76) and weakest for complex tasks such as business simulations and research productivity (d = .42).",
+   "why_it_matters_for_readers": "Goals help most where effort, not strategy, is the bottleneck."
+  },
+  {
+   "doi": "10.1080/19345747.2018.1517849",
+   "short_name": "A large field experiment that found nothing",
+   "who_when": "Dobronyi, Oreopoulos & Petronijevic, Journal of Research on Educational Effectiveness, 2019",
+   "setting": "About 1,400 first-year students at a Canadian university",
+   "design": "Randomised field experiment of two online goal-setting interventions, with or without reminders",
+   "finding": "No evidence of an effect on grade point average, course credits or second-year persistence.",
+   "why_it_matters_for_readers": "A short online goal-setting exercise is not a reliable fix."
+  },
+  {
+   "doi": "10.5465/amp.2009.37007999",
+   "short_name": "Goals gone wild",
+   "who_when": "Ordóñez, Schweitzer, Galinsky & Bazerman, Academy of Management Perspectives, 2009",
+   "setting": "Management practice (critical review)",
+   "design": "Review and argument",
+   "finding": "The authors argue that the benefits of goal setting have been overstated and identify side effects including narrow focus, distorted risk preferences, unethical behaviour, inhibited learning and reduced intrinsic motivation.",
+   "why_it_matters_for_readers": "Targets can encourage cutting corners."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 384 effect sizes from randomised trials (N = 16,523), goal setting had a small positive effect on behaviour (d = .34)",
+   "doi": "10.1037/ccp0000260",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Goal-setting effects were larger on easy tasks (d = .76) than on complex tasks (d = .42)",
+   "doi": "10.1037/0021-9010.72.3.416",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a field experiment with about 1,400 students, online goal-setting exercises had no detectable effect on grades or persistence",
+   "doi": "10.1080/19345747.2018.1517849",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The goal is difficult, set publicly, or a group goal",
+    "doi": "10.1037/ccp0000260",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The task is simple (e.g. reaction time, brainstorming)",
+    "doi": "10.1037/0021-9010.72.3.416",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The task is complex (business simulations, scientific work)",
+    "doi": "10.1037/0021-9010.72.3.416",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The intervention is a brief online goal-setting exercise for students",
+    "doi": "10.1080/19345747.2018.1517849",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Writing down your goals guarantees success.",
+   "reality": "The average effect of goal setting in randomised trials is small (d = .34), and a large field experiment with students found no effect at all.",
+   "doi": [
+    "10.1037/ccp0000260",
+    "10.1080/19345747.2018.1517849"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Goals have no downside.",
+   "reality": "Critics argue goal setting can narrow focus, distort risk-taking and encourage unethical behaviour.",
+   "doi": "10.5465/amp.2009.37007999",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A step target on a fitness tracker",
+   "A monthly savings target",
+   "Sales quotas at work"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; not tested in a commerce study in this record",
+  "points": [
+   "Savings and fitness apps that ask users to set targets",
+   "'Spend $50 more to unlock' offers",
+   "Sales targets and quotas for staff"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance; partly based on the moderators above",
+  "tips": [
+   "Make your own goals specific and challenging, and consider telling others (public goals were more effective in the meta-analysis).",
+   "Be wary of goals set for you by a seller ('spend $X to unlock'): the target serves their interests."
+  ],
+  "evidence_note": "The first tip follows Epton et al. (2017) moderators; neither tip has been tested as advice."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Spend-to-unlock thresholds are a commercial use of goals; aggressive sales targets have been linked by critics to unethical behaviour.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analyses of randomised trials (Epton et al. 2017, d = .34) and of task performance (Wood, Mento & Locke 1987) support the effect. Not A: no bias-corrected estimate verified, no commerce field study found, and a large independent field experiment (Dobronyi et al. 2019) found no effect.",
+  "grade_for_readers": "Well-established, but the average effect is modest and depends on the situation.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analyses but no bias correction verified; a null large field experiment"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/ccp0000260",
+   "10.1037/0021-9010.72.3.416",
+   "10.1016/0749-5978(87)90045-8"
+  ],
+  "replications": [
+   "10.1080/19345747.2018.1517849"
+  ],
+  "open_questions": [
+   "Does goal setting work for consumer goals (saving, spending limits) in field experiments?",
+   "How large are the side effects identified by critics, empirically?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0003-066x.57.9.705",
+   "apa": "Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. American Psychologist, 57(9), 705–717.",
+   "tier": 1,
+   "role": "origin (review of research programme)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/ccp0000260",
+   "apa": "Epton, T., Currie, S., & Armitage, C. J. (2017). Unique effects of setting goals on behavior change: Systematic review and meta-analysis. Journal of Consulting and Clinical Psychology, 85(12), 1182–1198.",
+   "tier": 1,
+   "role": "meta-analysis (RCTs)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0021-9010.72.3.416",
+   "apa": "Wood, R. E., Mento, A. J., & Locke, E. A. (1987). Task complexity as a moderator of goal effects: A meta-analysis. Journal of Applied Psychology, 72(3), 416–425.",
+   "tier": 1,
+   "role": "meta-analysis (moderator)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0749-5978(87)90045-8",
+   "apa": "Mento, A. J., Steel, R. P., & Karren, R. J. (1987). A meta-analytic study of the effects of goal setting on task performance: 1966–1984. Organizational Behavior and Human Decision Processes, 39(1), 52–83.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1080/19345747.2018.1517849",
+   "apa": "Dobronyi, C. R., Oreopoulos, P., & Petronijevic, U. (2019). Goal Setting, Academic Reminders, and College Success: A Large-Scale Field Experiment. Journal of Research on Educational Effectiveness, 12(1), 38–66.",
+   "tier": 1,
+   "role": "large field experiment (null)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.5465/amp.2009.37007999",
+   "apa": "Ordóñez, L. D., Schweitzer, M. E., Galinsky, A. D., & Bazerman, M. H. (2009). Goals Gone Wild: The Systematic Side Effects of Overprescribing Goal Setting. Academy of Management Perspectives, 23(1), 6–16.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000025",
+   "apa": "Harkin, B., Webb, T. L., Chang, B. P. I., Prestwich, A., Conner, M., Kellar, I., Benn, Y., & Sheeran, P. (2016). Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence. Psychological Bulletin, 142(2), 198–229.",
+   "tier": 1,
+   "role": "related meta-analysis (progress monitoring)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/ccp0000260",
+   "why": "Open-access meta-analysis of goal setting in behaviour change"
+  },
+  {
+   "doi": "10.5465/amp.2009.37007999",
+   "why": "Open-access critique: the side effects of goals"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "'Why it happens' mechanisms (attention, effort, persistence, strategy) are from memory: the Locke & Latham (2002) abstract mentions 'mechanisms' without naming them; verify in the full text",
+   "Mento, Steel & Karren (1987) has no abstract: read for its pooled effect size",
+   "Section set to Health because the best meta-analysis (Epton et al. 2017) concerns behaviour-change trials; confirm the behaviours are mostly health, or move to General / lab psychology",
+   "Search for consumer-finance goal-setting field experiments"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

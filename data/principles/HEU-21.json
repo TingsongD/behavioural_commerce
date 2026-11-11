@@ -1,0 +1,294 @@
+{
+ "id": "HEU-21",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Confirmation Bias",
+  "display_subtitle": "Seeing what we already believe",
+  "scientific_name": "Confirmation bias",
+  "aliases": [
+   "confirmatory bias",
+   "selective exposure",
+   "congeniality bias",
+   "myside bias",
+   "predecisional information distortion"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Belief and information processing",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-45",
+    "name": "Choice-supportive bias",
+    "relationship": "After choosing, we favour information that supports the choice."
+   },
+   {
+    "id": "HEU-35",
+    "name": "Ostrich effect",
+    "relationship": "Avoiding unwelcome information."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We seek, notice and interpret information in ways that fit what we already think, including which product we're leaning towards.",
+  "plain_definition": "Once we have a hunch, a belief, or a favourite product, we tend to look for supporting information and read ambiguous facts in its favour. Shoppers can do this even before they've made a choice.",
+  "technical_definition": "The seeking or interpreting of evidence in ways that are partial to existing beliefs, expectations, or a hypothesis in hand; includes selective exposure to congenial information and biased evaluation of information.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Supporting information feels good and confirms we're right (a defence motive), and testing ideas by looking for cases that fit them is often a sensible strategy. Klayman and Ha (1987) showed that much 'confirmation bias' is a positive test strategy that can work well.",
+  "sources": [
+   "10.1037/1089-2680.2.2.175",
+   "10.1037/a0015701",
+   "10.1037/0033-295x.94.2.211"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/17470216008416717",
+  "headline": "The 2-4-6 task",
+  "who_when": "Peter Wason, Quarterly Journal of Experimental Psychology, 1960",
+  "what_they_did": "Young adults tried to discover a rule generating number sequences, where looking only for confirming examples would lead to wrong conclusions.",
+  "what_they_found": [
+   "Six of 29 participants reached the correct conclusion without first announcing an incorrect one; 13 reached one incorrect conclusion and nine reached two or more.",
+   "Those reaching two or more incorrect conclusions were unable or unwilling to test their hypotheses."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/a0015701",
+   "short_name": "Selective exposure meta-analysis",
+   "who_when": "Hart, Albarracín, Eagly et al., Psychological Bulletin, 2009",
+   "setting": "Studies of information choice",
+   "design": "Meta-analysis",
+   "finding": "A moderate preference for congenial over uncongenial information (d = 0.36), weaker when people's views were already affirmed, not tied to values, or when the available information was low in quality.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "We do tend to pick information that agrees with us, by a moderate amount."
+  },
+  {
+   "doi": "10.2307/3152163",
+   "short_name": "Distorting product information",
+   "who_when": "Russo, Meloy & Medvec, Journal of Marketing Research, 1998",
+   "setting": "Consumer choice between two brands",
+   "design": "Two experiments",
+   "finding": "As information arrived one attribute at a time, people distorted their evaluation of new attributes to support whichever brand was leading, even without prior preference or a required choice; this was roughly double the post-decision distortion due to dissonance.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shoppers bend the facts toward the early favourite before they decide."
+  },
+  {
+   "doi": "10.1017/s1930297500003661",
+   "short_name": "No pre-choice search bias",
+   "who_when": "Chaxel, Russo & Kerimi, Judgment and Decision Making, 2013",
+   "setting": "Consumer choices",
+   "design": "Three studies",
+   "finding": "No pre-choice bias toward searching for preference-supporting information across hedonic, utilitarian, cheap and expensive products; post-choice search bias and evaluation bias (pre- and post-choice) were present.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shoppers may look at balanced information but still interpret it in their favourite's favour."
+  },
+  {
+   "doi": "10.1016/j.jretconser.2019.03.014",
+   "short_name": "Arts-event reputation and search",
+   "who_when": "Lallement, Dejean, Euzéby & Martinez, Journal of Retailing and Consumer Services, 2020",
+   "setting": "Performing-arts events",
+   "design": "Digital information display board with 1,811 respondents",
+   "finding": "Evidence of confirmation bias between positive information and search, plus information avoidance; search changed reputation judgments only for people with no prior opinion.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Once we have an opinion, more searching rarely changes it."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across studies, people prefer belief-consistent information with a moderate effect size (d = 0.36)",
+   "doi": "10.1037/a0015701",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Predecisional distortion of product information was roughly double the post-decision distortion from cognitive dissonance",
+   "doi": "10.2307/3152163",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Strong defence motivation: views are tied to values or held with conviction",
+    "doi": "10.1037/a0015701",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Product information arrives one attribute at a time and one brand emerges as leader",
+    "doi": "10.2307/3152163",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Views were affirmed before choosing information, or the congenial information is low quality",
+    "doi": "10.1037/a0015701",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Before a choice, consumers' search was balanced (no pre-choice search bias)",
+    "doi": "10.1017/s1930297500003661",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Shoppers only go looking for reviews that confirm their first choice.",
+   "reality": "In three studies of consumer choice, there was no pre-choice bias in what information people searched for, though they did evaluate information in a preference-supporting way and searched with bias after choosing.",
+   "doi": "10.1017/s1930297500003661",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Testing ideas by looking for confirming cases is always irrational.",
+   "reality": "Many 'confirmation bias' patterns reflect a positive test strategy, which can be a very good heuristic under common conditions.",
+   "doi": "10.1037/0033-295x.94.2.211",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Reading only the five-star reviews of the product you already like",
+   "Following news sources that agree with you"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Personalised messaging that matches what a customer already believes (illustrative)",
+   "Post-purchase emails that reinforce the choice"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before buying, read the most helpful critical review.",
+   "Write down what would change your mind before you start researching."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Personalisation that exploits existing beliefs can shade into manipulation; regulated mainly through data-protection and political-ad rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Hart et al. 2009) plus independent commerce experiments (Russo et al. 1998). Disconfirming commerce evidence on pre-choice search (Chaxel et al. 2013) and no field study, so not A.",
+  "grade_for_readers": "Good evidence that we interpret information in favour of what we believe; the idea that shoppers only search for confirming information is not well supported.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: selective-exposure meta-analysis (d = 0.36), consumer distortion experiments, null pre-choice search result"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/a0015701"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does confirmation bias in review reading change real purchases?",
+   "Does the selective-exposure effect survive publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/17470216008416717",
+   "apa": "Wason, P. C. (1960). On the Failure to Eliminate Hypotheses in a Conceptual Task. Quarterly Journal of Experimental Psychology, 12(3), 129–140.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/1089-2680.2.2.175",
+   "apa": "Nickerson, R. S. (1998). Confirmation Bias: A Ubiquitous Phenomenon in Many Guises. Review of General Psychology, 2(2), 175–220.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0015701",
+   "apa": "Hart, W., Albarracín, D., Eagly, A. H., Brechan, I., Lindberg, M. J., & Merrill, L. (2009). Feeling validated versus being correct: A meta-analysis of selective exposure to information. Psychological Bulletin, 135(4), 555–588.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-295x.94.2.211",
+   "apa": "Klayman, J., & Ha, Y. W. (1987). Confirmation, disconfirmation, and information in hypothesis testing. Psychological Review, 94(2), 211–228.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/3152163",
+   "apa": "Russo, J. E., Meloy, M. G., & Medvec, V. H. (1998). Predecisional Distortion of Product Information. Journal of Marketing Research, 35(4), 438.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s1930297500003661",
+   "apa": "Chaxel, A. S., Russo, J. E., & Kerimi, N. (2013). Preference-driven biases in decision makers’ information search and evaluation. Judgment and Decision Making, 8(5), 561–576.",
+   "tier": 1,
+   "role": "commerce application / disconfirming",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretconser.2019.03.014",
+   "apa": "Lallement, J., Dejean, S., Euzéby, F., & Martinez, C. (2020). The interaction between reputation and information search: Evidence of information avoidance and confirmation bias. Journal of Retailing and Consumer Services, 53, 101787.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/a0015701",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check Hart et al. (2009) full text for publication-bias analysis"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

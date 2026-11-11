@@ -1,0 +1,330 @@
+{
+ "id": "MOT-25",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Don't Tell Me What to Do",
+  "display_subtitle": "Why pushy messages make us push back",
+  "scientific_name": "Psychological reactance",
+  "aliases": [
+   "reactance",
+   "autonomy and reactance",
+   "freedom threat",
+   "boomerang effect",
+   "PER-04 Psychological reactance (merged)"
+  ],
+  "naming_note": "Absorbs PER-04 (Psychological reactance) as an alias, per triage."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Intrinsic motivation and autonomy",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-11",
+    "name": "Self-determination theory",
+    "relationship": "Both centre on autonomy; reactance is the response when autonomy is threatened."
+   },
+   {
+    "id": "PER-04",
+    "name": "Psychological reactance",
+    "relationship": "Merged into this record."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When a message threatens our freedom to choose, we get annoyed, argue back and sometimes do the opposite.",
+  "plain_definition": "Reactance is the push-back we feel when someone tries to restrict our choices or pressure us. Forceful language like 'you must' tends to make people angry and argumentative, which makes the message less persuasive, and unsolicited advice can even make people choose the opposite on purpose.",
+  "technical_definition": "A motivational state aroused by a threat to behavioural freedom (Brehm, 1966; Brehm & Brehm, 1981), now commonly measured as an intertwined latent construct indicated by anger and counterarguing (Dillard & Shen, 2005; Rains, 2013), which reduces persuasion.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "We value our freedom to choose. When a message seems to threaten it, we react with a mix of anger and negative thoughts (counterarguments). Dillard and Shen showed this combination can be measured, and that it explains why threatening messages lose their persuasive power. Later meta-analyses confirmed that anger and counterarguing work together as one reactance state, and that both are linked to less persuasion.",
+  "sources": [
+   "10.1080/03637750500111815",
+   "10.1111/j.1468-2958.2012.01443.x",
+   "10.1093/hcr/hqaf016"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/03637750500111815",
+  "headline": "Measuring push-back",
+  "who_when": "James Dillard and Lijiang Shen, Communication Monographs, 2005",
+  "what_they_did": "Two parallel studies with messages urging students to floss or to limit their drinking, testing four ways of conceptualising reactance.",
+  "what_they_found": [
+   "A combination of anger and negative thoughts fully mediated the effects of threats to freedom (and trait reactance) on attitudes and intentions.",
+   "Reactance, long thought to be unmeasurable, could be measured with self-report indices of anger and negative cognitions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Message wording and sample sizes. The original theory is Brehm (1966, book); its 1981 update (Brehm & Brehm) is referenced as Tier 2."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/00913367.2026.2725644",
+   "short_name": "Should ads be assertive?",
+   "who_when": "Chu, Liu & Gan, Journal of Advertising, 2026",
+   "setting": "Advertising messages",
+   "design": "Meta-analysis of 142 samples with meta-analytic structural equation modelling",
+   "finding": "Assertive language increased perceived freedom threat (d = 0.72) and state reactance (d = 0.39), and had a small but significant negative effect on persuasion (d = −0.08), serially mediated by threat and reactance; nonprofit ads elicited stronger reactance than for-profit ads.",
+   "why_it_matters_for_readers": "Pushy ad copy backfires a little, and more so for charities."
+  },
+  {
+   "doi": "10.1093/hcr/hqaf016",
+   "short_name": "Freedom-threatening language",
+   "who_when": "Li & Shi, Human Communication Research, 2026",
+   "setting": "Persuasive messages, 2005–2024",
+   "design": "Meta-analyses of 33 studies and 146 effect sizes",
+   "finding": "High freedom-threatening language increased anger (r = .21), negative cognitions (r = .17) and reactance (r = .20); gain vs loss framing made no difference. Anger and negative cognitions were negatively associated with persuasion.",
+   "why_it_matters_for_readers": "It's the bossy tone, not whether a message stresses gains or losses, that triggers push-back."
+  },
+  {
+   "doi": "10.1287/mksc.1030.0033",
+   "short_name": "Unwanted recommendations",
+   "who_when": "Fitzsimons & Lehmann, Marketing Science, 2004",
+   "setting": "Consumer choices with expert and intelligent-agent recommendations",
+   "design": "Four studies",
+   "finding": "Unsolicited advice contradicting consumers' initial impressions triggered reactance, leading consumers not only to ignore recommendations but to deliberately contradict them.",
+   "why_it_matters_for_readers": "Pushing a product someone has already doubted can drive them to the alternative."
+  },
+  {
+   "doi": "10.1108/07363760710773111",
+   "short_name": "Reactance to loyalty programmes",
+   "who_when": "Wendlandt & Schrader, Journal of Consumer Marketing, 2007",
+   "setting": "Bookstore customers",
+   "design": "388 face-to-face interviews with an experimental manipulation of bonding types",
+   "finding": "Contractual bonds provoked reactance; economic bonds raised perceived utility up to a threshold beyond which reactance dominated.",
+   "why_it_matters_for_readers": "Locking customers in can create resentment."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 142 samples, assertive ad language increased perceived freedom threat (d = 0.72) and slightly reduced persuasion (d = −0.08)",
+   "doi": "10.1080/00913367.2026.2725644",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Freedom-threatening language increased reactance (r = .20) across 53 effect sizes; gain vs loss framing had no effect",
+   "doi": "10.1093/hcr/hqaf016",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 20 studies (N = 4,942) supported modelling reactance as intertwined anger and counterarguing",
+   "doi": "10.1111/j.1468-2958.2012.01443.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Language is assertive or freedom-threatening ('you must')",
+    "doi": [
+     "10.1080/00913367.2026.2725644",
+     "10.1093/hcr/hqaf016"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The message comes from a nonprofit rather than a for-profit advertiser",
+    "doi": "10.1080/00913367.2026.2725644",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Advice is unsolicited and contradicts the consumer's initial impression",
+    "doi": "10.1287/mksc.1030.0033",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Loyalty programmes rely on contractual bonds or very strong economic bonds",
+    "doi": "10.1108/07363760710773111",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Messages differ only in gain vs loss framing",
+    "doi": "10.1093/hcr/hqaf016",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Social-psychological bonds in loyalty programmes did not increase reactance",
+    "doi": "10.1108/07363760710773111",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Strong, assertive calls to action always sell harder.",
+   "reality": "A meta-analysis of 142 advertising samples found assertive language slightly reduced persuasion, through increased freedom threat and reactance.",
+   "doi": "10.1080/00913367.2026.2725644",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Loss-framed messages ('don't miss out') trigger reactance.",
+   "reality": "Gain vs loss framing made no significant difference to anger, negative thoughts or reactance.",
+   "doi": "10.1093/hcr/hqaf016",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Wanting something more once it's forbidden",
+   "Ignoring a pushy salesperson's recommendation",
+   "Bristling at 'You MUST read this'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; supported in part by the studies above",
+  "points": [
+   "Soft calls to action ('Want to try?') instead of commands",
+   "Offering choices rather than a single recommended option",
+   "Avoiding hard lock-in contracts"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when you're doing the opposite just because you were pushed; reactance can lead you away from good options too.",
+   "Separate the message from the tone: is the advice right, even if it's bossy?"
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Reactance is mostly a reason for businesses to be less pushy. 'Reverse psychology' tactics that exploit it are rarely studied.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: multiple meta-analyses (Rains 2013; Li & Shi 2026; Chu, Liu & Gan 2026, 142 advertising samples) and commerce experiments (Fitzsimons & Lehmann 2004; Wendlandt & Schrader 2007). Not A: no bias-corrected estimate verified and no large field experiment in commerce found (Route 1 and Route 2 unmet).",
+  "grade_for_readers": "Well supported: pushy messages reliably provoke push-back, though the effect on persuasion is often small.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analyses but no field/bias-correction evidence verified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1111/j.1468-2958.2012.01443.x",
+   "10.1093/hcr/hqaf016",
+   "10.1080/00913367.2026.2725644"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How large is reactance's effect on real purchases in field experiments?",
+   "Do the meta-analytic effects survive publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/b978-0-12-129840-1.50005-3",
+   "apa": "Brehm, S. S., & Brehm, J. W. (1981). Introduction: Freedom, control, and reactance theory. In Psychological reactance: A theory of freedom and control (pp. 1–7). Academic Press.",
+   "tier": 2,
+   "role": "origin (book; Brehm & Brehm 1981 update of Brehm 1966)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "Book chapter DOI checked; publisher and book subtitle from memory"
+  },
+  {
+   "doi": "10.1080/03637750500111815",
+   "apa": "Dillard, J. P., & Shen, L. (2005). On the Nature of Reactance and its Role in Persuasive Health Communication. Communication Monographs, 72(2), 144–168.",
+   "tier": 1,
+   "role": "measurement and test",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1468-2958.2012.01443.x",
+   "apa": "Rains, S. A. (2013). The Nature of Psychological Reactance Revisited: A Meta-Analytic Review. Human Communication Research, 39(1), 47–73.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/hcr/hqaf016",
+   "apa": "Li, Z., & Shi, J. (2026). Message effects on psychological reactance: meta-analyses. Human Communication Research, 52(1), 38–52.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00913367.2026.2725644",
+   "apa": "Chu, T. H., Liu, D., & Gan, H. (2026). Should Ads Be Assertive? A Meta-Analytic Review of the Effects of Assertive Language on Perceived Freedom Threat, State Reactance, and Persuasion Outcomes. Journal of Advertising, 1–20.",
+   "tier": 1,
+   "role": "meta-analysis (advertising)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.1030.0033",
+   "apa": "Fitzsimons, G. J., & Lehmann, D. R. (2004). Reactance to Recommendations: When Unsolicited Advice Yields Contrary Responses. Marketing Science, 23(1), 82–94.",
+   "tier": 1,
+   "role": "commerce experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/07363760710773111",
+   "apa": "Wendlandt, M., & Schrader, U. (2007). Consumer reactance against loyalty programs. Journal of Consumer Marketing, 24(5), 293–304.",
+   "tier": 1,
+   "role": "commerce study (loyalty programmes)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2020.03.002",
+   "apa": "Bertini, M., & Aydinli, A. (2020). Consumer Reactance to Promotional Favors. Journal of Retailing, 96(4), 578–589.",
+   "tier": 1,
+   "role": "commerce study (promotional favours)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/00913367.2026.2725644",
+   "why": "Open-access meta-analysis on assertive ad language"
+  },
+  {
+   "doi": "10.1093/hcr/hqaf016",
+   "why": "Open-access meta-analysis on freedom-threatening language"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Brehm (1966) original book has no DOI in Crossref: if cited, use ISBN after checking; Brehm & Brehm (1981) chapter DOI is verified but publisher/subtitle are from memory",
+   "Rains (2013): Crossref abstract reads 'N = s4,942' (typo); confirm N = 4,942 from the full text",
+   "Bertini & Aydinli (2020) has no abstract: read before citing",
+   "PER-04 merged here; data/excluded/PER-04.json already records the merge"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

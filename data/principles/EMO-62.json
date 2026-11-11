@@ -1,0 +1,215 @@
+{
+ "id": "EMO-62",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "The Lipstick Effect",
+  "display_subtitle": "Why some small luxuries sell better in a downturn",
+  "scientific_name": "Lipstick effect",
+  "aliases": [
+   "lipstick effect",
+   "lipstick index",
+   "recession beauty spending"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & feeling",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-60",
+    "name": "Compensatory consumption",
+    "relationship": "Another account of spending under threat."
+   },
+   {
+    "id": "SOC-14",
+    "name": "Status signalling",
+    "relationship": "Beauty products as signals in a mating market."
+   },
+   {
+    "id": "MOT-22",
+    "name": "Scarcity mindset",
+    "relationship": "Economic scarcity changes priorities."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "In recessions, when spending on most things falls, women's desire for beauty products can rise.",
+  "plain_definition": "People have long noticed that lipstick and similar products seem to hold up, or even grow, in recessions. Experiments suggest the effect is real at the level of desire: reading about a recession made women want most products less but beauty products more. The researchers' explanation, which is debated, is that beauty helps attract partners with resources when times are hard.",
+  "technical_definition": "Increased desire for, and spending on, appearance-enhancing products among women in response to cues of economic recession, alongside decreased desire for most other products.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Hill and colleagues (2012) propose an evolutionary account: in hard times women's desire to attract mates with resources increases, and the effect depends on the perceived mate-attraction function of the products. This explanation is the authors' theory; other explanations (e.g. small affordable treats) were not verified in this record.",
+  "sources": [
+   "10.1037/a0028657"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/a0028657",
+  "headline": "Boosting beauty in an economic decline",
+  "who_when": "Sarah Hill, Christopher Rodeheffer, Vladas Griskevicius, Kristina Durante and Andrew Edward White, Journal of Personality and Social Psychology, 2012",
+  "what_they_did": "Combined historical spending data with experiments that primed recession cues.",
+  "what_they_found": [
+   "Recessionary cues, naturally occurring or primed, decreased desire for most products such as electronics and household items.",
+   "The same cues increased women's desire for products that increase attractiveness: the first experimental demonstration of the lipstick effect.",
+   "The effect depended on the products' perceived mate-attraction function."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The historical spending series and experimental effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/ebs0000061",
+   "short_name": "Attention to beauty products",
+   "who_when": "Sacco, Bermond & Young, Evolutionary Behavioral Sciences, 2016",
+   "setting": "Female participants primed with a recession article or a control article",
+   "design": "Experiment with a dot-probe attention task",
+   "finding": "Women primed with a recession showed a stronger automatic attentional bias towards beauty products relative to control products.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Independent support from a different measure."
+  },
+  {
+   "doi": "10.1016/j.socec.2020.101527",
+   "short_name": "The Great Recession",
+   "who_when": "MacDonald & Dildar, Journal of Behavioral and Experimental Economics, 2020",
+   "setting": "Spending during the Great Recession",
+   "design": "Observational spending data (abstract unavailable)",
+   "finding": "UNVERIFIED (no abstract). Title reports evidence for the lipstick effect during the Great Recession.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Potential field evidence, needs full-text check."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Recession cues lowered desire for most products, but raised women's desire for beauty products",
+   "doi": "10.1037/a0028657",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Products are seen as enhancing attractiveness to potential partners",
+    "doi": "10.1037/a0028657",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Other product categories (electronics, household items): recession cues reduced desire",
+    "doi": "10.1037/a0028657",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Lipstick sales are a reliable recession indicator.",
+   "reality": "The experimental evidence is about desire under recession cues; using sales as an economic indicator was not tested in the sources checked here.",
+   "doi": "10.1037/a0028657",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Cosmetics counters staying busy while big-ticket sales fall",
+   "Treating yourself to a small beauty item instead of a holiday"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Beauty brands promoting affordable 'small luxuries' in downturns (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When money is tight, notice whether small 'treats' are adding up to more than a big purchase you postponed."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "No specific regulatory issue.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Hill et al. 2012, historical data plus experiments; Sacco et al. 2016 independent experiment; MacDonald & Dildar 2020, abstract unavailable). Not A: no meta-analysis or large replication found; experiments rely on priming manipulations and the mating explanation is debated.",
+  "grade_for_readers": "Supported by a handful of studies; the evolutionary explanation is debated.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does the effect replicate in large preregistered studies?",
+   "Does it extend to men or to other 'small luxury' categories?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/a0028657",
+   "apa": "Hill, S. E., Rodeheffer, C. D., Griskevicius, V., Durante, K., & White, A. E. (2012). Boosting beauty in an economic decline: Mating, spending, and the lipstick effect.. Journal of Personality and Social Psychology, 103(2), 275–291.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/ebs0000061",
+   "apa": "Sacco, D. F., Bermond, A., & Young, S. G. (2016). Evidence for the lipstick effect at the level of automatic visual attention.. Evolutionary Behavioral Sciences, 10(3), 213–218.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.socec.2020.101527",
+   "apa": "MacDonald, D., & Dildar, Y. (2020). Social and psychological determinants of consumption: Evidence for the lipstick effect during the Great Recession. Journal of Behavioral and Experimental Economics, 86, 101527.",
+   "tier": 1,
+   "role": "field evidence (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/a0028657",
+   "why": "The original study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read MacDonald & Dildar (2020) full text (no abstract) for field evidence",
+   "Search for preregistered replications of the lipstick-effect experiments (none found with 'lipstick effect replication')",
+   "Find a checked source for alternative explanations (affordable-treat account) or keep them out of the book",
+   "Myth item's 'reality' is editorial framing; check whether any Tier 1 study tests lipstick sales as a recession indicator"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

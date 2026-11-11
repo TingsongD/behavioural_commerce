@@ -1,0 +1,269 @@
+{
+ "id": "HEU-61",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "The Sold-Out Option",
+  "display_subtitle": "How a product you can't have changes what you buy",
+  "scientific_name": "Phantom decoy effect (phantom alternatives)",
+  "aliases": [
+   "phantom decoy",
+   "phantom alternative",
+   "phantom option",
+   "unavailable option effect",
+   "sold-out decoy"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Heuristics & judgment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-07",
+    "name": "Decoy effect",
+    "relationship": "Its sibling: a decoy you can buy versus one that turns out to be unavailable."
+   },
+   {
+    "id": "HEU-08",
+    "name": "Compromise effect",
+    "relationship": "Another context effect where the set of options shapes the choice."
+   },
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "The leading explanation: the target looks like a smaller loss relative to the phantom."
+   },
+   {
+    "id": "INF-06",
+    "name": "Scarcity",
+    "relationship": "Sold-out signals are also scarcity cues."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When a great option turns out to be sold out, we often grab the available option that looks most like it, even if another option would have suited us as well.",
+  "plain_definition": "A 'phantom' is an attractive option you see but can't choose, like a model that is out of stock. Its presence nudges people towards whichever available option is closest to it. It works a bit like a decoy, except the decoy is better than the target, not worse.",
+  "technical_definition": "Increased choice share of a target alternative when a dominating, similar alternative is shown but declared unavailable at the time of choice; the effect depends on the phantom's location in attribute space and on whether its unavailability is known in advance.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "The most supported explanation is a relative-advantage account based on loss aversion: compared with the phantom, the similar target loses little, while the dissimilar competitor loses a lot on the phantom's strong attribute (Pettibone & Wedell, 2007). Whether people know the phantom is unavailable, and how close it is, changes the direction of the effect (Scarpi & Pizzi, 2013).",
+  "sources": [
+   "10.1002/bdm.557",
+   "10.1002/bdm.1778"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1207/s15324834basp1301_9",
+  "headline": "Naming the phantom",
+  "who_when": "Anthony Pratkanis and Peter Farquhar, Basic and Applied Social Psychology, 1992",
+  "what_they_did": "Reviewed 13 research domains on unavailable alternatives, going back almost 60 years.",
+  "what_they_found": [
+   "Identified seven empirical generalisations about how unavailable ('phantom') options influence decisions.",
+   "Argued these findings question basic assumptions of formal choice theory."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The seven generalisations themselves; the review is not an experiment."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/bdm.557",
+   "short_name": "Testing the explanations",
+   "who_when": "Pettibone & Wedell, Journal of Behavioral Decision Making, 2007",
+   "setting": "Laboratory choice among three-option sets",
+   "design": "Two experiments placing phantom decoys at five locations in attribute space",
+   "finding": "Phantom decoy effects were robust across all decoy locations but one, and the pattern best fitted a relative-advantage model based on loss aversion, rather than similarity substitution or range weighting.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the effect is reliable in the lab and points to loss aversion as the reason."
+  },
+  {
+   "doi": "10.1002/bdm.1778",
+   "short_name": "Known vs. surprise sell-outs",
+   "who_when": "Scarpi & Pizzi, Journal of Behavioral Decision Making, 2013",
+   "setting": "Consumer product choice",
+   "design": "Experiments crossing phantom location with whether its unavailability was known",
+   "finding": "Known phantoms were stronger when close and favoured the target; unknown phantoms were stronger when far and favoured the competitor. Phantom knowledge, not location, drove post-choice perceived justice, satisfaction and repatronage intention.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A sold-out message can help or backfire, and can affect whether customers come back."
+  },
+  {
+   "doi": "10.1002/bdm.1930",
+   "short_name": "When the effect flips",
+   "who_when": "Trueblood & Pettibone, Journal of Behavioral Decision Making, 2017",
+   "setting": "Simple perceptual decisions",
+   "design": "Three experiments",
+   "finding": "In perceptual choice, participants preferred competitor options to target options, the opposite of the pattern typically found in consumer choice.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A reminder that the effect is not universal; it depends on the kind of decision."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Phantom decoy effects were robust at four of five tested positions in attribute space",
+   "doi": "10.1002/bdm.557",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In three perceptual-choice experiments, the usual phantom effect reversed",
+   "doi": "10.1002/bdm.1930",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The phantom is close to the target and people know in advance it is unavailable",
+    "doi": "10.1002/bdm.1778",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The phantom dominates the target on attributes, consistent with a loss-aversion account",
+    "doi": "10.1002/bdm.557",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The unavailability is a surprise and the phantom is far away: the effect can favour the competitor instead",
+    "doi": "10.1002/bdm.1778",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Simple perceptual decisions rather than consumer choices: the direction reverses",
+    "doi": "10.1002/bdm.1930",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Showing a sold-out option always pushes people towards the option you want to sell.",
+   "reality": "The direction depends on how close the phantom is and whether people knew it was unavailable; in some conditions it favours the competitor.",
+   "doi": "10.1002/bdm.1778",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A 'sold out' premium model listed next to a slightly lesser one",
+   "A hotel room type shown as 'no longer available' at your dates",
+   "An out-of-stock size or colour on a product page"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Leaving sold-out items visible in listings rather than hiding them (illustrative)",
+   "Showing a premium 'waitlist' version beside available models (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When your first choice is unavailable, compare the remaining options from scratch rather than picking the one that looks most like it.",
+   "Be wary of listings where the best option is permanently 'sold out'."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Displaying genuinely sold-out products is lawful. Showing options that were never available to steer choices could be a misleading practice ('bait' advertising) in many jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies supporting a phantom effect in choice (Pettibone & Wedell 2007; Scarpi & Pizzi 2013; Highhouse 1996, abstract unavailable), with strong moderators and a reversal in perceptual tasks (Trueblood & Pettibone 2017). Not A: no meta-analysis or field study found.",
+  "grade_for_readers": "Consistent lab evidence, but the direction depends on the situation and there are no real-store tests yet.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does the phantom effect appear in real online stores with out-of-stock items?",
+   "How do repeated sell-outs affect trust and repeat purchase?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1207/s15324834basp1301_9",
+   "apa": "Pratkanis, A. R., & Farquhar, P. H. (1992). A Brief History of Research on Phantom Alternatives: Evidence for Seven Empirical Generalizations About Phantoms. Basic and Applied Social Psychology, 13(1), 103–122.",
+   "tier": 1,
+   "role": "origin (review)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/bdm.557",
+   "apa": "Pettibone, J. C., & Wedell, D. H. (2007). Testing alternative explanations of phantom decoy effects. Journal of Behavioral Decision Making, 20(3), 323–341.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/bdm.1778",
+   "apa": "Scarpi, D., & Pizzi, G. (2013). The Impact of Phantom Decoys on Choices and Perceptions. Journal of Behavioral Decision Making, 26(5), 451–461.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/bdm.1930",
+   "apa": "Trueblood, J. S., & Pettibone, J. C. (2017). The Phantom Decoy Effect in Perceptual Decision Making. Journal of Behavioral Decision Making, 30(2), 157–167.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/obhd.1996.0006",
+   "apa": "Highhouse, S. (1996). Context-Dependent Selection: The Effects of Decoy and Phantom Job Candidates. Organizational Behavior and Human Decision Processes, 65(1), 68–76.",
+   "tier": 1,
+   "role": "supporting evidence (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/bdm.1778",
+   "why": "Accessible consumer-choice study on known vs. unknown sell-outs"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Highhouse (1996) full text (no abstract): confirm it shows a phantom effect in job-candidate choice",
+   "Read Pratkanis & Farquhar (1992) for the seven generalisations",
+   "Search for field or online-store evidence on stockouts as phantom decoys (e.g. the stockout literature)",
+   "Search for a meta-analysis of context effects including phantoms"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "id": "CMP-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Disrupt Then Reframe",
+  "display_subtitle": "'It's 300 pennies… that's a bargain!'",
+  "scientific_name": "Disrupt-then-reframe technique (DTR)",
+  "aliases": [
+   "disrupt-then-reframe",
+   "DTR",
+   "confusion technique"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Compliance techniques",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CMP-10",
+    "name": "Fear-then-relief",
+    "relationship": "An emotional variant of disruption."
+   },
+   {
+    "id": "PRC-12",
+    "name": "Pennies-a-day",
+    "relationship": "Unusual price expressions."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A small oddity in a sales pitch (like quoting a price in pennies) followed straight away by a reason to buy can nudge people to say yes.",
+  "plain_definition": "In the original studies, door-to-door sellers said cards cost '300 pennies… that's $3, it's a bargain'. The odd phrasing briefly disrupts our usual resistance, and the quick reframe slips in. Meta-analysis supports it, but the evidence base is small and the effect is weaker for sales than for charity.",
+  "technical_definition": "A compliance technique in which a subtle disruption of the request script is immediately followed by a reframing that gives a reason to comply; both components in sequence are required.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Davis and Knowles argue that disrupting a person's understanding of a request opens a brief window in which a new framing is accepted. An emotional version (fear-then-relief followed by an argument) produced similar effects.",
+  "sources": [
+   "10.1037/0022-3514.76.2.192",
+   "10.1111/jasp.12156"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.76.2.192",
+  "headline": "300 pennies",
+  "who_when": "Barbara Price Davis and Eric Knowles, JPSP, 1999",
+  "what_they_did": "Four door-to-door studies selling charity note cards, stating the price in pennies rather than dollars and then saying 'It's a bargain'.",
+  "what_they_found": [
+   "The disrupt-then-reframe script increased purchases.",
+   "Both the disruption and the reframe were needed, in that order.",
+   "The effect held when sellers were blind to the other scripts."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Purchase rates."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/08934210903092590",
+   "short_name": "Meta-analysis",
+   "who_when": "Carpenter & Boster, Communication Reports, 2009",
+   "setting": "DTR studies",
+   "design": "Meta-analysis with trim-and-fill",
+   "finding": "Weighted mean r = .28 (OR = 3.47); more effective for nonprofits (r = .32) than in sales (r = .20); no evidence of publication bias by trim and fill.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "r = .28 overall; r = .20 in sales contexts",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Works in sales, but less than for charity."
+  },
+  {
+   "doi": "10.1515/plc-2015-0010",
+   "short_name": "French replication",
+   "who_when": "Saint-Bauzel, Pelt, Barbier & Fointiat, Psychology of Language and Communication, 2015",
+   "setting": "France",
+   "design": "Replication and refinement",
+   "finding": "When the two phases were linked, a greater persuasive effect was observed, consistent with the literature.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "An independent replication outside the original lab."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across DTR studies, the effect in sales contexts was r = .20, smaller than for nonprofits (r = .32)",
+   "doi": "10.1080/08934210903092590",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Nonprofit requests",
+    "doi": "10.1080/08934210903092590",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Disruption immediately followed by the reframe",
+    "doi": "10.1037/0022-3514.76.2.192",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Sales contexts",
+    "doi": "10.1080/08934210903092590",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Either component alone",
+    "doi": "10.1037/0022-3514.76.2.192",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any confusing sales patter increases sales.",
+   "reality": "Davis and Knowles found the disruption only worked when immediately followed by a reframe.",
+   "doi": "10.1037/0022-3514.76.2.192",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Unusual price expressions ('300 pennies')",
+   "A salesperson's odd joke followed by 'and it's half price today'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Quirky price phrasing followed by a value statement (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When a pitch suddenly confuses you, pause before agreeing to the next sentence."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Lawful if truthful; deliberately confusing consumers about price can breach unfair-commercial-practice rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: a meta-analysis (Carpenter & Boster 2009, no bias by trim-and-fill) and replications (Saint-Bauzel et al. 2015) support it, but the evidence base is small, mostly small-sample field studies, trim-and-fill is a weak bias test, and no large preregistered replication exists.",
+  "grade_for_readers": "Some evidence, but from a small set of studies.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/08934210903092590"
+  ],
+  "replications": [
+   "10.1515/plc-2015-0010",
+   "10.1111/jasp.12156"
+  ],
+  "open_questions": [
+   "Would a preregistered, well-powered replication confirm DTR?",
+   "Does DTR work in online commerce?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.76.2.192",
+   "apa": "Davis, B. P., & Knowles, E. S. (1999). A disrupt-then-reframe technique of social influence. Journal of Personality and Social Psychology, 76(2), 192–199.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/08934210903092590",
+   "apa": "Carpenter, C. J., & Boster, F. J. (2009). A Meta-Analysis of the Effectiveness of the Disrupt-Then-Reframe Compliance Gaining Technique. Communication Reports, 22(2), 55–62.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1515/plc-2015-0010",
+   "apa": "Saint-Bauzel, R., Pelt, A., Barbier, L., & Fointiat, V. (2015). Disrupt-Then-Reframe is in the Air: A French Replication and Refinement. Psychology of Language and Communication, 19(2), 162–173.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/jasp.12156",
+   "apa": "Dolinski, D., & Szczucka, K. (2013). Emotional disrupt‐then‐reframe technique of social influence. Journal of Applied Social Psychology, 43(10), 2031–2041.",
+   "tier": 1,
+   "role": "extension",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a large preregistered DTR replication",
+   "Count independent labs in Carpenter & Boster (2009)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

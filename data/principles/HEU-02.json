@@ -1,0 +1,328 @@
+{
+ "id": "HEU-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Availability Shortcut",
+  "display_subtitle": "If it comes to mind easily, it must be common",
+  "scientific_name": "Availability heuristic",
+  "aliases": [
+   "availability bias",
+   "ease-of-retrieval effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Judgment heuristics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "Sister heuristic from Tversky & Kahneman (1974)."
+   },
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "Ease of retrieval is one kind of fluency."
+   },
+   {
+    "id": "HEU-03",
+    "name": "Representativeness",
+    "relationship": "Both can produce the conjunction fallacy."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We judge how likely or common something is by how easily examples spring to mind.",
+  "plain_definition": "If you can quickly think of examples of something, such as plane crashes or happy BMW owners, you assume it must be frequent or true. Vivid, recent or heavily reported events come to mind more easily, so they get overweighted.",
+  "technical_definition": "A judgment strategy in which the frequency or probability of a class is estimated by the ease with which instances can be brought to mind; in its ease-of-retrieval form, the subjective experience of ease (rather than the number of instances retrieved) informs the judgment.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Memory is the quickest data source we have. Tversky and Kahneman (1974) described availability as a shortcut used to judge frequency and plausibility. Schwarz and colleagues (1991) showed that the feeling of ease itself matters: recalling six examples of your own assertive behaviour (easy) made people rate themselves as more assertive than recalling twelve (hard).",
+  "sources": [
+   "10.1126/science.185.4157.1124",
+   "10.1037/0022-3514.61.2.195"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/0010-0285(73)90033-9",
+  "headline": "Naming the shortcut",
+  "who_when": "Amos Tversky and Daniel Kahneman, Cognitive Psychology, 1973",
+  "what_they_did": "Experiments asking people to judge frequencies and probabilities.",
+  "what_they_found": [
+   "Abstract not available via Crossref/OpenAlex; findings must be confirmed from full text."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0022-3514.61.2.195",
+   "short_name": "Six versus twelve examples",
+   "who_when": "Schwarz, Bless, Strack et al., JPSP, 1991",
+   "setting": "Self-judgments in the lab",
+   "design": "Three experiments: recall few (easy) versus many (hard) examples of a behaviour",
+   "finding": "Recalling six examples (easy) shifted self-ratings in the direction of the examples; recalling twelve (hard) reversed the effect. The effect vanished when people could attribute the difficulty to an outside influence.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Feeling that examples come easily, not the examples themselves, drives the judgment.",
+   "note": "The abstract returned is a German-language summary (ICA translation); content matches the numbers six and twelve."
+  },
+  {
+   "doi": "10.1037/bul0000122",
+   "short_name": "The ease-of-retrieval meta-analysis",
+   "who_when": "Weingarten & Hutchinson, Psychological Bulletin, 2018",
+   "setting": "142 papers",
+   "design": "Meta-analysis of 263 studies and 582 effect sizes",
+   "finding": "The standard few-versus-many manipulation has a medium-sized effect; about a third to half of it is mediated by felt ease. Publication bias reduces the standard effect by up to one third.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The core effect survives a bias correction, though it is smaller than published studies suggest."
+  },
+  {
+   "doi": "10.1086/209502",
+   "short_name": "Reasons to drive a BMW",
+   "who_when": "Wänke, Bohner & Jurkowitsch, Journal of Consumer Research, 1997",
+   "setting": "Car advertising",
+   "design": "Ad asking readers to name one versus 10 reasons for (or against) choosing a BMW over a Mercedes",
+   "finding": "When generating reasons was easy (one reason), people rated BMW more favourably than when it was hard (10 reasons), even when they only imagined doing the task.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Ads that ask you to 'think of all the reasons' can backfire."
+  },
+  {
+   "doi": "10.1257/app.6.3.206",
+   "short_name": "Flood insurance after floods",
+   "who_when": "Gallagher, AEJ: Applied Economics, 2014",
+   "setting": "US flood insurance purchases",
+   "design": "National panel of large regional floods and insurance policies",
+   "finding": "Insurance take-up spikes the year after a flood and then steadily declines to baseline; communities in the same TV market that were not flooded also increase take-up, at one-third the rate. The pattern fits a learning model with forgetting.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Recent, vivid events change what people buy, then fade.",
+   "note": "The author interprets the pattern as Bayesian learning with forgetting rather than labelling it availability; present as consistent with, not proof of, the heuristic."
+  },
+  {
+   "doi": "10.1037/0278-7393.24.3.754",
+   "short_name": "The letter-R critique",
+   "who_when": "Sedlmeier, Hertwig & Gigerenzer, JEP: Learning, Memory, and Cognition, 1998",
+   "setting": "Lab judgments of letter positions",
+   "design": "Three studies testing precise versions of the availability account",
+   "finding": "Judgments of whether letters appear more often in first or second position generally followed actual proportions, challenging the classic claim that availability biases these judgments.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "One famous demonstration has not held up; the heuristic is better supported by the ease-of-retrieval work."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Meta-analysis of 142 papers, 263 studies and 582 effect sizes",
+   "doi": "10.1037/bul0000122",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Publication bias reduces the standard ease-of-retrieval effect by up to one third",
+   "doi": "10.1037/bul0000122",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Flood insurance take-up spikes the year after a flood; non-flooded neighbours in the same TV market increase take-up at one-third the rate",
+   "doi": "10.1257/app.6.3.206",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Events are vivid, memorable or heavily reported (systematic over- and under-estimation of causes of death traced to exposure and memorability)",
+    "doi": "10.1037/0278-7393.4.6.551",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Theory-based moderators such as polarized attitudes behave as predicted",
+    "doi": "10.1037/bul0000122",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People can attribute the difficulty of recall to an outside cause",
+    "doi": "10.1037/0022-3514.61.2.195",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Moderator manipulations that differ from the standard few-versus-many task give smaller, often reversed effects",
+    "doi": "10.1037/bul0000122",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The 'letter R' demonstration proves availability distorts everyday frequency judgments.",
+   "reality": "A careful re-test found that judgments of letter positions generally followed the actual proportions.",
+   "doi": "10.1037/0278-7393.24.3.754",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "More reasons always means more persuasion.",
+   "reality": "Asking people to generate many reasons can make the conclusion feel weaker because the task feels hard.",
+   "doi": [
+    "10.1086/209502",
+    "10.1037/0022-3514.61.2.195"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Feeling flying is dangerous after news of a crash",
+   "Buying insurance right after a disaster in the news",
+   "Thinking a product is popular because you keep seeing it in your feed"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Vivid testimonials and 'just bought' notifications make purchases feel common",
+   "Ad copy that asks for one easy reason rather than many"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask 'how would I know how common this is?' and look for a base rate, not examples.",
+   "Notice when the news or your feed is supplying the examples."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Using vivid examples is lawful; fabricated 'just sold' notifications are fake social proof and can be deceptive (see dark-pattern entries).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Weingarten & Hutchinson 2018) plus multiple independent supporting studies. Could qualify for A Route 1 (meta-analytic effect remains after bias correction; commerce study Wänke et al. 1997) once the full text confirms significance after correction.",
+  "grade_for_readers": "Good evidence that how easily examples come to mind shapes judgment. Some famous classroom demonstrations have not held up.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: ease-of-retrieval meta-analysis with publication-bias correction, consumer ad study, insurance field data; letter-position demonstration challenged"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/bul0000122"
+  ],
+  "replications": [
+   "10.1037/0278-7393.24.3.754"
+  ],
+  "open_questions": [
+   "How much of the field evidence (insurance after disasters) is availability rather than rational updating?",
+   "Does ease of retrieval matter for online reviews and feeds?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/0010-0285(73)90033-9",
+   "apa": "Tversky, A., & Kahneman, D. (1973). Availability: A heuristic for judging frequency and probability. Cognitive Psychology, 5(2), 207–232.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.185.4157.1124",
+   "apa": "Tversky, A., & Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. Science, 185(4157), 1124–1131.",
+   "tier": 1,
+   "role": "origin / review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.61.2.195",
+   "apa": "Schwarz, N., Bless, H., Strack, F., Klumpp, G., Rittenauer-Schatka, H., & Simons, A. (1991). Ease of retrieval as information: Another look at the availability heuristic. Journal of Personality and Social Psychology, 61(2), 195–202.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000122",
+   "apa": "Weingarten, E., & Hutchinson, J. W. (2018). Does ease mediate the ease-of-retrieval effect? A meta-analysis. Psychological Bulletin, 144(3), 227–283.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209502",
+   "apa": "Wänke, M., Bohner, G., & Jurkowitsch, A. (1997). There Are Many Reasons to Drive a BMW: Does Imagined Ease of Argument Generation Influence Attitudes? Journal of Consumer Research, 24(2), 170–178.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/app.6.3.206",
+   "apa": "Gallagher, J. (2014). Learning about an Infrequent Event: Evidence from Flood Insurance Take-Up in the United States. American Economic Journal: Applied Economics, 6(3), 206–233.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0278-7393.4.6.551",
+   "apa": "Lichtenstein, S., Slovic, P., Fischhoff, B., Layman, M., & Combs, B. (1978). Judged frequency of lethal events. Journal of Experimental Psychology: Human Learning and Memory, 4(6), 551–578.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0278-7393.24.3.754",
+   "apa": "Sedlmeier, P., Hertwig, R., & Gigerenzer, G. (1998). Are judgments of the positional frequencies of letters systematically biased due to availability? Journal of Experimental Psychology: Learning, Memory, and Cognition, 24(3), 754–770.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/209502",
+   "why": "Open-access, readable consumer example (BMW ad)"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Tversky & Kahneman (1973) has no abstract in Crossref/OpenAlex: classic_study findings must be confirmed from full text",
+   "Confirm from Weingarten & Hutchinson (2018) full text that the effect remains significant after bias correction (needed for an A grade)",
+   "Schwarz et al. (1991) abstract is a German summary; confirm details in English full text"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

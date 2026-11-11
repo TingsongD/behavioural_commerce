@@ -1,0 +1,260 @@
+{
+ "id": "PRC-29",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Surge Pricing Backlash",
+  "display_subtitle": "Why paying more than the person next to you feels wrong",
+  "scientific_name": "Dynamic pricing aversion (fairness of price discrimination)",
+  "aliases": [
+   "dynamic pricing fairness",
+   "surge pricing aversion",
+   "personalised pricing backlash",
+   "price discrimination fairness"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-28",
+    "name": "Price fairness",
+    "relationship": "The general principle this is a case of."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Charging different people different prices for the same thing can save a seller money in theory and cost it customers in practice.",
+  "plain_definition": "Dynamic and personalised pricing mean the price depends on who you are, when you buy or how demand is changing. Shoppers often find this unfair, especially when they discover others paid less. Being targeted based on demographics also feels unfair to many people.",
+  "technical_definition": "Dynamic pricing aversion is the negative reaction (lower perceived fairness and satisfaction) to prices that differ across consumers, time or channels for the same product.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "People compare their price with what others paid. When the difference seems arbitrary, outside their control or intentional, it violates fairness norms and reduces satisfaction and support for the brand.",
+  "sources": [
+   "10.1086/508435",
+   "10.1093/jcr/ucaf048"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/508435",
+  "headline": "Dynamic pricing and fairness",
+  "who_when": "Kelly Haws and William Bearden, Journal of Consumer Research, 2006",
+  "what_they_did": "Three studies of seller-, consumer-, time- and auction-based price differences.",
+  "what_they_found": [
+   "Price differences from dynamic pricing practices reduced perceived fairness and purchase satisfaction."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/jcr/ucaf048",
+   "short_name": "Demographic targeting",
+   "who_when": "Shaddy, Friedman & Toubia, Journal of Consumer Research, 2026",
+   "setting": "Experiments and Facebook A/B tests",
+   "design": "Fourteen experiments, 13 supplemental studies and two Facebook A/B tests",
+   "finding": "When consumers learned or inferred that targeting was based on demographic characteristics, fairness perceptions and brand support suffered relative to broad advertising; relevance, controllability and lower perceived intentionality reduced the effect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Fourteen experiments (N = 9,399)",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Two Facebook A/B tests (N = 513,151)",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Being singled out feels unfair, even in advertising."
+  },
+  {
+   "doi": "10.1287/mksc.1070.0323",
+   "short_name": "Size-based price premiums",
+   "who_when": "Anderson & Simester, Marketing Science, 2008",
+   "setting": "Mail-order catalogue",
+   "design": "Large-scale field test",
+   "finding": "Customers paying a premium for larger sizes perceived it as unfair and bought less; gross profits fell by 6% to 8%.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Gross profits fell 6% to 8%",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Differential pricing that customers can see can backfire in the field."
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2015.11.004",
+   "short_name": "Personalised pricing",
+   "who_when": "Richards, Liaukonyte & Streletskaya, International Journal of Industrial Organization, 2016",
+   "setting": "Experiment",
+   "design": "No abstract available",
+   "finding": "UNVERIFIED (no abstract available). Title indicates a study of personalised pricing and price fairness.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Read before use."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Facebook A/B tests with 513,151 people showed demographic targeting reduced fairness perceptions and brand support",
+   "doi": "10.1093/jcr/ucaf048",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A visible size-based price premium cut a retailer's gross profits by 6% to 8%",
+   "doi": "10.1287/mksc.1070.0323",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Targeting is based on attributes that seem irrelevant or uncontrollable",
+    "doi": "10.1093/jcr/ucaf048",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Price differences are visible to customers",
+    "doi": "10.1287/mksc.1070.0323",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Targeting criteria are relevant to preferences, controllable by consumers or seen as unintentional",
+    "doi": "10.1093/jcr/ucaf048",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Customers accept dynamic pricing because airlines have always done it.",
+   "reality": "Price differences from dynamic pricing reduce perceived fairness and satisfaction in experiments.",
+   "doi": "10.1086/508435",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ride-hailing surge prices",
+   "Airline and hotel prices that change by the hour",
+   "Different online prices for different customers"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Dynamic pricing with clear, controllable rules (e.g. off-peak discounts rather than peak surcharges)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check prices in a private window or on another device.",
+   "Ask whether a price difference reflects something you control (timing, membership)."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Dynamic pricing is generally lawful, but personalised pricing based on personal data, and pricing that discriminates on protected characteristics, can raise data-protection and anti-discrimination issues. Editorial; do not assert specific laws without a legal source.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Haws & Bearden 2006; Shaddy et al. 2026 with large A/B tests; Anderson & Simester 2008 field test). No meta-analysis specific to dynamic pricing verified.",
+  "grade_for_readers": "Good evidence that visible price differences feel unfair and can backfire.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How do consumers react to surge pricing in real ride-hailing data?",
+   "Does transparency about pricing rules reduce backlash?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/508435",
+   "apa": "Haws, K. L., & Bearden, W. O. (2006). Dynamic Pricing and Consumer Fairness Perceptions. Journal of Consumer Research, 33(3), 304–311.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucaf048",
+   "apa": "Shaddy, F., Friedman, E. M. S., & Toubia, O. (2026). Fairness Perceptions in Demographic Targeting. Journal of Consumer Research, 53(1), 22–47.",
+   "tier": 1,
+   "role": "lab and field experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.1070.0323",
+   "apa": "Anderson, E. T., & Simester, D. I. (2008). Research Note—Does Demand Fall When Customers Perceive That Prices Are Unfair? The Case of Premium Pricing for Large Sizes. Marketing Science, 27(3), 492–500.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijindorg.2015.11.004",
+   "apa": "Richards, T. J., Liaukonyte, J., & Streletskaya, N. A. (2016). Personalized pricing and price fairness. International Journal of Industrial Organization, 44, 138–153.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/508435",
+   "why": "Open-access classic study"
+  },
+  {
+   "doi": "10.1093/jcr/ucaf048",
+   "why": "Open-access study with large A/B tests"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Richards et al. (2016) full text (no abstract)",
+   "Search for field evidence on surge-pricing backlash (e.g. ride-hailing)",
+   "Kahneman, Knetsch & Thaler (1986) cited in v0.1: see PRC-28 outstanding item"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

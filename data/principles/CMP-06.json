@@ -1,0 +1,241 @@
+{
+ "id": "CMP-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "'But You Are Free'",
+  "display_subtitle": "Reminding people they can say no, to get a yes",
+  "scientific_name": "But-you-are-free technique (BYAF)",
+  "aliases": [
+   "but-you-are-free",
+   "BYAF",
+   "evoking freedom",
+   "no-pressure framing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Compliance techniques",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "INF-02",
+    "name": "Commitment and consistency",
+    "relationship": "Self-presentation explanations overlap."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Adding 'but of course, you're free to refuse' to a request was claimed to boost compliance, but the most careful studies find little or no effect.",
+  "plain_definition": "The idea is simple: remind people they're free to say no and they feel less pressured, so they say yes more often. An early meta-analysis supported it, but a newer preregistered meta-analysis found that the few low-risk-of-bias studies show no reliable effect, and the literature looks barely replicable.",
+  "technical_definition": "A compliance technique in which a request is followed by an explicit statement that the target is free to accept or refuse, proposed to increase compliance by reducing perceived threat to freedom or through self-presentation.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Proposed mechanisms include lower perceived threat to freedom (reactance) and politeness or self-presentation; Carpenter and Pascual found BYAF associated with lower perceived freedom threat.",
+  "sources": [
+   "10.1080/15534510.2016.1156569",
+   "10.1080/10510974.2012.727941"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/10510974.2012.727941",
+  "headline": "The first meta-analysis",
+  "who_when": "Christopher Carpenter, Communication Studies, 2013",
+  "what_they_did": "Meta-analysed 42 studies of the BYAF technique.",
+  "what_they_found": [
+   "BYAF increased compliance in most contexts, regardless of request type.",
+   "Effectiveness diminished when the decision was not made immediately."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Original study (Guéguen & Pascual, 2000, Current Research in Social Psychology) has no DOI; it was not verified."
+ },
+ "key_studies": [
+  {
+   "doi": "10.15626/mp.2020.2640",
+   "short_name": "Preregistered re-examination",
+   "who_when": "Fillon, Souchet, Pascual & Girandola, Meta-Psychology, 2023",
+   "setting": "52 experiments (N = 19,528)",
+   "design": "Preregistered meta-analysis with risk-of-bias assessment",
+   "finding": "Overall effect g = 0.44, but only seven studies were low risk of bias and they showed no effect (g = 0.11, CI −0.18 to 0.40); reproducibility indices were critically low (R-index 9.77%, expected discovery rate 6%).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Low-risk-of-bias studies: g = 0.11, not significant",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Expected discovery rate of just 6%",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The headline effect may be an artefact of weak studies."
+  },
+  {
+   "doi": "10.1080/10510974.2012.727941",
+   "short_name": "Carpenter meta-analysis",
+   "who_when": "Christopher Carpenter, Communication Studies, 2013",
+   "setting": "42 studies",
+   "design": "Meta-analysis",
+   "finding": "BYAF increased compliance in most contexts, with weaker effects when the decision was delayed.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The earlier, more positive summary."
+  },
+  {
+   "doi": "10.1080/15534510.2016.1156569",
+   "short_name": "Three-country field study",
+   "who_when": "Carpenter & Pascual, Social Influence, 2016",
+   "setting": "Online (US) and field (France, Norway, US)",
+   "design": "Two studies",
+   "finding": "BYAF was associated with lower perceived freedom threat and with higher compliance than direct or polite requests in the field study.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A positive multi-country test, though small samples per country."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Only seven of 52 BYAF experiments were low risk of bias, and together they showed no effect (g = 0.11)",
+   "doi": "10.15626/mp.2020.2640",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Face-to-face requests",
+    "doi": "10.15626/mp.2020.2640",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Immediate decisions",
+    "doi": "10.1080/10510974.2012.727941",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Low-risk-of-bias studies show no reliable effect",
+    "doi": "10.15626/mp.2020.2640",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Decisions that are not made immediately",
+    "doi": "10.1080/10510974.2012.727941",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "'You're free to say no' is a proven way to boost compliance.",
+   "reality": "In a preregistered meta-analysis, the low-risk-of-bias studies showed no effect and the literature's replicability was critically low.",
+   "doi": "10.15626/mp.2020.2640",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'No pressure, but would you…?'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "'Cancel anytime' and 'no obligation' wording (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice that 'you're free to refuse' is still a request; decide as you would without it."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Note that 'cancel anytime' claims must be true.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: the meta-analytic effect disappears after bias assessment: in a preregistered meta-analysis, the seven low-risk-of-bias studies showed no effect (Fillon et al. 2023: g = 0.11, n.s.; R-index 9.77%). Not D: no failed RRR or large preregistered replication. Consider D if a multi-site replication fails.",
+  "grade_for_readers": "Weak evidence: the careful studies don't find it.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "Downgraded B to C: preregistered meta-analysis finds no effect in low-risk-of-bias studies"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/10510974.2012.727941",
+   "10.15626/mp.2020.2640"
+  ],
+  "replications": [
+   "10.1080/15534510.2016.1156569"
+  ],
+  "open_questions": [
+   "Would a preregistered, well-powered multi-site replication find any BYAF effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/10510974.2012.727941",
+   "apa": "Carpenter, C. J. (2013). A Meta-Analysis of the Effectiveness of the “But You Are Free” Compliance-Gaining Technique. Communication Studies, 64(1), 6–17.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.15626/mp.2020.2640",
+   "apa": "Fillon, A., Souchet, L., Pascual, A., & Girandola, F. (2023). Effectiveness of the “But-you-are-free” technique. Meta-Psychology, 7.",
+   "tier": 1,
+   "role": "re-meta-analysis (preregistered; critique)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/15534510.2016.1156569",
+   "apa": "Carpenter, C. J., & Pascual, A. (2016). Testing the reactance vs. the reciprocity of politeness explanations for the effectiveness of the “but you are free” compliance-gaining technique. Social Influence, 11(2), 101–110.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.15626/mp.2020.2640",
+   "why": "Open access preregistered meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Original Guéguen & Pascual (2000) has no DOI and was not verified; check its status and whether any Guéguen BYAF studies are retracted or under expression of concern",
+   "Many BYAF studies come from N. Guéguen's lab; a 2023 retraction notice in The Journal of Social Psychology concerns a colour/attractiveness paper (author not confirmed in tool output). Verify whether Guéguen has retractions or expressions of concern and whether any BYAF studies are affected",
+   "[2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

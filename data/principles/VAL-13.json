@@ -1,0 +1,250 @@
+{
+ "id": "VAL-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Harm by Doing vs Not Doing",
+  "display_subtitle": "Why we judge harmful actions more harshly than harmful inaction",
+  "scientific_name": "Omission bias",
+  "aliases": [
+   "omission-commission asymmetry",
+   "action-inaction asymmetry"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Prospect theory and value",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "VAL-05",
+    "name": "Status quo bias",
+    "relationship": "Inaction usually means keeping the status quo."
+   },
+   {
+    "id": "VAL-12",
+    "name": "Regret aversion",
+    "relationship": "Action regret vs inaction regret."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Harm caused by doing something feels worse than the same harm caused by doing nothing.",
+  "plain_definition": "Omission bias is the tendency to see harm from action as worse than equal harm from inaction. It helps explain why people stick with defaults: not acting feels safer and less blameworthy.",
+  "technical_definition": "The tendency to judge harmful commissions as worse, more immoral or more blameworthy than equally harmful omissions, and to prefer harmful omissions over less harmful commissions.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Spranca, Minsk and Baron describe it as overgeneralising a useful heuristic: people often judge that omissions don't cause outcomes, and normally omissions differ from commissions in physical movement and in other causes being present.",
+  "sources": [
+   "10.1016/0022-1031(91)90011-t"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1002/bdm.3960030404",
+  "headline": "Reluctance to vaccinate",
+  "who_when": "Ilana Ritov and Jonathan Baron, Journal of Behavioral Decision Making, 1990",
+  "what_they_did": "Asked participants whether they would vaccinate a hypothetical child when the vaccine itself could cause death.",
+  "what_they_found": [
+   "People were reluctant to vaccinate even when death from the vaccine was much less likely than death from the disease.",
+   "Reluctance increased when there was an unidentifiable 'risk group' for vaccine death."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Threshold risk levels."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/01461672211042315",
+   "short_name": "Preregistered meta-analysis",
+   "who_when": "Yeung, Yay & Feldman, PSPB, 2022",
+   "setting": "Moral judgments and decisions",
+   "design": "Preregistered meta-analysis of 21 samples (13 articles, 49 effects)",
+   "finding": "Overall effect g = 0.45, stronger for morality and blame than for decisions; effects persisted after most publication-bias adjustments, though tests were mixed.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "g = 0.45",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The bias survives bias correction, but the evidence base is small."
+  },
+  {
+   "doi": "10.1016/0022-1031(91)90011-t",
+   "short_name": "Omission and commission",
+   "who_when": "Spranca, Minsk & Baron, JESP, 1991",
+   "setting": "Lab scenarios",
+   "design": "Scenarios contrasting omissions and commissions with equal intentions and consequences",
+   "finding": "Harmful omissions were often rated less immoral than harmful commissions; a few participants would accept greater harm to avoid acting.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Defines the bias."
+  },
+  {
+   "doi": "10.1016/j.jesp.2020.103977",
+   "short_name": "Replication",
+   "who_when": "Jamison, Yay & Feldman, JESP, 2020",
+   "setting": "Online",
+   "design": "Replication of omission-bias scenarios",
+   "finding": "UNVERIFIED (no abstract): reported to replicate omission bias for morality and blame judgments.",
+   "provenance": "unverified-memory",
+   "action": "Confirm from full text."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A preregistered meta-analysis found an omission bias effect of g = 0.45",
+   "doi": "10.1177/01461672211042315",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Moral and blame judgments rather than decisions",
+    "doi": "10.1177/01461672211042315",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "When there is an unidentifiable risk group for harm from acting",
+    "doi": "10.1002/bdm.3960030404",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Decisions show weaker effects than judgments",
+    "doi": "10.1177/01461672211042315",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "No reverse effect for good outcomes",
+    "doi": "10.1016/0022-1031(91)90011-t",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Omission bias is equally strong in what people do as in how they judge others.",
+   "reality": "Effects are stronger for morality and blame judgments than for decisions.",
+   "doi": "10.1177/01461672211042315",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Not vaccinating because a side effect would feel like your fault",
+   "Leaving a bad investment rather than switching"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Opt-out defaults stick partly because switching feels like a responsible action (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare the outcomes of acting and not acting directly; doing nothing is also a choice."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Not a commercial tactic in itself; relevant to defaults and auto-renewals.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: a preregistered meta-analysis (Yeung et al. 2022) with effects persisting after most bias adjustments, plus independent experiments. Not A: no field or commerce study.",
+  "grade_for_readers": "Good lab evidence; little real-world testing.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/01461672211042315"
+  ],
+  "replications": [
+   "10.1016/j.jesp.2020.103977"
+  ],
+  "open_questions": [
+   "How much does omission bias contribute to default and auto-renewal stickiness in real markets?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1002/bdm.3960030404",
+   "apa": "Ritov, I., & Baron, J. (1990). Reluctance to vaccinate: Omission bias and ambiguity. Journal of Behavioral Decision Making, 3(4), 263–277.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0022-1031(91)90011-t",
+   "apa": "Spranca, M., Minsk, E., & Baron, J. (1991). Omission and commission in judgment and choice. Journal of Experimental Social Psychology, 27(1), 76–105.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/01461672211042315",
+   "apa": "Yeung, S. K., Yay, T., & Feldman, G. (2022). Action and Inaction in Moral Judgments and Decisions: Meta-Analysis of Omission Bias Omission-Commission Asymmetries. Personality and Social Psychology Bulletin, 48(10), 1499–1515.",
+   "tier": 1,
+   "role": "meta-analysis (preregistered)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jesp.2020.103977",
+   "apa": "Jamison, J., Yay, T., & Feldman, G. (2020). Action-inaction asymmetries in moral scenarios: Replication of the omission bias examining morality and blame with extensions linking to causality, intent, and regret. Journal of Experimental Social Psychology, 89, 103977.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/01461672211042315",
+   "why": "Open access meta-analysis"
+  },
+  {
+   "doi": "10.1016/0022-1031(91)90011-t",
+   "why": "Open access classic"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Jamison et al. (2020): no abstract; confirm replication outcome"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

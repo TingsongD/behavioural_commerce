@@ -1,0 +1,247 @@
+{
+ "id": "HEU-42",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Familiarity Bias",
+  "display_subtitle": "Why we invest in (and buy from) what we already know",
+  "scientific_name": "Familiarity bias",
+  "aliases": [
+   "home bias",
+   "local bias",
+   "default to the familiar"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Personal finance",
+  "family": "Choice & risk",
+  "commerce_tag": "adjacent",
+  "commerce_note": "Best evidence is from investment portfolios. The v0.1 \"known brands\" application is covered by HEU-44.",
+  "related_terms": [
+   {
+    "id": "HEU-44",
+    "name": "Brand as heuristic",
+    "relationship": "Familiar brands as a shortcut in shopping."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "People put their money into companies and places they know, often more than diversification would advise.",
+  "plain_definition": "Investors tend to hold shares in their local phone company, their employer and their home country, even though spreading money more widely would usually be safer. Part of this may be real local knowledge, not just comfort.",
+  "technical_definition": "A preference for investing in familiar assets (local firms, one's employer, one's home country) beyond what portfolio theory would recommend (Huberman, 2001).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "What we know feels less risky. But there is a rival explanation: local investors may genuinely know more about nearby companies. Studies disagree about how much of the preference is a bias and how much is an informational advantage.",
+  "sources": [
+   "10.1093/rfs/14.3.659",
+   "10.1111/j.1540-6261.2005.00730.x",
+   "10.1111/0022-1082.00181"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1093/rfs/14.3.659",
+  "headline": "Familiarity breeds investment",
+  "who_when": "Gur Huberman, Review of Financial Studies, 2001",
+  "what_they_did": "Studied where shareholders of the US Regional Bell Operating Companies (RBOCs) lived.",
+  "what_they_found": [
+   "Shareholders of each regional phone company tended to live in the area it served, and its customers tended to hold its shares rather than other RBOCs'.",
+   "This geographic bias fits wider patterns: concentrated household portfolios, employees owning employer stock, and home-country bias."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Size of the local overweighting."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/0022-1082.00388",
+   "short_name": "Company stock in 401(k)s",
+   "who_when": "Benartzi, Journal of Finance, 2001",
+   "setting": "US retirement savings plans",
+   "design": "Analysis of plan allocations",
+   "finding": "About a third of assets in large retirement plans were in company stock. Employees of firms with the worst 10-year performance put 10.37% of discretionary contributions into company stock, versus 39.70% for the best performers; allocations did not predict future performance.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Betting your savings on your employer doubles your risk."
+  },
+  {
+   "doi": "10.1111/0022-1082.00181",
+   "short_name": "Home bias at home",
+   "who_when": "Coval & Moskowitz, Journal of Finance, 1999",
+   "setting": "US investment managers",
+   "design": "Portfolio holdings analysis",
+   "finding": "Managers strongly preferred locally headquartered firms, particularly small, highly levered firms producing non-traded goods. The authors suggest asymmetric information may drive this.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Even professionals favour the local, perhaps for good reasons."
+  },
+  {
+   "doi": "10.1111/j.1540-6261.2005.00730.x",
+   "short_name": "Local does as local is",
+   "who_when": "Ivković & Weisbenner, Journal of Finance, 2005",
+   "setting": "Households at a discount broker, 1991–1996",
+   "design": "Return analysis of local vs non-local holdings",
+   "finding": "Households strongly preferred local stocks, and earned an additional annualised 3.2% on local holdings, suggesting they exploited local knowledge rather than simple familiarity.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A challenge: sometimes \"familiar\" really means \"better informed\"."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Employees of the worst-performing firms put 10.37% of discretionary retirement-plan contributions into company stock; those at the best performers put 39.70%",
+   "doi": "10.1111/0022-1082.00388",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Households earned an extra 3.2% a year on local stock holdings compared with non-local holdings",
+   "doi": "10.1111/j.1540-6261.2005.00730.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Small, highly levered local firms producing non-traded goods",
+    "doi": "10.1111/0022-1082.00181",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Not a pure bias where local investors have real information: local holdings outperformed in one large household sample",
+    "doi": "10.1111/j.1540-6261.2005.00730.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Investing locally is always an irrational bias.",
+   "reality": "In a large broker dataset, local holdings earned higher returns, consistent with local knowledge, especially for stocks outside the S&P 500.",
+   "doi": "10.1111/j.1540-6261.2005.00730.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Holding lots of your employer's shares",
+   "Buying shares in a brand you use every day"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested in these studies)",
+  "points": [
+   "Employee share-purchase plans",
+   "Marketing shares or products to existing customers"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check how much of your savings depends on one company or one country, especially your employer."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Heavy company-stock concentration in retirement plans has been a policy concern.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: the preference is documented in ≥2 independent large field datasets (Huberman 2001; Benartzi 2001; Coval & Moskowitz 1999), but whether it is a bias is contested: local holdings outperformed in Ivković & Weisbenner (2005). Not A because results are not consistent on the bias interpretation.",
+  "grade_for_readers": "The preference is real; how much of it is a mistake is debated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "field evidence for preference; bias interpretation contested"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1111/0022-1082.00181",
+   "10.1111/j.1540-6261.2005.00730.x"
+  ],
+  "open_questions": [
+   "How much of home bias is familiarity versus information?",
+   "Does familiarity bias drive brand choice in retail (see HEU-44)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1093/rfs/14.3.659",
+   "apa": "Huberman, G. (2001). Familiarity Breeds Investment. Review of Financial Studies, 14(3), 659–680.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/0022-1082.00388",
+   "apa": "Benartzi, S. (2001). Excessive Extrapolation and the Allocation of 401(k) Accounts to Company Stock. The Journal of Finance, 56(5), 1747–1764.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/0022-1082.00181",
+   "apa": "Coval, J. D., & Moskowitz, T. J. (1999). Home Bias at Home: Local Equity Preference in Domestic Portfolios. The Journal of Finance, 54(6), 2045–2073.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1540-6261.2005.00730.x",
+   "apa": "IVKOVIĆ, Z., & WEISBENNER, S. (2005). Local Does as Local Is: Information Content of the Geography of Individual Investors' Common Stock Investments. The Journal of Finance, 60(1), 267–306.",
+   "tier": 1,
+   "role": "field evidence (challenges bias interpretation)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jeconbus.2023.106131",
+   "apa": "Dlugosch, D., Horn, K., & Wang, M. (2023). New experimental evidence on the relationship between home bias, ambiguity aversion and familiarity heuristics. Journal of Economics and Business, 125-126, 106131.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/rfs/14.3.659",
+   "why": "Open-access original paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Benartzi (2001) attributes company-stock allocations to excessive extrapolation, not only familiarity; check full text before presenting as familiarity evidence",
+   "French & Poterba (1991) home-bias paper not resolved to a DOI; add if cited",
+   "Read Dlugosch et al. (2023) experiment (open access) on familiarity heuristics"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

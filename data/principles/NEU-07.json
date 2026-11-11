@@ -1,0 +1,226 @@
+{
+ "id": "NEU-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Brain's Sweet Spot for Choice",
+  "display_subtitle": "Is there a neural \"just right\" number of options?",
+  "scientific_name": "Choice-set size inverted-U in striatum and anterior cingulate",
+  "aliases": [
+   "neural choice overload",
+   "choice overload in the brain"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-09",
+    "name": "Choice overload",
+    "relationship": "The behavioural phenomenon; meta-analyses show it is highly variable."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "One brain study suggests reward-related activity peaks at a moderate number of options, but the behavioural evidence for choice overload is mixed.",
+  "plain_definition": "A brain-imaging study reported that activity in reward-related areas was highest for a medium-sized set of options and lower for very small or very large sets. This fits the idea of \"too much choice\", but large reviews of choice-overload studies find the behavioural effect is often near zero unless certain conditions are met.",
+  "technical_definition": "Reported inverted-U relationship between choice-set size and neural signatures of choice-set value in dorsal striatum and anterior cingulate cortex (Reutskaja et al., 2018).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "From memory (no abstract available): the proposal is that larger sets add potential value but also add cognitive cost, so the net value signal peaks at moderate sizes. Behaviourally, Chernev et al. (2015) found choice overload depends on set complexity, task difficulty, preference uncertainty and an effort-minimising goal.",
+  "sources": [
+   "10.1016/j.jcps.2014.08.002"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1038/s41562-018-0440-2",
+  "headline": "Choice overload in the scanner",
+  "who_when": "Reutskaja, Lindner, Nagel, Andersen & Camerer, Nature Human Behaviour, 2018",
+  "what_they_did": "UNVERIFIED (no abstract available): participants chose from sets of different sizes during fMRI.",
+  "what_they_found": "UNVERIFIED: the title reports that choice overload reduces neural signatures of choice-set value in dorsal striatum and anterior cingulate cortex; the v0.1 claim of a peak at ~8–15 options needs the full text.",
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Read the full text for set sizes, stimuli and the location of the peak."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/651235",
+   "short_name": "Too many options? Maybe not",
+   "who_when": "Scheibehenne, Greifeneder & Todd, Journal of Consumer Research, 2010",
+   "setting": "Meta-analysis",
+   "design": "63 conditions from 50 experiments (N = 5,036)",
+   "finding": "The mean choice-overload effect was virtually zero, with considerable variance between studies; no sufficient conditions identified.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Warns against assuming more choice always backfires."
+  },
+  {
+   "doi": "10.1016/j.jcps.2014.08.002",
+   "short_name": "When it does happen",
+   "who_when": "Chernev, Böckenholt & Goodman, Journal of Consumer Psychology, 2015",
+   "setting": "Meta-analysis",
+   "design": "99 observations (N = 7,202)",
+   "finding": "Four moderators — set complexity, task difficulty, preference uncertainty and an effort-minimising goal — reliably drive choice overload; with moderators included the overall effect was significant.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Choice overload is real under specific conditions."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 63 conditions from 50 experiments (N = 5,036) found a mean choice-overload effect of virtually zero",
+   "doi": "10.1086/651235",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A later meta-analysis of 99 observations (N = 7,202) identified four moderators that reliably produce choice overload",
+   "doi": "10.1016/j.jcps.2014.08.002",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Complex sets, difficult tasks, uncertain preferences and effort-minimising goals",
+    "doi": "10.1016/j.jcps.2014.08.002",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Across studies without these moderators, the average effect is near zero",
+    "doi": "10.1086/651235",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing).",
+   "reality": "This is reverse inference: regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory).",
+   "doi": "10.1016/j.tics.2005.12.004",
+   "provenance": "unverified-memory"
+  },
+  {
+   "myth": "Neuroscience has found the ideal number of products to stock.",
+   "reality": "Evidence comes from one fMRI study (details unverified), and behavioural meta-analyses show choice overload depends heavily on context.",
+   "doi": "10.1086/651235",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Feeling stuck in front of a wall of 40 jams"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Assortment pruning justified by \"choice overload\" (illustrative; behavioural evidence is conditional)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Narrow options with your own criteria first, then choose among a few."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Theory; no direct consumer risk.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "Tier 1 empirical test exists (Reutskaja et al., 2018) but is a single neural study (findings not abstract-verified); the behavioural phenomenon it explains shows mixed meta-analytic results (Scheibehenne et al., 2010; Chernev et al., 2015).",
+  "grade_for_readers": "Interesting single study; the broader \"too much choice\" effect is real only in some situations.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1086/651235",
+   "10.1016/j.jcps.2014.08.002"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does the neural inverted-U replicate in an independent sample?",
+   "Does the neural peak shift with the moderators identified behaviourally?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1038/s41562-018-0440-2",
+   "apa": "Reutskaja, E., Lindner, A., Nagel, R., Andersen, R. A., & Camerer, C. F. (2018). Choice overload reduces neural signatures of choice set value in dorsal striatum and anterior cingulate cortex. Nature Human Behaviour, 2(12), 925–935.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1086/651235",
+   "apa": "Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425.",
+   "tier": 1,
+   "role": "meta-analysis (behavioural choice overload)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2014.08.002",
+   "apa": "Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta‐analysis. Journal of Consumer Psychology, 25(2), 333–358.",
+   "tier": 1,
+   "role": "meta-analysis (behavioural choice overload)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tics.2005.12.004",
+   "apa": "POLDRACK, R. (2006). Can cognitive processes be inferred from neuroimaging data?. Trends in Cognitive Sciences, 10(2), 59–63.",
+   "tier": 1,
+   "role": "methodological caveat (reverse inference)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/651235",
+   "why": "Open-access meta-analysis on choice overload"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Reutskaja et al. (2018) full text: all findings in the classic study, including the ~8–15 peak, are unverified-memory",
+   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "Search for an independent replication of the neural inverted-U"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

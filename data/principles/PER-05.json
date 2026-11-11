@@ -1,0 +1,288 @@
+{
+ "id": "PER-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Persuasion Vaccine",
+  "display_subtitle": "How a small dose of an argument protects you from the full attack",
+  "scientific_name": "Inoculation theory",
+  "aliases": [
+   "attitudinal inoculation",
+   "prebunking",
+   "psychological inoculation",
+   "refutational preemption"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Persuasion",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "PER-03",
+    "name": "Persuasion Knowledge Model",
+    "relationship": "Inoculation builds persuasion knowledge."
+   },
+   {
+    "id": "PER-06",
+    "name": "Two-sided messages",
+    "relationship": "Refutational two-sided messages work like inoculation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Just as a vaccine uses a weakened virus, exposing people to a weakened version of an argument, with a rebuttal, makes them more resistant when the real thing arrives.",
+  "plain_definition": "Inoculation theory says you can build resistance to persuasion by warning people that an attack is coming and showing them weakened counter-arguments with refutations. A meta-analysis supports it, and modern 'prebunking' videos shown as YouTube ads improved people's ability to spot manipulation techniques at scale.",
+  "technical_definition": "A theory of resistance to persuasion in which pre-exposure to weakened counterarguments, typically with refutation, confers resistance to later attacks on an attitude (McGuire & Papageorgis, 1961); modern applications 'prebunk' misinformation techniques (Roozenbeek et al., 2022).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "A forewarning creates a sense of threat to one's beliefs, and practising rebuttals to weakened arguments prepares people to counter-argue later attacks. The meta-analysis found refuting the same or different arguments was equally effective, and that resistance decayed after about two weeks (Banas & Rains, 2010).",
+  "sources": [
+   "10.1080/03637751003758193"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0042026",
+  "headline": "Immunity against persuasion",
+  "who_when": "William McGuire and Demetrios Papageorgis, Journal of Abnormal and Social Psychology, 1961",
+  "what_they_did": "Compared different kinds of prior belief-defence for 'cultural truisms' before participants faced persuasive attacks.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): widely reported that refutational defences (weakened attacks plus rebuttals) conferred more resistance than supportive arguments alone."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Full text needed for all details."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/03637751003758193",
+   "short_name": "The meta-analysis",
+   "who_when": "Banas & Rains, Communication Monographs, 2010",
+   "setting": "Meta-analysis",
+   "design": "54 cases testing inoculation",
+   "finding": "Inoculation messages were superior to supportive messages and no-treatment controls at conferring resistance; refutational-same and refutational-different preemptions were equally effective; resistance decayed after two weeks.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Core support for the theory."
+  },
+  {
+   "doi": "10.1126/sciadv.abo6254",
+   "short_name": "Prebunking on YouTube",
+   "who_when": "Roozenbeek, van der Linden, Goldberg, Rathje & Lewandowsky, Science Advances, 2022",
+   "setting": "Lab and YouTube ads",
+   "design": "Six preregistered randomised studies (n = 6,464) and a field study on YouTube (n = 22,632)",
+   "finding": "Short inoculation videos improved recognition of manipulation techniques, confidence, discernment of trustworthy content, and quality of sharing decisions, across the political spectrum.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Field study on YouTube with 22,632 people",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Shows inoculation can work at scale in a real ad environment."
+  },
+  {
+   "doi": "10.2196/49255",
+   "short_name": "Misinformation meta-analysis",
+   "who_when": "Lu, Hu, Li, Bi & Ju, Journal of Medical Internet Research, 2023",
+   "setting": "Meta-analysis",
+   "design": "42 independent studies, 42,530 participants",
+   "finding": "Inoculation reduced the credibility assigned to misinformation (d = -0.36) and modestly improved credibility assessment and sharing of real information.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Quantifies the effect for misinformation."
+  },
+  {
+   "doi": "10.1016/j.copsyc.2025.102194",
+   "short_name": "No blanket scepticism",
+   "who_when": "Simchon, Zipori, Teitelbaum, Lewandowsky & van der Linden, Current Opinion in Psychology, 2026",
+   "setting": "Re-analysis",
+   "design": "Signal detection analysis of 33 inoculation experiments",
+   "finding": "Gamified and video interventions improved discrimination between reliable and unreliable news without increasing response bias.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Addresses the worry that inoculation just makes people distrust everything."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Prebunking videos were tested in a YouTube field study with 22,632 people",
+   "doi": "10.1126/sciadv.abo6254",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 42 studies (42,530 people) found inoculation reduced belief in misinformation (d = -0.36)",
+   "doi": "10.2196/49255",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Resistance from inoculation decayed after about two weeks",
+   "doi": "10.1080/03637751003758193",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The message pre-empts counterarguments with refutations (same or different arguments)",
+    "doi": "10.1080/03637751003758193",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The attack comes within about two weeks of the inoculation",
+    "doi": "10.1080/03637751003758193",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Long delays: resistance decayed after two weeks",
+    "doi": "10.1080/03637751003758193",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Increasing threat or involvement did not significantly increase resistance, contrary to narrative reviews",
+    "doi": "10.1080/03637751003758193",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Prebunking just makes people cynical about all information.",
+   "reality": "A signal-detection re-analysis found improved discrimination without increased response bias.",
+   "doi": "10.1016/j.copsyc.2025.102194",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A friend warning you about a sales pitch before a timeshare presentation",
+   "Learning common scam techniques before they're used on you"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Brands pre-empting competitor claims ('you might hear that...'); no Tier 1 commerce test of this use was verified"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Learn the common manipulation techniques (false urgency, fake scarcity, emotional language) before you shop.",
+   "Expect protection to fade; refresh it."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Inoculation is a protective technique; few ethical concerns when used transparently.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis of classic inoculation (Banas & Rains 2010) plus meta-analyses and a large field study for misinformation prebunking (Lu et al. 2023; Roozenbeek et al. 2022). Close to A Route 1, but significance after bias correction was not verified from abstracts and no commerce study was found.",
+  "grade_for_readers": "Strong evidence, including a large real-world test, though not in shopping settings.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/03637751003758193",
+   "10.2196/49255",
+   "10.1016/j.copsyc.2025.102194"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does inoculation protect consumers against manipulative marketing?",
+   "How long does protection last and what boosters work?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0042026",
+   "tier": 1,
+   "role": "origin",
+   "status": "no abstract; finding unverified",
+   "apa": "McGuire, W. J., & Papageorgis, D. (1961). The relative efficacy of various types of prior belief-defense in producing immunity against persuasion. The Journal of Abnormal and Social Psychology, 62(2), 327–337.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/03637751003758193",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Banas, J. A., & Rains, S. A. (2010). A Meta-Analysis of Research on Inoculation Theory. Communication Monographs, 77(3), 281–311.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/sciadv.abo6254",
+   "tier": 1,
+   "role": "field study",
+   "apa": "Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S., & Lewandowsky, S. (2022). Psychological inoculation improves resilience against misinformation on social media. Science Advances, 8(34).",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2196/49255",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Lu, C., Hu, B., Li, Q., Bi, C., & Ju, X.-D. (2023). Psychological Inoculation for Credibility Assessment, Sharing Intention, and Discernment of Misinformation: Systematic Review and Meta-Analysis. Journal of Medical Internet Research, 25, e49255.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.copsyc.2025.102194",
+   "tier": 1,
+   "role": "meta-analysis (re-analysis)",
+   "apa": "Simchon, A., Zipori, T., Teitelbaum, L., Lewandowsky, S., & van der Linden, S. (2026). A signal detection theory meta-analysis of psychological inoculation against misinformation. Current Opinion in Psychology, 67, 102194.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1126/sciadv.abo6254",
+   "why": "Open-access field study"
+  },
+  {
+   "doi": "10.2196/49255",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read McGuire & Papageorgis (1961) full text",
+   "Check Banas & Rains (2010) and Lu et al. (2023) for publication-bias corrections (could support grade A)",
+   "Search for inoculation against marketing persuasion tactics with purchase outcomes"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "MOT-16",
+ "term": "Hook model",
+ "decision": "excluded",
+ "reason": "Trade book (Eyal, 2014, 'Hooked'), classed as not credible in curation plan §1 (popular book not based on the author's own peer-reviewed work). No Tier 1 empirical test of the Trigger → Action → Variable reward → Investment cycle was found. Sources found are descriptive or conceptual: a case study of Uber and Instagram (Lukyanchikova et al. 2023, Software, 10.3390/software2020014), a philosophical analysis of autonomy (Zeilstra 2026, Philosophy & Technology, 10.1007/s13347-026-01121-5), an arXiv design preprint (10.48550/arxiv.1606.03531), and low-tier reviews. Its components are covered by evidence-based entries.",
+ "searched": [
+  "hook model habit-forming products empirical",
+  "Eyal hooked model trigger action variable reward investment test",
+  "Fogg behavior model motivation ability prompt empirical test (returned combined FBM/Hook design papers)",
+  "oa.py check 10.3390/software2020014",
+  "oa.py check 10.1007/s13347-026-01121-5"
+ ],
+ "covered_by": ["MOT-07", "MOT-08", "MOT-14"],
+ "checked": "2026-11-11"
+}

@@ -1,0 +1,252 @@
+{
+ "id": "PRC-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Use It or Lose It (Payment Depreciation)",
+  "display_subtitle": "Why we stop using things we paid for long ago",
+  "scientific_name": "Payment depreciation / transaction coupling",
+  "aliases": [
+   "payment depreciation",
+   "transaction decoupling",
+   "payment–consumption coupling",
+   "sunk-cost decay"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Payment psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-07",
+    "name": "Pain of paying",
+    "relationship": "Coupling of payment and consumption comes from the same theory."
+   },
+   {
+    "id": "PRC-18",
+    "name": "Bundling",
+    "relationship": "Bundled prices decouple costs from individual benefits."
+   },
+   {
+    "id": "PRC-24",
+    "name": "Paying not to go to the gym",
+    "relationship": "Prepaid memberships and low usage."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The sting of a payment fades over time, and as it fades, so does our urge to 'get our money's worth'.",
+  "plain_definition": "Right after we pay for something, we feel we must use it so the money isn't wasted. As time passes, that payment feels less and less real, so we're more willing to skip the gym or the show. Paying in bundles has a similar effect: it's hard to work out what each part cost, so skipping one part doesn't feel like wasting money.",
+  "technical_definition": "Payment depreciation is the gradual adaptation to a historic cost, which reduces its sunk-cost influence on consuming a prepaid benefit as time passes. Transaction decoupling is the weakening of the link between a cost and specific benefits, e.g. through price bundling, which reduces attention to sunk costs and lowers consumption.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "We mentally track costs and benefits until a transaction is 'closed'. When costs come long before benefits, we gradually adapt to the cost, so it carries less weight. When one payment covers many benefits, we can't easily assign part of the cost to each benefit, so skipping one doesn't register as a loss.",
+  "sources": [
+   "10.1086/209533",
+   "10.1509/jmkr.38.1.30.18828"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209533",
+  "headline": "Payment depreciation",
+  "who_when": "John Gourville and Dilip Soman, Journal of Consumer Research, 1998",
+  "what_they_did": "A series of experiments on prepaid consumer transactions where costs come well before benefits.",
+  "what_they_found": [
+   "Consumers gradually adapt to a past cost, which decreases its sunk-cost impact on using a pending benefit.",
+   "Evidence was found across a range of consumer transactions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkr.38.1.30.18828",
+   "short_name": "Ski passes and theatre tickets",
+   "who_when": "Soman & Gourville, Journal of Marketing Research, 2001",
+   "setting": "Lab studies and a theatre field study",
+   "design": "Four studies including a field study of theatre ticket holders",
+   "finding": "A bundled four-day ski pass, compared with four one-day tickets, decreased the likelihood of skiing on the final day. In the field, multi-performance ticket holders were more likely to skip a given performance than single-ticket holders.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Season tickets and bundles make no-shows more likely."
+  },
+  {
+   "doi": "10.1023/a:1027444717586",
+   "short_name": "Payment transparency in the field",
+   "who_when": "Soman, Marketing Letters, 2003",
+   "setting": "Field quasi-experiments",
+   "design": "No abstract available in the databases",
+   "finding": "UNVERIFIED (no abstract available). Title indicates field quasi-experiments on how payment transparency affects consumption.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Read before use."
+  },
+  {
+   "doi": "10.1287/mksc.17.1.4",
+   "short_name": "The theory behind coupling",
+   "who_when": "Prelec & Loewenstein, Marketing Science, 1998",
+   "setting": "Theory",
+   "design": "Formal model",
+   "finding": "Coupling is the degree to which consumption calls to mind thoughts of payment, and vice versa; some financing methods weaken coupling while cash produces tight coupling.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Provides the theoretical basis for why timing and form of payment matter."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A four-day bundled ski pass reduced the likelihood of skiing on the final day compared with four one-day tickets",
+   "doi": "10.1509/jmkr.38.1.30.18828",
+   "provenance": "verified-abstract",
+   "note": "Abstract states 'four-day' and 'four one-day'; no other figures."
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Costs are paid well before the benefit is consumed",
+    "doi": "10.1086/209533",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A single price covers multiple benefits (bundling)",
+    "doi": "10.1509/jmkr.38.1.30.18828",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Close in time to the payment, sunk costs still drive usage",
+    "doi": "10.1086/209533",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Prepaying always makes people use what they bought.",
+   "reality": "The pull of a prepayment fades with time, and bundled prepayments reduce usage of individual parts.",
+   "doi": [
+    "10.1086/209533",
+    "10.1509/jmkr.38.1.30.18828"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Skipping a concert from a season-ticket bundle",
+   "Unused annual gym memberships",
+   "Monthly vs. annual software billing"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Annual billing (more payment depreciation, fewer reminders of cost)",
+   "Usage reminders near billing dates for services that want engagement"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Calendar reminders for prepaid services you want to use.",
+   "Prefer pay-as-you-go when you're unsure you'll use something."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Billing timing is lawful. Designing billing to minimise awareness of ongoing charges overlaps with subscription-trap concerns. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 supporting studies with converging lab and field evidence (Gourville & Soman 1998; Soman & Gourville 2001, including a theatre field study). Both come from the same research team; no independent replication or meta-analysis found.",
+  "grade_for_readers": "Good evidence, but mostly from one research team.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; independence of replications limited"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Has payment depreciation been replicated by independent teams or in large subscription datasets?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/209533",
+   "apa": "Gourville, J. T., & Soman, D. (1998). Payment Depreciation: the Behavioral Effects of Temporally Separating Payments From Consumption. Journal of Consumer Research, 25(2), 160–174.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.38.1.30.18828",
+   "apa": "Soman, D., & Gourville, J. T. (2001). Transaction Decoupling: How Price Bundling Affects the Decision to Consume. Journal of Marketing Research, 38(1), 30–44.",
+   "tier": 1,
+   "role": "field and lab experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1023/a:1027444717586",
+   "apa": "Soman, D. (2003). The Effect of Payment Transparency on Consumption: Quasi-Experiments from the Field. Marketing Letters, 14(3), 173–183.",
+   "tier": 1,
+   "role": "field quasi-experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1287/mksc.17.1.4",
+   "apa": "Prelec, D., & Loewenstein, G. (1998). The Red and the Black: Mental Accounting of Savings and Debt. Marketing Science, 17(1), 4–28.",
+   "tier": 1,
+   "role": "theory",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.38.1.30.18828",
+   "why": "Ski pass and theatre studies"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Soman (2003) full text (no abstract)",
+   "Search for independent replications of payment depreciation (e.g. subscription or gym usage data)",
+   "Gourville & Soman's gym attendance and billing-frequency findings are often cited from an HBR article; HBR is not Tier 1, do not use"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

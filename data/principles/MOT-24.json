@@ -1,0 +1,306 @@
+{
+ "id": "MOT-24",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "I've Earned It",
+  "display_subtitle": "How a good deed can license a little indulgence, and why the effect may be smaller than claimed",
+  "scientific_name": "Licensing effect (moral and self-licensing)",
+  "aliases": [
+   "moral licensing",
+   "self-licensing",
+   "licensing effect in consumer choice",
+   "moral credentials"
+  ],
+  "naming_note": "Consumer 'licensing' (Khan & Dhar, 2006) and 'moral licensing' are closely related literatures; both are covered here."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Habits and self-control",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-23",
+    "name": "Self-control & temptation",
+    "relationship": "Licensing is one way people justify giving in to temptation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "After doing something virtuous, we sometimes feel entitled to a treat, though the average effect is small and may be inflated.",
+  "plain_definition": "Licensing is when an earlier good choice (volunteering, a healthy meal, a green purchase) makes us feel we've earned an indulgence or a less virtuous act later. Early studies were striking, but bias-corrected analyses and replications suggest the effect is small and unreliable.",
+  "technical_definition": "A prior choice that activates and boosts a positive self-concept subsequently licenses the choice of a more self-indulgent option, by reducing negative self-attributions associated with indulgence (Khan & Dhar, 2006); moral licensing refers to initial moral behaviour increasing the likelihood of later immoral or problematic behaviour (Blanken et al., 2015).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Khan and Dhar proposed that a virtuous act gives a temporary boost to our self-image. That boost reduces the guilt we would normally feel about an indulgent purchase, making the luxury easier to justify. Consistent with this, the effect weakened when people attributed the virtuous act to external pressure rather than to themselves.",
+  "sources": [
+   "10.1509/jmkr.43.2.259"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.43.2.259",
+  "headline": "Volunteering, then splurging",
+  "who_when": "Uzma Khan and Ravi Dhar, Journal of Marketing Research, 2006",
+  "what_they_did": "Five studies testing whether committing to a virtuous act changes subsequent choices between indulgent and practical options.",
+  "what_they_found": [
+   "A prior commitment to a virtuous act increased the choice of a more self-indulgent option.",
+   "The preference for the indulgence diminished when the virtuous act was attributed to an external motivation.",
+   "Mediation analysis supported a temporary boost to self-concept as the mechanism."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Specific scenarios (e.g. imagined volunteering followed by a choice between designer jeans and a vacuum cleaner, from memory) and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0146167215572134",
+   "short_name": "The meta-analysis",
+   "who_when": "Blanken, van de Ven & Zeelenberg, Personality and Social Psychology Bulletin, 2015",
+   "setting": "Moral licensing experiments",
+   "design": "Meta-analysis of 91 studies (7,397 participants)",
+   "finding": "Average effect d = 0.31; published studies showed larger effects than unpublished ones; no evidence for theorised moderators.",
+   "why_it_matters_for_readers": "Even at face value, the effect is small."
+  },
+  {
+   "doi": "10.15626/mp.2018.878",
+   "short_name": "Correcting for publication bias",
+   "who_when": "Kuper & Bott, Meta-Psychology, 2019",
+   "setting": "Re-analysis of meta-analytic datasets",
+   "design": "PET-PEESE and three-parameter selection model",
+   "finding": "Adjusted effect sizes fell to d = -0.05 (p = .64) and d = 0.18 (p = .002); the authors conclude the evidence for and size of moral licensing have likely been inflated by publication bias.",
+   "why_it_matters_for_readers": "After correcting for bias, the effect may be very small or absent."
+  },
+  {
+   "doi": "10.1027/1864-9335/a000189",
+   "short_name": "Three failed replications",
+   "who_when": "Blanken, van de Ven, Zeelenberg & Meijers, Social Psychology, 2014",
+   "setting": "Students and an online sample",
+   "design": "Three high-powered replications of Sachdeva et al. (2009), including N = 940 online",
+   "finding": "None confirmed the moral licensing effect on charitable donations and cooperation.",
+   "why_it_matters_for_readers": "A famous licensing study did not replicate."
+  },
+  {
+   "doi": "10.1016/j.gloenvcha.2023.102635",
+   "short_name": "Visible carbon taxes",
+   "who_when": "Hartmann, Marcos & Barrutia, Global Environmental Change, 2023",
+   "setting": "Purchase intentions for carbon-taxed products",
+   "design": "Four experiments and two pilots",
+   "finding": "Purchase intention was consistently higher when the carbon tax was salient, which the authors attribute to moral licensing: paying the tax boosted moral self-concept.",
+   "why_it_matters_for_readers": "Licensing could undercut policies meant to reduce consumption."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 91 studies (7,397 participants) estimated the moral licensing effect at d = 0.31",
+   "doi": "10.1177/0146167215572134",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "After publication-bias correction, estimates fell to d = -0.05 (not significant) or d = 0.18",
+   "doi": "10.15626/mp.2018.878",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A replication with 940 online participants did not confirm a well-known moral licensing effect",
+   "doi": "10.1027/1864-9335/a000189",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The virtuous act is attributed to oneself, not to external motivation",
+    "doi": "10.1509/jmkr.43.2.259",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People are concerned about climate change and less conservative (carbon-tax licensing)",
+    "doi": "10.1016/j.gloenvcha.2023.102635",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Food choices after a justification cue, including a field setting at a take-out lunch place",
+    "doi": "10.1080/08870446.2018.1508683",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "In unpublished studies and after publication-bias correction",
+    "doi": [
+     "10.1177/0146167215572134",
+     "10.15626/mp.2018.878"
+    ],
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Culture moderates the effect (details need the full text)",
+    "doi": "10.15626/mp.2018.878",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Doing good reliably makes people behave badly afterwards.",
+   "reality": "The meta-analytic effect is small (d = 0.31) and shrinks substantially after correcting for publication bias; several replications failed.",
+   "doi": [
+    "10.1177/0146167215572134",
+    "10.15626/mp.2018.878",
+    "10.1027/1864-9335/a000189"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ordering dessert after a salad",
+   "A 'treat yourself' purchase after a workout",
+   "Buying green products then flying more"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; not tested as a marketing tactic in this record",
+  "points": [
+   "'You've earned it' messaging",
+   "Pairing charity donations with indulgent purchases",
+   "Gym-adjacent treats"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice the 'I deserve it' thought and ask whether the treat fits your goals regardless of what you did earlier."
+  ],
+  "evidence_note": "No study in this record tests this tip."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "'Treat yourself' framing is common and lawful; licensing is mainly a concern for policy design (e.g. carbon labelling).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence and a meta-analysis exist (Khan & Dhar 2006; Blanken et al. 2015, d = 0.31), but the effect becomes unclear after bias correction (Kuper & Bott 2019: d = -0.05 or 0.18) and high-powered replications failed (Blanken et al. 2014; Urban et al. 2019). Not D: no single multi-lab RRR of the core consumer effect was found.",
+  "grade_for_readers": "Contested: a plausible idea, but the effect may be much smaller than early studies suggested.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "strict rubric; effect shrinks after bias correction"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/0146167215572134",
+   "10.15626/mp.2018.878"
+  ],
+  "replications": [
+   "10.1027/1864-9335/a000189",
+   "10.1016/j.jenvp.2019.01.011"
+  ],
+  "open_questions": [
+   "Is there a reliable licensing effect in consumer purchases once publication bias is accounted for?",
+   "Does culture or observation by others moderate it?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.43.2.259",
+   "apa": "Khan, U., & Dhar, R. (2006). Licensing Effect in Consumer Choice. Journal of Marketing Research, 43(2), 259–266.",
+   "tier": 1,
+   "role": "origin (consumer licensing)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0146167215572134",
+   "apa": "Blanken, I., van de Ven, N., & Zeelenberg, M. (2015). A Meta-Analytic Review of Moral Licensing. Personality and Social Psychology Bulletin, 41(4), 540–558.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.15626/mp.2018.878",
+   "apa": "Kuper, N., & Bott, A. (2019). Has the evidence for moral licensing been inflated by publication bias?. Meta-Psychology, 3.",
+   "tier": 1,
+   "role": "bias-corrected re-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1027/1864-9335/a000189",
+   "apa": "Blanken, I., van de Ven, N., Zeelenberg, M., & Meijers, M. H. (2014). Three Attempts to Replicate the Moral Licensing Effect. Social Psychology, 45(3), 232–238.",
+   "tier": 1,
+   "role": "failed replications",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jenvp.2019.01.011",
+   "apa": "Urban, J., Bahník, Š., & Kohlová, M. B. (2019). Green consumption does not make people cheat: Three attempts to replicate moral licensing effect due to pro-environmental behavior. Journal of Environmental Psychology, 63, 139–147.",
+   "tier": 1,
+   "role": "failed replications (green consumption)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "abstract unavailable; title states replications failed"
+  },
+  {
+   "doi": "10.1016/j.gloenvcha.2023.102635",
+   "apa": "Hartmann, P., Marcos, A., & Barrutia, J. M. (2023). Carbon tax salience counteracts price effects through moral licensing. Global Environmental Change, 78, 102635.",
+   "tier": 1,
+   "role": "experiments (purchase intention)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/08870446.2018.1508683",
+   "apa": "Prinsen, S., Evers, C., & de Ridder, D. T. D. (2019). Justified indulgence: self-licensing effects on caloric consumption. Psychology & Health, 34(1), 24–43.",
+   "tier": 1,
+   "role": "lab and field experiments (food)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.15626/mp.2018.878",
+   "why": "Open-access, readable bias-correction analysis"
+  },
+  {
+   "doi": "10.1177/0146167215572134",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Khan & Dhar (2006) scenarios (volunteering, designer jeans vs vacuum cleaner) are unverified-memory: check the full text",
+   "Urban et al. (2019) has no abstract: confirm details from the full text (open access)",
+   "Search for licensing effects in real purchase data (none verified)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

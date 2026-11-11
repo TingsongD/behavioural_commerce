@@ -1,0 +1,283 @@
+{
+ "id": "ATT-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Mental Overload",
+  "display_subtitle": "Why a busy mind picks the chocolate cake",
+  "scientific_name": "Cognitive load",
+  "aliases": [
+   "cognitive load effect",
+   "working-memory load",
+   "processing resources"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & memory",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-06",
+    "name": "Working-memory limits",
+    "relationship": "Load matters because working memory is small."
+   },
+   {
+    "id": "EMO-01",
+    "name": "Dual-process (System 1 / System 2)",
+    "relationship": "Load is used to tip decisions toward fast, affective processing."
+   },
+   {
+    "id": "HEU-09",
+    "name": "Choice overload",
+    "relationship": "Complex choice sets add load."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When our minds are busy, we lean on gut feelings and shortcuts instead of careful thought.",
+  "plain_definition": "Your working memory can only juggle so much at once. If you are trying to remember a phone number, keep an eye on your children, or decode a confusing website, there is less room left for weighing up options, so quick feelings and simple rules take over.",
+  "technical_definition": "The demand that a task places on limited working-memory and executive resources; in decision research, manipulations that occupy these resources (e.g. memorising digits) are used to test how choices change when deliberative processing is constrained.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Thinking things through uses the same limited mental workspace as holding information in mind. Sweller (1988) argued that problem solving uses a lot of this capacity, leaving little for learning. In consumer choice, Shiv & Fedorikhin (1999) found that when processing resources are limited, spontaneous affective reactions have more influence on choice than considered thoughts.",
+  "sources": [
+   "10.1207/s15516709cog1202_4",
+   "10.1086/209563"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209563",
+  "headline": "Cake or fruit salad?",
+  "who_when": "Baba Shiv and Alexander Fedorikhin, Journal of Consumer Research, 1999",
+  "what_they_did": "In two experiments, people chose between chocolate cake (more positive feeling, less favourable thoughts) and fruit salad (the reverse), while their processing resources were either limited or available.",
+  "what_they_found": [
+   "With limited processing resources, people were more likely to choose the cake: affect drove choice.",
+   "With ample resources, thoughts about consequences had more influence and fruit salad was chosen more.",
+   "How the options were presented and a personality trait related to impulsivity moderated the effect."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1186/1471-2458-14-342",
+   "short_name": "Food ads plus a busy mind",
+   "who_when": "Zimmerman & Shimoga, BMC Public Health, 2014",
+   "setting": "Adults choosing snacks after watching TV",
+   "design": "Randomised 2x2 experiment (N = 351): food vs non-food ads, high vs low cognitive load",
+   "finding": "Food advertising increased unhealthy snack choices by 28% overall. The ad effect was not significant under low load but was large under high load: 43% more unhealthy snacks and 94 more calories.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Advertising works best on people whose minds are occupied with something else."
+  },
+  {
+   "doi": "10.3390/foods11070973",
+   "short_name": "Bundles in a mock grocery store",
+   "who_when": "Carroll, Samek & Zepeda, Foods, 2022",
+   "setting": "Laboratory grocery-store display",
+   "design": "Shopping experiment with 250 consumers, with or without cognitive load",
+   "finding": "Consumers under load had higher odds of picking a food bundle, even when the bundle carried no price discount.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Busy shoppers prefer options that are easier to process, such as bundles."
+  },
+  {
+   "doi": "10.1093/ej/ueaa052",
+   "short_name": "Rational under load",
+   "who_when": "Drichoutis & Nayga, The Economic Journal, 2020",
+   "setting": "Laboratory budget-allocation tasks",
+   "design": "Two experiments manipulating load by asking subjects to memorise a number",
+   "finding": "Load hurt reasoning-task performance but had no effect on the consistency of choices with economic rationality, on stochastic dominance, or on risk preferences, despite 80% power to detect small differences.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Load does not make people choose randomly; its effects are specific, not universal."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Under high cognitive load, food advertising led to 43% more unhealthy snacks chosen and 94 more calories",
+   "doi": "10.1186/1471-2458-14-342",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Under low cognitive load, the effect of food advertising on snack choice was not significant",
+   "doi": "10.1186/1471-2458-14-342",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a grocery experiment with 250 shoppers, people under load more often chose a bundle even with no discount",
+   "doi": "10.3390/foods11070973",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Options differ sharply in feelings versus reasons (tempting vs. virtuous foods)",
+    "doi": "10.1086/209563",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Load is combined with persuasive advertising",
+    "doi": "10.1186/1471-2458-14-342",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The outcome is consistency of budget choices or risk preferences (no effect found)",
+    "doi": "10.1093/ej/ueaa052",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Load is low: the food-ad effect was not significant",
+    "doi": "10.1186/1471-2458-14-342",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A distracted mind makes worse decisions across the board.",
+   "reality": "In budget tasks, load harmed reasoning but did not make choices less economically rational or change risk preferences.",
+   "doi": "10.1093/ej/ueaa052",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Impulse buys at a busy checkout with children in tow",
+   "Clicking \"accept\" on a cluttered cookie banner",
+   "Picking the default meal deal when tired"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Placing tempting items where shoppers are busy or distracted (e.g. checkouts) (illustrative)",
+   "Simplifying product pages and checkout to reduce effort (illustrative)",
+   "Offering bundles that are easy to process (Carroll et al., 2022, found bundles are preferred under load)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Make important purchase decisions when you are not multitasking.",
+   "Use a written list so your working memory is free for comparing options.",
+   "If a site feels confusing, pause before confirming."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Deliberately overloading users (confusing interfaces, time pressure) to steer choices overlaps with dark patterns and sludge (see CHO-05).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies support load shifting choice toward affective or low-effort options (Shiv & Fedorikhin, 1999; Zimmerman & Shimoga, 2014; Carroll et al., 2022). Null effects on economic rationality (Drichoutis & Nayga, 2020) set a boundary; no meta-analysis verified.",
+  "grade_for_readers": "Good evidence that a busy mind shifts some choices, especially tempting food. It does not make every decision worse.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1016/j.jebo.2023.03.018"
+  ],
+  "open_questions": [
+   "Has Shiv & Fedorikhin (1999) been directly replicated with preregistration?",
+   "How large are load effects in real shopping, outside the lab?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1207/s15516709cog1202_4",
+   "apa": "Sweller, J. (1988). Cognitive Load During Problem Solving: Effects on Learning. Cognitive Science, 12(2), 257–285.",
+   "tier": 1,
+   "role": "origin (learning)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209563",
+   "apa": "Shiv, B., & Fedorikhin, A. (1999). Heart and Mind in Conflict: the Interplay of Affect and Cognition in Consumer Decision Making. Journal of Consumer Research, 26(3), 278–292.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1186/1471-2458-14-342",
+   "apa": "Zimmerman, F. J., & Shimoga, S. V. (2014). The effects of food advertising and cognitive load on food choices. BMC Public Health, 14(1).",
+   "tier": 1,
+   "role": "experiment (advertising x load)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3390/foods11070973",
+   "apa": "Carroll, K. A., Samek, A., & Zepeda, L. (2022). Consumer Preference for Food Bundles under Cognitive Load: A Grocery Shopping Experiment. Foods, 11(7), 973.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/ej/ueaa052",
+   "apa": "Drichoutis, A. C., & Nayga, R. M. (2020). Economic Rationality under Cognitive Load. The Economic Journal, 130(632), 2382–2409.",
+   "tier": 1,
+   "role": "null result/boundary condition",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jebo.2023.03.018",
+   "apa": "Ball, S., Katz, B., Li, F., & Smith, A. (2023). The effect of cognitive load on economic decision-making: a replication attempt. Journal of Economic Behavior & Organization, 210, 226–242.",
+   "tier": 1,
+   "role": "replication attempt",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1186/1471-2458-14-342",
+   "why": "Open-access experiment on food ads and a busy mind"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Ball et al. (2023) \"replication attempt\" (no abstract): record which load effects did or did not replicate; may lower grade to C",
+   "Search for a direct preregistered replication of Shiv & Fedorikhin (1999)",
+   "Sweller (1988) concerns learning, not consumer choice; use only as the origin of the term"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

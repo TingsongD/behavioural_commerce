@@ -1,0 +1,231 @@
+{
+ "id": "NEU-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Brain's Common Currency",
+  "display_subtitle": "How we compare apples, gadgets and cash",
+  "scientific_name": "Common neural value signal in ventromedial prefrontal cortex",
+  "aliases": [
+   "common currency",
+   "subjective value signal",
+   "vmPFC valuation",
+   "brain valuation system"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "NEU-01",
+    "name": "Neural predictors of purchase",
+    "relationship": "Purchase-specific signals within this valuation system."
+   },
+   {
+    "id": "ATT-15",
+    "name": "Attentional drift-diffusion",
+    "relationship": "A model of how these value signals are compared."
+   }
+  ],
+  "section_note": "Owner decision 2026-11-11: neuroscience terms are kept together in the Neuroscience section, even when they have commerce evidence."
+ },
+ "summary": {
+  "one_liner": "The brain seems to convert very different things into a single value signal so they can be compared.",
+  "plain_definition": "How do you choose between a snack, a gadget and cash? Brain-imaging studies find that one area at the front of the brain, the ventromedial prefrontal cortex, tracks how much you value all of them, as if using a common currency.",
+  "technical_definition": "The hypothesis, supported by fMRI meta-analyses, that ventromedial prefrontal cortex (with ventral striatum and posterior cingulate cortex) encodes subjective value across reward types on a common scale used for choice.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "To choose between different kinds of goods, the brain needs a shared scale. Chib et al. (2009) found a single area in vmPFC correlated with people's valuations of food, non-food consumables and monetary gambles, which they interpret as a common currency.",
+  "sources": [
+   "10.1523/jneurosci.2575-09.2009",
+   "10.1093/scan/nst106"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1523/jneurosci.2575-09.2009",
+  "headline": "Snacks, trinkets and gambles",
+  "who_when": "Chib, Rangel, Shimojo & O'Doherty, Journal of Neuroscience, 2009",
+  "what_they_did": "Participants made real purchasing decisions among food, non-food consumables and monetary gambles during fMRI.",
+  "what_they_found": [
+   "vmPFC activity correlated with participants' values for each category of good.",
+   "A single vmPFC area correlated with valuations for all categories, consistent with a \"common currency\"."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/scan/nst106",
+   "short_name": "Mapping the value network",
+   "who_when": "Clithero & Rangel, Social Cognitive and Affective Neuroscience, 2014",
+   "setting": "Meta-analysis of fMRI studies",
+   "design": "Large meta-analysis of value computation",
+   "finding": "vmPFC, ventral striatum and posterior cingulate cortex were central to value computation across tasks, reward types and decision stages; there was a posterior-to-anterior gradient from concrete to abstract rewards.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The common-currency idea holds across many studies, with some structure within it."
+  },
+  {
+   "doi": "10.1016/j.neuroimage.2013.02.063",
+   "short_name": "The valuation system",
+   "who_when": "Bartra, McGuire & Kable, NeuroImage, 2013",
+   "setting": "Coordinate-based meta-analysis",
+   "design": "UNVERIFIED (no abstract)",
+   "finding": "UNVERIFIED: commonly reported as identifying vmPFC and ventral striatum as a general valuation system.",
+   "provenance": "unverified-memory",
+   "why_it_matters_for_readers": "A second, independent meta-analysis (details need full text)."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Value is computed across reward modalities and decision stages",
+    "doi": "10.1093/scan/nst106",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Abstract vs concrete rewards are represented along a gradient, not at one identical spot",
+    "doi": "10.1093/scan/nst106",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing).",
+   "reality": "This is reverse inference: regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory).",
+   "doi": "10.1016/j.tics.2005.12.004",
+   "provenance": "unverified-memory"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Deciding whether a concert ticket is worth a week of lunches"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Background theory only; no direct business use claimed"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Convert options into the same unit (e.g. hours of work) to make your own comparisons explicit."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Theory; no direct consumer risk.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "1 meta-analysis verified (Clithero & Rangel, 2014) plus an independent experiment (Chib et al., 2009); a second meta-analysis (Bartra et al., 2013) not abstract-verified. Coordinate-based meta-analyses do not apply publication-bias correction, so Route 1 is not met.",
+  "grade_for_readers": "Strong agreement across many brain-imaging studies about where value is computed; what it means for everyday choices is less direct.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1093/scan/nst106",
+   "10.1016/j.neuroimage.2013.02.063"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Is the vmPFC signal a cause of choice or a correlate?",
+   "How does the value signal integrate price and product information in real shopping?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1038/nrn2357",
+   "apa": "Rangel, A., Camerer, C., & Montague, P. R. (2008). A framework for studying the neurobiology of value-based decision making. Nature Reviews Neuroscience, 9(7), 545–556.",
+   "tier": 1,
+   "role": "origin (framework)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1016/j.neuroimage.2013.02.063",
+   "apa": "Bartra, O., McGuire, J. T., & Kable, J. W. (2013). The valuation system: A coordinate-based meta-analysis of BOLD fMRI experiments examining neural correlates of subjective value. NeuroImage, 76, 412–427.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1093/scan/nst106",
+   "apa": "Clithero, J. A., & Rangel, A. (2014). Informatic parcellation of the network involved in the computation of subjective value. Social Cognitive and Affective Neuroscience, 9(9), 1289–1302.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1523/jneurosci.2575-09.2009",
+   "apa": "Chib, V. S., Rangel, A., Shimojo, S., & O'Doherty, J. P. (2009). Evidence for a Common Representation of Decision Values for Dissimilar Goods in Human Ventromedial Prefrontal Cortex. The Journal of Neuroscience, 29(39), 12315–12320.",
+   "tier": 1,
+   "role": "experiment (purchasing decisions)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tics.2005.12.004",
+   "apa": "POLDRACK, R. (2006). Can cognitive processes be inferred from neuroimaging data?. Trends in Cognitive Sciences, 10(2), 59–63.",
+   "tier": 1,
+   "role": "methodological caveat (reverse inference)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/scan/nst106",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Bartra et al. (2013) and Rangel, Camerer & Montague (2008) full texts (both open access)",
+   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "Section follows rule 8: Chib et al. (2009) used real purchasing decisions; triage hint was Neuroscience. Editor may prefer Neuroscience for this theory-level record."
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

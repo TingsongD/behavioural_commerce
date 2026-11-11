@@ -1,0 +1,236 @@
+{
+ "id": "PRC-30",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Buy Now, Pay Later",
+  "display_subtitle": "How splitting a price into instalments raises spending",
+  "scientific_name": "Buy-now-pay-later (BNPL) spending effect",
+  "aliases": [
+   "BNPL",
+   "instalment payments",
+   "pay in 4",
+   "point-of-sale instalment credit"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Payment psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-12",
+    "name": "Pennies a day",
+    "relationship": "Instalment prices are a form of temporal reframing."
+   },
+   {
+    "id": "PRC-08",
+    "name": "Credit card effect",
+    "relationship": "Another payment method thought to raise spending."
+   },
+   {
+    "id": "PRC-07",
+    "name": "Pain of paying",
+    "relationship": "Deferral spreads the pain of paying."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Showing a price as 'four payments of $25' makes it feel less expensive, and people spend more, sometimes more than they can manage.",
+  "plain_definition": "Buy now, pay later lets shoppers split a purchase into a few interest-free payments. Studies find it raises spending even compared with credit cards, largely because seeing the small instalment price makes the purchase feel cheaper. Large banking-data studies also link new BNPL use to more overdraft charges and credit-card fees.",
+  "technical_definition": "The BNPL spending effect is the increase in consumer spending associated with offering or using short-term, interest-free instalment payment at the point of sale, driven in part by presentation of instalment prices that lower perceived expensiveness.",
+  "word_count_target": 1300
+ },
+ "why_it_happens": {
+  "explanation": "Instalment prices make a purchase look smaller ('$25' rather than '$100'), lowering perceived expensiveness. Deferring payment also loosens the link between buying and paying.",
+  "sources": [
+   "10.1016/j.jretai.2025.01.003"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.jretai.2025.01.003",
+  "headline": "Four payments of $25",
+  "who_when": "Rhys Ashby, Shahin Sharifi, Jun Yao and Lawrence Ang, Journal of Retailing, 2025",
+  "what_they_did": "Combined purchase transaction data with a series of experiments comparing BNPL with other payment modes.",
+  "what_they_found": [
+   "BNPL increased spending, even compared with credit cards.",
+   "Showing instalment prices (e.g. '4 payments of $25') drove the increased BNPL spending, but did not affect spending with other payment modes.",
+   "More instalments or a smaller first instalment increased BNPL spending further."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "This is the earliest verified Tier 1 study found; v0.1 cited Di Maggio et al. (2022), which is an NBER working paper, not a peer-reviewed publication."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.2022.03266",
+   "short_name": "BNPL and financial health",
+   "who_when": "deHaan, Kim, Lourie & Zhu, Management Science, 2024",
+   "setting": "US banking data",
+   "design": "Banking data for 10.6 million consumers with an instrumental-variable strategy",
+   "finding": "New BNPL users experienced rapid increases in bank overdraft charges and credit-card interest and fees compared with non-users, consistent with BNPL facilitating overborrowing.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Banking data for 10.6 million US consumers",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The spending boost may come at a cost to users' finances."
+  },
+  {
+   "doi": "10.1016/j.jfineco.2025.104093",
+   "short_name": "The merchant's view",
+   "who_when": "Berg, Burg, Keil & Puri, Journal of Financial Economics, 2025",
+   "setting": "Merchant data",
+   "design": "No abstract available",
+   "finding": "UNVERIFIED (no abstract available). Title indicates an analysis of the economics of BNPL from the merchant's perspective; often cited for increased sales and conversion.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Read before use."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "New BNPL users in banking data for 10.6 million consumers saw rapid increases in overdraft charges and credit-card fees",
+   "doi": "10.1287/mnsc.2022.03266",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The instalment price is displayed",
+    "doi": "10.1016/j.jretai.2025.01.003",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "More instalments or a smaller first instalment",
+    "doi": "10.1016/j.jretai.2025.01.003",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Instalment price displays did not affect spending with other payment modes",
+    "doi": "10.1016/j.jretai.2025.01.003",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "BNPL is free money because there's no interest.",
+   "reality": "Large banking-data analysis links new BNPL use to rapid increases in overdraft charges and credit-card interest and fees.",
+   "doi": "10.1287/mnsc.2022.03266",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Pay in 4' buttons on product pages",
+   "Instalment prices shown under the full price"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Displaying instalment prices on product pages",
+   "Offering BNPL at checkout"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Look at the full price, not the instalment.",
+   "Before using BNPL, check you could pay the full amount today."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "BNPL is a credit product and is increasingly regulated; instalment messaging that obscures total cost or encourages over-borrowing is a consumer-protection concern. Editorial; do not assert specific rules without a legal source.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies: Ashby et al. (2025; transaction data plus experiments) and deHaan et al. (2024; 10.6 million consumers' banking data). The v0.1 source (Di Maggio, Katz & Williams 2022) is an unpublished NBER working paper and is not counted.",
+  "grade_for_readers": "Good evidence that BNPL raises spending, with signs of harm to some users.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory; working-paper source"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "re-sourced to peer-reviewed studies"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does BNPL raise total spending or shift timing?",
+   "Which consumers are most harmed?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.jretai.2025.01.003",
+   "apa": "Ashby, R., Sharifi, S., Yao, J., & Ang, L. (2025). The influence of the buy-now-pay-later payment mode on consumer spending decisions. Journal of Retailing, 101(1), 103–119.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2022.03266",
+   "apa": "deHaan, E., Kim, J., Lourie, B., & Zhu, C. (2024). Buy Now Pay (Pain?) Later. Management Science, 70(8), 5586–5598.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jfineco.2025.104093",
+   "apa": "Berg, T., Burg, V., Keil, J., & Puri, M. (2025). The economics of “Buy Now, Pay Later”: A merchant’s perspective. Journal of Financial Economics, 171, 104093.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jretai.2025.01.003",
+   "why": "Open-access study of how instalment prices raise spending"
+  },
+  {
+   "doi": "10.1287/mnsc.2022.03266",
+   "why": "Open-access study of BNPL and financial health"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Di Maggio, Katz & Williams (2022) is NBER working paper w30508 (checked; not peer-reviewed); check whether a journal version has since been published before citing",
+   "Read Berg et al. (2025, JFE) full text (no abstract)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

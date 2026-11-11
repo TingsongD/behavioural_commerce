@@ -1,0 +1,290 @@
+{
+ "id": "HEU-36",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Negativity Bias",
+  "display_subtitle": "Why one bad review can outweigh five good ones",
+  "scientific_name": "Negativity bias",
+  "aliases": [
+   "negativity effect",
+   "negativity dominance",
+   "bad is stronger than good"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & evaluation",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-40",
+    "name": "Blemishing effect",
+    "relationship": "A boundary case: a small negative can help persuasion."
+   },
+   {
+    "id": "HEU-39",
+    "name": "Pratfall effect",
+    "relationship": "Another case where a flaw is claimed to help."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Bad news grabs us harder than equally good news, but in shopping the effect is less universal than marketers think.",
+  "plain_definition": "Across a huge range of situations, bad events, bad feedback and bad information have more impact than good ones of the same size. In online shopping, one-star reviews often hurt sales more than five-star reviews help them.",
+  "technical_definition": "A general tendency to give greater weight to negative than to equally extreme positive entities (events, information, traits), including negative potency and negativity dominance in combined evaluations (Rozin & Royzman, 2001; Baumeister et al., 2001).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Negative information is processed more thoroughly, and bad impressions form faster and are harder to undo. Some explanations point to diagnosticity and salience (bad information may be rarer and more informative), but reviews argue the asymmetry persists when these are controlled. Rozin and Royzman suggest it may be partly innate and partly learned.",
+  "sources": [
+   "10.1037/1089-2680.5.4.323",
+   "10.1207/s15327957pspr0504_2"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/1089-2680.5.4.323",
+  "headline": "Bad is stronger than good",
+  "who_when": "Roy Baumeister, Ellen Bratslavsky, Catrin Finkenauer and Kathleen Vohs, Review of General Psychology, 2001",
+  "what_they_did": "Reviewed evidence across everyday events, major life events, relationships, social networks, feedback and learning.",
+  "what_they_found": [
+   "Bad emotions, bad parents and bad feedback have more impact than good ones.",
+   "Bad information is processed more thoroughly than good.",
+   "Hardly any exceptions showing greater power of good could be found."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Specific studies if the book cites examples."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1207/s15327957pspr0504_2",
+   "short_name": "Negativity dominance and contagion",
+   "who_when": "Rozin & Royzman, Personality and Social Psychology Review, 2001",
+   "setting": "Review",
+   "design": "Theoretical taxonomy and review",
+   "finding": "Proposes four forms: negative potency, steeper negative gradients, negativity dominance (mixtures are judged more negatively than the sum of parts) and negative differentiation.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains why one cockroach ruins a whole dish."
+  },
+  {
+   "doi": "10.1509/jmkr.43.3.345",
+   "short_name": "Book reviews and sales",
+   "who_when": "Chevalier & Mayzlin, Journal of Marketing Research, 2006",
+   "setting": "Amazon.com and Barnesandnoble.com",
+   "design": "Field data on reviews and relative sales",
+   "finding": "Reviews were overwhelmingly positive. Better reviews increased relative sales, and for most samples the impact of one-star reviews was greater than that of five-star reviews.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Direct evidence that negativity bias shows up in real online sales."
+  },
+  {
+   "doi": "10.1086/341576",
+   "short_name": "Is the negativity effect overstated for consumers?",
+   "who_when": "Ahluwalia, Journal of Consumer Research, 2002",
+   "setting": "Consumer brand information",
+   "design": "Two experiments",
+   "finding": "Argues the negativity effect's robustness in consumer environments may be overstated: lab studies used unknown targets and accuracy goals, while real consumers know brands and may defend them. Delineates when the effect does and does not occur.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Loyal customers may shrug off bad news about brands they like."
+  },
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "short_name": "Meta-analysis of online word of mouth",
+   "who_when": "Babić Rosario, Sotgiu, De Valck & Bijmolt, Journal of Marketing Research, 2016",
+   "setting": "96 studies, 40 platforms, 26 product categories",
+   "design": "Meta-analysis of 1,532 effect sizes",
+   "finding": "Online word of mouth is positively correlated with sales (.091). Volume matters more than valence, and negative word of mouth does not always jeopardise sales, but high variability does.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A caution against panicking over every bad review."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "For most samples, one-star reviews moved book sales more than five-star reviews",
+   "doi": "10.1509/jmkr.43.3.345",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 1,532 effect sizes from 96 studies, online word of mouth correlated with sales at .091; negative word of mouth did not always hurt sales",
+   "doi": "10.1509/jmr.14.0380",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People evaluate unfamiliar targets with the goal of forming an accurate impression",
+    "doi": "10.1086/341576",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Consumers are familiar with and committed to a brand",
+    "doi": "10.1086/341576",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In aggregate online sales data, negative valence does not always reduce sales; high variability in ratings matters more",
+    "doi": "10.1509/jmr.14.0380",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A single negative review always sinks a product.",
+   "reality": "Meta-analytic evidence finds negative word of mouth does not always jeopardise sales; review volume matters more than valence.",
+   "doi": "10.1509/jmr.14.0380",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The negativity effect is proven in all consumer settings.",
+   "reality": "Its robustness in consumer environments may be overstated; it depends on familiarity and processing goals.",
+   "doi": "10.1086/341576",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Remembering one rude waiter more than ten pleasant visits",
+   "Scrolling straight to the one-star reviews"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (not tested in these studies)",
+  "points": [
+   "Responding quickly and publicly to negative reviews",
+   "Loss-framed messaging (\"don't miss out\") rather than gain-framed"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Read the one-star reviews for patterns, not for drama: is the complaint about the product or the delivery?",
+   "Look at the number of reviews as well as the average."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Suppressing or faking negative reviews is regulated in many markets (see review-manipulation entries).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: strong Tier 1 reviews (Baumeister et al. 2001; Rozin & Royzman 2001) and supporting field data (Chevalier & Mayzlin 2006), but no bias-corrected meta-analysis of the negativity effect itself was found, and commerce evidence is mixed (Ahluwalia 2002; Babić Rosario et al. 2016).",
+  "grade_for_readers": "A broad, well-documented tendency; in shopping it holds sometimes but not always.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "no bias-corrected meta-analysis; mixed commerce evidence"
+   }
+  ],
+  "meta_analyses": [
+   "10.1509/jmr.14.0380"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Is there a bias-corrected meta-analysis of negativity bias across domains?",
+   "Do recent critiques (e.g. Unkelbach et al. 2021, explaining negativity dominance without a processing bias) change the mechanism story?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/1089-2680.5.4.323",
+   "apa": "Baumeister, R. F., Bratslavsky, E., Finkenauer, C., & Vohs, K. D. (2001). Bad is Stronger than Good. Review of General Psychology, 5(4), 323–370.",
+   "tier": 1,
+   "role": "origin / review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1207/s15327957pspr0504_2",
+   "apa": "Rozin, P., & Royzman, E. B. (2001). Negativity Bias, Negativity Dominance, and Contagion. Personality and Social Psychology Review, 5(4), 296–320.",
+   "tier": 1,
+   "role": "origin / review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.43.3.345",
+   "apa": "Chevalier, J. A., & Mayzlin, D. (2006). The Effect of Word of Mouth on Sales: Online Book Reviews. Journal of Marketing Research, 43(3), 345–354.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/341576",
+   "apa": "Ahluwalia, R. (2002). How Prevalent Is the Negativity Effect in Consumer Environments? Journal of Consumer Research, 29(2), 270–279.",
+   "tier": 1,
+   "role": "critique / boundary",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "apa": "Babić Rosario, A., Sotgiu, F., De Valck, K., & Bijmolt, T. H. A. (2016). The effect of electronic word of mouth on sales: A meta-analytic review of platform, product, and metric factors. Journal of Marketing Research, 53(3), 297–318.",
+   "tier": 1,
+   "role": "meta-analysis (eWOM, related)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tics.2021.04.005",
+   "apa": "Unkelbach, C., Koch, A., & Alves, H. (2021). Explaining Negativity Dominance without Processing Bias. Trends in Cognitive Sciences, 25(6), 429–430.",
+   "tier": 1,
+   "role": "critique (mechanism)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  },
+  {
+   "doi": "10.1016/j.jretai.2014.04.004",
+   "apa": "Floyd, K., Freling, R., Alhoqail, S., Cho, H. Y., & Freling, T. (2014). How Online Product Reviews Affect Retail Sales: A Meta-analysis. Journal of Retailing, 90(2), 217–232.",
+   "tier": 1,
+   "role": "meta-analysis (reviews and sales)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/1089-2680.5.4.323",
+   "why": "Open-access classic review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Unkelbach et al. (2021) and Floyd et al. (2014) meta-analysis (no abstracts)",
+   "Search for a cross-domain bias-corrected meta-analysis of negativity bias"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

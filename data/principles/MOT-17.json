@@ -1,0 +1,271 @@
+{
+ "id": "MOT-17",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The IKEA Effect",
+  "display_subtitle": "Why the wobbly shelf you built yourself feels priceless",
+  "scientific_name": "IKEA effect",
+  "aliases": [
+   "labor leads to love",
+   "self-made product valuation",
+   "effort heuristic (related)"
+  ],
+  "naming_note": "The effort heuristic (Kruger et al., 2004) is a related idea, effort as a cue to quality, kept here as an alias pending full-text verification."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Effort and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-18",
+    "name": "Labour illusion",
+    "relationship": "Seeing others' effort raises value; the IKEA effect is about your own effort."
+   },
+   {
+    "id": "MOT-11",
+    "name": "Self-determination theory",
+    "relationship": "One proposed route is a boost to feelings of competence."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Put effort into making something, and you'll value it more, even if it's not very good.",
+  "plain_definition": "People value products more when they have assembled or made them themselves. Amateur creations can feel as valuable as an expert's, but only if the job was finished successfully.",
+  "technical_definition": "The increase in valuation of self-made products, demonstrated when consumers assembled IKEA boxes, folded origami and built Lego sets (Norton, Mochon & Ariely, 2012); it dissipates when the creation is destroyed or left incomplete.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "When our labour succeeds, it seems to make the product partly 'ours'. A conceptual replication found that psychological ownership, the feeling that something is mine, helps explain why self-assembled products are valued more. Because the effect disappears when the product is destroyed or unfinished, it appears to depend on successful completion, not effort alone.",
+  "sources": [
+   "10.1561/107.00000039",
+   "10.1016/j.jcps.2011.08.002"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.jcps.2011.08.002",
+  "headline": "Labour leads to love",
+  "who_when": "Michael Norton, Daniel Mochon and Dan Ariely, Journal of Consumer Psychology, 2012",
+  "what_they_did": "Four studies in which consumers assembled IKEA boxes, folded origami and built Lego sets, then valued their creations.",
+  "what_they_found": [
+   "Participants valued their amateur creations about as highly as experts' creations, and expected others to share their opinion.",
+   "The effect disappeared when participants built and then destroyed their creations, or failed to complete them.",
+   "Labour increased valuation for both keen do-it-yourselfers and novices."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Willingness-to-pay figures (e.g. how much more people bid for their own storage box) before quoting numbers."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1561/107.00000039",
+   "short_name": "Independent conceptual replication",
+   "who_when": "Sarstedt, Neubert & Barth, Journal of Marketing Behavior, 2017",
+   "setting": "Consumer product assembly",
+   "design": "Conceptual replication and extension of Norton et al. (2012) and Mochon et al. (2012)",
+   "finding": "Results supported the robustness of the original effect: consumers showed higher willingness to pay when they assembled products themselves, and psychological ownership acted as a mechanism.",
+   "why_it_matters_for_readers": "Another team found the same thing."
+  },
+  {
+   "doi": "10.1108/jcm-09-2021-4881",
+   "short_name": "IKEA versus trophy",
+   "who_when": "Bühren & Pleßner, Journal of Consumer Marketing, 2023",
+   "setting": "Paper planes and 3D puzzles",
+   "design": "Experiments comparing the IKEA effect with the 'trophy winner' effect",
+   "finding": "For inexpensive items, winning the product in competition raised valuation more than building it; the authors conclude that labour invested in the product itself matters more the more expensive the product is.",
+   "why_it_matters_for_readers": "Effort is only one of several ways that 'earning' a product raises its value."
+  },
+  {
+   "doi": "10.1108/bfj-09-2016-0443",
+   "short_name": "No IKEA effect for children's vegetable snacks",
+   "who_when": "Raghoebar, van Kleef & de Vet, British Food Journal, 2017",
+   "setting": "After-school care facility",
+   "design": "Between-subjects experiment with 86 children aged four to six",
+   "finding": "Crafting a snack from vegetables did not significantly increase vegetable consumption or liking compared with crafting from non-food objects.",
+   "why_it_matters_for_readers": "The effect may not carry over to getting young children to eat their greens."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In a study of 86 children aged four to six, making a vegetable snack themselves did not increase how much they ate or liked it",
+   "doi": "10.1108/bfj-09-2016-0443",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Four studies with IKEA boxes, origami and Lego found people valued their own amateur creations about as highly as experts' work",
+   "doi": "10.1016/j.jcps.2011.08.002",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The task is completed successfully",
+    "doi": "10.1016/j.jcps.2011.08.002",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The product is more expensive (labour invested in the product matters more)",
+    "doi": "10.1108/jcm-09-2021-4881",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The creation is destroyed or left unfinished",
+    "doi": "10.1016/j.jcps.2011.08.002",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Young children crafting vegetable snacks (no effect on eating or liking)",
+    "doi": "10.1108/bfj-09-2016-0443",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any effort makes people love a product.",
+   "reality": "The effect dissipated when people failed to complete or destroyed what they built: it is successful labour that counts.",
+   "doi": "10.1016/j.jcps.2011.08.002",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Flat-pack furniture",
+   "Meal kits",
+   "Build-your-own toys and model kits",
+   "Customising trainers online"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; partly supported by the studies above",
+  "points": [
+   "Self-assembly products",
+   "Product configurators and co-design",
+   "Meal kits that leave the 'last step' to the customer"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When selling something you made or assembled, expect buyers to value it less than you do."
+  ],
+  "evidence_note": "Consistent with Norton et al. (2012) but not tested as advice."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Low risk: the customer does the work and knows it. Independent replications matter for this effect (see verification).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Norton, Mochon & Ariely 2012; independent conceptual replication by Sarstedt et al. 2017; Bühren & Pleßner 2023), with known moderators and one null result in children (Raghoebar et al. 2017). No meta-analysis or large field study found.",
+  "grade_for_readers": "Good evidence from experiments with adults, including an independent replication.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; independent replication verified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1561/107.00000039"
+  ],
+  "open_questions": [
+   "Does the IKEA effect show up in real purchase and resale data?",
+   "How large is the effect across studies (no meta-analysis yet)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.jcps.2011.08.002",
+   "apa": "Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453–460.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2012.05.001",
+   "apa": "Mochon, D., Norton, M. I., & Ariely, D. (2012). Bolstering and restoring feelings of competence via the IKEA effect. International Journal of Research in Marketing, 29(4), 363–369.",
+   "tier": 1,
+   "role": "follow-up (competence)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1016/s0022-1031(03)00065-9",
+   "apa": "Kruger, J., Wirtz, D., Van Boven, L., & Altermatt, T. (2004). The effort heuristic. Journal of Experimental Social Psychology, 40(1), 91–98.",
+   "tier": 1,
+   "role": "related (effort heuristic)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified; no abstract"
+  },
+  {
+   "doi": "10.1561/107.00000039",
+   "apa": "Sarstedt, M., Neubert, D., & Barth, K. (2017). The IKEA Effect. A Conceptual Replication. Journal of Marketing Behavior, 2(4), 307–312.",
+   "tier": 1,
+   "role": "independent conceptual replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/jcm-09-2021-4881",
+   "apa": "Bühren, C., & Pleßner, M. (2023). IKEA vs Trophy effect – an experimental comparison. Journal of Consumer Marketing, 40(4), 493–505.",
+   "tier": 1,
+   "role": "experiment (comparison)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/bfj-09-2016-0443",
+   "apa": "Raghoebar, S., van Kleef, E., & de Vet, E. (2017). Self-crafting vegetable snacks: testing the IKEA-effect in children. British Food Journal, 119(6), 1301–1312.",
+   "tier": 1,
+   "role": "failed extension (children)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jcps.2011.08.002",
+   "why": "Open-access original paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Dan Ariely (co-author of Norton et al. 2012 and Mochon et al. 2012) has had unrelated work retracted (2012 PNAS honesty paper, from memory): per curation plan §1 these papers should not be the sole support; Sarstedt et al. (2017) provides independent support. Reviewer to confirm",
+   "Kruger et al. (2004) effort heuristic has no abstract: read before describing it (effort as a cue to quality of others' work is from memory)",
+   "Mochon et al. (2012) has no abstract: read before citing the competence mechanism",
+   "Read Norton et al. (2012) full text for willingness-to-pay figures"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

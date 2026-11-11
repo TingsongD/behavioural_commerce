@@ -1,0 +1,300 @@
+{
+ "id": "EMO-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Gut Feelings",
+  "display_subtitle": "Does your body really warn you before your mind knows?",
+  "scientific_name": "Somatic marker hypothesis",
+  "aliases": [
+   "somatic markers",
+   "Iowa Gambling Task",
+   "body-loop hypothesis"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "EMO-01",
+    "name": "Fast brain, slow brain",
+    "relationship": "Somatic markers are one proposed mechanism for fast, intuitive choice."
+   },
+   {
+    "id": "HEU-04",
+    "name": "Affect heuristic",
+    "relationship": "Both say feelings act as information in decisions."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A famous theory says bodily signals, like a sweaty palm, steer you away from bad choices before you consciously know why, but the key evidence has been seriously challenged.",
+  "plain_definition": "Antonio Damasio proposed that emotional 'marker' signals from the body help guide decisions, sometimes without our awareness. Patients with damage to part of the frontal brain seemed to lose these signals and kept making bad choices. Later research questioned whether healthy people really decide before they consciously know the answer.",
+  "technical_definition": "The hypothesis that marker signals arising in bioregulatory processes, including emotions and feelings, influence responses to stimuli at overt and covert levels, with the ventromedial prefrontal cortex critical to these operations (Damasio, 1996).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Damasio (1996) argued that marker signals from bodily, emotional processes bias how we respond to options, sometimes consciously and sometimes not, with the ventromedial prefrontal cortex playing a critical role. In a card game, healthy participants began choosing advantageously and showed anticipatory skin-conductance responses, while prefrontal patients kept choosing badly (Bechara et al., 1997).",
+  "sources": [
+   "10.1098/rstb.1996.0125",
+   "10.1126/science.275.5304.1293"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.275.5304.1293",
+  "headline": "The Iowa Gambling Task",
+  "who_when": "Antoine Bechara, Hanna Damasio, Daniel Tranel and Antonio Damasio, Science, 1997",
+  "what_they_did": "Healthy participants and patients with prefrontal damage played a card-gambling task while the researchers recorded choices, skin conductance and what participants said they knew.",
+  "what_they_found": [
+   "Healthy participants began to choose advantageously before they realised which strategy worked best.",
+   "Prefrontal patients kept choosing disadvantageously even after they knew the correct strategy.",
+   "Healthy participants generated anticipatory skin-conductance responses before risky choices, before they knew explicitly that the choice was risky; patients never developed them."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.0406666101",
+   "short_name": "What players really know",
+   "who_when": "Maia & McClelland, PNAS, 2004",
+   "setting": "Iowa Gambling Task, healthy adults",
+   "design": "Re-run of the task with more sensitive questioning about knowledge",
+   "finding": "Participants knew much more about the game than previously thought, and reported knowledge of the advantageous strategy more reliably than they behaved advantageously, undermining the claim that nonconscious markers guide choice before awareness.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The key 'body knows first' finding may reflect how knowledge was measured."
+  },
+  {
+   "doi": "10.1016/j.neubiorev.2005.07.001",
+   "short_name": "The big critical review",
+   "who_when": "Dunn, Dalgleish & Lawrence, Neuroscience & Biobehavioral Reviews, 2006",
+   "setting": "Literature review",
+   "design": "Critical evaluation of the hypothesis and its evidence",
+   "finding": "UNVERIFIED (no abstract available): widely cited as concluding that the evidence base is weaker than assumed and that alternative explanations of the Iowa Gambling Task are viable.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The standard critical reference.",
+   "action": "Full-text read required before use."
+  },
+  {
+   "doi": "10.1177/1745691616674458",
+   "short_name": "A related bodily-feedback idea fails a big test",
+   "who_when": "Wagenmakers et al., Perspectives on Psychological Science, 2016",
+   "setting": "17 labs",
+   "design": "Registered Replication Report of the 'pen in mouth' facial-feedback study",
+   "finding": "The original study reported a 0.82-unit difference in cartoon funniness between 'smile' and 'pout' conditions; the 17 replications found 0.03 units.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Another popular 'your body shapes your feelings' effect that shrank under rigorous testing. It tests facial feedback, not somatic markers directly."
+  },
+  {
+   "doi": "10.1037/bul0000194",
+   "short_name": "Facial feedback: small and variable",
+   "who_when": "Coles, Larsen & Lench, Psychological Bulletin, 2019",
+   "setting": "Meta-analysis",
+   "design": "286 effect sizes from 138 studies",
+   "finding": "Facial feedback has a significant but small effect on emotional experience, with publication bias detected for affective judgments.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Body-to-feeling effects exist but are small; dramatic claims deserve caution."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In the facial-feedback Registered Replication Report the original 0.82-unit effect shrank to 0.03 units across 17 replications",
+   "doi": "10.1177/1745691616674458",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 286 effect sizes from 138 studies found facial-feedback effects are small and variable",
+   "doi": "10.1037/bul0000194",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Patients with ventromedial prefrontal damage show impaired decisions in the gambling task",
+    "doi": "10.1126/science.275.5304.1293",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "When participants' knowledge is measured more sensitively, they turn out to know the advantageous strategy, so nonconscious markers are not needed to explain their choices",
+    "doi": "10.1073/pnas.0406666101",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Your gut always knows the right answer before your head does.",
+   "reality": "The evidence that healthy people choose well before they consciously know why was challenged: participants knew more about the game than first thought.",
+   "doi": "10.1073/pnas.0406666101",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Smiling will make you happier, so a smile-inducing ad lifts your mood.",
+   "reality": "A 17-lab replication of the famous pen-in-mouth study found essentially no effect (0.03 vs 0.82 units); a meta-analysis finds facial-feedback effects small and variable.",
+   "doi": [
+    "10.1177/1745691616674458",
+    "10.1037/bul0000194"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A 'bad feeling' about a deal",
+   "Nervousness before signing a contract"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Marketers often cite 'gut feeling' research to justify emotional advertising; this record does not test that use."
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat a gut feeling as information worth checking, not as a verdict.",
+   "Ask yourself what specifically you've noticed that's making you uneasy."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Theory, not a tactic. Be wary of neuromarketing claims that cite somatic markers as proof of a 'buy button'.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: defined in Tier 1 (Damasio 1996) and tested (Bechara et al. 1997), but the central evidence was challenged by Maia & McClelland (2004) and critically reviewed by Dunn et al. (2006). No meta-analysis or multi-lab test of the hypothesis itself was found.",
+  "grade_for_readers": "Influential and intriguing, but its key evidence is disputed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Can somatic-marker accounts be separated from conscious-knowledge accounts of the Iowa Gambling Task?",
+   "Is there any rigorous evidence for somatic markers in consumer choice?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1098/rstb.1996.0125",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Damasio, A. R. (1996). The somatic marker hypothesis and the possible functions of the prefrontal cortex. Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences, 351(1346), 1413–1420.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1126/science.275.5304.1293",
+   "tier": 1,
+   "role": "classic study",
+   "apa": "Bechara, A., Damasio, H., Tranel, D., & Damasio, A. R. (1997). Deciding Advantageously Before Knowing the Advantageous Strategy. Science, 275(5304), 1293–1295.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.0406666101",
+   "tier": 1,
+   "role": "critique",
+   "apa": "Maia, T. V., & McClelland, J. L. (2004). A reexamination of the evidence for the somatic marker hypothesis: What participants really know in the Iowa gambling task. Proceedings of the National Academy of Sciences, 101(45), 16075–16080.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.neubiorev.2005.07.001",
+   "tier": 1,
+   "role": "critique",
+   "status": "finding unverified",
+   "apa": "Dunn, B. D., Dalgleish, T., & Lawrence, A. D. (2006). The somatic marker hypothesis: A critical evaluation. Neuroscience & Biobehavioral Reviews, 30(2), 239–271.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.geb.2004.06.010",
+   "tier": 1,
+   "role": "review by originators",
+   "status": "no abstract; not used for claims",
+   "apa": "Bechara, A., & Damasio, A. R. (2005). The somatic marker hypothesis: A neural theory of economic decision. Games and Economic Behavior, 52(2), 336–372.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tics.2005.02.002",
+   "tier": 1,
+   "role": "reply to critics",
+   "status": "no abstract; not used for claims",
+   "apa": "Bechara, A., Damasio, H., Tranel, D., & Damasio, A. (2005). The Iowa Gambling Task and the somatic marker hypothesis: some questions and answers. Trends in Cognitive Sciences, 9(4), 159–162.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1745691616674458",
+   "tier": 1,
+   "role": "registered replication report (related effect)",
+   "apa": "Wagenmakers, E.-J., Beek, T., Dijkhoff, L., Gronau, Q. F., Acosta, A., Adams, R. B., Albohn, D. N., Allard, E. S., Benning, S. D., Blouin-Hudon, E.-M., Bulnes, L. C., Caldwell, T. L., Calin-Jageman, R. J., Capaldi, C. A., Carfagno, N. S., Chasten, K. T., Cleeremans, A., Connell, L., DeCicco, J. M. ... Zwaan, R. A. (2016). Registered Replication Report. Perspectives on Psychological Science, 11(6), 917–928.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000194",
+   "tier": 1,
+   "role": "meta-analysis (related effect)",
+   "apa": "Coles, N. A., Larsen, J. T., & Lench, H. C. (2019). A meta-analysis of the facial feedback literature: Effects of facial feedback on emotional experience are small and variable. Psychological Bulletin, 145(6), 610–651.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.0406666101",
+   "why": "Open-access critique that is short and readable"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Dunn, Dalgleish & Lawrence (2006) full text and summarise its conclusions; currently unverified-memory",
+   "Coles et al. (2022) Many Smiles multi-lab test (10.1038/s41562-022-01458-9) had no abstract via tool; read before deciding whether to add"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

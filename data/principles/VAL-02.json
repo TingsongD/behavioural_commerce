@@ -1,0 +1,311 @@
+{
+ "id": "VAL-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "It's All Relative",
+  "display_subtitle": "We judge outcomes by comparison, not in absolute terms",
+  "scientific_name": "Reference dependence (reference-dependent preferences)",
+  "aliases": [
+   "reference point",
+   "reference-dependent preferences",
+   "gain-loss utility",
+   "expectations-based reference points"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Prospect theory and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "Defined relative to a reference point."
+   },
+   {
+    "id": "PRC-04",
+    "name": "Reference price",
+    "relationship": "The pricing application: was/now prices and MSRP."
+   },
+   {
+    "id": "INF-08",
+    "name": "Contrast effect",
+    "relationship": "Recent experiences shift the reference point."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Whether something feels like a win or a loss depends on what we were comparing it with: what we expected, paid before, or hoped for.",
+  "plain_definition": "We rarely judge outcomes in absolute terms. A £5 price feels cheap if you expected £8 and expensive if you expected £3. Reference points can be past prices, expectations, round numbers or what we paid for something.",
+  "technical_definition": "Preferences in which outcomes are evaluated as gains or losses relative to a reference point (e.g. status quo, expectations, goals or past prices) rather than in terms of final states.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Prospect theory assigns value to gains and losses rather than final wealth. Kőszegi and Rabin propose that the reference point is people's recent expectations, which implies, for example, that willingness to pay rises with the expected price.",
+  "sources": [
+   "10.2307/1914185",
+   "10.1162/qjec.121.4.1133"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/1914185",
+  "headline": "Gains and losses, not wealth",
+  "who_when": "Daniel Kahneman and Amos Tversky, Econometrica, 1979",
+  "what_they_did": "Proposed prospect theory based on systematic violations of expected utility in risky choices.",
+  "what_they_found": [
+   "Value is assigned to gains and losses rather than to final assets."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Illustrative problems."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.2015.2417",
+   "short_name": "Marathon finishing times",
+   "who_when": "Allen, Dechow, Pope & Wu, Management Science, 2017",
+   "setting": "Marathons",
+   "design": "Analysis of 9,789,093 finishing times",
+   "finding": "Finishing times bunch just before round numbers such as four hours, driven by effort near the finish line, not by explicit rewards, peers or pacesetters.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "n = 9,789,093 finishing times",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Round numbers act as goals we hate to miss."
+  },
+  {
+   "doi": "10.1162/003355301753265561",
+   "short_name": "Condo sellers in Boston",
+   "who_when": "Genesove & Mayer, Quarterly Journal of Economics, 2001",
+   "setting": "Boston housing market, 1990s",
+   "design": "Analysis of condominium listings and sales",
+   "finding": "Owners facing a nominal loss versus their purchase price set higher asking prices (25–35 percent of the gap), achieved higher prices (3–18 percent) and sold more slowly.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The price you paid becomes the reference point that shapes your selling behaviour."
+  },
+  {
+   "doi": "10.1287/mksc.14.3.g161",
+   "short_name": "Reference prices in marketing",
+   "who_when": "Kalyanaram & Winer, Marketing Science, 1995",
+   "setting": "Brand choice research",
+   "design": "Empirical generalisations from reference-price research",
+   "finding": "Consumers use reference prices in brand choice, form them partly from past prices, and are more sensitive to prices above the reference than below it.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The direct shopping application."
+  },
+  {
+   "doi": "10.1162/003355397555244",
+   "short_name": "Cab drivers' daily targets",
+   "who_when": "Camerer, Babcock, Loewenstein & Thaler, QJE, 1997",
+   "setting": "New York City taxi drivers",
+   "design": "Analysis of three samples of wages and hours",
+   "finding": "Wage elasticities were significantly negative in two of three samples, suggesting inexperienced drivers set a loose daily income target and quit once they reached it.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A famous, and contested, field example."
+  },
+  {
+   "doi": "10.1257/aer.98.3.1069",
+   "short_name": "Cab drivers revisited",
+   "who_when": "Henry Farber, American Economic Review, 2008",
+   "setting": "New York City taxi drivers",
+   "design": "Model of reference-dependent labour supply estimated on driver data",
+   "finding": "There may be a daily reference income, but it varies a lot from day to day and most shifts end before reaching it, which is inconsistent with an important role for reference dependence here.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows a classic field example is disputed."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Almost ten million marathon times bunch just under round-number goals (n = 9,789,093)",
+   "doi": "10.1287/mnsc.2015.2417",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Condo owners facing a loss set asking prices 25–35 percent of the gap higher",
+   "doi": "10.1162/003355301753265561",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Round numbers are available as natural goals",
+    "doi": "10.1287/mnsc.2015.2417",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Owner-occupants rather than investors (list-price effect twice as large)",
+    "doi": "10.1162/003355301753265561",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Experienced cab drivers showed less target-income behaviour than inexperienced drivers",
+    "doi": "10.1162/003355397555244",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Where reference points vary a lot from day to day",
+    "doi": "10.1257/aer.98.3.1069",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The taxi-driver income-target story is settled evidence.",
+   "reality": "A re-analysis found most shifts ended before drivers reached any reference income, inconsistent with an important role for reference dependence.",
+   "doi": "10.1257/aer.98.3.1069",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Feeling disappointed by a pay rise smaller than expected",
+   "Refusing to sell shares below what you paid"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "'Was/now' prices and recommended retail prices as reference points (see PRC-04)",
+   "Comparison tables that set an expensive anchor"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask what the item is worth to you now, not what it used to cost or what you paid.",
+   "Treat 'was' prices with suspicion until you've checked them."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Reference prices must be genuine: fictitious 'was' prices are unlawful in many jurisdictions (see PRC-04).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field studies with consistent results (Allen et al. 2017, 9.8M marathon times; Genesove & Mayer 2001, Boston housing; Pope & Schweitzer 2011, 1.6M PGA putts), plus marketing generalisations on reference prices (Kalyanaram & Winer 1995). Some field examples are contested (Farber 2008 on cab drivers).",
+  "grade_for_readers": "Strong real-world evidence that we judge outcomes relative to reference points.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1257/aer.98.3.1069"
+  ],
+  "open_questions": [
+   "Which reference point (status quo, expectations, past prices) dominates in a given purchase?",
+   "How quickly do reference prices update after discounts?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/1914185",
+   "apa": "Kahneman, D., & Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2), 263.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.121.4.1133",
+   "apa": "Köszegi, B., & Rabin, M. (2006). A Model of Reference-Dependent Preferences*. Quarterly Journal of Economics, 121(4), 1133–1165.",
+   "tier": 1,
+   "role": "theory",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2417",
+   "apa": "Allen, E. J., Dechow, P. M., Pope, D. G., & Wu, G. (2017). Reference-Dependent Preferences: Evidence from Marathon Runners. Management Science, 63(6), 1657–1672.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/003355301753265561",
+   "apa": "Genesove, D., & Mayer, C. (2001). Loss Aversion and Seller Behavior: Evidence from the Housing Market. The Quarterly Journal of Economics, 116(4), 1233–1260.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.101.1.129",
+   "apa": "Pope, D. G., & Schweitzer, M. E. (2011). Is Tiger Woods Loss Averse? Persistent Bias in the Face of Experience, Competition, and High Stakes. American Economic Review, 101(1), 129–157.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.14.3.g161",
+   "apa": "Kalyanaram, G., & Winer, R. S. (1995). Empirical Generalizations from Reference Price Research. Marketing Science, 14(3_supplement), G161–G169.",
+   "tier": 1,
+   "role": "review (marketing)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/003355397555244",
+   "apa": "Camerer, C., Babcock, L., Loewenstein, G., & Thaler, R. (1997). Labor Supply of New York City Cabdrivers: One Day at a Time. The Quarterly Journal of Economics, 112(2), 407–441.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.98.3.1069",
+   "apa": "Farber, H. S. (2008). Reference-Dependent Preferences and Labor Supply: The Case of New York City Taxi Drivers. American Economic Review, 98(3), 1069–1082.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check Crawford & Meng (2011) cab-driver re-analysis before finalising the cab-driver myth",
+   "Kalyanaram & Winer (2022) update in Journal of Retailing may supersede the 1995 generalisations; check"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

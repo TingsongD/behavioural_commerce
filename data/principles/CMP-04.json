@@ -1,0 +1,227 @@
+{
+ "id": "CMP-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "But Wait, There's More!",
+  "display_subtitle": "Sweeten the deal before they answer",
+  "scientific_name": "That's-not-all technique (TNA)",
+  "aliases": [
+   "that's-not-all",
+   "TNA",
+   "improving the deal",
+   "infomercial bonus"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Compliance techniques",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CMP-02",
+    "name": "Door-in-the-face",
+    "relationship": "Both involve a 'concession'; TNA improves the offer before the person responds."
+   },
+   {
+    "id": "INF-01",
+    "name": "Reciprocity",
+    "relationship": "Partly explained by a norm of reciprocating the seller's improved offer."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Improve an offer before the customer has a chance to respond, and they're more likely to buy than if you'd offered the better deal outright.",
+  "plain_definition": "The 'that's-not-all' technique quotes a price, then, before the customer answers, lowers it or throws in an extra. Customers buy more than if they'd been offered the final deal at once. But if the opening price is far too high, it backfires.",
+  "technical_definition": "A compliance technique in which an initial offer is improved (price reduced or product added) before the target responds, increasing compliance relative to presenting the final offer alone.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Burger's experiments suggested two parts: a norm of reciprocity that calls for responding to the seller's new offer, and a shifted anchor point for judging the new price.",
+  "sources": [
+   "10.1037/0022-3514.51.2.277"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.51.2.277",
+  "headline": "Cupcakes and a bonus",
+  "who_when": "Jerry Burger, JPSP, 1986",
+  "what_they_did": "Seven experiments offering a product at a high price, pausing, then improving the deal by adding a product or lowering the price.",
+  "what_they_found": [
+   "The technique beat a control group given the better deal from the start.",
+   "Reciprocity and an altered anchor point both seemed to contribute; it was not just perceiving a bargain."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Bake-sale details and sales rates."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/15534510.2019.1634146",
+   "short_name": "Meta-analysis",
+   "who_when": "Lee, Moon & Feeley, Social Influence, 2019",
+   "setting": "18 comparisons",
+   "design": "Meta-analysis",
+   "finding": "The technique reliably increased compliance (r = .16), working best when a product purchase is requested, the final price is lower, and the concession is not too large.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "r = .16 across 18 comparisons",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A modest but reliable sales effect."
+  },
+  {
+   "doi": "10.1207/s15324834basp2103_7",
+   "short_name": "When it backfires",
+   "who_when": "Burger, Reed, DeCesare, Rauner & Rozolis, Basic and Applied Social Psychology, 1999",
+   "setting": "Field-style requests",
+   "design": "Four studies varying initial request size",
+   "finding": "When the initial request was much larger than the final one, people were less likely to comply than controls; only a slightly larger initial request helped.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Inflated opening prices can kill the sale."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 18 comparisons found a reliable effect (r = .16)",
+   "doi": "10.1080/15534510.2019.1634146",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Purchase requests with a lower final price",
+    "doi": "10.1080/15534510.2019.1634146",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Modest concessions",
+    "doi": [
+     "10.1080/15534510.2019.1634146",
+     "10.1207/s15324834basp2103_7"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The initial price is much larger than the final one (it can reverse)",
+    "doi": "10.1207/s15324834basp2103_7",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The bigger the 'discount' from the opening price, the better.",
+   "reality": "When the initial request was substantially larger than the final one, compliance fell below the control group.",
+   "doi": "10.1207/s15324834basp2103_7",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Infomercials: '…and if you call now, we'll double the offer!'",
+   "A salesperson adding free accessories before you decide"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Adding a bonus item before checkout",
+   "'…and we'll include free shipping'"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask yourself whether you'd buy the final bundle if it had been offered first."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Lawful if the opening price is genuine; fake initial prices are misleading reference pricing.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Lee et al. 2019, r = .16) plus independent experiments (Burger 1986; Burger et al. 1999). Not A: no large field study verified; boundary conditions can reverse the effect.",
+  "grade_for_readers": "Reliable but modest; overdoing it backfires.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/15534510.2019.1634146"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does TNA work online, without the time pressure of a live pitch?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.51.2.277",
+   "apa": "Burger, J. M. (1986). Increasing compliance by improving the deal: The that's-not-all technique. Journal of Personality and Social Psychology, 51(2), 277–283.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1207/s15324834basp2103_7",
+   "apa": "Burger, J. M., Reed, M., DeCesare, K., Rauner, S., & Rozolis, J. (1999). The Effects of Initial Request Size on Compliance: More About the That's-Not-All Technique. Basic and Applied Social Psychology, 21(3), 243–249.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/15534510.2019.1634146",
+   "apa": "Lee, S., Moon, S.-I., & Feeley, T. H. (2019). The “that’s-not-all” compliance-gaining technique: when does it work?. Social Influence, 14(2), 25–39.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/15534510.2019.1634146",
+   "why": "Open access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check publication bias in Lee et al. (2019)",
+   "Search for online/e-commerce tests of the technique"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

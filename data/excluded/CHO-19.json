@@ -1,0 +1,16 @@
+{
+ "id": "CHO-19",
+ "term": "Expect error / forgiving design",
+ "decision": "excluded",
+ "reason": "Design principle from Thaler & Sunstein (2008, trade book) and Norman (1988, design book) with no Tier 1 empirical test of 'expecting error' as a choice-architecture intervention found. HCI search results were conceptual or system papers (e.g. undo mechanics), not tests of consumer outcomes. Related evidence on lenient returns (TRU-03) and on friction (CHO-04) covers the testable parts.",
+ "searched": [
+  "undo function user error recovery experiment interface",
+  "error tolerant forgiving design consumer mistakes experiment",
+  "expect error nudge design mistakes choice architecture"
+ ],
+ "covered_by": [
+  "TRU-03",
+  "CHO-04"
+ ],
+ "checked": "2026-11-11"
+}

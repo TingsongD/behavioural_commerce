@@ -1,0 +1,239 @@
+{
+ "id": "EMO-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Retail Therapy",
+  "display_subtitle": "Can shopping really lift a low mood?",
+  "scientific_name": "Retail therapy (mood-repair consumption)",
+  "aliases": [
+   "self-treats",
+   "mood-repair shopping",
+   "compensatory consumption"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-04",
+    "name": "Sad shoppers pay more",
+    "relationship": "Sadness raises how much people pay."
+   },
+   {
+    "id": "EMO-11",
+    "name": "Guilt & justification",
+    "relationship": "Treats often need a reason."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Shopping when you're down isn't always mindless: studies find it can lift your mood, partly because choosing restores a sense of control.",
+  "plain_definition": "People often cheer themselves up with a little purchase. Research finds bad moods lead to more unplanned treats, but also that people can be strategic about it, and that making shopping choices can reduce lingering sadness, possibly by giving back a feeling of control.",
+  "technical_definition": "The use of purchases, especially self-treats, to improve mood. Evidence suggests negative mood increases unplanned purchases of self-treats, that such purchasing can be strategically motivated and have lasting positive effects on mood (Atalay & Meloy, 2011), and that making shopping choices reduces residual sadness by restoring personal control (Rick et al., 2014).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Sadness is linked to a feeling that outside forces control what happens to you. Making choices while shopping restores a sense of personal control, which reduces lingering sadness (Rick et al., 2014). The benefit did not extend to anger.",
+  "sources": [
+   "10.1016/j.jcps.2013.12.004"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1002/mar.20404",
+  "headline": "A strategic effort to improve mood",
+  "who_when": "Selin Atalay and Margaret Meloy, Psychology & Marketing, 2011",
+  "what_they_did": "Studies of whether bad moods lead to impulsive treat-buying and how people feel afterwards.",
+  "what_they_found": [
+   "A bad mood led to greater purchase and consumption of unplanned treats for the self.",
+   "Treat-buying could be strategic: people who indulged could also exercise restraint if restraint also improved mood.",
+   "Retail therapy had lasting positive effects on mood, and was not associated with regret or guilt (abstract truncated)."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jcps.2013.12.004",
+   "short_name": "Choosing reduces sadness",
+   "who_when": "Rick, Pereira & Burson, Journal of Consumer Psychology, 2014",
+   "setting": "Lab",
+   "design": "Three experiments with hypothetical and real shopping choices",
+   "finding": "Making shopping choices alleviated sadness, whether hypothetical or real, through restored personal control; the benefit did not generalise to anger.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why browsing and choosing might help."
+  },
+  {
+   "doi": "10.1016/j.jcps.2012.05.009",
+   "short_name": "Sadness, helplessness and eating",
+   "who_when": "Garg & Lerner, Journal of Consumer Psychology, 2013",
+   "setting": "Lab, real food consumption",
+   "design": "Experiment testing helplessness and control",
+   "finding": "Sadness raised feelings of helplessness, helplessness mediated the sadness–consumption effect, and inducing a sense of control (via choice) attenuated it.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The same control mechanism, with a less healthy outcome: eating more."
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2008.02118.x",
+   "short_name": "Sad and self-focused",
+   "who_when": "Cryder, Lerner, Gross & Dahl, Psychological Science, 2008",
+   "setting": "Lab, real commodities",
+   "design": "Sadness induction and self-focus",
+   "finding": "Sadness increased spending only when self-focus was high.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Retail therapy has a cost: sad shoppers may overpay (see EMO-04)."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Three experiments found that making shopping choices reduced lingering sadness, but not anger",
+   "doi": "10.1016/j.jcps.2013.12.004",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The shopper is sad (rather than angry)",
+    "doi": "10.1016/j.jcps.2013.12.004",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The purchase involves real choice that restores a sense of control",
+    "doi": "10.1016/j.jcps.2013.12.004",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The emotion is anger",
+    "doi": "10.1016/j.jcps.2013.12.004",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Retail therapy is always impulsive and followed by regret.",
+   "reality": "One set of studies found treat-buying could be strategic and was not associated with regret or guilt.",
+   "doi": "10.1002/mar.20404",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Buying a small treat after a hard day",
+   "Browsing online when feeling low"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Self-gifting campaigns ('treat yourself') - illustrative"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you shop to feel better, set a small budget for treats in advance.",
+   "Browsing and choosing (even without buying) may provide some of the benefit, per Rick et al.'s hypothetical-choice experiment."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Targeting sad or vulnerable consumers with spending prompts raises ethical concerns, given that sadness also raises willingness to pay (EMO-04).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Atalay & Meloy 2011; Rick et al. 2014), with related mechanism evidence (Garg & Lerner 2013). No meta-analysis or field study found.",
+  "grade_for_readers": "Supported by several experiments; long-term and financial effects are unknown.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does retail therapy help or harm over weeks and months, including financially?",
+   "Do online shopping choices restore control as well as in-store choices?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1002/mar.20404",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Atalay, A. S., & Meloy, M. G. (2011). Retail therapy: A strategic effort to improve mood. Psychology & Marketing, 28(6), 638–659.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.12.004",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Rick, S. I., Pereira, B., & Burson, K. A. (2014). The benefits of retail therapy: Making purchase decisions reduces residual sadness. Journal of Consumer Psychology, 24(3), 373–380.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2012.05.009",
+   "tier": 1,
+   "role": "mechanism",
+   "apa": "Garg, N., & Lerner, J. S. (2013). Sadness and consumption. Journal of Consumer Psychology, 23(1), 106–113.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2008.02118.x",
+   "tier": 1,
+   "role": "related cost",
+   "apa": "Cryder, C. E., Lerner, J. S., Gross, J. J., & Dahl, R. E. (2008). Misery Is Not Miserly. Psychological Science, 19(6), 525–530.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jcps.2013.12.004",
+   "why": "The most direct test of whether shopping lifts sadness"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Atalay & Meloy (2011) abstract truncated: confirm the 'no regret or guilt' finding from full text",
+   "Search for longer-term or field studies of retail therapy"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

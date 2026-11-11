@@ -1,0 +1,20 @@
+{
+ "id": "CHO-02",
+ "term": "Smart / personalised defaults",
+ "decision": "excluded",
+ "reason": "Gate fail (no Tier 1 empirical test). The term is defined in Smith, Goldstein & Johnson (2013, Journal of Public Policy & Marketing, 10.1509/jppm.10.114), a conceptual paper. The closest empirical work, Altmann et al. (2019, Review of Economics and Statistics, 10.1162/rest_a_00774), only simulates personalised defaults with a structural model fitted to field data; Sintov & Schultz (2017, 10.3390/su9040622) is a review. No Tier 1 study that randomises personalised versus uniform defaults was found. The general default effect is covered in CHO-01.",
+ "searched": [
+  "personalized default nudge experiment",
+  "tailored defaults heterogeneous preferences default effect",
+  "personalized defaults field experiment",
+  "customized default options savings retirement experiment",
+  "\"smart defaults\" consumer",
+  "individualized default nudge personalization heterogeneity (since 2015)",
+  "personalized default amounts donations past giving experiment",
+  "\"personalized defaults\""
+ ],
+ "covered_by": [
+  "CHO-01"
+ ],
+ "checked": "2026-11-11"
+}

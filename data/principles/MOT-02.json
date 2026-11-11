@@ -1,0 +1,247 @@
+{
+ "id": "MOT-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Head-Start Trick",
+  "display_subtitle": "Why a card with two free stamps gets finished faster",
+  "scientific_name": "Endowed progress effect",
+  "aliases": [
+   "artificial advancement",
+   "illusionary goal progress",
+   "head-start effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Goals, progress and rewards",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-01",
+    "name": "Goal-gradient effect",
+    "relationship": "A head start moves people further along the goal gradient, so they accelerate sooner."
+   },
+   {
+    "id": "MOT-03",
+    "name": "Small-area hypothesis",
+    "relationship": "Both concern how progress is framed rather than how much work is actually left."
+   },
+   {
+    "id": "MOT-05",
+    "name": "Zeigarnik effect",
+    "relationship": "Nunes & Drèze describe endowed progress as turning a task into one that is 'undertaken and incomplete'."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Ten stamps with two already filled in feels like a job half-started; eight empty stamps feels like a job not begun, even though the work is identical.",
+  "plain_definition": "When people are given a free head start towards a goal, they are more likely to finish it, and finish it faster, even if the total amount of work left is the same.",
+  "technical_definition": "The finding that providing artificial advancement toward a goal (e.g. converting an 8-step task into a 10-step task with 2 steps pre-completed) increases persistence, completion likelihood and completion speed, apparently because the task is reframed as already undertaken and incomplete (Nunes & Drèze, 2006).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "A head start changes how we see the task. Instead of something we haven't begun, it becomes something we are already doing and haven't finished. Nunes and Drèze found that the effect depends on this sense of being part-way through, not on a wish to avoid wasting the free progress. Later work suggests the effect depends on where people are: early on, progress people put down to circumstances (such as a gift) can keep commitment up, because progress they earned themselves can make the goal look hard to reach.",
+  "sources": [
+   "10.1086/500480",
+   "10.1086/655417"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/500480",
+  "headline": "Two free stamps",
+  "who_when": "Joseph Nunes and Xavier Drèze, Journal of Consumer Research, 2006",
+  "what_they_did": "Gave people loyalty-style tasks that required the same number of steps, but framed them either as 8 steps from zero or as 10 steps with 2 already completed.",
+  "what_they_found": [
+   "The pre-completed version was more likely to be finished, and finished faster.",
+   "The effect seemed to come from people seeing the task as already started, not from a wish to avoid wasting the free stamps.",
+   "It depended on the reason given for the head start and on the 'currency' in which progress was recorded."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The setting (often described as a car-wash loyalty card), completion rates in each condition and sample sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/500480",
+   "short_name": "The original head-start study",
+   "who_when": "Nunes & Drèze, Journal of Consumer Research, 2006",
+   "setting": "Loyalty-card style task (setting from full text needed)",
+   "design": "Experiments comparing an 8-step task with a 10-step task with 2 steps already complete",
+   "finding": "Artificial advancement increased the likelihood of completion and cut completion time; moderators included the reason for the endowment and the progress currency.",
+   "quotable_numbers": [
+    {
+     "fact": "UNVERIFIED: completion rates of about 34% (2 of 10 pre-stamped) vs 19% (blank 8-stamp card) in a car-wash field study",
+     "provenance": "unverified-memory"
+    }
+   ],
+   "why_it_matters_for_readers": "The defining demonstration of the effect."
+  },
+  {
+   "doi": "10.1509/jmkr.43.1.39",
+   "short_name": "The coffee card with bonus stamps",
+   "who_when": "Kivetz, Urminsky & Zheng, Journal of Marketing Research, 2006",
+   "setting": "A real café reward programme",
+   "design": "Field experiment comparing a 12-stamp card with 2 bonus stamps to a regular 10-stamp card",
+   "finding": "Customers with the 12-stamp card and 2 preexisting bonus stamps completed the 10 required purchases faster than customers with the regular 10-stamp card.",
+   "why_it_matters_for_readers": "An independent demonstration with real coffee purchases."
+  },
+  {
+   "doi": "10.1086/655417",
+   "short_name": "Gifted versus earned progress",
+   "who_when": "Zhang & Huang, Journal of Consumer Research, 2010",
+   "setting": "Consumer goal pursuit",
+   "design": "Experiments varying whether progress is attributed to oneself or to the situation, at low and high progress",
+   "finding": "At low progress, progress attributed to oneself lowered commitment and motivation compared with progress attributed to the situation; at high progress the pattern reversed.",
+   "why_it_matters_for_readers": "Explains why 'free' progress helps most at the start of a programme."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Converting an 8-step task into a 10-step task with 2 steps already done increased completion and reduced completion time",
+   "doi": "10.1086/500480",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Customers with a 12-stamp card and 2 bonus stamps completed the 10 required coffee purchases faster than customers with a regular 10-stamp card",
+   "doi": "10.1509/jmkr.43.1.39",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Progress is low, and the head start is attributed to the situation rather than the person's own effort",
+    "doi": "10.1086/655417",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Depends on the reason given for the head start and on the currency in which progress is recorded (details need the full text)",
+    "doi": "10.1086/500480",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "At high progress, self-earned progress motivates more than situational progress",
+    "doi": "10.1086/655417",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People finish pre-stamped cards because they don't want to waste the free stamps.",
+   "reality": "Nunes and Drèze found the effect depends on perceiving the task as already under way, not on a desire to avoid wasting the endowed progress.",
+   "doi": "10.1086/500480",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A loyalty card handed over with two stamps already filled in",
+   "An online profile that opens at '20% complete'",
+   "A sign-up bonus of points that puts you part-way to the first reward"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; the effect is backed by the studies above",
+  "points": [
+   "Pre-stamped loyalty cards",
+   "Progress bars that start above zero",
+   "Welcome points in tiered programmes"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Count the purchases still needed, not the stamps already shown.",
+   "Ask whether you'd sign up for '8 purchases for a reward' as eagerly as for '10 with 2 free'."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "A head start is transparent and costs the customer nothing; it becomes misleading only if the 'bonus' progress hides a higher total requirement than before.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies (Nunes & Drèze 2006; Kivetz, Urminsky & Zheng 2006 café field experiment), with known moderators (Zhang & Huang 2010). No meta-analysis or large-scale replication found.",
+  "grade_for_readers": "Good evidence from two independent teams, including real loyalty cards, but no large replication yet.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; two independent Tier 1 studies verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1509/jmkr.43.1.39"
+  ],
+  "open_questions": [
+   "Does the effect hold up in a preregistered, large-sample replication?",
+   "Does a head start still work once customers recognise it as a standard marketing tactic?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/500480",
+   "apa": "Nunes, J. C., & Drèze, X. (2006). The Endowed Progress Effect: How Artificial Advancement Increases Effort. Journal of Consumer Research, 32(4), 504–512.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.43.1.39",
+   "apa": "Kivetz, R., Urminsky, O., & Zheng, Y. (2006). The Goal-Gradient Hypothesis Resurrected: Purchase Acceleration, Illusionary Goal Progress, and Customer Retention. Journal of Marketing Research, 43(1), 39–58.",
+   "tier": 1,
+   "role": "independent field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/655417",
+   "apa": "Zhang, Y., & Huang, S.-C. (2010). How Endowed versus Earned Progress Affects Consumer Goal Commitment and Motivation. Journal of Consumer Research, 37(4), 641–654.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.43.1.39",
+   "why": "Open-access paper with the coffee-card head-start experiment"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Nunes & Drèze (2006) full text: confirm the car-wash setting and the completion rates (often quoted as 34% vs 19%; currently unverified-memory and NOT for publication)",
+   "Search for preregistered or large-sample replications of the endowed progress effect (none found via oa.py search)",
+   "Read Zhang & Huang (2010) to confirm the direction of the low-progress result described in 'why it happens'"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

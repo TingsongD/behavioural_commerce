@@ -1,0 +1,18 @@
+{
+ "id": "INF-07",
+ "term": "Unity",
+ "decision": "excluded",
+ "reason": "Term originates in Cialdini's trade book Pre-Suasion (2016). No Tier 1 empirical study testing 'unity' as defined (shared identity / 'one of us' as a distinct principle) was found. Related evidence (similarity and close-group norms) is covered by Liking (INF-05) and Social Proof (INF-03), e.g. Melnyk et al. (2022) find norms naming close group members are more effective.",
+ "searched": [
+  "Cialdini unity shared identity persuasion we-ness",
+  "shared social identity compliance requester ingroup field experiment",
+  "Cialdini unity principle kinship persuasion",
+  "kinship we-ness unity Cialdini experiment compliance family",
+  "brand community identification consumer shared identity purchase field"
+ ],
+ "covered_by": [
+  "INF-05",
+  "INF-03"
+ ],
+ "checked": "2026-11-11"
+}

@@ -1,0 +1,259 @@
+{
+ "id": "CHO-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Bite-Sized Steps",
+  "display_subtitle": "Why we handle information better in small groups",
+  "scientific_name": "Chunking (working-memory capacity)",
+  "aliases": [
+   "chunking",
+   "progressive disclosure",
+   "magical number seven",
+   "4 ± 1",
+   "working-memory limits"
+  ],
+  "naming_note": "Reader-facing name first. 'Progressive disclosure' is a design practice built on chunking; it is not itself tested in this record."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Attention & memory",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CHO-10",
+    "name": "Simplification",
+    "relationship": "Both reduce the load placed on limited working memory."
+   },
+   {
+    "id": "CHO-04",
+    "name": "Friction",
+    "relationship": "Splitting a task into steps can add or remove friction."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We can only juggle a handful of things in mind at once, so grouping information into meaningful chunks makes it far easier to handle.",
+  "plain_definition": "Short-term memory holds only a few items at a time. People get around this by grouping items into larger meaningful units, or chunks, such as reading a phone number as three groups instead of ten digits.",
+  "technical_definition": "Recoding of multiple stimulus elements into a single higher-order unit in memory, allowing more information to be held within a short-term memory capacity limit estimated at about four chunks.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Miller (1956) observed that immediate memory is severely limited and that people stretch this bottleneck by organising input into chunks. Cowan (2001) reviewed later evidence and concluded the true limit is smaller than Miller's famous 'seven': around four chunks, when people can't use rehearsal or prior knowledge to build bigger chunks.",
+  "sources": [
+   "10.1037/h0043158",
+   "10.1017/s0140525x01003922"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0043158",
+  "headline": "The magical number seven",
+  "who_when": "George Miller, Psychological Review, 1956",
+  "what_they_did": "A review of experiments on absolute judgment and immediate memory, framed with information theory.",
+  "what_they_found": [
+   "The span of absolute judgment and of immediate memory impose severe limits on how much information people can take in.",
+   "People stretch the bottleneck by recoding input into chunks.",
+   "Miller highlighted recoding as a central and neglected process in psychology."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1017/s0140525x01003922",
+   "short_name": "It's four, not seven",
+   "who_when": "Nelson Cowan, Behavioral and Brain Sciences, 2001",
+   "setting": "Short-term memory research across many paradigms",
+   "design": "Target review article",
+   "finding": "A wide range of data suggest a central short-term memory limit of about four chunks; Miller's seven was a rough estimate and rhetorical device.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The real limit is smaller than most people think."
+  },
+  {
+   "doi": "10.1016/0010-0285(73)90004-2",
+   "short_name": "Chess masters' memory",
+   "who_when": "Chase & Simon, Cognitive Psychology, 1973",
+   "setting": "Chess players recalling board positions",
+   "design": "Lab experiments",
+   "finding": "UNVERIFIED (no abstract available): commonly cited as showing that masters recall real game positions far better than novices because they perceive familiar chunks, but not random positions.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Expertise works by building bigger chunks.",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1177/0894439313497468",
+   "short_name": "Do progress bars help?",
+   "who_when": "Villar, Callegaro & Yang, Social Science Computer Review, 2013",
+   "setting": "32 randomised experiments on web-survey progress indicators",
+   "design": "Meta-analysis",
+   "finding": "A constant progress indicator did not significantly reduce drop-offs; fast-to-slow indicators reduced drop-offs, slow-to-fast ones increased them, and with small incentives a constant indicator increased drop-offs.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Breaking a task into visible steps is not automatically helpful."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Short-term memory holds about four chunks, not seven",
+   "doi": "10.1017/s0140525x01003922",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 32 randomised experiments, a constant progress bar did not significantly reduce survey drop-offs",
+   "doi": "10.1177/0894439313497468",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Information can be organised into meaningful units (recoding)",
+    "doi": "10.1037/h0043158",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Rehearsal and long-term knowledge cannot be used to build larger chunks: the limit then shows as about four items",
+    "doi": "10.1017/s0140525x01003922",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Progress indicators that move slowly at the start increased drop-offs",
+    "doi": "10.1177/0894439313497468",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People can hold 'seven plus or minus two' items in mind.",
+   "reality": "Later evidence points to a limit of about four chunks; Miller's seven was a rough estimate.",
+   "doi": "10.1017/s0140525x01003922",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Showing a progress bar keeps people from abandoning a multi-step form.",
+   "reality": "A meta-analysis of 32 web-survey experiments found constant progress indicators did not significantly reduce drop-offs.",
+   "doi": "10.1177/0894439313497468",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Phone and card numbers printed in groups",
+   "Multi-step checkouts with numbered stages",
+   "Recipes split into stages"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Splitting checkout or sign-up into short steps (progressive disclosure); not tested in commerce in this record",
+   "Grouping product features into a few headline benefits"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When comparing complex offers, write the key numbers down rather than holding them in your head.",
+   "Compare no more than three or four options at a time."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Ordinary design practice. Hiding important terms behind later steps can become a disclosure problem.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed sources (Miller 1956; Cowan 2001, a target article synthesising many experiments) establish capacity limits and chunking. Not A: no field or commerce test of chunking-based design (multi-step checkout) was found, and a meta-analysis on progress indicators shows step-display effects are mixed.",
+  "grade_for_readers": "Solid in memory research; claims about checkout design are untested.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory; NN/g source dropped"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Tier 1 memory research verified; commerce application unverified"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/0894439313497468"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does multi-step ('chunked') checkout increase completion compared with a single page?",
+   "How do capacity limits shape comparison shopping with many attributes?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0043158",
+   "apa": "Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81–97.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s0140525x01003922",
+   "apa": "Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences, 24(1), 87–114.",
+   "tier": 1,
+   "role": "review (capacity limit)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0010-0285(73)90004-2",
+   "apa": "Chase, W. G., & Simon, H. A. (1973). Perception in chess. Cognitive Psychology, 4(1), 55–81.",
+   "tier": 1,
+   "role": "classic experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1177/0894439313497468",
+   "apa": "Villar, A., Callegaro, M., & Yang, Y. (2013). Where Am I? A Meta-Analysis of Experiments on the Effects of Progress Indicators for Web Surveys. Social Science Computer Review, 31(6), 744–762.",
+   "tier": 1,
+   "role": "meta-analysis (progress indicators)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1017/s0140525x01003922",
+   "why": "Open-access review of the 'four chunks' limit"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Chase & Simon (1973) before using the chess example",
+   "Search for peer-reviewed experiments on multi-step vs single-page checkout or forms (none found in this pass)",
+   "Cowan (2001) abstract is truncated in OpenAlex; read the full text before quoting details"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

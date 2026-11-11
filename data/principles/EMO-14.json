@@ -1,0 +1,247 @@
+{
+ "id": "EMO-14",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Good Old Days Effect",
+  "display_subtitle": "Why nostalgia loosens the purse strings",
+  "scientific_name": "Nostalgia",
+  "aliases": [
+   "nostalgia marketing",
+   "retro marketing",
+   "sentimental longing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-05",
+    "name": "Mood congruence",
+    "relationship": "Nostalgia is mostly a positive feeling."
+   },
+   {
+    "id": "INF-03",
+    "name": "Social proof",
+    "relationship": "Both tap the need to belong."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Feeling nostalgic makes people feel connected to others, and that seems to make money matter less, so they're willing to pay more.",
+  "plain_definition": "Nostalgia is a sentimental longing for the past, usually involving loved ones and important moments. Psychologists find it boosts social connectedness, self-esteem and positive mood. In marketing studies, people made to feel nostalgic were willing to pay more for products and cared less about money.",
+  "technical_definition": "A sentimental longing or wistful affection for the past, typically featuring the self in interactions with close others or momentous events, triggered by negative mood and loneliness, and serving to bolster social bonds and positive self-regard (Wildschut et al., 2006).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Nostalgia makes people feel socially connected. Lasaleta et al. (2014) found that this connectedness explained why nostalgia weakened the desire for money.",
+  "sources": [
+   "10.1037/0022-3514.91.5.975",
+   "10.1086/677227"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/677227",
+  "headline": "Nostalgia weakens the desire for money",
+  "who_when": "Jannine Lasaleta, Constantine Sedikides and Kathleen Vohs, Journal of Consumer Research, 2014",
+  "what_they_did": "Six experiments inducing nostalgia versus a neutral state, then measuring desire for money in several ways.",
+  "what_they_found": [
+   "Nostalgic participants were willing to pay more for products.",
+   "They parted with more money (but not more time), valued money less, and drew smaller coins.",
+   "Social connectedness explained the effect."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0022-3514.91.5.975",
+   "short_name": "What nostalgia is and does",
+   "who_when": "Wildschut, Sedikides, Arndt & Routledge, Journal of Personality and Social Psychology, 2006",
+   "setting": "Seven studies",
+   "design": "Content analysis, triggers and functions of nostalgia",
+   "finding": "Nostalgic memories featured the self with close others; nostalgia was triggered by negative mood and loneliness, and bolstered social bonds and positive self-regard.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The foundation for understanding why nostalgia sells."
+  },
+  {
+   "doi": "10.1002/mar.21872",
+   "short_name": "Marketing meta-analysis",
+   "who_when": "Santini et al., Psychology & Marketing, 2023",
+   "setting": "Meta-analysis",
+   "design": "90 effect sizes, 9,757 participants, 22 experimental studies",
+   "finding": "Compared with controls, nostalgia enhanced pleasantness, self-continuity, attitudes and behavioural intentions; effects depended on nostalgia activators, culture and individual characteristics.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Quantifies nostalgia's effect on consumer intentions."
+  },
+  {
+   "doi": "10.1002/per.2276",
+   "short_name": "Benefits hold for anxious people too",
+   "who_when": "Frankenbach, Wildschut, Juhl & Sedikides, European Journal of Personality, 2021",
+   "setting": "Individual participant data meta-analysis",
+   "design": "N = 3,556, k = 19",
+   "finding": "The benefits of induced nostalgia were not significantly moderated by neuroticism.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Nostalgia's psychological benefits appear robust across personalities.",
+   "note": "A correction notice exists; check it."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 22 experimental studies (90 effect sizes, 9,757 people) found nostalgia improves attitudes and behavioural intentions",
+   "doi": "10.1002/mar.21872",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Six experiments found nostalgia weakens the desire for money",
+   "doi": "10.1086/677227",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Nostalgia fosters social connectedness",
+    "doi": "10.1086/677227",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Effects vary with how nostalgia is activated, culture and individual characteristics",
+    "doi": "10.1002/mar.21872",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Nostalgia is a sad, backward-looking emotion.",
+   "reality": "Nostalgic accounts contained more positive than negative affect and nostalgia bolstered social bonds.",
+   "doi": "10.1037/0022-3514.91.5.975",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Reissued sneakers and video-game consoles",
+   "Brand anniversary campaigns using old logos"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Retro product lines and throwback packaging (illustrative)",
+   "Ads featuring music from a target audience's youth (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When an ad makes you nostalgic, notice that it may also make you less price-sensitive (Lasaleta et al. 2014)."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; no specific regulatory issues.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: a meta-analysis (Santini et al. 2023) and independent experiments (Lasaleta et al. 2014; Wildschut et al. 2006). Not A: no field study with sales outcomes, and no bias-corrected estimate verified.",
+  "grade_for_readers": "Consistent experimental support; real-world sales effects untested.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B/C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1002/mar.21872",
+   "10.1002/per.2276"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does nostalgic marketing raise actual sales in the field?",
+   "Has the willingness-to-pay effect been independently replicated?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.91.5.975",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Wildschut, T., Sedikides, C., Arndt, J., & Routledge, C. (2006). Nostalgia: Content, triggers, functions. Journal of Personality and Social Psychology, 91(5), 975–993.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/677227",
+   "tier": 1,
+   "role": "commerce experiments",
+   "apa": "Lasaleta, J. D., Sedikides, C., & Vohs, K. D. (2014). Nostalgia Weakens the Desire for Money. Journal of Consumer Research, 41(3), 713–729.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.21872",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Santini, F. d. O., Lim, W. M., Ladeira, W. J., Costa Pinto, D., Herter, M. M., & Rasul, T. (2023). A meta‐analysis on the psychological and behavioral consequences of nostalgia: The moderating roles of nostalgia activators, culture, and individual characteristics. Psychology & Marketing, 40(10), 1899–1912.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/per.2276",
+   "tier": 1,
+   "role": "meta-analysis (IPD)",
+   "apa": "Frankenbach, J., Wildschut, T., Juhl, J., & Sedikides, C. (2021). Does neuroticism disrupt the psychological benefits of nostalgia? a meta-analytic test. European Journal of Personality, 35(2), 249–266.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "notices": [
+    "correction"
+   ]
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0022-3514.91.5.975",
+   "why": "Open-access foundational study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read the correction notice for Frankenbach et al. (2021)",
+   "Search for a direct replication of Lasaleta et al. (2014)"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

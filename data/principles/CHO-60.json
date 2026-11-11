@@ -1,0 +1,247 @@
+{
+ "id": "CHO-60",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Fewer Products, Same Choice",
+  "display_subtitle": "Why a shop can cut its range without shoppers noticing, and when they do",
+  "scientific_name": "Assortment perception and SKU reduction",
+  "aliases": [
+   "perceived variety",
+   "assortment reduction",
+   "SKU rationalisation",
+   "efficient assortment",
+   "item reduction effect",
+   "assortment perception heuristics"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice architecture",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-09",
+    "name": "Choice overload",
+    "relationship": "The case for fewer options; SKU cuts test it in real stores."
+   },
+   {
+    "id": "HEU-14",
+    "name": "Diversification bias",
+    "relationship": "Desire for variety shapes how cuts are received."
+   },
+   {
+    "id": "RET-03",
+    "name": "Switching costs & inertia",
+    "relationship": "Cuts can push loyal buyers to switch stores."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Shoppers judge a shop's range by quick cues, like whether their favourite is there and how much shelf space the category gets, so many items can go unnoticed.",
+  "plain_definition": "We don't count products on a shelf. We check whether our favourite is there and whether the section looks full. So shops can remove slow-selling items without customers feeling they have less choice. In one online grocer, cutting redundant items even increased sales. But another analysis of a large cut found shoppers came less often and bought less.",
+  "technical_definition": "Consumers form assortment perceptions heuristically, from the availability of a favourite item and the category's shelf space, so reductions of low-preference SKUs need not lower perceived variety; field effects of SKU reductions on sales and retention are mixed.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Counting options is effortful, so people use shortcuts: is my favourite here, and does the category look big? Broniarczyk, Hoyer & McAlister (1998) showed these two cues drive assortment perceptions; removing redundant items also reduces clutter that shoppers welcome (Boatwright & Nunes, 2001).",
+  "sources": [
+   "10.1177/002224379803500203",
+   "10.1509/jmkg.65.3.50.18330"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224379803500203",
+  "headline": "Do shoppers notice when items disappear?",
+  "who_when": "Susan Broniarczyk, Wayne Hoyer and Leigh McAlister, Journal of Marketing Research, 1998",
+  "what_they_did": "Two studies on how consumers form assortment perceptions when the number of items in a grocery category is reduced.",
+  "what_they_found": [
+   "Retailers could make substantive reductions without hurting assortment perceptions and store choice, as long as only low-preference items were removed and category space was held constant.",
+   "Two heuristic cues mattered: the availability of a favourite product and the shelf space given to the category."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Size of the reductions tested and the effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkg.65.3.50.18330",
+   "short_name": "The online grocer's big cut",
+   "who_when": "Boatwright & Nunes, Journal of Marketing, 2001",
+   "setting": "Online grocer; 42 categories",
+   "design": "Natural experiment in which 94% of categories had large SKU cuts",
+   "finding": "Sales increased by an average of 11% across the 42 categories examined; sales rose in more than two-thirds of them, and 75% of households increased overall expenditure. Shoppers welcomed the removal of redundant items, but reacted differently to cuts in sizes.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A real case where less choice sold more."
+  },
+  {
+   "doi": "10.1287/mksc.1050.0121",
+   "short_name": "The same kind of cut, a different verdict",
+   "who_when": "Borle, Boatwright, Kadane, Nunes & Shmueli, Marketing Science, 2005",
+   "setting": "Online grocer's household purchase records",
+   "design": "Model of store- and category-level effects of a large assortment reduction",
+   "finding": "The assortment reduction reduced overall store sales, lowering both shopping frequency and purchase quantity, in contrast to the earlier studies.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Cuts that look harmless category by category can still cost the store customers."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "After an online grocer cut SKUs in 94% of categories, sales rose an average of 11% across 42 categories",
+   "doi": "10.1509/jmkg.65.3.50.18330",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Only low-preference items are removed and category shelf space is kept constant",
+    "doi": "10.1177/002224379803500203",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The items removed are redundant (little attribute-level difference)",
+    "doi": "10.1509/jmkg.65.3.50.18330",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Cuts remove sizes or other attributes customers care about",
+    "doi": "10.1509/jmkg.65.3.50.18330",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Effects are measured at the store level and on retention: shopping frequency and quantity fell",
+    "doi": "10.1287/mksc.1050.0121",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Cutting the range always loses sales.",
+   "reality": "In one natural experiment, sales rose 11% on average after cuts of redundant items.",
+   "doi": "10.1509/jmkg.65.3.50.18330",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Less choice always sells more.",
+   "reality": "Another analysis of a large assortment reduction found lower store sales, shopping frequency and purchase quantity.",
+   "doi": "10.1287/mksc.1050.0121",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A supermarket quietly carrying fewer jam flavours",
+   "A streaming service removing titles you never watched",
+   "Discounters with small ranges that still feel well stocked"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "'Efficient assortment' programmes that remove slow sellers while keeping shelf space (as studied)",
+   "Keeping best sellers prominent so the favourite cue is met (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you suspect the range has shrunk, check prices too: fewer alternatives can mean less competition on the shelf.",
+   "Notice whether a 'full-looking' shelf actually has the specific option you want."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. No regulatory concern unless reductions are used to remove cheaper alternatives in a misleading way.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence exists (Broniarczyk et al. 1998 lab/store studies; Boatwright & Nunes 2001 natural experiment), but field evidence is mixed: Borle et al. 2005 found lower store sales and retention after a large reduction. No meta-analysis on SKU reductions verified.",
+  "grade_for_readers": "Shoppers clearly use shortcuts to judge variety, but whether cutting products helps sales depends on what is cut.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "C",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Which kinds of cuts help and which hurt, across many retailers?",
+   "How do assortment cues work online, where shelf space is replaced by search results?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224379803500203",
+   "apa": "Broniarczyk, S. M., Hoyer, W. D., & McAlister, L. (1998). Consumers’ Perceptions of the Assortment Offered in a Grocery Category: The Impact of Item Reduction. Journal of Marketing Research, 35(2), 166–176.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.65.3.50.18330",
+   "apa": "Boatwright, P., & Nunes, J. C. (2001). Reducing Assortment: An Attribute-Based Approach. Journal of Marketing, 65(3), 50–63.",
+   "tier": 1,
+   "role": "field evidence (natural experiment)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.1050.0121",
+   "apa": "Borle, S., Boatwright, P., Kadane, J. B., Nunes, J. C., & Shmueli, G. (2005). The Effect of Product Assortment Changes on Customer Retention. Marketing Science, 24(4), 616–622.",
+   "tier": 1,
+   "role": "field evidence (counter-evidence)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2008.06.005",
+   "apa": "Sloot, L. M., & Verhoef, P. C. (2008). The Impact of Brand Delisting on Store Switching and Brand Switching Intentions. Journal of Retailing, 84(3), 281–296.",
+   "tier": 1,
+   "role": "supporting evidence (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mksc.1050.0121",
+   "why": "Open access; the counter-evidence on store-level sales"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Boatwright & Nunes (2001) published a correction note (cited in Borle et al. 2005 as 'Correction note ... J. Marketing, forthcoming'); find and check it, as it may revise the 11% figure",
+   "Check whether Borle et al. (2005) and Boatwright & Nunes (2001) use the same online grocer data (they may not be independent)",
+   "Read Sloot & Verhoef (2008) on brand delisting and store switching (no abstract)",
+   "Crossref lists the fifth Borle et al. author as 'Shmueli Galit'; the APA entry uses 'Shmueli, G.' (verify name order)",
+   "Search for a meta-analysis of assortment-size effects on retail sales"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

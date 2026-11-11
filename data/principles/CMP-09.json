@@ -1,0 +1,292 @@
+{
+ "id": "CMP-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Asking Changes Doing",
+  "display_subtitle": "Just asking if you'll buy makes you more likely to",
+  "scientific_name": "Question-behaviour effect (mere-measurement effect)",
+  "aliases": [
+   "question-behavior effect",
+   "QBE",
+   "mere-measurement effect",
+   "self-prophecy effect",
+   "self-erasing errors of prediction"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Compliance techniques",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-02",
+    "name": "Commitment and consistency",
+    "relationship": "One proposed mechanism."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Asking people whether they intend to do something nudges them to actually do it.",
+  "plain_definition": "When a survey asks 'Do you plan to buy a new car this year?', people who answer become a little more likely to buy. The effect is real and has been seen in field data, but it is small, and smaller still in the most careful studies.",
+  "technical_definition": "The finding that asking people to state intentions or predict their own behaviour changes the subsequent rate of that behaviour, usually in the direction of the socially desirable or intended action.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Several mechanisms have been proposed (attitude accessibility, consistency, processing fluency, motivation); a meta-analysis found varying support for each, and another found little support for most of them.",
+  "sources": [
+   "10.1016/j.jcps.2015.12.004",
+   "10.1177/1088868315592334"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209332",
+  "headline": "Does measuring intent change behaviour?",
+  "who_when": "Vicki Morwitz, Eric Johnson and David Schmittlein, Journal of Consumer Research, 1993",
+  "what_they_did": "Tested whether merely asking about purchase intentions changed later purchases.",
+  "what_they_found": [
+   "Asking intent to buy once increased the subsequent purchase rate.",
+   "Repeated asking decreased buying among people with low intent.",
+   "Both effects were weaker with prior product experience."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Products (cars and PCs, from memory) and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1088868315592334",
+   "short_name": "116 tests",
+   "who_when": "Wood et al., Personality and Social Psychology Review, 2016",
+   "setting": "Published QBE tests",
+   "design": "Random-effects meta-analysis of 116 tests",
+   "finding": "Asking intention or self-prediction questions had a small positive effect on behaviour (d = 0.24), larger for desirable, easy behaviours and student samples.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "d = 0.24 across 116 tests",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Small but real."
+  },
+  {
+   "doi": "10.1080/10463283.2016.1245940",
+   "short_name": "Risk-of-bias meta-analysis",
+   "who_when": "Wilding et al., European Review of Social Psychology, 2016",
+   "setting": "66 studies (94 tests)",
+   "design": "Meta-analysis of methodological moderators",
+   "finding": "Small significant effect (g = 0.14), with smaller effects in more carefully controlled, lower-risk-of-bias studies.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "g = 0.14",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The more careful the study, the smaller the effect."
+  },
+  {
+   "doi": "10.1086/341568",
+   "short_name": "Bank customers",
+   "who_when": "Dholakia & Morwitz, Journal of Consumer Research, 2002",
+   "setting": "Financial services",
+   "design": "Field experiment measuring customer satisfaction",
+   "finding": "Measuring satisfaction changed purchase behaviour, defection, product use and profitability, with effects that increased for months and persisted a year later.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A commerce field experiment with lasting effects."
+  },
+  {
+   "doi": "10.1016/j.jcps.2015.12.004",
+   "short_name": "104 studies",
+   "who_when": "Spangenberg, Kareklas, Devezer & Sprott, Journal of Consumer Psychology, 2016",
+   "setting": "Published and unpublished studies",
+   "design": "Meta-analysis of 104 studies",
+   "finding": "Contextually robust effect; varying support for attitude, consistency, fluency and motivation mechanisms.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Broad consumer-psychology synthesis."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 116 tests, asking about intentions nudged behaviour by d = 0.24",
+   "doi": "10.1177/1088868315592334",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In lower-risk-of-bias studies the effect is smaller (overall g = 0.14)",
+   "doi": "10.1080/10463283.2016.1245940",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Socially desirable, low-risk and easy behaviours",
+    "doi": "10.1177/1088868315592334",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Asking once (repeated asking can reduce buying among low-intent people)",
+    "doi": "10.1086/209332",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "More carefully controlled studies with less risk of bias",
+    "doi": "10.1080/10463283.2016.1245940",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People with prior product experience",
+    "doi": "10.1086/209332",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A customer survey is a neutral measurement.",
+   "reality": "Measuring satisfaction changed bank customers' purchases and profitability for up to a year.",
+   "doi": "10.1086/341568",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A survey asking whether you'll vote",
+   "'Will you be ordering for the holidays?' emails"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Intent surveys and satisfaction surveys as soft nudges",
+   "Pre-purchase quizzes ('How likely are you to…')"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Answering a question doesn't commit you; decide later as if you'd never been asked."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Using surveys as covert sales tools raises research-ethics concerns noted by Dholakia & Morwitz.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: several meta-analyses (Wood et al. 2016, d = 0.24; Spangenberg et al. 2016; Wilding et al. 2016, g = 0.14) plus commerce field experiments (Dholakia & Morwitz 2002; Morwitz et al. 1993). Not yet A: Wilding et al. report smaller effects in lower-risk-of-bias studies, and whether the effect stays significant in that subgroup is not stated in the abstract. If the full text confirms it, Route 1 is met.",
+  "grade_for_readers": "Good evidence that the effect is real, but it is small.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/1088868315592334",
+   "10.1016/j.jcps.2015.12.004",
+   "10.1080/10463283.2016.1245940"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Which mechanism dominates in commercial surveys?",
+   "Does the effect shrink further in preregistered field trials?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.39.2.211",
+   "apa": "Sherman, S. J. (1980). On the self-erasing nature of errors of prediction. Journal of Personality and Social Psychology, 39(2), 211–221.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209332",
+   "apa": "Morwitz, V. G., Johnson, E., & Schmittlein, D. (1993). Does Measuring Intent Change Behavior?. Journal of Consumer Research, 20(1), 46.",
+   "tier": 1,
+   "role": "origin (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1088868315592334",
+   "apa": "Wood, C., Conner, M., Miles, E., Sandberg, T., Taylor, N., Godin, G., & Sheeran, P. (2016). The Impact of Asking Intention or Self-Prediction Questions on Subsequent Behavior. Personality and Social Psychology Review, 20(3), 245–268.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2015.12.004",
+   "apa": "Spangenberg, E. R., Kareklas, I., Devezer, B., & Sprott, D. E. (2016). A meta‐analytic synthesis of the question–behavior effect. Journal of Consumer Psychology, 26(3), 441–458.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/10463283.2016.1245940",
+   "apa": "Wilding, S., Conner, M., Sandberg, T., Prestwich, A., Lawton, R., Wood, C., Miles, E., Godin, G., & Sheeran, P. (2016). The question-behaviour effect: A theoretical and methodological review and meta-analysis. European Review of Social Psychology, 27(1), 196–230.",
+   "tier": 1,
+   "role": "meta-analysis (risk of bias)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/341568",
+   "apa": "Dholakia, U. M., & Morwitz, V. G. (2002). The Scope and Persistence of Mere-Measurement Effects: Evidence from a Field Study of Customer Satisfaction Measurement. Journal of Consumer Research, 29(2), 159–167.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/1088868315592334",
+   "why": "Open access meta-analysis"
+  },
+  {
+   "doi": "10.1086/209332",
+   "why": "Open access classic"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Sherman (1980): no abstract; verify the self-prophecy studies",
+   "Wilding et al. (2016): confirm the effect remains significant within the low-risk-of-bias subgroup (abstract says only 'smaller')"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

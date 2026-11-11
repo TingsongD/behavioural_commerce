@@ -1,0 +1,265 @@
+{
+ "id": "HEU-30",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Choice Blindness",
+  "display_subtitle": "We happily defend choices we never made",
+  "scientific_name": "Choice blindness",
+  "aliases": [],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Preference & self-knowledge",
+  "commerce_tag": "commerce-tested",
+  "commerce_note": "Tested with jam and tea tasting \"at the marketplace\" (Hall et al., 2010; setting details need the full text) and with food ingredient information (Cheung et al., 2016).",
+  "related_terms": [
+   {
+    "id": "HEU-45",
+    "name": "Choice-supportive bias",
+    "relationship": "Both show how we rationalise choices after the fact."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Swap someone's chosen option for the one they rejected, and most won't notice. Many will even explain why they \"chose\" it.",
+  "plain_definition": "In choice blindness experiments, people pick an option (a face, a jam, an opinion), and then a sleight of hand gives them the option they did not pick. Many don't notice, and go on to give reasons for a choice they never made.",
+  "technical_definition": "Failure to detect a mismatch between an intended choice and the outcome presented, accompanied by introspective reasons for the (manipulated) choice (Johansson et al., 2005).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "We have less direct access to the reasons for our choices than we think. When asked why we chose something, we often construct a plausible story after the fact, and that story can be built around whatever option is in front of us.",
+  "sources": [
+   "10.1126/science.1111709",
+   "10.1371/journal.pone.0045457"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.1111709",
+  "headline": "The swapped photographs",
+  "who_when": "Petter Johansson, Lars Hall, Sverker Sikström and Andreas Olsson, Science, 2005",
+  "what_they_did": "Participants chose the more attractive of two faces. On some trials the experimenter covertly swapped the cards and handed them the face they had not chosen, then asked them to explain their choice.",
+  "what_they_found": [
+   "Participants failed to notice conspicuous mismatches between their choice and the outcome.",
+   "They nevertheless gave introspective reasons for why they had chosen the face."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Detection rates and sample size."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.cognition.2010.06.010",
+   "short_name": "Jam and tea at the market",
+   "who_when": "Hall, Johansson, Tärning, Sikström & Deutgen, Cognition, 2010",
+   "setting": "Taste and smell tests (title says \"at the marketplace\")",
+   "design": "Choice blindness with jam and tea",
+   "finding": "UNVERIFIED (no abstract). The title reports choice blindness for the taste of jam and the smell of tea.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required for setting, detection rates and sample."
+  },
+  {
+   "doi": "10.1371/journal.pone.0045457",
+   "short_name": "The self-transforming survey",
+   "who_when": "Hall, Johansson & Strandberg, PLoS ONE, 2012",
+   "setting": "Moral attitude survey",
+   "design": "A paper survey that used a magic trick to reverse participants' stated attitudes",
+   "finding": "Most reversals went undetected: 69% of participants failed to detect at least one of two changes, and many argued for the opposite of their original position.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Even on moral issues we can be steered into defending positions we did not hold."
+  },
+  {
+   "doi": "10.1371/journal.pone.0108515",
+   "short_name": "Detection and preference change",
+   "who_when": "Taya, Gupta, Farber & Mullette-Gillman, PLoS ONE, 2014",
+   "setting": "Laboratory",
+   "design": "Choice blindness paradigm examining detection and later preferences",
+   "finding": "Notes that choice blindness has been replicated across a variety of domains, and that people can show increased preference for the swapped-in option right after choice.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Being told you chose something can make you like it more."
+  },
+  {
+   "doi": "10.1371/journal.pone.0171108",
+   "short_name": "A political test in Argentina",
+   "who_when": "Rieznik et al., PLoS ONE, 2017",
+   "setting": "Political statements, live and web-based",
+   "design": "Large choice blindness experiment",
+   "finding": "Unlike earlier Swedish results, manipulations did not change voting intentions, and confidence was lower on manipulated answers even when the swap went undetected.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Choice blindness does not always carry through to real decisions."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "69% of participants failed to detect at least one of two reversals of their own moral opinions",
+   "doi": "10.1371/journal.pone.0045457",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The swap is made covertly and immediately after the choice",
+    "doi": "10.1126/science.1111709",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Downstream behaviour: in Argentina, manipulations did not change voting intentions",
+    "doi": "10.1371/journal.pone.0171108",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People may partly sense the manipulation: confidence was lower on undetected manipulated answers",
+    "doi": "10.1371/journal.pone.0171108",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Choice blindness proves people have no real preferences.",
+   "reality": "Many people do detect swaps, confidence drops even when they don't, and in one large study manipulated answers did not shift voting intentions.",
+   "doi": [
+    "10.1371/journal.pone.0171108",
+    "10.1371/journal.pone.0045457"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Receiving a slightly different product variant than ordered and not noticing",
+   "Justifying a purchase you were steered toward"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative implications (not tested in these studies)",
+  "points": [
+   "Post-choice framing (\"great choice!\") may shape what customers think they wanted",
+   "Self-reported preference surveys may be less stable than they look"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Write down what you wanted and why before you shop, then check your basket against it."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Covertly substituting products is unlawful in most markets; the research uses deception only under ethics approval.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 studies support the effect (Johansson et al. 2005; Hall et al. 2012; Taya et al. 2014, a different lab); downstream effects are mixed (Rieznik et al. 2017). No meta-analysis found.",
+  "grade_for_readers": "A robust lab finding; whether it changes real-world decisions is less clear.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "independent replications verified"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1371/journal.pone.0108515",
+   "10.1371/journal.pone.0171108"
+  ],
+  "open_questions": [
+   "How much does choice blindness change later purchases?",
+   "Most studies come from one research group; how often do independent labs find similar detection rates?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.1111709",
+   "apa": "Johansson, P., Hall, L., Sikström, S., & Olsson, A. (2005). Failure to Detect Mismatches Between Intention and Outcome in a Simple Decision Task. Science, 310(5745), 116–119.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.cognition.2010.06.010",
+   "apa": "Hall, L., Johansson, P., Tärning, B., Sikström, S., & Deutgen, T. (2010). Magic at the marketplace: Choice blindness for the taste of jam and the smell of tea. Cognition, 117(1), 54–61.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1371/journal.pone.0045457",
+   "apa": "Hall, L., Johansson, P., & Strandberg, T. (2012). Lifting the Veil of Morality: Choice Blindness and Attitude Reversals on a Self-Transforming Survey. PLoS ONE, 7(9), e45457.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0108515",
+   "apa": "Taya, F., Gupta, S., Farber, I., & Mullette-Gillman, O. A. (2014). Manipulation Detection and Preference Alterations in a Choice Blindness Paradigm. PLoS ONE, 9(9), e108515.",
+   "tier": 1,
+   "role": "independent replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0171108",
+   "apa": "Rieznik, A., Moscovich, L., Frieiro, A., Figini, J., Catalano, R., Garrido, J. M., Heduan, F. Á., Sigman, M., & Gonzalez, P. A. (2017). A massive experiment on choice blindness in political decisions: Confidence, confabulation, and unconscious detection of self-deception. PLOS ONE, 12(2), e0171108.",
+   "tier": 1,
+   "role": "replication / boundary",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.appet.2015.09.022",
+   "apa": "Cheung, T., Junghans, A., Dijksterhuis, G., Kroese, F., Johansson, P., Hall, L., & De Ridder, D. (2016). Consumers' choice-blindness to ingredient information. Appetite, 106, 2–12.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1126/science.1111709",
+   "why": "Open-access original Science paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Hall et al. (2010) full text: confirm supermarket setting and detection rates (the popular \"a third noticed\" claim is unverified)",
+   "Read Cheung et al. (2016) (open access) on ingredient information",
+   "Search for a meta-analysis of choice blindness detection rates"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

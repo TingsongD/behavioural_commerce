@@ -1,0 +1,263 @@
+{
+ "id": "ATT-15",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Look Longer, Like More",
+  "display_subtitle": "Why the product you keep looking at is the one you pick",
+  "scientific_name": "Attentional drift-diffusion model (gaze bias in choice)",
+  "aliases": [
+   "aDDM",
+   "gaze bias",
+   "gaze cascade",
+   "attentional drift diffusion"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & perception",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-14",
+    "name": "Visual salience bias",
+    "relationship": "Salience shapes where we look, which feeds this process."
+   },
+   {
+    "id": "ATT-16",
+    "name": "Shelf position",
+    "relationship": "Positions that attract gaze can tilt choice."
+   },
+   {
+    "id": "NEU-06",
+    "name": "Value comparison in vmPFC",
+    "relationship": "The neural value signals the model compares."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The option we look at more gets a head start in our decision.",
+  "plain_definition": "When choosing between snacks or products, people's eyes move back and forth. A well-tested model of decision-making says evidence for each option builds up faster while you are looking at it, so options that hold your gaze longer are more likely to win.",
+  "technical_definition": "A sequential-sampling model of value-based choice in which relative value evidence accumulates toward a bound, with the value of the currently unfixated option discounted, so that fixation patterns predict choice, response time and gaze-related choice biases.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Choice is modelled as a race in which evidence for each option accumulates over time. In the attentional version, the option being looked at gets more weight. Krajbich & Rangel (2011) showed the same parameters fit two- and three-option choices, suggesting a common computational process.",
+  "sources": [
+   "10.1073/pnas.1101328108",
+   "10.3389/fpsyg.2012.00193"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1038/nn.2635",
+  "headline": "Visual fixations and value",
+  "who_when": "Krajbich, Armel & Rangel, Nature Neuroscience, 2010",
+  "what_they_did": "UNVERIFIED (no abstract available): eye-tracked binary food choices fitted with a drift-diffusion model in which fixations bias evidence accumulation.",
+  "what_they_found": "UNVERIFIED: fixation patterns predicted choices and reaction times; options looked at longer were chosen more.",
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Read Krajbich et al. (2010) and its erratum before describing results."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.1101328108",
+   "short_name": "Three options",
+   "who_when": "Krajbich & Rangel, PNAS, 2011",
+   "setting": "Supermarket-style trinary food choice",
+   "design": "Eye-tracking experiment fitted with a multialternative model",
+   "finding": "The model accurately described choice, reaction time and fixation data using parameters estimated in earlier binary-choice work.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The same \"look and accumulate\" process seems to work for more than two options."
+  },
+  {
+   "doi": "10.3389/fpsyg.2012.00193",
+   "short_name": "Buy or not buy",
+   "who_when": "Krajbich, Lu, Camerer & Rangel, Frontiers in Psychology, 2012",
+   "setting": "Simple purchasing decisions (buy a product at a given price?)",
+   "design": "Eye-tracking experiment",
+   "finding": "The model described purchase decisions reasonably well with similar parameters, but fixation-induced choice biases were about half as big as in binary choices.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The gaze effect extends to buying decisions, but it is smaller there."
+  },
+  {
+   "doi": "10.1037/bul0000328",
+   "short_name": "Gaze and the chosen option",
+   "who_when": "Orquin, Lahm & Stojić, Psychological Bulletin, 2021",
+   "setting": "Meta-analysis of eye movements in decision making",
+   "design": "122 effect sizes",
+   "finding": "People attended more to the option they ultimately chose (ρ = .59), and more to preferred options and attributes (ρ = .36).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Confirms the strong link between looking and choosing, without settling which causes which."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In purchasing decisions, gaze-induced choice biases were about half as big as in simple binary choices",
+   "doi": "10.3389/fpsyg.2012.00193",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across studies, attention to the option ultimately chosen correlated at ρ = .59",
+   "doi": "10.1037/bul0000328",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Binary or trinary choices between familiar foods",
+    "doi": "10.1073/pnas.1101328108",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Simple buy/don't-buy decisions: bias about half as large",
+    "doi": "10.3389/fpsyg.2012.00193",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Making people look at a product will make them buy it.",
+   "reality": "The meta-analysis shows a strong link between looking and choosing, but part of it reflects preference driving gaze; in purchase decisions the gaze bias was about half as large as in simple choices.",
+   "doi": "10.1037/bul0000328",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Hovering over one hotel listing longer than the others before booking it",
+   "Lingering at one dress in a shop window"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Hero placement and large imagery for products a retailer wants chosen (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before deciding, deliberately spend time looking at the alternatives too."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Directing gaze is a normal design practice; it becomes problematic only combined with misleading content.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "1 meta-analysis on gaze–choice associations (Orquin et al., 2021) plus ≥2 independent model-based studies (Krajbich & Rangel, 2011; Krajbich et al., 2012). Causal direction is partly unresolved; no field study verified.",
+  "grade_for_readers": "Strong lab evidence that looking and choosing are tightly linked; how much looking causes choosing is still debated.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A/B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/bul0000328"
+  ],
+  "replications": [
+   "10.1038/s41562-019-0584-8"
+  ],
+  "open_questions": [
+   "How much of the gaze–choice link is causal (gaze → choice) rather than preference → gaze?",
+   "Does the effect hold in online shopping with scrolling and many options?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1038/nn.2635",
+   "apa": "Krajbich, I., Armel, C., & Rangel, A. (2010). Visual fixations and the computation and comparison of value in simple choice. Nature Neuroscience, 13(10), 1292–1298.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified; erratum 10.1038/nn0911-1217b"
+  },
+  {
+   "doi": "10.1073/pnas.1101328108",
+   "apa": "Krajbich, I., & Rangel, A. (2011). Multialternative drift-diffusion model predicts the relationship between visual fixations and choice in value-based decisions. Proceedings of the National Academy of Sciences, 108(33), 13852–13857.",
+   "tier": 1,
+   "role": "extension",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2012.00193",
+   "apa": "Krajbich, I., Lu, D., Camerer, C., & Rangel, A. (2012). The Attentional Drift-Diffusion Model Extends to Simple Purchasing Decisions. Frontiers in Psychology, 3.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000328",
+   "apa": "Orquin, J. L., Lahm, E. S., & Stojić, H. (2021). The visual environment and attention in decision making. Psychological Bulletin, 147(6), 597–617.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/nn1150",
+   "apa": "Shimojo, S., Simion, C., Shimojo, E., & Scheier, C. (2003). Gaze bias both reflects and influences preference. Nature Neuroscience, 6(12), 1317–1322.",
+   "tier": 1,
+   "role": "related experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1038/s41562-019-0584-8",
+   "apa": "Thomas, A. W., Molter, F., Krajbich, I., Heekeren, H. R., & Mohr, P. N. C. (2019). Gaze bias differences capture individual choice behaviour. Nature Human Behaviour, 3(6), 625–635.",
+   "tier": 1,
+   "role": "replication/individual differences",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3389/fpsyg.2012.00193",
+   "why": "Open-access application to purchase decisions"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Krajbich et al. (2010), Shimojo et al. (2003) and Thomas et al. (2019) have no abstracts: read before citing results",
+   "Search for preregistered tests that manipulate gaze exogenously and measure choice"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

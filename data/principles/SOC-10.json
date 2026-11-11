@@ -1,0 +1,326 @@
+{
+ "id": "SOC-10",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Wisdom of Crowds",
+  "display_subtitle": "When the average guess beats the expert, and when it falls apart",
+  "scientific_name": "Wisdom of crowds",
+  "aliases": [
+   "crowd wisdom",
+   "vox populi",
+   "collective intelligence",
+   "aggregation of judgments"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social proof and reviews",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-06",
+    "name": "Herding",
+    "relationship": "Herding destroys the independence crowd wisdom needs."
+   },
+   {
+    "id": "SOC-07",
+    "name": "Reviews and ratings effects",
+    "relationship": "Star ratings are an attempt to harness crowd wisdom about products."
+   },
+   {
+    "id": "SOC-09",
+    "name": "J-shaped review distributions",
+    "relationship": "Self-selection is one reason crowd ratings can mislead."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Average many independent guesses and the errors cancel out, but only if people aren't copying each other or sharing the same bias.",
+  "plain_definition": "When lots of people make a guess independently, the average is often closer to the truth than most individuals, sometimes even than experts. That's because individual errors point in different directions and cancel out. It works much less well when people see each other's answers or all share the same blind spot.",
+  "technical_definition": "The statistical tendency for aggregated (mean or median) estimates from many individuals to be more accurate than the typical individual estimate, because uncorrelated errors cancel; it depends on independence and diversity of judgments and fails under correlated bias or social influence.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Averaging works because both systematic and random errors tend to cancel out across individuals. Social influence narrows the diversity of opinions without making the group more accurate, which removes the cancelling. And when a whole crowd shares the same faulty intuition, averaging can't fix it.",
+  "sources": [
+   "10.1111/j.1467-9280.2009.02271.x",
+   "10.1073/pnas.1008636108",
+   "10.1086/658070"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1038/075450a0",
+  "headline": "Guessing the weight of an ox",
+  "who_when": "Francis Galton, Nature, 1907",
+  "what_they_did": "UNVERIFIED (no abstract in the tool): Galton collected the entries in a weight-judging competition at a country fair, where visitors guessed the dressed weight of an ox.",
+  "what_they_found": [
+   "UNVERIFIED: the middlemost (median) estimate was very close to the true weight. Lorenz et al. (2011) confirm that Galton found the median estimate of a group can be more accurate than experts' estimates."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Number of entries, the median and the true weight (open access)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.1008636108",
+   "short_name": "Social influence undermines crowd wisdom",
+   "who_when": "Lorenz, Rauhut, Schweitzer & Helbing, PNAS, 2011",
+   "setting": "Factual estimation questions",
+   "design": "Experiment (N = 144) over five estimation rounds, with or without information about others' answers",
+   "finding": "Even mild social influence undermined the wisdom of crowds: seeing others' estimates narrowed the diversity of opinions without improving accuracy.",
+   "why_it_matters_for_readers": "Once people see each other's answers, the crowd stops being wise."
+  },
+  {
+   "doi": "10.1073/pnas.1615978114",
+   "short_name": "Networks can rescue it",
+   "who_when": "Becker, Brackbill & Centola, PNAS, 2017",
+   "setting": "Estimation in online networks",
+   "design": "Theory and experiments",
+   "finding": "In decentralised networks, social influence produced learning that reliably improved crowd accuracy.",
+   "why_it_matters_for_readers": "Influence isn't always bad: it depends on who listens to whom."
+  },
+  {
+   "doi": "10.1086/658070",
+   "short_name": "NFL betting crowd",
+   "who_when": "Simmons, Nelson, Galak & Frederick, Journal of Consumer Research, 2011",
+   "setting": "Season-long sports betting experiment",
+   "design": "Fans wagered over $20,000 on NFL predictions against point spreads",
+   "finding": "Faulty intuitions led the crowd to over-pick favourites against spreads that disadvantaged them, and the bias grew over time. When the crowd estimated point differentials instead, its predictions were unbiased and wiser.",
+   "why_it_matters_for_readers": "A crowd with a shared bias isn't wise; how you ask the question matters."
+  },
+  {
+   "doi": "10.1257/0895330041371321",
+   "short_name": "Prediction markets",
+   "who_when": "Wolfers & Zitzewitz, Journal of Economic Perspectives, 2004",
+   "setting": "A range of prediction markets",
+   "design": "Review of data across prediction contexts",
+   "finding": "Market-generated forecasts are typically fairly accurate and outperform most moderately sophisticated benchmarks.",
+   "why_it_matters_for_readers": "Markets are one of the most practical ways to harness crowd wisdom."
+  },
+  {
+   "doi": "10.1093/jcr/ucv047",
+   "short_name": "Crowd ratings vs product tests",
+   "who_when": "de Langhe, Fernbach & Lichtenstein, Journal of Consumer Research, 2016",
+   "setting": "1,272 products across 120 categories",
+   "design": "Comparison of average user ratings with Consumer Reports scores",
+   "finding": "Average user ratings lack convergence with Consumer Reports scores and are higher for expensive and premium brands, yet consumers trust them heavily.",
+   "why_it_matters_for_readers": "Online star ratings are a weak form of crowd wisdom about quality."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In a season-long experiment, fans wagered over $20,000 on NFL predictions, and the crowd was biased toward favourites",
+   "doi": "10.1086/658070",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 1,272 products in 120 categories, average user ratings lacked convergence with Consumer Reports quality scores",
+   "doi": "10.1093/jcr/ucv047",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Estimates are independent and errors point in different directions",
+    "doi": "10.1111/j.1467-9280.2009.02271.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People estimate a quantity rather than make a choice that triggers a shared intuition",
+    "doi": "10.1086/658070",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Information flows through decentralised networks",
+    "doi": "10.1073/pnas.1615978114",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People see others' estimates, even mildly",
+    "doi": "10.1073/pnas.1008636108",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The crowd shares a systematic bias; feedback over time made it worse",
+    "doi": "10.1086/658070",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Crowd product ratings are compared with objective quality tests",
+    "doi": "10.1093/jcr/ucv047",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Crowds are always wiser than individuals.",
+   "reality": "Crowds fail when judgments are not independent or share a bias: social influence narrowed opinions without improving accuracy, and a betting crowd stayed biased toward favourites.",
+   "doi": [
+    "10.1073/pnas.1008636108",
+    "10.1086/658070"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Star ratings are the wisdom of crowds applied to shopping.",
+   "reality": "Average ratings agree poorly with independent quality tests.",
+   "doi": "10.1093/jcr/ucv047",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"Runs small\" sizing feedback from many buyers",
+   "Averaging several friends' estimates of a journey time",
+   "Pub quiz teams pooling guesses"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Aggregated fit and sizing feedback on clothing sites",
+   "Customer Q&A sections",
+   "Internal prediction markets for forecasting sales"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Give your own estimate before looking at others'.",
+   "Trust aggregated answers to factual, measurable questions (fit, size) more than aggregated opinions of quality.",
+   "Ask whether the crowd could share the same bias."
+  ],
+  "evidence_note": "Herzog & Hertwig (2009) show that averaging your own two different estimates improves accuracy, a lab-tested technique; the other tips are untested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Aggregated feedback is generally helpful; fake or manipulated aggregates (e.g. bought votes) are deceptive.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies support the averaging effect (Herzog & Hertwig 2009; Wolfers & Zitzewitz 2004 review), with well-documented moderators: social influence (Lorenz et al. 2011; Becker et al. 2017) and shared bias (Simmons et al. 2011). Commerce evidence is mainly disconfirming for star ratings (de Langhe et al. 2016).",
+  "grade_for_readers": "Well established for independent estimates; much weaker for online ratings and when people influence each other.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "verified from abstracts; Surowiecki (journalist trade book) not used"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1073/pnas.1615978114"
+  ],
+  "open_questions": [
+   "Does aggregated sizing feedback actually reduce returns?",
+   "When does social influence help rather than harm crowd accuracy in real platforms?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1038/075450a0",
+   "apa": "GALTON, F. (1907). Vox Populi. Nature, 75(1949), 450–451.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract returned; details unverified"
+  },
+  {
+   "doi": "10.1073/pnas.1008636108",
+   "apa": "Lorenz, J., Rauhut, H., Schweitzer, F., & Helbing, D. (2011). How social influence can undermine the wisdom of crowd effect. Proceedings of the National Academy of Sciences, 108(22), 9020–9025.",
+   "tier": 1,
+   "role": "experiment (boundary)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1615978114",
+   "apa": "Becker, J., Brackbill, D., & Centola, D. (2017). Network dynamics of social influence in the wisdom of crowds. Proceedings of the National Academy of Sciences, 114(26).",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/658070",
+   "apa": "Simmons, J. P., Nelson, L. D., Galak, J., & Frederick, S. (2011). Intuitive Biases in Choice versus Estimation: Implications for the Wisdom of Crowds. Journal of Consumer Research, 38(1), 1–15.",
+   "tier": 1,
+   "role": "field experiment (commerce-adjacent)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/0895330041371321",
+   "apa": "Wolfers, J., & Zitzewitz, E. (2004). Prediction Markets. Journal of Economic Perspectives, 18(2), 107–126.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2009.02271.x",
+   "apa": "Herzog, S. M., & Hertwig, R. (2009). The Wisdom of Many in One Mind: Improving Individual Judgments With Dialectical Bootstrapping. Psychological Science, 20(2), 231–237.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucv047",
+   "apa": "de Langhe, B., Fernbach, P. M., & Lichtenstein, D. R. (2016). Navigating by the Stars: Investigating the Actual and Perceived Validity of Online User Ratings. Journal of Consumer Research, 42(6), 817–833.",
+   "tier": 1,
+   "role": "commerce evidence (disconfirming)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1038/075450a0",
+   "why": "Galton's original two-page note (open access)"
+  },
+  {
+   "doi": "10.1073/pnas.1008636108",
+   "why": "Open-access experiment on social influence"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Galton (1907): all classic_study details are unverified-memory (memory: ~787 entries, median 1,207 lb vs true 1,198 lb); read the OA note",
+   "Surowiecki (2004) is a trade book by a journalist, not a researcher: not used as a source",
+   "Search for a Tier 1 test of aggregated sizing/fit feedback (the v0.1 commerce application is untested here)",
+   "No meta-analysis of the wisdom-of-crowds effect located; search further"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

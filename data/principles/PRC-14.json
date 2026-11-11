@@ -1,0 +1,284 @@
+{
+ "id": "PRC-14",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Drip Pricing",
+  "display_subtitle": "The fees that appear one click before you pay",
+  "scientific_name": "Drip pricing (back-end fee disclosure)",
+  "aliases": [
+   "hidden fees",
+   "junk fees",
+   "back-end fees",
+   "price salience of fees"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing tactics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-13",
+    "name": "Partitioned pricing",
+    "relationship": "Drip pricing is partitioned pricing revealed late."
+   },
+   {
+    "id": "PRC-15",
+    "name": "Shrouded attributes",
+    "relationship": "The economic theory of hidden add-on prices."
+   },
+   {
+    "id": "PRC-04",
+    "name": "Reference price",
+    "relationship": "The headline price becomes the reference."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Show a low price up front, add the fees at checkout, and people buy more, and more expensive, items than if they'd seen the full price from the start.",
+  "plain_definition": "Drip pricing means advertising only part of the price and revealing extra fees as you go through checkout. A huge experiment on a ticket site found that showing the fees from the start made people buy fewer and cheaper tickets. In other words, hiding fees until late works on customers, which is exactly why regulators have targeted it.",
+  "technical_definition": "Drip pricing is a strategy in which a firm advertises only part of a product's price up front and reveals additional mandatory or optional fees or surcharges as the consumer proceeds through the buying process.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "The headline price becomes the reference point and the basis for comparison. Once people have invested effort in choosing, extra fees revealed later get less scrutiny, and comparison with other sellers becomes harder.",
+  "sources": [
+   "10.1287/mksc.2020.1261",
+   "10.1287/mksc.2019.1207"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mksc.2020.1261",
+  "headline": "The StubHub experiment",
+  "who_when": "Tom Blake, Sarah Moshary, Kane Sweeney and Steve Tadelis, Marketing Science, 2021",
+  "what_they_did": "A large-scale field experiment on StubHub.com comparing showing fees up front with revealing them at the end of checkout.",
+  "what_they_found": [
+   "Disclosing fees up front reduced both the quantity and the quality of tickets purchased."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The abstract is one sentence: sample size, the size of the spending difference (often quoted as about 21%) and the search/comparison findings all need the full text."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mksc.2019.1207",
+   "short_name": "How consumers react to drip pricing",
+   "who_when": "Santana, Dallas & Morwitz, Marketing Science, 2020",
+   "setting": "Consumer studies",
+   "design": "Research on how drip pricing affects choice and satisfaction (details not in abstract)",
+   "finding": "The abstract states the research examines how drip pricing affects consumer choice and satisfaction; specific results need the full text.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The main behavioural study of drip pricing; read before citing results."
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.859",
+   "short_name": "Hidden shipping on eBay",
+   "who_when": "Brown, Hossain & Morgan, Quarterly Journal of Economics, 2010",
+   "setting": "Online auctions",
+   "design": "Field and natural experiments",
+   "finding": "Increasing shipping charges boosted revenues when the charges were hidden; with low shipping charges, sellers did better by disclosing them.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Hidden add-on fees pay for sellers."
+  },
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "short_name": "Taxes added at the till",
+   "who_when": "Chetty, Looney & Kroft, American Economic Review, 2009",
+   "setting": "Grocery store field experiment",
+   "design": "Posted tax-inclusive price tags",
+   "finding": "Posting tax-inclusive price tags reduced demand by 8 percent: consumers under-react to costs that aren't shown in the posted price.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Demand fell by 8 percent with tax-inclusive tags",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A real-world demonstration that all-in prices change behaviour."
+  },
+  {
+   "doi": "10.1257/jep.20241409",
+   "short_name": "Why regulate junk fees?",
+   "who_when": "Mahoney, Journal of Economic Perspectives, 2025",
+   "setting": "Review essay",
+   "design": "Review of examples, theory and recent regulatory responses",
+   "finding": "Junk fees increase search costs and equilibrium prices and distort choices; competition and disclosure alone are often insufficient to discipline them. The essay reviews recent federal and state rules requiring all-in upfront pricing.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A readable economist's overview of the policy debate."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Showing tax-inclusive prices reduced grocery demand by 8 percent",
+   "doi": "10.1257/aer.99.4.1145",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Fees are revealed only at the end of checkout (StubHub field experiment)",
+    "doi": "10.1287/mksc.2020.1261",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Add-on charges are hidden rather than disclosed",
+    "doi": "10.1162/qjec.2010.125.2.859",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "For low shipping charges, sellers were better off disclosing them",
+    "doi": "10.1162/qjec.2010.125.2.859",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Customers don't mind fees as long as they see them before paying.",
+   "reality": "In a large field experiment, simply moving fees to the front reduced the quantity and quality of purchases, so late disclosure does change decisions.",
+   "doi": "10.1287/mksc.2020.1261",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Competition will stop hidden fees.",
+   "reality": "An economic review concludes competition and disclosure alone are often insufficient to discipline junk fees.",
+   "doi": "10.1257/jep.20241409",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Event tickets with service fees at checkout",
+   "Hotel 'resort fees'",
+   "Airline seat and bag fees",
+   "Restaurant service charges"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Advertising a base price and adding mandatory fees at checkout (high legal risk)",
+   "Showing all-in prices to build trust"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Go to the final checkout page before comparing sellers.",
+   "Use 'show total price' filters where they exist."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "High legal and reputational risk. Hiding mandatory fees until late in checkout is widely regarded as a deceptive practice and has been the target of 'all-in pricing' rules in several jurisdictions; Mahoney (2025) reviews US federal and state rules requiring all-in upfront pricing. The book should recommend showing total prices up front. Note for the author: describe the direction of regulation in general terms only; do not state which specific laws currently apply in which country unless a legal source is added and checked.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 supporting studies: a large field experiment specific to drip pricing (Blake et al. 2021) and behavioural studies (Santana et al. 2020), with converging field evidence on non-salient add-on costs (Brown et al. 2010; Chetty et al. 2009). Graded B rather than A because only one large field study tests drip pricing itself and the abstracts give few details.",
+  "grade_for_readers": "Strong evidence that hiding fees until late changes what people buy.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A (effect) / legal risk",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; one drip-specific field experiment"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How much do all-in pricing rules change consumer outcomes in practice?",
+   "Do consumers learn to anticipate drip fees on platforms they use often?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mksc.2020.1261",
+   "apa": "Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price Salience and Product Choice. Marketing Science, 40(4), 619–636.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.2019.1207",
+   "apa": "Santana, S., Dallas, S. K., & Morwitz, V. G. (2020). Consumer Reactions to Drip Pricing. Marketing Science, 39(1), 188–210.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.859",
+   "apa": "Brown, J., Hossain, T., & Morgan, J. (2010). Shrouded Attributes and Information Suppression: Evidence from the Field. Quarterly Journal of Economics, 125(2), 859–876.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "apa": "Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. American Economic Review, 99(4), 1145–1177.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/jep.20241409",
+   "apa": "Mahoney, N. (2025). Why Regulate Junk Fees? Journal of Economic Perspectives, 39(4), 203–220.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/jep.20241409",
+   "why": "Open-access economist's overview of junk fees and regulation"
+  },
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "why": "Open-access field experiment on non-salient taxes"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Blake et al. (2021) full text: confirm sample size and the size of the spending effect (v0.1 quoted ≈21% more spend and fewer comparisons; unverified)",
+   "Read Santana, Dallas & Morwitz (2020) full text for results on choice and satisfaction",
+   "Dertwinkel-Kalt, Köster & Sutter (2020, 10.1016/j.euroecorev.2020.103593) online price-salience field experiment: no abstract; read full text",
+   "Before publication, have current fee-disclosure rules in the book's markets checked by someone with a legal source"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

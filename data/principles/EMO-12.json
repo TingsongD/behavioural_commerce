@@ -1,0 +1,317 @@
+{
+ "id": "EMO-12",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Scare Tactics",
+  "display_subtitle": "When fear persuades, and when it doesn't",
+  "scientific_name": "Fear appeals",
+  "aliases": [
+   "threat appeals",
+   "extended parallel process model",
+   "EPPM",
+   "fear-arousing communication"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Emotion & persuasion",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "EMO-03",
+    "name": "Appraisal-tendency framework",
+    "relationship": "Fear tends to make people risk-averse."
+   },
+   {
+    "id": "VAL-09",
+    "name": "Gain/loss framing of messages",
+    "relationship": "Another way of stressing what could be lost."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Frightening messages can change attitudes and behaviour, especially when they also tell people exactly what to do, but researchers disagree about how much the fear itself helps.",
+  "plain_definition": "A fear appeal shows people the danger of a behaviour (for example, smoking) to motivate change. Meta-analyses find fear appeals do work on average, especially when they show the threat is serious and personal and include a clear, doable solution. Critics argue that fear without a sense of control can backfire into denial.",
+  "technical_definition": "Persuasive messages that depict a threat to the recipient in order to arouse fear and motivate adoption of a recommended response. The Extended Parallel Process Model holds that threat motivates action, while efficacy determines whether people control the danger (adopt the advice) or control their fear (defensive avoidance) (Witte, 1992).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Witte's (1992) model says threat gets attention, but what people do next depends on efficacy: if they believe the recommended action works and that they can do it, they act to control the danger; if not, they manage their fear instead, through avoidance or reactance (Witte & Allen, 2000).",
+  "sources": [
+   "10.1080/03637759209376276",
+   "10.1177/109019810002700506"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/03637759209376276",
+  "headline": "Putting the fear back into fear appeals",
+  "who_when": "Kim Witte, Communication Monographs, 1992",
+  "what_they_did": "Proposed the Extended Parallel Process Model, integrating earlier fear-appeal theories around a danger-control/fear-control framework.",
+  "what_they_found": [
+   "Explained why fear appeals sometimes fail (boomerang or curvilinear results).",
+   "Re-incorporated fear as a central variable.",
+   "Specified how threat and efficacy combine."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "This is a theory paper; describe it as such."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/a0039729",
+   "short_name": "The big meta-analysis",
+   "who_when": "Tannenbaum et al., Psychological Bulletin, 2015",
+   "setting": "Meta-analysis",
+   "design": "127 articles, 248 independent samples, N = 27,372",
+   "finding": "Fear appeals had a positive effect on attitudes, intentions and behaviours (d = 0.29); effects were larger with efficacy statements, high depicted susceptibility and severity, one-time behaviours, and more female audiences; no circumstances were identified in which they backfired.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "d = 0.29 across 248 samples",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "N = 27,372",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The strongest overall estimate."
+  },
+  {
+   "doi": "10.1080/17437199.2012.703527",
+   "short_name": "Fear only works with efficacy",
+   "who_when": "Peters, Ruiter & Kok, Health Psychology Review, 2013",
+   "setting": "Meta-analysis",
+   "design": "Re-analysis restricted to full factorial threat × efficacy designs with behavioural outcomes",
+   "finding": "Six studies met the criteria; threat only had an effect under high efficacy (d = 0.31), and efficacy only had an effect under high threat (d = 0.71).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A stricter test that puts the emphasis on efficacy."
+  },
+  {
+   "doi": "10.1093/joc/jqab048",
+   "short_name": "Which efficacy information matters",
+   "who_when": "Bigsby & Albarracín, Journal of Communication, 2022",
+   "setting": "Meta-analysis",
+   "design": "k = 158, N = 19,736",
+   "finding": "Fear appeals were more effective when they included positive response-efficacy information, but did not vary with self-efficacy information.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Saying the solution works seems to matter most."
+  },
+  {
+   "doi": "10.1080/17437199.2017.1415767",
+   "short_name": "The case against",
+   "who_when": "Kok, Peters, Kessels, ten Hoor & Ruiter, Health Psychology Review, 2018",
+   "setting": "Critical review",
+   "design": "Review of methodologically sound tests",
+   "finding": "Concludes the evidence does not support positive effects of fear appeals and that their continued use ignores theory.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A serious scientific dissent from the meta-analytic optimism."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 248 samples and 27,372 people, fear appeals had an average effect of d = 0.29",
+   "doi": "10.1037/a0039729",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In strict threat × efficacy designs, threat only worked under high efficacy (d = 0.31)",
+   "doi": "10.1080/17437199.2012.703527",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 158 studies (N = 19,736) found response-efficacy information made fear appeals more effective",
+   "doi": "10.1093/joc/jqab048",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The message includes efficacy statements and depicts high susceptibility and severity",
+    "doi": "10.1037/a0039729",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The recommended behaviour is one-time rather than repeated",
+    "doi": "10.1037/a0039729",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The message says the recommended response works (response efficacy)",
+    "doi": "10.1093/joc/jqab048",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Efficacy is low: threat had an effect only under high efficacy",
+    "doi": "10.1080/17437199.2012.703527",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Strong fear with low efficacy produces defensive responses",
+    "doi": "10.1177/109019810002700506",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Scare tactics always backfire.",
+   "reality": "The largest meta-analysis found positive average effects and no identified circumstances in which they backfired.",
+   "doi": "10.1037/a0039729",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "More fear is always better.",
+   "reality": "Stricter analyses suggest threat works only when people also feel able to act, and some researchers conclude the evidence for fear appeals is weak.",
+   "doi": [
+    "10.1080/17437199.2012.703527",
+    "10.1080/17437199.2017.1415767"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Graphic cigarette-pack warnings",
+   "Ads for home security systems or identity-theft protection"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Insurance and security marketing pairing a vivid threat with a product as the solution (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When an ad scares you, ask: how likely is this threat for me, really?",
+   "Check whether the solution being sold is the only or best way to reduce the risk."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Exaggerated threats in advertising can be misleading under consumer-protection law; health campaigns have their own ethical debates.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: several meta-analyses support an average positive effect (Tannenbaum et al. 2015; Witte & Allen 2000; Bigsby & Albarracín 2022). Not A: no bias-corrected estimate or commerce field study verified, and a critical review disputes the evidence (Kok et al. 2018).",
+  "grade_for_readers": "Works on average, especially with a clear solution, but experts still argue about the role of fear itself.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/a0039729",
+   "10.1177/109019810002700506",
+   "10.1080/17437199.2012.703527",
+   "10.1093/joc/jqab048"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do fear appeals work in commercial advertising, not just health campaigns?",
+   "How much of the effect survives publication-bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/03637759209376276",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Witte, K. (1992). Putting the fear back into fear appeals: The extended parallel process model. Communication Monographs, 59(4), 329–349.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/109019810002700506",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Witte, K., & Allen, M. (2000). A Meta-Analysis of Fear Appeals: Implications for Effective Public Health Campaigns. Health Education & Behavior, 27(5), 591–615.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0039729",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Tannenbaum, M. B., Hepler, J., Zimmerman, R. S., Saul, L., Jacobs, S., Wilson, K., & Albarracín, D. (2015). Appealing to fear: A meta-analysis of fear appeal effectiveness and theories. Psychological Bulletin, 141(6), 1178–1204.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17437199.2012.703527",
+   "tier": 1,
+   "role": "meta-analysis (re-analysis)",
+   "apa": "Peters, G.-J. Y., Ruiter, R. A., & Kok, G. (2013). Threatening communication: a critical re-analysis and a revised meta-analytic test of fear appeal theory. Health Psychology Review, 7(sup1).",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/joc/jqab048",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Bigsby, E., & Albarracín, D. (2022). Self- and Response Efficacy Information in Fear Appeals: A Meta-Analysis. Journal of Communication, 72(2), 241–263.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/17437199.2017.1415767",
+   "tier": 1,
+   "role": "critique",
+   "apa": "Kok, G., Peters, G.-J. Y., Kessels, L. T. E., ten Hoor, G. A., & Ruiter, R. A. C. (2018). Ignoring theory and misinterpreting evidence: the false belief in fear appeals. Health Psychology Review, 12(2), 111–125.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/a0039729",
+   "why": "Open-access meta-analysis"
+  },
+  {
+   "doi": "10.1080/17437199.2017.1415767",
+   "why": "Open-access critique"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Check Tannenbaum et al. (2015) full text for publication-bias analyses",
+   "Search for fear appeals in commercial advertising with purchase outcomes"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

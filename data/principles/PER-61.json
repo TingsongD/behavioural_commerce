@@ -1,0 +1,216 @@
+{
+ "id": "PER-61",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Naming the Competitor",
+  "display_subtitle": "When ads compare themselves to rivals",
+  "scientific_name": "Comparative advertising effect",
+  "aliases": [
+   "comparative advertising",
+   "comparison ads",
+   "competitor comparison",
+   "attack ads (commercial)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-06",
+    "name": "Two-sided messages",
+    "relationship": "Another message format that trades credibility against persuasion."
+   },
+   {
+    "id": "SOC-18",
+    "name": "Source credibility",
+    "relationship": "Comparative ads cost some believability."
+   },
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "The named rival becomes the reference point."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Ads that directly compare a brand with a named rival grab more attention and raise purchase intentions, but people trust them a little less.",
+  "plain_definition": "Comparative ads ('our phone lasts longer than Brand X') tend to work better than ordinary ads at getting noticed, making the brand memorable and nudging people to buy. The catch is that people find them less believable and like the ad itself less. New brands challenging established ones gain the most.",
+  "technical_definition": "Comparative (vs. non-comparative) ads generate more attention, awareness, message processing, favourable brand attitudes and purchase intentions and behaviour, but lower source believability and attitude towards the ad; market position moderates the effects.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Naming a well-known rival invites people to process the message and puts the sponsor in the same frame as the leader, while the obvious self-interest of the comparison lowers trust in the source (Grewal et al., 1997; mechanisms need the full text).",
+  "sources": [
+   "10.1177/002224299706100401"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224299706100401",
+  "headline": "The comparative advertising meta-analysis",
+  "who_when": "Dhruv Grewal, Sukumar Kavanoor, Edward Fern, Carolyn Costley and James Barnes, Journal of Marketing, 1997",
+  "what_they_did": "Meta-analysis of research on comparative versus non-comparative advertising, after mixed findings in earlier reviews.",
+  "what_they_found": [
+   "Comparative ads were more effective at generating attention, message and brand awareness, message processing, favourable brand attitudes, purchase intentions and purchase behaviours.",
+   "They evoked lower source believability and a less favourable attitude to the ad.",
+   "New brands comparing themselves with established brands appeared to benefit most."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Number of studies, effect sizes and the behavioural outcome measures."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/002224299706100401",
+   "short_name": "The meta-analysis",
+   "who_when": "Grewal, Kavanoor, Fern, Costley & Barnes, Journal of Marketing, 1997",
+   "setting": "Published studies of comparative vs. non-comparative ads",
+   "design": "Meta-analysis with moderator analyses",
+   "finding": "Comparative ads outperformed non-comparative ads on attention, awareness, processing, brand attitudes, purchase intentions and behaviours, but lowered believability and ad liking. Market position, enhanced credibility, message content and type of dependent measure moderated the effects.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The main evidence base for the effect."
+  },
+  {
+   "doi": "10.1016/j.jbusres.2020.08.023",
+   "short_name": "Four decades of research",
+   "who_when": "del Barrio-García, Muñoz-Leiva & Golden, Journal of Business Research, 2020",
+   "setting": "Comparative advertising research 1975–2018",
+   "design": "Thematic and citation review (abstract unavailable)",
+   "finding": "UNVERIFIED (no abstract). A review mapping themes in comparative advertising research; findings need the full text.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An up-to-date map of the literature, once checked."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Comparative ads raised attention, brand awareness, purchase intentions and purchase behaviour, but lowered source believability",
+   "doi": "10.1177/002224299706100401",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The sponsor is a new brand comparing itself with an established one",
+    "doi": "10.1177/002224299706100401",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Credibility is enhanced (moderator in the meta-analysis)",
+    "doi": "10.1177/002224299706100401",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Outcomes are believability of the source and liking for the ad itself",
+    "doi": "10.1177/002224299706100401",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Mentioning a competitor just gives them free publicity.",
+   "reality": "On average, comparative ads improved the sponsor's brand attitudes and purchase intentions relative to non-comparative ads, especially for new brands.",
+   "doi": "10.1177/002224299706100401",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Pepsi Challenge'-style taste tests",
+   "Mobile networks comparing coverage maps",
+   "Supermarket price-comparison ads"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Challenger brands comparing themselves directly with the market leader",
+   "Comparison tables on product pages (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check what a comparative ad compares: the chosen attribute is the one where the advertiser wins.",
+   "Look for an independent comparison before believing a 'better than X' claim."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Comparative advertising is lawful in the US and EU if it is truthful, compares like with like and doesn't denigrate (EU Directive 2006/114/EC). Misleading comparisons are actionable.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Grewal et al. 1997). Not A: no bias-corrected estimate or field study verified; the meta-analysis predates much recent research.",
+  "grade_for_readers": "Good evidence from a meta-analysis, but it is old and mostly lab-based.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/002224299706100401"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do the 1990s findings hold for digital and social media comparison ads?",
+   "How do comparative claims by influencers compare with brand ads?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224299706100401",
+   "apa": "Grewal, D., Kavanoor, S., Fern, E. F., Costley, C., & Barnes, J. (1997). Comparative versus Noncomparative Advertising: A Meta-Analysis. Journal of Marketing, 61(4), 1–15.",
+   "tier": 1,
+   "role": "meta-analysis (origin of the synthesis)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jbusres.2020.08.023",
+   "apa": "del Barrio-García, S., Muñoz-Leiva, F., & Golden, L. (2020). A review of comparative advertising research 1975–2018: Thematic and citation analyses. Journal of Business Research, 121, 73–84.",
+   "tier": 1,
+   "role": "review (abstract unavailable)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/002224299706100401",
+   "why": "The meta-analysis (not open access)"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Grewal et al. (1997) full text for effect sizes and number of studies",
+   "Find the original definition/first empirical study of comparative advertising (e.g. Prasad 1976 or Wilson 1976, not checked)",
+   "Search for a newer meta-analysis or field study of comparative ads"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

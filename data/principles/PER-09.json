@@ -1,0 +1,241 @@
+{
+ "id": "PER-09",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Messages That Feel Right",
+  "display_subtitle": "When the way you're asked matches the way you think",
+  "scientific_name": "Regulatory fit",
+  "aliases": [
+   "value from fit",
+   "feeling right",
+   "regulatory fit effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-08",
+    "name": "Regulatory focus",
+    "relationship": "Fit is a match between focus and strategy."
+   },
+   {
+    "id": "HEU-17",
+    "name": "Processing fluency",
+    "relationship": "Both involve misattributing a 'feels right' experience."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When a message's style matches how you pursue goals, eager for gains or vigilant against losses, it simply 'feels right', and that feeling makes the message more convincing.",
+  "plain_definition": "Regulatory fit happens when the way you pursue a goal suits your current orientation. Eager strategies fit a promotion focus; vigilant strategies fit a prevention focus. Fit produces a sense of 'feeling right' that people mistake for evidence that the message is good.",
+  "technical_definition": "The experience that arises when people use goal-pursuit means that fit their regulatory orientation, which increases the value of what they are doing independent of outcomes (Higgins, 2000); in persuasion, the resulting 'feeling right' transfers to message evaluations (Cesario et al., 2004).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Fit creates a feeling of rightness. People misattribute it to the message, so it boosts perceived persuasiveness; when the true source of the feeling is pointed out, the effect disappears (Cesario et al., 2004).",
+  "sources": [
+   "10.1037/0003-066x.55.11.1217",
+   "10.1037/0022-3514.86.3.388"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.86.3.388",
+  "headline": "Feeling right",
+  "who_when": "Joseph Cesario, Heidi Grant and E. Tory Higgins, Journal of Personality and Social Psychology, 2004",
+  "what_they_did": "Four studies inducing fit by framing message arguments to fit or not fit the recipient's regulatory state, or via an unrelated source.",
+  "what_they_found": [
+   "Regulatory fit enhanced perceived persuasiveness and opinion ratings.",
+   "The effects disappeared when the true source of 'feeling right' was made salient.",
+   "The effects reversed when message-related thoughts were negative."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jcps.2013.11.004",
+   "short_name": "The meta-analysis",
+   "who_when": "Motyka, Grewal, Puccinelli, Roggeveen, Avnet & Daryanto, Journal of Consumer Psychology, 2014",
+   "setting": "Meta-analysis",
+   "design": "Meta-analysis of regulatory fit effects on evaluation, intention and behaviour",
+   "finding": "Examined moderators including the source of regulatory focus, orientation, how and by what route fit is created, and the scope of fit (effect sizes need full text).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The main quantitative synthesis."
+  },
+  {
+   "doi": "10.1002/mar.22016",
+   "short_name": "Online product recommendations",
+   "who_when": "Zhang, Balaji, Luo, Jha & Dwivedi, Psychology & Marketing, 2024",
+   "setting": "Lab and online experiments",
+   "design": "Fit between product focus and recommendation message",
+   "finding": "Regulatory fit increased click-through behaviour and intentions for new product recommendations.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A modern e-commerce test."
+  },
+  {
+   "doi": "10.1037/0003-066x.55.11.1217",
+   "short_name": "Value from fit",
+   "who_when": "Higgins, American Psychologist, 2000",
+   "setting": "Theory",
+   "design": "Proposal and review of postulates",
+   "finding": "Proposed that fit increases motivation and the value of goal pursuit independently of outcomes.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The theory's origin."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Four studies found regulatory fit enhanced perceived persuasiveness, an effect eliminated when the source of 'feeling right' was made salient",
+   "doi": "10.1037/0022-3514.86.3.388",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Message-related thoughts are positive",
+    "doi": "10.1037/0022-3514.86.3.388",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People are made aware that their 'feeling right' comes from elsewhere",
+    "doi": "10.1037/0022-3514.86.3.388",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Thoughts about the message are negative: fit then intensifies the negative evaluation",
+    "doi": "10.1037/0022-3514.86.3.388",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A message that feels right must be a good argument.",
+   "reality": "Fit makes messages feel right regardless of content, and can intensify negative reactions too.",
+   "doi": "10.1037/0022-3514.86.3.388",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Eager 'unlock your potential' copy for an ambitious audience",
+   "Vigilant 'protect what you have' copy for safety-minded buyers"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Matching message framing to product type and audience orientation (Zhang et al. 2024)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If a message 'just feels right', check the actual claims before acting."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; no specific regulatory issues.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Motyka et al. 2014) plus independent experiments (Cesario et al. 2004; Zhang et al. 2024). No field study with sales outcomes or bias-corrected estimate verified.",
+  "grade_for_readers": "Supported across many experiments; real-world sales effects untested here.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jcps.2013.11.004"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How large is the fit effect after bias correction?",
+   "Does fit raise conversions in field experiments?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0003-066x.55.11.1217",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Higgins, E. T. (2000). Making a good decision: Value from fit. American Psychologist, 55(11), 1217–1230.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.86.3.388",
+   "tier": 1,
+   "role": "classic study",
+   "apa": "Cesario, J., Grant, H., & Higgins, E. T. (2004). Regulatory Fit and Persuasion: Transfer From \"Feeling Right.\". Journal of Personality and Social Psychology, 86(3), 388–404.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.11.004",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Motyka, S., Grewal, D., Puccinelli, N. M., Roggeveen, A. L., Avnet, T., Daryanto, A., de Ruyter, K., & Wetzels, M. (2014). Regulatory fit: A meta‐analytic synthesis. Journal of Consumer Psychology, 24(3), 394–410.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.22016",
+   "tier": 1,
+   "role": "commerce experiments",
+   "apa": "Zhang, J., Balaji, M. S., Luo, J., Jha, S., & Dwivedi, Y. K. (2024). It is a match! The effect of regulatory fit on new products recommendations. Psychology & Marketing, 41(8), 1882–1899.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/mar.22016",
+   "why": "Open-access e-commerce study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Motyka et al. (2014) full text for effect sizes and publication-bias checks",
+   "Search for preregistered replications of regulatory fit persuasion effects"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

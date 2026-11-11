@@ -1,0 +1,332 @@
+{
+ "id": "MOT-19",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Turning Life into a Game",
+  "display_subtitle": "Points, badges and leaderboards: what they do and don't achieve",
+  "scientific_name": "Gamification",
+  "aliases": [
+   "game elements in non-game contexts",
+   "points, badges and leaderboards",
+   "gamified loyalty programmes"
+  ],
+  "naming_note": "Gamification is a design approach, not a single psychological effect; results depend on which game elements are used."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Engagement mechanics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-20",
+    "name": "Streaks",
+    "relationship": "One specific game mechanic."
+   },
+   {
+    "id": "MOT-21",
+    "name": "Status & tiers",
+    "relationship": "Levels and status tiers are game-like elements in loyalty programmes."
+   },
+   {
+    "id": "MOT-11",
+    "name": "Self-determination theory",
+    "relationship": "The most common theoretical explanation for when gamification works."
+   },
+   {
+    "id": "MOT-03",
+    "name": "Small-area hypothesis",
+    "relationship": "Progress framing has been tested in gamified loyalty programmes."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Adding points, badges and challenges can nudge people to learn and move more, but the effects are modest and depend heavily on the design.",
+  "plain_definition": "Gamification means adding game features such as points, levels, badges, leaderboards, stories and challenges to things that aren't games, like learning, exercise or shopping. On average it produces small improvements, but results vary a lot with the context and the people using it.",
+  "technical_definition": "The use of game design elements in non-game contexts to influence psychological and behavioural outcomes. Meta-analyses report small positive effects on learning (Sailer & Homner, 2020) and physical activity (Mazéas et al., 2022), with effects depending on elements such as game fiction, social interaction and competition combined with collaboration.",
+  "word_count_target": 1300
+ },
+ "why_it_happens": {
+  "explanation": "Game elements can make progress visible, give quick feedback and add social comparison or teamwork. In learning research, adding a story (game fiction) and combining competition with collaboration were among the features linked to stronger effects on behaviour. Most explanations draw on self-determination theory: well-designed game elements can satisfy needs for competence and relatedness.",
+  "sources": [
+   "10.1007/s10648-019-09498-w"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1109/hicss.2014.377",
+  "headline": "Does gamification work?",
+  "who_when": "Juho Hamari, Jonna Koivisto and Harri Sarsa, Hawaii International Conference on System Sciences, 2014",
+  "what_they_did": "Reviewed peer-reviewed empirical studies on gamification, building a framework of game elements ('motivational affordances') and the outcomes they produce.",
+  "what_they_found": [
+   "Gamification generally provides positive effects.",
+   "The effects depend greatly on the context in which it is implemented and on the users."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The number of studies reviewed and which game elements were tested."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s10648-019-09498-w",
+   "short_name": "Meta-analysis of gamified learning",
+   "who_when": "Sailer & Homner, Educational Psychology Review, 2020",
+   "setting": "Education",
+   "design": "Random-effects meta-analysis",
+   "finding": "Small significant effects on cognitive (g = .49), motivational (g = .36) and behavioural learning outcomes (g = .25); only the cognitive effect was stable in high-rigour studies.",
+   "why_it_matters_for_readers": "Gamified learning helps a little, especially for what people learn."
+  },
+  {
+   "doi": "10.2196/26779",
+   "short_name": "Gamification and exercise",
+   "who_when": "Mazéas, Duclos, Pereira & Chalabaev, Journal of Medical Internet Research, 2022",
+   "setting": "Daily-life physical activity interventions",
+   "design": "Meta-analysis of randomised controlled trials (16 studies, 2407 participants), with publication-bias analyses",
+   "finding": "Gamified interventions increased physical activity (g = 0.42), including compared with non-gamified interventions (g = 0.23); the effect was weaker at follow-up (g = 0.15).",
+   "why_it_matters_for_readers": "Fitness apps with game features beat plain versions, but the boost fades."
+  },
+  {
+   "doi": "10.1016/j.eclinm.2024.102798",
+   "short_name": "Gamified versus plain health apps",
+   "who_when": "Nishi et al., eClinicalMedicine, 2024",
+   "setting": "Health apps, trials of at least 8 weeks",
+   "design": "Systematic review and meta-analysis of controlled trials, GRADE assessment",
+   "finding": "Gamified apps produced slight improvements over non-gamified versions, including reductions in body weight (-0.70 kg) and body fat.",
+   "why_it_matters_for_readers": "The benefit is real but small."
+  },
+  {
+   "doi": "10.1016/j.jbusres.2019.11.058",
+   "short_name": "Gamified brand communities",
+   "who_when": "Xi & Hamari, Journal of Business Research, 2020",
+   "setting": "Two online gamified brand communities",
+   "design": "Survey of 824 consumers",
+   "finding": "Achievement and social-interaction game features were positively associated with emotional, cognitive and social brand engagement, which was associated with brand equity.",
+   "why_it_matters_for_readers": "Evidence from marketing, but correlational."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 16 randomised trials (2407 people), gamified interventions increased physical activity (g = 0.42), but the effect shrank at follow-up (g = 0.15)",
+   "doi": "10.2196/26779",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Gamified learning had small effects on cognitive (g = .49), motivational (g = .36) and behavioural (g = .25) outcomes",
+   "doi": "10.1007/s10648-019-09498-w",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Health apps with game features led to about 0.70 kg more weight loss than versions without",
+   "doi": "10.1016/j.eclinm.2024.102798",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Game fiction (a story) and social interaction are included; competition combined with collaboration worked particularly well for behaviour",
+    "doi": "10.1007/s10648-019-09498-w",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Compared with no intervention (g = 0.58) rather than with a non-gamified intervention (g = 0.23)",
+    "doi": "10.2196/26779",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Over the longer term: effects on physical activity were weaker at follow-up (g = 0.15)",
+    "doi": "10.2196/26779",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Motivational and behavioural learning effects were less stable in more rigorous studies",
+    "doi": "10.1007/s10648-019-09498-w",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In loyalty programmes, gamified versions produced non-monotonic motivation across stages, unlike conventional programmes",
+    "doi": "10.1016/j.jretconser.2026.104773",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Gamification is just a novelty that wears off immediately.",
+   "reality": "In exercise trials, a smaller effect persisted at follow-up (g = 0.15), which the authors argue is more than a novelty effect.",
+   "doi": "10.2196/26779",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Adding points and badges reliably transforms engagement.",
+   "reality": "Average effects are small and depend heavily on context, users and design.",
+   "doi": [
+    "10.1007/s10648-019-09498-w",
+    "10.1109/hicss.2014.377"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Language apps with streaks and leagues",
+   "Step challenges at work",
+   "Coffee-shop apps with levels and badges"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; commerce evidence is mainly correlational (Xi & Hamari, 2020)",
+  "points": [
+   "Gamified loyalty apps with levels and quests",
+   "Leaderboards in brand communities",
+   "Spin-to-win and scratch-card promotions"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Use game features that serve your own goals (exercise, learning) and ignore the ones that only serve the app's engagement metrics."
+  ],
+  "evidence_note": "No study in this record tests this tip."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Gamification is mostly benign in health and learning; in commerce it can blend into variable-reward and loot-box mechanics (MOT-07).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: several meta-analyses report small significant effects (Sailer & Homner 2020; Mazéas et al. 2022, RCTs with publication-bias analyses; Nishi et al. 2024). Not A: bias-corrected estimates were not confirmed from abstracts, and commerce evidence is correlational (Xi & Hamari 2020), so Route 1's field/commerce requirement and bias correction are unverified.",
+  "grade_for_readers": "Good evidence of small benefits for learning and exercise; evidence for sales and loyalty is weaker.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analyses verified, bias correction and commerce field tests outstanding"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s10648-019-09498-w",
+   "10.2196/26779",
+   "10.1016/j.eclinm.2024.102798",
+   "10.1016/j.edurev.2020.100322"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does gamification raise purchases or retention in randomised commerce field experiments?",
+   "Which specific game elements drive the effects?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1109/hicss.2014.377",
+   "apa": "Hamari, J., Koivisto, J., & Sarsa, H. (2014). Does Gamification Work? -- A Literature Review of Empirical Studies on Gamification. 2014 47th Hawaii International Conference on System Sciences, 3025–3034.",
+   "tier": 2,
+   "role": "origin (review; conference proceedings)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "note": "HICSS proceedings: not a CHI/Persuasive venue, so treated as Tier 2 and not used as sole support"
+  },
+  {
+   "doi": "10.1007/s10648-019-09498-w",
+   "apa": "Sailer, M., & Homner, L. (2020). The Gamification of Learning: a Meta-analysis. Educational Psychology Review, 32(1), 77–112.",
+   "tier": 1,
+   "role": "meta-analysis (learning)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2196/26779",
+   "apa": "Mazeas, A., Duclos, M., Pereira, B., & Chalabaev, A. (2022). Evaluating the Effectiveness of Gamification on Physical Activity: Systematic Review and Meta-analysis of Randomized Controlled Trials. Journal of Medical Internet Research, 24(1), e26779.",
+   "tier": 1,
+   "role": "meta-analysis (RCTs, physical activity)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.eclinm.2024.102798",
+   "apa": "Nishi, S. K., Kavanagh, M. E., Ramboanga, K., Ayoub-Charette, S., Modol, S., Dias, G. M., Kendall, C. W., Sievenpiper, J. L., & Chiavaroli, L. (2024). Effect of digital health applications with or without gamification on physical activity and cardiometabolic risk factors: a systematic review and meta-analysis of randomized controlled trials. eClinicalMedicine, 76, 102798.",
+   "tier": 1,
+   "role": "meta-analysis (health apps)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.edurev.2020.100322",
+   "apa": "Bai, S., Hew, K. F., & Huang, B. (2020). Does gamification improve student learning outcome? Evidence from a meta-analysis and synthesis of qualitative data in educational contexts. Educational Research Review, 30, 100322.",
+   "tier": 1,
+   "role": "meta-analysis (learning)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1016/j.jbusres.2019.11.058",
+   "apa": "Xi, N., & Hamari, J. (2020). Does gamification affect brand engagement and equity? A study in online brand communities. Journal of Business Research, 109, 449–460.",
+   "tier": 1,
+   "role": "commerce survey",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.dss.2019.113167",
+   "apa": "Tobon, S., Ruiz-Alba, J. L., & García-Madariaga, J. (2020). Gamification and online consumer decisions: Is the game over?. Decision Support Systems, 128, 113167.",
+   "tier": 1,
+   "role": "review (online consumer decisions)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not yet read; no abstract"
+  },
+  {
+   "doi": "10.1016/j.jretconser.2026.104773",
+   "apa": "Hwang, J., & Choi, L. (2026). Is gamification always beneficial? Exploring non-monotonic consumer motivation and progress framing in gamified loyalty programs. Journal of Retailing and Consumer Services, 92, 104773.",
+   "tier": 1,
+   "role": "commerce experiments (loyalty programmes)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.2196/26779",
+   "why": "Open-access meta-analysis of gamification and exercise"
+  },
+  {
+   "doi": "10.1007/s10648-019-09498-w",
+   "why": "Open-access meta-analysis of gamified learning"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Mazéas et al. (2022) full text: what did the publication-bias analyses show? If the effect survives correction, Route 1 to A may apply once a commerce field study is found",
+   "Nishi et al. (2024): the abstract's 'Findings' section is truncated; confirm the physical-activity result from the full text",
+   "Bai et al. (2020) and Tobon et al. (2020) have no abstract: read before citing",
+   "Search for a randomised field experiment of gamification on purchases or loyalty"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

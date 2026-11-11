@@ -1,0 +1,302 @@
+{
+ "id": "EMO-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Fading Thrill",
+  "display_subtitle": "Why the joy of a new purchase wears off",
+  "scientific_name": "Hedonic adaptation",
+  "aliases": [
+   "hedonic treadmill",
+   "set-point theory",
+   "adaptation level"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-09",
+    "name": "Experiences vs things",
+    "relationship": "One proposed way to slow adaptation."
+   },
+   {
+    "id": "HEU-24",
+    "name": "Projection bias",
+    "relationship": "We fail to predict that we'll adapt."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The buzz from a new phone, car or kitchen fades as we get used to it, and we tend not to see that coming. But not everything fades: some big life changes leave a lasting mark.",
+  "plain_definition": "Hedonic adaptation is getting used to things, good and bad. The pleasure of a new purchase shrinks as it becomes normal. People usually fail to predict this when they buy. Research on major life events shows adaptation is real but not complete or universal.",
+  "technical_definition": "The process by which individuals return toward baseline levels of happiness following a change in life circumstances (Lucas, 2007). In consumption, repeated exposure reduces the hedonic intensity of an experience; interruptions can disrupt this adaptation (Nelson & Meyvis, 2008).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Contrast and habituation: after a big high, ordinary pleasures feel smaller, and new pleasures lose their impact as they become routine (Brickman et al., 1978). With consumption experiences, continuous exposure dulls the response; a break resets it (Nelson & Meyvis, 2008).",
+  "sources": [
+   "10.1037/0022-3514.36.8.917",
+   "10.1509/jmkr.45.6.654"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.36.8.917",
+  "headline": "Lottery winners and accident victims",
+  "who_when": "Philip Brickman, Dan Coates and Ronnie Janoff-Bulman, Journal of Personality and Social Psychology, 1978",
+  "what_they_did": "Compared 22 major lottery winners with 22 controls and 29 paralysed accident victims.",
+  "what_they_found": [
+   "Lottery winners were not happier than controls.",
+   "Winners took significantly less pleasure from a series of mundane events."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Full details of the accident-victim comparison; the study is small and often over-interpreted."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/restud/rdaa006",
+   "short_name": "Swedish lottery winners, decades later",
+   "who_when": "Lindqvist, Östling & Cesarini, Review of Economic Studies, 2020",
+   "setting": "Large sample of Swedish lottery players",
+   "design": "Survey 5–22 years after a major win, pre-registered analysis",
+   "finding": "Large-prize winners showed sustained increases in life satisfaction that persisted for over a decade with no evidence of dissipating; effects on happiness and mental health were smaller.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Contradicts the popular reading of the 1978 study: big wins can leave a lasting lift."
+  },
+  {
+   "doi": "10.1037/a0025948",
+   "short_name": "Life events meta-analysis",
+   "who_when": "Luhmann, Hofmann, Eid & Lucas, Journal of Personality and Social Psychology, 2012",
+   "setting": "Longitudinal studies",
+   "design": "Meta-analysis of 188 publications (313 samples, N = 65,911)",
+   "finding": "Life events have very different effects on affective and cognitive well-being, and the rate of adaptation varies across events.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Adaptation is real but not a universal law."
+  },
+  {
+   "doi": "10.1509/jmkr.45.6.654",
+   "short_name": "Breaks make good things better",
+   "who_when": "Nelson & Meyvis, Journal of Marketing Research, 2008",
+   "setting": "Lab consumption experiences",
+   "design": "Six studies (songs, noises, massage chair)",
+   "finding": "Interrupting an experience made pleasant experiences more enjoyable and unpleasant ones more irritating, because breaks disrupt adaptation; yet people avoid breaks in pleasant experiences.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A practical way to slow adaptation."
+  },
+  {
+   "doi": "10.1086/597050",
+   "short_name": "We don't see it coming",
+   "who_when": "Wang, Novemsky & Dhar, Journal of Consumer Research, 2009",
+   "setting": "Consumer product choice",
+   "design": "Experiments on predictions of enjoyment",
+   "finding": "Consumers often fail to predict hedonic adaptation to products because they don't spontaneously consider it; making duration salient cues adaptation beliefs, which then influence choices.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why we overpay for the thrill of the new."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Meta-analysis of 188 publications (313 samples, N = 65,911) on adaptation to life events",
+   "doi": "10.1037/a0025948",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Swedish lottery winners surveyed 5–22 years later showed sustained increases in life satisfaction",
+   "doi": "10.1093/restud/rdaa006",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "The classic lottery-winner study compared just 22 winners with 22 controls",
+   "doi": "10.1037/0022-3514.36.8.917",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Experiences are continuous rather than interrupted",
+    "doi": "10.1509/jmkr.45.6.654",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The outcome is moment-to-moment happiness rather than overall life satisfaction",
+    "doi": "10.1093/restud/rdaa006",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The change is large and financial, measured as overall life satisfaction: lottery wealth produced lasting gains",
+    "doi": "10.1093/restud/rdaa006",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Some major life events (e.g. unemployment, disability) are associated with lasting changes",
+    "doi": "10.1111/j.1467-8721.2007.00479.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Lottery winners end up no happier than anyone else.",
+   "reality": "A large pre-registered Swedish study found big winners had sustained increases in life satisfaction for over a decade; the classic study behind the myth had only 22 winners.",
+   "doi": [
+    "10.1093/restud/rdaa006",
+    "10.1037/0022-3514.36.8.917"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "People always bounce back to the same happiness 'set point'.",
+   "reality": "Panel studies show some events are associated with lasting changes, and adaptation varies across people and events.",
+   "doi": [
+    "10.1111/j.1467-8721.2007.00479.x",
+    "10.1037/a0025948"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "The new-car feeling that vanishes after a few months",
+   "A favourite song that loses its magic after heavy repeat"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Subscription boxes and limited editions that introduce novelty (illustrative)",
+   "Planned 'refreshes' of product lines (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before buying for the thrill, imagine owning it for a year (Wang et al. found cueing duration activates adaptation beliefs).",
+   "Space out treats rather than consuming them continuously (Nelson & Meyvis)."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Adaptation is a normal process; designing products for planned obsolescence is a separate consumer-protection issue.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Luhmann et al. 2012) plus multiple independent supporting experiments (Nelson & Meyvis 2008; Wang et al. 2009). Not A: the meta-analysis shows adaptation varies by event and no bias-corrected estimate was verified; a large field study (Lindqvist et al. 2020) found lasting life-satisfaction gains after lottery wins, qualifying the classic claim.",
+  "grade_for_readers": "Well supported for everyday pleasures; less universal for big life changes than the popular story suggests.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/a0025948"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How fast do people adapt to specific product categories?",
+   "Which interventions reliably slow adaptation outside the lab?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.36.8.917",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Brickman, P., Coates, D., & Janoff-Bulman, R. (1978). Lottery winners and accident victims: Is happiness relative?. Journal of Personality and Social Psychology, 36(8), 917–927.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-8721.2007.00479.x",
+   "tier": 1,
+   "role": "review",
+   "apa": "Lucas, R. E. (2007). Adaptation and the Set-Point Model of Subjective Well-Being. Current Directions in Psychological Science, 16(2), 75–79.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0025948",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Luhmann, M., Hofmann, W., Eid, M., & Lucas, R. E. (2012). Subjective well-being and adaptation to life events: A meta-analysis. Journal of Personality and Social Psychology, 102(3), 592–615.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/restud/rdaa006",
+   "tier": 1,
+   "role": "large field study (counter-evidence)",
+   "apa": "Lindqvist, E., Östling, R., & Cesarini, D. (2020). Long-Run Effects of Lottery Wealth on Psychological Well-Being. The Review of Economic Studies, 87(6), 2703–2726.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.45.6.654",
+   "tier": 1,
+   "role": "consumer experiment",
+   "apa": "Nelson, L. D., & Meyvis, T. (2008). Interrupted Consumption: Disrupting Adaptation to Hedonic Experiences. Journal of Marketing Research, 45(6), 654–664.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/597050",
+   "tier": 1,
+   "role": "consumer experiment",
+   "apa": "Wang, J., Novemsky, N., & Dhar, R. (2009). Anticipating Adaptation to Products. Journal of Consumer Research, 36(2), 149–159.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/restud/rdaa006",
+   "why": "Open-access: what really happens to lottery winners"
+  },
+  {
+   "doi": "10.1037/a0025948",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Frederick & Loewenstein (1999) chapter (v0.1 source) has no DOI checked; locate ISBN if it is to be cited",
+   "Brickman et al. (1978): confirm details of the accident-victim comparison from full text"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

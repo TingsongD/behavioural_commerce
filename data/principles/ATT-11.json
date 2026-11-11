@@ -1,0 +1,277 @@
+{
+ "id": "ATT-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Banner Blindness",
+  "display_subtitle": "Why we stop seeing the ads at the edges of the page",
+  "scientific_name": "Banner blindness",
+  "aliases": [
+   "ad blindness",
+   "banner ad blindness"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & perception",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-18",
+    "name": "Inattentional blindness",
+    "relationship": "Banner blindness is a web-specific case of not noticing what we are not looking for."
+   },
+   {
+    "id": "ATT-13",
+    "name": "Gaze cueing",
+    "relationship": "Faces looking at ad content can pull attention back."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we are on a mission online, we learn to skip anything that looks like an ad, even useful information.",
+  "plain_definition": "Web users quickly learn where ads usually sit and stop looking there, especially when they are searching for something specific. The irony is that important information styled like a banner can be missed too.",
+  "technical_definition": "The tendency of web users to overlook banner-like or ad-like page elements, especially in peripheral locations and during goal-directed tasks, measured by reduced fixation and/or poor memory for banner content.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Users learn which parts of a page are likely to be irrelevant and steer attention away from them. Benway (1998) found banners were missed most when they were far from the links people were using and when clicking them was not needed for the task.",
+  "sources": [
+   "10.1177/154193129804200504",
+   "10.1080/10447318.2013.847762"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/154193129804200504",
+  "headline": "The irony of attention grabbing",
+  "who_when": "Jan Panero Benway, Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 1998",
+  "what_they_did": "Asked users to find specific items on web pages where the relevant link was displayed as a distinctive banner.",
+  "what_they_found": [
+   "Users often overlooked the banners that contained exactly what they were looking for.",
+   "Banners higher on the page, far from other links, were missed more often.",
+   "Users barely saw banners when clicking one was not needed to complete the task."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1145/1121112.1121116",
+   "short_name": "Banners still cost you",
+   "who_when": "Burke, Hornof, Nilsen & Gorman, ACM Transactions on Computer-Human Interaction, 2005",
+   "setting": "Visual search on screen",
+   "design": "Two experiments with animated, static and flashing banners",
+   "finding": "People rarely looked directly at banners and recalled them poorly, yet banners still slowed visual search; animated banners were harder to remember than static ones.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Ignored ads are not free: they still slow you down."
+  },
+  {
+   "doi": "10.1002/acp.1742",
+   "short_name": "Do people really never look?",
+   "who_when": "Hervet, Guérard, Tremblay & Chtourou, Applied Cognitive Psychology, 2011",
+   "setting": "Non-search website with text ads",
+   "design": "Eye tracking plus memory test",
+   "finding": "Most participants fixated the ads at least once; ads congruent with the page content were remembered better, even though congruency did not change fixation time.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "\"Blindness\" is partly a memory effect, not total avoidance."
+  },
+  {
+   "doi": "10.1080/10447318.2013.847762",
+   "short_name": "E-commerce home pages",
+   "who_when": "Resnick & Albert, International Journal of Human-Computer Interaction, 2014",
+   "setting": "E-commerce home pages",
+   "design": "Eye-tracking study comparing banner location and task type",
+   "finding": "Banner blindness was strongest for right-side banners and for goal-directed tasks; page visual appeal and familiarity did not explain it.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Where an ad sits and what the shopper is trying to do both matter."
+  },
+  {
+   "doi": "10.3389/fpsyg.2014.00166",
+   "short_name": "Faces looking at the message",
+   "who_when": "Sajjacholapunt & Ball, Frontiers in Psychology, 2014",
+   "setting": "Banner ads on web pages",
+   "design": "Eye tracking and memory test; no face, face with direct gaze, face with averted gaze",
+   "finding": "Faces with averted gaze toward the content increased attention to the banner, text and product and improved brand and message memory; faces looking at the viewer drew attention to the face instead.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "One evidence-based way ads fight back against banner blindness."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Banner blindness was strongest for ads on the right side of e-commerce home pages and during goal-directed tasks",
+   "doi": "10.1080/10447318.2013.847762",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Most participants fixated web ads at least once, so \"blindness\" is not total avoidance",
+   "doi": "10.1002/acp.1742",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Goal-directed tasks such as searching for a specific item",
+    "doi": "10.1080/10447318.2013.847762",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Banners sit far from the content and links being used",
+    "doi": "10.1177/154193129804200504",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Right-side placement",
+    "doi": "10.1080/10447318.2013.847762",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Ads are congruent with page content (better remembered)",
+    "doi": "10.1002/acp.1742",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Faces in the ad look toward the message",
+    "doi": "10.3389/fpsyg.2014.00166",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People never look at banner ads.",
+   "reality": "Eye tracking shows most participants fixate ads at least once; the bigger problem is poor memory and attention during goal-directed tasks.",
+   "doi": "10.1002/acp.1742",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Ignored ads do no harm to the user experience.",
+   "reality": "Banners still slowed visual search even when people rarely looked at them directly.",
+   "doi": "10.1145/1121112.1121116",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Skipping the right-hand column of a news site",
+   "Missing a shipping notice styled like a promo banner"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Native ads designed to look like content to avoid banner blindness (illustrative)",
+   "Avoiding ad-like styling for important information (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Scan a page deliberately for terms, fees and notices that might be styled like ads.",
+   "Treat content that looks like editorial but sits in ad positions with caution."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Native advertising designed to evade banner blindness must be labelled as advertising in most jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies (Benway, 1998; Burke et al., 2005; Resnick & Albert, 2014) with known moderators and partial counter-evidence (Hervet et al., 2011). No meta-analysis verified.",
+  "grade_for_readers": "A real and repeatable effect, strongest when people are hunting for something specific. It is about attention and memory, not total blindness.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How does banner blindness translate into ad recall and sales in the field?",
+   "Is it changing with mobile layouts and native ads?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/154193129804200504",
+   "apa": "Benway, J. P. (1998). Banner Blindness: The Irony of Attention Grabbing on the World Wide Web. Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 42(5), 463–467.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1145/1121112.1121116",
+   "apa": "Burke, M., Hornof, A., Nilsen, E., & Gorman, N. (2005). High-cost banner blindness. ACM Transactions on Computer-Human Interaction, 12(4), 423–445.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/acp.1742",
+   "apa": "Hervet, G., Guérard, K., Tremblay, S., & Chtourou, M. S. (2011). Is banner blindness genuine? Eye tracking internet text advertising. Applied Cognitive Psychology, 25(5), 708–716.",
+   "tier": 1,
+   "role": "critique/eye tracking",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/10447318.2013.847762",
+   "apa": "Resnick, M., & Albert, W. (2014). The Impact of Advertising Location and User Task on the Emergence of Banner Ad Blindness: An Eye-Tracking Study. International Journal of Human-Computer Interaction, 30(3), 206–219.",
+   "tier": 1,
+   "role": "e-commerce eye tracking",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2014.00166",
+   "apa": "Sajjacholapunt, P., & Ball, L. J. (2014). The influence of banner advertisements on attention and memory: human faces with averted gaze can enhance advertising effectiveness. Frontiers in Psychology, 5.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3389/fpsyg.2014.00166",
+   "why": "Open-access eye-tracking study of faces in banner ads"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Benway & Lane (1998) \"Internetworking\" newsletter is not peer-reviewed; the HFES proceedings paper (Benway, 1998) is used instead",
+   "Search for a field study linking banner position to click-through or sales"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

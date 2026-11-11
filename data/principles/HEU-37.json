@@ -1,0 +1,265 @@
+{
+ "id": "HEU-37",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Hindsight Bias",
+  "display_subtitle": "\"I knew it all along\"",
+  "scientific_name": "Hindsight bias",
+  "aliases": [
+   "knew-it-all-along effect",
+   "creeping determinism"
+  ],
+  "naming_note": "Split from v0.1 \"Hindsight bias / choice-supportive bias\"; choice-supportive bias is HEU-45."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Memory & judgment",
+  "commerce_tag": "commerce-tested",
+  "commerce_note": "Tested in online experiments on consumer evaluations of sustainable/unsustainable products (Geissmar et al., 2023).",
+  "related_terms": [
+   {
+    "id": "HEU-45",
+    "name": "Choice-supportive bias",
+    "relationship": "Split from the same v0.1 entry: both are memory distortions after the fact."
+   },
+   {
+    "id": "HEU-29",
+    "name": "Curse of knowledge",
+    "relationship": "Knowing the outcome distorts judgments of what others could know."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Once we know how things turned out, we believe we saw it coming.",
+  "plain_definition": "After an outcome is known (an election, a product flop, a match result), it seems more predictable than it really was. We misremember our earlier predictions and feel more confident in our judgment than we should.",
+  "technical_definition": "The belief that an event is more predictable after it becomes known than it was before; it combines memory distortion, inflated beliefs about the event's objective likelihood, and inflated beliefs about one's own predictive ability (Roese & Vohs, 2012).",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "We selectively recall what fits the outcome and build a tidy story around it. Because the outcome now feels easy to understand, we mistake that ease for how predictable it was. We also like the world to feel orderly, and we want to avoid blame.",
+  "sources": [
+   "10.1177/1745691612454303"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0096-1523.1.3.288",
+  "headline": "Hindsight is not foresight",
+  "who_when": "Baruch Fischhoff, Journal of Experimental Psychology: Human Perception and Performance, 1975",
+  "what_they_did": "UNVERIFIED (no abstract available). Commonly described as: participants read accounts of historical events, some told which outcome occurred, and estimated how likely each outcome had been.",
+  "what_they_found": [
+   "UNVERIFIED: people told an outcome had occurred rated it as more likely, and believed they would have predicted it."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "All details of the design and results."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/01973533.2004.9646399",
+   "short_name": "Meta-analysis of 95 studies",
+   "who_when": "Guilbault, Bryant, Brockway & Posavac, Basic and Applied Social Psychology, 2004",
+   "setting": "95 studies, 252 effect sizes",
+   "design": "Meta-analysis",
+   "finding": "Overall mean effect size Md = .39 (95% CI .36 to .42). Effects were larger for almanac questions than real-world events, and manipulations meant to reduce hindsight bias did not lower effect sizes.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A reliable effect that is hard to train away."
+  },
+  {
+   "doi": "10.1177/1745691612454303",
+   "short_name": "Three kinds of hindsight bias",
+   "who_when": "Roese & Vohs, Perspectives on Psychological Science, 2012",
+   "setting": "Review",
+   "design": "Narrative review",
+   "finding": "Defines memory distortion, inevitability and foreseeability components, and links hindsight bias to overconfidence and myopic attention to a single causal story.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains why we learn less from the past than we think."
+  },
+  {
+   "doi": "10.1002/bse.3468",
+   "short_name": "Hindsight and sustainable products",
+   "who_when": "Geissmar, Niemand & Kraus, Business Strategy and the Environment, 2023",
+   "setting": "Online consumer studies (n = 300; n = 461)",
+   "design": "Experiments manipulating information about a product's sustainability",
+   "finding": "Found group-based hindsight bias for high-involvement unsustainable products and individual hindsight biases for low-involvement sustainable and unsustainable products.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "After learning the truth about a product, shoppers think they \"knew\" it all along."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 95 studies and 252 effect sizes, the average hindsight effect was Md = .39",
+   "doi": "10.1080/01973533.2004.9646399",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Manipulations designed to reduce hindsight bias did not produce lower effect sizes",
+   "doi": "10.1080/01973533.2004.9646399",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Almanac-type questions and neutral outcomes",
+    "doi": "10.1080/01973533.2004.9646399",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Objective probability estimates are used",
+    "doi": "10.1080/01973533.2004.9646399",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Real-world events or case histories (smaller, but still present, effects)",
+    "doi": "10.1080/01973533.2004.9646399",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Just warning people about hindsight bias removes it.",
+   "reality": "In the meta-analysis, studies with manipulations to reduce hindsight bias did not show lower effect sizes.",
+   "doi": "10.1080/01973533.2004.9646399",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"I always knew that phone would flop\"",
+   "Second-guessing a purchase after a price drop"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative implications (not tested in these studies)",
+  "points": [
+   "Post-mortems on failed launches that overstate how predictable failure was",
+   "Customers judging product disclosures as \"obvious\" after the fact"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Write predictions down before you know the outcome, then compare."
+  ],
+  "evidence_note": "Not tested here; the meta-analysis suggests simple debiasing manipulations do not reliably work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Relevant to liability judgments (e.g. product-safety cases), where outcome knowledge can bias juries.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Guilbault et al. 2004; 95 studies) plus a second, earlier meta-analysis (Christensen-Szalanski & Willham 1991). Not A: no bias-corrected estimate or multi-lab replication verified, and the commerce test is an online experiment rather than a field study.",
+  "grade_for_readers": "One of the most reliable effects in judgment research.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory (combined with choice-supportive bias)"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "split; meta-analysis verified, no bias correction found"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/01973533.2004.9646399",
+   "10.1016/0749-5978(91)90010-q"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Has the meta-analytic effect been re-estimated with publication-bias correction?",
+   "How large is hindsight bias in real consumer decisions (e.g. post-purchase satisfaction, Zwick et al. 1995)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0096-1523.1.3.288",
+   "apa": "Fischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288–299.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1080/01973533.2004.9646399",
+   "apa": "Guilbault, R. L., Bryant, F. B., Brockway, J. H., & Posavac, E. J. (2004). A Meta-Analysis of Research on Hindsight Bias. Basic and Applied Social Psychology, 26(2-3), 103–117.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0749-5978(91)90010-q",
+   "apa": "Christensen-Szalanski, J. J., & Willham, C. F. (1991). The hindsight bias: A meta-analysis. Organizational Behavior and Human Decision Processes, 48(1), 147–168.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  },
+  {
+   "doi": "10.1177/1745691612454303",
+   "apa": "Roese, N. J., & Vohs, K. D. (2012). Hindsight Bias. Perspectives on Psychological Science, 7(5), 411–426.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/bse.3468",
+   "apa": "Geissmar, J., Niemand, T., & Kraus, S. (2023). Surprisingly unsustainable: How and when hindsight biases shape consumer evaluations of unsustainable and sustainable products. Business Strategy and the Environment, 32(8), 5969–5991.",
+   "tier": 1,
+   "role": "commerce experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/obhd.1995.1093",
+   "apa": "Zwick, R., Pieters, R., & Baumgartner, H. (1995). On the Practical Significance of Hindsight Bias: The Case of the Expectancy-Disconfirmation Model of Consumer Satisfaction. Organizational Behavior and Human Decision Processes, 64(1), 103–117.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/1745691612454303",
+   "why": "Accessible review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Fischhoff (1975) full text: classic study details are unverified-memory",
+   "Read Zwick et al. (1995) (open access) on hindsight bias in consumer satisfaction",
+   "Note: two DOIs exist for Guilbault et al. (2004) (10.1080/01973533.2004.9646399 and 10.1207/s15324834basp2602&3_1); the T&F 10.1080 DOI is used",
+   "Note: a preregistered replication of Fischhoff (1975) exists as an OSF preprint (Seda, 2025); not peer reviewed, not used"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

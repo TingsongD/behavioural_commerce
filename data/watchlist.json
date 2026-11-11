@@ -1,0 +1,1566 @@
+[
+  {
+    "effect": "Ego depletion",
+    "display_name": "Willpower as a battery that runs down",
+    "original": {
+      "apa": "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource?. Journal of Personality and Social Psychology, 74(5), 1252–1265. https://doi.org/10.1037/0022-3514.74.5.1252",
+      "doi": "10.1037/0022-3514.74.5.1252",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., Anggono, C. O., Batailler, C., Birt, A. R., Brand, R., Brandt, M. J., Brewer, G., Bruyneel, S., Calvillo, D. P., Campbell, W. K., Cannon, P. R., Carlucci, M., Carruth, N. P., Cheung, T., Crowell, A., De Ridder, D. T. D., Dewitte, S., . . . Zwienenberg, M. (2016). A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science, 11(4), 546–573. https://doi.org/10.1177/1745691616652873",
+        "doi": "10.1177/1745691616652873",
+        "design": "Preregistered multilab Registered Replication Report (k = 23 labs, N = 2,141)",
+        "result": "Ego-depletion effect d = 0.04, 95% CI [-0.07, 0.15], i.e. CI includes zero.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Vohs, K. D., Schmeichel, B. J., Lohmann, S., Gronau, Q. F., Finley, A. J., Ainsworth, S. E., Alquist, J. L., Baker, M. D., Brizi, A., Bunyi, A., Butschek, G. J., Campbell, C., Capaldi, J., Cau, C., Chambers, H., Chatzisarantis, N. L. D., Christensen, W. J., Clay, S. L., Curtis, J., . . . Albarracín, D. (2021). A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect. Psychological Science, 32(10), 1566–1581. https://doi.org/10.1177/0956797621989733",
+        "doi": "10.1177/0956797621989733",
+        "design": "Preregistered multisite paradigmatic replication (k = 36, N = 3,531)",
+        "result": "Confirmatory test nonsignificant (d = 0.06); Bayesian analysis found data 4 times more likely under the null than under the informed alternative.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "The idea that self-control is a fuel tank that empties after use was hugely popular. But two very large, pre-planned studies across dozens of labs found effects close to zero. Feeling tired is real; a simple \"willpower runs out\" law is not supported.",
+    "claims": [
+      {
+        "claim": "Original 1998 studies reported that an initial act of self-control reduced persistence on a later task.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/0022-3514.74.5.1252"
+        ]
+      },
+      {
+        "claim": "Hagger et al. (2016) multilab RRR: d = 0.04, 95% CI [-0.07, 0.15].",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/1745691616652873"
+        ]
+      },
+      {
+        "claim": "Vohs et al. (2021): k = 36, N = 3,531, confirmatory d = 0.06, nonsignificant.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/0956797621989733"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "MOT-23"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Glucose restores willpower",
+    "display_name": "Sugar as a willpower top-up",
+    "original": {
+      "apa": "Gailliot, M. T., Baumeister, R. F., DeWall, C. N., Maner, J. K., Plant, E. A., Tice, D. M., Brewer, L. E., & Schmeichel, B. J. (2007). Self-control relies on glucose as a limited energy source: Willpower is more than a metaphor. Journal of Personality and Social Psychology, 92(2), 325–336. https://doi.org/10.1037/0022-3514.92.2.325",
+      "doi": "10.1037/0022-3514.92.2.325",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Lange, F., & Eggert, F. (2014). Sweet delusion. Glucose drinks fail to counteract ego depletion. Appetite, 75, 54–63. https://doi.org/10.1016/j.appet.2013.12.020",
+        "doi": "10.1016/j.appet.2013.12.020",
+        "design": "Experiments testing whether glucose drinks counteract depletion",
+        "result": "Title reports that glucose drinks fail to counteract ego depletion (no abstract returned by tool).",
+        "provenance": "unverified-memory",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Abstract not returned by oa.py; result taken from title only."
+      },
+      {
+        "apa": "Vadillo, M. A., Gold, N., & Osman, M. (2016). The Bitter Truth About Sugar and Willpower. Psychological Science, 27(9), 1207–1214. https://doi.org/10.1177/0956797616654911",
+        "doi": "10.1177/0956797616654911",
+        "design": "p-curve meta-analysis of glucose-and-self-control experiments",
+        "result": "Evidence possibly influenced by publication/reporting bias; evidential value weak; authors advise drawing no conclusions about glucose and self-control.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "A 2007 study suggested a sugary drink could restore self-control. Later experiments did not find this, and a statistical review of the whole literature found the evidence weak and likely inflated by selective publication. There is no good reason to reach for sugar to boost willpower.",
+    "claims": [
+      {
+        "claim": "Gailliot et al. (2007) claimed self-control lowers blood glucose and a glucose drink eliminates later impairment.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/0022-3514.92.2.325"
+        ]
+      },
+      {
+        "claim": "Vadillo, Gold & Osman (2016): p-curve shows weak evidential value; refrain from conclusions.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/0956797616654911"
+        ]
+      },
+      {
+        "claim": "Lange & Eggert (2014): glucose drinks failed to counteract ego depletion.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1016/j.appet.2013.12.020"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 wrote \"Vadillo et al., 2016\"; the paper is Vadillo, Gold & Osman (2016), Psychological Science."
+    ],
+    "related_principle_ids": [
+      "MOT-23"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Sign-at-the-top honesty",
+    "display_name": "Signing first to keep people honest",
+    "original": {
+      "apa": "Shu, L. L., Mazar, N., Gino, F., Ariely, D., & Bazerman, M. H. (2012). Signing at the beginning makes ethics salient and decreases dishonest self-reports in comparison to signing at the end. Proceedings of the National Academy of Sciences, 109(38), 15197–15200. https://doi.org/10.1073/pnas.1209746109",
+      "doi": "10.1073/pnas.1209746109",
+      "retracted": true,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Kristal, A. S., Whillans, A. V., Bazerman, M. H., Gino, F., Shu, L. L., Mazar, N., & Ariely, D. (2020). Signing at the beginning versus at the end does not decrease dishonesty. Proceedings of the National Academy of Sciences, 117(13), 7103–7107. https://doi.org/10.1073/pnas.1911695117",
+        "doi": "10.1073/pnas.1911695117",
+        "design": "Five conceptual replications (n = 4,559) plus one preregistered direct replication (n = 1,235), run with the original authors",
+        "result": "No effect of signing first on honest reporting.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Proceedings of the National Academy of Sciences. (2021). Retraction for Shu et al., Signing at the beginning makes ethics salient and decreases dishonest self-reports in comparison to signing at the end. Proceedings of the National Academy of Sciences, 118(38). https://doi.org/10.1073/pnas.2115397118",
+        "doi": "10.1073/pnas.2115397118",
+        "design": "Retraction notice (PNAS, 2021)",
+        "result": "The 2012 paper was retracted in 2021.",
+        "provenance": "verified-abstract",
+        "retracted": true,
+        "verified_by_tool": true,
+        "note": "oa.py lists this as the retraction notice for the 2012 paper; the notice text itself was not returned, so the stated reason for retraction is not verified here."
+      }
+    ],
+    "status": "retracted",
+    "plain_summary": "A famous study claimed that signing an honesty pledge at the top of a form, rather than the bottom, made people cheat less, and some governments adopted it. A large replication by the original team found no effect, and the paper was retracted in 2021. Moving the signature line is not a proven honesty fix.",
+    "claims": [
+      {
+        "claim": "Original claimed signing at the beginning significantly reduces dishonesty in lab and field experiments.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.1209746109"
+        ]
+      },
+      {
+        "claim": "Kristal et al. (2020) found no effect across n = 4,559 (conceptual) and n = 1,235 (direct replication).",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.1911695117"
+        ]
+      },
+      {
+        "claim": "The 2012 paper is retracted (2021 notice).",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.2115397118"
+        ]
+      },
+      {
+        "claim": "The retraction followed evidence that data in the paper's field study (insurance mileage data) were fabricated (Data Colada, 2021).",
+        "provenance": "unverified-memory",
+        "sources": []
+      },
+      {
+        "claim": "Harvard revoked Francesca Gino's tenure and ended her employment in May 2025, after an internal investigation concluded she had manipulated data in at least four studies; Gino denies wrongdoing and litigation was ongoing.",
+        "provenance": "verified-web (news/secondary source, not peer-reviewed)",
+        "sources": []
+      }
+    ],
+    "fraud_note": {
+      "text": "Francesca Gino (a co-author of the 2012 paper) was the subject of data-fabrication allegations by the Data Colada blog in 2023. In May 2025 the Harvard Corporation revoked her tenure and ended her employment at Harvard Business School, the first known tenure revocation at Harvard since at least the 1940s. Harvard's investigation reportedly concluded she manipulated data in at least four studies. Gino denies the allegations; her lawsuit against Harvard was partly dismissed (defamation claims, Sept 2024) with other claims continuing.",
+      "status": "verified via reputable news sources (NBC News, The Harvard Crimson, WGBH); not an official Harvard document",
+      "sources": [
+        "https://www.nbcnews.com/news/us-news/harvard-revokes-tenure-professor-famous-ethics-studies-first-time-80-y-rcna209108",
+        "https://www.thecrimson.com/article/2025/5/27/gino-tenure-revoked/",
+        "https://www.wgbh.org/news/education-news/2025-05-25/in-extremely-rare-move-harvard-revokes-tenure-and-cuts-ties-with-star-business-professor"
+      ],
+      "checked": "2026-11-11",
+      "editorial_advice": "Treat single-study findings co-authored by Gino or by Ariely with caution unless independently replicated."
+    },
+    "v01_corrections": [
+      "v0.1 implied the fabrication behind the 2021 retraction was linked to the Gino allegations; the 2021 retraction preceded the 2023 Gino allegations and is usually attributed to the field-study data (unverified here). The Harvard tenure revocation (May 2025) is confirmed by news reports."
+    ],
+    "related_principle_ids": [],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Wansink food studies",
+    "display_name": "Bottomless soup bowls and other mindless-eating studies",
+    "original": {
+      "apa": "Wansink, B., Just, D. R., & Payne, C. R. (2012). Can Branding Improve School Lunches?. Archives of Pediatrics & Adolescent Medicine, 166(10), 967. https://doi.org/10.1001/archpediatrics.2012.999",
+      "doi": "10.1001/archpediatrics.2012.999",
+      "retracted": true,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "van der Zee, T., Anaya, J., & Brown, N. J. L. (2017). Statistical heartburn: an attempt to digest four pizza publications from the Cornell Food and Brand Lab. BMC Nutrition, 3(1). https://doi.org/10.1186/s40795-017-0167-x",
+        "doi": "10.1186/s40795-017-0167-x",
+        "design": "Forensic reanalysis of four Cornell Food and Brand Lab \"pizza\" papers",
+        "result": "About 150 statistical inconsistencies identified from reported statistics alone; sample sizes incongruous within and between articles.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Tal, A., & Wansink, B. (2013). Fattening Fasting: Hungry Grocery Shoppers Buy More Calories, Not More Food. JAMA Internal Medicine, 173(12), 1146. https://doi.org/10.1001/jamainternmed.2013.650",
+        "doi": "10.1001/jamainternmed.2013.650",
+        "design": "Original claim: hungry grocery shoppers buy more calories (Tal & Wansink, 2013)",
+        "result": "Paper is retracted (oa.py: retracted = true; notices include expression of concern, correction and retraction).",
+        "provenance": "verified-abstract",
+        "retracted": true,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Wansink, B., Painter, J. E., & North, J. (2005). Bottomless bowls: Why visual cues of portion size may influence intake. Obesity Research, 13(1), 93–100. https://doi.org/10.1038/oby.2005.12",
+        "doi": "10.1038/oby.2005.12",
+        "design": "Original \"bottomless bowls\" experiment (N = 54)",
+        "result": "Not retracted per oa.py; self-refilling bowls led to 73% more soup eaten. Still rests on the same lab's methods; no independent replication checked here.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Listed so writers do not mistake it for a retracted paper; treat with caution."
+      }
+    ],
+    "status": "retracted",
+    "plain_summary": "Brian Wansink's Cornell lab produced many catchy findings about how plates, labels and moods change what we eat. After outside researchers found impossible numbers in his papers, many were retracted, including the \"Elmo sticker\" school-lunch study and a study claiming hungry shoppers buy more calories. Treat any finding from this lab as unproven unless someone else has replicated it.",
+    "claims": [
+      {
+        "claim": "The \"Can branding improve school lunches?\" (Elmo sticker) paper is retracted.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1001/archpediatrics.2012.999"
+        ]
+      },
+      {
+        "claim": "Tal & Wansink (2013) \"Fattening fasting\" is retracted.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1001/jamainternmed.2013.650"
+        ]
+      },
+      {
+        "claim": "van der Zee et al. (2017) report ~150 inconsistencies in four papers.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1186/s40795-017-0167-x"
+        ]
+      },
+      {
+        "claim": "Retraction Watch counted 17 Wansink retractions by December 2018 (one paper retracted twice); v0.1's \"18+\" could not be confirmed.",
+        "provenance": "verified-web (news/secondary source, not peer-reviewed)",
+        "sources": []
+      },
+      {
+        "claim": "The 2005 bottomless-bowls paper is not flagged as retracted.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1038/oby.2005.12"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 said \"18+ papers retracted (2017–2019)\". The latest count found was 17 (Retraction Watch, Dec 2018); a higher current total is plausible but unverified. v0.1 listed \"bottomless soup bowls\" among discredited findings; that specific 2005 paper is not retracted (though it comes from the same lab)."
+    ],
+    "sources_web": [
+      "https://retractionwatch.com/2018/12/05/the-joy-of-cooking-vindicated-journal-retracts-two-more-brian-wansink-papers",
+      "https://retractionwatch.com/2018/09/19/jama-journals-retract-six-papers-by-food-marketing-researcher-brian-wansink"
+    ],
+    "related_principle_ids": [
+      "SEN-12",
+      "SEN-14",
+      "EMO-16",
+      "HEU-25"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Money priming",
+    "display_name": "Thinking about money makes you selfish",
+    "original": {
+      "apa": "Vohs, K. D., Mead, N. L., & Goode, M. R. (2006). The Psychological Consequences of Money. Science, 314(5802), 1154–1156. https://doi.org/10.1126/science.1132491",
+      "doi": "10.1126/science.1132491",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Rohrer, D., Pashler, H., & Harris, C. R. (2015). Do subtle reminders of money change people’s political views?. Journal of Experimental Psychology: General, 144(4), e73–e85. https://doi.org/10.1037/xge0000058",
+        "doi": "10.1037/xge0000058",
+        "design": "High-powered replications of four money-priming effects from Caruso et al. (2013)",
+        "result": "No evidence of priming (weighted d = 0.03); only 1 of 36 Many Labs sites found the currency-priming effect.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Bahník, Š., Bernstein, M. J., Bocian, K., Brandt, M. J., Brooks, B., Brumbaugh, C. C., Cemalcilar, Z., Chandler, J., Cheong, W., Davis, W. E., Devos, T., Eisner, M., Frankowska, N., Furrow, D., Galliani, E. M., . . . Nosek, B. A. (2014). Investigating variation in replicability: A \"Many Labs\" replication project. Social Psychology, 45(3), 142–152. https://doi.org/10.1027/1864-9335/a000178",
+        "doi": "10.1027/1864-9335/a000178",
+        "design": "Many Labs 1: 13 effects across 36 samples (N = 6,344)",
+        "result": "Currency priming did not replicate.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Lodder, P., Ong, H. H., Grasman, R. P. P. P., & Wicherts, J. M. (2019). A comprehensive meta-analysis of money priming. Journal of Experimental Psychology: General, 148(4), 688–712. https://doi.org/10.1037/xge0000570",
+        "doi": "10.1037/xge0000570",
+        "design": "Meta-analysis of 246 money-priming experiments",
+        "result": "Uncorrected g = 0.31, but strong signs of publication bias; authors call for preregistered high-powered replications.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "Early studies claimed that merely seeing money made people more self-reliant and less helpful. Large replication efforts mostly found nothing, and a review of 246 experiments found the published record was likely inflated by publication bias. Showing money imagery is unlikely to change how people behave.",
+    "claims": [
+      {
+        "claim": "Vohs et al. (2006): money reminders reduced helping and increased preference for working alone.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1126/science.1132491"
+        ]
+      },
+      {
+        "claim": "Rohrer et al. (2015): weighted d = 0.03; 1 of 36 Many Labs sites found the effect.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/xge0000058"
+        ]
+      },
+      {
+        "claim": "Many Labs 1: currency priming did not replicate.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1027/1864-9335/a000178"
+        ]
+      },
+      {
+        "claim": "Lodder et al. (2019): g = .31 uncorrected across 246 experiments with likely publication bias.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/xge0000570"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 cited \"Many Labs 3\"; the money (currency) priming test was in Many Labs 1 (Klein et al., 2014). Also Rohrer et al. (2015) replicated Caruso et al. (2013), not Vohs et al. (2006) directly."
+    ],
+    "related_principle_ids": [
+      "INF-09"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Warmth priming",
+    "display_name": "A warm drink makes you see people as warmer",
+    "original": {
+      "apa": "Williams, L. E., & Bargh, J. A. (2008). Experiencing Physical Warmth Promotes Interpersonal Warmth. Science, 322(5901), 606–607. https://doi.org/10.1126/science.1162548",
+      "doi": "10.1126/science.1162548",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Lynott, D., Corker, K. S., Wortman, J., Connell, L., Donnellan, M. B., Lucas, R. E., & O’Brien, K. (2014). Replication of \"Experiencing physical warmth promotes interpersonal warmth\" by Williams and Bargh (2008). Social Psychology, 45(3), 216–222. https://doi.org/10.1027/1864-9335/a000187",
+        "doi": "10.1027/1864-9335/a000187",
+        "design": "Three high-powered independent replications of Study 2 (total N = 861)",
+        "result": "No effect in any lab or combined.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Chabris, C. F., Heck, P. R., Mandart, J., Benjamin, D. J., & Simons, D. J. (2019). No Evidence That Experiencing Physical Warmth Promotes Interpersonal Warmth. Social Psychology, 50(2), 127–132. https://doi.org/10.1027/1864-9335/a000361",
+        "doi": "10.1027/1864-9335/a000361",
+        "design": "Double-blind field replications of both studies (n = 128 and 177)",
+        "result": "Near-zero effects (r = -.03 and .02); Bayesian evidence favours the null.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "A 2008 study reported that holding a hot coffee made people judge a stranger as \"warmer\". Bigger, more careful repeats found no such effect. Serving warm drinks will not make customers like you more.",
+    "claims": [
+      {
+        "claim": "Original: hot vs iced coffee led to warmer personality judgements; hot pad led to more gift choices for a friend.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1126/science.1162548"
+        ]
+      },
+      {
+        "claim": "Lynott et al. (2014): no effect, N = 861.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1027/1864-9335/a000187"
+        ]
+      },
+      {
+        "claim": "Chabris et al. (2019): r = -.03 and .02 vs original r = .28 and .31.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1027/1864-9335/a000361"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "SEN-08",
+      "INF-09"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Elderly priming",
+    "display_name": "Reading \"old\" words makes you walk slower",
+    "original": {
+      "apa": "Bargh, J. A., Chen, M., & Burrows, L. (1996). Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action. Journal of Personality and Social Psychology, 71(2), 230–244. https://doi.org/10.1037/0022-3514.71.2.230",
+      "doi": "10.1037/0022-3514.71.2.230",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Doyen, S., Klein, O., Pichon, C., & Cleeremans, A. (2012). Behavioral Priming: It's All in the Mind, but Whose Mind?. PLoS ONE, 7(1), e29081. https://doi.org/10.1371/journal.pone.0029081",
+        "doi": "10.1371/journal.pone.0029081",
+        "design": "Two experiments with automated timing and larger sample; second manipulated experimenter expectations",
+        "result": "No priming with automated timing; slower walking appeared only when experimenters expected it.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "A classic study said people walked more slowly after reading words linked to old age. When timing was automated, the effect disappeared, and it came back only when the experimenters expected it. The finding likely reflected researcher expectations, not hidden mind control.",
+    "claims": [
+      {
+        "claim": "Bargh et al. (1996) reported slower walking after elderly-stereotype priming.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1037/0022-3514.71.2.230"
+        ]
+      },
+      {
+        "claim": "Doyen et al. (2012): failed with automated timing; effect only when experimenters expected it.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1371/journal.pone.0029081"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "INF-09"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Power posing",
+    "display_name": "Power poses",
+    "original": {
+      "apa": "Carney, D. R., Cuddy, A. J. C., & Yap, A. J. (2010). Power posing: Brief nonverbal displays affect neuroendocrine levels and risk tolerance. Psychological Science, 21(10), 1363–1368. https://doi.org/10.1177/0956797610383437",
+      "doi": "10.1177/0956797610383437",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Ranehill, E., Dreber, A., Johannesson, M., Leiberg, S., Sul, S., & Weber, R. A. (2015). Assessing the Robustness of Power Posing. Psychological Science, 26(5), 653–656. https://doi.org/10.1177/0956797614553946",
+        "doi": "10.1177/0956797614553946",
+        "design": "Large-sample replication (Ranehill et al., 2015)",
+        "result": "Reported no effect on testosterone, cortisol or risk-taking, only on self-reported feelings of power.",
+        "provenance": "unverified-memory",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Abstract not returned by oa.py."
+      },
+      {
+        "apa": "Simmons, J. P., & Simonsohn, U. (2017). Power posing: P-curving the evidence. Psychological Science, 28(5), 687–693. https://doi.org/10.1177/0956797616658563",
+        "doi": "10.1177/0956797616658563",
+        "design": "p-curve of 33 studies cited by Carney et al. (2015)",
+        "result": "p-value distribution indistinguishable from a zero average effect plus selective reporting; evidence too weak to advocate power posing.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Cuddy, A. J. C., Schultz, S. J., & Fosse, N. E. (2018). P-curving a more comprehensive body of research on postural feedback reveals clear evidential value for power-posing effects. Psychological Science, 29(4), 656–666. https://doi.org/10.1177/0956797617746749",
+        "doi": "10.1177/0956797617746749",
+        "design": "Reply p-curve by Cuddy, Schultz & Fosse (2018) on a broader set of postural-feedback studies",
+        "result": "Claims evidential value for postural feedback effects (mainly self-reported feelings).",
+        "provenance": "unverified-memory",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Abstract not returned by oa.py; result from title."
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "The idea that standing like a superhero for two minutes changes your hormones and makes you bolder became one of the most-watched TED talks. A larger replication found no hormone or risk-taking effects, and the study's first author later said she no longer believes the effects are real. Posture may slightly change how confident you feel, but not your biology.",
+    "claims": [
+      {
+        "claim": "Original: high-power poses raised testosterone, lowered cortisol, increased risk tolerance.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/0956797610383437"
+        ]
+      },
+      {
+        "claim": "Simmons & Simonsohn (2017): p-curve finds no evidential value in 33 studies.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/0956797616658563"
+        ]
+      },
+      {
+        "claim": "Ranehill et al. (2015) found no hormonal or risk-taking effects.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1177/0956797614553946"
+        ]
+      },
+      {
+        "claim": "First author Dana Carney posted a statement in Sept 2016 saying she does not believe power-pose effects are real.",
+        "provenance": "verified-web (news/secondary source, not peer-reviewed)",
+        "sources": []
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 said the first author \"disavowed the hormonal effects\"; her 2016 statement goes further, saying she does not believe embodied power-pose effects are real."
+    ],
+    "sources_web": [
+      "https://faculty.haas.berkeley.edu/dana_carney/pdf_my%20position%20on%20power%20poses.pdf",
+      "https://retractionwatch.com/2016/09/26/yes-power-pose-study-is-flawed-but-shouldnt-be-retracted-says-one-author/"
+    ],
+    "related_principle_ids": [],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Facial feedback (pen in mouth)",
+    "display_name": "Smiling makes you happier",
+    "original": {
+      "apa": "Strack, F., Martin, L. L., & Stepper, S. (1988). Inhibiting and facilitating conditions of the human smile: A nonobtrusive test of the facial feedback hypothesis. Journal of Personality and Social Psychology, 54(5), 768–777. https://doi.org/10.1037/0022-3514.54.5.768",
+      "doi": "10.1037/0022-3514.54.5.768",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Wagenmakers, E. -., Beek, T., Dijkhoff, L., Gronau, Q. F., Acosta, A., Adams, R. B., Albohn, D. N., Allard, E. S., Benning, S. D., Blouin-Hudon, E. -., Bulnes, L. C., Caldwell, T. L., Calin-Jageman, R. J., Capaldi, C. A., Carfagno, N. S., Chasten, K. T., Cleeremans, A., Connell, L., DeCicco, J. M., . . . Zwaan, R. A. (2016). Registered Replication Report: Strack, Martin, & Stepper (1988). Perspectives on Psychological Science, 11(6), 917–928. https://doi.org/10.1177/1745691616674458",
+        "doi": "10.1177/1745691616674458",
+        "design": "Registered Replication Report, 17 labs",
+        "result": "Rating difference 0.03 units (95% CI -0.11 to 0.16) vs original 0.82 on a 10-point scale.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Noah, T., Schul, Y., & Mayo, R. (2018). When both the original study and its failed replication are correct: Feeling observed eliminates the facial-feedback effect. Journal of Personality and Social Psychology, 114(5), 657–664. https://doi.org/10.1037/pspa0000121",
+        "doi": "10.1037/pspa0000121",
+        "design": "Experiment varying presence of video camera",
+        "result": "Effect present without a camera, eliminated with one; authors suggest RRR camera recording explains the failure.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Coles, N. A., Larsen, J. T., & Lench, H. C. (2019). A meta-analysis of the facial feedback literature: Effects of facial feedback on emotional experience are small and variable. Psychological Bulletin, 145(6), 610–651. https://doi.org/10.1037/bul0000194",
+        "doi": "10.1037/bul0000194",
+        "design": "Meta-analysis of 286 effects from 138 studies",
+        "result": "Overall effect significant but small and heterogeneous; publication bias detected for affective-judgement outcomes.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Coles, N. A., March, D. S., Marmolejo-Ramos, F., Larsen, J. T., Arinze, N. C., Ndukaihe, I. L. G., Willis, M. L., Foroni, F., Reggev, N., Mokady, A., Forscher, P. S., Hunter, J. F., Kaminski, G., Yüvrük, E., Kapucu, A., Nagy, T., Hajdu, N., Tejada, J., Freitag, R. M. K., . . . Liuzza, M. T. (2022). A multi-lab test of the facial feedback hypothesis by the Many Smiles Collaboration. Nature Human Behaviour, 6(12), 1731–1742. https://doi.org/10.1038/s41562-022-01458-9",
+        "doi": "10.1038/s41562-022-01458-9",
+        "design": "Many Smiles multi-lab test (2022)",
+        "result": "Reported small effects for posed smiles/facial mimicry but not reliably for the pen-in-mouth method.",
+        "provenance": "unverified-memory",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Abstract not returned by oa.py."
+      }
+    ],
+    "status": "small effect",
+    "plain_summary": "The famous pen-in-the-mouth study, where holding a pen in your teeth made cartoons seem funnier, did not replicate in 17 labs. Broader reviews suggest moving your face can nudge your mood a little, but the effect is small and depends on the situation. Forcing a smile is not a reliable mood switch.",
+    "claims": [
+      {
+        "claim": "RRR: 0.03 units vs original 0.82.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/1745691616674458"
+        ]
+      },
+      {
+        "claim": "Coles et al. (2019) meta-analysis: small, variable effects.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/bul0000194"
+        ]
+      },
+      {
+        "claim": "Noah et al. (2018): being video-recorded eliminated the effect.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/pspa0000121"
+        ]
+      },
+      {
+        "claim": "Many Smiles (2022) found small effects for posed smiles.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1038/s41562-022-01458-9"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Choice overload",
+    "display_name": "Too many choices",
+    "original": {
+      "apa": "Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing?. Journal of Personality and Social Psychology, 79(6), 995–1006. https://doi.org/10.1037/0022-3514.79.6.995",
+      "doi": "10.1037/0022-3514.79.6.995",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425. https://doi.org/10.1086/651235",
+        "doi": "10.1086/651235",
+        "design": "Meta-analysis of 63 conditions from 50 experiments (N = 5,036)",
+        "result": "Mean effect size virtually zero, with considerable variance between studies; no sufficient conditions identified.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta‐analysis. Journal of Consumer Psychology, 25(2), 333–358. https://doi.org/10.1016/j.jcps.2014.08.002",
+        "doi": "10.1016/j.jcps.2014.08.002",
+        "design": "Meta-analysis of 99 observations (N = 7,202)",
+        "result": "Choice overload is significant once four moderators are modelled: choice-set complexity, task difficulty, preference uncertainty, effort-minimizing goal.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "contested",
+    "plain_summary": "The famous jam study found shoppers were more likely to buy when offered 6 jams rather than 24. When researchers pooled many studies, the average effect was close to zero, though overload does seem to appear when choices are complex, hard to compare, or people do not know what they want. More options are not automatically bad, but confusing ones can be.",
+    "claims": [
+      {
+        "claim": "Iyengar & Lepper: more purchases with 6 vs 24 or 30 options.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/0022-3514.79.6.995"
+        ]
+      },
+      {
+        "claim": "Scheibehenne et al. (2010): mean effect virtually zero.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1086/651235"
+        ]
+      },
+      {
+        "claim": "Chernev et al. (2015): significant when moderators included.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1016/j.jcps.2014.08.002"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "HEU-09",
+      "NEU-07",
+      "TIM-09"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Decoy effect in the field",
+    "display_name": "The decoy option",
+    "original": {
+      "apa": "Huber, J., Payne, J. W., & Puto, C. (1982). Adding Asymmetrically Dominated Alternatives: Violations of Regularity and the Similarity Hypothesis. Journal of Consumer Research, 9(1), 90. https://doi.org/10.1086/208899",
+      "doi": "10.1086/208899",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Frederick, S., Lee, L., & Baskin, E. (2014). The Limits of Attraction. Journal of Marketing Research, 51(4), 487–507. https://doi.org/10.1509/jmr.12.0061",
+        "doi": "10.1509/jmr.12.0061",
+        "design": "Series of studies with experienced or perceptually represented products",
+        "result": "Attraction effect typically absent when products are experienced or any attribute is shown perceptually (e.g., photos); authors question practical significance.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Yang, S., & Lynn, M. (2014). More Evidence Challenging the Robustness and Usefulness of the Attraction Effect. Journal of Marketing Research, 51(4), 508–513. https://doi.org/10.1509/jmr.14.0020",
+        "doi": "10.1509/jmr.14.0020",
+        "design": "91 attempts across 23 product classes",
+        "result": "Only 11 reliable effects; effects at chance levels with verbal or pictorial descriptions.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Huber, J., Payne, J. W., & Puto, C. P. (2014). Let's be Honest about the Attraction Effect. Journal of Marketing Research, 51(4), 520–525. https://doi.org/10.1509/jmr.14.0208",
+        "doi": "10.1509/jmr.14.0208",
+        "design": "Commentary by the original authors",
+        "result": "Argue the effect remains robust when original conditions are replicated, and discuss moderators.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "contested",
+    "plain_summary": "Adding a clearly worse \"decoy\" option can make a similar option look better in lab studies with neat number tables. When products are shown with pictures or tasted for real, the effect often vanishes. It is real in tidy comparisons but much weaker in everyday shopping than often claimed.",
+    "claims": [
+      {
+        "claim": "Huber et al. (1982): adding an asymmetrically dominated alternative can increase choice of the dominating item.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1086/208899"
+        ]
+      },
+      {
+        "claim": "Frederick et al. (2014): effect restricted to stylized numeric representations.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1509/jmr.12.0061"
+        ]
+      },
+      {
+        "claim": "Yang & Lynn (2014): 11 reliable effects in 91 attempts.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1509/jmr.14.0020"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "HEU-07"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Zeigarnik memory effect",
+    "display_name": "Remembering unfinished tasks",
+    "original": {
+      "apa": "Zeigarnik, B. (1927). Das Behalten erledigter und unerledigter Handlungen. Psychologische Forschung, 9(1), 1–85. https://doi.org/10.1007/bf02409755",
+      "doi": "10.1007/bf02409755",
+      "retracted": false,
+      "verified_by_tool": true,
+      "note": "Crossref registers this DOI under K. Lewin's series title \"Untersuchungen zur Handlungs- und Affektpsychologie\" (Zeigarnik's paper is part III of Lewin's series). Volume/pages from oa.py; attribution to Zeigarnik is unverified-memory and needs a human check."
+    },
+    "evidence": [
+      {
+        "apa": "Ghibellini, R., & Meier, B. (2025). Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications, 12(1). https://doi.org/10.1057/s41599-025-05000-w",
+        "doi": "10.1057/s41599-025-05000-w",
+        "design": "Meta-analysis of Zeigarnik (recall) and Ovsiankina (resumption) effects",
+        "result": "No memory advantage for unfinished tasks, but a general tendency to resume interrupted tasks.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "The popular claim that we remember unfinished tasks better than finished ones has been hard to replicate, and a 2025 review of the research found no general memory advantage. What does hold up is a tendency to want to go back and finish what was interrupted. Cliffhangers may pull you back, but not because you remember them better.",
+    "claims": [
+      {
+        "claim": "Ghibellini & Meier (2025): no memory advantage; general tendency to resume.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1057/s41599-025-05000-w"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 dated Ghibellini & Meier to 2023; the meta-analysis was published in 2025 (Humanities and Social Sciences Communications)."
+    ],
+    "related_principle_ids": [
+      "MOT-05"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Hungry judges / decision fatigue",
+    "display_name": "Hungry judges",
+    "original": {
+      "apa": "Danziger, S., Levav, J., & Avnaim-Pesso, L. (2011). Extraneous factors in judicial decisions. Proceedings of the National Academy of Sciences, 108(17), 6889–6892. https://doi.org/10.1073/pnas.1018033108",
+      "doi": "10.1073/pnas.1018033108",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Weinshall-Margel, K., & Shapard, J. (2011). Overlooked factors in the analysis of parole decisions. Proceedings of the National Academy of Sciences, 108(42). https://doi.org/10.1073/pnas.1110910108",
+        "doi": "10.1073/pnas.1110910108",
+        "design": "Letter: reanalysis pointing to case ordering (Weinshall-Margel & Shapard, 2011)",
+        "result": "Argued unrepresented prisoners' cases tended to come last in sessions, confounding the order effect.",
+        "provenance": "unverified-memory",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "oa.py returned an unrelated abstract for this DOI; content from memory."
+      },
+      {
+        "apa": "Glöckner, A. (2016). The irrational hungry judge effect revisited: Simulations reveal that the magnitude of the effect is overestimated. Judgment and Decision Making, 11(6), 601–610. https://doi.org/10.1017/s1930297500004812",
+        "doi": "10.1017/s1930297500004812",
+        "design": "Simulation study",
+        "result": "The order effect can be produced by a rational judge who avoids starting long (favourable) cases just before a break; magnitude overestimated.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "contested",
+    "plain_summary": "A widely shared study claimed parole judges grant far fewer requests just before lunch, as if hunger drove justice. Critics showed the pattern could come from how cases were scheduled and how long favourable rulings take. It is a weak basis for claims about \"decision fatigue\".",
+    "claims": [
+      {
+        "claim": "Danziger et al.: favourable rulings drop from ≈65% to nearly zero within sessions and return after breaks.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.1018033108"
+        ]
+      },
+      {
+        "claim": "Glöckner (2016): statistical artifact can explain the pattern.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1017/s1930297500004812"
+        ]
+      },
+      {
+        "claim": "Weinshall-Margel & Shapard (2011): case-ordering confound.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1073/pnas.1110910108"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "EMO-16",
+      "MOT-23"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Scarcity mindset IQ drop",
+    "display_name": "Money worries drain brainpower",
+    "original": {
+      "apa": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty Impedes Cognitive Function. Science, 341(6149), 976–980. https://doi.org/10.1126/science.1238041",
+      "doi": "10.1126/science.1238041",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., . . . Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44). https://doi.org/10.1073/pnas.2103313118",
+        "doi": "10.1073/pnas.2103313118",
+        "design": "Empirical audit: replications of 20 scarcity studies",
+        "result": "Considerable variability: some strong successes and other undeniable failures; no single replication rate assigned.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "A correction was issued (10.1073/pnas.2217321119); a rebuttal preprint by Shah, Zhao, Mullainathan et al. (2022) disputes the audit (not checked as peer-reviewed)."
+      }
+    ],
+    "status": "contested",
+    "plain_summary": "A 2013 study suggested that thinking about money troubles temporarily lowers poorer people's thinking performance. A later project re-ran 20 studies from this research area and found a mixed picture: some held up, others clearly did not. Financial stress plausibly takes a mental toll, but the size and reach of the effect are still debated.",
+    "claims": [
+      {
+        "claim": "Mani et al. (2013): finance prompts reduced cognitive performance among poor participants; farmers performed worse before harvest.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1126/science.1238041"
+        ]
+      },
+      {
+        "claim": "O'Donnell et al. (2021): mixed results across 20 replications.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.2103313118"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 described O'Donnell et al. (2021) as a \"partial failure\" of Mani et al.; the audit replicated studies citing the scarcity literature (not specifically the Mani IQ result) and found variable replicability. Whether the Mani IQ result itself was replicated is unverified here."
+    ],
+    "related_principle_ids": [
+      "MOT-22"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Oxytocin trust",
+    "display_name": "The \"trust hormone\"",
+    "original": {
+      "apa": "Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., & Fehr, E. (2005). Oxytocin increases trust in humans. Nature, 435(7042), 673–676. https://doi.org/10.1038/nature03701",
+      "doi": "10.1038/nature03701",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Nave, G., Camerer, C., & McCullough, M. (2015). Does Oxytocin Increase Trust in Humans? A Critical Review of Research. Perspectives on Psychological Science, 10(6), 772–789. https://doi.org/10.1177/1745691615600138",
+        "doi": "10.1177/1745691615600138",
+        "design": "Critical review",
+        "result": "The simplest finding linking intranasal oxytocin to higher trust has not replicated well; cumulative evidence not robust.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Declerck, C. H., Boone, C., Pauwels, L., Vogt, B., & Fehr, E. (2020). A registered replication study on oxytocin and trust. Nature Human Behaviour, 4(6), 646–655. https://doi.org/10.1038/s41562-020-0878-x",
+        "doi": "10.1038/s41562-020-0878-x",
+        "design": "Registered replication study",
+        "result": "Reported no overall effect of intranasal oxytocin on trust.",
+        "provenance": "unverified-memory",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Abstract not returned by oa.py."
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "A 2005 study made oxytocin famous as the \"trust hormone\" after a nasal spray seemed to make people trust strangers with money. Later reviews and a registered replication did not find reliable effects. Claims that marketing can \"release oxytocin\" to build trust have no solid basis.",
+    "claims": [
+      {
+        "claim": "Kosfeld et al. (2005) reported oxytocin increased trust in an investment game.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1038/nature03701"
+        ]
+      },
+      {
+        "claim": "Nave et al. (2015): intranasal OT–trust finding has not replicated well.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/1745691615600138"
+        ]
+      },
+      {
+        "claim": "Declerck et al. (2020) registered replication found no main effect.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1038/s41562-020-0878-x"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "NEU-09"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Red enhances attraction",
+    "display_name": "Wearing red makes you more attractive",
+    "original": {
+      "apa": "Elliot, A. J., & Niesta, D. (2008). Romantic red: Red enhances men's attraction to women. Journal of Personality and Social Psychology, 95(5), 1150–1164. https://doi.org/10.1037/0022-3514.95.5.1150",
+      "doi": "10.1037/0022-3514.95.5.1150",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Lehmann, G. K., & Calin-Jageman, R. J. (2017). Is red really romantic? A replication of Elliot & Niesta (2008). Social Psychology, 48(3), 174–183. https://doi.org/10.1027/1864-9335/a000296",
+        "doi": "10.1027/1864-9335/a000296",
+        "design": "Preregistered replication, online and in-person",
+        "result": "Very weak effect for men (d = 0.09, CI [-0.17, 0.34], N = 242); for women d = -0.09.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Lehmann, G. K., Elliot, A. J., & Calin-Jageman, R. J. (2018). Meta-Analysis of the Effect of Red on Perceived Attractiveness. Evolutionary Psychology, 16(4). https://doi.org/10.1177/1474704918802412",
+        "doi": "10.1177/1474704918802412",
+        "design": "Meta-analysis (co-authored by the original author)",
+        "result": "Men rating women: d = 0.26 [0.12, 0.40] with I² = 89% and equivocal bias tests; effects may have declined over time and be smaller in preregistered studies.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "contested",
+    "plain_summary": "A 2008 study found men rated women as more attractive when shown in red. A careful replication found almost no effect, while a pooled analysis found a small effect that varies a lot and seems to shrink in newer, pre-planned studies. Red is no reliable attraction trick.",
+    "claims": [
+      {
+        "claim": "Elliot & Niesta (2008): red led men to view women as more attractive.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/0022-3514.95.5.1150"
+        ]
+      },
+      {
+        "claim": "Lehmann & Calin-Jageman (2017): d = 0.09 (men).",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1027/1864-9335/a000296"
+        ]
+      },
+      {
+        "claim": "Lehmann et al. (2018) meta: d = 0.26, high heterogeneity.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/1474704918802412"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 cited \"Lehmann et al., 2018\" as \"not replicated\"; that paper is a meta-analysis finding a small, heterogeneous effect. The direct failed replication is Lehmann & Calin-Jageman (2017). Status changed from D to contested."
+    ],
+    "related_principle_ids": [
+      "SEN-06"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Noun labels (\"be a voter\")",
+    "display_name": "\"Be a voter\", not \"go vote\"",
+    "original": {
+      "apa": "Bryan, C. J., Walton, G. M., Rogers, T., & Dweck, C. S. (2011). Motivating voter turnout by invoking the self. Proceedings of the National Academy of Sciences, 108(31), 12653–12656. https://doi.org/10.1073/pnas.1103343108",
+      "doi": "10.1073/pnas.1103343108",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Gerber, A. S., Huber, G. A., Biggers, D. R., & Hendry, D. J. (2016). A field experiment shows that subtle linguistic cues might not affect voter behavior. Proceedings of the National Academy of Sciences, 113(26), 7112–7117. https://doi.org/10.1073/pnas.1513727113",
+        "doi": "10.1073/pnas.1513727113",
+        "design": "Large-scale field experiment replicating and extending the design",
+        "result": "No significant noun-vs-verb difference in turnout (point estimate ≈ 0), vs 11–14 points originally; both less effective than a basic mobilization message.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "A study found that asking people about \"being a voter\" rather than \"voting\" raised turnout. A much larger field experiment found no difference at all. Identity wording is appealing but not a proven lever.",
+    "claims": [
+      {
+        "claim": "Bryan et al. (2011): identity phrasing increased registration interest and turnout.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.1103343108"
+        ]
+      },
+      {
+        "claim": "Gerber et al. (2016): no significant difference; point estimate ≈ zero.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.1513727113"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 status \"C/D\"; a large preregistered-scale field replication failed, so \"failed replication\" fits better."
+    ],
+    "related_principle_ids": [
+      "SOC-13",
+      "SOC-12"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Hotel towel social norms",
+    "display_name": "\"Most guests reuse their towels\"",
+    "original": {
+      "apa": "Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A Room with a Viewpoint: Using Social Norms to Motivate Environmental Conservation in Hotels. Journal of Consumer Research, 35(3), 472–482. https://doi.org/10.1086/586910",
+      "doi": "10.1086/586910",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Bohner, G., & Schlüter, L. E. (2014). A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests' Towel Reuse Behavior. PLoS ONE, 9(8), e104086. https://doi.org/10.1371/journal.pone.0104086",
+        "doi": "10.1371/journal.pone.0104086",
+        "design": "Two field replications in German hotels (N = 724; N = 204)",
+        "result": "Both standard and norm messages raised reuse vs no message, but norm messages were not more effective than the standard message; proximity effects inconsistent.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Scheibehenne, B., Jamil, T., & Wagenmakers, E. (2016). Bayesian evidence synthesis can reconcile seemingly inconsistent results: The case of hotel towel reuse. Psychological Science, 27(7), 1043–1046. https://doi.org/10.1177/0956797616644081",
+        "doi": "10.1177/0956797616644081",
+        "design": "Bayesian evidence synthesis of original and replication studies",
+        "result": "Argues the studies can be reconciled into overall modest support (abstract not returned).",
+        "provenance": "unverified-memory",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Abstract not returned by oa.py."
+      }
+    ],
+    "status": "contested",
+    "plain_summary": "Hotel signs saying \"most guests reuse their towels\" beat standard green messages in the original US study. A German replication found any sign helped, but the \"most guests\" wording was no better than the standard appeal. Social norms can work, but a particular script is not guaranteed to.",
+    "claims": [
+      {
+        "claim": "Goldstein et al. (2008): descriptive-norm appeals outperformed environmental appeal; provincial norms strongest.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1086/586910"
+        ]
+      },
+      {
+        "claim": "Bohner & Schlüter (2014): norm messages not more effective than standard message.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1371/journal.pone.0104086"
+        ]
+      },
+      {
+        "claim": "Scheibehenne et al. (2016) Bayesian synthesis reconciles results.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1177/0956797616644081"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "SOC-01",
+      "INF-03"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Nudge effectiveness overall",
+    "display_name": "How well do nudges really work?",
+    "original": {
+      "apa": "Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T. (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(1). https://doi.org/10.1073/pnas.2107346118",
+      "doi": "10.1073/pnas.2107346118",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Maier, M., Bartoš, F., Stanley, T. D., Shanks, D. R., Harris, A. J. L., & Wagenmakers, E. (2022). No evidence for nudging after adjusting for publication bias. Proceedings of the National Academy of Sciences, 119(31). https://doi.org/10.1073/pnas.2200300119",
+        "doi": "10.1073/pnas.2200300119",
+        "design": "Re-analysis of Mertens et al. with publication-bias correction (letter)",
+        "result": "Title: no evidence for nudging after adjusting for publication bias.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Only the title was returned as abstract."
+      },
+      {
+        "apa": "DellaVigna, S., & Linos, E. (2022). RCTs to Scale: Comprehensive Evidence From Two Nudge Units. Econometrica, 90(1), 81–116. https://doi.org/10.3982/ecta18709",
+        "doi": "10.3982/ecta18709",
+        "design": "126 RCTs from two US nudge units (23 million people) vs academic trials",
+        "result": "Academic journals: 8.7 pp average effect; nudge units: 1.4 pp (8.0% increase); selective publication explains ~70% of the gap.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Proceedings of the National Academy of Sciences. (2022). Correction for Mertens et al., The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(19). https://doi.org/10.1073/pnas.2204059119",
+        "doi": "10.1073/pnas.2204059119",
+        "design": "Correction to Mertens et al. (2022)",
+        "result": "Meta-analysis included four observations from the retracted Shu et al. (2012) and some coding errors.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "small effect",
+    "plain_summary": "A big 2022 review suggested nudges have a moderate effect on behaviour. Re-analyses that adjust for unpublished null results find much smaller, possibly zero, average effects, and real-world government trials average about a 1.4 percentage-point improvement. Nudges can help, but usually modestly, so test before assuming they work.",
+    "claims": [
+      {
+        "claim": "Mertens et al. (2022), as currently returned (post-correction), reports an overall effect of d = 0.45 (95% CI [0.39, 0.52]).",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.2107346118"
+        ]
+      },
+      {
+        "claim": "Mertens et al. was corrected because it included four observations from the retracted Shu et al. (2012).",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.2204059119"
+        ]
+      },
+      {
+        "claim": "DellaVigna & Linos (2022): 1.4 pp in nudge units vs 8.7 pp in academic papers.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.3982/ecta18709"
+        ]
+      },
+      {
+        "claim": "Maier et al. (2022): no evidence for nudging after bias adjustment.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1073/pnas.2200300119"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 quoted Mertens d = 0.43; the abstract returned now shows d = 0.45 [0.39, 0.52] (the oa.py abstract is truncated at the start, so a human should confirm; 0.43 is likely the pre-correction figure — unverified)."
+    ],
+    "related_principle_ids": [
+      "CHO-20",
+      "CHO-01"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Heavy clipboards / weight = importance",
+    "display_name": "Heavy things feel more important",
+    "original": {
+      "apa": "Ackerman, J. M., Nocera, C. C., & Bargh, J. A. (2010). Incidental Haptic Sensations Influence Social Judgments and Decisions. Science, 328(5986), 1712–1715. https://doi.org/10.1126/science.1189993",
+      "doi": "10.1126/science.1189993",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Rabelo, A. L. A., Keller, V. N., Pilati, R., & Wicherts, J. M. (2015). No Effect of Weight on Judgments of Importance in the Moral Domain and Evidence of Publication Bias from a Meta-Analysis. PLOS ONE, 10(8), e0134808. https://doi.org/10.1371/journal.pone.0134808",
+        "doi": "10.1371/journal.pone.0134808",
+        "design": "Three experiments incl. replication of two seminal studies, plus meta-analysis",
+        "result": "No significant effects; meta-analysis shows evidence of publication bias.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Beek, T. F., Matzke, D., Pinto, Y., Rotteveel, M., Gierholz, A., Selker, R., Sasiadek, A., Steingroever, H., Jostmann, N., & Wagenmakers, E. (2017). Incidental Haptic Sensations May Not Influence Social Judgments: A Purely Confirmatory Replication Attempt of Study 1 by Ackerman, Nocera, &amp; Bargh (2010). https://doi.org/10.31234/osf.io/2avns",
+        "doi": "10.31234/osf.io/2avns",
+        "design": "Preregistered replication of Ackerman et al. Study 1 (preprint, not peer-reviewed)",
+        "result": "Failed to replicate; Bayes factors favoured no difference between heavy and light clipboards.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true,
+        "note": "Preprint (posted-content); weaker source tier."
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "Studies suggested that holding a heavy clipboard made people judge things as more important. Later attempts, including a pre-registered repeat of the original, found no effect and signs that only positive results had been published. Heavier packaging or menus are not a proven way to signal value.",
+    "claims": [
+      {
+        "claim": "Ackerman et al. (2010): heavy clipboards made candidates seem more important.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1126/science.1189993"
+        ]
+      },
+      {
+        "claim": "Rabelo et al. (2015): no effects; publication bias in meta-analysis.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1371/journal.pone.0134808"
+        ]
+      },
+      {
+        "claim": "Beek et al. (2017 preprint): failed preregistered replication.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.31234/osf.io/2avns"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "v0.1 gave no sources (\"weak or failed replications\"); sources now added."
+    ],
+    "related_principle_ids": [
+      "SEN-05"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Unconscious thought advantage",
+    "display_name": "\"Sleep on it\" for complex choices",
+    "original": {
+      "apa": "Dijksterhuis, A., Bos, M. W., Nordgren, L. F., & van Baaren, R. B. (2006). On Making the Right Choice: The Deliberation-Without-Attention Effect. Science, 311(5763), 1005–1007. https://doi.org/10.1126/science.1121629",
+      "doi": "10.1126/science.1121629",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Nieuwenstein, M. R., Wierenga, T., Morey, R. D., Wicherts, J. M., Blom, T. N., Wagenmakers, E., & van Rijn, H. (2015). On making the right choice: A meta-analysis and large-scale replication attempt of the unconscious thought advantage. Judgment and Decision Making, 10(1), 1–17. https://doi.org/10.1017/s1930297500003144",
+        "doi": "10.1017/s1930297500003144",
+        "design": "Meta-analysis plus large-scale replication (N = 399) under optimal conditions",
+        "result": "No evidence for the unconscious thought advantage; earlier reports confined to underpowered studies.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Nieuwenstein, M., & van Rijn, H. (2012). The unconscious thought advantage: Further replication failures from a search for confirmatory evidence. Judgment and Decision Making, 7(6), 779–798. https://doi.org/10.1017/s1930297500003338",
+        "doi": "10.1017/s1930297500003338",
+        "design": "Series of replication experiments",
+        "result": "Failed to replicate; only a conscious-thought advantage emerged under higher complexity.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "A 2006 study claimed people made better complex purchases, like cars, after being distracted instead of thinking carefully. Larger tests and a pooled analysis found no such advantage. Taking a break is fine, but distraction does not beat careful thought.",
+    "claims": [
+      {
+        "claim": "Dijksterhuis et al. (2006): complex purchases viewed more favourably after deliberation without attention.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1126/science.1121629"
+        ]
+      },
+      {
+        "claim": "Nieuwenstein et al. (2015): no UTA in N = 399 replication; prior effects in underpowered studies.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1017/s1930297500003144"
+        ]
+      }
+    ],
+    "v01_corrections": [],
+    "related_principle_ids": [
+      "EMO-01"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Self-imposed deadlines (precommitment)",
+    "display_name": "Setting your own deadlines to beat procrastination",
+    "original": {
+      "apa": "Ariely, D., & Wertenbroch, K. (2002). Procrastination, Deadlines, and Performance: Self-Control by Precommitment. Psychological Science, 13(3), 219–224. https://doi.org/10.1111/1467-9280.00441",
+      "doi": "10.1111/1467-9280.00441",
+      "retracted": true,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Psychological Science. (2026). Retraction: Procrastination, Deadlines, and Performance: Self-Control by Precommitment. Psychological Science, 37(9), 665–665. https://doi.org/10.1177/09567976261488042",
+        "doi": "10.1177/09567976261488042",
+        "design": "Retraction notice (Psychological Science, 2026)",
+        "result": "The 2002 paper has been retracted.",
+        "provenance": "verified-abstract",
+        "retracted": true,
+        "verified_by_tool": true,
+        "note": "Notice text not returned; reason for retraction not verified here."
+      },
+      {
+        "apa": "Hyndman, K., & Bisin, A. (2026). Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”. Psychological Science, 37(8), 557–571. https://doi.org/10.1177/09567976261460772",
+        "doi": "10.1177/09567976261460772",
+        "design": "Replication of Study 2 (Hyndman & Bisin, 2026)",
+        "result": "Results did not replicate; deadline changes had negligible effects on performance metrics; evenly spaced external deadlines were not especially effective.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "retracted",
+    "plain_summary": "A well-known 2002 study by Dan Ariely and Klaus Wertenbroch suggested people pay to impose deadlines on themselves and that evenly spaced deadlines improve performance. In 2026 the paper was retracted, and an independent replication found deadline changes made little difference. Deadlines may still help some people, but this study can no longer be cited as proof.",
+    "claims": [
+      {
+        "claim": "Original claimed self-imposed costly deadlines help but are less effective than evenly spaced external deadlines.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1111/1467-9280.00441"
+        ]
+      },
+      {
+        "claim": "Paper retracted (2026 notice).",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/09567976261488042"
+        ]
+      },
+      {
+        "claim": "Hyndman & Bisin (2026) replication failed.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/09567976261460772"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "Not in v0.1 §18; added because the paper was retracted in 2026."
+    ],
+    "related_principle_ids": [
+      "TIM-03",
+      "CHO-14"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Construal level theory",
+    "display_name": "Distance makes thinking more abstract",
+    "original": {
+      "apa": "Liberman, N., & Trope, Y. (1998). The role of feasibility and desirability considerations in near and distant future decisions: A test of temporal construal theory. Journal of Personality and Social Psychology, 75(1), 5–18. https://doi.org/10.1037/0022-3514.75.1.5",
+      "doi": "10.1037/0022-3514.75.1.5",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Calderon, S., Giolla, E. M., Ask, K., Adler, S. J., Agerström, J., Akpınar, B., Albayrak, N., Alparone, F. R., Amin, S., Aquino, A., Bachet, M., Baisile, B., Bausenhart, K. M., Beylat, M., Bialobrzeska, O., Bloomfield, E. C., Boecker, L., Bonora, M., Brady, S. T., . . . Luke, T. J. (2026). Effects of Psychological Distance on Mental Abstraction: A Registered Report of Four Tests of Construal-Level Theory. Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459251401177",
+        "doi": "10.1177/25152459251401177",
+        "design": "Registered multi-lab report, 27 countries/regions (N = 11,775), four protocols",
+        "result": "Temporal d = 0.08 (original d = 0.92); spatial d = 0.04 (original 0.55); likelihood d = 0.03; social distance effect reversed then vanished after controlling a confound. Limited evidence for the theory.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      },
+      {
+        "apa": "Heo, I., & Jeon, M. (2026). Rethinking the Evaluation of Psychological Theories: A Commentary on Calderon et al.’s Registered Replication Report. Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459261440485",
+        "doi": "10.1177/25152459261440485",
+        "design": "Commentary (Heo & Jeon, 2026)",
+        "result": "Discusses design/measurement issues and how theories should be evaluated; does not report new data.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "Construal level theory says things that feel far away in time, space or social distance are thought about more abstractly. A 2026 project with nearly 12,000 people in 27 countries found effects far smaller than the originals, mostly close to zero. Marketing advice built on \"near vs far\" framing should be treated as unproven.",
+    "claims": [
+      {
+        "claim": "Liberman & Trope (1998) Study 1: distant-future activities construed at a higher level.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1037/0022-3514.75.1.5"
+        ]
+      },
+      {
+        "claim": "Calderon et al. (2026): d_temporal = 0.08 vs original 0.92; d_spatial = 0.04 vs 0.55.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1177/25152459251401177"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "Not in v0.1 §18; added from 2026 registered replication."
+    ],
+    "related_principle_ids": [
+      "TIM-04"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Choice conflict causes decision deferral",
+    "display_name": "Hard trade-offs make people put off choosing",
+    "original": {
+      "apa": "Tversky, A., & Shafir, E. (1992). Choice under Conflict: The Dynamics of Deferred Decision. Psychological Science, 3(6), 358–361. https://doi.org/10.1111/j.1467-9280.1992.tb00047.x",
+      "doi": "10.1111/j.1467-9280.1992.tb00047.x",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Evangelidis, I., Levav, J., & Simonson, I. (2023). A Reexamination of the Impact of Decision Conflict on Choice Deferral. Management Science, 69(5), 2691–2712. https://doi.org/10.1287/mnsc.2022.4484",
+        "doi": "10.1287/mnsc.2022.4484",
+        "design": "40 well-powered direct and conceptual replications (total n = 26,703)",
+        "result": "Results cast doubt on the replicability of the conflict–deferral link.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "failed replication",
+    "plain_summary": "A classic idea is that when options involve hard trade-offs, people delay deciding altogether. A 2023 project ran 40 large replications and found little support for this. Simplifying choices may still help, but \"conflict makes people walk away\" is not reliably shown.",
+    "claims": [
+      {
+        "claim": "Tversky & Shafir (1992): tendency to defer can increase when the offered set is enlarged or improved.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1111/j.1467-9280.1992.tb00047.x"
+        ]
+      },
+      {
+        "claim": "Evangelidis, Levav & Simonson (2023): 40 replications, n = 26,703, cast doubt on replicability.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1287/mnsc.2022.4484"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "Not in v0.1 §18; added."
+    ],
+    "related_principle_ids": [
+      "TIM-09",
+      "HEU-09"
+    ],
+    "checked": "2026-11-11"
+  },
+  {
+    "effect": "Identifiable victim effect",
+    "display_name": "One face moves us more than many numbers",
+    "original": {
+      "apa": "Small, D. A., Loewenstein, G., & Slovic, P. (2007). Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims. Organizational Behavior and Human Decision Processes, 102(2), 143–153. https://doi.org/10.1016/j.obhdp.2006.01.005",
+      "doi": "10.1016/j.obhdp.2006.01.005",
+      "retracted": false,
+      "verified_by_tool": true
+    },
+    "evidence": [
+      {
+        "apa": "Maier, M., Wong, Y. C., & Feldman, G. (2024). Revisiting and Rethinking the Identifiable Victim Effect: Replication and Extension of Small, Loewenstein, and Slovic (2007). Collabra: Psychology, 9(1). https://doi.org/10.1525/collabra.90203",
+        "doi": "10.1525/collabra.90203",
+        "design": "Preregistered far replication and extension of Small et al. (2007) Studies 1 and 3 (hypothetical donations), plus Bayesian re-analysis of a prior meta-analysis",
+        "result": "No support for the identifiable victim effect (ηp² = .000); re-analysis suggested publication bias. Authors note hypothetical donations differ from the original real-donation paradigm.",
+        "provenance": "verified-abstract",
+        "retracted": false,
+        "verified_by_tool": true
+      }
+    ],
+    "status": "contested",
+    "plain_summary": "Charities often feature a single named child because studies suggested people give more to one identifiable victim than to statistics. A 2024 pre-registered replication found no such effect and signs of publication bias, though it used hypothetical rather than real donations. The effect may be weaker or narrower than widely believed.",
+    "claims": [
+      {
+        "claim": "Small et al. (2007) reported greater giving to identifiable than statistical victims.",
+        "provenance": "unverified-memory",
+        "sources": [
+          "10.1016/j.obhdp.2006.01.005"
+        ]
+      },
+      {
+        "claim": "Maier, Wong & Feldman (2024): no support (ηp² = .000); hypothetical donations only.",
+        "provenance": "verified-abstract",
+        "sources": [
+          "10.1525/collabra.90203"
+        ]
+      }
+    ],
+    "v01_corrections": [
+      "Not in v0.1 §18; added. Coordinator described \"failed preregistered replications 2024\"; only one (Maier et al., Collabra, 2024) was verified here, so status is \"contested\" not \"failed replication\"."
+    ],
+    "related_principle_ids": [
+      "HEU-28",
+      "HEU-27"
+    ],
+    "checked": "2026-11-11"
+  }
+]

@@ -1,0 +1,271 @@
+{
+ "id": "PER-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Suffering for It",
+  "display_subtitle": "Why we value what we worked hard to get",
+  "scientific_name": "Effort justification",
+  "aliases": [
+   "severity of initiation",
+   "effort heuristic",
+   "justification of effort"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Persuasion",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "PER-12",
+    "name": "Cognitive dissonance",
+    "relationship": "Effort justification is a classic dissonance prediction."
+   },
+   {
+    "id": "MOT-17",
+    "name": "IKEA effect",
+    "relationship": "Valuing self-made products: related but with a different explanation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The harder something was to get, the more we tend to say we like it, possibly because admitting it wasn't worth the effort would feel bad.",
+  "plain_definition": "In a famous experiment, women who went through an embarrassing 'initiation' to join a dull discussion group rated it more favourably than those with a mild or no initiation. Dissonance theory explains this as justifying the effort. Other explanations, such as contrast effects, and the shaky state of dissonance research, mean the effect is less certain than it seems.",
+  "technical_definition": "The tendency for people who expend greater effort or suffer more to attain something to value it more highly, interpreted by dissonance theory as a means of justifying the effort (Aronson & Mills, 1959).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Dissonance theory: knowing you suffered for something that turned out to be dull creates inconsistency, which is resolved by valuing it more (Aronson & Mills, 1959). Alternative accounts exist, such as within-trial contrast (Alessandri et al., 2008, title), and effort can also be valued in its own right (Inzlicht et al., 2018).",
+  "sources": [
+   "10.1037/h0047195"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0047195",
+  "headline": "The severe initiation",
+  "who_when": "Elliot Aronson and Judson Mills, Journal of Abnormal and Social Psychology, 1959",
+  "what_they_did": "Tested whether people who go through a severe initiation to join a group like it more than those who go through a mild or no initiation.",
+  "what_they_found": [
+   "UNVERIFIED (abstract shows only the introduction): widely reported that those with a severe initiation rated a dull group discussion more favourably."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Full text needed for the result."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/0022-1031(66)90084-9",
+   "short_name": "A replication",
+   "who_when": "Gerard & Mathewson, Journal of Experimental Social Psychology, 1966",
+   "setting": "Lab",
+   "design": "Replication of the severity-of-initiation effect",
+   "finding": "UNVERIFIED (no abstract available): the title describes it as a replication.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1016/j.tics.2018.01.007",
+   "short_name": "The effort paradox",
+   "who_when": "Inzlicht, Shenhav & Olivola, Trends in Cognitive Sciences, 2018",
+   "setting": "Review",
+   "design": "Review of effort as both costly and valued",
+   "finding": "UNVERIFIED (no abstract available): the title states that effort is both costly and valued.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1016/j.jcps.2011.08.002",
+   "short_name": "The IKEA effect",
+   "who_when": "Norton, Mochon & Ariely, Journal of Consumer Psychology, 2012",
+   "setting": "Lab (IKEA boxes, origami, Lego)",
+   "design": "Four studies",
+   "finding": "People valued self-made products more, seeing amateurish creations as similar in value to experts'; the effect dissipated when creations were destroyed or not completed.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A related consumer effect; the authors frame it in terms of successful completion rather than dissonance (see MOT-17)."
+  },
+  {
+   "doi": "10.1177/25152459231213375",
+   "short_name": "Dissonance paradigms under scrutiny",
+   "who_when": "Vaidis et al., Advances in Methods and Practices in Psychological Science, 2024",
+   "setting": "39 labs",
+   "design": "Multilab replication of the induced-compliance paradigm",
+   "finding": "The core dissonance prediction was not supported, raising concerns about the robustness of classic dissonance studies.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Effort justification relies on the same theory; it has not itself been tested at scale."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A 39-lab replication of a different classic dissonance paradigm failed, raising doubts about the theory behind effort justification",
+   "doi": "10.1177/25152459231213375",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Effort leads to successful completion (for the related IKEA effect)",
+    "doi": "10.1016/j.jcps.2011.08.002",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Creations are destroyed or not completed (IKEA effect dissipated)",
+    "doi": "10.1016/j.jcps.2011.08.002",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Making customers work harder always makes them value you more.",
+   "reality": "The classic evidence is small-sample lab work; the underlying dissonance theory's flagship paradigm failed a multilab replication.",
+   "doi": [
+    "10.1037/h0047195",
+    "10.1177/25152459231213375"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Loving a dish you spent hours cooking",
+   "Valuing a membership you had to apply for"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Exclusive application processes and waitlists (illustrative; untested here)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether you value something for what it is, or for what it cost you to get."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Artificial hurdles to inflate perceived value can tip into sludge if they waste customers' time.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: defined and tested in Tier 1 (Aronson & Mills 1959; Gerard & Mathewson 1966), but both classic studies are unverified from abstracts, alternative explanations exist, no meta-analysis or modern replication was found, and the parent dissonance paradigm failed a multilab replication.",
+  "grade_for_readers": "A classic idea with thin modern evidence.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does effort justification replicate in a preregistered study?",
+   "Can it be separated from contrast and effort-valuation accounts?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0047195",
+   "tier": 1,
+   "role": "origin / classic study",
+   "status": "result unverified",
+   "apa": "Aronson, E., & Mills, J. (1959). The effect of severity of initiation on liking for a group. The Journal of Abnormal and Social Psychology, 59(2), 177–181.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0022-1031(66)90084-9",
+   "tier": 1,
+   "role": "replication",
+   "status": "finding unverified",
+   "apa": "Gerard, H. B., & Mathewson, G. C. (1966). The effects of severity of initiation on liking for a group: A replication. Journal of Experimental Social Psychology, 2(3), 278–287.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tics.2018.01.007",
+   "tier": 1,
+   "role": "review",
+   "status": "finding unverified",
+   "apa": "Inzlicht, M., Shenhav, A., & Olivola, C. Y. (2018). The Effort Paradox: Effort Is Both Costly and Valued. Trends in Cognitive Sciences, 22(4), 337–349.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3758/pbr.15.3.673",
+   "tier": 1,
+   "role": "alternative explanation",
+   "status": "no abstract; title only",
+   "apa": "ALESSANDRI, J., DARCHEVILLE, J.-C., & ZENTALL, T. R. (2008). Cognitive dissonance in children: Justification of effort or contrast?. Psychonomic Bulletin & Review, 15(3), 673–677.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2011.08.002",
+   "tier": 1,
+   "role": "related effect",
+   "apa": "Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453–460.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/25152459231213375",
+   "tier": 1,
+   "role": "related failed replication",
+   "apa": "Vaidis, D. C., Sleegers, W. W. A., van Leeuwen, F., DeMarree, K. G., Sætrevik, B., Ross, R. M., Schmidt, K., Protzko, J., Morvinski, C., Ghasemi, O., Roberts, A. J., Stone, J., Bran, A., Gourdon-Kanhukamwe, A., Gunsoy, C., Moussaoui, L. S., Smith, A. R., Nugier, A., Fayant, M.-P. ... Priolo, D. (2024). A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance. Advances in Methods and Practices in Psychological Science, 7(1).",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.tics.2018.01.007",
+   "why": "Open-access review of why we value effort"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Aronson & Mills (1959) and Gerard & Mathewson (1966) full texts",
+   "Read Inzlicht et al. (2018) and Alessandri et al. (2008) full texts",
+   "Search for a preregistered replication of effort justification",
+   "Norton et al. (2012) is co-authored by Ariely; it is not retracted per tool check, but cross-check the Ariely retraction list before use"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

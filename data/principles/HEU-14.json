@@ -1,0 +1,239 @@
+{
+ "id": "HEU-14",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Variety Trap",
+  "display_subtitle": "Why we pick more variety for later than we'd ever choose in the moment",
+  "scientific_name": "Diversification bias",
+  "aliases": [
+   "diversification bias",
+   "simultaneous-choice variety seeking",
+   "naive diversification",
+   "1/n heuristic"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice bracketing",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-09",
+    "name": "Choice overload",
+    "relationship": "Another effect of how many options are shown."
+   },
+   {
+    "id": "HEU-24",
+    "name": "Projection bias",
+    "relationship": "Mispredicting future preferences."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we choose several things at once for later, we pick more variety than we actually want when the time comes.",
+  "plain_definition": "Buying a week of yoghurts at once, people choose a mix of flavours; buying one each day, they mostly pick their favourite. The same urge to spread out shows up when people split retirement money evenly across whatever funds are offered.",
+  "technical_definition": "The tendency to choose more variety when making combined (simultaneous) choices for future consumption than when making separate choices immediately before each consumption occasion; in investment, the related tendency to allocate evenly across offered options (1/n).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Read and Loewenstein (1995) traced it to two mechanisms: 'time contraction' (treating long intervals as if they were short, so repetition feels boring) and 'choice bracketing' (treating choices framed together differently from those framed apart). Simonson (1990) added uncertainty about future preferences and a desire to simplify the decision.",
+  "sources": [
+   "10.1037/1076-898x.1.1.34",
+   "10.2307/3172842"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/3172842",
+  "headline": "Buying snacks for later",
+  "who_when": "Itamar Simonson, Journal of Marketing Research, 1990",
+  "what_they_did": "Three studies, two with real products and choices, comparing buying several items at once with buying one at a time just before each consumption occasion.",
+  "what_they_found": [
+   "Buying several items at once for later consumption produced more variety seeking than buying sequentially.",
+   "The extra variety was attributed to uncertainty about future preferences and a desire to simplify the decision."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/1076-898x.1.1.34",
+   "short_name": "Naming diversification bias",
+   "who_when": "Read & Loewenstein, JEP: Applied, 1995",
+   "setting": "Lab and field choices",
+   "design": "Series of experiments",
+   "finding": "Combined choices for future consumption contain more variety than separate choices made just before consumption; explained by time contraction and choice bracketing rather than standard utility maximisation.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains why 'build your own box' leads to flavours you won't eat."
+  },
+  {
+   "doi": "10.1257/aer.91.1.79",
+   "short_name": "Naive diversification in pensions",
+   "who_when": "Benartzi & Thaler, American Economic Review, 2001",
+   "setting": "Defined-contribution savings plans",
+   "design": "Analysis of plan menus and allocations",
+   "finding": "Some investors divide contributions evenly across the funds offered (1/n), so the share invested in stocks depends strongly on the share of stock funds in the plan.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The menu, not the investor's risk preference, can set how much goes into stocks."
+  },
+  {
+   "doi": "10.1111/j.1540-6261.2006.00854.x",
+   "short_name": "A large-sample check",
+   "who_when": "Huberman & Jiang, Journal of Finance, 2006",
+   "setting": "Over half a million participants in more than 600 401(k) plans",
+   "design": "Administrative records",
+   "finding": "Participants spread contributions evenly across the funds they use, but they use only three to four funds whatever the menu size (4 to 59), and equity allocation is not very sensitive to the fraction of equity funds offered.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Qualifies the pension evidence: people diversify naively among the few funds they pick, but menus matter less than earlier work suggested."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Records of over half a million 401(k) participants in 600+ plans: most use three to four funds, whatever the menu size (4 to 59)",
+   "doi": "10.1111/j.1540-6261.2006.00854.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Choices for several future occasions are made together (simultaneous choice)",
+    "doi": "10.2307/3172842",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Choices are framed together (choice bracketing)",
+    "doi": "10.1037/1076-898x.1.1.34",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Equity allocation in large 401(k) data was not very sensitive to the fraction of equity funds offered",
+    "doi": "10.1111/j.1540-6261.2006.00854.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Pension menus fully determine how much people put into stocks.",
+   "reality": "In data on over half a million participants, equity allocation was not very sensitive to the fraction of equity funds offered, though contributions were spread evenly across funds used.",
+   "doi": "10.1111/j.1540-6261.2006.00854.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ordering a variety pack and leaving the least-liked flavours",
+   "Filling a subscription box with things you won't use"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Variety packs and sampler boxes",
+   "'Build your box' subscriptions that ask for all choices up front"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before choosing a variety pack, ask which ones you would pick if buying just one today.",
+   "For investments, choose an allocation first, then pick funds to match it."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; relevant to pension menu design under fiduciary rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Simonson 1990 with real products; Read & Loewenstein 1995) plus field evidence on naive diversification (Benartzi & Thaler 2001), qualified by Huberman & Jiang (2006). No meta-analysis.",
+  "grade_for_readers": "Good evidence for consumer variety-seeking; the pension version is real but weaker than first claimed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: original experiments, independent replication of the pattern, pension field evidence and a large-sample qualification"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1111/j.1540-6261.2006.00854.x"
+  ],
+  "open_questions": [
+   "How much waste does diversification bias cause in subscription-box commerce?",
+   "Does showing past consumption data reduce it?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/3172842",
+   "apa": "Simonson, I. (1990). The Effect of Purchase Quantity and Timing on Variety-Seeking Behavior. Journal of Marketing Research, 27(2), 150.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/1076-898x.1.1.34",
+   "apa": "Read, D., & Loewenstein, G. (1995). Diversification bias: Explaining the discrepancy in variety seeking between combined and separated choices. Journal of Experimental Psychology: Applied, 1(1), 34–49.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.91.1.79",
+   "apa": "Benartzi, S., & Thaler, R. H. (2001). Naive Diversification Strategies in Defined Contribution Saving Plans. American Economic Review, 91(1), 79–98.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1540-6261.2006.00854.x",
+   "apa": "HUBERMAN, G., & JIANG, W. (2006). Offering versus Choice in 401(k) Plans: Equity Exposure and Number of Funds. The Journal of Finance, 61(2), 763–801.",
+   "tier": 1,
+   "role": "critique / field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/1076-898x.1.1.34",
+   "why": "The paper that named the bias"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Read & Loewenstein (1995) full text for the Halloween candy field study (from memory; not in abstract)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

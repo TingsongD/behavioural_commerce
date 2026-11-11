@@ -1,0 +1,295 @@
+{
+ "id": "HEU-17",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Easy Feels True",
+  "display_subtitle": "Why simple fonts, names and layouts win us over",
+  "scientific_name": "Processing fluency",
+  "aliases": [
+   "fluency",
+   "perceptual fluency",
+   "conceptual fluency",
+   "linguistic fluency",
+   "disfluency"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Familiarity and fluency",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-15",
+    "name": "Mere exposure",
+    "relationship": "Repetition increases fluency."
+   },
+   {
+    "id": "HEU-16",
+    "name": "Illusory truth",
+    "relationship": "Fluency makes claims feel true."
+   },
+   {
+    "id": "HEU-18",
+    "name": "Preference fluency",
+    "relationship": "Fluency in forming a preference."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When something is easy to read, say or picture, we tend to like it more and believe it more.",
+  "plain_definition": "The feeling of ease when we process information, a clear font, a pronounceable name, a familiar picture, gets mistaken for a signal that something is good, true or familiar.",
+  "technical_definition": "The subjective ease of processing information (perceptual, conceptual or linguistic), which serves as a metacognitive cue for judgments of truth, liking, familiarity and value.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Usually, things we've seen before or that make sense are easier to process, so ease is a reasonable cue. Reber, Schwarz and Winkielman (2004) proposed that aesthetic pleasure itself depends on how fluently we process an object.",
+  "sources": [
+   "10.1207/s15327957pspr0804_3",
+   "10.1177/1088868309341564"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1073/pnas.0601071103",
+  "headline": "Easy-to-say stock names",
+  "who_when": "Adam Alter and Daniel Oppenheimer, PNAS, 2006",
+  "what_they_did": "A lab study and two analyses of real stock-market data comparing shares with fluent and disfluent names.",
+  "what_they_found": [
+   "Fluently named stocks outperformed disfluently named stocks in the short term.",
+   "In one study, $1,000 invested in fluently named shares yielded $112 more after one day of trading than disfluently named shares."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1088868309341564",
+   "short_name": "Uniting the tribes of fluency",
+   "who_when": "Alter & Oppenheimer, Personality and Social Psychology Review, 2009",
+   "setting": "Review",
+   "design": "Comprehensive review",
+   "finding": "Different kinds of fluency (semantic priming, visual clarity, phonological simplicity) produce remarkably similar judgments, such as greater perceived truth.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Fluency is a general cue, not one trick."
+  },
+  {
+   "doi": "10.1509/jmkr.41.2.151.28665",
+   "short_name": "Fluency and brand attitudes",
+   "who_when": "Lee & Labroo, Journal of Marketing Research, 2004",
+   "setting": "Advertising and brand evaluation",
+   "design": "Three experiments",
+   "finding": "When a product came to mind more readily (e.g. a beer in an ad of a man entering a bar, or ketchup after a mayonnaise ad), participants liked it more.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Context that makes a product easy to think of improves attitudes."
+  },
+  {
+   "doi": "10.1037/xge0000049",
+   "short_name": "Disfluent fonts don't help",
+   "who_when": "Meyer, Frederick, Burnham et al., JEP: General, 2015",
+   "setting": "Math reasoning problems",
+   "design": "Pooled original experiment with 16 replication attempts",
+   "finding": "No effect of hard-to-read fonts on solution rates under any condition examined.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The popular 'ugly fonts make you think harder' claim failed to replicate."
+  },
+  {
+   "doi": "10.1093/jcr/ucaf062",
+   "short_name": "Disfluency in consumer choice",
+   "who_when": "Mohsenin & Munz, Journal of Consumer Research, 2026",
+   "setting": "Consumer choices",
+   "design": "11 preregistered experiments (N = 9,042)",
+   "finding": "Perceptual disfluency in marketing materials led consumers to rely on intuitively appealing information, such as a familiar brand, a preferred country of origin or a recommendation, rather than numeric specifications.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Messy design can push shoppers toward brands and away from specs."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "$1,000 invested in fluently named stocks earned $112 more after one day than disfluently named stocks (one study)",
+   "doi": "10.1073/pnas.0601071103",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Pooling an original study with 16 replications found no benefit of disfluent fonts for reasoning",
+   "doi": "10.1037/xge0000049",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "11 preregistered experiments (N = 9,042) link disfluent marketing materials to more intuitive, brand-led choices",
+   "doi": "10.1093/jcr/ucaf062",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "A product is primed by a related context (conceptual fluency)",
+    "doi": "10.1509/jmkr.41.2.151.28665",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Disfluency does not reliably trigger more analytic reasoning",
+    "doi": "10.1037/xge0000049",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Hard-to-read fonts make people think more carefully.",
+   "reality": "Pooling the original study with 16 replication attempts found no effect on problem solving.",
+   "doi": "10.1037/xge0000049",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Disfluent design makes shoppers more careful.",
+   "reality": "In 11 preregistered experiments, perceptual disfluency during choices made consumers rely more on intuitive cues like brand, not on specifications.",
+   "doi": "10.1093/jcr/ucaf062",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Trusting a product with an easy-to-pronounce name",
+   "Finding a clean website more trustworthy"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Readable fonts and simple product names",
+   "Clean layouts",
+   "Ads that place a product in a predictive context (Lee & Labroo 2004)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Don't confuse 'easy to read' with 'true' or 'good'.",
+   "Look up the specs when a page is designed to make the brand the easy cue."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful design practice; deliberately hard-to-read terms and conditions are a separate concern (sludge).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies, including commerce experiments (Lee & Labroo 2004; Mohsenin & Munz 2026, preregistered) and field stock data (Alter & Oppenheimer 2006); the disfluency-improves-reasoning branch failed to replicate (Meyer et al. 2015). No meta-analysis located.",
+  "grade_for_readers": "Good evidence that ease feels good and true; the claim that difficulty sharpens thinking did not hold up.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: reviews, commerce experiments, field stock data, failed disfluency replication"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1037/xge0000049"
+  ],
+  "open_questions": [
+   "Is there a meta-analysis of fluency effects on liking and truth?",
+   "Does the stock-name effect persist in later data?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1207/s15327957pspr0804_3",
+   "apa": "Reber, R., Schwarz, N., & Winkielman, P. (2004). Processing Fluency and Aesthetic Pleasure: Is Beauty in the Perceiver's Processing Experience? Personality and Social Psychology Review, 8(4), 364–382.",
+   "tier": 1,
+   "role": "origin / review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.0601071103",
+   "apa": "Alter, A. L., & Oppenheimer, D. M. (2006). Predicting short-term stock fluctuations by using processing fluency. Proceedings of the National Academy of Sciences, 103(24), 9369–9372.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1088868309341564",
+   "apa": "Alter, A. L., & Oppenheimer, D. M. (2009). Uniting the Tribes of Fluency to Form a Metacognitive Nation. Personality and Social Psychology Review, 13(3), 219–235.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.41.2.151.28665",
+   "apa": "Lee, A. Y., & Labroo, A. A. (2004). The Effect of Conceptual and Perceptual Fluency on Brand Evaluation. Journal of Marketing Research, 41(2), 151–165.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0096-3445.136.4.569",
+   "apa": "Alter, A. L., Oppenheimer, D. M., Epley, N., & Eyre, R. N. (2007). Overcoming intuition: Metacognitive difficulty activates analytic reasoning. Journal of Experimental Psychology: General, 136(4), 569–576.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "disfluency-reasoning finding not replicated (see Meyer et al. 2015)"
+  },
+  {
+   "doi": "10.1037/xge0000049",
+   "apa": "Meyer, A., Frederick, S., Burnham, T. C., Pinto, J. D. G., Boyer, T. W., Ball, L. J., Pennycook, G., Ackerman, R., Thompson, V. A., & Schuldt, J. P. (2015). Disfluent fonts don’t help people solve math problems. Journal of Experimental Psychology: General, 144(2), e16–e30.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucaf062",
+   "apa": "Mohsenin, S., & Munz, K. P. (2026). How Perceptual Disfluency Affects Consumer Choices. Journal of Consumer Research, 53(3), 535–559.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/jcr/ucaf062",
+   "why": "Open-access, large preregistered consumer study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a meta-analysis of processing-fluency effects (none located this session)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "id": "EMO-61",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Spend It on Someone Else",
+  "display_subtitle": "Why giving money away can feel better than treating yourself",
+  "scientific_name": "Prosocial spending effect",
+  "aliases": [
+   "prosocial spending",
+   "spending on others",
+   "giving promotes happiness",
+   "warm glow of giving (spending)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Emotion & feeling",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "EMO-09",
+    "name": "Experiential vs material purchases",
+    "relationship": "Another finding about which spending makes us happier."
+   },
+   {
+    "id": "SOC-24",
+    "name": "Gift-giving",
+    "relationship": "Gifts are a common form of prosocial spending."
+   },
+   {
+    "id": "SOC-60",
+    "name": "Cause-related marketing",
+    "relationship": "Brands borrow the good feeling of giving."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Spending money on other people tends to make us a little happier than spending the same money on ourselves.",
+  "plain_definition": "Most of us expect treating ourselves to feel best. But studies around the world suggest that buying something for someone else, or giving to charity, tends to lift our mood more. The boost is real but modest, and it is bigger when the giving is freely chosen and we can see the difference it makes.",
+  "technical_definition": "Causal and correlational evidence that allocating money to others (gifts, charity) increases the spender's happiness relative to personal spending; preregistered tests show positive but small and method-dependent effects.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Helping others may be emotionally rewarding in a way that runs deep in human nature (Aknin et al., 2013). The benefits are most likely when people have some choice about whether or how to give and understand how their generosity makes a difference (Aknin, Dunn & Whillans, 2022).",
+  "sources": [
+   "10.1037/a0031578",
+   "10.1177/09637214221121100"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.1150952",
+  "headline": "Money and happiness",
+  "who_when": "Elizabeth Dunn, Lara Aknin and Michael Norton, Science, 2008",
+  "what_they_did": "A nationally representative survey, a field study of how employees spent a windfall bonus, and an experiment assigning people to spend money on themselves or others.",
+  "what_they_found": [
+   "Spending more income on others predicted greater happiness cross-sectionally and longitudinally.",
+   "Participants randomly assigned to spend money on others were happier than those assigned to spend it on themselves."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample sizes and effect sizes (the experiment's original N is reported as 46 in Kim et al., 2022)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/pspa0000191",
+   "short_name": "The registered replication",
+   "who_when": "Aknin, Dunn, Proulx, Lok & Norton, Journal of Personality and Social Psychology, 2020",
+   "setting": "Students and adults",
+   "design": "Three high-powered registered replications",
+   "finding": "Experiment 1 (712 students): prosocial spending raised momentary happiness. Experiment 2 (1950 adults, recall paradigm): no difference. Experiment 3 (5,199 participants, more engaging version): prosocial memories raised happiness, but differences were small.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A model of honest self-replication: the effect holds but is smaller than first thought."
+  },
+  {
+   "doi": "10.1371/journal.pone.0272434",
+   "short_name": "An independent replication",
+   "who_when": "Kim, Adams, Diaw, Celly, Nelson & Jung, PLOS ONE, 2022",
+   "setting": "Replication of the Dunn et al. (2008) experiment",
+   "design": "Close replication (N = 133)",
+   "finding": "Using the original analysis, the replication found no significant difference, but an additional analysis with a more direct measure of happiness showed a significant effect in the original direction.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Independent evidence that is supportive but fragile."
+  },
+  {
+   "doi": "10.1037/a0031578",
+   "short_name": "Around the world",
+   "who_when": "Aknin, Barrington-Leigh, Dunn, Helliwell and colleagues, Journal of Personality and Social Psychology, 2013",
+   "setting": "Survey of 136 countries plus experiments in Canada, Uganda, India and South Africa",
+   "design": "Cross-national survey and experiments",
+   "finding": "Prosocial spending was associated with greater happiness in poor and rich countries alike; recalling prosocial spending, or buying items for charity rather than oneself, raised happiness or positive affect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Suggests the effect is not limited to wealthy Western students."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Survey data from 136 countries linked spending on others with greater happiness",
+   "doi": "10.1037/a0031578",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a registered replication with 5,199 participants, recalling prosocial spending raised happiness, but only a little",
+   "doi": "10.1037/pspa0000191",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People have some choice about whether or how to give",
+    "doi": "10.1177/09637214221121100",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "They understand how their generosity makes a difference",
+    "doi": "10.1177/09637214221121100",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People actually spend (not just recall spending) in an engaging task",
+    "doi": "10.1037/pspa0000191",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Low task engagement in recall paradigms (null result in a large registered replication)",
+    "doi": "10.1037/pspa0000191",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Giving makes you dramatically happier.",
+   "reality": "Large preregistered studies find the effect is real but small, and depends on methodological features.",
+   "doi": [
+    "10.1037/pspa0000191",
+    "10.1177/09637214221121100"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Buying a colleague a coffee",
+   "Donating a bonus instead of spending it",
+   "Gift shopping for a friend's birthday"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Gift cards and 'buy one, give one' offers that frame purchases as giving (illustrative)",
+   "Employer 'giving cards' that let staff donate (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you have a small windfall, try spending part of it on someone else and notice how it feels.",
+   "Choose causes where you can see the impact; that is when the benefit seems largest."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "No regulatory concern; marketing that borrows this effect should be truthful about donations.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supportive studies (Dunn et al. 2008; Aknin et al. 2013; Kim et al. 2022, partly supportive) and a registered replication report with two of three experiments supportive (Aknin et al. 2020). Not A: effects are small and method-dependent, no bias-corrected meta-analysis verified, and the large-scale evidence is correlational.",
+  "grade_for_readers": "Supported by large, preregistered studies, but the effect is modest.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1037/pspa0000191",
+   "10.1371/journal.pone.0272434"
+  ],
+  "open_questions": [
+   "How long does the happiness boost last?",
+   "Does it survive when giving is socially pressured, as with checkout charity requests?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.1150952",
+   "apa": "Dunn, E. W., Aknin, L. B., & Norton, M. I. (2008). Spending Money on Others Promotes Happiness. Science, 319(5870), 1687–1688.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/pspa0000191",
+   "apa": "Aknin, L. B., Dunn, E. W., Proulx, J., Lok, I., & Norton, M. I. (2020). Does spending money on others promote happiness?: A registered replication report.. Journal of Personality and Social Psychology, 119(2), e15–e26.",
+   "tier": 1,
+   "role": "registered replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0272434",
+   "apa": "Kim, G., Adams, I., Diaw, M., Celly, M., Nelson, L. D., & Jung, M. H. (2022). Prosocial spending encourages happiness: A replication of the only experiment reported in Dunn, Aknin, and Norton (2008). PLOS ONE, 17(9), e0272434.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0031578",
+   "apa": "Aknin, L. B., Barrington-Leigh, C. P., Dunn, E. W., Helliwell, J. F., Burns, J., Biswas-Diener, R., Kemeza, I., Nyende, P., Ashton-James, C. E., & Norton, M. I. (2013). Prosocial spending and well-being: Cross-cultural evidence for a psychological universal.. Journal of Personality and Social Psychology, 104(4), 635–652.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/09637214221121100",
+   "apa": "Aknin, L. B., Dunn, E. W., & Whillans, A. V. (2022). The Emotional Rewards of Prosocial Spending Are Robust and Replicable in Large Samples. Current Directions in Psychological Science, 31(6), 536–545.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/sjop.12948",
+   "apa": "Chen, Y. (2023). Better to give? A systematic review of prosocial spending and happiness. Scandinavian Journal of Psychology, 64(6), 838–848.",
+   "tier": 1,
+   "role": "systematic review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/pspa0000191",
+   "why": "Open access registered replication"
+  },
+  {
+   "doi": "10.1177/09637214221121100",
+   "why": "Open access review of 15 preregistered experiments"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Dunn et al. (2008) full text for the survey and windfall-study effect sizes",
+   "Note: Aknin, Dunn & Whillans (2022) describe the preregistered evidence as 'somewhat mixed'; a second reviewer should confirm grade B vs C",
+   "Search for a bias-corrected meta-analysis of prosocial spending experiments"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

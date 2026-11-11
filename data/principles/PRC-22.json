@@ -1,0 +1,253 @@
+{
+ "id": "PRC-22",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "How Prices Look",
+  "display_subtitle": "Commas, cents and font size change how big a price feels",
+  "scientific_name": "Price presentation cues (magnitude representation effects)",
+  "aliases": [
+   "price format effects",
+   "comma effect",
+   "phonetic price effects",
+   "price font size",
+   "right-digit effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-01",
+    "name": "Charm Pricing",
+    "relationship": "Another numerical-cognition effect on prices."
+   },
+   {
+    "id": "PRC-02",
+    "name": "Round vs. precise prices",
+    "relationship": "Price format and fluency."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The same price can feel bigger or smaller depending on how it's written: with or without a comma, with or without cents, even how it sounds when you say it in your head.",
+  "plain_definition": "Our sense of a price's size isn't just about the number. Writing $1,599 instead of $1599, or adding cents, makes the price longer to say in our heads, and longer-sounding prices feel bigger. Showing a discount where the right-hand digits are small can make the saving look larger. Most of this research comes from one research team, so treat it as promising rather than settled.",
+  "technical_definition": "Price presentation cues are features of how a price is displayed (e.g. commas, cents, digit sounds, physical size relative to other cues) that change its perceived magnitude without changing its value.",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Numbers are encoded visually, verbally (how they sound) and as an analogue sense of size. Features that lengthen the verbal form (commas, cents) or create mismatches in perceived size can change magnitude judgments, without people being aware of it.",
+  "sources": [
+   "10.1016/j.jcps.2011.11.005",
+   "10.1207/s15327663jcp1501_9"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1207/s15327663jcp1501_9",
+  "headline": "Size does matter",
+  "who_when": "Keith Coulter and Robin Coulter, Journal of Consumer Psychology, 2005",
+  "what_they_did": "Three experiments on whether the 'magnitude representation' of a price matches or mismatches another related dimension.",
+  "what_they_found": [
+   "Congruent magnitude representations led to greater value perceptions, lower price judgments and higher purchase likelihood.",
+   "Consumers were not consciously aware of this influence."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jcps.2011.11.005",
+   "short_name": "Commas and cents",
+   "who_when": "Coulter, Choi & Monroe, Journal of Consumer Psychology, 2012",
+   "setting": "Lab experiments",
+   "design": "Three experiments",
+   "finding": "Including commas and cents in a written price changes how it is verbally encoded; because people link syllable length to magnitude, these formats can change perceived price magnitude.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Why '$1599' may feel cheaper than '$1,599.00'."
+  },
+  {
+   "doi": "10.1086/518526",
+   "short_name": "The right-digit effect",
+   "who_when": "Coulter & Coulter, Journal of Consumer Research, 2007",
+   "setting": "Lab experiments",
+   "design": "Four experiments on regular and sale prices",
+   "finding": "When regular and sale prices share left digits, discounts look larger when the right digits are small (below 5) than when they are large.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Small right-hand digits can make a saving look bigger."
+  },
+  {
+   "doi": "10.1086/651241",
+   "short_name": "Small sounds, big deals",
+   "who_when": "Coulter & Coulter, Journal of Consumer Research, 2010",
+   "setting": "Lab experiments, English and Chinese",
+   "design": "Studied how the sounds of numbers affect perceived discounts",
+   "finding": "Rehearsing prices with 'small' sounds led to overestimated discounts; the same prices could produce different effects in English and Chinese.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Even the sound of a number can matter."
+  },
+  {
+   "doi": "10.1016/j.ijhm.2008.06.012",
+   "short_name": "Menu price formats",
+   "who_when": "Yang, Kimes & Sessarego, International Journal of Hospitality Management, 2009",
+   "setting": "Restaurant",
+   "design": "No abstract available",
+   "finding": "UNVERIFIED (no abstract available). Often cited as finding that menus without '$' signs led to higher spending.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Do not use until the full text is checked."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Prices are mentally rehearsed (verbal encoding)",
+    "doi": "10.1086/651241",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Regular and sale prices share the same left digits",
+    "doi": "10.1086/518526",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Effects depend on language: the same prices produced opposite discount perceptions in English and Chinese",
+    "doi": "10.1086/651241",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Dropping the '$' from menus is proven to make diners spend more.",
+   "reality": "The restaurant study usually cited for this could not be verified from an abstract; the v0.1 source was a Cornell hospitality report, which is not Tier 1.",
+   "doi": "10.1016/j.ijhm.2008.06.012",
+   "provenance": "unverified-memory"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Menus showing '24' rather than '$24.00'",
+   "Electronics priced '$1599' without a comma",
+   "Sale tags with small right-hand digits"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Removing commas, cents or currency symbols",
+   "Choosing sale prices with small right-hand digits"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Read prices in full, with currency and cents, before deciding.",
+   "Work out the actual percentage discount on a calculator."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "Supporting Tier 1 lab evidence exists (Coulter & Coulter 2005, 2007, 2010; Coulter et al. 2012), but it comes mainly from one research group, with no independent replication, meta-analysis or field study verified. The v0.1 restaurant source (Cornell hospitality report) is not Tier 1 and was dropped; the related IJHM article is unverified.",
+  "grade_for_readers": "Interesting lab findings, mostly from one team; not yet confirmed independently.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory; partly non-credible source"
+   },
+   {
+    "version": "1.0",
+    "grade": "C",
+    "basis": "Tier 1 lab evidence only; Cornell report dropped"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Have independent teams replicated the comma/cents or right-digit effects?",
+   "Do format effects change real spending in shops or online?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1207/s15327663jcp1501_9",
+   "apa": "Coulter, K. S., & Coulter, R. A. (2005). Size Does Matter: The Effects of Magnitude Representation Congruency on Price Perceptions and Purchase Likelihood. Journal of Consumer Psychology, 15(1), 64–76.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2011.11.005",
+   "apa": "Coulter, K. S., Choi, P., & Monroe, K. B. (2012). Comma N' cents in pricing: The effects of auditory representation encoding on price magnitude perceptions. Journal of Consumer Psychology, 22(3), 395–407.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/518526",
+   "apa": "Coulter, K. S., & Coulter, R. A. (2007). Distortion of Price Discount Perceptions: The Right Digit Effect. Journal of Consumer Research, 34(2), 162–173.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/651241",
+   "apa": "Coulter, K. S., & Coulter, R. A. (2010). Small Sounds, Big Deals: Phonetic Symbolism Effects in Pricing. Journal of Consumer Research, 37(2), 315–328.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijhm.2008.06.012",
+   "apa": "Yang, S. S., Kimes, S. E., & Sessarego, M. M. (2009). Menu price presentation influences on consumer purchase behavior in restaurants. International Journal of Hospitality Management, 28(1), 157–160.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Yang, Kimes & Sessarego (2009, IJHM) full text before any 'no $ sign' claim; the Cornell Center for Hospitality Research report version is not Tier 1",
+   "Search for independent replications of Coulter et al. (2012) and Coulter & Coulter (2007)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

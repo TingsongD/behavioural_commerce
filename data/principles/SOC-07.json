@@ -1,0 +1,356 @@
+{
+ "id": "SOC-07",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Power of Stars",
+  "display_subtitle": "How customer reviews and ratings drive what we buy",
+  "scientific_name": "Online review and rating effects (electronic word of mouth)",
+  "aliases": [
+   "eWOM effects",
+   "online reviews and sales",
+   "star ratings",
+   "user ratings",
+   "review valence effects"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social proof and reviews",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-08",
+    "name": "Review volume vs valence",
+    "relationship": "Which part of the review signal (count or score) matters more."
+   },
+   {
+    "id": "SOC-09",
+    "name": "J-shaped review distributions",
+    "relationship": "Why the reviews we read are not a fair sample of buyers."
+   },
+   {
+    "id": "SOC-06",
+    "name": "Herding",
+    "relationship": "Ratings can snowball through social influence."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Better reviews cause more sales: half a star on Yelp can decide whether a restaurant fills up.",
+  "plain_definition": "Customer reviews and star ratings are other people's experiences, packaged up for strangers. They influence what we buy: when a product's reviews improve, its sales rise, and bad reviews can hurt more than good ones help.",
+  "technical_definition": "The causal effect of consumer-generated product evaluations (valence, volume, variance) on demand, typically estimated with cross-site differences, regression discontinuities in rounded ratings, or meta-analyses of eWOM-sales elasticities.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Reviews are a cheap source of information about quality from people with no obvious reason to lie. Consumers weight the average rating heavily, more than price or the number of ratings, and often treat it as a measure of objective quality, even though ratings agree poorly with independent quality tests.",
+  "sources": [
+   "10.1093/jcr/ucv047",
+   "10.1509/jmkr.43.3.345"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.43.3.345",
+  "headline": "Books on Amazon and Barnes & Noble",
+  "who_when": "Judith Chevalier and Dina Mayzlin, Journal of Marketing Research, 2006",
+  "what_they_did": "They compared the same books' reviews and relative sales across Amazon.com and Barnesandnoble.com, so that differences between sites could reveal the effect of reviews on sales.",
+  "what_they_found": [
+   "Reviews were overwhelmingly positive on both sites.",
+   "An improvement in a book's reviews on one site increased its relative sales there.",
+   "For most samples, one-star reviews had a bigger impact than five-star reviews.",
+   "Customers appear to read review text, not just the summary score."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Size of the effects."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1468-0297.2012.02512.x",
+   "short_name": "Half a star on Yelp",
+   "who_when": "Anderson & Magruder, Economic Journal, 2012",
+   "setting": "Restaurants on Yelp.com (San Francisco)",
+   "design": "Regression discontinuity using Yelp's rounding of ratings to the nearest half star",
+   "finding": "An extra half-star causes restaurants to sell out 19 percentage points (49%) more often, with bigger effects when other information is scarce.",
+   "quotable_numbers": [
+    {
+     "fact": "An extra half-star: 19 percentage points (49%) more likely to sell out",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A clean causal estimate: the rounding is essentially random, so the effect is due to the stars themselves."
+  },
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "short_name": "Meta-analysis of 96 studies",
+   "who_when": "Babić Rosario, Sotgiu, De Valck & Bijmolt, Journal of Marketing Research, 2016",
+   "setting": "40 platforms and 26 product categories",
+   "design": "Meta-analysis of 1,532 effect sizes",
+   "finding": "eWOM is positively correlated with sales (.091 on average). Volume has a stronger impact than valence; negative eWOM does not always hurt sales, but high variability does.",
+   "quotable_numbers": [
+    {
+     "fact": "1,532 effect sizes, average correlation with sales .091",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The effect is reliable but modest, and depends on platform and product."
+  },
+  {
+   "doi": "10.1509/jm.14.0169",
+   "short_name": "eWOM elasticity meta-analysis",
+   "who_when": "You, Vadakkepatt & Joshi, Journal of Marketing, 2015",
+   "setting": "51 studies",
+   "design": "Meta-analysis of 339 volume and 271 valence elasticities",
+   "finding": "Volume elasticity is .236 and valence elasticity .417; both are higher for privately consumed, low-trialability products in less competitive industries with reviews on independent sites.",
+   "why_it_matters_for_readers": "Reviews matter most when you can't try before you buy."
+  },
+  {
+   "doi": "10.1093/jcr/ucv047",
+   "short_name": "Navigating by the stars",
+   "who_when": "de Langhe, Fernbach & Lichtenstein, Journal of Consumer Research, 2016",
+   "setting": "1,272 products in 120 product categories",
+   "design": "Comparison of average user ratings with Consumer Reports scores and resale prices, plus consumer experiments",
+   "finding": "Average ratings agree poorly with Consumer Reports scores, often rest on too few ratings, don't predict resale value, and are higher for expensive and premium brands. Yet consumers weight them heavily.",
+   "why_it_matters_for_readers": "Stars move sales, but they are a weaker guide to quality than shoppers assume."
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2304",
+   "short_name": "Fake reviews on Yelp",
+   "who_when": "Luca & Zervas, Management Science, 2016",
+   "setting": "Restaurant reviews on Yelp",
+   "design": "Analysis of reviews flagged by Yelp's filter as suspicious",
+   "finding": "Roughly 16% of restaurant reviews were filtered; restaurants with weak reputations were more likely to commit review fraud, and competition increased unfavourable fake reviews.",
+   "why_it_matters_for_readers": "Because reviews drive sales, some businesses fake them."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "An extra half-star on Yelp makes a restaurant sell out 19 percentage points (49%) more often",
+   "doi": "10.1111/j.1468-0297.2012.02512.x",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 1,532 effect sizes from 96 studies, online word of mouth correlates with sales at .091 on average",
+   "doi": "10.1509/jmr.14.0380",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Roughly 16% of Yelp restaurant reviews were filtered as suspicious",
+   "doi": "10.1287/mnsc.2015.2304",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Across 1,272 products, average user ratings showed little convergence with Consumer Reports quality scores",
+   "doi": "10.1093/jcr/ucv047",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Alternative information is scarce",
+    "doi": "10.1111/j.1468-0297.2012.02512.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Products are privately consumed and hard to try, industries are less competitive, and reviews are on independent sites",
+    "doi": "10.1509/jm.14.0169",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Tangible goods are new to the market",
+    "doi": "10.1509/jmr.14.0380",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Reviews are negative: one-star reviews had a bigger impact than five-star reviews for most book samples",
+    "doi": "10.1509/jmkr.43.3.345",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Valence elasticities are often found insignificant in individual studies",
+    "doi": "10.1509/jm.14.0169",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Negative eWOM does not always jeopardise sales; high variability in ratings does",
+    "doi": "10.1509/jmr.14.0380",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A star rating is a good measure of product quality.",
+   "reality": "Average ratings converge poorly with Consumer Reports scores, are often based on too few ratings and are inflated for expensive and premium brands.",
+   "doi": "10.1093/jcr/ucv047",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "One extra Yelp star raises revenue by 5–9%.",
+   "reality": "This widely quoted figure comes from a working paper (Luca, SSRN), not a peer-reviewed study, and is not used here. Peer-reviewed regression-discontinuity evidence shows half a star raises sell-out rates substantially.",
+   "doi": "10.1111/j.1468-0297.2012.02512.x",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Sorting by \"highest rated\" on a shopping site",
+   "Choosing a restaurant by its Yelp or Google stars",
+   "Reading the one-star reviews first"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Asking every customer for a review",
+   "Responding publicly to negative reviews",
+   "Displaying ratings prominently on product pages and ads"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check how many ratings sit behind the average: a 4.8 from 12 people is weak evidence.",
+   "Look for independent tests where quality matters (safety, durability).",
+   "Read the most recent and the middle-rated reviews, not just the score."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "Fake, bought or selectively solicited reviews are deceptive; regulators (e.g. the US FTC and UK CMA) have rules against them. See dark-pattern entries on fake reviews.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale commerce field studies with consistent results (Chevalier & Mayzlin 2006, Amazon/Barnes & Noble sales; Anderson & Magruder 2012, Yelp regression discontinuity), supported by two meta-analyses (Babić Rosario et al. 2016; You et al. 2015). Route 1 is not claimed because bias-corrected meta-analytic estimates are not confirmed from the abstracts.",
+  "grade_for_readers": "Strong evidence that reviews change sales; much weaker evidence that ratings reflect real quality.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "meta-analyses and field studies verified; Luca (2016) working-paper figure dropped"
+   },
+   {
+    "version": "0.2 (audit 2026-11)",
+    "grade": "A",
+    "basis": "audit 2026-11: route corrected from Route 1 (bias correction unverified) to Route 2; grade unchanged"
+   }
+  ],
+  "meta_analyses": [
+   "10.1509/jmr.14.0380",
+   "10.1509/jm.14.0169",
+   "10.1016/j.jretai.2014.04.004"
+  ],
+  "replications": [
+   "10.1111/j.1468-0297.2012.02512.x"
+  ],
+  "open_questions": [
+   "How are review effects changing as AI-written and AI-summarised reviews spread?",
+   "Do shoppers adjust for the number of ratings when it is made salient?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.43.3.345",
+   "apa": "Chevalier, J. A., & Mayzlin, D. (2006). The Effect of Word of Mouth on Sales: Online Book Reviews. Journal of Marketing Research, 43(3), 345–354.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1468-0297.2012.02512.x",
+   "apa": "Anderson, M., & Magruder, J. (2012). Learning from the Crowd: Regression Discontinuity Estimates of the Effects of an Online Review Database. The Economic Journal, 122(563), 957–989.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "apa": "Babić Rosario, A., Sotgiu, F., De Valck, K., & Bijmolt, T. H. (2016). The Effect of Electronic Word of Mouth on Sales: A Meta-Analytic Review of Platform, Product, and Metric Factors. Journal of Marketing Research, 53(3), 297–318.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.14.0169",
+   "apa": "You, Y., Vadakkepatt, G. G., & Joshi, A. M. (2015). A Meta-Analysis of Electronic Word-of-Mouth Elasticity. Journal of Marketing, 79(2), 19–39.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2014.04.004",
+   "apa": "Floyd, K., Freling, R., Alhoqail, S., Cho, H. Y., & Freling, T. (2014). How Online Product Reviews Affect Retail Sales: A Meta-analysis. Journal of Retailing, 90(2), 217–232.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  },
+  {
+   "doi": "10.1093/jcr/ucv047",
+   "apa": "de Langhe, B., Fernbach, P. M., & Lichtenstein, D. R. (2016). Navigating by the Stars: Investigating the Actual and Perceived Validity of Online User Ratings. Journal of Consumer Research, 42(6), 817–833.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2304",
+   "apa": "Luca, M., & Zervas, G. (2016). Fake It Till You Make It: Reputation, Competition, and Yelp Review Fraud. Management Science, 62(12), 3412–3427.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmr.14.0380",
+   "why": "Open-access meta-analysis"
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2304",
+   "why": "Open-access study of fake reviews"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Luca (2016) Yelp revenue study is an HBS/SSRN working paper (10.2139/ssrn.1928601), not peer-reviewed: the \"1 star = 5–9% revenue\" claim from v0.1 is dropped unless a published version is found",
+   "Floyd et al. (2014) meta-analysis has no abstract: extract elasticities from full text",
+   "Check whether the meta-analyses report publication-bias corrections (needed to confirm Route 1)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

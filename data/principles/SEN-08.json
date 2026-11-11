@@ -1,0 +1,290 @@
+{
+ "id": "SEN-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Light and Warmth",
+  "display_subtitle": "Dim lights, warm rooms and what we choose",
+  "scientific_name": "Ambient lighting and temperature effects",
+  "aliases": [
+   "ambient light",
+   "lighting",
+   "ambient temperature",
+   "warmth and conformity"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-01",
+    "name": "Store atmosphere",
+    "relationship": "Lighting and temperature are atmospheric cues."
+   },
+   {
+    "id": "INF-03",
+    "name": "Social proof",
+    "relationship": "Warmth was linked to conforming with others' choices."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Studies suggest dim restaurants nudge diners toward less healthy dishes and warm rooms make us follow the crowd, but the warmth evidence sits next to some famous failed replications.",
+  "plain_definition": "The brightness and temperature of a space may shift alertness and mood, which can change what people order or whose opinion they follow.",
+  "technical_definition": "Effects of ambient light luminance and ambient temperature on consumer choice, via mechanisms such as mental alertness and perceived social closeness.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Proposed mechanisms: bright light raises mental alertness, which favours healthier choices; comfortable warmth increases feelings of social closeness, which makes others' opinions seem more valid.",
+  "sources": [
+   "10.1509/jmr.14.0115",
+   "10.1016/j.jcps.2013.09.009"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.jcps.2013.09.009",
+  "headline": "Warm rooms, herd choices",
+  "who_when": "Huang, Zhang, Hui & Wyer, Journal of Consumer Psychology, 2014",
+  "what_they_did": "Three lab experiments varying room temperature, plus an analysis of three years of racetrack betting against local temperature.",
+  "what_they_found": [
+   "Warm (vs. cool) temperatures made people rely more on others' opinions for product preferences, stock forecasts and bets.",
+   "Warmth increased perceived social closeness to other decision-makers.",
+   "At the racetrack, bets converged more on the favourite when it was warm."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Temperatures used, sample sizes and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmr.14.0115",
+   "short_name": "Dim lights, heavier orders",
+   "who_when": "Biswas, Szocs, Chacko & Wansink, Journal of Marketing Research, 2017",
+   "setting": "Multiple locations of a restaurant chain, plus lab studies",
+   "design": "Field study and experiments",
+   "finding": "Diners chose less healthy options when ambient lighting was dim rather than bright, via reduced mental alertness.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Field evidence; but see the caution on co-authorship in verification."
+  },
+  {
+   "doi": "10.1027/1864-9335/a000187",
+   "short_name": "Warmth priming fails to replicate (1)",
+   "who_when": "Lynott et al., Social Psychology, 2014",
+   "setting": "Three labs",
+   "design": "High-powered replication of Williams & Bargh (2008) Study 2",
+   "finding": "No effect of warm vs cold packs on prosocial choice in any lab or overall.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "total N = 861",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The related 'physical warmth → social warmth' idea did not replicate."
+  },
+  {
+   "doi": "10.1027/1864-9335/a000361",
+   "short_name": "Warmth priming fails to replicate (2)",
+   "who_when": "Chabris, Heck, Mandart, Benjamin & Simons, Social Psychology, 2019",
+   "setting": "Field settings",
+   "design": "Double-blind replications with triple the original samples",
+   "finding": "Near-zero effects (r = −.03 and .02) versus original r = .28 and .31; Bayesian analyses favoured no effect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "original r = .28 and .31",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "replication samples 128 and 177",
+     "provenance": "verified-abstract"
+    }
+   ]
+  },
+  {
+   "doi": "10.1016/0167-8116(94)90023-x",
+   "short_name": "Lighting in a wine store",
+   "who_when": "Areni & Kim, International Journal of Research in Marketing, 1994",
+   "setting": "Wine store",
+   "design": "Field experiment (per title)",
+   "finding": "UNVERIFIED (no abstract available). Often reported as: brighter lighting increased how many items shoppers examined, but not sales.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Three independent labs (total N = 861) found no effect of holding warm vs cold packs on prosocial choices",
+   "doi": "10.1027/1864-9335/a000187",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Original warmth-priming effects of r = .28 and .31 shrank to near zero (r = −.03 and .02) in larger double-blind replications",
+   "doi": "10.1027/1864-9335/a000361",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Warm (comfortable) ambient temperature increased conformity in lab and racetrack data",
+    "doi": "10.1016/j.jcps.2013.09.009",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Brief physical-warmth priming (hot packs, warm cups) on social judgments: failed high-powered replications",
+    "doi": [
+     "10.1027/1864-9335/a000187",
+     "10.1027/1864-9335/a000361"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Handing someone a warm drink makes them like you more.",
+   "reality": "High-powered replications found no evidence that brief physical warmth promotes interpersonal warmth.",
+   "doi": [
+    "10.1027/1864-9335/a000187",
+    "10.1027/1864-9335/a000361"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Dim lighting effects on food choice are settled.",
+   "reality": "The field evidence comes mainly from one paper co-authored by Brian Wansink, whose other work has been retracted; it needs independent replication.",
+   "doi": "10.1509/jmr.14.0115",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Candle-lit restaurants",
+   "Brightly lit supermarkets",
+   "Heated shop entrances in winter"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Adjusting lighting by time of day or zone"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Decide what to order before you sit down in a dim restaurant."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful environmental design.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting peer-reviewed evidence exists (Huang et al. 2014; Biswas et al. 2017), but each finding rests on one paper, the lighting field evidence is co-authored by an author with retracted work, and the closely related physical-warmth priming effect failed two high-powered replications.",
+  "grade_for_readers": "Interesting but not yet dependable.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "single studies; related failed replications"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1027/1864-9335/a000187",
+   "10.1027/1864-9335/a000361"
+  ],
+  "open_questions": [
+   "Does the ambient warmth–conformity effect replicate independently?",
+   "Does the dim-light/unhealthy-choice effect replicate without the original team?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.jcps.2013.09.009",
+   "apa": "Huang, X. (., Zhang, M., Hui, M. K., & Wyer, R. S. (2014). Warmth and conformity: The effects of ambient temperature on product preferences and financial decisions. Journal of Consumer Psychology, 24(2), 241–250.",
+   "tier": 1,
+   "role": "origin (experiments + field data)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.14.0115",
+   "apa": "Biswas, D., Szocs, C., Chacko, R., & Wansink, B. (2017). Shining Light on Atmospherics: How Ambient Light Influences Food Choices. Journal of Marketing Research, 54(1), 111–123.",
+   "tier": 1,
+   "role": "field study + experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "co-author with retracted work; not sole support"
+  },
+  {
+   "doi": "10.1027/1864-9335/a000187",
+   "apa": "Lynott, D., Corker, K. S., Wortman, J., Connell, L., Donnellan, M. B., Lucas, R. E., & O’Brien, K. (2014). Replication of “Experiencing Physical Warmth Promotes Interpersonal Warmth” by. Social Psychology, 45(3), 216–222.",
+   "tier": 1,
+   "role": "failed replication (adjacent effect)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1027/1864-9335/a000361",
+   "apa": "Chabris, C. F., Heck, P. R., Mandart, J., Benjamin, D. J., & Simons, D. J. (2019). No Evidence That Experiencing Physical Warmth Promotes Interpersonal Warmth. Social Psychology, 50(2), 127–132.",
+   "tier": 1,
+   "role": "failed replication (adjacent effect)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/0167-8116(94)90023-x",
+   "apa": "Areni, C. S., & Kim, D. (1994). The influence of in-store lighting on consumers' examination of merchandise in a wine store. International Journal of Research in Marketing, 11(2), 117–125.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1027/1864-9335/a000361",
+   "why": "Open-access, readable replication study"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Biswas et al. (2017) is co-authored by Brian Wansink; not retracted per oa.py, but must not be the sole support. Check Retraction Watch and the journal page for any expression of concern.",
+   "Read Areni & Kim (1994) full text.",
+   "Williams & Bargh (2008) (10.1126/science.1162548) is the original warmth-priming paper referred to by the replications; not cited as support."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

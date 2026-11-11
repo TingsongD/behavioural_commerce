@@ -1,0 +1,232 @@
+{
+ "id": "VAL-60",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Smallest Debt First",
+  "display_subtitle": "Why clearing little loans feels like progress, even when it costs more",
+  "scientific_name": "Debt account aversion",
+  "aliases": [
+   "debt account aversion",
+   "debt snowball",
+   "small victories in debt repayment",
+   "paying off the smallest debt first"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Personal finance",
+  "family": "Value & risk",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "PRC-06",
+    "name": "Mental accounting",
+    "relationship": "Each loan is a separate account people want to close."
+   },
+   {
+    "id": "MOT-01",
+    "name": "Goal-gradient effect",
+    "relationship": "Closing accounts gives a feeling of progress."
+   },
+   {
+    "id": "PRC-61",
+    "name": "Minimum-payment anchoring",
+    "relationship": "Another way card repayments drift from what minimises interest."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "With several debts, many of us pay off the smallest one first to reduce the number of debts, even when a bigger one charges more interest.",
+  "plain_definition": "The money-saving rule is simple: pay down the debt with the highest interest rate first. But in experiments people often pay off the smallest balances first, because getting rid of a whole debt feels like progress. That costs money, though there is some evidence that closing accounts may help people stay motivated.",
+  "technical_definition": "A preference for reducing the number of outstanding debt accounts, leading to repayment of small balances before higher-interest larger balances, contrary to cost minimisation.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "People break complicated tasks into manageable parts, and separate losses are most distressing, so eliminating a whole loan gives a sense of tangible progress (Amar et al., 2011). In field data, closing accounts predicted getting out of debt (Gal & McShane, 2012), which may be why the habit feels right.",
+  "sources": [
+   "10.1509/jmkr.48.spl.s38",
+   "10.1509/jmr.11.0272"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.48.spl.s38",
+  "headline": "Winning the battle but losing the war",
+  "who_when": "Moty Amar, Dan Ariely, Shahar Ayal, Cynthia Cryder and Scott Rick, Journal of Marketing Research, 2011",
+  "what_they_did": "Four experiments with an incentive-compatible debt-management game in which participants held several debts and chose how to repay them.",
+  "what_they_found": [
+   "Participants consistently paid off small debts first, even though larger debts had higher interest rates.",
+   "Restricting the ability to fully pay off small debts, and highlighting accumulated interest, helped them reduce total debt faster."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes and the cost of the strategy."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmr.11.0272",
+   "short_name": "Debt settlement data",
+   "who_when": "Gal & McShane, Journal of Marketing Research, 2012",
+   "setting": "Clients of a debt settlement firm",
+   "design": "Field data analysis",
+   "finding": "Closing debt accounts predicted eliminating debt regardless of the dollar balance of the closed accounts, while the dollar balance closed did not predict success once the fraction of accounts closed was controlled for.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Suggests 'small victories' may motivate people, so the bias is not purely costly."
+  },
+  {
+   "doi": "10.1257/aer.20180288",
+   "short_name": "What people actually do",
+   "who_when": "Gathergood, Mahoney, Stewart & Weber, American Economic Review, 2019",
+   "setting": "Linked data on people's multiple credit cards",
+   "design": "Field data analysis",
+   "finding": "Repayments were not allocated to the higher-interest card. Instead they matched the share of balances on each card (a balance-matching heuristic), which captured more than half of the predictable variation in repayments.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "In real card data, people's main error looks like balance matching rather than smallest-first."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In four experiments, participants repaid small debts first even when larger debts carried higher interest",
+   "doi": "10.1509/jmkr.48.spl.s38",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A balance-matching rule captured more than half of the predictable variation in real card repayments",
+   "doi": "10.1257/aer.20180288",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People can completely pay off small debts (restricting that reduced the bias in experiments)",
+    "doi": "10.1509/jmkr.48.spl.s38",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Attention is drawn to the interest each debt has accumulated",
+    "doi": "10.1509/jmkr.48.spl.s38",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "In real multi-card data, repayments followed balance matching rather than smallest-first",
+    "doi": "10.1257/aer.20180288",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Paying the smallest debt first is always a mistake.",
+   "reality": "It costs interest, but field data suggest closing accounts predicts getting out of debt, possibly through motivation.",
+   "doi": "10.1509/jmr.11.0272",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Most people use the 'debt snowball' with their credit cards.",
+   "reality": "In linked credit card data, repayments mostly matched balance shares instead.",
+   "doi": "10.1257/aer.20180288",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Clearing a small store card before a large high-interest card",
+   "Spreading payments across cards in proportion to what you owe"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Debt advice services and apps that show 'accounts closed' as a progress metric (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "List your debts by interest rate and send any extra money to the highest rate first.",
+   "If you need motivation, track total interest saved instead of accounts closed."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Not a seller tactic in itself. Lenders who encourage consolidation or balance transfers should present total cost clearly.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence exists (Amar et al. 2011, four experiments; Gal & McShane 2012 field data consistent with the motivation account), but the field evidence on actual card repayment (Gathergood et al. 2019) shows a different heuristic (balance matching) rather than smallest-first. No meta-analysis.",
+  "grade_for_readers": "Clear in experiments; in real credit card data people mostly use a different shortcut.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "C",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How common is smallest-first repayment outside experiments, e.g. with loans of different types?",
+   "Do the motivational benefits of closing accounts outweigh the extra interest?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.48.spl.s38",
+   "apa": "Amar, M., Ariely, D., Ayal, S., Cryder, C. E., & Rick, S. I. (2011). Winning the Battle but Losing the War: The Psychology of Debt Management. Journal of Marketing Research, 48(SPL), S38–S50.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmr.11.0272",
+   "apa": "Gal, D., & McShane, B. B. (2012). Can Small Victories Help Win the War? Evidence from Consumer Debt Management. Journal of Marketing Research, 49(4), 487–501.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.20180288",
+   "apa": "Gathergood, J., Mahoney, N., Stewart, N., & Weber, J. (2019). How Do Individuals Repay Their Debt? The Balance-Matching Heuristic. American Economic Review, 109(3), 844–875.",
+   "tier": 1,
+   "role": "field evidence (alternative heuristic)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.20180288",
+   "why": "Open access; how people really repay multiple cards"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Amar et al. (2011) is co-authored by Dan Ariely (other work retracted/under concern); it is not retracted, but confirm independent replication before relying on it as the origin study",
+   "Read Gal & McShane (2012) full text: the data are observational; check controls for selection",
+   "Search for further Tier 1 tests (e.g. Hamilton 2022, Southern Economic Journal, 'pecuniary costs of debt account aversion'; not yet checked)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

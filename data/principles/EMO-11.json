@@ -1,0 +1,245 @@
+{
+ "id": "EMO-11",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Earning the Right to Indulge",
+  "display_subtitle": "How effort and good deeds become permission slips for treats",
+  "scientific_name": "Guilt and justification in indulgence",
+  "aliases": [
+   "justification",
+   "entitlement to indulge",
+   "guilt and hedonic consumption",
+   "earned indulgence"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-10",
+    "name": "Hedonic vs utilitarian goods",
+    "relationship": "Hedonic purchases are the ones that need justifying."
+   },
+   {
+    "id": "MOT-24",
+    "name": "Licensing effect",
+    "relationship": "Prior virtuous acts licensing indulgence."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Guilt holds us back from luxuries, so anything that gives us a reason, 'I worked hard', 'it's for charity', makes indulging easier, although the guilt may be more anticipated than felt.",
+  "plain_definition": "Choosing a luxury over a necessity can make people feel guilty. Hard work, high performance, or a charitable tie-in reduces that guilt and pushes choices toward indulgence. Interestingly, people predict feeling worse about unjustified treats than they actually report feeling.",
+  "technical_definition": "People justify self-gratification through effort or excellence (entitlement) or through obtaining vices without depleting income; higher effort and excellence feedback increase preferences for vice rewards, especially among people with stronger guilt (Kivetz & Zheng, 2006).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Effort reduces the guilt associated with choosing luxuries over necessities (Kivetz & Simonson, 2002). Kivetz and Zheng (2006) proposed two routes to justification, hard work or excellence, and getting a vice without spending income, with stronger effects among more guilt-prone people.",
+  "sources": [
+   "10.1509/jmkr.39.2.155.19084",
+   "10.1037/0096-3445.135.4.572"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.39.2.155.19084",
+  "headline": "Effort and loyalty rewards",
+  "who_when": "Ran Kivetz and Itamar Simonson, Journal of Marketing Research, 2002",
+  "what_they_did": "A series of studies with approximately 3,100 consumers varying how much effort a frequency (loyalty) programme required.",
+  "what_they_found": [
+   "Higher programme requirements shifted preferences from necessity rewards to luxury rewards.",
+   "The proposed mechanism was that higher effort reduces the guilt associated with choosing luxuries."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0096-3445.135.4.572",
+   "short_name": "Two routes to justification",
+   "who_when": "Kivetz & Zheng, Journal of Experimental Psychology: General, 2006",
+   "setting": "Lab, real tasks and choices",
+   "design": "Experiments manipulating effort and (bogus) excellence feedback",
+   "finding": "Higher effort and excellence feedback increased preferences for vice rewards; effects were magnified among people with stronger guilt.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows guilt is the brake that justification releases."
+  },
+  {
+   "doi": "10.1086/209519",
+   "short_name": "Charity makes the sundae sweeter",
+   "who_when": "Strahilevitz & Myers, Journal of Consumer Research, 1998",
+   "setting": "Two lab experiments and a field study",
+   "design": "Charity incentives for luxuries vs necessities",
+   "finding": "Charity incentives were more effective for frivolous luxuries than for practical necessities.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A charitable tie-in works as a guilt-reducer."
+  },
+  {
+   "doi": "10.1509/jmkr.46.1.25",
+   "short_name": "Do we really need a reason?",
+   "who_when": "Xu & Schwarz, Journal of Marketing Research, 2009",
+   "setting": "Consumer experience reports",
+   "design": "Compared predicted, actual and remembered feelings about indulgence",
+   "finding": "People expected to feel worse when indulging without a reason, but reports about their last real indulgence showed no influence of having a reason.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The guilt may be bigger in anticipation than in reality."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Approximately 3,100 consumers took part in studies showing effort shifts preferences toward luxury rewards",
+   "doi": "10.1509/jmkr.39.2.155.19084",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People are more guilt-prone (chronic or manipulated guilt)",
+    "doi": "10.1037/0096-3445.135.4.572",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The reward is earned through effort",
+    "doi": "10.1509/jmkr.39.2.155.19084",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Effort and income are implied to be interchangeable",
+    "doi": "10.1037/0096-3445.135.4.572",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Actual (rather than predicted) feelings: reasons made no difference to reported feelings about a past indulgence",
+    "doi": "10.1509/jmkr.46.1.25",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Treating yourself without a reason always leaves you feeling guilty.",
+   "reality": "People predict this, but reports about real indulgence episodes showed no difference between having a reason or not.",
+   "doi": "10.1509/jmkr.46.1.25",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'I ran 10k, so I've earned this cake'",
+   "Buying the brand that donates to charity when choosing a treat"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Loyalty programmes that let customers 'earn' luxuries (Kivetz & Simonson 2002)",
+   "Charity tie-ins on indulgent products (Strahilevitz & Myers 1998)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when you're using effort as a licence to spend more than planned.",
+   "Decide on treats in advance rather than as a 'reward' in the moment."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; charity claims should be accurate and specific.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Kivetz & Simonson 2002; Kivetz & Zheng 2006; Strahilevitz & Myers 1998). Xu & Schwarz (2009) qualify the role of felt guilt. No meta-analysis found.",
+  "grade_for_readers": "Several solid marketing studies; the guilt may be more predicted than felt.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is the effect driven by anticipated guilt only?",
+   "Do earned-reward framings change real spending over time?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.39.2.155.19084",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Kivetz, R., & Simonson, I. (2002). Earning the Right to Indulge: Effort as a Determinant of Customer Preferences toward Frequency Program Rewards. Journal of Marketing Research, 39(2), 155–170.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0096-3445.135.4.572",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Kivetz, R., & Zheng, Y. (2006). Determinants of justification and self-control. Journal of Experimental Psychology: General, 135(4), 572–587.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209519",
+   "tier": 1,
+   "role": "field study",
+   "apa": "Strahilevitz, M., & Myers, J. G. (1998). Donations to Charity as Purchase Incentives: How Well They Work May Depend on What You Are Trying to Sell. Journal of Consumer Research, 24(4), 434–446.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.46.1.25",
+   "tier": 1,
+   "role": "critique / qualification",
+   "apa": "Xu, J., & Schwarz, N. (2009). Do We Really Need a Reason to Indulge?. Journal of Marketing Research, 46(1), 25–36.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/209519",
+   "why": "Open-access"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Search for preregistered replications of the effort-luxury effect"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "id": "PER-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Two Roads to Persuasion",
+  "display_subtitle": "Why celebrities sell to the uninterested and facts sell to the involved",
+  "scientific_name": "Elaboration Likelihood Model",
+  "aliases": [
+   "ELM",
+   "central route",
+   "peripheral route",
+   "elaboration likelihood"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-02",
+    "name": "Heuristic–Systematic Model",
+    "relationship": "A closely related dual-process model of persuasion."
+   },
+   {
+    "id": "EMO-01",
+    "name": "Fast brain, slow brain",
+    "relationship": "The general dual-process framework."
+   },
+   {
+    "id": "INF-04",
+    "name": "Authority",
+    "relationship": "Source cues that work through the peripheral route."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "When we care about a decision we weigh the arguments; when we don't, we go with easy cues like a famous face, and an ad's success depends on which mode we're in.",
+  "plain_definition": "The Elaboration Likelihood Model says people can be persuaded in two ways. When motivated and able to think, they scrutinise the arguments (the central route). When not, they rely on simple cues such as an attractive or famous spokesperson (the peripheral route).",
+  "technical_definition": "A dual-process model in which attitude change occurs via a central route (careful scrutiny of message arguments) when elaboration likelihood is high, and via a peripheral route (simple cues such as source characteristics) when it is low; elaboration likelihood depends on motivation and ability (Petty, Cacioppo & Schumann, 1983).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Thinking takes effort. When a decision matters to us (high involvement), we invest that effort and argument quality determines our attitude. When it doesn't, we use mental shortcuts, and cues like the endorser carry more weight (Petty et al., 1983).",
+  "sources": [
+   "10.1086/208954"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/208954",
+  "headline": "Celebrities, arguments and razors",
+  "who_when": "Richard Petty, John Cacioppo and David Schumann, Journal of Consumer Research, 1983",
+  "what_they_did": "Undergraduates saw a magazine ad under high or low product involvement. The ad had strong or weak arguments and featured either prominent sports celebrities or average citizens as endorsers.",
+  "what_they_found": [
+   "Argument quality had a greater impact on attitudes under high than low involvement.",
+   "The endorser had a greater impact under low than high involvement."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The product (often reported as a disposable razor) is not named in the abstract; confirm from full text."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/hcre.12054",
+   "short_name": "The meta-analysis",
+   "who_when": "Carpenter, Human Communication Research, 2015",
+   "setting": "Meta-analysis",
+   "design": "k = 134 tests of the argument quality × processing type prediction",
+   "finding": "Data were generally consistent with the hypothesised interaction: strong arguments persuade more than weak, especially under central processing. Effects were smaller in pre-post designs.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The core ELM prediction holds up across many studies."
+  },
+  {
+   "doi": "10.1037/0022-3514.46.1.69",
+   "short_name": "Argument quantity vs quality",
+   "who_when": "Petty & Cacioppo, Journal of Personality and Social Psychology, 1984",
+   "setting": "Lab",
+   "design": "Involvement × argument quantity and quality",
+   "finding": "UNVERIFIED (no abstract available): often reported as showing number of arguments works as a peripheral cue under low involvement.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1108/ejm-12-2011-0776",
+   "short_name": "A critique",
+   "who_when": "Kitchen, Kerr, Schultz, McColl & Pals, European Journal of Marketing, 2014",
+   "setting": "Conceptual review",
+   "design": "Review and critique of ELM",
+   "finding": "Raises issues about the model's assumptions and descriptive nature, the continuum between routes, multi-channel processing and the need to replicate the ELM in modern media.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Reminds readers the model is a simplification."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 134 tests found the core ELM prediction (argument quality matters more when people think carefully) generally supported",
+   "doi": "10.1111/hcre.12054",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Personal involvement is high, so argument quality matters more",
+    "doi": "10.1086/208954",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Involvement is low, so endorser cues matter more",
+    "doi": "10.1086/208954",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Pre-post designs tended to show smaller argument-quality effects",
+    "doi": "10.1111/hcre.12054",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Celebrities always make ads more persuasive.",
+   "reality": "In the classic study the endorser mattered more under low involvement and less when people cared about the product.",
+   "doi": "10.1086/208954",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Reading reviews carefully before buying a laptop, but choosing a snack because of the packaging",
+   "A famous face selling a low-cost product"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Detailed specifications for high-involvement purchases and simple cues for low-involvement ones (illustrative application of the classic study)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "For important purchases, ignore who's selling it and look at the arguments.",
+   "Notice when you're being persuaded by the messenger rather than the message."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; endorsements must be disclosed under advertising rules.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Carpenter 2015) supports the core interaction, plus the classic commerce experiment. Not A: no field study with sales outcomes was verified, and the model faces conceptual critiques (Kitchen et al. 2014).",
+  "grade_for_readers": "The core idea is well supported in experiments.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1111/hcre.12054"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How does the ELM apply to social-media and influencer advertising?",
+   "Is there field evidence linking route of processing to purchases?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/208954",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Petty, R. E., Cacioppo, J. T., & Schumann, D. (1983). Central and Peripheral Routes to Advertising Effectiveness: The Moderating Role of Involvement. Journal of Consumer Research, 10(2), 135.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.46.1.69",
+   "tier": 1,
+   "role": "key study",
+   "status": "finding unverified",
+   "apa": "Petty, R. E., & Cacioppo, J. T. (1984). The effects of involvement on responses to argument quantity and quality: Central and peripheral routes to persuasion. Journal of Personality and Social Psychology, 46(1), 69–81.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/hcre.12054",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Carpenter, C. J. (2015). A Meta-Analysis of the ELM's Argument Quality × Processing Type Predictions. Human Communication Research, 41(4), 501–534.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/ejm-12-2011-0776",
+   "tier": 1,
+   "role": "critique",
+   "apa": "J. Kitchen, P., Kerr, G., E. Schultz, D., McColl, R., & Pals, H. (2014). The elaboration likelihood model: review, critique and research agenda. European Journal of Marketing, 48(11/12), 2033–2050.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1108/ejm-12-2011-0776",
+   "why": "Open-access review and critique"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Petty & Cacioppo (1986) (v0.1 source; Communication and Persuasion, Springer, DOI 10.1007/978-1-4612-4964-1 seen in search) not checked: run oa.py check before citing",
+   "Petty & Cacioppo (1984): read full text"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "id": "ATT-20",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "It's All About Me",
+  "display_subtitle": "Why we remember what relates to ourselves",
+  "scientific_name": "Self-reference effect",
+  "aliases": [
+   "self-referencing",
+   "self-reference effect in memory",
+   "SRE"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Attention & memory",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "ATT-19",
+    "name": "Cocktail-party effect",
+    "relationship": "Self-relevant cues also capture attention."
+   },
+   {
+    "id": "ATT-21",
+    "name": "Mental simulation",
+    "relationship": "Imagining yourself using a product is a form of self-referencing."
+   },
+   {
+    "id": "PER-07",
+    "name": "Narrative transportation",
+    "relationship": "Narrative self-referencing persuades via transportation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Information we relate to ourselves sticks better in memory, and can make ads more persuasive.",
+  "plain_definition": "If you ask \"does this word describe me?\" you will remember the word better than if you just think about its meaning. Advertisers use the same trick with copy like \"Imagine yourself…\" or \"Remember when you…\".",
+  "technical_definition": "Superior memory for information encoded with reference to the self compared with semantic or other-referent encoding; in persuasion research, copy that prompts self-referencing increases elaboration and can increase persuasion.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "The self is a well-developed, often-used mental structure, so linking new information to it promotes elaboration and organisation (Symons & Johnson, 1997).",
+  "sources": [
+   "10.1037/0033-2909.121.3.371"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.35.9.677",
+  "headline": "Does this word describe you?",
+  "who_when": "Rogers, Kuiper & Kirker, Journal of Personality and Social Psychology, 1977",
+  "what_they_did": "Participants rated adjectives under structural, phonemic, semantic or self-reference tasks, then were surprised with a recall test.",
+  "what_they_found": [
+   "Adjectives rated under the self-reference task were recalled best, in two experiments.",
+   "The self appeared to act as a powerful organiser of incoming information."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0033-2909.121.3.371",
+   "short_name": "The meta-analysis",
+   "who_when": "Symons & Johnson, Psychological Bulletin, 1997",
+   "setting": "Meta-analysis of memory studies",
+   "design": "Quantitative review",
+   "finding": "Confirmed a self-reference memory advantage over semantic and other-referent encoding; smaller when compared with other-referent encoding or with tasks that already promote organisation and elaboration.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The memory effect is robust, and strongest against shallow comparison tasks."
+  },
+  {
+   "doi": "10.1086/209432",
+   "short_name": "Self-referencing in ad copy",
+   "who_when": "Burnkrant & Unnava, Journal of Consumer Research, 1995",
+   "setting": "Advertising copy experiments",
+   "design": "Two experiments varying copywriting to increase self-referencing",
+   "finding": "Self-referencing increased message elaboration and could increase persuasion when arguments were strong; combined with other elaboration-boosting factors, the benefit was moderated or reversed.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Personal copy helps only if the arguments are good, and can backfire."
+  },
+  {
+   "doi": "10.1086/510216",
+   "short_name": "Narrative vs analytical",
+   "who_when": "Escalas, Journal of Consumer Research, 2007",
+   "setting": "Advertising experiments",
+   "design": "Two experiments using mental simulation as narrative self-referencing",
+   "finding": "Narrative self-referencing persuades via transportation, so weak arguments hurt less; analytical self-referencing makes strong arguments more persuasive than weak ones. Ad scepticism moderates transportation.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Stories about \"you\" can make weak claims slip through."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis confirmed that self-referent encoding yields better memory than semantic and other-referent encoding",
+   "doi": "10.1037/0033-2909.121.3.371",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Ad arguments are strong",
+    "doi": "10.1086/209432",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Comparison is with shallow semantic encoding",
+    "doi": "10.1037/0033-2909.121.3.371",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Self-referencing is combined with other elaboration-enhancing factors (benefit moderated or reversed)",
+    "doi": "10.1086/209432",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Comparison is with other-referent encoding (smaller effect)",
+    "doi": "10.1037/0033-2909.121.3.371",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Making an ad personal always makes it more persuasive.",
+   "reality": "Self-referencing raised persuasion only with strong arguments, and could reverse when combined with other elaboration boosters.",
+   "doi": "10.1086/209432",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ads that ask \"Remember your first car?\"",
+   "Personalised recommendations titled \"Picked for you\""
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "\"Imagine yourself…\" and second-person copy (Burnkrant & Unnava, 1995; Escalas, 2007)",
+   "Personalised product recommendations (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When an ad invites you to imagine yourself using a product, check the actual claims separately.",
+   "Ask whether the story about \"you\" contains any evidence."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Self-referencing copy is lawful; targeting vulnerable people with highly personal appeals raises ethical concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "1 meta-analysis on memory (Symons & Johnson, 1997) plus ≥2 independent advertising experiments (Burnkrant & Unnava, 1995; Escalas, 2007). The meta-analysis concerns memory, not persuasion; no bias-corrected estimate or field study verified.",
+  "grade_for_readers": "A well-established memory effect; in advertising it helps under some conditions and can backfire under others.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.121.3.371"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does self-referencing copy change real purchases in field tests?",
+   "Has the 1997 meta-analysis been updated with bias correction?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.35.9.677",
+   "apa": "Rogers, T. B., Kuiper, N. A., & Kirker, W. S. (1977). Self-reference and the encoding of personal information. Journal of Personality and Social Psychology, 35(9), 677–688.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.121.3.371",
+   "apa": "Symons, C. S., & Johnson, B. T. (1997). The self-reference effect in memory: A meta-analysis. Psychological Bulletin, 121(3), 371–394.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209432",
+   "apa": "Burnkrant, R. E., & Unnava, H. R. (1995). Effects of Self-Referencing on Persuasion. Journal of Consumer Research, 22(1), 17.",
+   "tier": 1,
+   "role": "commerce/advertising experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/510216",
+   "apa": "Escalas, J. E. (2007). Self‐Referencing and Persuasion: Narrative Transportation versus Analytical Elaboration. Journal of Consumer Research, 33(4), 421–429.",
+   "tier": 1,
+   "role": "advertising experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0022-3514.35.9.677",
+   "why": "The classic study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Symons & Johnson (1997) full text for the overall effect size (not in abstract)",
+   "Search for an updated meta-analysis of the self-reference effect with publication-bias correction"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

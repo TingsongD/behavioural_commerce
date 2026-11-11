@@ -1,0 +1,296 @@
+{
+ "id": "PER-18",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Made Just for You",
+  "display_subtitle": "Do personalised messages persuade better?",
+  "scientific_name": "Message tailoring and personalisation",
+  "aliases": [
+   "tailoring",
+   "personalized advertising",
+   "psychological targeting",
+   "retargeting"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-19",
+    "name": "Personalisation–privacy paradox",
+    "relationship": "Personalisation helps until it feels intrusive."
+   },
+   {
+    "id": "PER-09",
+    "name": "Regulatory fit",
+    "relationship": "Matching messages to orientation is a form of tailoring."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Messages tailored to who you are tend to work a bit better than generic ones, but the benefit is often small and depends on timing and context.",
+  "plain_definition": "Tailoring means adapting a message to a person's characteristics, behaviour or psychology. In health, tailored print materials outperform generic ones by a small margin. In advertising, personalised ads are generally more persuasive, mainly because they seem more relevant. Field experiments show personalisation's payoff depends on timing and placement, and claims of big effects from personality-targeted ads have been challenged.",
+  "technical_definition": "Adapting message content to individual characteristics (demographics, behaviour, psychological traits) to increase effectiveness relative to generic messages (Noar et al., 2007; Matz et al., 2017).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Tailored messages seem more relevant. A meta-analytic model found perceived relevance, not perceived intrusiveness, explained the persuasiveness of personalised ads (Yeo et al., 2025).",
+  "sources": [
+   "10.1080/00218499.2025.2467763"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0033-2909.133.4.673",
+  "headline": "Does tailoring matter?",
+  "who_when": "Seth Noar, Christina Benac and Melissa Harris, Psychological Bulletin, 2007",
+  "what_they_did": "Meta-analysis of 57 studies (N = 58,454) of tailored print health behaviour change interventions.",
+  "what_they_found": [
+   "The weighted mean effect of tailoring on health behaviour change was r = .074.",
+   "Effects were moderated by comparison condition, behaviour, population, materials, number of contacts, follow-up length and what was tailored."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1073/pnas.1710966114",
+   "short_name": "Psychological targeting",
+   "who_when": "Matz, Kosinski, Nave & Stillwell, PNAS, 2017",
+   "setting": "Facebook advertising",
+   "design": "Three field experiments reaching over 3.5 million people",
+   "finding": "Ads matched to extraversion or openness resulted in up to 40% more clicks and up to 50% more purchases than mismatched or unpersonalised ads.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Vivid large-scale result, but see the critique."
+  },
+  {
+   "doi": "10.1073/pnas.1805363115",
+   "short_name": "A methodological critique",
+   "who_when": "Eckles, Gordon & Johnson, PNAS, 2018",
+   "setting": "Comment",
+   "design": "Letter on the Matz et al. study",
+   "finding": "Argues field studies of psychologically targeted ads face threats to internal validity (abstract is a pointer only; arguments need full text).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Platform ad delivery can confound such experiments."
+  },
+  {
+   "doi": "10.1287/mksc.2015.0930",
+   "short_name": "Retargeting: what, when and where",
+   "who_when": "Bleier & Eisenbeiss, Marketing Science, 2015",
+   "setting": "Online retail banners",
+   "design": "Two large-scale field experiments and two lab experiments",
+   "finding": "Personalisation can substantially enhance banner effectiveness, especially early in the purchase process; highly personalised banners lose effectiveness quickly ('overpersonalization'); view-through gains depend on the website context.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows personalisation's benefits are conditional."
+  },
+  {
+   "doi": "10.1080/00218499.2025.2467763",
+   "short_name": "Advertising meta-analysis",
+   "who_when": "Yeo, Chu & Li, Journal of Advertising Research, 2025",
+   "setting": "Meta-analysis",
+   "design": "53 experimental studies",
+   "finding": "Personalised advertising was generally more effective than generic advertising for overall persuasion, attitudes and intentions; perceived relevance explained the effect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The current best estimate for ads."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Tailored health print materials: r = .074 across 57 studies and 58,454 people",
+   "doi": "10.1037/0033-2909.133.4.673",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Personality-matched Facebook ads produced up to 40% more clicks and up to 50% more purchases (contested)",
+   "doi": "10.1073/pnas.1710966114",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 53 experiments found personalised ads more persuasive than generic ones",
+   "doi": "10.1080/00218499.2025.2467763",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The consumer is early in the purchase process and has just visited the store",
+    "doi": "10.1287/mksc.2015.0930",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The personalised message is perceived as relevant",
+    "doi": "10.1080/00218499.2025.2467763",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Highly personalised banners shown long after the last visit lose effectiveness",
+    "doi": "10.1287/mksc.2015.0930",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Personalised ads on motive-incongruent websites reduced view-through",
+    "doi": "10.1287/mksc.2015.0930",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Personality-targeted ads are a proven mass-manipulation tool.",
+   "reality": "The headline field study has been challenged on internal validity, and average tailoring effects are often small.",
+   "doi": [
+    "10.1073/pnas.1805363115",
+    "10.1037/0033-2909.133.4.673"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Recommended for you' product lists",
+   "Retargeted ads for shoes you looked at yesterday"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Retargeting and personalised recommendations (Bleier & Eisenbeiss 2015)",
+   "Psychographic ad targeting (Matz et al. 2017; contested)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Clear cookies or use ad settings if retargeting nudges you to buy things you'd already decided against.",
+   "Treat 'picked for you' as an advertisement."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Personal-data-based targeting is regulated by privacy laws (e.g. GDPR); psychological targeting raises additional ethical concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analyses support small-to-modest tailoring effects (Noar et al. 2007; Yeo et al. 2025) and large field experiments exist (Matz et al. 2017; Bleier & Eisenbeiss 2015). Not A: the largest field study faces an internal-validity critique (Eckles et al. 2018), field results are conditional, and bias-corrected estimates were not verified.",
+  "grade_for_readers": "Personalisation usually helps a little; dramatic claims are disputed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.133.4.673",
+   "10.1016/j.ypmed.2010.06.004",
+   "10.1080/00218499.2025.2467763"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How much of personalisation's effect survives rigorous field designs that account for ad-delivery algorithms?",
+   "When does personalisation become counterproductive?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0033-2909.133.4.673",
+   "tier": 1,
+   "role": "meta-analysis / classic",
+   "apa": "Noar, S. M., Benac, C. N., & Harris, M. S. (2007). Does tailoring matter? Meta-analytic review of tailored print health behavior change interventions. Psychological Bulletin, 133(4), 673–693.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ypmed.2010.06.004",
+   "tier": 1,
+   "role": "meta-analysis",
+   "status": "no abstract; not used for claims",
+   "apa": "Krebs, P., Prochaska, J. O., & Rossi, J. S. (2010). A meta-analysis of computer-tailored interventions for health behavior change. Preventive Medicine, 51(3-4), 214–221.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1710966114",
+   "tier": 1,
+   "role": "field experiments",
+   "apa": "Matz, S. C., Kosinski, M., Nave, G., & Stillwell, D. J. (2017). Psychological targeting as an effective approach to digital mass persuasion. Proceedings of the National Academy of Sciences, 114(48), 12714–12719.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1073/pnas.1805363115",
+   "tier": 1,
+   "role": "critique",
+   "apa": "Eckles, D., Gordon, B. R., & Johnson, G. A. (2018). Field studies of psychologically targeted ads face threats to internal validity. Proceedings of the National Academy of Sciences, 115(23).",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.2015.0930",
+   "tier": 1,
+   "role": "field experiments",
+   "apa": "Bleier, A., & Eisenbeiss, M. (2015). Personalized Online Advertising Effectiveness: The Interplay of What, When, and Where. Marketing Science, 34(5), 669–688.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00218499.2025.2467763",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Yeo, T. E. D., Chu, T. H., & Li, Q. (2025). How Persuasive Is Personalized Advertising? A Meta-Analytic Review of Experimental Evidence of the Effects of Personalization on Ad Effectiveness. Journal of Advertising Research, 65(4), 616–631.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1073/pnas.1710966114",
+   "why": "Open-access field study"
+  },
+  {
+   "doi": "10.1073/pnas.1805363115",
+   "why": "Open-access critique"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Eckles et al. (2018) letter for specific arguments",
+   "Read Krebs et al. (2010) full text for computer-tailoring effect sizes"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

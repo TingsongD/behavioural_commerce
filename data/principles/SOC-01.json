@@ -1,0 +1,479 @@
+{
+ "id": "SOC-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Everybody's Doing It",
+  "display_subtitle": "How hearing what most people do changes what we do",
+  "scientific_name": "Descriptive social norms",
+  "aliases": [
+   "descriptive norms",
+   "social proof (descriptive)",
+   "'most people' messages",
+   "provincial norms",
+   "peer comparison feedback"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence and norms",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-02",
+    "name": "Injunctive norms",
+    "relationship": "The partner concept: what people approve of, rather than what they do."
+   },
+   {
+    "id": "SOC-03",
+    "name": "Boomerang effect",
+    "relationship": "The side effect: a 'typical behaviour' message can pull better-than-average people toward the average."
+   },
+   {
+    "id": "SOC-04",
+    "name": "Dynamic norms",
+    "relationship": "A variant: describing a trend ('more and more people') rather than a current majority."
+   },
+   {
+    "id": "SOC-06",
+    "name": "Herding",
+    "relationship": "Following others' visible choices, often for informational reasons."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Tell people what most others like them do, and many will quietly fall in line.",
+  "plain_definition": "A descriptive norm is simply what most people around us actually do. When a message points it out ('most guests reuse their towels', 'your neighbours use less energy than you'), people tend to shift toward that behaviour, because what others do is a quick guide to what is normal and sensible.",
+  "technical_definition": "Perceptions of what most others typically do in a given situation (as distinct from injunctive norms, what others approve or disapprove of). Making a descriptive norm salient increases conformity to the behaviour it describes, especially when the reference group closely matches the target's situation.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "Cialdini, Reno and Kallgren (1990) argued that norms only steer behaviour when people's attention is drawn to them, and that 'what most people do' and 'what most people approve of' are two different levers. What others do works as a shortcut to the right or normal action. Reviews of social-influence research describe people as motivated to form accurate views of reality, to keep good relationships, and to maintain a favourable self-image, all of which make other people's behaviour persuasive.",
+  "sources": [
+   "10.1037/0022-3514.58.6.1015",
+   "10.1146/annurev.psych.55.090902.142015"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.58.6.1015",
+  "headline": "Littering in public places",
+  "who_when": "Robert Cialdini, Raymond Reno and Carl Kallgren, Journal of Personality and Social Psychology, 1990",
+  "what_they_did": "In 5 natural settings, they drew people's attention either to what most others do about littering (the descriptive norm) or to what most others approve of (the injunctive norm), and watched whether people littered.",
+  "what_they_found": [
+   "People's littering changed in line with whichever type of norm had been made more salient.",
+   "Norms have a substantial effect on behaviour, but only when attention is focused on them."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Details of the settings (e.g. the often-told littered vs clean parking garage) and exact littering rates."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/00222429211029199",
+   "short_name": "Consumer social-norms meta-analysis",
+   "who_when": "Melnyk, Carrillat & Melnyk, Journal of Marketing, 2022",
+   "setting": "Purchase, consumption, use and disposal of products and services in 22 countries",
+   "design": "Meta-analysis of 250 effect sizes (1978–2019), 112,478 respondents",
+   "finding": "Social norms shape consumer behaviour. The effect on approved behaviours (e.g. fruit eating, donations) is stable across time and cultures; norms naming specific organisations or close group members work better.",
+   "quotable_numbers": [
+    {
+     "fact": "250 effect sizes from 112,478 respondents in 22 countries",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Shows that norm messages work on everyday buying and consuming, not just on recycling."
+  },
+  {
+   "doi": "10.1086/586910",
+   "short_name": "The hotel towel study",
+   "who_when": "Goldstein, Cialdini & Griskevicius, Journal of Consumer Research, 2008",
+   "setting": "Hotel bathrooms in the United States",
+   "design": "Two field experiments comparing signs asking guests to reuse towels",
+   "finding": "Signs saying most guests reuse their towels beat the standard environmental appeal. The most effective version described guests who had stayed in the same room ('provincial norms').",
+   "why_it_matters_for_readers": "The most famous demonstration that a single sentence about other people can change behaviour.",
+   "note": "Replications are mixed; see the next two studies."
+  },
+  {
+   "doi": "10.1371/journal.pone.0104086",
+   "short_name": "Towel study revisited in Germany",
+   "who_when": "Bohner & Schlüter, PLoS ONE, 2014",
+   "setting": "Two hotels in Germany",
+   "design": "Replication and extension of the towel field experiments (Study 1: N = 724; Study 2: N = 204)",
+   "finding": "Both the standard environmental message and the norm messages increased reuse compared with no message, but the norm messages were not more effective than the standard one, and effects of proximity ('this room') were inconsistent.",
+   "quotable_numbers": [
+    {
+     "fact": "Signs said 75% of guests had reused their towels",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A reminder that the famous towel result does not reappear everywhere."
+  },
+  {
+   "doi": "10.1080/00224545.2013.855623",
+   "short_name": "Towel study replicated in Europe",
+   "who_when": "Reese, Loew & Steffgen, Journal of Social Psychology, 2014",
+   "setting": "Two hotels",
+   "design": "Field study comparing provincial-norm messages with standard environmental messages",
+   "finding": "Guests used significantly fewer towels when provincial normative appeals were shown rather than standard environmental messages.",
+   "why_it_matters_for_readers": "One of the successful replications: the evidence on towels is genuinely mixed, not simply failed."
+  },
+  {
+   "doi": "10.1257/aer.104.10.3003",
+   "short_name": "Opower home energy reports",
+   "who_when": "Allcott & Rogers, American Economic Review, 2014",
+   "setting": "Home energy reports with neighbour comparisons, mailed to more than six million US households",
+   "design": "Long-run analysis of randomised field experiments",
+   "finding": "Comparison reports cut energy use; effects are relatively persistent, decaying at 10–20 percent per year after reports stop, and people keep responding even after two years.",
+   "quotable_numbers": [
+    {
+     "fact": "Effects decay at only 10–20 percent per year after reports stop",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Proof at massive scale that 'how you compare with your neighbours' changes behaviour for years."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Peer-comparison energy reports cut household energy use by 1.2% to 2.1% in two large field experiments",
+   "doi": "10.1093/jleo/ews020",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Opower's comparison reports reached more than six million households, with effects decaying at only 10–20 percent per year after reports stopped",
+   "doi": "10.1257/aer.104.10.3003",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 250 effect sizes (112,478 respondents, 22 countries) confirms social norms shape consumer behaviour",
+   "doi": "10.1177/00222429211029199",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 297 studies found descriptive norms influence consumer behaviour more strongly than injunctive norms",
+   "doi": "10.1027/2151-2604/a000352",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Attention is focused on the norm at the moment of decision",
+    "doi": "10.1037/0022-3514.58.6.1015",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The reference group closely matches the person's own situation (e.g. 'guests in this room')",
+    "doi": "10.1086/586910",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The message names a specific organisation or close group members, or monetary costs are involved",
+    "doi": "10.1177/00222429211029199",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Baseline behaviour is already high: in German hotels norm messages were no better than a standard environmental appeal",
+    "doi": "10.1371/journal.pone.0104086",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People already have strong personal norms about the behaviour: they were less affected by normative water-use feedback",
+    "doi": "10.1177/0013916514553835",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Supermarket signs about other shoppers' sustainable seafood choices did not increase sustainable choices, and in Germany caused a decline",
+    "doi": "10.3390/su10082848",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Effects across 110 articles are consistent but small, with significant heterogeneity",
+    "doi": "10.1093/hcr/hqz023",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The hotel towel sign is a guaranteed, replicable trick.",
+   "reality": "Some replications succeed (Reese et al.), but a German replication found norm messages no better than a standard environmental appeal. Treat it as a promising tactic to test, not a sure thing.",
+   "doi": [
+    "10.1080/00224545.2013.855623",
+    "10.1371/journal.pone.0104086"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Norm messages always nudge behaviour in the intended direction.",
+   "reality": "A field test of supermarket signs found a boomerang effect: sustainable seafood choices fell when other shoppers' choices were described. Messages can backfire (see the Boomerang effect entry).",
+   "doi": "10.3390/su10082848",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Norm effects are big.",
+   "reality": "Across 110 articles the effects are consistent but small on average, and vary a lot between studies. At scale, a 1–2% change can still be valuable.",
+   "doi": [
+    "10.1093/hcr/hqz023",
+    "10.1093/jleo/ews020"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Most guests reuse their towels' cards in hotel bathrooms",
+   "Energy or water bills that compare you with similar homes",
+   "Tax letters saying most people in your area pay on time",
+   "'Most popular' badges on a menu or product page"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice, backed by the field studies above where cited",
+  "points": [
+   "Labelling options as 'most chosen' or 'what most customers pick'",
+   "Utilities sending neighbour-comparison reports (Opower)",
+   "Making the reference group as local and similar as possible ('people in your city', 'guests in this room')"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask 'most of whom?': a majority of other shoppers isn't a reason the product suits you.",
+   "Check whether a 'most people' claim is sourced or simply asserted.",
+   "Decide what you want before you read the badges."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce norm influence."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low to medium",
+  "note": "True norm information is generally benign and often used for public good. Fabricated popularity claims ('most customers choose…' without data) may be misleading advertising; see dark-pattern entries on fake social proof.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field experiments with consistent results (Ayres et al. 2013, two utility field experiments; Allcott & Rogers 2014, Opower, >6M households), supported by consumer meta-analyses (Melnyk et al. 2022; Melnyk et al. 2019). Hotel-towel replications are mixed, which is reflected in the myths and boundary conditions.",
+  "grade_for_readers": "Strong real-world evidence that norm messages work, but effects are usually small and some famous examples don't always replicate.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2 field experiments verified from abstracts; towel replications mixed"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/00222429211029199",
+   "10.1027/2151-2604/a000352",
+   "10.1093/hcr/hqz023",
+   "10.1016/j.gloenvcha.2013.07.029"
+  ],
+  "replications": [
+   "10.1371/journal.pone.0104086",
+   "10.1080/00224545.2013.855623",
+   "10.1080/15534510701755614",
+   "10.1177/0956797616644081"
+  ],
+  "open_questions": [
+   "Why do the hotel-towel replications diverge: culture, baseline reuse rates, or sign wording?",
+   "How much of the Opower effect is the descriptive comparison versus the approval cue that accompanies it?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.58.6.1015",
+   "apa": "Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places. Journal of Personality and Social Psychology, 58(6), 1015–1026.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1146/annurev.psych.55.090902.142015",
+   "apa": "Cialdini, R. B., & Goldstein, N. J. (2004). Social influence: Compliance and conformity. Annual Review of Psychology, 55(1), 591–621.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/586910",
+   "apa": "Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A room with a viewpoint: Using social norms to motivate environmental conservation in hotels. Journal of Consumer Research, 35(3), 472–482.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1371/journal.pone.0104086",
+   "apa": "Bohner, G., & Schlüter, L. E. (2014). A room with a viewpoint revisited: Descriptive norms and hotel guests' towel reuse behavior. PLoS ONE, 9(8), e104086.",
+   "tier": 1,
+   "role": "replication (mixed)",
+   "retracted": false,
+   "open_access": true,
+   "note": "A correction notice exists (10.1371/journal.pone.0106606); content not checked.",
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00224545.2013.855623",
+   "apa": "Reese, G., Loew, K., & Steffgen, G. (2014). A towel less: Social norms enhance pro-environmental behavior in hotels. The Journal of Social Psychology, 154(2), 97–100.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/15534510701755614",
+   "apa": "Schultz, W. P., Khazian, A. M., & Zaleski, A. C. (2008). Using normative social influence to promote conservation among hotel guests. Social Influence, 3(1), 4–23.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797616644081",
+   "apa": "Scheibehenne, B., Jamil, T., & Wagenmakers, E.-J. (2016). Bayesian evidence synthesis can reconcile seemingly inconsistent results: The case of hotel towel reuse. Psychological Science, 27(7), 1043–1046.",
+   "tier": 1,
+   "role": "evidence synthesis",
+   "retracted": false,
+   "open_access": false,
+   "status": "no abstract returned; conclusion unverified",
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797616684682",
+   "apa": "Carlsson, R., Schimmack, U., Williams, D. R., & Bürkner, P.-C. (2017). Bayes factors from pooled data are no substitute for Bayesian meta-analysis: Commentary on Scheibehenne, Jamil, and Wagenmakers (2016). Psychological Science, 28(11), 1694–1697.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222429211029199",
+   "apa": "Melnyk, V., Carrillat, F. A., & Melnyk, V. (2022). The influence of social norms on consumer behavior: A meta-analysis. Journal of Marketing, 86(3), 98–120.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1027/2151-2604/a000352",
+   "apa": "Melnyk, V., van Herpen, E., Jak, S., & van Trijp, H. C. M. (2019). The mechanisms of social norms' influence on consumer decision making. Zeitschrift für Psychologie, 227(1), 4–17.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/hcr/hqz023",
+   "apa": "Rhodes, N., Shulman, H. C., & McClaran, N. (2020). Changing norms: A meta-analytic integration of research on social norms appeals. Human Communication Research, 46(2–3), 161–191.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.gloenvcha.2013.07.029",
+   "apa": "Abrahamse, W., & Steg, L. (2013). Social influence approaches to encourage resource conservation: A meta-analysis. Global Environmental Change, 23(6), 1773–1785.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "status": "no abstract returned; findings not used",
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.104.10.3003",
+   "apa": "Allcott, H., & Rogers, T. (2014). The short-run and long-run effects of behavioral interventions: Experimental evidence from energy conservation. American Economic Review, 104(10), 3003–3037.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jleo/ews020",
+   "apa": "Ayres, I., Raseman, S., & Shih, A. (2013). Evidence from two large field experiments that peer comparison feedback can reduce residential energy usage. Journal of Law, Economics, and Organization, 29(5), 992–1022.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jpubeco.2011.03.003",
+   "apa": "Allcott, H. (2011). Social norms and energy conservation. Journal of Public Economics, 95(9–10), 1082–1095.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "status": "no abstract returned; findings not used",
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0013916514553835",
+   "apa": "Schultz, P. W., Messina, A., Tronu, G., Limas, E. F., Gupta, R., & Estrada, M. (2016). Personalized normative feedback and the moderating role of personal norms: A field experiment to reduce residential water consumption. Environment and Behavior, 48(5), 686–710.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3390/su10082848",
+   "apa": "Richter, I., Thøgersen, J., & Klöckner, C. A. (2018). A social norms intervention going wrong: Boomerang effects from descriptive norms information. Sustainability, 10(8), 2848.",
+   "tier": 1,
+   "role": "field experiment (disconfirming)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/00222429211029199",
+   "why": "Open-access meta-analysis of norms in consumer behaviour"
+  },
+  {
+   "doi": "10.1371/journal.pone.0104086",
+   "why": "Open-access replication of the towel study, with its surprising result"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Scheibehenne, Jamil & Wagenmakers (2016) full text: their pooled conclusion about towel reuse is unverified (memory: moderate evidence for a descriptive-norm effect across seven studies); also read Carlsson et al. (2017) critique and the authors' reply (10.1177/0956797617724426, not checked)",
+   "Allcott (2011) has no abstract in the tool: the often-quoted ~2% Opower saving is unverified-memory and not used",
+   "Abrahamse & Steg (2013) has no abstract: extract effect sizes for social-norm feedback from full text (OA)",
+   "Goldstein et al. (2008) full text needed for reuse rates by condition (memory: ~44% vs ~35%; unverified, not used)",
+   "Bohner & Schlüter (2014) has a correction notice (10.1371/journal.pone.0106606): check its content",
+   "Commerce-section assignment rests on Melnyk et al. (2022), Richter et al. (2018) supermarket study and the hotel studies; section_hint was 'Public policy & prosocial'"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

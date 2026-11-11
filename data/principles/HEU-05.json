@@ -1,0 +1,307 @@
+{
+ "id": "HEU-05",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Halo Effect",
+  "display_subtitle": "One good thing makes everything look good",
+  "scientific_name": "Halo effect",
+  "aliases": [
+   "halo error",
+   "horn effect",
+   "reverse halo",
+   "what-is-beautiful-is-good stereotype",
+   "health halo",
+   "CSR halo"
+  ],
+  "naming_note": "Reader-facing name first. Absorbs v0.1 HEU-06 (Horn effect), the negative counterpart, as an alias."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Impression formation",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-04",
+    "name": "Affect heuristic",
+    "relationship": "A global feeling colours specific judgments."
+   },
+   {
+    "id": "HEU-44",
+    "name": "Brand as heuristic",
+    "relationship": "Brand reputation can halo onto product judgments."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "One standout trait, good or bad, spills over onto everything else we judge about a person, brand or product.",
+  "plain_definition": "If we like one thing about someone or something, we tend to rate their other qualities more highly too, often without realising it. The negative version (the 'horn effect') works the same way in reverse.",
+  "technical_definition": "A tendency for a global evaluation, or one salient attribute, to influence ratings of other, logically independent attributes of the same target, often without the rater's awareness.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "We form an overall impression quickly and then use it to fill in details we can't easily assess. Nisbett and Wilson (1977) showed that people were unaware of this: those who disliked a lecturer believed it was his appearance that made them dislike him, when the influence ran the other way.",
+  "sources": [
+   "10.1037/0022-3514.35.4.250"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.35.4.250",
+  "headline": "The warm and cold lecturer",
+  "who_when": "Richard Nisbett and Timothy Wilson, JPSP, 1977",
+  "what_they_did": "Students watched one of two videotaped interviews with the same college instructor, who spoke with a European accent: warm and friendly in one, cold and distant in the other.",
+  "what_they_found": [
+   "Students who saw the warm version rated his appearance, mannerisms and accent as appealing; those who saw the cold version rated them as irritating.",
+   "Participants were unaware of the influence, and those who saw the cold instructor believed the direction ran the other way."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Thorndike (1920) coined the term; that paper has no abstract and needs a full-text read."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/0033-2909.110.1.109",
+   "short_name": "Beauty is good, but…",
+   "who_when": "Eagly, Ashmore, Makhijani & Longo, Psychological Bulletin, 1991",
+   "setting": "Person-perception studies",
+   "design": "Meta-analysis",
+   "finding": "Attractive targets were ascribed more favourable traits and outcomes, but the average effect was moderate and varied a lot: largest for social competence and near zero for some other dimensions.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The halo is real but selective, not a blanket glow."
+  },
+  {
+   "doi": "10.1037/0033-2909.126.3.390",
+   "short_name": "Maxims or myths of beauty",
+   "who_when": "Langlois et al., Psychological Bulletin, 2000",
+   "setting": "Children and adults",
+   "design": "Eleven meta-analyses",
+   "finding": "Attractive children and adults are judged and treated more positively than unattractive ones, even by people who know them.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The beauty halo extends beyond first impressions."
+  },
+  {
+   "doi": "10.1086/680089",
+   "short_name": "The benevolent halo of CSR",
+   "who_when": "Chernev & Blair, Journal of Consumer Research, 2015",
+   "setting": "Consumer product evaluations",
+   "design": "Experiments on corporate charitable giving",
+   "finding": "Charitable acts unrelated to a company's core business led consumers to perceive its products as performing better, even when they could directly experience the product; the effect weakened when the giving seemed self-interested.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Good deeds can make products seem to work better."
+  },
+  {
+   "doi": "10.1086/519499",
+   "short_name": "Health halos at fast-food chains",
+   "who_when": "Chandon & Wansink, Journal of Consumer Research, 2007",
+   "setting": "Fast-food restaurants",
+   "design": "Four studies",
+   "finding": "People underestimated calories in main dishes and chose higher-calorie sides, drinks or desserts when a chain claimed to be healthy; asking people to consider the opposite removed the effect.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A 'healthy' label can lead to eating more.",
+   "note": "Co-author Brian Wansink had multiple other papers retracted for data problems; this paper is not retracted (checked 2026-11-11) but should not be the sole support for any claim."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Langlois et al. ran 11 meta-analyses on attractiveness",
+   "doi": "10.1037/0033-2909.126.3.390",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The judged trait is social competence (largest beauty halo)",
+    "doi": "10.1037/0033-2909.110.1.109",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Good deeds appear motivated by benevolence rather than self-interest",
+    "doi": "10.1086/680089",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The judged trait is unrelated to the halo source (beauty halo near zero for some dimensions)",
+    "doi": "10.1037/0033-2909.110.1.109",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People are asked to consider the opposite of a health claim",
+    "doi": "10.1086/519499",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "'What is beautiful is good' is a strong, universal rule.",
+   "reality": "A meta-analysis found the average effect moderate and highly variable, strongest for social competence and near zero for some traits.",
+   "doi": "10.1037/0033-2909.110.1.109",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "People know when a first impression is colouring their judgment.",
+   "reality": "Participants were unaware of the halo and even believed the influence ran in the opposite direction.",
+   "doi": "10.1037/0022-3514.35.4.250",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Assuming a well-designed gadget is also more reliable",
+   "Trusting a charming salesperson's product claims",
+   "One rude support call souring your view of a whole brand (horn effect)"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Corporate social responsibility campaigns that lift product perceptions (Chernev & Blair 2015)",
+   "Health claims on menus that lower calorie estimates (Chandon & Wansink 2007)",
+   "Premium design and packaging (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Rate the specific attribute on its own evidence: reviews, specs, tests.",
+   "Ask 'would I believe this if I disliked the brand?'"
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Health and 'green' halos created by vague claims can mislead; many jurisdictions regulate health and environmental claims.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analyses of the attractiveness halo (Eagly et al. 1991; Langlois et al. 2000) and independent commerce experiments (Chernev & Blair 2015). No bias-corrected meta-analysis or large field study for commerce settings found, so not A.",
+  "grade_for_readers": "Good evidence, with clear limits: the halo is selective and moderate in size.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A (halo) / B (horn)",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "Verified abstracts: two meta-analyses (no bias correction reported in abstract), consumer experiments; no field study located"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/0033-2909.110.1.109",
+   "10.1037/0033-2909.126.3.390"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Is the horn effect larger than the halo effect for brands (no direct Tier 1 test located)?",
+   "How large are halo effects on real purchases rather than ratings?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0071663",
+   "apa": "Thorndike, E. (1920). A constant error in psychological ratings. Journal of Applied Psychology, 4(1), 25–29.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; term coined here"
+  },
+  {
+   "doi": "10.1037/0022-3514.35.4.250",
+   "apa": "Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. Journal of Personality and Social Psychology, 35(4), 250–256.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/h0033731",
+   "apa": "Dion, K., Berscheid, E., & Walster, E. (1972). What is beautiful is good. Journal of Personality and Social Psychology, 24(3), 285–290.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.110.1.109",
+   "apa": "Eagly, A. H., Ashmore, R. D., Makhijani, M. G., & Longo, L. C. (1991). What is beautiful is good, but…: A meta-analytic review of research on the physical attractiveness stereotype. Psychological Bulletin, 110(1), 109–128.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0033-2909.126.3.390",
+   "apa": "Langlois, J. H., Kalakanis, L., Rubenstein, A. J., Larson, A., Hallam, M., & Smoot, M. (2000). Maxims or myths of beauty? A meta-analytic and theoretical review. Psychological Bulletin, 126(3), 390–423.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/680089",
+   "apa": "Chernev, A., & Blair, S. (2015). Doing Well by Doing Good: The Benevolent Halo of Corporate Social Responsibility. Journal of Consumer Research, 41(6), 1412–1425.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/519499",
+   "apa": "Chandon, P., & Wansink, B. (2007). The Biasing Health Halos of Fast-Food Restaurant Health Claims: Lower Calorie Estimates and Higher Side-Dish Consumption Intentions. Journal of Consumer Research, 34(3), 301–314.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "co-author with retractions elsewhere; this paper not retracted"
+  },
+  {
+   "doi": "10.1016/j.jretconser.2019.101890",
+   "apa": "Richetin, J., Demartini, E., Gaviglio, A., Ricci, E. C., Stranieri, S., Banterle, A., & Perugini, M. (2021). The biasing effect of evocative attributes at the implicit and explicit level: The tradition halo and the industrial horn in food products evaluations. Journal of Retailing and Consumer Services, 61, 101890.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract); title reports a 'tradition halo' and 'industrial horn' in food evaluations"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/0022-3514.35.4.250",
+   "why": "Open-access classic: short and readable"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Thorndike (1920) full text to confirm the original definition",
+   "Read Richetin et al. (2021) to confirm the horn-effect finding before using it",
+   "Search for a field study of halo effects on sales to support any A grade",
+   "Avoid using Chandon & Wansink (2007) as the sole support for any claim"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "id": "SOC-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "What People Approve Of",
+  "display_subtitle": "Why \"most people think you should\" is a different lever from \"most people do\"",
+  "scientific_name": "Injunctive social norms",
+  "aliases": [
+   "injunctive norms",
+   "prescriptive norms",
+   "social approval cues",
+   "subjective norms (related)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence and norms",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-01",
+    "name": "Descriptive norms",
+    "relationship": "The partner concept: what people actually do."
+   },
+   {
+    "id": "SOC-03",
+    "name": "Boomerang effect",
+    "relationship": "Adding approval cues is the classic fix for norm messages that backfire."
+   },
+   {
+    "id": "SOC-04",
+    "name": "Dynamic norms",
+    "relationship": "Another way to motivate when the current majority behaviour is undesirable."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Knowing what others approve of can steer us, but on its own it moves what we intend more reliably than what we do.",
+  "plain_definition": "An injunctive norm is what people around us think is right or wrong: what earns approval or a frown. Messages like \"people here appreciate it when you…\" or a smiley face for good behaviour use this lever. It is different from simply saying what most people do.",
+  "technical_definition": "Perceptions of what most others approve or disapprove of (what ought to be done), as distinct from descriptive norms (what is typically done). Injunctive norms motivate through anticipated social sanctions and rewards.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Cialdini and colleagues separated two kinds of norms that can pull in different directions: what most others approve of, and what most others do. Approval signals what will earn social reward or punishment. Meta-analyses suggest approval norms relate more strongly to people's attitudes and intentions, while what others actually do relates more closely to behaviour.",
+  "sources": [
+   "10.1037/0022-3514.58.6.1015",
+   "10.1027/2151-2604/a000352",
+   "10.1080/10410236.2026.2678927"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.58.6.1015",
+  "headline": "Two kinds of norms, two different levers",
+  "who_when": "Robert Cialdini, Raymond Reno and Carl Kallgren, Journal of Personality and Social Psychology, 1990",
+  "what_they_did": "In 5 natural settings, they focused people on either what most others do about littering or what most others approve of, and recorded littering.",
+  "what_they_found": [
+   "Littering changed in line with whichever type of norm was made more salient.",
+   "The two norm types can act antagonistically, so they need to be separated."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Which study manipulated the injunctive norm and how (e.g. the often-told litter-on-the-ground manipulations)."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1467-9280.2007.01917.x",
+   "short_name": "The smiley face on the energy bill",
+   "who_when": "Schultz, Nolan, Cialdini, Goldstein & Griskevicius, Psychological Science, 2007",
+   "setting": "Household energy use in California",
+   "design": "Field experiment with normative feedback",
+   "finding": "Telling households their neighbourhood average caused low users to consume more (a boomerang). Adding an injunctive message of approval or disapproval eliminated the boomerang effect.",
+   "why_it_matters_for_readers": "The best-known case where approval cues fix a norm message that would otherwise backfire."
+  },
+  {
+   "doi": "10.1093/hcr/hqz023",
+   "short_name": "Norm-appeals meta-analysis",
+   "who_when": "Rhodes, Shulman & McClaran, Human Communication Research, 2020",
+   "setting": "Social-norm campaigns (e.g. safe drinking among students)",
+   "design": "Meta-analysis of 110 articles",
+   "finding": "Norm manipulations are consistently effective but small, with significant heterogeneity. Injunctive norms, though underused, may be more effective in changing behaviour than previously thought.",
+   "why_it_matters_for_readers": "Approval messages are an under-used tool, but expect modest effects."
+  },
+  {
+   "doi": "10.1027/2151-2604/a000352",
+   "short_name": "Consumer-decision meta-analysis",
+   "who_when": "Melnyk, van Herpen, Jak & van Trijp, Zeitschrift für Psychologie, 2019",
+   "setting": "Consumer decision making",
+   "design": "Meta-analysis across 297 studies",
+   "finding": "Descriptive norms influence behaviour more strongly; injunctive norms are more strongly related to intentions.",
+   "why_it_matters_for_readers": "\"People approve\" may change what shoppers say they will do more than what they buy."
+  },
+  {
+   "doi": "10.1177/1086026619831651",
+   "short_name": "Workplace restaurant test",
+   "who_when": "Salmivaara & Lankoski, Organization & Environment, 2021",
+   "setting": "19 workplace restaurants in Finland",
+   "design": "Field experiment (N = 1,289) with two injunctive norm messages promoting a sustainable fish dish",
+   "finding": "Injunctive norm messages were ineffective at steering choice in the overall population, with possible effects in some subgroups and when the two messages were combined.",
+   "why_it_matters_for_readers": "A real-world test in which approval messages alone did not shift what people ordered."
+  },
+  {
+   "doi": "10.1016/j.appet.2013.01.020",
+   "short_name": "Campus food-court signs",
+   "who_when": "Mollen, Rimal, Ruiter & Kok, Appetite, 2013",
+   "setting": "On-campus food court",
+   "design": "Field experiment comparing healthy descriptive, healthy injunctive and unhealthy descriptive norm signs",
+   "finding": "The healthy descriptive norm increased healthy choices; the difference between the injunctive norm sign and control was not significant.",
+   "why_it_matters_for_readers": "Another field test where \"what people do\" beat \"what people approve of\"."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 99 studies (N = 80,722) in health contexts, perceived approval norms tracked attitudes and intentions, while perceived descriptive norms tracked actual behaviour",
+   "doi": "10.1080/10410236.2026.2678927",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 110 articles found norm appeals consistently effective, with small effects overall",
+   "doi": "10.1093/hcr/hqz023",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In a field experiment in 19 workplace restaurants (N = 1,289), injunctive norm messages did not shift choice overall",
+   "doi": "10.1177/1086026619831651",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Paired with a descriptive norm, to prevent above-average performers from sliding toward the average",
+    "doi": "10.1111/j.1467-9280.2007.01917.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Perceived injunctive norms amplified the effects of descriptive norms across outcomes",
+    "doi": "10.1080/10410236.2026.2678927",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The outcome is an intention or attitude rather than observed behaviour",
+    "doi": "10.1027/2151-2604/a000352",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Used alone to change real choices: no overall effect in workplace restaurants, non-significant in a food court",
+    "doi": [
+     "10.1177/1086026619831651",
+     "10.1016/j.appet.2013.01.020"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Telling people what they \"should\" do is as effective as telling them what others do.",
+   "reality": "Two consumer and health meta-analyses find approval norms relate more to intentions and descriptive norms more to behaviour; standalone approval messages often fail in field tests.",
+   "doi": [
+    "10.1027/2151-2604/a000352",
+    "10.1080/10410236.2026.2678927"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "A smiley face always fixes a backfiring norm message.",
+   "reality": "It did in the original household field experiment, but a later field experiment in retail electricity found boomerang effects even when peer comparisons were coupled with normative comparisons.",
+   "doi": [
+    "10.1111/j.1467-9280.2007.01917.x",
+    "10.1162/rest_a_00695"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Smiley or frowny faces on utility bills",
+   "\"Thank you for not smoking\" signs",
+   "\"Recommended by experts\" or \"approved by parents\" labels",
+   "Applause or likes as visible approval"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Pairing \"most customers do X\" with an approval cue (\"and they love it\")",
+   "Approval badges and endorsements on product pages",
+   "Customer-service scripts that praise desired behaviour"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when a message tells you what you \"should\" feel rather than giving evidence.",
+   "Ask who exactly approves, and whether their approval matters for your decision."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Approval cues are generally benign. Fabricated endorsements or fake approval counts may be misleading advertising.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting meta-analyses exist (Rhodes et al. 2020; Melnyk et al. 2019; Kalny et al. 2026), but field tests of standalone injunctive messages are mixed (null overall in Salmivaara & Lankoski 2021; non-significant in Mollen et al. 2013) and the strongest field evidence (Schultz et al. 2007) concerns injunctive cues as an add-on to descriptive norms.",
+  "grade_for_readers": "Approval messages shift what people intend; their effect on actual choices is less reliable unless combined with \"what others do\".",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "mixed standalone field evidence found"
+   }
+  ],
+  "meta_analyses": [
+   "10.1093/hcr/hqz023",
+   "10.1027/2151-2604/a000352",
+   "10.1080/10410236.2026.2678927",
+   "10.1080/08941920.2020.1729912"
+  ],
+  "replications": [
+   "10.1177/1745691617693325",
+   "10.1162/rest_a_00695"
+  ],
+  "open_questions": [
+   "Does an injunctive cue add anything beyond a descriptive comparison in large field experiments? (Bhanot 2021 addresses this; abstract not available.)",
+   "Which wording of approval cues works for purchases, rather than for conservation?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.58.6.1015",
+   "apa": "Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places. Journal of Personality and Social Psychology, 58(6), 1015–1026.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2007.01917.x",
+   "apa": "Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2007). The Constructive, Destructive, and Reconstructive Power of Social Norms. Psychological Science, 18(5), 429–434.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1745691617693325",
+   "apa": "Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2018). The Constructive, Destructive, and Reconstructive Power of Social Norms: Reprise. Perspectives on Psychological Science, 13(2), 249–254.",
+   "tier": 1,
+   "role": "retrospective",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/hcr/hqz023",
+   "apa": "Rhodes, N., Shulman, H. C., & McClaran, N. (2020). Changing Norms: A Meta-Analytic Integration of Research on Social Norms Appeals. Human Communication Research, 46(2-3), 161–191.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1027/2151-2604/a000352",
+   "apa": "Melnyk, V., van Herpen, E., Jak, S., & van Trijp, H. C. M. (2019). The Mechanisms of Social Norms’ Influence on Consumer Decision Making: A Meta-Analysis. Zeitschrift für Psychologie, 227(1), 4–17.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/10410236.2026.2678927",
+   "apa": "Kalny, C., Walter, N., Lapinski, M., Shulman, H., & Demetriades, S. (2026). Descriptive Norms ≠ Injunctive Norms: A Meta-Analytic Review Across Four Health Contexts. Health Communication, 1–16.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/08941920.2020.1729912",
+   "apa": "Niemiec, R. M., Champine, V., Vaske, J. J., & Mertens, A. (2020). Does the Impact of Norms Vary by Type of Norm and Type of Conservation Behavior? A Meta-Analysis. Society & Natural Resources, 33(8), 1024–1040.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1086026619831651",
+   "apa": "Salmivaara, L., & Lankoski, L. (2021). Promoting Sustainable Consumer Behaviour Through the Activation of Injunctive Social Norms: A Field Experiment in 19 Workplace Restaurants. Organization & Environment, 34(3), 361–386.",
+   "tier": 1,
+   "role": "field experiment (null)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.appet.2013.01.020",
+   "apa": "Mollen, S., Rimal, R. N., Ruiter, R. A., & Kok, G. (2013). Healthy and unhealthy social norms and food selection. Findings from a field-experiment. Appetite, 65, 83–89.",
+   "tier": 1,
+   "role": "field experiment (null for injunctive)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/rest_a_00695",
+   "apa": "Byrne, D. P., Nauze, A. L., & Martin, L. A. (2018). Tell Me Something I Don’t Already Know: Informedness and the Impact of Information Programs. The Review of Economics and Statistics, 100(3), 510–527.",
+   "tier": 1,
+   "role": "field experiment (disconfirming)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.obhdp.2018.11.002",
+   "apa": "Bhanot, S. P. (2021). Isolating the effect of injunctive norms on conservation behavior: New evidence from a field experiment in California. Organizational Behavior and Human Decision Processes, 163, 30–42.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1111/j.1467-9280.2007.01917.x",
+   "why": "Open-access classic field experiment"
+  },
+  {
+   "doi": "10.1177/1086026619831651",
+   "why": "Open-access field test with a null result"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Bhanot (2021) OBHDP has no abstract: read full text; memory suggests injunctive smiley faces added little beyond comparisons in a California water field experiment (unverified-memory, not used)",
+   "Niemiec et al. (2020) concerns norms and intentions (correlational); used only as a meta-analysis listing",
+   "Kalny et al. (2026) is new: confirm print volume/issue/pages before publication"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

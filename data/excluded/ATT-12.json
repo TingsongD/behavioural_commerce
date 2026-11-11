@@ -1,0 +1,18 @@
+{
+ "id": "ATT-12",
+ "term": "Scanning patterns (F-pattern, etc.)",
+ "decision": "excluded",
+ "reason": "The F-pattern comes from Nielsen Norman Group eye-tracking reports (practitioner, not peer-reviewed). No Tier 1 empirical study testing an F-shaped scanning pattern on web pages was found. Related peer-reviewed eye-tracking work exists (e.g. banner blindness, gaze cueing, visual salience), but none defines or tests the F-pattern itself.",
+ "searched": [
+  "F-shaped pattern reading web pages eye tracking",
+  "eye tracking web page scanning pattern F-shape top-left",
+  "F-pattern reading web eye tracking",
+  "golden triangle eye tracking search results Granka Joachims"
+ ],
+ "covered_by": [
+  "ATT-11",
+  "ATT-14",
+  "ATT-15"
+ ],
+ "checked": "2026-11-11"
+}

@@ -1,0 +1,255 @@
+{
+ "id": "SOC-62",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Buy Local, Feel Loyal",
+  "display_subtitle": "When buying foreign feels like a betrayal",
+  "scientific_name": "Consumer ethnocentrism",
+  "aliases": [
+   "consumer ethnocentrism",
+   "CETSCALE",
+   "buy-domestic bias",
+   "home-country bias in purchasing"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-43",
+    "name": "Country-of-origin effect",
+    "relationship": "Origin cues; ethnocentrism is the motive that makes 'domestic' matter."
+   },
+   {
+    "id": "SOC-11",
+    "name": "Social identity",
+    "relationship": "National identity drives the preference."
+   },
+   {
+    "id": "HEU-44",
+    "name": "Brands as shortcuts",
+    "relationship": "Local brands can carry identity value."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Some consumers feel that buying imported goods is wrong, so they rate home-made products higher and are more willing to buy them.",
+  "plain_definition": "Consumer ethnocentrism is the belief that buying foreign products hurts your country and its jobs. People high in it judge domestic products as better and are more willing to buy them. The effect is real across many countries, but it shows up more in what people say than in what they buy, and it varies by product.",
+  "technical_definition": "Consumers' beliefs about the appropriateness and morality of purchasing foreign-made products, measured by the CETSCALE; associated with more favourable judgments of, and willingness to buy, domestic products.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Buying becomes a way to express loyalty to one's group and to protect the national economy. Shimp & Sharma (1987) introduced the concept and its measure; meta-analytic work shows it raises domestic product judgments and willingness to buy (Guo & Zhou, 2017).",
+  "sources": [
+   "10.2307/3151638",
+   "10.2224/sbp.5548"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.2307/3151638",
+  "headline": "Measuring buy-domestic sentiment",
+  "who_when": "Terence Shimp and Subhash Sharma, Journal of Marketing Research, 1987",
+  "what_they_did": "Introduced consumer ethnocentrism and developed the CETSCALE, validated across four studies.",
+  "what_they_found": [
+   "The CETSCALE showed reliability and convergent and discriminant validity.",
+   "Consumer ethnocentrism was moderately predictive of theoretically related constructs."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample details and the items of the scale."
+ },
+ "key_studies": [
+  {
+   "doi": "10.2224/sbp.5548",
+   "short_name": "The first meta-analysis",
+   "who_when": "Guo & Zhou, Social Behavior and Personality, 2017",
+   "setting": "60 studies, total sample 15,585",
+   "design": "Meta-analysis",
+   "finding": "Consumer ethnocentrism increased domestic product judgments and willingness to buy domestic products, and lowered foreign product judgments, but did not reduce willingness to buy foreign products. Effects were moderated by economic development, culture and sample type.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the effect is mostly about favouring home products, not boycotting foreign ones."
+  },
+  {
+   "doi": "10.1108/imr-03-2015-0057",
+   "short_name": "What people actually bought",
+   "who_when": "Balabanis & Siamagka, International Marketing Review, 2017",
+   "setting": "468 US consumers reporting brand purchases in ten categories",
+   "design": "Survey of self-reported purchases",
+   "finding": "Product category was an important determinant of ethnocentrism's behavioural effects; it mattered more for the most expensive categories than for frequently bought convenience items, and product visibility did not strengthen it.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Ethnocentrism shows up in big-ticket purchases more than everyday ones."
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2021.12.002",
+   "short_name": "57 countries",
+   "who_when": "Balabanis & Siamagka, International Journal of Research in Marketing, 2022",
+   "setting": "Consumer ethnocentrism across 57 countries",
+   "design": "Meta-analysis (abstract unavailable)",
+   "finding": "UNVERIFIED (no abstract). Title states a meta-analysis across 57 countries; findings need the full text.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The broadest cross-country summary, once checked."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Meta-analysis of 60 studies (15,585 people): ethnocentrism raises domestic product judgments and willingness to buy",
+   "doi": "10.2224/sbp.5548",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Domestic product judgments and willingness to buy domestic goods",
+    "doi": "10.2224/sbp.5548",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Expensive product categories rather than frequent convenience purchases",
+    "doi": "10.1108/imr-03-2015-0057",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Willingness to buy foreign products (no significant reduction in the meta-analysis)",
+    "doi": "10.2224/sbp.5548",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Cultural similarity of the foreign country did not mitigate the effects, and product visibility did not strengthen them",
+    "doi": "10.1108/imr-03-2015-0057",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Patriotic shoppers avoid foreign goods.",
+   "reality": "In the meta-analysis, ethnocentrism raised domestic product judgments and willingness to buy domestic, but did not lower willingness to buy foreign products.",
+   "doi": "10.2224/sbp.5548",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Buy British' or 'Made in USA' campaigns",
+   "Choosing a domestic car brand partly out of loyalty",
+   "Feeling guilty buying an imported product when a local one exists"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Emphasising local roots and local jobs in marketing (suggested by Guo & Zhou)",
+   "Flag-and-origin labelling on packs (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Decide whether local origin matters to you for its own sake (jobs, environment), and then compare quality and price separately.",
+   "Check what 'made in' actually means; final assembly can count."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Origin claims are regulated (e.g. 'Made in USA' rules by the FTC). Misleading origin labelling is unlawful in many jurisdictions.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analytic support (Guo & Zhou 2017, 60 studies; Balabanis & Siamagka 2022, abstract unavailable) plus independent survey studies. Not A: evidence is mostly self-reported attitudes and intentions; no field study of actual purchases or bias-corrected estimate verified.",
+  "grade_for_readers": "Reliable in surveys around the world; its effect on actual buying is weaker and depends on the product.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.2224/sbp.5548",
+   "10.1016/j.ijresmar.2021.12.002"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How much does ethnocentrism change actual purchases, measured from sales or scanner data?",
+   "Has it risen with trade disputes and 'buy local' movements?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/3151638",
+   "apa": "Shimp, T. A., & Sharma, S. (1987). Consumer Ethnocentrism: Construction and Validation of the CETSCALE. Journal of Marketing Research, 24(3), 280.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2224/sbp.5548",
+   "apa": "Guo, G., & Zhou, X. (2017). Consumer ethnocentrism on product judgment and willingness to buy: A meta-analysis. Social Behavior and Personality: an international journal, 45(1), 163–176.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1108/imr-03-2015-0057",
+   "apa": "Balabanis, G., & Siamagka, N.-T. (2017). Inconsistencies in the behavioural effects of consumer ethnocentrism. International Marketing Review, 34(2), 166–182.",
+   "tier": 1,
+   "role": "supporting evidence (behavioural survey)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2021.12.002",
+   "apa": "Balabanis, G., & Siamagka, N. T. (2022). A meta-analysis of consumer ethnocentrism across 57 countries. International Journal of Research in Marketing, 39(3), 745–763.",
+   "tier": 1,
+   "role": "meta-analysis (abstract unavailable)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.2224/sbp.5548",
+   "why": "Open access meta-analysis"
+  },
+  {
+   "doi": "10.1016/j.ijresmar.2021.12.002",
+   "why": "Open access meta-analysis across 57 countries"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Balabanis & Siamagka (2022) full text (open access, no abstract) and add its main estimates",
+   "Two DOIs exist for Shimp & Sharma (1987) (10.2307/3151638 and 10.1177/002224378702400304); confirm the canonical one",
+   "Search for field/scanner evidence of ethnocentrism on actual sales"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

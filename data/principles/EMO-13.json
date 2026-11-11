@@ -1,0 +1,244 @@
+{
+ "id": "EMO-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Funny Ads",
+  "display_subtitle": "Does making people laugh make them buy?",
+  "scientific_name": "Humour in advertising",
+  "aliases": [
+   "humor appeals",
+   "humorous advertising"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-01",
+    "name": "Elaboration Likelihood Model",
+    "relationship": "Humour as a peripheral cue."
+   },
+   {
+    "id": "EMO-06",
+    "name": "Arousal and sharing",
+    "relationship": "Amusement increases sharing of video ads."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Humour grabs attention and makes people like an ad, but whether it changes what they buy is much less certain.",
+  "plain_definition": "Advertisers love humour. Research reviews conclude it is no guarantee of a better ad: its effects depend on the audience, the product, the situation and the type of humour. In field data on shared video ads, amusement was one of the emotions that boosted sharing.",
+  "technical_definition": "The use of humour in advertising messages to gain attention, increase liking and, potentially, persuasion; its effects depend on objectives, audience, situation and type of humour (Weinberger & Gulas, 1992).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Humour attracts attention and creates positive feelings toward the ad, which may transfer to the brand. Its effect on persuasion depends on fit with the product, the audience and the goal (Weinberger & Gulas, 1992).",
+  "sources": [
+   "10.1080/00913367.1992.10673384"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1080/00913367.1992.10673384",
+  "headline": "The humour review",
+  "who_when": "Marc Weinberger and Charles Gulas, Journal of Advertising, 1992",
+  "what_they_did": "Reviewed the research on humour in advertising since the previous major review.",
+  "what_they_found": [
+   "The research only partially supported earlier conclusions.",
+   "Humour is by no means a guarantee of better ads.",
+   "Its effect depends on objectives, audience, situation and type of humour."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s11747-008-0096-y",
+   "short_name": "Meta-analysis of humour in ads",
+   "who_when": "Eisend, Journal of the Academy of Marketing Science, 2009",
+   "setting": "Meta-analysis",
+   "design": "Meta-analysis of humour effects in advertising",
+   "finding": "UNVERIFIED (no abstract available): commonly reported to find humour increases attention and liking more than persuasion or purchase intention.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The key quantitative source; must be read before use.",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1007/s11002-010-9116-z",
+   "short_name": "How humour works",
+   "who_when": "Eisend, Marketing Letters, 2011",
+   "setting": "Meta-analysis",
+   "design": "Meta-analytic test of alternative models of humour effects",
+   "finding": "UNVERIFIED (no abstract available).",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  },
+  {
+   "doi": "10.1177/0022242919841034",
+   "short_name": "Amusement drives sharing",
+   "who_when": "Tellis, MacInnis, Tirunillai & Zhang, Journal of Marketing, 2019",
+   "setting": "Video ads, social media",
+   "design": "Two independent field studies, 11 emotions and over 60 ad characteristics",
+   "finding": "Positive emotions including amusement increased sharing of video ads.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Field evidence that funny ads spread."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Field data on video ads: amusement was among the positive emotions that increased sharing (two field studies, 11 emotions)",
+   "doi": "10.1177/0022242919841034",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Humour fits the objective, audience, situation and type of humour",
+    "doi": "10.1080/00913367.1992.10673384",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The goal is sharing on general social platforms",
+    "doi": "10.1177/0022242919841034",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Humour is used without regard to the audience or product: it is no guarantee of a better ad",
+    "doi": "10.1080/00913367.1992.10673384",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Funny ads always sell more.",
+   "reality": "A major review concluded humour is no guarantee of better ads; effects depend on context.",
+   "doi": "10.1080/00913367.1992.10673384",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Super Bowl comedy ads",
+   "Witty social-media posts from brands"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Humorous video ads designed for sharing (Tellis et al. 2019)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Enjoy the joke, then ask what the ad actually told you about the product."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; humour cannot excuse misleading claims.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B (provisional): at least one meta-analysis exists (Eisend 2009, 2011) plus a Tier 1 review and field evidence on sharing. The meta-analytic findings are unverified because no abstract was available; the grade must be re-checked after a full-text read.",
+  "grade_for_readers": "Humour reliably helps attention and liking; its effect on buying is less clear.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s11747-008-0096-y",
+   "10.1007/s11002-010-9116-z"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Does humour change purchases in field experiments?",
+   "Which humour types work for which products?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1080/00913367.1992.10673384",
+   "tier": 1,
+   "role": "origin / review",
+   "apa": "Weinberger, M. G., & Gulas, C. S. (1992). The Impact of Humor in Advertising: A Review. Journal of Advertising, 21(4), 35–59.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-008-0096-y",
+   "tier": 1,
+   "role": "meta-analysis",
+   "status": "finding unverified",
+   "apa": "Eisend, M. (2009). A meta-analysis of humor in advertising. Journal of the Academy of Marketing Science, 37(2), 191–203.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11002-010-9116-z",
+   "tier": 1,
+   "role": "meta-analysis",
+   "status": "finding unverified",
+   "apa": "Eisend, M. (2011). How humor in advertising works: A meta-analytic test of alternative models. Marketing Letters, 22(2), 115–132.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022242919841034",
+   "tier": 1,
+   "role": "field studies",
+   "apa": "Tellis, G. J., MacInnis, D. J., Tirunillai, S., & Zhang, Y. (2019). What Drives Virality (Sharing) of Online Digital Content? The Critical Role of Information, Emotion, and Brand Prominence. Journal of Marketing, 83(4), 1–20.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/00913367.1992.10673384",
+   "why": "Open-access review"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Eisend (2009) and Eisend (2011) full texts: extract effect sizes for attention, liking, persuasion and purchase intention; re-confirm grade",
+   "Search for field experiments of humour on sales"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

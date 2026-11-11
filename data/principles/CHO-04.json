@@ -1,0 +1,329 @@
+{
+ "id": "CHO-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Hassle Factor",
+  "display_subtitle": "How a few extra clicks or forms change what people do",
+  "scientific_name": "Friction (transaction / hassle costs)",
+  "aliases": [
+   "hassle costs",
+   "psychological frictions",
+   "application costs",
+   "removing friction",
+   "adding friction",
+   "ordeal"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Choice architecture",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "CHO-05",
+    "name": "Sludge",
+    "relationship": "Sludge is friction that works against the person's own interests."
+   },
+   {
+    "id": "CHO-10",
+    "name": "Simplification",
+    "relationship": "Simplifying is one way to remove friction."
+   },
+   {
+    "id": "CHO-01",
+    "name": "Default effect",
+    "relationship": "Effort to switch is one reason defaults stick."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Small, boring obstacles such as a form, a phone call or a trip to an office stop people from doing things worth thousands of dollars to them.",
+  "plain_definition": "Friction is the effort, time and confusion it takes to get something done. Even when the reward is big, a little extra hassle makes many people give up or put it off. Remove the hassle and many more people follow through; add hassle and many drop out.",
+  "technical_definition": "Non-monetary costs of completing an action (time, effort, cognitive load, complexity, travel, waiting) whose behavioural impact is disproportionate to their objective size, typically reducing take-up of beneficial programmes or completion of transactions.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "People have limited attention and tend to put off unpleasant tasks. When a step is confusing or effortful, it competes with everything else in life and often loses, even when the payoff is large. Field experiments find that removing paperwork or offering help has much bigger effects than information alone, which points to the hassle itself, not lack of knowledge, as the barrier.",
+  "sources": [
+   "10.1093/qje/qjs017",
+   "10.1093/qje/qjz013"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1093/qje/qjs017",
+  "headline": "The tax preparer who filled in the college aid form",
+  "who_when": "Bettinger, Long, Oreopoulos & Sanbonmatsu, Quarterly Journal of Economics, 2012",
+  "what_they_did": "Low-income families getting help with their taxes at H&R Block were randomly offered immediate help completing the US federal student-aid form (FAFSA), plus aid estimates; others got only the information.",
+  "what_they_found": [
+   "Help with the form substantially increased aid applications and, ultimately, college attendance.",
+   "High-school seniors whose parents got the help were 8 percentage points more likely to complete two years of college (from 28% to 36%).",
+   "Families who got information but no help with the form saw no improvement."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/qje/qjz013",
+   "short_name": "Food-aid sign-up",
+   "who_when": "Finkelstein & Notowidigdo, Quarterly Journal of Economics, 2019",
+   "setting": "Elderly people likely eligible for SNAP food assistance in the US",
+   "design": "Randomised field experiment with 30,000 people: information only, information plus application help, or nothing",
+   "finding": "Within nine months 6% of the control group enrolled, versus 11% with information only and 18% with information plus application assistance.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "6% → 11% → 18% enrolment",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Help with the paperwork tripled sign-ups for a benefit people were already entitled to."
+  },
+  {
+   "doi": "10.1257/pol.20180076",
+   "short_name": "When the benefits office closes",
+   "who_when": "Deshpande & Li, American Economic Journal: Economic Policy, 2019",
+   "setting": "US Social Security field-office closures",
+   "design": "Natural experiment",
+   "finding": "Office closures led to a persistent 16 percent decline in disability recipients nearby, hitting people with moderately severe conditions and less education hardest.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "16 percent fewer disability recipients",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Hassle doesn't just reduce take-up; it changes who gets help."
+  },
+  {
+   "doi": "10.1093/jla/laaa006",
+   "short_name": "Dark patterns at the checkout",
+   "who_when": "Luguri & Strahilevitz, Journal of Legal Analysis, 2021",
+   "setting": "A dubious paid service offered to representative samples of US consumers",
+   "design": "Two large online experiments",
+   "finding": "Mild dark patterns more than doubled sign-ups and aggressive ones nearly quadrupled them; obstruction (making 'no' harder) was among the most effective tactics.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Friction can be used against shoppers too: making the 'no' path harder sells things people don't want."
+  },
+  {
+   "doi": "10.1098/rsos.230053",
+   "short_name": "Nudge and sludge meta-analysis",
+   "who_when": "Luo, Li, Soman & Zhao, Royal Society Open Science, 2023",
+   "setting": "184 field experiments (2,245,373 participants), 2008–2021",
+   "design": "Meta-analysis",
+   "finding": "Interventions that change effort were more effective than those targeting intrinsic motivation; nudges (reducing friction) and sludges (adding it) had similar effect sizes. The authors caution about possible publication bias.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Effort is one of the most reliable levers in behaviour change."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Help completing the student-aid form raised two-year college completion from 28% to 36% for seniors whose parents were helped",
+   "doi": "10.1093/qje/qjs017",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Food-aid enrolment: 6% with no contact, 11% with information, 18% with information plus application help",
+   "doi": "10.1093/qje/qjz013",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Closing a benefits field office cut local disability recipients by 16 percent",
+   "doi": "10.1257/pol.20180076",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Friction is removed through hands-on assistance rather than information alone",
+    "doi": "10.1093/qje/qjs017",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Needier people face greater optimisation frictions",
+    "doi": "10.1093/qje/qjz013",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Less educated consumers were more susceptible to mild dark patterns",
+    "doi": "10.1093/jla/laaa006",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Information without help: aid estimates alone did not improve college outcomes",
+    "doi": "10.1093/qje/qjs017",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Effort-based effects in published field experiments may be inflated by publication bias",
+    "doi": "10.1098/rsos.230053",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People don't claim benefits or finish tasks because they don't care or don't know.",
+   "reality": "Information alone often had little effect; assistance with the actual form or application had large effects.",
+   "doi": [
+    "10.1093/qje/qjs017",
+    "10.1093/qje/qjz013"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "A few extra clicks can't matter for a big decision.",
+   "reality": "In large online experiments, obstruction and other dark patterns more than doubled sign-ups for a dubious service.",
+   "doi": "10.1093/jla/laaa006",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "One-click reordering versus re-entering card details",
+   "Cancelling a gym membership in person only",
+   "Pre-filled tax returns",
+   "Store cards that need a separate form to activate the discount"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Saving payment details and addresses to cut checkout steps",
+   "Guest checkout instead of forced account creation",
+   "Adding friction to cancellation or opt-out (a dark pattern; see CHO-05)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When a company makes leaving hard, set aside a fixed time to do it rather than waiting for a 'good moment'.",
+   "Before signing up, find out how to cancel.",
+   "Ask for help with forms (tax preparers, advice services): help, not information, is what moved people in the studies."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Removing friction is generally benign. Adding friction to exits (cancellation, opt-outs) is a recognised dark pattern; see CHO-05 Sludge.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 2: ≥2 independent large-scale field experiments with consistent results (H&R Block FAFSA experiment, Bettinger et al. 2012; SNAP experiment with 30,000 people, Finkelstein & Notowidigdo 2019), plus a natural experiment (Deshpande & Li 2019) and a commerce experiment (Luguri & Strahilevitz 2021).",
+  "grade_for_readers": "Strong real-world evidence: small hassles have large effects.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Route 2: large field experiments verified from abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1098/rsos.230053"
+  ],
+  "replications": [
+   "10.1257/pol.20180076",
+   "10.1257/aer.20190823"
+  ],
+  "open_questions": [
+   "How much of the effect is pure effort versus confusion or stigma?",
+   "How large are friction effects in ordinary e-commerce checkouts (most tests are in public programmes)?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1093/qje/qjs017",
+   "apa": "Bettinger, E. P., Long, B. T., Oreopoulos, P., & Sanbonmatsu, L. (2012). The Role of Application Assistance and Information in College Decisions: Results from the H&R Block Fafsa Experiment*. The Quarterly Journal of Economics, 127(3), 1205–1242.",
+   "tier": 1,
+   "role": "origin (field experiment)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qjz013",
+   "apa": "Finkelstein, A., & Notowidigdo, M. J. (2019). Take-Up and Targeting: Experimental Evidence from SNAP. The Quarterly Journal of Economics, 134(3), 1505–1556.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/pol.20180076",
+   "apa": "Deshpande, M., & Li, Y. (2019). Who Is Screened Out? Application Costs and the Targeting of Disability Programs. American Economic Journal: Economic Policy, 11(4), 213–248.",
+   "tier": 1,
+   "role": "natural experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jla/laaa006",
+   "apa": "Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109.",
+   "tier": 1,
+   "role": "experiment (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1098/rsos.230053",
+   "apa": "Luo, Y., Li, A., Soman, D., & Zhao, J. (2023). A meta-analytic cognitive framework of nudge and sludge. Royal Society Open Science, 10(11), 230053.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.20190823",
+   "apa": "Domurat, R., Menashe, I., & Yin, W. (2021). The Role of Behavioral Frictions in Health Insurance Marketplace Enrollment and Risk: Evidence from a Field Experiment. American Economic Review, 111(5), 1549–1574.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/qje/qjz013",
+   "why": "Open-access field experiment, clearly written"
+  },
+  {
+   "doi": "10.1093/jla/laaa006",
+   "why": "Open-access study of dark patterns in consumer sign-ups"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Bettinger et al. (2012) combined assistance with information: confirm in full text how much is attributable to assistance alone",
+   "Luguri & Strahilevitz (2021): extract the exact sign-up percentages by condition from the full text if the book quotes them"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

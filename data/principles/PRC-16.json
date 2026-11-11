@@ -1,0 +1,277 @@
+{
+ "id": "PRC-16",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Power of Free",
+  "display_subtitle": "Why a free item beats a nearly free one by more than it should",
+  "scientific_name": "Zero-price effect",
+  "aliases": [
+   "zero price effect",
+   "free effect",
+   "price of zero"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-17",
+    "name": "Free-shipping threshold",
+    "relationship": "Free shipping draws on the same appeal."
+   },
+   {
+    "id": "INF-01",
+    "name": "Reciprocity",
+    "relationship": "Free gifts can also trigger reciprocity."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Dropping a price from one cent to zero changes behaviour far more than any other one-cent cut.",
+  "plain_definition": "When something becomes free, it doesn't just get cheaper: it seems better. In experiments, making the cheaper of two chocolates free caused many people to switch to it, even though the price difference between the two stayed the same. But 'free' isn't magic: when getting the free thing involves hassle or risk, it can make people more suspicious.",
+  "technical_definition": "The zero-price effect is the disproportionate increase in demand for an option when its price falls to zero, beyond what the change in cost–benefit difference predicts, because a zero price appears to add perceived benefit.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "A zero price seems to trigger positive feelings, so people act as if 'free' adds to the benefits, not just removes the cost. The original studies found affect was the most likely explanation. A later account adds a second path: 'free' also triggers scrutiny of hidden costs.",
+  "sources": [
+   "10.1287/mksc.1060.0254",
+   "10.1007/s11747-022-00842-1"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mksc.1060.0254",
+  "headline": "Free chocolate",
+  "who_when": "Kristina Shampanier, Nina Mazar and Dan Ariely, Marketing Science, 2007",
+  "what_they_did": "Contrasted demand for two chocolates while holding the price difference constant, varying whether the cheaper one cost a low positive price or nothing.",
+  "what_they_found": [
+   "When the cheaper chocolate was free, the share choosing it rose dramatically and the share choosing the better chocolate fell.",
+   "People acted as if a zero price added to benefits, not only reduced costs.",
+   "Affect was the most likely source of the effect (rather than social norms or mapping difficulty)."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0047287511418370",
+   "short_name": "The free-breakfast effect",
+   "who_when": "Nicolau & Sellers, Journal of Travel Research, 2012",
+   "setting": "Tourism (hotel) choice",
+   "design": "Experiments with a two-component tourism product",
+   "finding": "When the cheaper hotel option offered a free breakfast, demand for it increased and demand for the preferred, more expensive option fell.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An independent team found the effect for a part of a product (breakfast) being free."
+  },
+  {
+   "doi": "10.1016/j.tourman.2022.104692",
+   "short_name": "A free night",
+   "who_when": "Zhang, Grisolía & Lane, Tourism Management, 2023",
+   "setting": "Hotel choice in China",
+   "design": "Discrete choice experiment",
+   "finding": "People preferred a hotel offering one free night with total price equal, and free pricing diverted preferences more than a trivial price; but its effect did not differ significantly from an equivalent discount.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "'Free' beats 'almost free', but not necessarily an equivalent discount."
+  },
+  {
+   "doi": "10.1007/s11747-022-00842-1",
+   "short_name": "The boomerang effect",
+   "who_when": "Fan, Cai & Bodenhausen, Journal of the Academy of Marketing Science, 2022",
+   "setting": "Five studies",
+   "design": "Compared zero vs. low prices when incidental costs (time, risk) were low or high",
+   "finding": "A zero price boosted demand when incidental costs were low but lowered demand (relative to a low price) when incidental costs were high, because free offers also trigger scrutiny.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Free can backfire when people wonder what the catch is."
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2328",
+   "short_name": "Probabilistic free promotions",
+   "who_when": "Mazar, Shampanier & Ariely, Management Science, 2017",
+   "setting": "Field and lab experiments",
+   "design": "Six experiments comparing 'chance to get it free' with sure discounts of equal value",
+   "finding": "Consumers preferred probabilistic free promotions over sure discounts, but the authors found the zero-price effect was likely not the reason.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Not all 'free' promotions work through the zero-price effect."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Incidental costs of taking the free offer (time, risk) are low",
+    "doi": "10.1007/s11747-022-00842-1",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The free component is part of a multi-component product, e.g. free breakfast",
+    "doi": "10.1177/0047287511418370",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Incidental costs are high: zero pricing can reduce demand compared with a low price",
+    "doi": "10.1007/s11747-022-00842-1",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Compared with a materially equivalent discount, a free night did not perform significantly better",
+    "doi": "10.1016/j.tourman.2022.104692",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Free always wins.",
+   "reality": "When taking the free offer involves high time or risk costs, a zero price can lower demand relative to a low price.",
+   "doi": "10.1007/s11747-022-00842-1",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Free beats any equivalent discount.",
+   "reality": "In a hotel choice experiment, a free night was no more effective than a materially equivalent discount.",
+   "doi": "10.1016/j.tourman.2022.104692",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Free shipping",
+   "Free trials and freemium tiers",
+   "'Buy one, get one free'",
+   "Free gifts with purchase"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Framing a benefit as 'free' rather than discounted",
+   "Free tiers to drive adoption"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask what 'free' costs you in time, data or future commitments.",
+   "Compare the free offer with what you'd pay for the item you actually want."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "'Free' claims are lawful when genuinely free; 'free' offers that hide conditions or charges are a consumer-protection concern. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Shampanier et al. 2007; Nicolau & Sellers 2012; Zhang et al. 2023) with known boundary conditions (Fan et al. 2022). No meta-analysis or large preregistered replication found. The origin paper's co-author Dan Ariely has had unrelated work questioned for data integrity, but independent teams have found the effect.",
+  "grade_for_readers": "Good evidence that free is special, with clear exceptions.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; independent supporting studies plus boundary conditions"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/0047287511418370",
+   "10.1016/j.tourman.2022.104692"
+  ],
+  "open_questions": [
+   "Is there a meta-analysis or preregistered replication of the original chocolate paradigm?",
+   "When does 'free' beat an equivalent discount?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mksc.1060.0254",
+   "apa": "Shampanier, K., Mazar, N., & Ariely, D. (2007). Zero as a Special Price: The True Value of Free Products. Marketing Science, 26(6), 742–757.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0047287511418370",
+   "apa": "Nicolau, J. L., & Sellers, R. (2012). The Free Breakfast Effect. Journal of Travel Research, 51(3), 243–249.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tourman.2022.104692",
+   "apa": "Zhang, X., Grisolía, J. M., & Lane, T. D. T. (2023). Zero price effect on hotel demand: Evidence from a discrete choice experiment. Tourism Management, 96, 104692.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-022-00842-1",
+   "apa": "Fan, X., Cai, F. C., & Bodenhausen, G. V. (2022). The boomerang effect of zero pricing: when and why a zero price is less effective than a low price for enhancing consumer demand. Journal of the Academy of Marketing Science, 50(3), 521–537.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2015.2328",
+   "apa": "Mazar, N., Shampanier, K., & Ariely, D. (2017). When Retailing and Las Vegas Meet: Probabilistic Free Price Promotions. Management Science, 63(1), 250–266.",
+   "tier": 1,
+   "role": "field and lab experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mksc.1060.0254",
+   "why": "Open-access original study"
+  },
+  {
+   "doi": "10.1007/s11747-022-00842-1",
+   "why": "Open-access paper on when free backfires"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a preregistered direct replication of Shampanier et al. (2007)",
+   "Baumbach (2016, 10.1016/j.ijresmar.2016.01.009) and Hossain & Saini (2015, 10.1016/j.ijresmar.2015.10.001) test the zero-price effect but have no abstract; read full texts",
+   "Nicolau (2012, Marketing Letters, 10.1007/s11002-012-9169-2) compares zero-price vs relative thinking; no abstract",
+   "Check whether any expression of concern affects Shampanier, Mazar & Ariely (2007); none found in Crossref notices"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

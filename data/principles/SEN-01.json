@@ -1,0 +1,283 @@
+{
+ "id": "SEN-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Store Atmosphere",
+  "display_subtitle": "How the look, sound and smell of a place quietly shape what we do there",
+  "scientific_name": "Atmospherics / servicescape",
+  "aliases": [
+   "atmospherics",
+   "servicescape",
+   "store environment",
+   "retail atmosphere",
+   "environmental psychology of retail"
+  ],
+  "naming_note": "Reader-facing name first; 'atmospherics' (Kotler) and 'servicescape' (Bitner) are the literature's terms."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Sensory & environment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SEN-02",
+    "name": "Music tempo",
+    "relationship": "One specific atmospheric cue."
+   },
+   {
+    "id": "SEN-04",
+    "name": "Ambient scent",
+    "relationship": "One specific atmospheric cue."
+   },
+   {
+    "id": "SEN-06",
+    "name": "Colour",
+    "relationship": "One specific atmospheric cue."
+   },
+   {
+    "id": "SEN-09",
+    "name": "Crowding",
+    "relationship": "Other shoppers are part of the atmosphere."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Shops are designed to be felt, not just seen: music, scent, light and colour nudge how long we stay and how we feel about buying.",
+  "plain_definition": "The physical setting of a shop, restaurant or service, including its sounds, smells, colours, lighting and layout, changes our mood, and our mood changes how we shop.",
+  "technical_definition": "The deliberate design of physical (and, by extension, digital) service environments to elicit affective and behavioural responses in customers and employees; formalised as 'atmospherics' and, for service settings, as the 'servicescape' framework.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "Environmental psychology suggests surroundings trigger emotional reactions, such as pleasure and arousal, that make us want to approach or avoid a place. Bitner's servicescape framework applied that idea to shops and services, proposing that the physical surroundings shape the behaviour of both customers and staff. The meta-analytic evidence suggests the effects are real but small to medium in size, and vary a lot between settings.",
+  "sources": [
+   "10.1177/002224299205600205",
+   "10.1016/j.jretai.2016.10.001"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224299205600205",
+  "headline": "The framework that named the 'servicescape'",
+  "who_when": "Mary Jo Bitner, Journal of Marketing, 1992",
+  "what_they_did": "Drew on research from several disciplines to build a conceptual framework, with a typology of service organisations, for how physical surroundings affect customers and employees.",
+  "what_they_found": [
+   "Physical surroundings can help an organisation reach both its organisational and its marketing goals.",
+   "The paper sets out testable propositions; it is a framework, not an experiment."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The specific propositions and the typology, if the book describes them. The earlier origin of 'atmospherics' (Kotler, 1973, Journal of Retailing) has no DOI and has not been checked."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "short_name": "30 years of atmospherics, pooled",
+   "who_when": "Roschk, Loureiro & Breitsohl, Journal of Retailing, 2017",
+   "setting": "Retail and service settings",
+   "design": "Meta-analysis of experimental studies of music, scent and colour",
+   "finding": "Environments with music or scent present produce higher pleasure, satisfaction and behavioural-intention ratings than environments without them. Warm colours raise arousal; cool colours raise satisfaction. Average effects are small to medium, with significant variation between studies.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "66 studies, 135 effects, N = 15,621",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The best single summary: atmosphere matters, but modestly and inconsistently."
+  },
+  {
+   "doi": "10.1177/002224298204600313",
+   "short_name": "Slow music, slower shoppers",
+   "who_when": "Ronald Milliman, Journal of Marketing, 1982",
+   "setting": "US supermarket",
+   "design": "Field study varying background music tempo",
+   "finding": "Music tempo significantly affected the pace of in-store traffic and dollar sales volume.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "One of the first field demonstrations that a single atmospheric cue can move sales."
+  },
+  {
+   "doi": "10.1177/002224299606000205",
+   "short_name": "Does scent sell?",
+   "who_when": "Spangenberg, Crowley & Henderson, Journal of Marketing, 1996",
+   "setting": "Simulated retail store",
+   "design": "Experiment comparing scented and unscented store environments",
+   "finding": "Evaluations of, and behaviour in, a scented store differed from an unscented one.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Early experimental test of a practice retailers had adopted without evidence."
+  },
+  {
+   "doi": "10.1002/mar.20709",
+   "short_name": "A multisensory review",
+   "who_when": "Spence, Puccinelli, Grewal & Roggeveen, Psychology & Marketing, 2014",
+   "setting": "Retail stores",
+   "design": "Narrative review of visual, auditory, tactile, olfactory and gustatory store cues",
+   "finding": "Reviews the evidence that store atmospherics affect shopping behaviour and calls for more research on how the senses combine.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Useful map of the field; not new data."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 66 studies and 135 effects (N = 15,621) found that shops with music or scent produce higher pleasure, satisfaction and behavioural-intention ratings than shops without",
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In the same meta-analysis, music and scent effects tended to be stronger in service settings than in retail settings",
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Music and scent effects tended to be stronger in service settings than in retail settings",
+    "doi": "10.1016/j.jretai.2016.10.001",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Scent–pleasure effects were larger in samples with a higher proportion of women",
+    "doi": "10.1016/j.jretai.2016.10.001",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Effect sizes vary significantly between studies; average effects are only small to medium",
+    "doi": "10.1016/j.jretai.2016.10.001",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Getting the atmosphere right can transform sales.",
+   "reality": "Pooled experiments show small-to-medium effects on pleasure, satisfaction and intentions, with wide variation between studies; dramatic claims go beyond the evidence.",
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Soft lighting and slow music in a restaurant",
+   "Bright, upbeat music in a fashion store",
+   "A signature scent in a hotel lobby"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; effect sizes from the studies above",
+  "points": [
+   "Choosing music, scent, lighting and colour to fit the brand",
+   "Testing atmospheric changes against sales or dwell time"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Decide what you need before you walk in.",
+   "If a shop feels unusually pleasant, ask whether you would still buy the item online at the same price."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Designing a pleasant environment is lawful and generally transparent. Concerns arise only when atmospherics are combined with deceptive practices.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Roschk et al., 2017) plus independent field and lab studies. Not A: the meta-analysis abstract does not report bias-corrected estimates, and effects vary widely.",
+  "grade_for_readers": "Solid evidence that atmosphere matters, but the effects are modest and depend on the setting.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A (framework)",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to checked abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1016/j.jretai.2016.10.001"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do atmospheric effects survive publication-bias correction?",
+   "How well do findings from physical stores transfer to websites and apps?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224299205600205",
+   "apa": "Bitner, M. J. (1992). Servicescapes: The Impact of Physical Surroundings on Customers and Employees. Journal of Marketing, 56(2), 57–71.",
+   "tier": 1,
+   "role": "origin (framework)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "apa": "Roschk, H., Loureiro, S. M. C., & Breitsohl, J. (2017). Calibrating 30 Years of Experimental Research: A Meta-Analysis of the Atmospheric Effects of Music, Scent, and Color. Journal of Retailing, 93(2), 228–240.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224298204600313",
+   "apa": "Milliman, R. E. (1982). Using Background Music to Affect the Behavior of Supermarket Shoppers. Journal of Marketing, 46(3), 86–91.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224299606000205",
+   "apa": "Spangenberg, E. R., Crowley, A. E., & Henderson, P. W. (1996). Improving the Store Environment: Do Olfactory Cues Affect Evaluations and Behaviors? Journal of Marketing, 60(2), 67–80.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.20709",
+   "apa": "Spence, C., Puccinelli, N. M., Grewal, D., & Roggeveen, A. L. (2014). Store Atmospherics: A Multisensory Perspective. Psychology & Marketing, 31(7), 472–488.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1016/j.jretai.2016.10.001",
+   "why": "Open-access meta-analysis; best overview"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Kotler (1973) 'Atmospherics as a marketing tool' (Journal of Retailing) has no DOI found; confirm citation details by hand if the book names it as the origin.",
+   "Read the Roschk et al. (2017) full text (open access) for bias-correction results and exact effect sizes.",
+   "Turley & Milliman (2000) review (10.1016/s0148-2963(99)00010-7) and Donovan et al. (1994) (10.1016/0022-4359(94)90037-x) were verified as existing but have no abstract; not used as evidence."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

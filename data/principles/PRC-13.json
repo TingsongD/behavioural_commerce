@@ -1,0 +1,278 @@
+{
+ "id": "PRC-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Split Prices",
+  "display_subtitle": "Why '$29.99 + $4.99 shipping' can feel cheaper than '$34.98'",
+  "scientific_name": "Partitioned pricing",
+  "aliases": [
+   "price partitioning",
+   "surcharges",
+   "base price plus fees"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-14",
+    "name": "Drip pricing",
+    "relationship": "Partitioned fees revealed late in the purchase process."
+   },
+   {
+    "id": "PRC-15",
+    "name": "Shrouded attributes",
+    "relationship": "Hidden add-on prices."
+   },
+   {
+    "id": "PRC-17",
+    "name": "Free-shipping threshold",
+    "relationship": "Shipping as a separate price component."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Splitting a price into a base price plus a surcharge can make us remember a lower total and buy more.",
+  "plain_definition": "When a shop shows a base price and a separate shipping fee instead of one all-in price, people often recall a lower total and are more willing to buy. But it doesn't always work: if the total is shown, if the surcharge seems unusual or poor value, the split can backfire.",
+  "technical_definition": "Partitioned pricing divides a product's price into two or more mandatory components (e.g. base price plus shipping and handling) rather than charging a single all-inclusive price.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "People anchor on the base price and don't fully add the surcharge, so the total they remember is lower. Whether the split helps depends on how the surcharge is presented and judged.",
+  "sources": [
+   "10.1177/002224379803500404",
+   "10.1177/0022243718800724"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/002224379803500404",
+  "headline": "Divide and prosper",
+  "who_when": "Vicki Morwitz, Eric Greenleaf and Eric Johnson, Journal of Marketing Research, 1998",
+  "what_they_did": "Experiments comparing partitioned prices (e.g. a mail-order shirt plus shipping and handling) with all-inclusive prices.",
+  "what_they_found": [
+   "Partitioned prices decreased consumers' recalled total costs and increased demand.",
+   "How the surcharge was presented and how consumers felt about the brand also mattered."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/0022243718800724",
+   "short_name": "Meta-analysis of partitioned pricing",
+   "who_when": "Abraham & Hamilton, Journal of Marketing Research, 2018",
+   "setting": "Meta-analysis of 17 years of research",
+   "design": "149 observations in 27 papers",
+   "finding": "Consumers responded more favourably to partitioned pricing than to all-inclusive pricing when the total price is absent, as the price level increases, when surcharges are typical for the category, when surcharges seem to offer high benefit, and when the product is utilitarian.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "149 observations in 27 papers, N = 12,878",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Partitioning works under specific conditions, not always."
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.859",
+   "short_name": "eBay shipping fees",
+   "who_when": "Brown, Hossain & Morgan, Quarterly Journal of Economics, 2010",
+   "setting": "Online auctions",
+   "design": "Field and natural experiments",
+   "finding": "Increasing shipping charges boosted revenues when the charges were hidden; for low shipping charges, sellers were better off disclosing.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Real money, real auctions: hidden surcharges pay."
+  },
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "short_name": "Tax-inclusive price tags",
+   "who_when": "Chetty, Looney & Kroft, American Economic Review, 2009",
+   "setting": "Grocery store field experiment and alcohol tax data",
+   "design": "Posted tax-inclusive price tags in a grocery store",
+   "finding": "Posting tax-inclusive price tags reduced demand by 8 percent; consumers under-react to taxes that are not salient.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Tax-inclusive price tags reduced demand by 8 percent",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A surcharge added at the till is partly ignored, a close cousin of partitioned pricing."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "A meta-analysis of 27 papers (N = 12,878) found partitioned prices beat all-in prices only under certain conditions, e.g. when the total is not shown",
+   "doi": "10.1177/0022243718800724",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Showing tax-inclusive prices on grocery shelves cut demand by 8 percent",
+   "doi": "10.1257/aer.99.4.1145",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The total price is not shown",
+    "doi": "10.1177/0022243718800724",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The surcharge is typical for the category and seen as offering benefit",
+    "doi": "10.1177/0022243718800724",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The product is utilitarian rather than hedonic",
+    "doi": "10.1177/0022243718800724",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Surcharges are hidden (in online auctions, higher hidden shipping raised revenue)",
+    "doi": "10.1162/qjec.2010.125.2.859",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Total price is displayed alongside the components",
+    "doi": "10.1177/0022243718800724",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Surcharges are unusual or seen as low value",
+    "doi": "10.1177/0022243718800724",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Splitting the price always boosts sales.",
+   "reality": "A meta-analysis finds the benefit depends on presentation, surcharge typicality and product type; evidence is otherwise contradictory.",
+   "doi": "10.1177/0022243718800724",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Base price plus shipping",
+   "Hotel rate plus 'resort fee'",
+   "Ticket price plus service charge"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Showing shipping, taxes or fees separately",
+   "Using typical-seeming surcharges"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Add up the full total before comparing offers.",
+   "Use checkout totals, not headline prices, when comparing shops."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Separately itemised fees can be lawful, but mandatory fees hidden or revealed late are increasingly the subject of 'all-in pricing' rules (see PRC-14). Editorial; check specific regulations with a legal source.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "1 meta-analysis (Abraham & Hamilton 2018; 27 papers, N = 12,878) plus supporting field evidence on hidden surcharges (Brown et al. 2010; Chetty et al. 2009). Not graded A because the meta-analysis reports conditions rather than a bias-corrected main effect (abstract), and the field studies concern hidden shipping and taxes rather than partitioning as such.",
+  "grade_for_readers": "Good evidence that split and hidden fees change behaviour, but only under certain conditions.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "meta-analysis with moderators; A possible after full-text check"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/0022243718800724"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do all-in price rules eliminate the effect in practice?",
+   "What is the bias-corrected main effect in the meta-analysis?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224379803500404",
+   "apa": "Morwitz, V. G., Greenleaf, E. A., & Johnson, E. J. (1998). Divide and Prosper: Consumers’ Reactions to Partitioned Prices. Journal of Marketing Research, 35(4), 453–463.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0022243718800724",
+   "apa": "Abraham, A. T., & Hamilton, R. W. (2018). When Does Partitioned Pricing Lead to More Favorable Consumer Preferences?: Meta-Analytic Evidence. Journal of Marketing Research, 55(5), 686–703.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/qjec.2010.125.2.859",
+   "apa": "Brown, J., Hossain, T., & Morgan, J. (2010). Shrouded Attributes and Information Suppression: Evidence from the Field. Quarterly Journal of Economics, 125(2), 859–876.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "apa": "Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. American Economic Review, 99(4), 1145–1177.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.99.4.1145",
+   "why": "Open-access tax-salience field experiment"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Abraham & Hamilton (2018) full text: confirm whether a publication-bias-corrected main effect is reported; if so, the record may qualify for A via Route 1",
+   "Greenleaf, Johnson, Morwitz & Shalev review (SSRN) is a preprint; not used as support"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

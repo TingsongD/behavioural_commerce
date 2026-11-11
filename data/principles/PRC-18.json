@@ -1,0 +1,211 @@
+{
+ "id": "PRC-18",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Bundling",
+  "display_subtitle": "Why the box set feels like better value, and why you watch less of it",
+  "scientific_name": "Price bundling",
+  "aliases": [
+   "product bundling",
+   "mixed bundling",
+   "bundle discounts",
+   "transaction decoupling"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing tactics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-09",
+    "name": "Payment depreciation",
+    "relationship": "Bundling decouples payment from each part, reducing use."
+   },
+   {
+    "id": "PRC-05",
+    "name": "Transaction utility",
+    "relationship": "Bundle savings affect perceived deal value."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Selling things together at one price changes how we judge the saving and how much of the bundle we end up using.",
+  "plain_definition": "A bundle combines several products for one price. How the saving is shown matters: a saving on the whole bundle feels bigger than the same saving spread across the items. And because it's hard to work out what each part cost, people are more willing to skip parts of a prepaid bundle.",
+  "technical_definition": "Price bundling is the sale of two or more separate products or services at a single price. Behavioural effects include how bundle savings are perceived (transaction value) and transaction decoupling, whereby bundling weakens the link between costs and specific benefits and reduces consumption.",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "When many items share one price, the cost of each is blurred. That can make the deal look better and also means skipping one item doesn't feel like wasting money.",
+  "sources": [
+   "10.1177/002224379303000306",
+   "10.1509/jmkr.38.1.30.18828"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.38.1.30.18828",
+  "headline": "Ski passes and theatre subscriptions",
+  "who_when": "Dilip Soman and John Gourville, Journal of Marketing Research, 2001",
+  "what_they_did": "Two lab studies, a field study of theatre ticket holders, and a final study on why bundling reduces attention to sunk costs.",
+  "what_they_found": [
+   "A four-day ski pass, compared with four one-day tickets, made people less likely to ski on the final day.",
+   "Multi-performance ticket holders were more likely to skip a given show than single-ticket holders.",
+   "The effect could be cognitive (hard to allocate one payment) or motivational."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/002224379303000306",
+   "short_name": "Perceived savings on bundles",
+   "who_when": "Yadav & Monroe, Journal of Marketing Research, 1993",
+   "setting": "Experiment",
+   "design": "Experiment separating item-level and bundle-level savings",
+   "finding": "Additional savings offered on the bundle had a greater relative impact on perceived transaction value than savings on individual items.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "How a bundle discount is shown changes how good it feels."
+  },
+  {
+   "doi": "10.1509/jmkg.66.1.55.18455",
+   "short_name": "A synthesis of bundling",
+   "who_when": "Stremersch & Tellis, Journal of Marketing, 2002",
+   "setting": "Review of marketing, economics and law",
+   "design": "Conceptual synthesis",
+   "finding": "Defined bundling terms, classified bundling strategies, gave rules for their legality and proposed 12 propositions on when each is optimal.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The standard map of bundling strategies, including legal limits."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Savings are shown on the bundle as a whole",
+    "doi": "10.1177/002224379303000306",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Consumption of the bundle is spread over time or across many events",
+    "doi": "10.1509/jmkr.38.1.30.18828",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": []
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A bundle is always a win for the buyer.",
+   "reality": "Bundling reduces attention to what each part cost and can lead people to use less of what they paid for.",
+   "doi": "10.1509/jmkr.38.1.30.18828",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Box sets and season tickets",
+   "Fast-food meal deals",
+   "Software suites and streaming bundles"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Bundle discounts and 'complete the look' offers",
+   "Mixed bundling (items sold alone and together)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Price the items you would actually use separately before buying a bundle.",
+   "For prepaid bundles, schedule when you'll use each part."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Bundling is lawful in most consumer contexts; some tying arrangements raise competition-law issues, which Stremersch & Tellis discuss. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Yadav & Monroe 1993; Soman & Gourville 2001, including a field study), with a widely cited synthesis (Stremersch & Tellis 2002). No meta-analysis of behavioural bundling effects found.",
+  "grade_for_readers": "Good evidence for how bundles are perceived and used.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Do bundles increase total spending or just shift it?",
+   "How do subscription bundles (streaming, software) affect usage at scale?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.38.1.30.18828",
+   "apa": "Soman, D., & Gourville, J. T. (2001). Transaction Decoupling: How Price Bundling Affects the Decision to Consume. Journal of Marketing Research, 38(1), 30–44.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/002224379303000306",
+   "apa": "Yadav, M. S., & Monroe, K. B. (1993). How Buyers Perceive Savings in a Bundle Price: An Examination of a Bundle's Transaction Value. Journal of Marketing Research, 30(3), 350–358.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.66.1.55.18455",
+   "apa": "Stremersch, S., & Tellis, G. J. (2002). Strategic Bundling of Products and Prices: A New Synthesis for Marketing. Journal of Marketing, 66(1), 55–72.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkg.66.1.55.18455",
+   "why": "Open-access synthesis of bundling strategies"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a meta-analysis of bundle presentation effects",
+   "Read Stremersch & Tellis (2002) for legality rules if the book discusses them"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

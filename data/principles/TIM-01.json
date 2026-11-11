@@ -1,0 +1,301 @@
+{
+ "id": "TIM-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Present Bias",
+  "display_subtitle": "Why \"now\" beats \"later\" by more than it should",
+  "scientific_name": "Present bias (quasi-hyperbolic / hyperbolic discounting)",
+  "aliases": [
+   "hyperbolic discounting",
+   "quasi-hyperbolic discounting",
+   "beta-delta preferences",
+   "time inconsistency"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Time & self-control",
+  "commerce_tag": "commerce-tested",
+  "commerce_note": "Gym membership contract choices (DellaVigna & Malmendier, 2006) are a commerce setting; overconfidence about future self-control is the authors' leading explanation.",
+  "related_terms": [
+   {
+    "id": "TIM-02",
+    "name": "β–δ neural systems",
+    "relationship": "Proposed brain basis, now contested."
+   },
+   {
+    "id": "TIM-03",
+    "name": "Deadlines",
+    "relationship": "Deadlines are a commitment device against present bias."
+   },
+   {
+    "id": "HEU-23",
+    "name": "Planning fallacy",
+    "relationship": "Related failure to anticipate one's own future behaviour."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We give the present far more weight than the future, then are surprised when \"tomorrow's me\" makes the same choice.",
+  "plain_definition": "Most of us would rather have something good now than slightly more later, which is fine. Present bias is the extra pull of \"right now\": we plan to be patient next week, but when next week arrives we want the reward immediately again.",
+  "technical_definition": "Time-inconsistent, present-biased preferences in which the immediate period receives extra weight relative to all future periods (quasi-hyperbolic β–δ discounting; Laibson, 1997; O'Donoghue & Rabin, 1999), so that plans made in advance are reversed when the moment comes.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "Rewards available now feel special compared with any future reward, while the difference between two future dates feels small. That makes us plan patiently and act impatiently. People who don't realise this about themselves (\"naive\" people) procrastinate on tasks with up-front costs and over-indulge in treats with up-front rewards.",
+  "sources": [
+   "10.1162/003355397555253",
+   "10.1257/aer.89.1.103"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1257/aer.96.3.694",
+  "headline": "Paying not to go to the gym",
+  "who_when": "Stefano DellaVigna and Ulrike Malmendier, American Economic Review, 2006",
+  "what_they_did": "Analysed contract choices and day-to-day attendance of 7,752 members of three US health clubs over three years.",
+  "what_they_found": [
+   "Members on a flat monthly fee of over $70 attended on average 4.3 times a month, paying more than $17 per visit when a 10-visit pass would have cost $10 per visit.",
+   "On average these members forwent savings of $600 during their membership.",
+   "Monthly members were 17 percent more likely to stay enrolled beyond a year than annual members, despite paying more for the option to cancel.",
+   "The leading explanation is overconfidence about future self-control or efficiency."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "How the authors separate present bias from other explanations."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/ej/ueaa115",
+   "short_name": "Meta-analysis of present bias estimates",
+   "who_when": "Imai, Rutter & Camerer, The Economic Journal, 2021",
+   "setting": "220 estimates from 28 articles using the Convex Time Budget method",
+   "design": "Meta-analysis with selective-reporting checks",
+   "finding": "People are on average present-biased, but estimates vary a lot across studies. There is modest selective reporting toward over-reporting present bias. Reward type (money vs non-money) is the main source of variation, though this weakens after correcting for selective reporting.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Present bias is real on average, but smaller and more variable than popular accounts suggest."
+  },
+  {
+   "doi": "10.1093/qje/qjv020",
+   "short_name": "Money vs effort",
+   "who_when": "Augenblick, Niederle & Sprenger, Quarterly Journal of Economics, 2015",
+   "setting": "Longitudinal experiment on real effort and money",
+   "design": "Paired effort and monetary discounting studies",
+   "finding": "Very limited time inconsistency for money, but considerably more present bias for effort. Present bias in effort predicted demand for a binding commitment device.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "We are more impatient about effort and experiences than about money in the bank."
+  },
+  {
+   "doi": "10.1257/aer.89.1.103",
+   "short_name": "Doing it now or later",
+   "who_when": "O'Donoghue & Rabin, American Economic Review, 1999",
+   "setting": "Theory",
+   "design": "Formal model",
+   "finding": "Naive people procrastinate immediate-cost activities and \"preproperate\" (do too soon) immediate-reward activities; sophistication reduces procrastination but worsens preproperation.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Knowing about the bias helps with chores but can backfire with treats."
+  },
+  {
+   "doi": "10.1162/003355397555253",
+   "short_name": "Golden eggs",
+   "who_when": "Laibson, Quarterly Journal of Economics, 1997",
+   "setting": "Theory of saving",
+   "design": "Formal model",
+   "finding": "Hyperbolic discounting creates a motive to constrain future choices; illiquid assets act as commitment, and financial innovation that increases liquidity may lower saving and welfare.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains why easy credit and instant access can make saving harder."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Gym members on $70+ monthly contracts attended 4.3 times a month, paying over $17 per visit instead of $10 with a pass, forgoing about $600",
+   "doi": "10.1257/aer.96.3.694",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 220 present-bias estimates from 28 articles found people are present-biased on average, with modest over-reporting",
+   "doi": "10.1093/ej/ueaa115",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The reward or cost is an experience or effort rather than money",
+    "doi": [
+     "10.1093/qje/qjv020",
+     "10.1093/ej/ueaa115"
+    ],
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Choices over time-dated money: very limited time inconsistency in a careful experiment",
+    "doi": "10.1093/qje/qjv020",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Lab studies with money show strong present bias.",
+   "reality": "Monetary choices showed very limited time inconsistency, and a meta-analysis found modest selective reporting toward present bias; effects are larger for effort and consumption.",
+   "doi": [
+    "10.1093/qje/qjv020",
+    "10.1093/ej/ueaa115"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Paying for same-day delivery",
+   "Buy now, pay later",
+   "Starting the diet on Monday, every Monday"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (gym pricing supported by DellaVigna & Malmendier, 2006; others illustrative)",
+  "points": [
+   "Flat-fee memberships sold to people who overestimate future use",
+   "Instant gratification: express shipping, instant credit",
+   "Deferred payment plans that move the pain to later"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, informed by Augenblick et al. (2015) and Laibson (1997)",
+  "tips": [
+   "Use commitment devices: automatic savings, deadlines, removing apps.",
+   "Before a flat-fee membership, divide the price by realistic (past) usage."
+  ],
+  "evidence_note": "Demand for commitment was linked to present bias (Augenblick et al., 2015); whether these specific tips improve outcomes is not tested here."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Buy-now-pay-later, payday lending and auto-renewing subscriptions that exploit present bias are increasingly regulated.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Imai et al. 2021) finds average present bias with modest selective reporting, but its bias-corrected magnitude was not verified from the abstract; plus a large commerce field study (DellaVigna & Malmendier 2006). Not A: Route 1 requires a significant bias-corrected effect (unverified), and monetary experiments show very limited present bias (Augenblick et al. 2015).",
+  "grade_for_readers": "Well supported, especially for effort and experiences; weaker for money than often claimed.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "bias-corrected meta-analytic estimate not verified; money results weak"
+   }
+  ],
+  "meta_analyses": [
+   "10.1093/ej/ueaa115"
+  ],
+  "replications": [
+   "10.1093/qje/qjv020"
+  ],
+  "open_questions": [
+   "What is the bias-corrected present-bias estimate in Imai et al. (2021)? If significant, the grade could rise to A.",
+   "How much of the gym result is present bias versus other overconfidence?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1162/003355397555253",
+   "apa": "Laibson, D. (1997). Golden Eggs and Hyperbolic Discounting. The Quarterly Journal of Economics, 112(2), 443–478.",
+   "tier": 1,
+   "role": "origin (model)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.89.1.103",
+   "apa": "O'Donoghue, T., & Rabin, M. (1999). Doing It Now or Later. American Economic Review, 89(1), 103–124.",
+   "tier": 1,
+   "role": "origin (model)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/jel.40.2.351",
+   "apa": "Frederick, S., Loewenstein, G., & O’donoghue, T. (2002). Time Discounting and Time Preference: A Critical Review. Journal of Economic Literature, 40(2), 351–401.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "apa": "Vigna, S. D., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review, 96(3), 694–719.",
+   "tier": 1,
+   "role": "field evidence (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/ej/ueaa115",
+   "apa": "Imai, T., Rutter, T. A., & Camerer, C. F. (2021). Meta-Analysis of Present-Bias Estimation using Convex Time Budgets. The Economic Journal, 131(636), 1788–1814.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/qje/qjv020",
+   "apa": "Augenblick, N., Niederle, M., & Sprenger, C. (2015). Working over Time: Dynamic Inconsistency in Real Effort Tasks. The Quarterly Journal of Economics, 130(3), 1067–1115.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jfineco.2020.08.002",
+   "apa": "Kuchler, T., & Pagel, M. (2021). Sticking to your plan: The role of present bias for credit card paydown. Journal of Financial Economics, 139(2), 359–388.",
+   "tier": 1,
+   "role": "field evidence (credit cards)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "not used for claims; no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1257/aer.96.3.694",
+   "why": "Open-access gym study"
+  },
+  {
+   "doi": "10.1093/ej/ueaa115",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Imai et al. (2021) full text (open access): extract the bias-corrected β estimate to decide between A and B",
+   "Read Kuchler & Pagel (2021) on credit card paydown (no abstract)",
+   "Read Frederick et al. (2002) for the history of hyperbolic discounting before using it"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

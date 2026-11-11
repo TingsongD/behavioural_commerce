@@ -1,0 +1,228 @@
+{
+ "id": "RET-06",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Surprise and Delight",
+  "display_subtitle": "Is exceeding expectations worth it?",
+  "scientific_name": "Customer delight",
+  "aliases": [
+   "customer delight",
+   "surprise and delight",
+   "delighting customers"
+  ],
+  "naming_note": "Reader-facing name first."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Retention & post-purchase",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-08",
+    "name": "Reward prediction error",
+    "relationship": "Unexpected positive outcomes are a proposed mechanism."
+   },
+   {
+    "id": "RET-08",
+    "name": "Expectation–disconfirmation",
+    "relationship": "Delight is sometimes seen as the upper zone of positive disconfirmation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "An unexpected extra can create delight, a feeling distinct from satisfaction, but its effect on loyalty varies.",
+  "plain_definition": "Delight is a positive, partly surprised reaction to an experience that goes beyond what we expected. It can encourage people to return, though not in every setting.",
+  "technical_definition": "A positive affective response combining joy and surprise, modelled as acting in parallel with satisfaction on behavioural intentions.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Surprise amplifies positive emotion, so an unexpected positive experience can feel more intense than a merely good one. Research suggests delight and satisfaction are distinct responses that both shape intentions.",
+  "sources": [
+   "10.1177/1094670511425698"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/s0022-4359(97)90021-x",
+  "headline": "Delight at the symphony and the theme park",
+  "who_when": "Oliver, Rust & Varki, Journal of Retailing, 1997",
+  "what_they_did": "As summarised by Finn (2005): a structural model of the antecedents and consequences of customer delight, acting in parallel with satisfaction, tested in two entertainment services.",
+  "what_they_found": [
+   "The model was generally supported for two entertainment services.",
+   "Delight's effect on intention was significant for symphony ticket purchasers but not for theme park patrons."
+  ],
+  "provenance": "verified-abstract",
+  "source_of_summary": "10.1177/1094670505279340",
+  "full_text_needed_for": "The original abstract was unavailable; confirm details from the full text."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1094670505279340",
+   "short_name": "Replication on websites",
+   "who_when": "Adam Finn, Journal of Service Research, 2005",
+   "setting": "Consumer websites",
+   "design": "Replication of Oliver et al.'s path analysis with a larger sample",
+   "finding": "Replicated the path model for website visits and tested whether delight is more than a nonlinear effect of satisfaction on intention.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1177/1094670511425698",
+   "short_name": "Delight vs satisfaction",
+   "who_when": "Adam Finn, Journal of Service Research, 2012",
+   "setting": "Online retailers",
+   "design": "Survey data crossing retailers with respondents",
+   "finding": "Delight and satisfaction are distinct responses that both determine behavioural intentions; delight has a positive quadratic effect, satisfaction a negative cubic effect.",
+   "provenance": "verified-abstract"
+  },
+  {
+   "doi": "10.1177/0092070300281008",
+   "short_name": "Should we delight the customer?",
+   "who_when": "Rust & Oliver, Journal of the Academy of Marketing Science, 2000",
+   "setting": "Theory",
+   "design": "Analytical paper",
+   "finding": "UNVERIFIED (no abstract available): often summarised as warning that delight can raise future expectations, making it harder to satisfy customers later.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Once satisfaction is above average, delight appears to add more to intentions than further satisfaction",
+    "doi": "10.1177/1094670511425698",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Delight did not significantly affect intentions for theme-park patrons in the original study",
+    "doi": "10.1177/1094670505279340",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Delighting customers always builds loyalty.",
+   "reality": "In the founding study, delight predicted intentions for symphony-goers but not theme-park visitors.",
+   "doi": "10.1177/1094670505279340",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A free dessert on your birthday",
+   "A handwritten thank-you note in a parcel",
+   "An unexpected room upgrade"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Random upgrades and unannounced extras"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Enjoy the extra, but compare the core offer on price and quality."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful and generally benign.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting peer-reviewed evidence exists, but results are mixed: delight predicted intentions in one service but not another in the founding study, and evidence is mostly survey-based intentions rather than behaviour.",
+  "grade_for_readers": "Plausible and partly supported; its payoff in loyalty is inconsistent.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "mixed results"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1177/1094670505279340"
+  ],
+  "open_questions": [
+   "Does delight change actual repeat purchases in field experiments?",
+   "Does delight raise future expectations, as some theory proposes?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/s0022-4359(97)90021-x",
+   "apa": "Oliver, R. (1997). Customer delight: Foundations, findings, and managerial insight. Journal of Retailing, 73(3), 311–336.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract; Crossref author list incomplete"
+  },
+  {
+   "doi": "10.1177/1094670505279340",
+   "apa": "Finn, A. (2005). Reassessing the Foundations of Customer Delight. Journal of Service Research, 8(2), 103–116.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1094670511425698",
+   "apa": "Finn, A. (2012). Customer Delight. Journal of Service Research, 15(1), 99–110.",
+   "tier": 1,
+   "role": "survey evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0092070300281008",
+   "apa": "Rust, R. T., & Oliver, R. L. (2000). Should We Delight the Customer? Journal of the Academy of Marketing Science, 28(1), 86–94.",
+   "tier": 1,
+   "role": "theory",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/1094670511425698",
+   "why": "Clear test of delight vs satisfaction"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Oliver, Rust & Varki (1997) full text; Crossref lists only 'R. Oliver' as author, so the APA entry needs the full author list (Oliver, R. L., Rust, R. T., & Varki, S.) confirmed from the journal.",
+   "Read Rust & Oliver (2000) full text.",
+   "A tourism/hospitality delight meta-analysis (10.30519/ahtr.986781) was found but not checked."
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

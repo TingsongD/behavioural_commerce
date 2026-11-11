@@ -1,0 +1,327 @@
+{
+ "id": "INF-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Power of Authority",
+  "display_subtitle": "Why a uniform, a title or a seal makes us listen",
+  "scientific_name": "Authority (source credibility and obedience to authority)",
+  "aliases": [
+   "authority principle",
+   "source credibility",
+   "expert endorsement",
+   "obedience to authority",
+   "authority bias"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence (Cialdini principles)",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-05",
+    "name": "Liking",
+    "relationship": "Another source characteristic: we're persuaded by people we like as well as people we trust."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We tend to follow people who look like they know what they're talking about, or who seem to be in charge.",
+  "plain_definition": "Authority is our tendency to defer to experts and to symbols of legitimate power: uniforms, titles, credentials, seals of approval. A message from a credible source is usually more persuasive, though not always, and the effect can fade as we forget where we heard something.",
+  "technical_definition": "The increased compliance with, or persuasion by, sources perceived as legitimate authorities or as expert and trustworthy (source credibility), including obedience to perceived legitimate authority.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Following experts is usually sensible: they often do know better. Bickman's uniform studies suggested a guard's power rested on perceived legitimacy rather than on fear of being watched.",
+  "sources": [
+   "10.1111/j.1559-1816.1974.tb02599.x"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0040525",
+  "headline": "Milgram's obedience experiment",
+  "who_when": "Stanley Milgram, Journal of Abnormal and Social Psychology, 1963",
+  "what_they_did": "Participants were ordered by an experimenter to give increasingly severe 'shocks' to a learner (a confederate) on a 30-switch shock generator.",
+  "what_they_found": [
+   "26 participants obeyed fully and gave the highest shock; 14 broke off at some point after the victim protested.",
+   "Many showed extreme tension, including sweating, trembling and nervous laughter."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample size per condition and context; the study's methods have been criticised and the book should mention this."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1559-1816.1974.tb02599.x",
+   "short_name": "The guard's uniform",
+   "who_when": "Leonard Bickman, Journal of Applied Social Psychology, 1974",
+   "setting": "City streets (US)",
+   "design": "Two field experiments in which a requester dressed as a civilian, a milkman or a guard",
+   "finding": "People complied more with the guard than with the civilian or milkman (picking up a bag, giving a dime, moving from a bus stop), and surveillance did not change the guard's power.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows that symbols of authority alone change behaviour in everyday settings."
+  },
+  {
+   "doi": "10.1037/a0010932",
+   "short_name": "Milgram, 45 years later",
+   "who_when": "Jerry Burger, American Psychologist, 2009",
+   "setting": "Lab (US)",
+   "design": "Partial replication of Milgram's Experiment 5 with seventy adults, stopping at 150 volts",
+   "finding": "Obedience rates were only slightly lower than Milgram's 45 years earlier.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Seventy adults took part",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Obedience to authority is not just a relic of the 1960s."
+  },
+  {
+   "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+   "short_name": "Five decades of source credibility",
+   "who_when": "Chanthika Pornpitakpan, Journal of Applied Social Psychology, 2004",
+   "setting": "Persuasion research, incl. marketing",
+   "design": "Critical review of 50 years of studies",
+   "finding": "Main-effect studies generally favour high-credibility sources, but interaction studies show credibility can be a liability under certain conditions.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Credibility usually helps, but not always."
+  },
+  {
+   "doi": "10.1007/s11747-016-0503-8",
+   "short_name": "Celebrity vs. expert seals",
+   "who_when": "Knoll & Matthes, Journal of the Academy of Marketing Science, 2017",
+   "setting": "Advertising (for-profit and non-profit)",
+   "design": "Multilevel meta-analysis of 46 studies, 10,357 participants",
+   "finding": "Celebrity endorsements performed worse than endorsements by quality seals, awards or endorser brands; effects varied strongly with fit, and no publication bias was detected.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "46 studies, 10,357 participants",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "For shoppers, certified quality signals beat famous faces."
+  },
+  {
+   "doi": "10.1086/266350",
+   "short_name": "The sleeper effect",
+   "who_when": "Hovland & Weiss, Public Opinion Quarterly, 1951",
+   "setting": "Lab persuasion study",
+   "design": "Test of attitude change after messages from trustworthy vs untrustworthy sources",
+   "finding": "People discounted material from untrustworthy sources at first, but over time separated message from source so the scepticism faded.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Credibility matters most at the moment of exposure."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In Milgram's original study, 26 participants obeyed fully and gave the highest shock",
+   "doi": "10.1037/h0040525",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A 2006 partial replication with seventy adults found obedience only slightly lower than Milgram's",
+   "doi": "10.1037/a0010932",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 46 studies (10,357 people) found celebrity endorsers did worse than quality seals or awards",
+   "doi": "10.1007/s11747-016-0503-8",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The authority seems legitimate (a guard's uniform), even without surveillance",
+    "doi": "10.1111/j.1559-1816.1974.tb02599.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Endorsers fit the product well (strongest positive celebrity effects with good fit)",
+    "doi": "10.1007/s11747-016-0503-8",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Over time: discounting of untrustworthy sources fades (sleeper effect)",
+    "doi": "10.1086/266350",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Under certain message, receiver and channel conditions, high credibility can backfire",
+    "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Poor endorser–product fit can produce strongly negative effects",
+    "doi": "10.1007/s11747-016-0503-8",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any famous face will sell a product.",
+   "reality": "Celebrity endorsements did worse than quality seals, awards or endorser brands, and poor fit produced strongly negative effects.",
+   "doi": "10.1007/s11747-016-0503-8",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Milgram-style obedience is a thing of the past.",
+   "reality": "A 2006 partial replication found obedience rates only slightly lower than Milgram found 45 years earlier.",
+   "doi": "10.1037/a0010932",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Dermatologist-tested' or 'recommended by dentists' on packaging",
+   "A person in a hi-vis vest directing traffic in a car park",
+   "Press logos ('as seen in') on a website"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Expert endorsements and professional credentials",
+   "Certifications, quality seals and awards",
+   "Press logos and 'as featured in' badges"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Check whether the authority is relevant: a famous actor isn't a skincare expert.",
+   "Look up seals and certifications to see who issues them and what they test.",
+   "Notice when you trust a claim mainly because of who said it."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Using genuine credentials is lawful; fake endorsements, invented certifications and undisclosed paid endorsements are deceptive under consumer-protection law (e.g. FTC Endorsement Guides).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Bickman 1974 field experiments; Burger 2009 replication) plus a commerce meta-analysis (Knoll & Matthes 2017, no publication bias detected) and a 50-year review (Pornpitakpan 2004). Not A: no large-scale field experiment in commerce found; credibility effects are conditional.",
+  "grade_for_readers": "Good evidence that authority and credible sources persuade, with important exceptions.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s11747-016-0503-8",
+   "10.1007/bf02894421"
+  ],
+  "replications": [
+   "10.1037/a0010932"
+  ],
+  "open_questions": [
+   "Do online 'expert' signals (badges, verified ticks) work like real-world authority symbols?",
+   "How much does authority still matter when trust in experts is low?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0040525",
+   "apa": "Milgram, S. (1963). Behavioral Study of obedience. The Journal of Abnormal and Social Psychology, 67(4), 371–378.",
+   "tier": 1,
+   "role": "origin (obedience)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/266350",
+   "apa": "Hovland, C. I., & Weiss, W. (1951). The Influence of Source Credibility on Communication Effectiveness. Public Opinion Quarterly, 15(4), 635.",
+   "tier": 1,
+   "role": "origin (source credibility)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1559-1816.1974.tb02599.x",
+   "apa": "Bickman, L. (1974). The Social Power of a Uniform. Journal of Applied Social Psychology, 4(1), 47–61.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0010932",
+   "apa": "Burger, J. M. (2009). Replicating Milgram: Would people still obey today?. American Psychologist, 64(1), 1–11.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+   "apa": "Pornpitakpan, C. (2004). The Persuasiveness of Source Credibility: A Critical Review of Five Decades' Evidence. Journal of Applied Social Psychology, 34(2), 243–281.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-016-0503-8",
+   "apa": "Knoll, J., & Matthes, J. (2017). The effectiveness of celebrity endorsements: a meta-analysis. Journal of the Academy of Marketing Science, 45(1), 55–75.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/bf02894421",
+   "apa": "Wilson, E. J., & Sherrell, D. L. (1993). Source effects in communication and persuasion research: A meta-analysis of effect size. Journal of the Academy of Marketing Science, 21(2), 101–112.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1007/s11747-016-0503-8",
+   "why": "Open access meta-analysis of celebrity and other endorsements"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Wilson & Sherrell (1993) has no abstract in the tool: read the full text before citing its effect sizes for source expertise",
+   "Milgram (1963): the journal is flagged non-core in OpenAlex but it is the historic JASP (APA); add methodological critiques (e.g. Perry, Haslam) before the book retells the study",
+   "Search for a field experiment testing expert endorsement on purchases"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "id": "PRC-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Round vs. Precise Prices",
+  "display_subtitle": "Why $200 feels right for a gift and $198.76 feels right for a spreadsheet",
+  "scientific_name": "Price roundedness / price precision effect",
+  "aliases": [
+   "rounded price effect",
+   "precision effect",
+   "precise anchors",
+   "price roundedness"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-01",
+    "name": "Charm Pricing",
+    "relationship": "A related price-ending effect; the meta-analysis there compares just-below with round prices."
+   },
+   {
+    "id": "HEU-01",
+    "name": "Anchoring",
+    "relationship": "Precise opening prices act as stronger anchors in negotiations."
+   },
+   {
+    "id": "PRC-32",
+    "name": "Price ending signals",
+    "relationship": "Overlapping claims about what endings communicate."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Round numbers are easy on the brain and feel right when we buy with our hearts; exact-looking numbers feel considered, and in a negotiation they pull the other side closer.",
+  "plain_definition": "A round price like $200 is processed effortlessly, which suits purchases driven by feelings. A precise price like $198.76 takes more effort, which suits purchases driven by careful thinking. Separately, precise prices tend to be judged as smaller, and a precise asking price in a negotiation tends to anchor counteroffers more strongly than a round one.",
+  "technical_definition": "Two related findings: (1) the rounded price effect, in which the fit between price roundedness and the feeling- vs. cognition-based nature of a decision produces a sense of 'feeling right' that amplifies product evaluations; and (2) the price precision effect, in which precise numbers are judged smaller than round numbers of similar magnitude and precise anchors yield smaller adjustments in negotiation.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Round numbers are fluent: they are easy to read and remember, so they encourage reliance on feelings. Precise numbers are disfluent and encourage reliance on cognition. When the number's style matches the mode of the decision, the decision 'feels right'. In negotiations, a precise anchor is represented on a finer mental scale, so people adjust away from it in smaller steps.",
+  "sources": [
+   "10.1086/678484",
+   "10.1111/j.1467-9280.2008.02057.x"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/678484",
+  "headline": "The study that named the rounded price effect",
+  "who_when": "Monica Wadhwa and Kuangjie Zhang, Journal of Consumer Research, 2015",
+  "what_they_did": "Five studies varying whether prices were rounded (e.g. $200.00) or non-rounded (e.g. $198.76) and whether the purchase was driven by feelings or by cognition.",
+  "what_they_found": [
+   "Rounded prices led to a sense of 'feeling right' when the decision was feeling-driven; non-rounded prices did so when it was cognition-driven.",
+   "This fit made positive reactions to a product more positive (and negative reactions more negative).",
+   "Merely priming people with rounded or non-rounded numbers in an unrelated task produced the same pattern."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mksc.1090.0512",
+   "short_name": "The house-price precision effect",
+   "who_when": "Thomas, Simon & Kadiyali, Marketing Science, 2010",
+   "setting": "Lab experiments plus US residential real estate",
+   "design": "Five studies: three lab experiments, a national homeowner experiment, and analysis of real-estate transactions in two markets",
+   "finding": "Buyers underestimate the magnitude of precise prices. Homeowners were willing to pay more when sellers used precise list prices, and in real transactions buyers paid more when list prices were more precise.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Participants judged $395,425 to be smaller than $395,000",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "A small, cheap change to a list price can shift what buyers pay for the biggest purchase of their lives."
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2008.02057.x",
+   "short_name": "Precise anchors",
+   "who_when": "Janiszewski & Uy, Psychological Science, 2008",
+   "setting": "Lab judgments of value",
+   "design": "Five studies",
+   "finding": "People adjust less away from a precise anchor than from a rounded one, because precise anchors are represented on a finer-grained mental scale.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why a precise opening offer can be powerful in a negotiation."
+  },
+  {
+   "doi": "10.1287/mnsc.2019.3570",
+   "short_name": "When precision backfires",
+   "who_when": "Leib, Köbis, Francke, Shalvi & Roskes, Management Science, 2021",
+   "setting": "Dutch housing market",
+   "design": "Three preregistered studies, including a survey of real-estate agents",
+   "finding": "Many agents advise precise asking prices regardless of market conditions, but in a seller's market precise asking prices led to lower counteroffers than round ones.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The precision advice is not universal: it depends on whether buyers or sellers have the upper hand."
+  },
+  {
+   "doi": "10.1177/0956797616666074",
+   "short_name": "The too-much-precision effect",
+   "who_when": "Loschelder, Friese, Schaerer & Galinsky, Psychological Science, 2016",
+   "setting": "Negotiations in real estate, jewellery, cars and HR",
+   "design": "Five experiments with experts and amateurs",
+   "finding": "More precise opening offers helped linearly with amateurs, but experts showed an inverted-U: too much precision backfired because it signalled a lack of competence.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Five experiments involving 1,320 experts and amateurs",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Precision can look suspicious to people who know the market."
+  },
+  {
+   "doi": "10.3389/frbhe.2026.1828446",
+   "short_name": "Two preregistered tests",
+   "who_when": "Escher, Troll, Henjes & Loschelder, Frontiers in Behavioral Economics, 2026",
+   "setting": "Online consumer experiments",
+   "design": "Two preregistered, high-powered experiments comparing round, just-below and precise prices",
+   "finding": "Precise prices produced the most favourable price image and were most often underestimated in recall, but price endings did not reliably affect purchase intentions or quality image.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Total N = 729 across two preregistered experiments",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Precise prices may make things seem cheaper without changing what people intend to buy."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Participants judged $395,425 to be smaller than $395,000",
+   "doi": "10.1287/mksc.1090.0512",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Five negotiation experiments with 1,320 experts and amateurs found that too much precision backfires with experts",
+   "doi": "10.1177/0956797616666074",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In two preregistered experiments (N = 729), precise prices gave the best price image but did not reliably change purchase intentions",
+   "doi": "10.3389/frbhe.2026.1828446",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The purchase is driven by feelings (round prices) or by careful reasoning (precise prices)",
+    "doi": "10.1086/678484",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Buyers are uncertain about the true value: precision affects magnitude judgments more under uncertainty",
+    "doi": "10.1287/mksc.1090.0512",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The counterpart is an amateur rather than an expert",
+    "doi": "10.1177/0956797616666074",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "In a seller's market, precise asking prices led to lower counteroffers",
+    "doi": "10.1287/mnsc.2019.3570",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Experts see too much precision as incompetence",
+    "doi": "10.1177/0956797616666074",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Effects on purchase intentions were not reliable in two preregistered experiments",
+    "doi": "10.3389/frbhe.2026.1828446",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A precise asking price always gets you a better deal.",
+   "reality": "Precision helped with amateurs but backfired with experts, and in a hot seller's market precise asking prices led to lower counteroffers.",
+   "doi": [
+    "10.1177/0956797616666074",
+    "10.1287/mnsc.2019.3570"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Round prices simply look more expensive.",
+   "reality": "Round prices can make feeling-driven purchases feel right and so improve evaluations; the effect depends on the kind of decision.",
+   "doi": "10.1086/678484",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Gift cards and luxury gifts priced at round figures",
+   "House listings at oddly exact figures",
+   "B2B quotes with precise totals",
+   "Restaurant tasting menus at round prices"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Using round prices for hedonic, emotional purchases",
+   "Using precise list or asking prices in negotiated sales",
+   "Using precise quotes to appear carefully calculated"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat a precise asking price as an opening move, not a calculation you must respect.",
+   "For emotional buys, ask whether a round price is making the decision feel easier than it should."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Choosing a round or precise price is lawful and the price shown is the price paid. Not a dark pattern.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Wadhwa & Zhang 2015; Thomas et al. 2010; Janiszewski & Uy 2008), with known moderators and boundary conditions (Loschelder et al. 2016; Leib et al. 2021). No meta-analysis of price precision located.",
+  "grade_for_readers": "Good evidence that roundness matters, but the direction depends on the situation.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; boundary conditions added"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1287/mnsc.2019.3570",
+   "10.1016/j.jesp.2022.104323",
+   "10.3389/frbhe.2026.1828446"
+  ],
+  "open_questions": [
+   "Has the rounded price effect (feelings vs. cognition) been independently replicated?",
+   "Do precision effects hold for everyday retail prices, or mainly for large negotiated prices?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/678484",
+   "apa": "Wadhwa, M., & Zhang, K. (2015). This Number Just Feels Right: The Impact of Roundedness of Price Numbers on Product Evaluations. Journal of Consumer Research, 41(5), 1172–1185.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mksc.1090.0512",
+   "apa": "Thomas, M., Simon, D. H., & Kadiyali, V. (2010). The Price Precision Effect: Evidence from Laboratory and Market Data. Marketing Science, 29(1), 175–190.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1467-9280.2008.02057.x",
+   "apa": "Janiszewski, C., & Uy, D. (2008). Precision of the Anchor Influences the Amount of Adjustment. Psychological Science, 19(2), 121–127.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.2019.3570",
+   "apa": "Leib, M., Köbis, N. C., Francke, M., Shalvi, S., & Roskes, M. (2021). Precision in a Seller’s Market: Round Asking Prices Lead to Higher Counteroffers and Selling Prices. Management Science, 67(2), 1048–1055.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0956797616666074",
+   "apa": "Loschelder, D. D., Friese, M., Schaerer, M., & Galinsky, A. D. (2016). The Too-Much-Precision Effect. Psychological Science, 27(12), 1573–1587.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jesp.2022.104323",
+   "apa": "Leib, M., Kee, K., Loschelder, D. D., & Roskes, M. (2022). Perspective taking does not moderate the price precision effect, but indirectly affects counteroffers to asking prices. Journal of Experimental Social Psychology, 101, 104323.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/frbhe.2026.1828446",
+   "apa": "Escher, Y. A., Troll, E. S., Henjes, M.-L., & Loschelder, D. D. (2026). How consumers evaluated precise, just-below, and round prices: evidence from two high-powered, preregistered experiments. Frontiers in Behavioral Economics, 5.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3389/frbhe.2026.1828446",
+   "why": "Open-access preregistered experiments comparing round, just-below and precise prices"
+  },
+  {
+   "doi": "10.1287/mnsc.2019.3570",
+   "why": "Open-access study on when precise asking prices backfire"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for an independent replication of Wadhwa & Zhang (2015)",
+   "Read Thomas et al. (2010) full text for the size of the real-estate effect before quoting it",
+   "Leib, Kee, Loschelder & Roskes (2022) found the precision effect was driven by scale granularity rather than perceived competence; reconcile with Loschelder et al. (2016) if the book discusses mechanism"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

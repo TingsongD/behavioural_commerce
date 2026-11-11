@@ -1,0 +1,315 @@
+{
+ "id": "TRU-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Putting Your Money Where Your Mouth Is",
+  "display_subtitle": "Why costly promises are more believable than cheap talk",
+  "scientific_name": "Signalling theory (quality signals)",
+  "aliases": [
+   "costly signalling",
+   "market signalling",
+   "quality signals",
+   "warranty signalling",
+   "advertising as a signal"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Trust & risk",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TRU-03",
+    "name": "Return-policy leniency",
+    "relationship": "Generous return policies and guarantees can act as quality signals."
+   },
+   {
+    "id": "TRU-04",
+    "name": "Trust seals",
+    "relationship": "Third-party certification is a signal borrowed from someone else's reputation."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A long warranty or an expensive ad campaign tells you something only because a low-quality seller couldn't afford to make the same promise.",
+  "plain_definition": "When buyers can't judge quality before buying, sellers can send signals that would be too costly for a bad seller to copy, such as long warranties, brand alliances or paying for customer reviews. Buyers who read these signals infer higher quality.",
+  "technical_definition": "Under asymmetric information, an informed party conveys an unobservable characteristic (e.g. product quality) through an observable action whose cost or consequences differ by type, so that the action credibly separates high from low types.",
+  "word_count_target": 1500
+ },
+ "why_it_happens": {
+  "explanation": "Spence's job-market model showed that an observable, costly action can separate high-quality from low-quality types when the cost is lower for the high types. In marketing, Kirmani and Rao argue that marketing-mix variables such as warranties, price, advertising spending and brand alliances work as signals when a seller making a false promise would lose money or reputation.",
+  "sources": [
+   "10.2307/1882010",
+   "10.1509/jmkg.64.2.66.18000",
+   "10.2307/3152097"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/209337",
+  "headline": "Do shoppers read warranties as signals?",
+  "who_when": "William Boulding & Amna Kirmani, Journal of Consumer Research, 1993",
+  "what_they_did": "An experiment varying warranty length, warranty scope and the conditions under which a warranty should work as a signal.",
+  "what_they_found": [
+   "Consumers' quality perceptions responded to warranties in ways generally consistent with the assumptions of signalling theory.",
+   "Depending on conditions, a higher warranty could raise, lower or leave unchanged perceived quality."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/1756-2171.12346",
+   "short_name": "Paying for reviews on Taobao",
+   "who_when": "Li, Tadelis & Zhou, RAND Journal of Economics, 2020",
+   "setting": "Taobao online marketplace",
+   "design": "Analysis of a reward-for-feedback mechanism",
+   "finding": "High-quality products, especially those without established feedback, were the ones sellers chose to reward buyers for reviewing, and rewards increased sales by 36%.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Feedback rewards increased sales by 36%",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "Shows signalling at work in a modern marketplace."
+  },
+  {
+   "doi": "10.1016/j.jdeveco.2025.103514",
+   "short_name": "Solar lamps in Senegal",
+   "who_when": "Coville, Graff Zivin, Reichert & Reitmann, Journal of Development Economics, 2025",
+   "setting": "Solar lamp buyers in Senegal",
+   "design": "Randomised field experiment testing three quality signals",
+   "finding": "Third-party certification and warranties increased demand for high-quality lamps, but a money-back guarantee did not; the signals also raised demand for low-quality lamps among people least familiar with the product.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Not all signals work, and they can spill over to imitators."
+  },
+  {
+   "doi": "10.1086/209220",
+   "short_name": "Money talks",
+   "who_when": "Kirmani & Wright, Journal of Consumer Research, 1989",
+   "setting": "Advertising for new products",
+   "design": "Six experiments",
+   "finding": "Under some conditions, cues that an ad campaign was expensive led people to infer higher product quality, sometimes spontaneously.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Big ad budgets can be read as confidence in the product."
+  },
+  {
+   "doi": "10.1111/j.1756-2171.2006.tb00067.x",
+   "short_name": "Incredible claims on eBay",
+   "who_when": "Jin & Kato, RAND Journal of Economics, 2006",
+   "setting": "Online baseball-card auctions",
+   "design": "Field experiment buying cards and having them graded",
+   "finding": "Some buyers paid more for cards with high seller claims of quality but did not receive better quality and were defrauded more often; seller reputation helped identify good-faith sellers.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Cheap claims are not signals, and some buyers fall for them."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Taobao sellers who rewarded buyers for feedback saw sales rise by 36%",
+   "doi": "10.1111/1756-2171.12346",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Products lack established feedback and sellers are not yet established",
+    "doi": "10.1111/1756-2171.12346",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Consumers are uncertain about durability: warranties and certification raised demand",
+    "doi": "10.1016/j.jdeveco.2025.103514",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A false claim would cost the brand ally reputation or future profits",
+    "doi": "10.2307/3152097",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Money-back guarantees had no effect on demand for solar lamps",
+    "doi": "10.1016/j.jdeveco.2025.103514",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Claims cost nothing to make: some buyers were misled by incredible quality claims",
+    "doi": "10.1111/j.1756-2171.2006.tb00067.x",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Any promise of quality reassures buyers.",
+   "reality": "Signals work when they are costly to fake; cheap seller claims misled inexperienced buyers, and a money-back guarantee failed to raise demand in a field experiment.",
+   "doi": [
+    "10.1111/j.1756-2171.2006.tb00067.x",
+    "10.1016/j.jdeveco.2025.103514"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Ten-year warranties on appliances",
+   "'As seen on TV' advertising",
+   "Brand collaborations and co-branding",
+   "Third-party certification labels"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Offering longer warranties than competitors",
+   "Co-branding with a well-known partner",
+   "Paying customers to leave reviews on new products (field-tested on Taobao)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask what it would cost the seller if the promise were false; if nothing, discount it.",
+   "Check who backs a warranty and whether they'll be around to honour it.",
+   "Treat paid-for reviews as a signal of the seller's confidence, not as independent opinion."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Legitimate signals are fine; fake certifications and undisclosed paid reviews are deceptive and regulated (details unverified).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed empirical studies support consumer responses to quality signals (Boulding & Kirmani 1993; Kirmani & Wright 1989; Li et al. 2020; Coville et al. 2025). Not A: no meta-analysis found, and field results are mixed across signal types (a money-back guarantee had no effect in Coville et al. 2025).",
+  "grade_for_readers": "A well-established theory with good support, but not every signal works in every market.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric: no meta-analysis; mixed field results by signal type"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Which signals still work when consumers can read thousands of reviews?",
+   "When do signals spill over to low-quality imitators?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/1882010",
+   "apa": "Spence, M. (1973). Job Market Signaling. The Quarterly Journal of Economics, 87(3), 355.",
+   "tier": 1,
+   "role": "origin (theory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkg.64.2.66.18000",
+   "apa": "Kirmani, A., & Rao, A. R. (2000). No Pain, No Gain: A Critical Review of the Literature on Signaling Unobservable Product Quality. Journal of Marketing, 64(2), 66–79.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209337",
+   "apa": "Boulding, W., & Kirmani, A. (1993). A Consumer-Side Experimental Examination of Signaling Theory: Do Consumers Perceive Warranties as Signals of Quality?. Journal of Consumer Research, 20(1), 111.",
+   "tier": 1,
+   "role": "experiment (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209220",
+   "apa": "Kirmani, A., & Wright, P. (1989). Money Talks: Perceived Advertising Expense and Expected Product Quality. Journal of Consumer Research, 16(3), 344.",
+   "tier": 1,
+   "role": "experiments (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/3152097",
+   "apa": "Rao, A. R., Qu, L., & Ruekert, R. W. (1999). Signaling Unobservable Product Quality through a Brand Ally. Journal of Marketing Research, 36(2), 258.",
+   "tier": 1,
+   "role": "experiments (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/1756-2171.12346",
+   "apa": "Li, L. (., Tadelis, S., & Zhou, X. (2020). Buying reputation as a signal of quality: Evidence from an online marketplace. The RAND Journal of Economics, 51(4), 965–988.",
+   "tier": 1,
+   "role": "field evidence (commerce)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jdeveco.2025.103514",
+   "apa": "Coville, A., Graff Zivin, J., Reichert, A., & Reitmann, A.-K. (2025). Quality signaling and demand for renewable energy technology: Evidence from a randomized field experiment. Journal of Development Economics, 176, 103514.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1756-2171.2006.tb00067.x",
+   "apa": "Jin, G. Z., & Kato, A. (2006). Price, quality, and reputation: evidence from an online field experiment. The RAND Journal of Economics, 37(4), 983–1005.",
+   "tier": 1,
+   "role": "field experiment (commerce)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkg.64.2.66.18000",
+   "why": "Readable review of quality signals in marketing"
+  },
+  {
+   "doi": "10.1016/j.jdeveco.2025.103514",
+   "why": "Open-access field experiment comparing three signals"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Spence (1973) abstract is a table of contents; read before describing the model in detail",
+   "Search for a meta-analysis of warranty or advertising-spending signals"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

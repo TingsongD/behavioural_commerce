@@ -1,0 +1,245 @@
+{
+ "id": "EMO-15",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "FOMO",
+  "display_subtitle": "The fear of missing out, and how marketers use it",
+  "scientific_name": "Fear of missing out",
+  "aliases": [
+   "FoMO",
+   "FOMO appeals",
+   "fear of missing out"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "INF-06",
+    "name": "Scarcity",
+    "relationship": "Limited availability creates something to miss out on."
+   },
+   {
+    "id": "TIM-03",
+    "name": "Deadline / urgency effect",
+    "relationship": "Time limits intensify FOMO."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "FOMO is the worry that others are having rewarding experiences without you. It is well measured as a personality trait, but its power as a sales tactic rests on thin evidence.",
+  "plain_definition": "Fear of missing out is a pervasive worry that others might be having rewarding experiences you're absent from. It is strongly linked to heavy social-media and internet use. Marketers use 'don't miss out' messages; one experiment suggests these can raise purchase intentions, but can also backfire by making people anticipate regret over the expense.",
+  "technical_definition": "A pervasive apprehension that others might be having rewarding experiences from which one is absent, measured by the FoMO scale (Przybylski et al., 2013); FOMO appeals are marketing messages designed to induce context-specific FOMO (Good & Hyman, 2021).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "In marketing, FOMO-laden appeals can raise purchase intentions by boosting anticipated elation and self-enhancement, or lower them by boosting anticipated expense regret (Good & Hyman, 2021).",
+  "sources": [
+   "10.1002/cb.1885"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.chb.2013.02.014",
+  "headline": "Measuring FOMO",
+  "who_when": "Andrew Przybylski, Kou Murayama, Cody DeHaan and Valerie Gladwell, Computers in Human Behavior, 2013",
+  "what_they_did": "Developed a scale to measure fear of missing out and studied its motivational, emotional and behavioural correlates.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): widely reported to link FOMO with lower need satisfaction, lower mood and higher social-media engagement."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Full text needed for all findings; abstract not available via tool."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1556/2006.2021.00083",
+   "short_name": "FOMO and internet use",
+   "who_when": "Akbari et al., Journal of Behavioral Addictions, 2021",
+   "setting": "Systematic review and meta-analysis",
+   "design": "86 effect sizes, 55,134 participants",
+   "finding": "The strength of the trait FoMO–internet use association varied from r = 0.11 to r = 0.63 across populations.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "86 effect sizes from 55,134 participants",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "FOMO is reliably linked to heavy internet use."
+  },
+  {
+   "doi": "10.1002/cb.1885",
+   "short_name": "FOMO appeals and purchase intention",
+   "who_when": "Good & Hyman, Journal of Consumer Behaviour, 2021",
+   "setting": "Vignette experiment",
+   "design": "FOMO-laden appeals for a hedonic service/experience",
+   "finding": "FOMO-laden appeals could strengthen purchase intentions via anticipated elation and self-enhancement, or weaken them via anticipated expense regret.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The tactic cuts both ways."
+  },
+  {
+   "doi": "10.1016/j.chb.2021.106839",
+   "short_name": "FOMO and social networking",
+   "who_when": "Fioravanti et al., Computers in Human Behavior, 2021",
+   "setting": "Meta-analysis",
+   "design": "Meta-analysis of FOMO and social networking site use and abuse",
+   "finding": "UNVERIFIED (no abstract available).",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 86 effect sizes from 55,134 people, FOMO's link to internet use ranged from r = 0.11 to r = 0.63",
+   "doi": "10.1556/2006.2021.00083",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The appeal boosts anticipated elation and self-enhancement",
+    "doi": "10.1002/cb.1885",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The appeal boosts anticipated regret about the expense",
+    "doi": "10.1002/cb.1885",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "FOMO marketing is proven to drive sales.",
+   "reality": "The verified commerce evidence is a single vignette experiment on purchase intentions, which found FOMO appeals can also backfire.",
+   "doi": "10.1002/cb.1885",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Only 3 left!' notices",
+   "Limited-edition 'drops' announced on social media"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Countdown timers and 'people are viewing this now' messages (illustrative; see INF-06 and TIM-03 for tested scarcity effects)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask: would I want this if nobody else did?",
+   "If a 'last chance' message makes you anxious, step away for an hour."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "high",
+  "note": "False scarcity and fake urgency are treated as dark patterns by several consumer regulators; see INF-06 and TIM-03.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: the construct is well established as a trait (Akbari et al. 2021 meta-analysis), but its effect as a marketing tactic rests on one vignette experiment with mixed directions (Good & Hyman 2021).",
+  "grade_for_readers": "A real and measurable feeling; as a sales technique the evidence is thin.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B (construct) / C (sales effect)",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1556/2006.2021.00083",
+   "10.1016/j.chb.2021.106839"
+  ],
+  "replications": [],
+  "open_questions": [
+   "Do FOMO appeals change real purchases in field experiments?",
+   "Does trait FOMO predict susceptibility to scarcity marketing?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.chb.2013.02.014",
+   "tier": 1,
+   "role": "origin",
+   "status": "no abstract; findings unverified",
+   "apa": "Przybylski, A. K., Murayama, K., DeHaan, C. R., & Gladwell, V. (2013). Motivational, emotional, and behavioral correlates of fear of missing out. Computers in Human Behavior, 29(4), 1841–1848.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1556/2006.2021.00083",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Akbari, M., Seydavi, M., Palmieri, S., Mansueto, G., Caselli, G., & Spada, M. M. (2021). Fear of missing out (FoMO) and internet use: A comprehensive systematic review and meta-analysis. Journal of Behavioral Addictions, 10(4), 879–900.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.chb.2021.106839",
+   "tier": 1,
+   "role": "meta-analysis",
+   "status": "finding unverified",
+   "apa": "Fioravanti, G., Casale, S., Benucci, S. B., Prostamo, A., Falone, A., Ricca, V., & Rotella, F. (2021). Fear of missing out and social networking sites use and abuse: A meta-analysis. Computers in Human Behavior, 122, 106839.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/cb.1885",
+   "tier": 1,
+   "role": "commerce experiment",
+   "apa": "Good, M. C., & Hyman, M. R. (2021). Direct and indirect effects of fear‐of‐missing‐out appeals on purchase likelihood. Journal of Consumer Behaviour, 20(3), 564–576.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1556/2006.2021.00083",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Przybylski et al. (2013) full text: confirm definition and scale findings",
+   "Read Fioravanti et al. (2021) full text",
+   "Akbari et al. (2021): Crossref lists no authors; author list taken from OpenAlex, verify against publisher page",
+   "Search for field experiments testing FOMO appeals on purchases"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

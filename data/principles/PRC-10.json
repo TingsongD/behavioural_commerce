@@ -1,0 +1,253 @@
+{
+ "id": "PRC-10",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Denomination Effect",
+  "display_subtitle": "Why a $20 bill is harder to break than twenty $1 bills",
+  "scientific_name": "Denomination effect",
+  "aliases": [
+   "bias for the whole",
+   "large-bill effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Payment psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-06",
+    "name": "Mental accounting",
+    "relationship": "Large bills are treated as a less fungible mental account."
+   },
+   {
+    "id": "PRC-07",
+    "name": "Pain of paying",
+    "relationship": "The effect depends on the desire to reduce payment pain."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We're more reluctant to spend money when it's in one big note than when the same amount is in small change.",
+  "plain_definition": "Breaking a large bill feels like a bigger decision than spending a few small ones. People are less likely to spend the same sum when it comes as one big note. Some people even ask for big notes on purpose, to help themselves save.",
+  "technical_definition": "The denomination effect is the lower likelihood of spending an equivalent sum when it is represented by a single large denomination rather than by many smaller denominations.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Large denominations seem 'whole' and are psychologically less fungible, so spending them requires more justification. One account says a whole note is processed more fluently and feels more valuable. This makes large notes a self-control device.",
+  "sources": [
+   "10.1086/599222",
+   "10.1086/500484"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/599222",
+  "headline": "The denomination effect",
+  "who_when": "Priya Raghubir and Joydeep Srivastava, Journal of Consumer Research, 2009",
+  "what_they_did": "Three field studies plus further studies comparing one large note with many small ones.",
+  "what_they_found": [
+   "The likelihood of spending was lower with a single large denomination (e.g. one $20 bill) than with many smaller ones (e.g. 20 $1 bills).",
+   "In two of the three field studies, people spent more once they had decided to spend.",
+   "People deliberately chose large denominations when they needed to control spending.",
+   "The effect depended on individual differences in wanting to reduce the pain of paying."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/500484",
+   "short_name": "Bias for the whole",
+   "who_when": "Mishra, Mishra & Nayakankuppam, Journal of Consumer Research, 2006",
+   "setting": "Lab experiments",
+   "design": "Four experiments",
+   "finding": "People perceived more value in money as a whole (large denomination) than in parts, and were less inclined to spend the whole; processing fluency drove the bias.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An independent team found the same pattern with a different explanation."
+  },
+  {
+   "doi": "10.1002/jcpy.1385",
+   "short_name": "Reversal in tipping",
+   "who_when": "Zenkić, Lei, Millet & Rotman, Journal of Consumer Psychology, 2024",
+   "setting": "One field study and four online studies",
+   "design": "Compared tipping with small vs. large denominations of the same value",
+   "finding": "Consumers were less likely to tip smaller denominations (e.g. coins) than a single note of the same value, because tipping with small change is embarrassing.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Five studies with N = 1402",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The denomination effect reverses when social embarrassment matters."
+  },
+  {
+   "doi": "10.3389/fpsyg.2020.552888",
+   "short_name": "Price-denomination matching",
+   "who_when": "Reutskaja, Iyamabo, Raghubir & Gallo, Frontiers in Psychology, 2020",
+   "setting": "Participants in the US, Europe and Africa",
+   "design": "Studies of which denominations people choose to pay with",
+   "finding": "People tend to pay with denominations that match the product price, and are more likely to use cash than card when the price matches a note they hold.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows how note sizes shape both how and whether we pay."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Tipping studies (N = 1402) found people are less likely to tip with small change than with a note of the same value",
+   "doi": "10.1002/jcpy.1385",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People want to reduce the pain of paying (individual difference)",
+    "doi": "10.1086/599222",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People need to exert self-control in spending (they choose large notes)",
+    "doi": "10.1086/599222",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Tipping: small denominations are less likely to be given because it is embarrassing",
+    "doi": "10.1002/jcpy.1385",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Once the decision to spend is made, people with small bills may not spend less (in two field studies they spent more)",
+    "doi": "10.1086/599222",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Small change always makes us spend more freely.",
+   "reality": "When giving small change is embarrassing, as with tipping, the effect reverses.",
+   "doi": "10.1002/jcpy.1385",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Keeping a large note in your wallet 'for emergencies'",
+   "Coins disappearing on snacks",
+   "Loyalty points issued in small units"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Issuing credits or points in small units",
+   "Suggesting top-up amounts"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you want to curb small purchases, carry larger notes.",
+   "Notice when credits in small units make spending feel trivial."
+  ],
+  "evidence_note": "The self-control use of large notes is observed behaviour, not a tested intervention."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Raghubir & Srivastava 2009, including field studies; Mishra et al. 2006), with a known reversal in tipping (Zenkić et al. 2024). No meta-analysis or large replication found.",
+  "grade_for_readers": "Good evidence from several teams, with a clear exception for tipping.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1086/500484"
+  ],
+  "open_questions": [
+   "Does the effect survive in largely cashless economies, e.g. with digital 'denominations' like gift-card values?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/599222",
+   "apa": "Raghubir, P., & Srivastava, J. (2009). The Denomination Effect. Journal of Consumer Research, 36(4), 701–713.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/500484",
+   "apa": "Mishra, H., Mishra, A., & Nayakankuppam, D. (2006). Money: A Bias for the Whole. Journal of Consumer Research, 32(4), 541–549.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/jcpy.1385",
+   "apa": "Zenkić, J., Lei, J., Millet, K., & Rotman, J. D. (2024). Reversing the denomination effect in tipping contexts. Journal of Consumer Psychology, 34(2), 351–358.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3389/fpsyg.2020.552888",
+   "apa": "Reutskaja, E., Iyamabo, J., Raghubir, P., & Gallo, I. (2020). Price-Denomination Effect: Choosing to Pay With Denominations That Are the Same as the Product Prices. Frontiers in Psychology, 11.",
+   "tier": 1,
+   "role": "related effect",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.3389/fpsyg.2020.552888",
+   "why": "Open-access study on how note sizes shape payment"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Raghubir & Srivastava (2009) full text for field-study sizes before quoting",
+   "Search for a large preregistered replication of the denomination effect"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

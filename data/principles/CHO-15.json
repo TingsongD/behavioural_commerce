@@ -1,0 +1,240 @@
+{
+ "id": "CHO-15",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Audiobooks Only at the Gym",
+  "display_subtitle": "Pairing a guilty pleasure with a chore you keep avoiding",
+  "scientific_name": "Temptation bundling",
+  "aliases": [
+   "want/should bundling"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Health",
+  "family": "Self-control & follow-through",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CHO-14",
+    "name": "Commitment devices",
+    "relationship": "Temptation bundling is a commitment device that restricts a treat to a 'should' activity."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Save your favourite podcast, show or audiobook for the treadmill and you'll show up at the gym more often, at least for a while.",
+  "plain_definition": "Temptation bundling means only allowing yourself something you crave (a 'want') while doing something you should do but put off (a 'should'). The treat makes the chore more appealing right now.",
+  "technical_definition": "Bundling an instantly gratifying but guilt-inducing 'want' experience with a 'should' behaviour that yields delayed rewards, exploiting consumption complementarities to address present bias on both sides.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "We overweight what feels good now. Chores with delayed payoffs lose to immediate pleasures. Bundling borrows the pull of the pleasure to get the chore done, and reduces guilt about the indulgence.",
+  "sources": [
+   "10.1287/mnsc.2013.1784",
+   "10.1016/j.obhdp.2020.09.003"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1287/mnsc.2013.1784",
+  "headline": "The Hunger Games at the gym",
+  "who_when": "Katherine Milkman, Julia Minson & Kevin Volpp, Management Science, 2014",
+  "what_they_did": "Gym-goers were randomly assigned to have tempting audiobooks available only at the gym, to be encouraged to restrict their audiobooks to the gym, or to a control group.",
+  "what_they_found": [
+   "Initially, the full treatment group visited the gym 51% more often and the encouragement group 29% more often than controls.",
+   "The effects declined over time, especially after Thanksgiving.",
+   "After the study, 61% of participants chose to pay for gym-only access to tempting audiobooks."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1016/j.obhdp.2020.09.003",
+   "short_name": "Teaching the idea at scale",
+   "who_when": "Kirgios, Mandel, Park, Milkman, Gromet, Kay & Duckworth, Organizational Behavior and Human Decision Processes, 2020",
+   "setting": "A four-week exercise programme",
+   "design": "Field experiment (N = 6,792)",
+   "finding": "Giving audiobooks plus encouragement to temptation bundle increased weekly workout likelihood by 10–14% during and up to seventeen weeks after the programme; encouragement added only a modest effect beyond giving the audiobook alone.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Works at scale, but much of the effect comes simply from having something enjoyable to listen to."
+  },
+  {
+   "doi": "10.1038/s41586-021-04128-4",
+   "short_name": "The gym megastudy",
+   "who_when": "Milkman et al., Nature, 2021",
+   "setting": "Gym members in a large megastudy of behavioural interventions",
+   "design": "Megastudy",
+   "finding": "UNVERIFIED (no abstract available): a megastudy testing dozens of interventions to increase gym visits; whether temptation-bundling arms stood out is not confirmed here.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows how such ideas compare head to head.",
+   "action": "Read full text before using."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Gym-only access to tempting audiobooks initially raised gym visits by 51%",
+   "doi": "10.1287/mnsc.2013.1784",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "61% of participants later paid to keep gym-only access to tempting audiobooks",
+   "doi": "10.1287/mnsc.2013.1784",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Audiobooks plus temptation-bundling encouragement raised the chance of a weekly workout by 10–14% in a field experiment with 6,792 people",
+   "doi": "10.1016/j.obhdp.2020.09.003",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The treat is truly restricted to the 'should' activity (full treatment beat encouragement only)",
+    "doi": "10.1287/mnsc.2013.1784",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Over time, and especially after holiday disruptions, effects declined",
+    "doi": "10.1287/mnsc.2013.1784",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Encouragement is added on top of simply providing the treat: the extra benefit was modest",
+    "doi": "10.1016/j.obhdp.2020.09.003",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Temptation bundling creates a permanent habit.",
+   "reality": "Effects declined over time in the original study.",
+   "doi": "10.1287/mnsc.2013.1784",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Only watching a favourite series while ironing",
+   "Saving a fancy coffee for the walk to an early meeting"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Gyms and apps bundling entertainment with exercise (illustrative)",
+   "Bundling a 'virtue' product with an indulgence (illustrative; not tested in commerce)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Pick one treat and one chore, and keep the rule strict.",
+   "Refresh the treat when the novelty wears off."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Mainly a self-help technique.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 peer-reviewed field experiments support it (Milkman et al. 2014; Kirgios et al. 2020). Not A: both come from overlapping research teams, effects decay over time, and the added value of instructing people to bundle was modest.",
+  "grade_for_readers": "Promising but modest, and mostly tested on exercise.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "field experiments verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1016/j.obhdp.2020.09.003"
+  ],
+  "open_questions": [
+   "Does temptation bundling work outside exercise (saving, studying, healthy eating)?",
+   "How can the effect be sustained beyond a few weeks?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1287/mnsc.2013.1784",
+   "apa": "Milkman, K. L., Minson, J. A., & Volpp, K. G. M. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. Management Science, 60(2), 283–299.",
+   "tier": 1,
+   "role": "origin (field experiment)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.obhdp.2020.09.003",
+   "apa": "Kirgios, E. L., Mandel, G. H., Park, Y., Milkman, K. L., Gromet, D. M., Kay, J. S., & Duckworth, A. L. (2020). Teaching temptation bundling to boost exercise: A field experiment. Organizational Behavior and Human Decision Processes, 161, 20–35.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/s41586-021-04128-4",
+   "apa": "Milkman, K. L., Gromet, D., Ho, H., Kay, J. S., Lee, T. W., Pandiloski, P., Park, Y., Rai, A., Bazerman, M., Beshears, J., Bonacorsi, L., Camerer, C., Chang, E., Chapman, G., Cialdini, R., Dai, H., Eskreis-Winkler, L., Fishbach, A., Gross, J. J., ... Duckworth, A. L. (2021). Megastudies improve the impact of applied behavioural science. Nature, 600(7889), 478–483.",
+   "tier": 1,
+   "role": "megastudy",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1146/annurev.economics.102308.124324",
+   "apa": "Bryan, G., Karlan, D., & Nelson, S. (2010). Commitment Devices. Annual Review of Economics, 2(1), 671–698.",
+   "tier": 1,
+   "role": "review (commitment devices)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1287/mnsc.2013.1784",
+   "why": "Open-access original study"
+  },
+  {
+   "doi": "10.1016/j.obhdp.2020.09.003",
+   "why": "Open-access large field test"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Milkman et al. (2021, Nature) for whether temptation-bundling arms were tested and how they ranked",
+   "Search for independent (non-Milkman-lab) replications"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "id": "PRC-20",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "More for the Same",
+  "display_subtitle": "Why '50% extra free' often beats '33% off'",
+  "scientific_name": "Bonus packs vs. price discounts (base value neglect)",
+  "aliases": [
+   "bonus pack",
+   "extra free",
+   "base value neglect",
+   "quantity vs. price promotions"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Promotion framing",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-19",
+    "name": "Relative savings",
+    "relationship": "Both depend on how percentages are judged."
+   },
+   {
+    "id": "PRC-16",
+    "name": "Zero-price effect",
+    "relationship": "'Free' extra quantity."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "People often prefer 'more for the same price' to 'the same for less', even when the price cut is the better deal.",
+  "plain_definition": "'50% more free' and '33% off' give the same price per unit, but many shoppers see 50 as bigger than 33 and favour the bonus pack. That's because we tend to ignore what the percentage is a percentage of. But for indulgent 'vice' foods, people prefer a discount, because buying more of a vice is harder to justify.",
+  "technical_definition": "Base value neglect is the tendency to neglect the base to which a percentage change is attached, leading consumers to prefer bonus packs over economically equivalent (or better) price discounts.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "We compare percentages at face value and don't do the maths about the base. A bigger number feels like a bigger deal. Guilt also matters: extra quantity is welcome for virtuous products but uncomfortable for indulgent ones.",
+  "sources": [
+   "10.1509/jm.10.0443",
+   "10.1509/jmkr.48.1.196"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jm.10.0443",
+  "headline": "When more is less",
+  "who_when": "Haipeng (Allan) Chen, Howard Marmorstein, Michael Tsiros and Akshay Rao, Journal of Marketing, 2012",
+  "what_they_did": "A field experiment in a retail store, a mall-intercept survey and lab studies comparing bonus packs with economically equivalent price discounts.",
+  "what_they_found": [
+   "A bonus pack had a substantial sales-volume advantage over an economically equivalent price discount in a field experiment.",
+   "The effect stemmed from neglecting the base value of percentage changes, with identifiable boundary conditions."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact stimuli, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkr.48.1.196",
+   "short_name": "Virtue vs. vice foods",
+   "who_when": "Mishra & Mishra, Journal of Marketing Research, 2011",
+   "setting": "Lab experiments",
+   "design": "Five experiments",
+   "finding": "Consumers preferred a bonus pack for virtue foods but a price discount for vice foods, because a discount helps justify buying a vice.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The best promotion depends on how guilty the product makes people feel."
+  },
+  {
+   "doi": "10.1016/s0022-4359(99)80100-6",
+   "short_name": "Framing price promotions",
+   "who_when": "Chen, Monroe & Lou, Journal of Retailing, 1998",
+   "setting": "Experiments",
+   "design": "No abstract available",
+   "finding": "UNVERIFIED (no abstract available). Often cited for showing that how a promotion is framed (e.g. money off vs. percentage, or quantity) changes perceived value.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Read before use."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The product is a 'virtue' (e.g. healthy) food",
+    "doi": "10.1509/jmkr.48.1.196",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Shoppers neglect the base value of the percentage",
+    "doi": "10.1509/jm.10.0443",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The product is a 'vice' food: shoppers prefer a price discount",
+    "doi": "10.1509/jmkr.48.1.196",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A bigger percentage is always a better deal.",
+   "reality": "'50% more free' and '33% off' give the same unit price, but shoppers often favour the larger-looking number because they neglect the base (arithmetic illustration by the author; the base-value-neglect finding is from the cited abstract).",
+   "doi": "10.1509/jm.10.0443",
+   "provenance": "editorial"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "'Extra 25% free' on shampoo",
+   "'Buy one get one free' vs 'half price'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Bonus packs for everyday staples",
+   "Price discounts for indulgent items"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare price per unit (per 100 g, per litre).",
+   "Ask whether you'll actually use the extra quantity."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful if quantity claims are accurate. Editorial.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies (Chen et al. 2012, including a retail field experiment; Mishra & Mishra 2011). No meta-analysis found.",
+  "grade_for_readers": "Good evidence, including a real store test.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Does the bonus-pack advantage persist when unit prices are clearly displayed?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jm.10.0443",
+   "apa": "Chen, H., Marmorstein, H., Tsiros, M., & Rao, A. R. (2012). When more is Less: The Impact of Base Value Neglect on Consumer Preferences for Bonus Packs over Price Discounts. Journal of Marketing, 76(4), 64–77.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.48.1.196",
+   "apa": "Mishra, A., & Mishra, H. (2011). The Influence of Price Discount versus Bonus Pack on the Preference for Virtue and Vice Foods. Journal of Marketing Research, 48(1), 196–206.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/s0022-4359(99)80100-6",
+   "apa": "Chen, S.-F. S., Monroe, K. B., & Lou, Y.-C. (1998). The effects of framing price promotion messages on consumers' perceptions and purchase intentions. Journal of Retailing, 74(3), 353–372.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1509/jmkr.48.1.196",
+   "why": "Open-access virtue/vice study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "The myth example (50% vs 33%) is the author's arithmetic illustration; confirm Chen et al. (2012) used comparable stimuli before attributing it",
+   "Read Chen, Monroe & Lou (1998) full text (no abstract)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

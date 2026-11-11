@@ -1,0 +1,254 @@
+{
+ "id": "MOT-20",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Don't Break the Chain",
+  "display_subtitle": "Why a 47-day streak is so hard to give up",
+  "scientific_name": "Streaks (logged behavioural streaks)",
+  "aliases": [
+   "streak effect",
+   "intact vs. broken streaks",
+   "run streaking"
+  ],
+  "naming_note": "A recent research topic; 'streak' is defined as a behaviour performed consecutively three or more times (Silverman & Barasch, 2023)."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Engagement mechanics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "MOT-19",
+    "name": "Gamification",
+    "relationship": "Streaks are a common game element."
+   },
+   {
+    "id": "MOT-14",
+    "name": "Habit formation",
+    "relationship": "Streaks encourage consistent daily repetition, which builds habits."
+   },
+   {
+    "id": "MOT-13",
+    "name": "Goal-setting theory",
+    "relationship": "Keeping a streak becomes a goal in its own right."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Once an app shows you an unbroken run of days, keeping it going becomes a goal in itself, and seeing it broken can make you quit.",
+  "plain_definition": "Many apps track 'streaks': how many days in a row you've done something. Showing people an intact streak makes them more likely to keep going than showing them a broken one, even when their actual past behaviour is the same.",
+  "technical_definition": "Logged streaks (behaviours performed consecutively three or more times, highlighted via behavioural logs) increase subsequent engagement relative to highlighted broken streaks, independent of actual past behaviour, because consumers treat maintaining a logged streak as a meaningful goal in itself (Silverman & Barasch, 2023).",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Silverman and Barasch found that people treat keeping a logged streak alive as a goal in its own right. That's why the way past behaviour is displayed matters, not just the behaviour itself. Breaking the streak hurts motivation more when people blame themselves, and less when they can 'repair' it.",
+  "sources": [
+   "10.1093/jcr/ucac029"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1093/jcr/ucac029",
+  "headline": "On or off track",
+  "who_when": "Jackie Silverman and Alixandra Barasch, Journal of Consumer Research, 2023",
+  "what_they_did": "Seven studies examining how seeing an intact or broken streak in a behaviour log affects whether people do the behaviour again.",
+  "what_they_found": [
+   "Highlighting intact streaks increased subsequent engagement relative to highlighting broken streaks.",
+   "The effect depended only on how behaviour was represented in the log, not on actual past behaviour.",
+   "The effect was stronger when people blamed themselves for the break, and weaker when they could 'repair' a broken streak."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Which studies were field studies, sample sizes and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.3386/w34173",
+   "short_name": "Streak messages for 60,000 students (preprint)",
+   "who_when": "Aulagnon, Cristia, Cueto & Malamud, NBER working paper, 2025",
+   "setting": "Online maths platform for 4th–6th grade students in Peru",
+   "design": "Randomised field experiment with 60,000 students (not peer reviewed)",
+   "finding": "Messages highlighting streaks significantly increased platform use compared with generic reminders and control, and improved maths achievement relative to control among 1,500 students who took an endline test.",
+   "why_it_matters_for_readers": "A large real-world test suggests streak messages can boost engagement, but this is a preprint (supporting evidence only)."
+  },
+  {
+   "doi": "10.1371/journal.pone.0317254",
+   "short_name": "The dark side of run streaking",
+   "who_when": "Ingalls et al., PLOS One, 2026",
+   "setting": "Recreational runners who ended a streak of 100+ consecutive days",
+   "design": "Qualitative interviews with 17 runners",
+   "finding": "Some runners ran with injury to prolong the streak; ending it led to sadness, anger, disappointment and relief, sometimes a 'grieving process', amplified by high streak attachment. No long-term negative consequences were reported.",
+   "why_it_matters_for_readers": "Streaks can motivate, but attachment to them can backfire."
+  },
+  {
+   "doi": "10.1016/j.obhdp.2023.104281",
+   "short_name": "Hot streak inferences",
+   "who_when": "Silverman, Barasch & Small, Organizational Behavior and Human Decision Processes, 2023",
+   "setting": "UNVERIFIED (no abstract)",
+   "design": "UNVERIFIED",
+   "finding": "UNVERIFIED (no abstract available). Title suggests studies of how people infer and predict goal adherence from streaks.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required before any use in the book."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across seven studies, highlighting intact (vs broken) streaks increased people's subsequent engagement in the behaviour",
+   "doi": "10.1093/jcr/ucac029",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In interviews with 17 runners who ended streaks of 100+ days, some had run injured to keep the streak alive",
+   "doi": "10.1371/journal.pone.0317254",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People attribute a break in the streak to themselves rather than external factors",
+    "doi": "10.1093/jcr/ucac029",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People are highly attached to their streak (which also amplifies negative effects when it ends)",
+    "doi": "10.1371/journal.pone.0317254",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People can 'repair' a broken streak",
+    "doi": "10.1093/jcr/ucac029",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Streaks only help; there's no downside.",
+   "reality": "Seeing a broken streak reduces engagement relative to an intact one, and some runners ran injured to preserve a streak.",
+   "doi": [
+    "10.1093/jcr/ucac029",
+    "10.1371/journal.pone.0317254"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Language-learning apps counting days in a row",
+   "Snapchat streaks with friends",
+   "Fitness rings and step streaks"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; 'streak repair' is supported by Silverman & Barasch (2023)",
+  "points": [
+   "Daily streak counters",
+   "Paid or earned 'streak freezes' and repairs",
+   "Reminders that a streak is about to end"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Remember that a broken streak doesn't erase what you've done: your past behaviour is the same either way.",
+   "If a streak is pushing you to do something harmful (running injured, paying to 'freeze' it), let it go."
+  ],
+  "evidence_note": "The first tip reflects the finding that the effect depends on how behaviour is displayed, not on behaviour itself; neither tip has been tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Streaks can support healthy habits, but paid streak protection and loss-framed reminders exploit attachment.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting Tier 1 evidence exists (Silverman & Barasch 2023, seven studies), but it comes from a single research team; the large field RCT (Aulagnon et al. 2025) is an NBER preprint and can only support; other Tier 1 sources are qualitative (Ingalls et al. 2026) or unverified (Silverman et al. 2023). B requires ≥2 independent peer-reviewed supporting studies.",
+  "grade_for_readers": "Promising, but the evidence is still new and comes mostly from one team.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B/C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "strict rubric; one Tier 1 experimental source"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Will the Peru field experiment survive peer review, and do streak effects persist after messages stop?",
+   "Do streaks build lasting habits or just short-term engagement?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1093/jcr/ucac029",
+   "apa": "Silverman, J., & Barasch, A. (2023). On or Off Track: How (Broken) Streaks Affect Consumer Decisions. Journal of Consumer Research, 49(6), 1095–1117.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.obhdp.2023.104281",
+   "apa": "Silverman, J., Barasch, A. P., & Small, D. A. (2023). Hot streak! Inferences and predictions about goal adherence. Organizational Behavior and Human Decision Processes, 179, 104281.",
+   "tier": 1,
+   "role": "related experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified; no abstract"
+  },
+  {
+   "doi": "10.1371/journal.pone.0317254",
+   "apa": "Ingalls, E. E., Larade, N., Ozakinci, G., Tymowski-Gionet, G., Fleig, L., & Dombrowski, S. U. (2026). The dark side of streaking: Examining the backfire potential of run streaking in recreational runners who broke a long-term streak. PLOS One, 21(5), e0317254.",
+   "tier": 1,
+   "role": "qualitative study (backfire)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.3386/w34173",
+   "apa": "Aulagnon, R., Cristia, J., Cueto, S., & Malamud, O. (2025). Streaks to Success? The Effects of Highlighting Streaks on Student Effort and Learning. .",
+   "tier": 3,
+   "role": "field experiment (preprint, supporting only)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "note": "NBER working paper: not peer reviewed; counted as supporting material only, per curation plan §1"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/jcr/ucac029",
+   "why": "Open-access original paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Triage cites Silverman & Barasch (2023): verified as Journal of Consumer Research 49(6), print 2023 (issued online 2022)",
+   "Silverman, Barasch & Small (2023, OBHDP) has no abstract: read before use",
+   "Check whether Aulagnon et al. (Peru streaks RCT) has been published in a peer-reviewed journal; if so, re-grade (possibly B)",
+   "Confirm from Silverman & Barasch full text whether any of the seven studies used field app data"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

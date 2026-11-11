@@ -1,0 +1,245 @@
+{
+ "id": "EMO-10",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Fun Purchases Need an Excuse",
+  "display_subtitle": "Why we hesitate over treats but not toothpaste",
+  "scientific_name": "Hedonic versus utilitarian consumption",
+  "aliases": [
+   "hedonic goods",
+   "utilitarian goods",
+   "justification of hedonic consumption",
+   "luxuries vs necessities"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Emotion & thinking styles",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "EMO-11",
+    "name": "Guilt & justification",
+    "relationship": "The guilt that makes hedonic purchases need a reason."
+   },
+   {
+    "id": "MOT-24",
+    "name": "Licensing effect",
+    "relationship": "Good deeds licensing indulgence."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Buying something just for fun feels harder to justify than buying something useful, so the way the choice is presented, and the excuses available, change what we pick.",
+  "plain_definition": "Hedonic goods give pleasure; utilitarian goods do a job. We tend to rate a fun option highly on its own, but when it sits next to a practical one we often pick the practical one, because it's easier to justify. Giving people a reason, or making them pay in effort rather than money, helps fun purchases.",
+  "technical_definition": "Hedonic goods are consumed primarily for affective or sensory pleasure; utilitarian goods primarily for instrumental function. Choice between them depends on the decision task (acquisition vs forfeiture; Dhar & Wertenbroch, 2000) and on the availability of justification (Okada, 2005).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Hedonic consumption is harder to justify. When a situation makes justification easy, as when items are judged one at a time, or when the 'price' is effort rather than money, the hedonic option does better (Okada, 2005).",
+  "sources": [
+   "10.1509/jmkr.42.1.43.56889"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkr.37.1.60.18718",
+  "headline": "Giving up versus getting",
+  "who_when": "Ravi Dhar and Klaus Wertenbroch, Journal of Marketing Research, 2000",
+  "what_they_did": "Choice experiments comparing decisions about which item to acquire with decisions about which item to give up.",
+  "what_they_found": [
+   "A hedonic item was relatively more preferred in forfeiture choices than in acquisition choices.",
+   "The effect extended to hypothetical choices with manipulated reference states."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1509/jmkr.42.1.43.56889",
+   "short_name": "Justification flips preferences",
+   "who_when": "Okada, Journal of Marketing Research, 2005",
+   "setting": "Consumer choice experiments",
+   "design": "Experiments varying single vs joint presentation and payment in time vs money",
+   "finding": "A hedonic option was rated more highly when presented alone, but the utilitarian option tended to be chosen when both were presented together; people preferred different mixes of time and money for hedonic vs utilitarian items.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The same treat can win or lose depending on what sits next to it."
+  },
+  {
+   "doi": "10.1086/209519",
+   "short_name": "Charity tie-ins sell treats",
+   "who_when": "Strahilevitz & Myers, Journal of Consumer Research, 1998",
+   "setting": "Two lab experiments and a field study",
+   "design": "Compared charity incentives for practical necessities vs frivolous luxuries",
+   "finding": "Promised donations to charity were more effective for promoting frivolous products (e.g. a hot fudge sundae) than practical ones (e.g. laundry detergent).",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows a justification device working in the field."
+  },
+  {
+   "doi": "10.1509/jmkr.39.2.155.19084",
+   "short_name": "Effort earns a luxury",
+   "who_when": "Kivetz & Simonson, Journal of Marketing Research, 2002",
+   "setting": "Loyalty-programme studies, ~3,100 consumers",
+   "design": "Studies varying effort required for rewards",
+   "finding": "Higher programme requirements shifted preferences from necessity to luxury rewards, because effort reduced the guilt of choosing luxuries.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Effort works as an excuse to indulge."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Studies with approximately 3,100 consumers found higher loyalty-programme requirements shift preferences toward luxury rewards",
+   "doi": "10.1509/jmkr.39.2.155.19084",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The hedonic option is evaluated on its own rather than side-by-side with a practical one",
+    "doi": "10.1509/jmkr.42.1.43.56889",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The purchase is bundled with a justification such as a charity donation",
+    "doi": "10.1086/209519",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The choice is framed as what to give up rather than what to acquire",
+    "doi": "10.1509/jmkr.37.1.60.18718",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Hedonic and utilitarian options are presented jointly, making justification salient",
+    "doi": "10.1509/jmkr.42.1.43.56889",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "People always prefer the fun option if they can afford it.",
+   "reality": "In joint choices people often pick the utilitarian option, even if they rate the hedonic one higher alone.",
+   "doi": "10.1509/jmkr.42.1.43.56889",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Choosing the sensible vacuum over the fun gadget in a side-by-side comparison",
+   "Feeling better about dessert when part of the price goes to charity"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "'You deserve it' messaging and charity tie-ins for indulgences (Strahilevitz & Myers 1998)",
+   "Loyalty programmes offering luxuries as rewards for effort (Kivetz & Simonson 2002)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when a 'reason to indulge' is supplied by the seller.",
+   "Compare treats side by side with your other priorities before buying."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; charity tie-ins must disclose how much actually goes to the cause.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Dhar & Wertenbroch 2000; Okada 2005; Strahilevitz & Myers 1998 incl. a field study). No meta-analysis found.",
+  "grade_for_readers": "Well-supported by several marketing experiments.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is there a meta-analytic estimate of hedonic/utilitarian justification effects?",
+   "Do these patterns hold in online one-click shopping?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkr.37.1.60.18718",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Dhar, R., & Wertenbroch, K. (2000). Consumer Choice between Hedonic and Utilitarian Goods. Journal of Marketing Research, 37(1), 60–71.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.42.1.43.56889",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Okada, E. M. (2005). Justification Effects on Consumer Choice of Hedonic and Utilitarian Goods. Journal of Marketing Research, 42(1), 43–53.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/209519",
+   "tier": 1,
+   "role": "field study",
+   "apa": "Strahilevitz, M., & Myers, J. G. (1998). Donations to Charity as Purchase Incentives: How Well They Work May Depend on What You Are Trying to Sell. Journal of Consumer Research, 24(4), 434–446.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.39.2.155.19084",
+   "tier": 1,
+   "role": "key study",
+   "apa": "Kivetz, R., & Simonson, I. (2002). Earning the Right to Indulge: Effort as a Determinant of Customer Preferences toward Frequency Program Rewards. Journal of Marketing Research, 39(2), 155–170.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/209519",
+   "why": "Open-access classic on charity tie-ins"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Strahilevitz & Myers (1998): confirm field-study details from full text",
+   "Search for a meta-analysis of hedonic vs utilitarian effects"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

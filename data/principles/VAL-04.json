@@ -1,0 +1,280 @@
+{
+ "id": "VAL-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Psychological Ownership",
+  "display_subtitle": "Touch it, design it, name it, and it starts to feel like yours",
+  "scientific_name": "Psychological ownership",
+  "aliases": [
+   "feeling of ownership",
+   "perceived ownership",
+   "mere-touch effect",
+   "'I designed it myself' effect",
+   "IKEA-style self-design value"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Prospect theory and value",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "VAL-03",
+    "name": "Endowment effect",
+    "relationship": "Feeling that something is 'mine' can magnify the endowment effect."
+   },
+   {
+    "id": "SEN-05",
+    "name": "Touch / haptics",
+    "relationship": "Touch is one route to ownership feelings."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We can feel that something is 'ours' before we've paid for it, and that feeling raises how much it's worth to us.",
+  "plain_definition": "Psychological ownership is the sense that something is 'mine', even without legal ownership. Touching a product, imagining using it or designing it yourself can create this feeling, and people then value the item more.",
+  "technical_definition": "A state in which individuals feel a target (object, idea, organisation) is theirs, arising through control, intimate knowledge and self-investment, and which increases valuation and attachment.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Pierce, Kostova and Dirks define psychological ownership and identify its 'roots' and the 'routes' through which it develops. In consumer research, touch, imagery and self-design are routes that create the feeling, and self-designed products feel valuable partly because of a sense of accomplishment.",
+  "sources": [
+   "10.2307/259124",
+   "10.1086/598614",
+   "10.1287/mnsc.1090.1077"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/598614",
+  "headline": "Mere touch",
+  "who_when": "Joann Peck and Suzanne Shu, Journal of Consumer Research, 2009",
+  "what_they_did": "Experiments testing whether simply touching an object increases the feeling of owning it, for buyers and for legal owners.",
+  "what_they_found": [
+   "Merely touching an object increased perceived ownership.",
+   "For buyers, imagery encouraging touch also increased perceived ownership.",
+   "Valuation depended on both perceived ownership and how pleasant the touch was."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Effect sizes and objects used."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1287/mnsc.1090.1077",
+   "short_name": "I designed it myself",
+   "who_when": "Franke, Schreier & Kaiser, Management Science, 2010",
+   "setting": "Mass-customisation websites",
+   "design": "Five studies",
+   "finding": "Self-designed products generated significantly higher willingness to pay, independent of preference fit and design effort, mediated by feelings of accomplishment.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Explains why product configurators can raise what people will pay."
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.10.003",
+   "short_name": "Touchscreens",
+   "who_when": "Brasel & Gips, Journal of Consumer Psychology, 2014",
+   "setting": "Online shopping interfaces",
+   "design": "Two laboratory studies",
+   "finding": "Touchscreens increased perceived ownership and magnified the endowment effect compared with traditional computers.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shopping on a phone or tablet may make products feel more 'yours'."
+  },
+  {
+   "doi": "10.1080/10696679.2015.1002337",
+   "short_name": "Imagery ads",
+   "who_when": "Kamleitner & Feuchtl, Journal of Marketing Theory and Practice, 2015",
+   "setting": "Advertising",
+   "design": "Two studies, 3 objects, 3 ad types, more than 800 participants",
+   "finding": "Imagery and psychological ownership were systematically linked, driving a range of consumer responses.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Ads that ask you to imagine owning something work through ownership."
+  },
+  {
+   "doi": "10.1002/arcp.1084",
+   "short_name": "Review",
+   "who_when": "Peck & Luangrath, Consumer Psychology Review, 2023",
+   "setting": "Consumer research",
+   "design": "Review",
+   "finding": "Summarises antecedents, consequences and the lifecycle of psychological ownership for physical and intangible targets.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Best overview."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across five studies, self-designed products drew significantly higher willingness to pay",
+   "doi": "10.1287/mnsc.1090.1077",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Products high in haptic importance, viewed on touch interfaces the shopper owns",
+    "doi": "10.1016/j.jcps.2013.10.003",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The touch experience is pleasant (valence matters)",
+    "doi": "10.1086/598614",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Self-design leaves people feeling they contributed and the outcome is good",
+    "doi": "10.1287/mnsc.1090.1077",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Unpleasant touch experiences can lower valuation",
+    "doi": "10.1086/598614",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Ownership feelings only come from legally owning something.",
+   "reality": "Merely touching an object, or imagining touching it, increased perceived ownership for non-owners.",
+   "doi": "10.1086/598614",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Trying on clothes and then finding it hard to put them back",
+   "Naming a car or a houseplant"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Product configurators and customisation",
+   "AR try-on and 'see it in your room' tools",
+   "Inviting customers to handle products in store",
+   "Letting users name or personalise their plan or account"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when you've started calling an item 'mine' before buying it.",
+   "After customising, compare prices with off-the-shelf alternatives."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; risk rises when ownership feelings are created to make cancelling or returning feel like a loss.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent supporting studies (Peck & Shu 2009; Franke et al. 2010; Brasel & Gips 2014; Kamleitner & Feuchtl 2015) and a review (Peck & Luangrath 2023). Not A: no meta-analysis or large field study verified. No failed replication found in targeted searches.",
+  "grade_for_readers": "Good evidence from experiments, mostly lab-based.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric §3 applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Do ownership-inducing tools (AR try-on, configurators) raise actual purchases and reduce returns in field data?",
+   "Is there a preregistered replication of the mere-touch effect?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.2307/259124",
+   "apa": "Pierce, J. L., Kostova, T., & Dirks, K. T. (2001). Toward a Theory of Psychological Ownership in Organizations. The Academy of Management Review, 26(2), 298.",
+   "tier": 1,
+   "role": "origin (theory)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/598614",
+   "apa": "Peck, J., & Shu, S. B. (2009). The Effect of Mere Touch on Perceived Ownership. Journal of Consumer Research, 36(3), 434–447.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1287/mnsc.1090.1077",
+   "apa": "Franke, N., Schreier, M., & Kaiser, U. (2010). The “I Designed It Myself” Effect in Mass Customization. Management Science, 56(1), 125–140.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2013.10.003",
+   "apa": "Brasel, S. A., & Gips, J. (2014). Tablets, touchscreens, and touchpads: How varying touch interfaces trigger psychological ownership and endowment. Journal of Consumer Psychology, 24(2), 226–233.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/10696679.2015.1002337",
+   "apa": "Kamleitner, B., & Feuchtl, S. (2015). “As if It Were Mine”: Imagery Works by Inducing Psychological Ownership. Journal of Marketing Theory and Practice, 23(2), 208–223.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/arcp.1084",
+   "apa": "Peck, J., & Luangrath, A. W. (2023). A review and future avenues for psychological ownership in consumer research. Consumer Psychology Review, 6(1), 52–74.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1086/598614",
+   "why": "Open access: the mere-touch study"
+  },
+  {
+   "doi": "10.1002/arcp.1084",
+   "why": "Open access review"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Search for a meta-analysis of psychological ownership and valuation (a 2026 OSF preprint on pro-environmental behaviour exists; not Tier 1)",
+   "Read Franke et al. (2010) for WTP premium figures before quoting"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

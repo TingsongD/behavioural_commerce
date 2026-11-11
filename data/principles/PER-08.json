@@ -1,0 +1,267 @@
+{
+ "id": "PER-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Go-Getters and Safe-Keepers",
+  "display_subtitle": "Two ways of chasing what you want",
+  "scientific_name": "Regulatory focus theory",
+  "aliases": [
+   "promotion focus",
+   "prevention focus",
+   "regulatory focus"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PER-09",
+    "name": "Regulatory fit",
+    "relationship": "Messages that match your focus 'feel right'."
+   },
+   {
+    "id": "VAL-09",
+    "name": "Gain/loss framing",
+    "relationship": "Gains map onto promotion, losses onto prevention."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Some of the time we chase gains and aspirations; at other times we guard against losses and mistakes, and messages land differently depending on which mode we're in.",
+  "plain_definition": "Regulatory focus theory distinguishes a promotion focus, concerned with hopes, accomplishments and gains, from a prevention focus, concerned with safety, duties and avoiding losses. People differ in their usual focus, and situations can switch it. Persuasive messages that match the active focus tend to work better.",
+  "technical_definition": "A principle of self-regulation distinguishing a promotion focus (accomplishments and aspirations) from a prevention focus (safety and responsibilities), which underlie different ways of approaching pleasure and avoiding pain (Higgins, 1997).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Promotion focus is linked to eager strategies (seeking hits), prevention focus to vigilant strategies (avoiding errors). Krishna's (2020) registered studies suggest these response biases depend on having time to elaborate.",
+  "sources": [
+   "10.1037/0003-066x.52.12.1280",
+   "10.1080/23743603.2021.1983719"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0003-066x.52.12.1280",
+  "headline": "Beyond pleasure and pain",
+  "who_when": "E. Tory Higgins, American Psychologist, 1997",
+  "what_they_did": "Proposed regulatory focus as a principle underlying approach and avoidance motivation, and applied it to phenomena such as well-being and cognitive dissonance.",
+  "what_they_found": [
+   "Promotion focus concerns accomplishments and aspirations; prevention focus concerns safety and responsibilities.",
+   "Regulatory focus is distinct from regulatory anticipation and regulatory reference."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Theory paper; Crowe & Higgins (1997) is the matching empirical paper but has no abstract in the tool."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/321946",
+   "short_name": "I seek pleasures, we avoid pains",
+   "who_when": "Aaker & Lee, Journal of Consumer Research, 2001",
+   "setting": "Persuasion experiments",
+   "design": "Four experiments manipulating self-view and message focus",
+   "finding": "People with an accessible independent self-view were more persuaded by promotion-focused information; those with an accessible interdependent self-view by prevention-focused information; goal-compatible messages produced better recall and more discernment of argument strength.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A consumer application of regulatory focus."
+  },
+  {
+   "doi": "10.1037/a0027723",
+   "short_name": "Work meta-analysis",
+   "who_when": "Lanaj, Chang & Johnson, Psychological Bulletin, 2012",
+   "setting": "Meta-analysis",
+   "design": "Meta-analysis of regulatory focus and work-related outcomes",
+   "finding": "Regulatory foci predicted unique variance in work behaviours after controlling for personality, motivation and attitudinal predictors.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The construct is measurable and predictive beyond personality."
+  },
+  {
+   "doi": "10.1080/23743603.2021.1983719",
+   "short_name": "Registered tests",
+   "who_when": "Krishna, Comprehensive Results in Social Psychology, 2020",
+   "setting": "Signal-detection tasks",
+   "design": "Three pre-registered studies plus a registered study",
+   "finding": "Regulatory focus did not bias responses in a speeded go/no-go task; the predicted effect appeared in a word-recognition task but disappeared under time pressure.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Classic predictions hold only under some conditions."
+  },
+  {
+   "doi": "10.1006/obhd.1996.2675",
+   "short_name": "Eagerness vs vigilance",
+   "who_when": "Crowe & Higgins, Organizational Behavior and Human Decision Processes, 1997",
+   "setting": "Lab",
+   "design": "Experiments on strategic inclinations",
+   "finding": "UNVERIFIED (no abstract available): widely reported that promotion focus produced risky (eager) and prevention focus conservative (vigilant) response biases.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Four experiments showed promotion vs prevention messages persuade people with different self-views",
+   "doi": "10.1086/321946",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People have time to elaborate",
+    "doi": "10.1080/23743603.2021.1983719",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The message focus matches the person's accessible self-view",
+    "doi": "10.1086/321946",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Under time pressure, or when 'rejection' requires inhibiting a response",
+    "doi": "10.1080/23743603.2021.1983719",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Everyone is simply a 'promotion type' or a 'prevention type'.",
+   "reality": "Focus can be chronic or situational, and some classic behavioural predictions appear only under specific task conditions.",
+   "doi": [
+    "10.1037/0003-066x.52.12.1280",
+    "10.1080/23743603.2021.1983719"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Buying insurance (prevention) vs buying a sports car (promotion)",
+   "Ads saying 'achieve more' vs 'don't miss out on safety'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Segmenting copy into gain-seeking vs loss-avoiding messages (illustrative; see Aaker & Lee 2001)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask whether an ad is selling you a dream or a fear, and whether that matches what you actually need."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; no specific regulatory issues.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 supporting Tier 1 studies (Aaker & Lee 2001; Lanaj et al. 2012 meta-analysis). Not higher: registered studies show key behavioural predictions are condition-dependent (Krishna 2020).",
+  "grade_for_readers": "Well-established construct; some predictions depend on conditions.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/a0027723"
+  ],
+  "replications": [
+   "10.1080/23743603.2021.1983719"
+  ],
+  "open_questions": [
+   "Do promotion/prevention-tailored ads change purchases in the field?",
+   "How stable is a person's focus?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0003-066x.52.12.1280",
+   "tier": 1,
+   "role": "origin",
+   "apa": "Higgins, E. T. (1997). Beyond pleasure and pain. American Psychologist, 52(12), 1280–1300.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/obhd.1996.2675",
+   "tier": 1,
+   "role": "key study",
+   "status": "finding unverified",
+   "apa": "Crowe, E., & Higgins, E. (1997). Regulatory Focus and Strategic Inclinations: Promotion and Prevention in Decision-Making. Organizational Behavior and Human Decision Processes, 69(2), 117–132.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/321946",
+   "tier": 1,
+   "role": "commerce experiments",
+   "apa": "Aaker, J. L., & Lee, A. Y. (2001). “I” Seek Pleasures and “We” Avoid Pains: The Role of Self-Regulatory Goals in Information Processing and Persuasion. Journal of Consumer Research, 28(1), 33–49.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0027723",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Lanaj, K., Chang, C.-H., & Johnson, R. E. (2012). Regulatory focus and work-related outcomes: A review and meta-analysis. Psychological Bulletin, 138(5), 998–1034.",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/23743603.2021.1983719",
+   "tier": 1,
+   "role": "registered studies",
+   "apa": "Krishna, A. (2020). Revisiting the influence of regulatory focus on eagerness and vigilance in signal detection. Comprehensive Results in Social Psychology, 4(3), 315–344.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/a0027723",
+   "why": "Open-access meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Read Crowe & Higgins (1997) full text",
+   "Gorman et al. (2012) work meta-analysis (10.1016/j.jvb.2011.07.005) seen in search; not checked"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

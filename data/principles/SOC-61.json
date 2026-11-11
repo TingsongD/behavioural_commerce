@@ -1,0 +1,293 @@
+{
+ "id": "SOC-61",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "The Product With a Face",
+  "display_subtitle": "Why we warm to cars that 'smile' and chatbots with names",
+  "scientific_name": "Product and brand anthropomorphism",
+  "aliases": [
+   "anthropomorphism",
+   "brand anthropomorphization",
+   "product anthropomorphism",
+   "humanized brands",
+   "humanlike chatbots",
+   "brand humanization"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Social influence",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-17",
+    "name": "Parasocial relationships",
+    "relationship": "Humanised brands invite relationship-like feelings."
+   },
+   {
+    "id": "PRC-28",
+    "name": "Price fairness",
+    "relationship": "Humanised brands are judged more like people when prices change."
+   },
+   {
+    "id": "TRU-11",
+    "name": "Algorithm aversion / appreciation",
+    "relationship": "Humanlike bots change how people react to automated service."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Give a product a face or a chatbot a name and we start judging it like a person, for better and for worse.",
+  "plain_definition": "Designers often make products look a little human (a car grille that smiles) or give brands and chatbots human names and personalities. People do respond: they can like the product more. But they also hold it to human standards, so a humanised brand that misbehaves, raises prices or fails an angry customer can be punished harder.",
+  "technical_definition": "Consumers' attribution of humanlike characteristics, intentions or emotions to products, brands or service agents; effects on evaluation depend on schema congruity between product features and the human schema evoked, and anthropomorphism can amplify negative responses to wrongdoing, price increases or service failure.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "Seeing humanlike features activates a human schema; when the product's features fit that schema, people perceive it as more human and evaluate it accordingly (Aggarwal & McGill, 2007). Once a brand is treated as a person, people apply social rules to it, such as fairness and blame (Kwak et al., 2015; Puzakova et al., 2013).",
+  "sources": [
+   "10.1086/518544",
+   "10.1509/jm.13.0410",
+   "10.1509/jm.11.0510"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/518544",
+  "headline": "Is that car smiling at me?",
+  "who_when": "Pankaj Aggarwal and Ann McGill, Journal of Consumer Research, 2007",
+  "what_they_did": "Three studies testing when consumers anthropomorphise products and how it changes evaluation.",
+  "what_they_found": [
+   "Consumers' ability to anthropomorphise a product, and their evaluation of it, depended on how well its features fitted the human schema evoked.",
+   "Perceiving the product as human mediated the effect of feature type on evaluation.",
+   "The emotional tag of the specific human schema moderated evaluation, but not whether the product was successfully anthropomorphised."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The products and features used, and effect sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1007/s11747-020-00762-y",
+   "short_name": "Robots and chatbots meta-analysis",
+   "who_when": "Blut, Wang, Wünderlich & Brock, Journal of the Academy of Marketing Science, 2021",
+   "setting": "Service robots, chatbots and other AI",
+   "design": "Meta-analysis of 108 independent samples (11,053 individuals)",
+   "finding": "Synthesised the antecedents and consequences of anthropomorphism of service robots; its impact on intention to use depended on robot type (e.g. robot gender) and service type, with perceived intelligence and usefulness as important mediators.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The largest summary of whether humanlike service technology helps."
+  },
+  {
+   "doi": "10.1509/jm.13.0410",
+   "short_name": "Don't smile at the price",
+   "who_when": "Kwak, Puzakova & Rocereto, Journal of Marketing, 2015",
+   "setting": "Household panel data plus experiments",
+   "design": "Panel-data analysis and experiments",
+   "finding": "Brand anthropomorphisation increased perceived unfairness of price increases and perceived fairness of price decreases; panel data showed real-world consequences for price sensitivity.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A humanised brand that raises prices can look greedy, like a person would."
+  },
+  {
+   "doi": "10.1509/jm.11.0510",
+   "short_name": "When humanising goes wrong",
+   "who_when": "Puzakova, Kwak & Rocereto, Journal of Marketing, 2013",
+   "setting": "Brands facing negative publicity over product wrongdoing",
+   "design": "Experiments",
+   "finding": "Consumers who believe personality is fixed judged humanised brands more harshly after negative publicity than non-humanised brands; for them, only compensation (not denial or apology) helped.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A face on a brand can make scandals stick."
+  },
+  {
+   "doi": "10.1177/00222429211045687",
+   "short_name": "Blame the bot",
+   "who_when": "Crolic, Thomaz, Hadi & Stephen, Journal of Marketing, 2022",
+   "setting": "Customer-service chatbots, including a large data set from a telecommunications company",
+   "design": "Field data analysis plus four experiments",
+   "finding": "For customers who arrived angry, chatbot anthropomorphism lowered satisfaction, firm evaluation and purchase intentions, through inflated expectations of chatbot efficacy; not for non-angry customers.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Giving a complaints bot a cheerful name and face can backfire."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Meta-analysis of 108 samples and 11,053 people interacting with service robots",
+   "doi": "10.1007/s11747-020-00762-y",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Humanised chatbots lowered satisfaction and purchase intentions among angry customers",
+   "doi": "10.1177/00222429211045687",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The product's features fit the human schema they evoke",
+    "doi": "10.1086/518544",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Price decreases (humanised brands seem fairer)",
+    "doi": "10.1509/jm.13.0410",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Customers arrive angry (anthropomorphic chatbots backfire)",
+    "doi": "10.1177/00222429211045687",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "After product wrongdoing, for consumers who see personality as fixed",
+    "doi": "10.1509/jm.11.0510",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Price increases, especially for self-focused ('agency-oriented') consumers",
+    "doi": "10.1509/jm.13.0410",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Making a brand or bot more human always makes customers like it more.",
+   "reality": "Anthropomorphism can hurt: after wrongdoing, after price increases, and with angry customers.",
+   "doi": [
+    "10.1509/jm.11.0510",
+    "10.1509/jm.13.0410",
+    "10.1177/00222429211045687"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Car fronts that look like faces",
+   "Mascots and brand characters",
+   "Chatbots with names and avatars",
+   "Voice assistants with personalities"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Designing product 'faces' and brand characters",
+   "Naming chatbots and giving them avatars (with care in complaint handling, per Crolic et al.)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Remember a friendly bot or mascot is a design choice, not a relationship.",
+   "Judge price changes on the numbers, not on whether the brand 'seems' nice."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Generally lawful. Concerns rise when humanlike chatbots are not disclosed as automated; some jurisdictions now require AI disclosure.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: one meta-analysis (Blut et al. 2021, service robots) plus several independent experiments and panel/field data on products and brands (Aggarwal & McGill 2007; Kwak et al. 2015; Puzakova et al. 2013; Crolic et al. 2022). Not A: the meta-analysis covers robots and AI rather than products/brands, and no bias-corrected estimate was verified.",
+  "grade_for_readers": "Well-documented, but the direction depends heavily on the situation.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s11747-020-00762-y"
+  ],
+  "replications": [],
+  "open_questions": [
+   "What is the average effect of product (not robot) anthropomorphism on sales?",
+   "How will disclosure rules for AI agents change responses to humanlike bots?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/518544",
+   "apa": "Aggarwal, P., & McGill, A. L. (2007). Is That Car Smiling at Me? Schema Congruity as a Basis for Evaluating Anthropomorphized Products. Journal of Consumer Research, 34(4), 468–479.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11747-020-00762-y",
+   "apa": "Blut, M., Wang, C., Wünderlich, N. V., & Brock, C. (2021). Understanding anthropomorphism in service provision: a meta-analysis of physical robots, chatbots, and other AI. Journal of the Academy of Marketing Science, 49(4), 632–658.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.13.0410",
+   "apa": "Kwak, H., Puzakova, M., & Rocereto, J. F. (2015). Better Not Smile at the Price: The Differential Role of Brand Anthropomorphization on Perceived Price Fairness. Journal of Marketing, 79(4), 56–76.",
+   "tier": 1,
+   "role": "field evidence and experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.11.0510",
+   "apa": "Puzakova, M., Kwak, H., & Rocereto, J. F. (2013). When Humanizing Brands Goes Wrong: The Detrimental Effect of Brand Anthropomorphization amid Product Wrongdoings. Journal of Marketing, 77(3), 81–100.",
+   "tier": 1,
+   "role": "boundary condition",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/00222429211045687",
+   "apa": "Crolic, C., Thomaz, F., Hadi, R., & Stephen, A. T. (2022). Blame the Bot: Anthropomorphism and Anger in Customer–Chatbot Interactions. Journal of Marketing, 86(1), 132–148.",
+   "tier": 1,
+   "role": "field evidence and experiments",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/00222429211045687",
+   "why": "Open access; humanlike chatbots and angry customers"
+  },
+  {
+   "doi": "10.1007/s11747-020-00762-y",
+   "why": "Open access meta-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Blut et al. (2021) full text (open access): extract the overall anthropomorphism → use-intention correlation",
+   "Read Kwak et al. (2015) full text for the panel-data effect size",
+   "Search for a meta-analysis on product/brand (not robot) anthropomorphism"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

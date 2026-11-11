@@ -1,0 +1,224 @@
+{
+ "id": "SOC-81",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Spotlight Effect",
+  "display_subtitle": "Nobody noticed your T-shirt as much as you think",
+  "scientific_name": "Spotlight effect",
+  "aliases": [
+   "spotlight effect in social judgment",
+   "egocentric salience bias"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Social perception",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-80",
+    "name": "False consensus effect",
+    "relationship": "Another egocentric bias: anchoring on our own experience when judging others."
+   },
+   {
+    "id": "SOC-85",
+    "name": "Correspondence bias",
+    "relationship": "Epley et al. (2002) reconcile the two: observers do judge others, but less harshly than actors fear."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We think others notice our appearance, slips and successes far more than they do.",
+  "plain_definition": "People who wore an embarrassing T-shirt into a room thought about half the people would notice it; far fewer did. Because our own experience is vivid to us, we overestimate how much it registers with anyone else.",
+  "technical_definition": "The tendency to overestimate the extent to which one's actions and appearance are noticed and remembered by others, explained as anchoring on one's own phenomenological experience and insufficiently adjusting for others' perspectives (Gilovich, Medvec & Savitsky, 2000).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "We anchor on how salient something is to us and then fail to adjust enough for the fact that other people are busy with their own concerns. Gilovich and colleagues found evidence for this anchoring-and-adjustment account.",
+  "sources": [
+   "10.1037/0022-3514.78.2.211"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.78.2.211",
+  "headline": "The embarrassing T-shirt",
+  "who_when": "Gilovich, Medvec & Savitsky, Journal of Personality and Social Psychology, 2000",
+  "what_they_did": "Thomas Gilovich, Victoria Medvec and Kenneth Savitsky had students put on a T-shirt with a flattering or potentially embarrassing image and enter a room of peers, then asked them to estimate how many observers could recall the image. A further study looked at group discussions.",
+  "what_they_found": [
+   "Participants overestimated the number of observers who would be able to recall what was on the shirt, for both flattering and embarrassing images.",
+   "In group discussions, people overestimated how prominent their positive and negative remarks were to others.",
+   "Studies 4 and 5 supported an anchoring-and-adjustment explanation."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The commonly quoted figures (about 50% predicted vs about 25% actual for the Barry Manilow shirt) are from memory; confirm in the full text."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1006/jesp.2001.1490",
+   "short_name": "The spotlight effect revisited",
+   "who_when": "Gilovich, Kruger & Medvec, Journal of Experimental Social Psychology, 2002",
+   "setting": "Laboratory",
+   "design": "Experiments on perceived variability of one's appearance and performance",
+   "finding": "UNVERIFIED (no abstract): people overestimate how much others notice variation in their appearance and performance from day to day.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.1037/0022-3514.83.2.300",
+   "short_name": "Empathy neglect",
+   "who_when": "Epley, Savitsky & Gilovich, Journal of Personality and Social Psychology, 2002",
+   "setting": "Laboratory: embarrassing blunders",
+   "design": "Experiments",
+   "finding": "After a blunder, people overestimate how harshly they will be judged, because they neglect that observers can imagine being in their shoes and moderate their judgments.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Others are kinder about your mistakes than you expect."
+  },
+  {
+   "doi": "10.1016/j.janxdis.2006.11.006",
+   "short_name": "Social anxiety",
+   "who_when": "Brown & Stopa, Journal of Anxiety Disorders, 2007",
+   "setting": "People with high and low social anxiety",
+   "design": "Experiment",
+   "finding": "UNVERIFIED (no abstract): tests the spotlight effect and illusion of transparency in social anxiety.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Something about us is very salient to ourselves (vivid first-person experience)",
+    "doi": "10.1037/0022-3514.78.2.211",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Observers can easily imagine being in the actor's position (judgments are less harsh than feared)",
+    "doi": "10.1037/0022-3514.83.2.300",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Everyone is watching and judging your mistakes.",
+   "reality": "People overestimate how harshly observers will judge their blunders because they neglect observers' empathy.",
+   "doi": "10.1037/0022-3514.83.2.300",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Worrying about a bad hair day",
+   "Feeling everyone noticed you trip",
+   "Thinking a typo in a presentation ruined it"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Note: no commerce study in this record. Speculatively relevant to fashion and appearance-related marketing that plays on self-consciousness"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before buying something to fix a 'flaw' others might notice, ask a friend whether they had ever noticed it.",
+   "Remember that most people are busy thinking about themselves."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Appearance-anxiety marketing can exploit this, but no study here tests that.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C (conservative): supporting peer-reviewed studies exist, but those checked come mainly from one research group; no meta-analysis, independent large replication or field study was found. Upgrade to B once an independent replication is verified.",
+  "grade_for_readers": "Intuitive and supported by several studies, but not yet tested by large independent replications.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "C",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Has the T-shirt study been replicated independently with preregistration?",
+   "Does the effect drive spending on appearance?"
+  ],
+  "disconfirming_searches": [
+   "spotlight effect replication",
+   "spotlight effect overestimate others notice"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.78.2.211",
+   "apa": "Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one's own actions and appearance. Journal of Personality and Social Psychology, 78(2), 211–222.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1006/jesp.2001.1490",
+   "apa": "Gilovich, T., Kruger, J., & Medvec, V. H. (2002). The Spotlight Effect Revisited: Overestimating the Manifest Variability of Our Actions and Appearance. Journal of Experimental Social Psychology, 38(1), 93–99.",
+   "tier": 1,
+   "role": "extension",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.83.2.300",
+   "apa": "Epley, N., Savitsky, K., & Gilovich, T. (2002). Empathy neglect: Reconciling the spotlight effect and the correspondence bias. Journal of Personality and Social Psychology, 83(2), 300–312.",
+   "tier": 1,
+   "role": "extension",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.janxdis.2006.11.006",
+   "apa": "Brown, M. A., & Stopa, L. (2007). The spotlight effect and the illusion of transparency in social anxiety. Journal of Anxiety Disorders, 21(6), 804–819.",
+   "tier": 1,
+   "role": "independent study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Gilovich et al. (2002) and Brown & Stopa (2007): no abstracts; read full texts",
+   "Confirm the T-shirt percentages from the 2000 full text",
+   "Search for an independent preregistered replication (none found; the preprint 'reverse spotlight effect' 10.31234/osf.io/hgaqm was not checked)"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

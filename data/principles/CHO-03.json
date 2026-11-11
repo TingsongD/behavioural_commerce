@@ -1,0 +1,262 @@
+{
+ "id": "CHO-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Make Me Choose",
+  "display_subtitle": "When asking people to decide beats deciding for them",
+  "scientific_name": "Active choice",
+  "aliases": [
+   "mandated choice",
+   "required choice",
+   "forced choice",
+   "enhanced active choice"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Choice architecture",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "CHO-01",
+    "name": "Default effect",
+    "relationship": "Active choice removes the default but still prompts a decision."
+   },
+   {
+    "id": "CHO-13",
+    "name": "Implementation intentions",
+    "relationship": "Both turn a vague intention into a concrete commitment."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Sometimes the best nudge is no default at all, just a form that won't let you skip the question.",
+  "plain_definition": "Instead of pre-selecting an answer, an active-choice design requires people to tick yes or no before they can move on. Because procrastination is no longer an option, more people end up doing things they already meant to do.",
+  "technical_definition": "A choice architecture with no default in which decision-makers must make an explicit selection (e.g. enrol / do not enrol) to proceed; 'enhanced active choice' additionally highlights the losses attached to the non-preferred option.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Under a standard opt-in form, doing nothing is the easy path, so people who mean to sign up procrastinate. Requiring a decision removes that path. The 401(k) study's model suggests active choice is best when people procrastinate a lot and want different things, while defaults are better when people lack the knowledge to choose.",
+  "sources": [
+   "10.1162/qjec.2009.124.4.1639"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1162/qjec.2009.124.4.1639",
+  "headline": "New hires who had to tick a box",
+  "who_when": "Carroll, Choi, Laibson, Madrian & Metrick, Quarterly Journal of Economics, 2009",
+  "what_they_did": "Studied a company that required new hires to make an explicit 401(k) enrolment decision within their first month, compared with standard opt-in enrolment.",
+  "what_they_found": [
+   "Requiring an active decision raised initial enrolment by 28 percentage points relative to opt-in.",
+   "The savings distribution three months after hire matched what would otherwise take 30 months.",
+   "A model shows active decisions are optimal when procrastination is strong and preferences differ widely; financial illiteracy favours a default instead."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1468-0297.2011.02477.x",
+   "short_name": "Blood donation",
+   "who_when": "Stutzer, Goette & Zehnder, The Economic Journal, 2011",
+   "setting": "Blood donation drives",
+   "design": "Large-scale field experiment asking people to actively consent or dissent",
+   "finding": "Asking people to make an active decision substantially increased actual donations among those who had not already formed a preference.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Active choice can raise prosocial behaviour without any default."
+  },
+  {
+   "doi": "10.1016/j.jcps.2011.06.003",
+   "short_name": "Enhanced active choice",
+   "who_when": "Keller, Harlam, Loewenstein & Volpp, Journal of Consumer Psychology, 2011",
+   "setting": "Health behaviours such as medication adherence and flu shots",
+   "design": "Series of studies including two field experiments",
+   "finding": "Introduced 'enhanced active choice', which requires a choice while highlighting what is lost by the non-preferred option, as an alternative where automatic enrolment is infeasible or unethical.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A practical middle ground between defaults and doing nothing.",
+   "note": "The abstract states the approach was tested in two field experiments but does not report effect sizes; full text needed."
+  },
+  {
+   "doi": "10.1007/s11606-017-4046-6",
+   "short_name": "Active choice in the health record",
+   "who_when": "Patel et al., Journal of General Internal Medicine, 2017",
+   "setting": "Primary-care clinics",
+   "design": "Active-choice prompt in the electronic health record",
+   "finding": "UNVERIFIED (no abstract available): reported to increase influenza vaccination orders.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows the idea in a modern health-system setting.",
+   "action": "Full-text read required before any use in the book."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Requiring new hires to make an explicit 401(k) choice raised enrolment by 28 percentage points versus opt-in",
+   "doi": "10.1162/qjec.2009.124.4.1639",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Three months after hire, active choice produced the savings distribution that standard enrolment would take 30 months to reach",
+   "doi": "10.1162/qjec.2009.124.4.1639",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "People tend to procrastinate and want different things",
+    "doi": "10.1162/qjec.2009.124.4.1639",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "People have not already formed a preference (blood donation)",
+    "doi": "10.1111/j.1468-0297.2011.02477.x",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People lack the knowledge to choose well: financial illiteracy favours a default over active choice",
+    "doi": "10.1162/qjec.2009.124.4.1639",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "The only alternatives are opt-in or opt-out.",
+   "reality": "Requiring an explicit choice is a third design that raised 401(k) enrolment substantially relative to opt-in.",
+   "doi": "10.1162/qjec.2009.124.4.1639",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Sign-up forms that require 'Yes' or 'No' to a newsletter before continuing",
+   "Organ-donor questions at driving-licence renewal",
+   "Cookie banners with equally prominent accept and reject buttons"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Asking customers to pick a plan instead of pre-selecting one",
+   "Mandatory yes/no for add-ons such as insurance (where regulation forbids pre-ticked boxes)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When forced to choose quickly, it is fine to pick the 'no' option and revisit later.",
+   "Watch for 'enhanced' choices that frame one option as a loss: read both options in neutral words."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Active choice preserves freedom and avoids silently enrolling people. Enhanced active choice uses loss framing and can shade into pressure when the favoured option benefits the seller.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed field studies support it (Carroll et al. 2009, 401(k); Stutzer et al. 2011, blood donation; Keller et al. 2011 field experiments). Not A: no meta-analysis, and the two field studies are in different domains with effect sizes not directly comparable; no commerce test found.",
+  "grade_for_readers": "Good evidence from savings and health; untested in shopping.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "field studies verified from abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1111/j.1468-0297.2011.02477.x",
+   "10.1016/j.jcps.2011.06.003"
+  ],
+  "open_questions": [
+   "Does active choice work in commerce (e.g. add-on insurance) the way it does in savings?",
+   "How does active choice compare with a default when the 'right' answer differs across people?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1162/qjec.2009.124.4.1639",
+   "apa": "Carroll, G. D., Choi, J. J., Laibson, D., Madrian, B. C., & Metrick, A. (2009). Optimal Defaults and Active Decisions*. Quarterly Journal of Economics, 124(4), 1639–1674.",
+   "tier": 1,
+   "role": "origin (field evidence)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1468-0297.2011.02477.x",
+   "apa": "Stutzer, A., Goette, L., & Zehnder, M. (2011). Active Decisions and Prosocial Behaviour: A Field Experiment on Blood Donation. The Economic Journal, 121(556), F476–F493.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2011.06.003",
+   "apa": "Keller, P. A., Harlam, B., Loewenstein, G., & Volpp, K. G. (2011). Enhanced active choice: A new method to motivate behavior change. Journal of Consumer Psychology, 21(4), 376–383.",
+   "tier": 1,
+   "role": "field experiments",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/s11606-017-4046-6",
+   "apa": "Patel, M. S., Volpp, K. G., Small, D. S., Wynne, C., Zhu, J., Yang, L., Honeywell, S., & Day, S. C. (2017). Using Active Choice Within the Electronic Health Record to Increase Influenza Vaccination Rates. Journal of General Internal Medicine, 32(7), 790–795.",
+   "tier": 1,
+   "role": "field study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1007/s11002-012-9186-1",
+   "apa": "Johnson, E. J., Shu, S. B., Dellaert, B. G. C., Fox, C., Goldstein, D. G., Häubl, G., Larrick, R. P., Payne, J. W., Peters, E., Schkade, D., Wansink, B., & Weber, E. U. (2012). Beyond nudges: Tools of a choice architecture. Marketing Letters, 23(2), 487–504.",
+   "tier": 1,
+   "role": "review (choice architecture tools)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1162/qjec.2009.124.4.1639",
+   "why": "Open-access classic study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Keller et al. (2011) for field-experiment effect sizes",
+   "Read Patel et al. (2017) (no abstract) before using its result",
+   "Kessler & Roth (NBER w20378) reportedly found that switching California's organ-donor question to active choice reduced registrations (unverified-memory; NBER working paper, not Tier 1). Check for a peer-reviewed version as a potential counter-example"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

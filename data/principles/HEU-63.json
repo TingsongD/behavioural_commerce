@@ -1,0 +1,252 @@
+{
+ "id": "HEU-63",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "naming": {
+  "display_name": "Less Is More Convincing",
+  "display_subtitle": "How adding weak points can weaken a strong pitch",
+  "scientific_name": "Dilution effect (presenter's paradox)",
+  "aliases": [
+   "dilution effect",
+   "presenter's paradox",
+   "argument dilution",
+   "irrelevant information effect",
+   "averaging effect in product evaluation"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Heuristics & judgment",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-11",
+    "name": "Less-is-better effect",
+    "relationship": "Same averaging logic: a mildly positive extra can lower the value of the whole."
+   },
+   {
+    "id": "PRC-18",
+    "name": "Bundling",
+    "relationship": "Adding a cheap freebie to a bundle can cheapen the bundle."
+   },
+   {
+    "id": "PER-01",
+    "name": "Elaboration Likelihood Model",
+    "relationship": "Number versus quality of arguments."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Adding irrelevant or merely okay information to a strong case makes people less convinced, not more.",
+  "plain_definition": "If a product's main selling point is strong, piling on extra, weaker points tends to water it down, because people average what they hear rather than adding it up. Sellers rarely see this coming: they assume more good stuff is always better.",
+  "technical_definition": "Non-diagnostic or mildly favourable information weakens the impact of diagnostic, strongly favourable information on judgments, consistent with weighted-averaging rather than additive integration; presenters fail to anticipate this and choose additive presentations.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "When we judge whether a product will deliver a benefit, we look for confirming evidence and treat anything else, including irrelevant facts, as 'not confirming' (Meyvis & Janiszewski, 2002). Impression formation follows a weighted-averaging pattern, so mildly favourable additions pull the average down (Weaver, Garcia & Schwarz, 2012).",
+  "sources": [
+   "10.1086/338205",
+   "10.1086/664497"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/0010-0285(81)90010-4",
+  "headline": "Irrelevant details water down a diagnosis",
+  "who_when": "Richard Nisbett, Henry Zukier and Ronald Lemley, Cognitive Psychology, 1981",
+  "what_they_did": "Studied how adding non-diagnostic information about a person changes predictions based on diagnostic information.",
+  "what_they_found": [
+   "UNVERIFIED (no abstract available): the title states that non-diagnostic information weakens the implications of diagnostic information."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything about the design and results; no abstract was available."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1086/338205",
+   "short_name": "Irrelevant product information",
+   "who_when": "Meyvis & Janiszewski, Journal of Consumer Research, 2002",
+   "setting": "Product benefit beliefs",
+   "design": "Experiments",
+   "finding": "Irrelevant information systematically weakened consumers' beliefs that a product would provide a key benefit, even after they acknowledged the information was irrelevant; the effect depended on processing the information with the desired benefit in mind.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Extra details on a product page can make the main claim less believable."
+  },
+  {
+   "doi": "10.1086/664497",
+   "short_name": "The presenter's paradox",
+   "who_when": "Weaver, Garcia & Schwarz, Journal of Consumer Research, 2012",
+   "setting": "Product bundles and presentations",
+   "design": "Seven studies",
+   "finding": "Presenters included all available favourable information, but evaluators averaged, so mildly favourable additions lowered evaluations. Presenters even spent more to make a bundle look more costly, which cheapened its value in evaluators' eyes.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why a 'free gift' thrown in can make a premium bundle feel cheaper."
+  },
+  {
+   "doi": "10.1038/s41562-017-0223-1",
+   "short_name": "Drug ads and side-effect lists",
+   "who_when": "Sivanathan & Kakkar, Nature Human Behaviour, 2017",
+   "setting": "Direct-to-consumer drug advertising",
+   "design": "Experiments (abstract unavailable)",
+   "finding": "UNVERIFIED (no abstract). The title reports unintended consequences of argument dilution in drug ads; commonly described as minor side effects diluting perceived risk of serious ones.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows dilution can make risks, not just benefits, seem smaller."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across seven studies, adding mildly favourable items made offerings look worse to evaluators",
+   "doi": "10.1086/664497",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Information is processed with the desired benefit in mind",
+    "doi": "10.1086/338205",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A highly favourable item is combined with mildly favourable ones (evaluators average)",
+    "doi": "10.1086/664497",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Processing is not focused on the target benefit",
+    "doi": "10.1086/338205",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Listing more benefits always makes a product more appealing.",
+   "reality": "Mildly favourable or irrelevant additions dilute strong benefits because evaluators average.",
+   "doi": [
+    "10.1086/664497",
+    "10.1086/338205"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Once people realise information is irrelevant, it stops affecting them.",
+   "reality": "The dilution effect persisted after participants acknowledged the information was irrelevant.",
+   "doi": "10.1086/338205",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A luxury bundle that comes with a cheap keyring",
+   "A product page with one great feature and ten trivial ones",
+   "A CV padded with minor achievements"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (illustrative unless a cited study shows it)",
+  "points": [
+   "Leading with one or two strong claims rather than long feature lists (illustrative)",
+   "Avoiding low-value freebies with premium products (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "When a pitch lists many reasons, rank them and judge the product on its best two.",
+   "Watch for long, mild side-effect lists that make serious risks feel smaller (dilution can work on risks too)."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful. Where dilution might make important risk information seem less important (as in drug ads), regulators require prominent disclosure.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent peer-reviewed studies in consumer settings (Meyvis & Janiszewski 2002; Weaver, Garcia & Schwarz 2012, seven studies), plus the origin study (Nisbett et al. 1981, abstract unavailable). Not A: no meta-analysis or field study verified.",
+  "grade_for_readers": "Solid and repeated in experiments; real-market tests are missing.",
+  "grade_history": [
+   {
+    "version": "phase-3 sweep A",
+    "grade": "B",
+    "basis": "new term; graded from verified abstracts"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "How big is dilution on real product pages and in reviews?",
+   "Does it shrink for experts who know which attributes matter?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/0010-0285(81)90010-4",
+   "apa": "Nisbett, R. E., Zukier, H., & Lemley, R. E. (1981). The dilution effect: Nondiagnostic information weakens the implications of diagnostic information. Cognitive Psychology, 13(2), 248–277.",
+   "tier": 1,
+   "role": "origin (abstract unavailable)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/338205",
+   "apa": "Meyvis, T., & Janiszewski, C. (2002). Consumers’ Beliefs about Product Benefits: The Effect of Obviously Irrelevant Product Information. Journal of Consumer Research, 28(4), 618–635.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1086/664497",
+   "apa": "Weaver, K., Garcia, S. M., & Schwarz, N. (2012). The Presenter's Paradox. Journal of Consumer Research, 39(3), 445–460.",
+   "tier": 1,
+   "role": "supporting evidence",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/s41562-017-0223-1",
+   "apa": "Sivanathan, N., & Kakkar, H. (2017). The unintended consequences of argument dilution in direct-to-consumer drug advertisements. Nature Human Behaviour, 1(11), 797–802.",
+   "tier": 1,
+   "role": "supporting evidence (abstract unavailable)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1038/s41562-017-0223-1",
+   "why": "Open access; dilution in drug advertising"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Nisbett, Zukier & Lemley (1981) full text (open access; no abstract in OpenAlex)",
+   "Read Sivanathan & Kakkar (2017) full text (open access; no abstract): confirm the side-effect dilution finding",
+   "Search for a meta-analysis of the dilution effect"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

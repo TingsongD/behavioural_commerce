@@ -1,0 +1,273 @@
+{
+ "id": "SOC-83",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Bystander Effect",
+  "display_subtitle": "Why each person is less likely to help when others are around",
+  "scientific_name": "Bystander effect",
+  "aliases": [
+   "bystander apathy",
+   "diffusion of responsibility",
+   "bystander intervention effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Public policy & prosocial",
+  "family": "Helping behaviour",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "SOC-82",
+    "name": "Social loafing",
+    "relationship": "Both involve responsibility spread thin across a group."
+   },
+   {
+    "id": "SOC-05",
+    "name": "Conformity",
+    "relationship": "Bystanders look to each other to decide whether something is an emergency."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The more people who see an emergency, the less likely any one of them is to step in, though someone usually does.",
+  "plain_definition": "In classic experiments, people who believed others could also hear someone having a seizure were slower to report it than those who thought they were alone. A large meta-analysis confirms the effect, but it is weaker in dangerous situations. And real CCTV footage shows that in most public conflicts, at least one bystander does help.",
+  "technical_definition": "The finding that the presence of other bystanders reduces the likelihood and speed with which an individual helps in an emergency, attributed to diffusion of responsibility and social influence (Darley & Latané, 1968; Fischer et al., 2011).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "When others are present, responsibility feels shared ('someone else will do it'), and people look to each other's calm reactions to judge whether help is needed. Darley and Latané found that personality measures did not predict helping; the presence of others did.",
+  "sources": [
+   "10.1037/h0025589"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/h0025589",
+  "headline": "The overheard seizure",
+  "who_when": "Darley & Latane, Journal of Personality and Social Psychology, 1968",
+  "what_they_did": "John Darley and Bibb Latané had participants overhear what seemed to be another participant having an epileptic seizure over an intercom. Participants believed they were alone, or that one or four others could also hear.",
+  "what_they_found": [
+   "The presence of other bystanders reduced feelings of personal responsibility and slowed reporting of the emergency.",
+   "Personality and background measures generally did not predict helping."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The widely retold link to the 1964 Kitty Genovese murder has been challenged by historians; check before using it as the opening story."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1037/h0026570",
+   "short_name": "Smoke-filled room",
+   "who_when": "Latane & Darley, Journal of Personality and Social Psychology, 1968",
+   "setting": "Laboratory",
+   "design": "Experiment on group inhibition",
+   "finding": "UNVERIFIED (no abstract): participants in groups were less likely to report smoke filling a room.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.1037/a0023304",
+   "short_name": "Meta-analysis, 1960s to 2010",
+   "who_when": "Fischer et al., Psychological Bulletin, 2011",
+   "setting": "Over 7,700 participants, 105 effect sizes",
+   "design": "Meta-analysis",
+   "finding": "Overall bystander effect g = -0.35. It was weaker when situations were dangerous, when a perpetrator was present, and when the costs of intervening were physical.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Overall effect size g = -0.35",
+     "provenance": "verified-abstract"
+    },
+    {
+     "fact": "Over 7,700 participants and 105 independent effect sizes",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The effect is real but moderate, and dangerous emergencies are an exception."
+  },
+  {
+   "doi": "10.1037/amp0000469",
+   "short_name": "Real CCTV footage",
+   "who_when": "Philpot et al., American Psychologist, 2020",
+   "setting": "219 public conflicts filmed in the UK, the Netherlands and South Africa",
+   "design": "Systematic video analysis",
+   "finding": "In 9 of 10 public conflicts, at least one bystander, and typically several, did something to help; more bystanders meant a greater chance that someone intervened.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Your chance of being helped in public is high, even if each individual is less likely to act."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 105 effect sizes, the bystander effect averaged g = -0.35",
+   "doi": "10.1037/a0023304",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "In 9 of 10 real public conflicts caught on camera, at least one bystander intervened",
+   "doi": "10.1037/amp0000469",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The situation is not perceived as dangerous",
+    "doi": "10.1037/a0023304",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "No perpetrator is present",
+    "doi": "10.1037/a0023304",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The costs of intervening are non-physical",
+    "doi": "10.1037/a0023304",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Dangerous emergencies, where bystanders can also provide physical support",
+    "doi": "10.1037/a0023304",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Measured as 'will anyone help?' rather than 'will this individual help?': more bystanders raise the overall chance",
+    "doi": "10.1037/amp0000469",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "If something happens to you in a crowd, nobody will help.",
+   "reality": "Real-world CCTV shows that in 9 of 10 public conflicts at least one bystander intervenes, and more bystanders make intervention more likely.",
+   "doi": "10.1037/amp0000469",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The bystander effect applies equally to every emergency.",
+   "reality": "It is weaker in dangerous situations and when a perpetrator is present.",
+   "doi": "10.1037/a0023304",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Passing a person who has collapsed on a busy street",
+   "A group chat where nobody answers a request",
+   "Not reporting a hazard in a shop because 'someone must have'"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Note: no commerce study in this record"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "If you need help in a crowd, point at one specific person and ask them directly.",
+   "If you see a problem, assume no one else has acted yet."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Not a business tactic.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: classic experiments plus a meta-analysis of 105 effect sizes; large field footage refines rather than contradicts the individual-level effect. Not A: no bias-corrected estimate checked and the field study measures group-level intervention.",
+  "grade_for_readers": "Well supported, but often exaggerated: in real life someone usually helps.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "B",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/a0023304"
+  ],
+  "replications": [
+   "10.1037/amp0000469"
+  ],
+  "open_questions": [
+   "How strong is the individual-level effect in real-world (not lab) emergencies?",
+   "What makes intervention effective, not just likely?"
+  ],
+  "disconfirming_searches": [
+   "bystander effect meta-analytic review",
+   "bystander intervention CCTV real-life"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/h0025589",
+   "apa": "Darley, J. M., & Latane, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology, 8(4, Pt.1), 377–383.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/h0026570",
+   "apa": "Latane, B., & Darley, J. M. (1968). Group inhibition of bystander intervention in emergencies. Journal of Personality and Social Psychology, 10(3), 215–221.",
+   "tier": 1,
+   "role": "origin (companion study)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0023304",
+   "apa": "Fischer, P., Krueger, J. I., Greitemeyer, T., Vogrincic, C., Kastenmüller, A., Frey, D., Heene, M., Wicher, M., & Kainbacher, M. (2011). The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies. Psychological Bulletin, 137(4), 517–537.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/amp0000469",
+   "apa": "Philpot, R., Liebst, L. S., Levine, M., Bernasco, W., & Lindegaard, M. R. (2020). Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts. American Psychologist, 75(1), 66–75.",
+   "tier": 1,
+   "role": "field evidence / critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1037/amp0000469",
+   "why": "A hopeful modern view from real footage"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Latané & Darley (1968): no abstract; confirm smoke-room details before use",
+   "Check historical critiques of the Kitty Genovese story before using it (not verified in this sweep)",
+   "Read Fischer et al. (2011) for any publication-bias analysis"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

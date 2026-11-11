@@ -1,0 +1,225 @@
+{
+ "id": "TRU-08",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Recovery Bonus",
+  "display_subtitle": "Can fixing a mistake leave customers happier than no mistake at all?",
+  "scientific_name": "Service recovery paradox",
+  "aliases": [
+   "recovery paradox",
+   "double deviation (related)"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Trust & risk",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "TRU-09",
+    "name": "Fairness & procedural justice",
+    "relationship": "Perceived justice drives satisfaction with recovery."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A brilliantly handled complaint can leave customers more satisfied than if nothing had gone wrong, but it doesn't make them more loyal, and it stops working after a second failure.",
+  "plain_definition": "The service recovery paradox is the idea that a customer whose problem is fixed very well ends up happier than one who never had a problem. A meta-analysis supports this for satisfaction, but not for repeat purchase or word of mouth.",
+  "technical_definition": "Post-recovery satisfaction (or loyalty) exceeding the level that would have obtained had no service failure occurred, conditional on a highly satisfactory recovery.",
+  "word_count_target": 1000
+ },
+ "why_it_happens": {
+  "explanation": "A strong recovery can exceed expectations and show that the firm cares, which can lift satisfaction above its starting point. But the effect depends on how satisfying the recovery is, and repeated failures change customers' attributions: after two failures the paradox disappears.",
+  "sources": [
+   "10.1080/02642060701453130",
+   "10.1509/jmkg.66.4.57.18512"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1509/jmkg.66.4.57.18512",
+  "headline": "Twenty months of complaints",
+  "who_when": "James Maxham & Richard Netemeyer, Journal of Marketing, 2002",
+  "what_they_did": "A repeated-measures field study tracked complaining customers over 20 months that included two service failures and recovery attempts.",
+  "what_they_found": [
+   "Satisfactory recoveries could produce a recovery paradox after one failure.",
+   "They did not do so after two failures.",
+   "Two unsatisfactory recoveries, or a poor recovery from a second failure, produced 'double deviations' that damaged ratings."
+  ],
+  "provenance": "verified-abstract"
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/1094670507303012",
+   "short_name": "The meta-analysis",
+   "who_when": "de Matos, Henrique & Rossi, Journal of Service Research, 2007",
+   "setting": "Studies testing the service recovery paradox",
+   "design": "Meta-analysis",
+   "finding": "The paradox had a significant positive effect on satisfaction but no significant effect on repurchase intentions, word of mouth or corporate image; study design, participant type and service category moderated it.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "It's a satisfaction effect, not a loyalty effect."
+  },
+  {
+   "doi": "10.1080/02642060701453130",
+   "short_name": "Mixed findings",
+   "who_when": "Ok, Back & Shanklin, The Service Industries Journal, 2007",
+   "setting": "Casual-restaurant customers (286)",
+   "design": "Scenario experiment manipulating justice",
+   "finding": "Overall satisfaction exceeded pre-failure satisfaction only when customers were highly satisfied with the recovery; double deviations were consistent when customers were dissatisfied with recovery.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The paradox needs an excellent recovery."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Tracked over 20 months, customers showed a recovery paradox after one failure but not after two",
+   "doi": "10.1509/jmkg.66.4.57.18512",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Customers are highly satisfied with the recovery",
+    "doi": "10.1080/02642060701453130",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "It is the first failure",
+    "doi": "10.1509/jmkg.66.4.57.18512",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Outcomes are repurchase intentions, word of mouth or corporate image",
+    "doi": "10.1177/1094670507303012",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A second failure occurs, especially a similar one or one soon after",
+    "doi": "10.1509/jmkg.66.4.57.18512",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Engineer a small failure and fix it, and you'll win loyal customers.",
+   "reality": "The meta-analysis found no significant effect on repurchase intentions or word of mouth, and the paradox vanished after a second failure.",
+   "doi": [
+    "10.1177/1094670507303012",
+    "10.1509/jmkg.66.4.57.18512"
+   ],
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A hotel upgrade after a booking mix-up",
+   "A free dessert after a long wait",
+   "Fast refunds after a late delivery"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Investing in excellent complaint handling (supported for satisfaction)",
+   "Never deliberately creating failures (author guidance)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Judge a company on its track record, not one great apology.",
+   "If problems repeat, a good recovery each time is not a reason to stay."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Engineering failures to exploit the paradox would be deceptive and, per the evidence, ineffective.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: supporting evidence exists for satisfaction (meta-analysis, de Matos et al. 2007), but results are mixed: no effect on loyalty outcomes, conditional on excellent recovery (Ok et al. 2007), and absent after repeated failures (Maxham & Netemeyer 2002).",
+  "grade_for_readers": "Real but narrow: satisfaction can rise after a great fix, loyalty does not.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "meta-analysis verified: satisfaction only"
+   }
+  ],
+  "meta_analyses": [
+   "10.1177/1094670507303012"
+  ],
+  "replications": [
+   "10.1080/02642060701453130"
+  ],
+  "open_questions": [
+   "Does the paradox show up in actual repurchase data rather than intentions?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1509/jmkg.66.4.57.18512",
+   "apa": "Maxham, J. G., & Netemeyer, R. G. (2002). A Longitudinal Study of Complaining Customers' Evaluations of Multiple Service Failures and Recovery Efforts. Journal of Marketing, 66(4), 57–71.",
+   "tier": 1,
+   "role": "origin (field study)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1094670507303012",
+   "apa": "de Matos, C. A., Henrique, J. L., & Alberto Vargas Rossi, C. (2007). Service Recovery Paradox: A Meta-Analysis. Journal of Service Research, 10(1), 60–77.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/02642060701453130",
+   "apa": "Ok, C., Back, K.-J., & Shanklin, C. W. (2007). Mixed Findings on the Service Recovery Paradox. The Service Industries Journal, 27(6), 671–686.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/02642060701453130",
+   "why": "Open-access experiment on when the paradox appears"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "McCollough & Bharadwaj (1992), the v0.1 origin citation, appears to be a conference abstract without DOI; not located — cite only after finding a verifiable source"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

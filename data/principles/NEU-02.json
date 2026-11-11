@@ -1,0 +1,228 @@
+{
+ "id": "NEU-02",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Pepsi Paradox",
+  "display_subtitle": "How knowing the brand changes what you taste",
+  "scientific_name": "Brand effects on reward valuation",
+  "aliases": [
+   "Coke vs Pepsi study",
+   "Pepsi paradox",
+   "brand-cued preference"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Neuroscience",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-44",
+    "name": "Brand as heuristic / brand equity",
+    "relationship": "The behavioural side of brand effects."
+   },
+   {
+    "id": "NEU-03",
+    "name": "Price modulates experienced pleasure",
+    "relationship": "Another marketing cue that changes experience."
+   }
+  ],
+  "section_note": "Owner decision 2026-11-11: neuroscience terms are kept together in the Neuroscience section, even when they have commerce evidence."
+ },
+ "summary": {
+  "one_liner": "Knowing which brand you are drinking changes your preference, and that depends on a specific part of the brain.",
+  "plain_definition": "In blind taste tests many people prefer Pepsi, but when they can see the labels, preferences shift toward Coke. People with damage to a frontal brain region (the ventromedial prefrontal cortex) do not show this shift: brand information stops changing their choice.",
+  "technical_definition": "Modulation of behavioural preference and of reward-related neural responses by brand information, independent of the product's sensory properties.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Brand knowledge brings memories and associations that feed into how we value a product. Koenigs & Tranel (2008) concluded that the ventromedial prefrontal cortex is an important part of the brain machinery that translates commercial images into brand preferences.",
+  "sources": [
+   "10.1093/scan/nsm032"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1016/j.neuron.2004.09.019",
+  "headline": "Coke vs Pepsi in the scanner",
+  "who_when": "McClure, Li, Tomlin, Cypert, Montague & Montague, Neuron, 2004",
+  "what_they_did": "UNVERIFIED (no abstract available): blind and branded cola taste tests during fMRI.",
+  "what_they_found": "UNVERIFIED: commonly reported as brand knowledge (especially for Coke) changing preferences and recruiting memory-related brain regions.",
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Read McClure et al. (2004) in full (open access) before describing results."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1093/scan/nsm032",
+   "short_name": "Brain damage abolishes the brand effect",
+   "who_when": "Koenigs & Tranel, Social Cognitive and Affective Neuroscience, 2008",
+   "setting": "Coke and Pepsi taste tests",
+   "design": "Patients with ventromedial prefrontal (VMPC) damage vs lesion and healthy comparison groups; blind and semi-blind tests",
+   "finding": "All groups preferred Pepsi blind. With brand information, comparison groups shifted toward Coke (the \"Pepsi paradox\"); VMPC patients kept preferring Pepsi.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Shows brand effects depend on a particular brain system, not on taste alone."
+  },
+  {
+   "doi": "10.1016/j.jcps.2011.11.010",
+   "short_name": "Branding the brain",
+   "who_when": "Plassmann, Ramsøy & Milosavljevic, Journal of Consumer Psychology, 2012",
+   "setting": "Review",
+   "design": "Critical review of neuroscience research on brands",
+   "finding": "Reviews research applying neuroscience to brands, identifies critical issues in past work and how to address them.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A balanced overview, including the field's limitations."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Patients with ventromedial prefrontal damage kept preferring Pepsi even when they could see the brands, unlike comparison groups",
+   "doi": "10.1093/scan/nsm032",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Brand information is available (semi-blind tests)",
+    "doi": "10.1093/scan/nsm032",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The ventromedial prefrontal cortex is damaged",
+    "doi": "10.1093/scan/nsm032",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Taste tests are blind",
+    "doi": "10.1093/scan/nsm032",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Seeing a brain region \"light up\" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire).",
+   "reality": "This is reverse inference: most regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). Predicting behaviour from activity is a different, more defensible use.",
+   "doi": "10.1016/j.tics.2005.12.004",
+   "provenance": "unverified-memory"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Preferring a branded drink you could not pick out blind",
+   "Paying more for the \"real\" brand of painkiller"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Building brand associations that change perceived product experience (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Try blind comparisons at home between brands and own-label products."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the effect."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Brand building is lawful; claims that neuroscience proves a brand is \"loved\" are marketing, not science.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent peer-reviewed studies (McClure et al., 2004; Koenigs & Tranel, 2008), with a supporting review. Small samples; no meta-analysis or replication verified.",
+  "grade_for_readers": "Good evidence that brands change preferences and that a specific brain region is involved; the samples are small.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1093/scan/nsm032"
+  ],
+  "open_questions": [
+   "Have the 2004 fMRI findings been replicated with larger samples?",
+   "How much of brand-driven taste change is expectation versus memory?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1016/j.neuron.2004.09.019",
+   "apa": "McClure, S. M., Li, J., Tomlin, D., Cypert, K. S., Montague, L. M., & Montague, P. (2004). Neural Correlates of Behavioral Preference for Culturally Familiar Drinks. Neuron, 44(2), 379–387.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1093/scan/nsm032",
+   "apa": "Koenigs, M., & Tranel, D. (2008). Prefrontal cortex damage abolishes brand-cued changes in cola preference. Social Cognitive and Affective Neuroscience, 3(1), 1–6.",
+   "tier": 1,
+   "role": "lesion study",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.jcps.2011.11.010",
+   "apa": "Plassmann, H., Ramsøy, T. Z., & Milosavljevic, M. (2012). Branding the brain: A critical review and outlook. Journal of Consumer Psychology, 22(1), 18–36.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.tics.2005.12.004",
+   "apa": "POLDRACK, R. (2006). Can cognitive processes be inferred from neuroimaging data?. Trends in Cognitive Sciences, 10(2), 59–63.",
+   "tier": 1,
+   "role": "methodological caveat (reverse inference)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/scan/nsm032",
+   "why": "Open-access lesion study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read McClure et al. (2004) full text: classic-study findings currently unverified-memory",
+   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "Lesion study used small patient groups: confirm sample sizes from full text",
+   "Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together."
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

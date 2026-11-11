@@ -1,0 +1,293 @@
+{
+ "id": "SOC-18",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Who Says It Matters",
+  "display_subtitle": "Why expert, trustworthy messengers persuade more, most of the time",
+  "scientific_name": "Source credibility",
+  "aliases": [
+   "source credibility effect",
+   "messenger effect",
+   "expertise and trustworthiness",
+   "communicator credibility"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Messengers and credibility",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "SOC-19",
+    "name": "Celebrity endorsement & match-up",
+    "relationship": "Celebrity endorsers are evaluated on credibility dimensions."
+   },
+   {
+    "id": "SOC-20",
+    "name": "Sleeper effect",
+    "relationship": "The credibility discount on a message can fade over time."
+   },
+   {
+    "id": "SOC-17",
+    "name": "Parasocial relationships",
+    "relationship": "Parasocial bonds boost perceived credibility of influencers."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The same message persuades more when it comes from someone who seems expert and honest, though not always.",
+  "plain_definition": "We judge a message partly by its messenger. Information from someone who seems knowledgeable and has no reason to mislead us is more convincing than the same words from a dubious source. But research has found situations where a highly credible source does no better, or even worse.",
+  "technical_definition": "The effect of perceived communicator characteristics, chiefly expertise and trustworthiness (and sometimes attractiveness), on message acceptance, attitudes and behavioural intentions, moderated by source, message, channel, receiver and destination variables.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Judging every argument on its merits is hard, so we use the source as a shortcut. Hovland and Weiss found people discounted material from untrustworthy sources at the time of exposure. A 15-item scale developed for advertising measures three dimensions consumers use: expertise, trustworthiness and attractiveness.",
+  "sources": [
+   "10.1086/266350",
+   "10.1080/00913367.1990.10673191"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1086/266350",
+  "headline": "Trustworthy and untrustworthy sources",
+  "who_when": "Carl Hovland and Walter Weiss, Public Opinion Quarterly, 1951",
+  "what_they_did": "Presented the same material attributed to trustworthy or untrustworthy sources and measured acceptance immediately and later.",
+  "what_they_found": [
+   "At exposure, people discounted material from untrustworthy sources.",
+   "Over time they dissociated content from source, so the scepticism faded and the untrustworthy material was accepted (see SOC-20, Sleeper effect)."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The topics, sources used and size of the credibility effect."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+   "short_name": "Five decades of evidence",
+   "who_when": "Pornpitakpan, Journal of Applied Social Psychology, 2004",
+   "setting": "Persuasion research over 5 decades",
+   "design": "Critical review",
+   "finding": "Main-effect studies indicate a high-credibility source is superior to a low-credibility one, but interaction studies show credibility can be a liability under certain conditions involving source, message, channel, receiver and destination variables.",
+   "why_it_matters_for_readers": "Credibility usually helps, but it is not a guaranteed win."
+  },
+  {
+   "doi": "10.1080/00913367.1990.10673191",
+   "short_name": "Measuring endorser credibility",
+   "who_when": "Ohanian, Journal of Advertising, 1990",
+   "setting": "Celebrity endorsers in advertising",
+   "design": "Scale development with exploratory and confirmatory samples",
+   "finding": "A 15-item scale measuring perceived expertise, trustworthiness and attractiveness, validated against intention to purchase and perceived quality.",
+   "why_it_matters_for_readers": "Defines the three things shoppers notice about a messenger."
+  },
+  {
+   "doi": "10.1002/jcpy.1258",
+   "short_name": "Persuasion knowledge meta-analysis",
+   "who_when": "Eisend & Tarrahi, Journal of Consumer Psychology, 2022",
+   "setting": "148 papers, 171 data sets",
+   "design": "Meta-analysis",
+   "finding": "Recognising a persuasion attempt leads to less favourable evaluations, but persuasion knowledge cannot suppress or eliminate persuasion; it reaches around 50% of the explanatory power of persuasion.",
+   "why_it_matters_for_readers": "Knowing someone is trying to sell to you helps, but only partly."
+  },
+  {
+   "doi": "10.1016/j.jretconser.2019.01.005",
+   "short_name": "Source credibility and consumer behaviour",
+   "who_when": "Ismagilova, Slade, Rana & Dwivedi, Journal of Retailing and Consumer Services, 2020",
+   "setting": "Consumer studies of source credibility (eWOM)",
+   "design": "Meta-analysis (abstract not available)",
+   "finding": "UNVERIFIED (no abstract): meta-analysis of source credibility characteristics on consumer behaviour.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read (OA) required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Consumers' knowledge that they are being persuaded reaches only around 50% of the explanatory power of persuasion itself, across 148 papers",
+   "doi": "10.1002/jcpy.1258",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Main-effect comparisons of high- vs low-credibility sources generally favour the high-credibility source",
+    "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "For attractiveness-related products, an attractive celebrity raised perceived spokesperson credibility",
+    "doi": "10.1080/00913367.1990.10673175",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Under certain interactions with message and receiver variables, high credibility becomes a liability",
+    "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "With time, people dissociate content from its source, so the credibility gap fades",
+    "doi": "10.1086/266350",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A more credible source always persuades more.",
+   "reality": "A five-decade review found interaction studies where source credibility is a liability under certain conditions.",
+   "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "\"Dentist recommended\" toothpaste",
+   "Trusting a doctor's blog over an anonymous forum",
+   "Verified-purchase badges on reviews"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; empirical support only where a study is cited above",
+  "points": [
+   "Expert endorsements and professional spokespeople",
+   "Verified badges and credentials on reviews",
+   "Independent test results and awards in advertising"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Separate the messenger from the evidence: what exactly is being claimed?",
+   "Check whether the expert is speaking within their field and whether they are paid."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Fake experts, fake credentials and undisclosed paid endorsements are deceptive; endorsement guides (e.g. FTC) require disclosure of material connections.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: a critical review (Pornpitakpan 2004) and meta-analyses (Wilson & Sherrell 1993; Ismagilova et al. 2020; abstracts unavailable) plus independent studies (Ohanian 1990; Kamins 1990). Known moderators; no field sales study verified.",
+  "grade_for_readers": "Well established that credible sources usually persuade more, with known exceptions.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; meta-analysis abstracts unavailable, no field study"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/bf02894421",
+   "10.1016/j.jretconser.2019.01.005",
+   "10.1002/jcpy.1258"
+  ],
+  "replications": [
+   "10.1080/00913367.1990.10673175"
+  ],
+  "open_questions": [
+   "How large is the credibility effect on actual purchases?",
+   "How do AI-generated \"expert\" personas affect perceived credibility?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1086/266350",
+   "apa": "Hovland, C. I., & Weiss, W. (1951). The Influence of Source Credibility on Communication Effectiveness. Public Opinion Quarterly, 15(4), 635.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1111/j.1559-1816.2004.tb02547.x",
+   "apa": "Pornpitakpan, C. (2004). The Persuasiveness of Source Credibility: A Critical Review of Five Decades' Evidence. Journal of Applied Social Psychology, 34(2), 243–281.",
+   "tier": 1,
+   "role": "review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1007/bf02894421",
+   "apa": "Wilson, E. J., & Sherrell, D. L. (1993). Source effects in communication and persuasion research: A meta-analysis of effect size. Journal of the Academy of Marketing Science, 21(2), 101–112.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings not used"
+  },
+  {
+   "doi": "10.1016/j.jretconser.2019.01.005",
+   "apa": "Ismagilova, E., Slade, E., Rana, N. P., & Dwivedi, Y. K. (2020). The effect of characteristics of source credibility on consumer behaviour: A meta-analysis. Journal of Retailing and Consumer Services, 53, 101736.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "no abstract returned; findings unverified"
+  },
+  {
+   "doi": "10.1002/jcpy.1258",
+   "apa": "Eisend, M., & Tarrahi, F. (2022). Persuasion Knowledge in the Marketplace: A Meta‐Analysis. Journal of Consumer Psychology, 32(1), 3–22.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00913367.1990.10673191",
+   "apa": "Ohanian, R. (1990). Construction and Validation of a Scale to Measure Celebrity Endorsers' Perceived Expertise, Trustworthiness, and Attractiveness. Journal of Advertising, 19(3), 39–52.",
+   "tier": 1,
+   "role": "scale development",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00913367.1990.10673175",
+   "apa": "Kamins, M. A. (1990). An Investigation into the “Match-up” Hypothesis in Celebrity Advertising: When Beauty May Be Only Skin Deep. Journal of Advertising, 19(1), 4–13.",
+   "tier": 1,
+   "role": "experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/jcpy.1258",
+   "why": "Open-access meta-analysis on persuasion knowledge"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Wilson & Sherrell (1993) and Ismagilova et al. (2020) meta-analyses: no abstracts; extract effect sizes from full text",
+   "Pornpitakpan (2004): list the specific conditions where credibility is a liability",
+   "Search for a field experiment on expert vs non-expert endorsement and sales"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

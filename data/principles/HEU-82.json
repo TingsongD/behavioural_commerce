@@ -1,0 +1,284 @@
+{
+ "id": "HEU-82",
+ "schema_version": "0.2",
+ "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Dunning–Kruger Effect",
+  "display_subtitle": "Do the least skilled really overrate themselves the most?",
+  "scientific_name": "Dunning–Kruger effect",
+  "aliases": [
+   "unskilled and unaware",
+   "Dunning-Kruger effect",
+   "double burden of incompetence"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Self-assessment",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "HEU-22",
+    "name": "Overconfidence / optimism bias",
+    "relationship": "The broader tendency to overestimate and overplace oneself; the better-than-average effect is part of the statistical debate here."
+   },
+   {
+    "id": "HEU-83",
+    "name": "Bias blind spot",
+    "relationship": "Another blind spot about one's own thinking."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The famous claim: people who are worst at something overestimate their ability the most, because the same lack of skill stops them seeing their mistakes.",
+  "plain_definition": "In the original studies, people who scored lowest on tests of grammar, logic and humour thought they had done far better than they had. The authors argued that incompetence robs people of the ability to recognise it. Later statisticians argued that much of the pattern appears even in random data.",
+  "technical_definition": "The hypothesis that low performers in a domain overestimate their performance more than high performers do, because the metacognitive skills needed to judge performance are the same skills needed to perform well (Kruger & Dunning, 1999).",
+  "word_count_target": 900
+ },
+ "why_it_happens": {
+  "explanation": "Kruger and Dunning proposed a 'dual burden': lacking skill both causes errors and hides them. Critics show that the classic quartile graph is also produced by regression to the mean combined with a general better-than-average tendency, so the graph alone cannot prove the psychological explanation.",
+  "sources": [
+   "10.1037/0022-3514.77.6.1121",
+   "10.1016/j.intell.2020.101449",
+   "10.1016/j.intell.2024.101830",
+   "10.5038/1936-4660.9.1.4"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.77.6.1121",
+  "headline": "Unskilled and unaware of it",
+  "who_when": "Kruger & Dunning, Journal of Personality and Social Psychology, 1999",
+  "what_they_did": "Justin Kruger and David Dunning ran four studies in which students took tests of humour, grammar and logic and then estimated how well they had done.",
+  "what_they_found": [
+   "Participants in the bottom quartile grossly overestimated their performance: their scores put them in the 12th percentile, but they estimated themselves to be in the 62nd.",
+   "Improving participants' skills helped them recognise the limits of their abilities."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.5038/1936-4660.9.1.4",
+   "short_name": "Random numbers reproduce the pattern",
+   "who_when": "Nuhfer et al., Numeracy, 2016",
+   "setting": "Simulation plus data from 1154 participants' self-assessed and measured science literacy",
+   "design": "Random-number simulation",
+   "finding": "Common graphing conventions in self-assessment research create artefacts from random noise that invite misinterpretation; some graph types minimise the artefacts.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The iconic Dunning–Kruger graph can appear even when nobody has any special blind spot."
+  },
+  {
+   "doi": "10.1016/j.intell.2020.101449",
+   "short_name": "Mostly a statistical artefact?",
+   "who_when": "Gignac & Zajenkowski, Intelligence, 2020",
+   "setting": "Individual-differences data on intelligence",
+   "design": "Re-analysis with polynomial and LOESS regression",
+   "finding": "UNVERIFIED (no abstract): argues that valid tests find little Dunning–Kruger effect beyond artefacts.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  },
+  {
+   "doi": "10.1016/j.intell.2024.101830",
+   "short_name": "A negligible effect on a small group",
+   "who_when": "Gignac, Intelligence, 2024",
+   "setting": "Two large field samples (N ≈ 3500 each) on grammar and logical reasoning",
+   "design": "Linear vs LOESS regression comparison",
+   "finding": "Analysed properly, the effect accounted for at most 7 to 9 percentile points of relative overestimation, confined to about 0.2% of participants who scored at chance.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Maximum relative overestimation of 7 to 9 percentile points",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "If there is a genuine effect, it is much smaller and rarer than pop psychology suggests."
+  },
+  {
+   "doi": "10.1016/j.joep.2013.07.004",
+   "short_name": "The original authors respond",
+   "who_when": "Schlösser, Dunning, Johnson & Kruger, Journal of Economic Psychology, 2013",
+   "setting": "Self-evaluation of test performance",
+   "design": "Empirical tests of the 'signal extraction' counter-explanation",
+   "finding": "UNVERIFIED (no abstract): Dunning and colleagues test and reject a statistical counter-explanation.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": ""
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Bottom-quartile students scored at the 12th percentile but estimated they were at the 62nd",
+   "doi": "10.1037/0022-3514.77.6.1121",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A recent re-analysis found the effect affected about 0.2% of participants, with at most 7 to 9 percentile points of overestimation",
+   "doi": "10.1016/j.intell.2024.101830",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Performance is measured with low reliability (noise inflates the classic pattern)",
+    "doi": "10.1016/j.intell.2024.101830",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Analysed with methods that separate regression to the mean and the better-than-average effect",
+    "doi": "10.1016/j.intell.2024.101830",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Graphs plot self-assessed against measured competence item by item rather than by quartiles",
+    "doi": "10.5038/1936-4660.9.1.4",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Stupid people think they are geniuses.",
+   "reality": "The original finding is that the lowest scorers overestimated their rank, not that they rated themselves above experts; and modern re-analyses suggest a much smaller effect.",
+   "doi": "10.1016/j.intell.2024.101830",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The Dunning–Kruger graph proves a special blind spot in the unskilled.",
+   "reality": "Random-number simulations show that the common graphing conventions produce similar patterns from noise alone.",
+   "doi": "10.5038/1936-4660.9.1.4",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "The confident amateur in a pub quiz",
+   "Beginners who think a skill is easy after one lesson",
+   "Overconfident first-time investors"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative: plausible applications, not tested claims unless a DOI is given",
+  "points": [
+   "Note: no commerce study in this record; any marketing use would be speculative"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Ask for objective feedback (tests, scores, track records) rather than relying on how confident you feel.",
+   "Remember that almost everyone, not just novices, tends to rate themselves above average."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "The label is often used to insult people; the evidence does not support that use.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: the original finding is well cited, but re-analyses show the classic pattern is largely produced by regression to the mean and the better-than-average effect; with valid methods the effect is small and confined to very low performers.",
+  "grade_for_readers": "Probably much smaller than its fame: most of the famous graph is a statistical side effect.",
+  "grade_history": [
+   {
+    "version": "sweep-B 2026-11-11",
+    "grade": "C",
+    "basis": "new record; strict rubric, abstracts only"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1016/j.intell.2024.101830"
+  ],
+  "open_questions": [
+   "Is there any meaningful Dunning–Kruger effect in real-world decisions such as finance or health?",
+   "How do the original authors' rebuttals fare in independent preregistered tests?"
+  ],
+  "disconfirming_searches": [
+   "Dunning-Kruger effect replication",
+   "Dunning-Kruger effect statistical artefact"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.77.6.1121",
+   "apa": "Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.5038/1936-4660.9.1.4",
+   "apa": "Nuhfer, E., Cogan, C., Fleischer, S., Gaze, E., & Wirth, K. (2016). Random Number Simulations Reveal How Random Noise Affects the Measurements and Graphical Portrayals of Self-Assessed Competency. Numeracy, 9(1).",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.intell.2020.101449",
+   "apa": "Gignac, G. E., & Zajenkowski, M. (2020). The Dunning-Kruger effect is (mostly) a statistical artefact: Valid approaches to testing the hypothesis with individual differences data. Intelligence, 80, 101449.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.intell.2024.101830",
+   "apa": "Gignac, G. E. (2024). Rethinking the Dunning-Kruger effect: Negligible influence on a limited segment of the population. Intelligence, 104, 101830.",
+   "tier": 1,
+   "role": "critique / re-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1016/j.joep.2013.07.004",
+   "apa": "Schlösser, T., Dunning, D., Johnson, K. L., & Kruger, J. (2013). How unaware are the unskilled? Empirical tests of the “signal extraction” counterexplanation for the Dunning–Kruger effect in self-evaluation of performance. Journal of Economic Psychology, 39, 85–100.",
+   "tier": 1,
+   "role": "rebuttal",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.5038/1936-4660.9.1.4",
+   "why": "Open-access, accessible demonstration of the statistical problem"
+  },
+  {
+   "doi": "10.1016/j.intell.2024.101830",
+   "why": "Open-access modern re-analysis"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Gignac & Zajenkowski (2020) and Schlösser et al. (2013) full texts (no abstracts)",
+   "Nuhfer et al. (2016) appear in Numeracy: check indexing status",
+   "Check Jansen, Rafferty & Griffiths (2021, Nature Human Behaviour, 10.1038/s41562-021-01057-0) for a rational-model account"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

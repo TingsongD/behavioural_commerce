@@ -1,0 +1,345 @@
+{
+ "id": "PRC-03",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "You Get What You Pay For",
+  "display_subtitle": "Why a higher price makes us expect a better product",
+  "scientific_name": "Price–quality inference (price–quality heuristic)",
+  "aliases": [
+   "price-quality heuristic",
+   "price as a quality cue",
+   "marketing placebo effect"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Pricing psychology",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-32",
+    "name": "Price ending signals",
+    "relationship": "A narrower claim that price endings signal quality; not supported by meta-analysis."
+   },
+   {
+    "id": "PRC-04",
+    "name": "Reference price",
+    "relationship": "Expected prices act as reference points that shape how quality is judged."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "We use price as a shortcut for quality: the more something costs, the better we expect it to be.",
+  "plain_definition": "When we can't easily judge quality before buying, we use price as a clue. A higher price raises our expectations. Some studies also find it changes how much we enjoy the product once we try it, but that 'placebo' part is less reliable than the effect on expectations.",
+  "technical_definition": "The tendency for buyers to infer higher product quality from a higher price (the price–quality heuristic), and the further claim that price information alters experienced quality or efficacy after consumption (the marketing placebo effect).",
+  "word_count_target": 1400
+ },
+ "why_it_happens": {
+  "explanation": "Price is easy to see, and in many markets better things do cost more, so price becomes a rule of thumb. A higher price sets higher expectations, which act as a reference point. When the product meets the expectation, people tend to like it more; when it falls short, the high price can make them judge it more harshly.",
+  "sources": [
+   "10.1509/jmr.12.0407",
+   "10.1002/mar.21799"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1073/pnas.0706929105",
+  "headline": "The wine-price brain scan",
+  "who_when": "Hilke Plassmann, John O'Doherty, Baba Shiv and Antonio Rangel, PNAS, 2008",
+  "what_they_did": "Participants tasted wines while in an fMRI scanner, believing the wines were different and sold at different prices, when in fact they were not.",
+  "what_they_found": [
+   "Raising the stated price of a wine increased reported flavour pleasantness.",
+   "It also increased activity in the medial orbitofrontal cortex, an area thought to encode experienced pleasantness."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample size and the exact prices used; the abstract does not give them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1002/mar.21799",
+   "short_name": "Large robustness test",
+   "who_when": "Kurz, Efendić & Goukens, Psychology & Marketing, 2023",
+   "setting": "Students and online US participants",
+   "design": "Six studies with larger samples and new products",
+   "finding": "Higher prices consistently raised expectations of quality and liking, but did not consistently change perceived quality or liking once people actually experienced the product.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    {
+     "fact": "Six studies, total N = 2842",
+     "provenance": "verified-abstract"
+    }
+   ],
+   "why_it_matters_for_readers": "The safest claim is that price changes what we expect, not necessarily what we experience."
+  },
+  {
+   "doi": "10.1509/jmr.12.0407",
+   "short_name": "When high prices backfire",
+   "who_when": "Gneezy, Gneezy & Lauga, Journal of Marketing Research, 2014",
+   "setting": "A winery",
+   "design": "Three experiments at a winery plus a field experiment",
+   "finding": "Higher prices set higher expectations. When quality met them, people liked the product more; when price was high and quality low, people judged it more negatively than the same product at a low price.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "A premium price is a promise: break it and the customer is harder on you."
+  },
+  {
+   "doi": "10.1038/s41598-017-08080-0",
+   "short_name": "Price and taste in the brain",
+   "who_when": "Schmidt, Skvortsova, Kullen, Weber & Plassmann, Scientific Reports, 2017",
+   "setting": "Lab fMRI wine tasting",
+   "design": "Participants tasted identical wines labelled with different prices while scanned",
+   "finding": "The brain's valuation system played a key role in translating price cues into taste pleasantness ratings.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "An independent lab confirmed the brain-level link between price and enjoyment in a lab setting."
+  },
+  {
+   "doi": "10.1509/jmkr.2005.42.4.383",
+   "short_name": "Discounted energy drinks",
+   "who_when": "Shiv, Carmon & Ariely, Journal of Marketing Research, 2005",
+   "setting": "Lab experiments",
+   "design": "Three experiments in which people paid a discounted or regular price for an energy drink",
+   "finding": "People who paid a discounted price solved fewer puzzles after drinking the same product than people who paid the regular price; expectancies mediated the effect.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The classic 'placebo effect of price', but see the robustness test above and the outstanding checks.",
+   "note": "Co-author Dan Ariely has had unrelated papers questioned for data integrity; this study should not be the sole support for any claim."
+  },
+  {
+   "doi": "10.1017/s1931436100001085",
+   "short_name": "Revealing the price of wine",
+   "who_when": "Almenberg & Dreber, Journal of Wine Economics, 2011",
+   "setting": "Wine tasting experiment",
+   "design": "Varied whether a high or low price was disclosed and when",
+   "finding": "Disclosing a high price before tasting produced considerably higher ratings, but only from women; disclosing a low price did not lower ratings.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Effects can be asymmetric and differ between groups."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across six studies (N = 2842), higher prices raised quality expectations but did not consistently change experienced quality or liking",
+   "doi": "10.1002/mar.21799",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Stated price changed both reported pleasantness and orbitofrontal brain activity for the same wine",
+   "doi": "10.1073/pnas.0706929105",
+   "provenance": "verified-abstract",
+   "note": "No numbers in abstract."
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Quality is hard to judge before buying, so expectations matter (expectations effect is robust)",
+    "doi": "10.1002/mar.21799",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "The product actually meets the high expectations set by the price",
+    "doi": "10.1509/jmr.12.0407",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "A high price is disclosed before tasting (in one wine study, only for women)",
+    "doi": "10.1017/s1931436100001085",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Quality is low relative to the high price: the price–quality relationship reverses",
+    "doi": "10.1509/jmr.12.0407",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "After people actually experience the product, effects on perceived quality and liking are not consistent",
+    "doi": "10.1002/mar.21799",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Disclosing a low price did not lower wine ratings",
+    "doi": "10.1017/s1931436100001085",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A higher price makes any product taste or work better.",
+   "reality": "Price reliably raises expectations, but a six-study robustness test found no consistent effect on experienced quality or liking.",
+   "doi": "10.1002/mar.21799",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Charging more is always safe for premium positioning.",
+   "reality": "When a high price is paired with low quality, people judge the product more harshly than at a low price.",
+   "doi": "10.1509/jmr.12.0407",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Choosing the second-cheapest wine on a menu",
+   "Assuming a pricier painkiller works better",
+   "Trusting an expensive skincare brand over a cheap one with similar ingredients"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Premium pricing as a quality signal for products that are hard to evaluate",
+   "Avoiding deep discounts that could cheapen perceived quality"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Compare ingredients, specifications or reviews rather than price alone.",
+   "Try blind comparisons at home (e.g. wine, coffee) to learn what you actually prefer."
+  ],
+  "evidence_note": "No study in this record tests these tips."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Premium pricing is lawful. Claims about efficacy that rely on price rather than evidence could raise consumer-protection questions; this is editorial, not a legal assessment.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "≥2 independent supporting studies for the expectations effect (Kurz et al. 2023; Gneezy et al. 2014; Plassmann et al. 2008; Schmidt et al. 2017). A meta-analysis exists (Völckner & Hofmann 2007) but its abstract was unavailable. The experiential 'marketing placebo' part is weaker: a six-study robustness test did not find it consistently (would be C on its own).",
+  "grade_for_readers": "Solid that price shapes expectations; shaky that it changes the actual experience.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "1.0",
+    "grade": "B",
+    "basis": "verified abstracts; placebo component flagged as weak"
+   }
+  ],
+  "meta_analyses": [
+   "10.1007/s11002-007-9013-2",
+   "10.2307/3172907"
+  ],
+  "replications": [
+   "10.1002/mar.21799"
+  ],
+  "open_questions": [
+   "Under what conditions does price change experienced quality, not just expectations?",
+   "How large is the price–quality effect in modern online markets with abundant reviews?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1073/pnas.0706929105",
+   "apa": "Plassmann, H., O'Doherty, J., Shiv, B., & Rangel, A. (2008). Marketing actions can modulate neural representations of experienced pleasantness. Proceedings of the National Academy of Sciences, 105(3), 1050–1054.",
+   "tier": 1,
+   "role": "classic",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.2307/3172907",
+   "apa": "Rao, A. R., & Monroe, K. B. (1989). The Effect of Price, Brand Name, and Store Name on Buyers' Perceptions of Product Quality: An Integrative Review. Journal of Marketing Research, 26(3), 351.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "abstract unavailable"
+  },
+  {
+   "doi": "10.1007/s11002-007-9013-2",
+   "apa": "Völckner, F., & Hofmann, J. (2007). The price-perceived quality relationship: A meta-analytic review and assessment of its determinants. Marketing Letters, 18(3), 181–196.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "abstract unavailable"
+  },
+  {
+   "doi": "10.1509/jmr.12.0407",
+   "apa": "Gneezy, A., Gneezy, U., & Lauga, D. O. (2014). A Reference-Dependent Model of the Price–Quality Heuristic. Journal of Marketing Research, 51(2), 153–164.",
+   "tier": 1,
+   "role": "field experiment",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/mar.21799",
+   "apa": "Kurz, J., Efendić, E., & Goukens, C. (2023). Pricey therefore good? Price affects expectations, but not quality perceptions and liking. Psychology & Marketing, 40(6), 1115–1129.",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/s41598-017-08080-0",
+   "apa": "Schmidt, L., Skvortsova, V., Kullen, C., Weber, B., & Plassmann, H. (2017). How context alters value: The brain’s valuation and affective regulation system link price cues to experienced taste pleasantness. Scientific Reports, 7(1).",
+   "tier": 1,
+   "role": "replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jmkr.2005.42.4.383",
+   "apa": "Shiv, B., Carmon, Z., & Ariely, D. (2005). Placebo Effects of Marketing Actions: Consumers May Get What They Pay For. Journal of Marketing Research, 42(4), 383–393.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s1931436100001085",
+   "apa": "Almenberg, J., & Dreber, A. (2011). When Does the Price Affect the Taste? Results from a Wine Experiment. Journal of Wine Economics, 6(1), 111–121.",
+   "tier": 1,
+   "role": "lab experiment",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1002/mar.21799",
+   "why": "Open-access, large robustness test that separates expectations from experience"
+  },
+  {
+   "doi": "10.1073/pnas.0706929105",
+   "why": "Open-access wine fMRI study"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Völckner & Hofmann (2007) meta-analysis: no abstract available; read full text for the effect size and moderators before quoting",
+   "Rao & Monroe (1989) integrative review: abstract unavailable; confirm findings from full text",
+   "Shiv, Carmon & Ariely (2005): co-author Ariely has had unrelated work questioned for data integrity; check for any expression of concern and do not use as sole support",
+   "Waber et al. (2008, JAMA) on price and placebo pain relief is often cited; not checked here (no Crossref author metadata). Verify before use"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "id": "PER-14",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Seen It Too Often",
+  "display_subtitle": "Why ads work better with repetition, until they don't",
+  "scientific_name": "Advertising repetition and wear-out",
+  "aliases": [
+   "wear-in",
+   "wear-out",
+   "effective frequency",
+   "message repetition",
+   "two-factor model"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Persuasion",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-15",
+    "name": "Mere exposure effect",
+    "relationship": "Liking from repeated exposure, also following an inverted U."
+   },
+   {
+    "id": "PER-01",
+    "name": "Elaboration Likelihood Model",
+    "relationship": "Repetition affects how much people think about a message."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Seeing an ad a few times makes us like it more; seeing it too often makes us argue back or tune out.",
+  "plain_definition": "Repetition helps at first: people process the message more fully and get familiar with it. With more exposures, boredom and counter-arguing set in, and liking falls. A meta-analysis of advertising experiments puts the peak for brand attitude at around ten exposures, while recall keeps climbing.",
+  "technical_definition": "Attitudinal responses to a repeated persuasive message first increase and then decrease with exposure frequency (an inverted U), as counter-argumentation first decreases and then increases and topic-irrelevant thinking grows (Cacioppo & Petty, 1979). Wear-in and wear-out describe the rising and falling phases in advertising (Pechmann & Stewart, 1988).",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "In Cacioppo and Petty's (1979) experiments, counter-arguing first fell and then rose with repetition, while topic-irrelevant thinking increased, and attitudes followed those thoughts.",
+  "sources": [
+   "10.1037/0022-3514.37.1.97"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.37.1.97",
+  "headline": "Hearing the same message five times",
+  "who_when": "John Cacioppo and Richard Petty, Journal of Personality and Social Psychology, 1979",
+  "what_they_did": "Two experiments in which people heard a persuasive communication zero, one, three or five times, then rated agreement and listed thoughts and recalled arguments.",
+  "what_they_found": [
+   "Agreement first increased, then decreased as exposures increased, regardless of the position advocated.",
+   "Counter-arguing first decreased, then increased; topic-irrelevant thinking increased with exposure.",
+   "Agreement was unrelated to recall of the arguments."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact procedures, sample sizes and effect sizes, if the book describes them."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/00913367.2015.1018460",
+   "short_name": "How many exposures?",
+   "who_when": "Schmidt & Eisend, Journal of Advertising, 2015",
+   "setting": "Meta-analysis",
+   "design": "Meta-analysis of advertising repetition experiments",
+   "finding": "Maximum attitude was reached at approximately ten exposures, while recall increased linearly and did not level off before the eighth exposure; low involvement and spaced exposures enhanced attitude effects; effects decayed over time.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The best estimate of 'effective frequency'."
+  },
+  {
+   "doi": "10.1037/bul0000085",
+   "short_name": "Mere exposure re-examined",
+   "who_when": "Montoya, Horton, Vevea, Citkowicz & Lauber, Psychological Bulletin, 2017",
+   "setting": "Meta-analysis",
+   "design": "268 curve estimates from 81 articles",
+   "finding": "Repeated exposure showed a positive slope and negative quadratic effect consistent with an inverted-U shaped curve for liking.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "The same rise-then-fall pattern appears for simple stimuli."
+  },
+  {
+   "doi": "10.1080/01633392.1988.10504936",
+   "short_name": "Wear-in and wear-out review",
+   "who_when": "Pechmann & Stewart, Current Issues and Research in Advertising, 1988",
+   "setting": "Literature review",
+   "design": "Critical review of advertising repetition research",
+   "finding": "Many apparently contradictory findings about repetition are complementary once studies are grouped by methods and measures.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains why the repetition literature looked confusing."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Ad attitudes peak at approximately ten exposures in experiments; recall keeps rising through at least eight",
+   "doi": "10.1080/00913367.2015.1018460",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A meta-analysis of 268 curve estimates from 81 articles found an inverted-U relationship between exposure and liking",
+   "doi": "10.1037/bul0000085",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Involvement is low and exposures are spaced (for brand attitude)",
+    "doi": "10.1080/00913367.2015.1018460",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Exposures are embedded and massed (for recall)",
+    "doi": "10.1080/00913367.2015.1018460",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Too many exposures: agreement declined as counter-arguing rose",
+    "doi": "10.1037/0022-3514.37.1.97",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Time passes after exposure: repetition effects decay",
+    "doi": "10.1080/00913367.2015.1018460",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "One or two exposures are enough; more is wasted.",
+   "reality": "The meta-analysis supports the 'repetitionists': attitudes peaked around ten exposures in experiments.",
+   "doi": "10.1080/00913367.2015.1018460",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "More repetition always helps.",
+   "reality": "Agreement first rose then fell with repeated exposure.",
+   "doi": "10.1037/0022-3514.37.1.97",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A jingle you liked at first and now can't stand",
+   "The same YouTube ad appearing before every video"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Frequency caps in digital advertising (illustrative)",
+   "Rotating ad variations to delay wear-out (illustrative)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when familiarity alone is making a brand feel trustworthy.",
+   "Use ad-preference settings to reduce repetitive targeting."
+  ],
+  "evidence_note": "No study in this record tests whether these tips work; treat them as common-sense guidance."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Lawful; heavy retargeting raises privacy concerns (see PER-19).",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: meta-analyses support the inverted-U pattern (Schmidt & Eisend 2015; Montoya et al. 2017) and the classic experiment. Not A: the meta-analysis covers experimental settings; no field study of wear-out on sales was verified.",
+  "grade_for_readers": "Well-supported in experiments; real-world 'right frequency' varies.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "rubric applied to tool-verified sources"
+   }
+  ],
+  "meta_analyses": [
+   "10.1080/00913367.2015.1018460",
+   "10.1037/bul0000085"
+  ],
+  "replications": [],
+  "open_questions": [
+   "How do experimental peaks translate to real-world ad frequency?",
+   "Does wear-out differ for digital and TV ads?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0022-3514.37.1.97",
+   "tier": 1,
+   "role": "origin / classic study",
+   "apa": "Cacioppo, J. T., & Petty, R. E. (1979). Effects of message repetition and position on cognitive response, recall, and persuasion. Journal of Personality and Social Psychology, 37(1), 97–109.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/00913367.2015.1018460",
+   "tier": 1,
+   "role": "meta-analysis",
+   "apa": "Schmidt, S., & Eisend, M. (2015). Advertising Repetition: A Meta-Analysis on Effective Frequency in Advertising. Journal of Advertising, 44(4), 415–428.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000085",
+   "tier": 1,
+   "role": "meta-analysis (related)",
+   "apa": "Montoya, R. M., Horton, R. S., Vevea, J. L., Citkowicz, M., & Lauber, E. A. (2017). A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking. Psychological Bulletin, 143(5), 459–498.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1080/01633392.1988.10504936",
+   "tier": 1,
+   "role": "review",
+   "apa": "Pechmann, C., & Stewart, D. W. (1988). Advertising Repetition: A Critical Review of Wearin and Wearout. Current Issues and Research in Advertising, 11(1-2), 285–329.",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1080/00913367.2015.1018460",
+   "why": "The effective-frequency meta-analysis"
+  }
+ ],
+ "verification": {
+  "outstanding": [
+   "Pechmann & Stewart (1988): OpenAlex marks venue as not core; confirm indexing",
+   "Search for field studies of advertising wear-out with sales data"
+  ],
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

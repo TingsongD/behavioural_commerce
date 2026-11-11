@@ -1,0 +1,367 @@
+{
+ "id": "HEU-01",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Anchoring",
+  "display_subtitle": "Why the first number you see sticks",
+  "scientific_name": "Anchoring effect (anchoring and adjustment)",
+  "aliases": [
+   "anchoring and adjustment",
+   "anchoring bias",
+   "price anchoring",
+   "coherent arbitrariness"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Judgment heuristics",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "PRC-01",
+    "name": "Charm Pricing",
+    "relationship": "The left digit of a price acts as an anchor."
+   },
+   {
+    "id": "PRC-04",
+    "name": "Reference price",
+    "relationship": "A displayed 'was' price or MSRP is an anchor."
+   },
+   {
+    "id": "HEU-02",
+    "name": "Availability heuristic",
+    "relationship": "Sister heuristic from the same 1974 paper."
+   },
+   {
+    "id": "HEU-03",
+    "name": "Representativeness",
+    "relationship": "Sister heuristic from the same 1974 paper."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Show someone a number, any number, and their next estimate drifts towards it.",
+  "plain_definition": "When we have to guess a number, such as what something is worth, we tend to start from whatever number is in front of us and then adjust, usually not far enough. That starting point can be relevant (a previous price) or completely arbitrary.",
+  "technical_definition": "The assimilation of numerical estimates or valuations toward a previously considered value (the anchor), typically explained as insufficient adjustment from the anchor or as selective activation of anchor-consistent information.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Tversky and Kahneman (1974) described anchoring as one of three everyday shortcuts: when a relevant value is available, people use it as a starting point for a numerical prediction. Shortcuts like this are economical and usually work, but they produce predictable errors. Later work showed that even arbitrary numbers can act as anchors for what people say they would pay.",
+  "sources": [
+   "10.1126/science.185.4157.1124",
+   "10.1162/00335530360535153"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1126/science.185.4157.1124",
+  "headline": "The paper that named it",
+  "who_when": "Amos Tversky and Daniel Kahneman, Science, 1974",
+  "what_they_did": "A review of three heuristics people use when judging under uncertainty, one of which is 'adjustment from an anchor' in numerical prediction.",
+  "what_they_found": [
+   "When a relevant value is available, people use it as an anchor for numerical predictions.",
+   "These heuristics are economical and usually effective but lead to systematic, predictable errors."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "The famous wheel-of-fortune / UN-countries demonstration is described in the full paper, not the abstract; check before retelling it."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1162/00335530360535153",
+   "short_name": "Social security numbers and wine",
+   "who_when": "Ariely, Loewenstein & Prelec, Quarterly Journal of Economics, 2003",
+   "setting": "Lab valuations of familiar products and hedonic experiences",
+   "design": "Six experiments using arbitrary anchors (sometimes derived from a person's social security number)",
+   "finding": "Initial valuations were strongly influenced by arbitrary anchors, yet later valuations were coherent with respect to quality and quantity differences ('coherent arbitrariness'). The effect did not decrease with experience and was not necessarily reduced by market forces.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Suggests the price we feel is 'fair' can be set by an irrelevant number."
+  },
+  {
+   "doi": "10.1017/s1930297500006148",
+   "short_name": "Is the willingness-to-pay effect real?",
+   "who_when": "Yoon, Fong & Dimoka, Judgment and Decision Making, 2019",
+   "setting": "Willingness to pay for consumer products",
+   "design": "Aggregation of previous studies plus new replication studies, with tests for publication bias",
+   "finding": "Anchoring effects on willingness to pay were generally robust to differences in procedures, participant populations and settings; differing procedures did not explain the earlier inconsistent results. The abstract also notes that a Many Labs project showed robust effects in classic anchoring tasks.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The best current answer to the replication dispute: anchoring on what we'd pay survives."
+  },
+  {
+   "doi": "10.1257/aer.104.1.277",
+   "short_name": "One swallow doesn't make a summer",
+   "who_when": "Maniadis, Tufano & List, American Economic Review, 2014",
+   "setting": "Lab valuation experiments",
+   "design": "New replication evidence plus a model of false-positive rates",
+   "finding": "Presented new evidence exploring the strength of certain anchoring results and argued that a few independent replications are needed before trusting an initial finding.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A useful warning that the most dramatic arbitrary-anchor results are weaker than first reported.",
+   "note": "Abstract does not state the size of the effect they found; the 'weaker effect' framing comes from the companion paper Fudenberg et al. (2012)."
+  },
+  {
+   "doi": "10.1257/mic.4.2.131",
+   "short_name": "A weak replication",
+   "who_when": "Fudenberg, Levine & Maniadis, AEJ: Microeconomics, 2012",
+   "setting": "Valuations of common market goods and lotteries",
+   "design": "Re-run of the Ariely et al. (2003) anchoring manipulation",
+   "finding": "Very weak anchoring effects for market goods and no anchoring effects at all for binary lotteries.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Arbitrary anchors are not a magic lever."
+  },
+  {
+   "doi": "10.1257/aer.99.3.1027",
+   "short_name": "Art auctions",
+   "who_when": "Beggs & Graddy, American Economic Review, 2009",
+   "setting": "Real art auctions",
+   "design": "Repeat-sales analysis of paintings",
+   "finding": "Sale prices and experts' pre-sale estimates were anchored on the price at which the painting previously sold, separated from rational learning by holding unobserved quality constant.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Anchoring shows up when real money and experts are involved."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Many Labs 1 tested 13 effects across 36 samples (6,344 participants); 10 replicated consistently",
+   "doi": "10.1027/1864-9335/a000178",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "A preregistered re-analysis of four Many Labs anchoring tasks (6,344 participants, 10 countries) found strong differences in anchoring strength between cultures",
+   "doi": "10.1002/ejsp.2924",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The anchor is a relevant value present in the decision (e.g. a previous sale price)",
+    "doi": "10.1257/aer.99.3.1027",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Cultures lower in intellectual autonomy and egalitarianism (anchoring effect size correlated negatively with these values)",
+    "doi": "10.1002/ejsp.2924",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "The anchor is arbitrary and the target is a lottery: no anchoring found",
+    "doi": "10.1257/mic.4.2.131",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Individual 'susceptibility to anchoring' is measured unreliably, so claims about which personality types are most anchored are shaky",
+    "doi": "10.15626/mp.2022.3236",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Anchoring is just a lab trick that disappears with real money.",
+   "reality": "Field data from art auctions show prices and expert estimates anchored on previous sale prices.",
+   "doi": "10.1257/aer.99.3.1027",
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Any random number will reliably move what people will pay.",
+   "reality": "Replications of the social-security-number style manipulation found very weak effects for market goods and none for lotteries; a later aggregation concluded willingness-to-pay anchoring is generally robust, so the effect is real but smaller and more variable than the classic demonstration suggests.",
+   "doi": [
+    "10.1257/mic.4.2.131",
+    "10.1017/s1930297500006148"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "Some people are simply 'anchorable' types.",
+   "reality": "Measures of individual susceptibility to anchoring have very low reliability.",
+   "doi": "10.15626/mp.2022.3236",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "A 'recommended retail price' printed next to the sale price",
+   "The first offer in a salary or car negotiation",
+   "Restaurant menus where a very expensive dish sits at the top",
+   "Charity forms with pre-filled donation amounts"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study is cited",
+  "points": [
+   "Showing a high list price or premium tier first",
+   "Suggesting amounts ('most customers give $50')",
+   "Opening negotiations with an ambitious first number"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Before you look at any price, decide what the item is worth to you and write it down.",
+   "In negotiations, treat the other side's first number as information about them, not about the item.",
+   "Check prices at a second shop or site before judging a 'discount'."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce the bias."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Anchors are legal and common, but fake reference prices ('was $199') are regulated as deceptive pricing in many jurisdictions; see PRC-04.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "A",
+  "grade_route": "Route 1: multi-lab replication (Many Labs; robust classic anchoring per Yoon et al. 2019) and an aggregation testing publication bias (Yoon et al. 2019), plus field evidence from art auctions (Beggs & Graddy 2009).",
+  "grade_for_readers": "Strong evidence that first numbers pull later estimates. The 'any random number moves prices' version is weaker and contested.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A (anchoring in general) / C (arbitrary anchors)",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "A",
+    "basis": "Verified abstracts: Many Labs, Yoon et al. robustness re-analysis, art-auction field data; arbitrary-anchor replications weak (Fudenberg et al.; Maniadis et al.)"
+   }
+  ],
+  "meta_analyses": [
+   "10.1017/s1930297500006148",
+   "10.1037/lhb0000438",
+   "10.1002/ejsp.2924"
+  ],
+  "replications": [
+   "10.1027/1864-9335/a000178",
+   "10.1257/mic.4.2.131",
+   "10.1257/aer.104.1.277"
+  ],
+  "open_questions": [
+   "How large are anchoring effects on real purchases (not stated willingness to pay) in retail?",
+   "Why do anchoring effects vary so much between cultures?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1126/science.185.4157.1124",
+   "apa": "Tversky, A., & Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. Science, 185(4157), 1124–1131.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1162/00335530360535153",
+   "apa": "Ariely, D., Loewenstein, G., & Prelec, D. (2003). \"Coherent Arbitrariness\": Stable Demand Curves Without Stable Preferences. The Quarterly Journal of Economics, 118(1), 73–106.",
+   "tier": 1,
+   "role": "key study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1027/1864-9335/a000178",
+   "apa": "Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Bahník, Š., Bernstein, M. J., Bocian, K., Brandt, M. J., Brooks, B., Brumbaugh, C. C., Cemalcilar, Z., Chandler, J., Cheong, W., Davis, W. E., Devos, T., Eisner, M., Frankowska, N., Furrow, D., Galliani, E. M., ... Nosek, B. A. (2014). Investigating Variation in Replicability. Social Psychology, 45(3), 142–152.",
+   "tier": 1,
+   "role": "multi-lab replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1017/s1930297500006148",
+   "apa": "Yoon, S., Fong, N. M., & Dimoka, A. (2019). The robustness of anchoring effects on preferential judgments. Judgment and Decision Making, 14(4), 470–487.",
+   "tier": 1,
+   "role": "meta-analysis / replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/mic.4.2.131",
+   "apa": "Fudenberg, D., Levine, D. K., & Maniadis, Z. (2012). On the Robustness of Anchoring Effects in WTP and WTA Experiments. American Economic Journal: Microeconomics, 4(2), 131–145.",
+   "tier": 1,
+   "role": "failed/weak replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.104.1.277",
+   "apa": "Maniadis, Z., Tufano, F., & List, J. A. (2014). One Swallow Doesn't Make a Summer: New Evidence on Anchoring Effects. American Economic Review, 104(1), 277–290.",
+   "tier": 1,
+   "role": "replication / critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1257/aer.99.3.1027",
+   "apa": "Beggs, A., & Graddy, K. (2009). Anchoring Effects: Evidence from Art Auctions. American Economic Review, 99(3), 1027–1039.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1002/ejsp.2924",
+   "apa": "Kakinohana, R. K., Pilati, R., & Klein, R. A. (2023). Does anchoring vary across cultures? Expanding the Many Labs analysis. European Journal of Social Psychology, 53(3), 585–594.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/lhb0000438",
+   "apa": "Bystranowski, P., Janik, B., Próchnicki, M., & Skórska, P. (2021). Anchoring effect in legal decision-making: A meta-analysis. Law and Human Behavior, 45(1), 1–23.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.15626/mp.2022.3236",
+   "apa": "Röseler, L., Weber, L., Helgerth, K. A. C., Stich, E., Günther, M., Tegethoff, P., Wagner, F. S., & Schütz, A. (2024). Measurements of Susceptibility to Anchoring are Unreliable. Meta-Psychology, 8.",
+   "tier": 1,
+   "role": "critique",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1017/s1930297500006148",
+   "why": "Open-access look at whether anchoring on what we'd pay replicates"
+  },
+  {
+   "doi": "10.1027/1864-9335/a000178",
+   "why": "The original Many Labs project (open access)"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-11",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Confirm from Many Labs 1 full text that the anchoring tasks were among the 10 effects that replicated, and extract effect sizes",
+   "Read Bystranowski et al. (2021) full text (OA) for the pooled effect in legal decisions; abstract gives no numbers",
+   "Read Maniadis et al. (2014) full text for their own replication result",
+   "Wheel-of-fortune demonstration (Tversky & Kahneman 1974) is from memory; confirm from full text before retelling",
+   "Search for a retail field experiment on reference/anchor prices to strengthen commerce evidence"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

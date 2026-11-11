@@ -1,0 +1,283 @@
+{
+ "id": "TIM-04",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Near and Far Thinking",
+  "display_subtitle": "Do we think about the distant future in \"why\" terms and tomorrow in \"how\" terms?",
+  "scientific_name": "Construal level theory (temporal construal)",
+  "aliases": [
+   "temporal construal",
+   "construal level theory",
+   "CLT",
+   "psychological distance"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Replication watchlist",
+  "family": "Time & self-control",
+  "commerce_tag": "adjacent",
+  "commerce_note": "Many marketing applications exist, but the core effect failed a large registered multi-lab replication; commerce studies were not verified in this pass.",
+  "related_terms": [
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "Another account of how time distance changes choices."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A hugely influential theory says distance makes us think abstractly; a 27-country registered replication found little support.",
+  "plain_definition": "Construal level theory says that the further away something is (in time, space, social distance or likelihood), the more abstractly we think about it: \"why\" instead of \"how\". A large international replication in 2026 found the core effects were tiny or absent, though the theory's authors dispute the replication's methods.",
+  "technical_definition": "The proposal that psychological distance (temporal, spatial, social, hypothetical) increases the level of mental construal, so distant events are represented by abstract, central features and near events by concrete, incidental details, with consequences for evaluation, prediction and choice (Trope & Liberman, 2003, 2010).",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "According to the theory, we have fewer concrete details about distant things, so we rely on abstract, stable features that change less over distance. Whether distance reliably causes abstraction is now in doubt.",
+  "sources": [
+   "10.1037/0033-295x.110.3.403",
+   "10.1177/25152459261428024"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1037/0022-3514.75.1.5",
+  "headline": "Interesting or easy? It depends when",
+  "who_when": "Nira Liberman and Yaacov Trope, Journal of Personality and Social Psychology, 1998",
+  "what_they_did": "Five studies on how people construe and choose near- versus distant-future activities, including a real choice of academic assignments varying in difficulty and interest.",
+  "what_they_found": [
+   "Distant-future activities were construed at a higher level than near-future ones (Study 1).",
+   "Decisions about distant activities were more influenced by desirability, and less by feasibility.",
+   "Students choosing a distant-future assignment weighted interest more; for a near-future one they weighted difficulty more."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Sample sizes. Note: Study 1 was directly replicated in the 2026 multi-lab study with a much smaller effect."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/25152459251401177",
+   "short_name": "The 27-country registered replication (CLIMR)",
+   "who_when": "Calderon, Mac Giolla, Ask et al., Advances in Methods and Practices in Psychological Science, 2026",
+   "setting": "11,775 participants from 27 countries and regions",
+   "design": "Registered Report: four multi-lab tests (temporal, spatial, social, likelihood)",
+   "finding": "Effects of distance on construal were tiny or absent: temporal d = 0.08 (original d = 0.92), spatial d = 0.04 (original d = 0.55), likelihood d = 0.03, and a social-distance effect in the wrong direction that disappeared after controlling for a valence confound. The authors conclude this presents a critical challenge for the theory.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A cornerstone claim used across marketing did not hold up in the largest test to date."
+  },
+  {
+   "doi": "10.1177/25152459261428024",
+   "short_name": "The theorists respond",
+   "who_when": "Liberman & Levit-Mor, Advances in Methods and Practices in Psychological Science, 2026",
+   "setting": "Commentary with reanalysis and a new study",
+   "design": "Critique of the replication",
+   "finding": "Argues the replication fell short of standards (inattentive and non-native participants, translations, weak or confounded manipulations), and reports a reanalysis and a new study showing an effect of temporal distance on construal level.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The debate is live; the original authors stand by the theory."
+  },
+  {
+   "doi": "10.1037/bul0000005",
+   "short_name": "The earlier meta-analyses",
+   "who_when": "Soderberg, Callahan, Kochersberger, Amit & Ledgerwood, Psychological Bulletin, 2015",
+   "setting": "106 papers, 267 experiments",
+   "design": "Two meta-analyses",
+   "finding": "Found a reliable, medium-sized effect of psychological distance on abstraction and its downstream consequences, replicating across time, researchers and settings.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Before the multi-lab test, the published literature looked strong; the contrast is itself a lesson."
+  },
+  {
+   "doi": "10.1037/pspa0000214",
+   "short_name": "Failed replication: likelihood",
+   "who_when": "Calderon, Mac Giolla, Ask & Granhag, JPSP, 2020",
+   "setting": "Two close replications (N = 115 and N = 120)",
+   "design": "Replication of Wakslak et al. (2006)",
+   "finding": "Both failed to find an effect of likelihood on construal level; a meta-analytic summary showed effect sizes declining as samples got larger.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "An early warning sign."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "In a 27-country registered replication with 11,775 participants, the temporal-distance effect was d = 0.08, versus d = 0.92 in the original study",
+   "doi": "10.1177/25152459251401177",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Earlier meta-analyses of 267 experiments had reported a reliable medium-sized effect",
+   "doi": "10.1037/bul0000005",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Larger differences between near and distant time points and measures that tap both abstract and concrete features (meta-analytic moderators)",
+    "doi": "10.1037/bul0000005",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Large registered multi-lab tests across 27 countries",
+    "doi": "10.1177/25152459251401177",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Likelihood as a distance: failed close replications",
+    "doi": "10.1037/pspa0000214",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "It is well established that marketing for later purchases should stress \"why\" and for immediate purchases \"how\".",
+   "reality": "The core distance-abstraction effect was tiny or absent in a 27-country registered replication; marketing applications built on it are unproven.",
+   "doi": "10.1177/25152459251401177",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Booking an ambitious trip for next year, then worrying about logistics as it approaches"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice (not supported by the replication evidence)",
+  "points": [
+   "Abstract, benefit-led messages for distant purchases; concrete, feature-led messages for immediate ones"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance",
+  "tips": [
+   "When planning far ahead, check the practical details now as well as the appeal."
+  ],
+  "evidence_note": "Not tested; the underlying effect is in doubt."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "No specific concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "D",
+  "grade_route": "D: a large registered multi-lab replication (CLIMR, N = 11,775, 27 countries) found tiny or null effects for all four distance types, including a direct replication of Liberman & Trope (1998, Study 1). Earlier meta-analyses (Soderberg et al. 2015) were positive, and the original authors dispute the replication (Liberman & Levit-Mor 2026).",
+  "grade_for_readers": "Watchlist: a famous theory whose core prediction failed its biggest test; the debate continues.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "B",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "D",
+    "basis": "failed registered multi-lab replication (2026)"
+   }
+  ],
+  "meta_analyses": [
+   "10.1037/bul0000005"
+  ],
+  "replications": [
+   "10.1177/25152459251401177",
+   "10.1037/pspa0000214"
+  ],
+  "open_questions": [
+   "Do reanalyses and new studies (Liberman & Levit-Mor 2026) restore a reliable temporal effect?",
+   "Do downstream marketing effects survive if the core effect is small?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1037/0033-295x.110.3.403",
+   "apa": "Trope, Y., & Liberman, N. (2003). Temporal construal. Psychological Review, 110(3), 403–421.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/a0018963",
+   "apa": "Trope, Y., & Liberman, N. (2010). Construal-level theory of psychological distance. Psychological Review, 117(2), 440–463.",
+   "tier": 1,
+   "role": "origin (general theory)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/0022-3514.75.1.5",
+   "apa": "Liberman, N., & Trope, Y. (1998). The role of feasibility and desirability considerations in near and distant future decisions: A test of temporal construal theory. Journal of Personality and Social Psychology, 75(1), 5–18.",
+   "tier": 1,
+   "role": "classic study",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/25152459251401177",
+   "apa": "Calderon, S., Mac Giolla, E., Ask, K., Adler, S. J., Agerström, J., Akpınar, B., Albayrak, N., Alparone, F. R., Amin, S., Aquino, A., Bachet, M., Baisile, B., Bausenhart, K. M., Beylat, M., Bialobrzeska, O., Bloomfield, E. C., Boecker, L., Bonora, M., Brady, S. T., . . . Luke, T. J. (2026). Effects of Psychological Distance on Mental Abstraction: A Registered Report of Four Tests of Construal-Level Theory. Advances in Methods and Practices in Psychological Science, 9(2).",
+   "tier": 1,
+   "role": "failed multi-lab replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/25152459261428024",
+   "apa": "Liberman, N., & Levit-Mor, O. (2026). The Effect of Psychological Distance on Level of Construal: What Can Be Learned From the Failed Replication by the Construal Level International Multilab Replication? Advances in Methods and Practices in Psychological Science, 9(2).",
+   "tier": 1,
+   "role": "critique of replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/bul0000005",
+   "apa": "Soderberg, C. K., Callahan, S. P., Kochersberger, A. O., Amit, E., & Ledgerwood, A. (2015). The effects of psychological distance on abstraction: Two meta-analyses. Psychological Bulletin, 141(3), 525–548.",
+   "tier": 1,
+   "role": "meta-analysis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1037/pspa0000214",
+   "apa": "Calderon, S., Mac Giolla, E., Ask, K., & Granhag, P. A. (2020). Subjective likelihood and the construal level of future events: A replication study of Wakslak, Trope, Liberman, and Alony (2006). Journal of Personality and Social Psychology, 119(5), e27–e37.",
+   "tier": 1,
+   "role": "failed replication",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/25152459251401177",
+   "why": "Open-access registered multi-lab replication"
+  },
+  {
+   "doi": "10.1177/25152459261428024",
+   "why": "Open-access reply by the theory's authors"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Check the correction notice to Trope & Liberman (2010) (10.1037/a0020319)",
+   "Search for verified commerce tests (e.g. desirability vs feasibility in product messaging) before the book mentions any"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

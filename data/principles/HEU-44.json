@@ -1,0 +1,249 @@
+{
+ "id": "HEU-44",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "Brands as Shortcuts",
+  "display_subtitle": "Why we pay extra for a name we trust",
+  "scientific_name": "Brand equity (brand as quality heuristic)",
+  "aliases": [
+   "customer-based brand equity",
+   "brand signalling",
+   "brand premium"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Commerce & marketing",
+  "family": "Brand & quality cues",
+  "commerce_tag": "commerce-tested",
+  "related_terms": [
+   {
+    "id": "HEU-43",
+    "name": "Country-of-origin effect",
+    "relationship": "Another quality shortcut."
+   },
+   {
+    "id": "HEU-42",
+    "name": "Familiarity bias",
+    "relationship": "Familiarity with a brand is a core part of brand equity."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "A familiar brand name saves us thinking, and we pay for that, sometimes more than the product deserves.",
+  "plain_definition": "We react more favourably to the same product, price or ad when it carries a brand we know and like. That can be sensible, but experts such as pharmacists rarely pay extra for brand-name headache pills that are chemically identical to the store brand.",
+  "technical_definition": "Customer-based brand equity: the differential effect of brand knowledge (awareness and image) on consumer response to the marketing of the brand (Keller, 1993); brands also act as credible signals of quality under uncertainty (Erdem & Swait, 1998).",
+  "word_count_target": 1100
+ },
+ "why_it_happens": {
+  "explanation": "Judging quality takes effort and knowledge. A brand we know, linked in memory with favourable, strong and unique associations, lets us skip that work. Where consumers lack information, the shortcut can lead them to pay for a name rather than a difference.",
+  "sources": [
+   "10.1177/002224299305700101",
+   "10.1093/qje/qjv024"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1093/qje/qjv024",
+  "headline": "Do pharmacists buy Bayer?",
+  "who_when": "Bart Bronnenberg, Jean-Pierre Dubé, Matthew Gentzkow and Jesse Shapiro, Quarterly Journal of Economics, 2015",
+  "what_they_did": "Used household purchase data to compare how often informed or expert shoppers buy national brands over store brands in physically identical product categories.",
+  "what_they_found": [
+   "Pharmacists chose national-brand headache remedies over store brands only 9 percent of the time, compared with 26 percent for the average consumer.",
+   "Chefs devoted 12 percentage points less of their purchases of pantry staples (salt, sugar) to national brands than similar non-chefs.",
+   "Misinformation explains a sizable share of the brand premium for health products, and a much smaller share for most food and drink."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Data source and sample sizes."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1177/002224299305700101",
+   "short_name": "Defining brand equity",
+   "who_when": "Keller, Journal of Marketing, 1993",
+   "setting": "Conceptual",
+   "design": "Conceptual model",
+   "finding": "Defines customer-based brand equity as the differential effect of brand knowledge on consumer response; it occurs when consumers are familiar with the brand and hold favourable, strong and unique associations.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "The standard definition."
+  },
+  {
+   "doi": "10.1509/jm.15.0340",
+   "short_name": "Does what consumers think match what they buy?",
+   "who_when": "Datta, Ailawadi & van Heerde, Journal of Marketing, 2017",
+   "setting": "Ten years of IRI scanner data, 290 brands in 25 packaged-goods categories",
+   "design": "Comparison of survey-based and sales-based brand equity",
+   "finding": "Sales-based brand equity was fairly strongly associated with consumers' ratings of brand relevance, esteem and knowledge, but slightly negatively with \"energized differentiation\".",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "How people feel about a brand does show up in what they buy."
+  },
+  {
+   "doi": "10.1207/s15327663jcp0702_02",
+   "short_name": "Brands as signals",
+   "who_when": "Erdem & Swait, Journal of Consumer Psychology, 1998",
+   "setting": "Consumer choice under uncertainty",
+   "design": "Signalling model with consumer data",
+   "finding": "UNVERIFIED (no abstract). Commonly cited as showing brand credibility lowers perceived risk and information costs, raising expected utility.",
+   "provenance": "unverified-memory",
+   "action": "Full-text read required."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Pharmacists bought national-brand headache remedies over store brands only 9 percent of the time, versus 26 percent for the average shopper",
+   "doi": "10.1093/qje/qjv024",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Chefs devoted 12 percentage points less of their pantry-staple purchases to national brands than similar non-chefs",
+   "doi": "10.1093/qje/qjv024",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Analysis covered 290 brands in 25 packaged-goods categories over ten years of scanner data",
+   "doi": "10.1509/jm.15.0340",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "Consumers are less informed or expert about the category",
+    "doi": "10.1093/qje/qjv024",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Health products, where misinformation explains more of the brand premium",
+    "doi": "10.1093/qje/qjv024",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Most food and drink categories, where misinformation explains a much smaller share of the premium",
+    "doi": "10.1093/qje/qjv024",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Paying for a brand is always irrational.",
+   "reality": "For most food and drink categories, misinformation explained only a small share of the brand premium; brands may reflect real differences or preferences there.",
+   "doi": "10.1093/qje/qjv024",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Buying brand-name painkillers next to cheaper identical store brands",
+   "Choosing a familiar hotel chain in a strange city"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice",
+  "points": [
+   "Consistent branding and advertising to build awareness and associations",
+   "Premium pricing for national brands over store brands"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance, informed by Bronnenberg et al. (2015)",
+  "tips": [
+   "For medicines and staples, compare active ingredients: store brands are often identical.",
+   "Do what the experts do: pharmacists mostly buy store-brand painkillers."
+  ],
+  "evidence_note": "The second tip restates a verified finding; whether telling consumers this changes their buying is not tested here."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Brand building is lawful; misleading comparative claims are regulated.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "B",
+  "grade_route": "B: ≥2 independent Tier 1 studies (Bronnenberg et al. 2015, large field purchase data; Datta et al. 2017, scanner data) support brands shaping purchases, plus the foundational concept (Keller 1993). Not A: the two field studies address different questions (brand as quality heuristic vs survey-sales alignment), so they are not two consistent tests of the same claim; no meta-analysis verified.",
+  "grade_for_readers": "Strong real-world evidence that brands shape what we buy, especially when we know less.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "A",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "B",
+    "basis": "strict rubric; field studies test different claims"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [],
+  "open_questions": [
+   "Is there a meta-analysis of brand-name effects on perceived quality?",
+   "Does informing shoppers about equivalence reduce the brand premium in a field experiment?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/002224299305700101",
+   "apa": "Keller, K. L. (1993). Conceptualizing, Measuring, and Managing Customer-Based Brand Equity. Journal of Marketing, 57(1), 1–22.",
+   "tier": 1,
+   "role": "origin (concept)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1207/s15327663jcp0702_02",
+   "apa": "Erdem, T., & Swait, J. (1998). Brand Equity as a Signaling Phenomenon. Journal of Consumer Psychology, 7(2), 131–157.",
+   "tier": 1,
+   "role": "origin (signalling)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1093/qje/qjv024",
+   "apa": "Bronnenberg, B. J., Dubé, J. P., Gentzkow, M., & Shapiro, J. M. (2015). Do Pharmacists Buy Bayer? Informed Shoppers and the Brand Premium. The Quarterly Journal of Economics, 130(4), 1669–1726.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1509/jm.15.0340",
+   "apa": "Datta, H., Ailawadi, K. L., & van Heerde, H. J. (2017). How Well Does Consumer-Based Brand Equity Align with Sales-Based Brand Equity and Marketing-Mix Response? Journal of Marketing, 81(3), 1–20.",
+   "tier": 1,
+   "role": "field evidence",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1093/qje/qjv024",
+   "why": "Open-access \"Do Pharmacists Buy Bayer?\" paper"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Erdem & Swait (1998) full text",
+   "Search for a meta-analysis of brand name and price-quality effects (e.g. Rao & Monroe 1989, JMR) and check it"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

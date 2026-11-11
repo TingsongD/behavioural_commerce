@@ -1,0 +1,202 @@
+{
+ "id": "HEU-38",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The Ben Franklin Effect",
+  "display_subtitle": "Ask someone for a favour and they may like you more",
+  "scientific_name": "Ben Franklin effect",
+  "aliases": [
+   "favour-liking effect",
+   "favor request effect"
+  ],
+  "naming_note": "Named after an anecdote in Benjamin Franklin's autobiography; the anecdote itself is not evidence."
+ },
+ "classification": {
+  "section": "General / lab psychology",
+  "family": "Social influence & relationships",
+  "commerce_tag": "adjacent",
+  "commerce_note": "A consumer study (Blanchard, Carlson & Hyodo, 2016, JCR) tests a \"favor request effect\" in sales, but no abstract was available, so commerce evidence is unverified.",
+  "related_terms": [
+   {
+    "id": "INF-01",
+    "name": "Reciprocity",
+    "relationship": "The usual direction: we like those who do us favours. Here, it runs the other way."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "The old claim is that doing someone a favour makes you like them; the modern evidence says it is being asked that matters.",
+  "plain_definition": "The story goes that Benjamin Franklin won over a rival by asking to borrow a rare book. The idea is that when we help someone, we come to like them more. A recent experiment suggests the liking comes from being asked directly, not from the helping itself.",
+  "technical_definition": "Increased liking for a person after doing that person a favour, classically explained by cognitive dissonance (Jecker & Landy, 1969); recent work attributes the increase to the direct request for help (Niiya, 2016).",
+  "word_count_target": 800
+ },
+ "why_it_happens": {
+  "explanation": "The classic explanation is self-justification: \"I helped them, so I must like them.\" A newer explanation draws on the Japanese concept of amae: a direct request signals trust and closeness, which makes the helper feel closer to the person asking.",
+  "sources": [
+   "10.1080/00224545.2015.1095706"
+  ],
+  "provenance": "unverified-memory",
+  "note": "The dissonance explanation is attributed to Jecker & Landy (1969) from memory; no abstract available."
+ },
+ "classic_study": {
+  "citation_doi": "10.1177/001872676902200407",
+  "headline": "Giving the money back",
+  "who_when": "Jon Jecker and David Landy, Human Relations, 1969",
+  "what_they_did": "UNVERIFIED (no abstract available). Commonly described as: after winning money in an experiment, some participants were asked by the experimenter to return it as a personal favour, others were asked by a secretary on behalf of the department, and others were not asked.",
+  "what_they_found": [
+   "UNVERIFIED: participants who returned the money as a personal favour to the experimenter liked him more."
+  ],
+  "provenance": "unverified-memory",
+  "full_text_needed_for": "Everything; sample size is reported to be small."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1080/00224545.2015.1095706",
+   "short_name": "It's the asking",
+   "who_when": "Niiya, The Journal of Social Psychology, 2016",
+   "setting": "Japanese and American participants in a lab experiment",
+   "design": "Confederate asks for help directly vs participants help without a direct request",
+   "finding": "Participants asked for help by a confederate liked the confederate more than at baseline, saw them as more sociable and felt closer. There was no such increase when participants helped without receiving a direct request.",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "Helping alone did not raise liking; being asked did. That challenges the classic explanation."
+  },
+  {
+   "doi": "10.1093/jcr/ucw005",
+   "short_name": "The favor request effect in sales",
+   "who_when": "Blanchard, Carlson & Hyodo, Journal of Consumer Research, 2016",
+   "setting": "Consumer purchase decisions",
+   "design": "UNVERIFIED",
+   "finding": "UNVERIFIED (no abstract). Title states that requesting a favour from consumers can \"seal the deal\".",
+   "provenance": "unverified-memory",
+   "action": "Full-text read (open access) required before any use."
+  }
+ ],
+ "by_the_numbers": [],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [
+   {
+    "condition": "The person is asked directly for help",
+    "doi": "10.1080/00224545.2015.1095706",
+    "provenance": "verified-abstract"
+   }
+  ],
+  "weaker_or_absent_when": [
+   {
+    "condition": "People help without being asked: no increase in liking",
+    "doi": "10.1080/00224545.2015.1095706",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "Getting people to do you favours reliably makes them like you, because they justify their effort.",
+   "reality": "In a modern experiment, helping without a direct request did not increase liking; the direct request did. The classic dissonance study is small, old and unverified here.",
+   "doi": "10.1080/00224545.2015.1095706",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Asking a new colleague for a small piece of advice",
+   "A neighbour asking to borrow a tool"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "illustrative practice (not tested in the verified studies)",
+  "points": [
+   "Asking customers to \"help us name it\" or give feedback",
+   "Salespeople asking a small favour of a customer"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Notice when a seller's small request makes you feel closer to them, and separate that feeling from the product decision."
+  ],
+  "evidence_note": "Not tested."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "low",
+  "note": "Small favour requests are benign; repeated escalating requests shade into foot-in-the-door tactics.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "C",
+  "grade_route": "C: the original study (Jecker & Landy 1969) is small and could not be verified; one modern Tier 1 experiment supports increased liking after a direct request but not after helping without a request (Niiya 2016), contradicting the classic mechanism. No meta-analysis or large replication found.",
+  "grade_for_readers": "Thin evidence: a famous anecdote, an old small study and one modern experiment that changes the story.",
+  "grade_history": [
+   {
+    "version": "0.1",
+    "grade": "C",
+    "basis": "from memory"
+   },
+   {
+    "version": "0.2",
+    "grade": "C",
+    "basis": "thin evidence; mechanism contradicted"
+   }
+  ],
+  "meta_analyses": [],
+  "replications": [
+   "10.1080/00224545.2015.1095706"
+  ],
+  "open_questions": [
+   "Does a large preregistered replication find the effect?",
+   "Is the effect about helping, about being asked, or both?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1177/001872676902200407",
+   "apa": "Jecker, J., & Landy, D. (1969). Liking a Person as a Function of Doing Him a Favour. Human Relations, 22(4), 371–378.",
+   "tier": 1,
+   "role": "origin",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  },
+  {
+   "doi": "10.1080/00224545.2015.1095706",
+   "apa": "Niiya, Y. (2016). Does a Favor Request Increase Liking Toward the Requester? The Journal of Social Psychology, 156(2), 211–221.",
+   "tier": 1,
+   "role": "experiment (challenges mechanism)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1093/jcr/ucw005",
+   "apa": "Blanchard, S. J., Carlson, K. A., & Hyodo, J. D. (2016). The Favor Request Effect: Requesting a Favor from Consumers to Seal the Deal. Journal of Consumer Research, 42(6), 985–1001.",
+   "tier": 1,
+   "role": "commerce application",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified"
+  }
+ ],
+ "further_reading_for_readers": [],
+ "verification": {
+  "retraction_checked": "2026-11-10",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Jecker & Landy (1969) full text: the classic study is unverified-memory, including its sample size",
+   "Read Blanchard et al. (2016) JCR full text (open access) to see whether it supports a commerce version",
+   "Searched: \"Ben Franklin effect favor liking replication\", \"doing a favor increases liking cognitive dissonance experiment\", \"Ben Franklin effect\"; no replication or meta-analysis found",
+   "Franklin's autobiography anecdote: cite a scholarly edition (ISBN) if used",
+   "[audit 2026-11] why_it_happens downgraded to unverified-memory: the self-justification (dissonance) explanation is from memory, and the \"request signals trust and closeness\" mechanism goes beyond the Niiya (2016) abstract, which reports liking and closeness outcomes but not the signal mechanism."
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}
