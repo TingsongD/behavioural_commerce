@@ -47,13 +47,17 @@ These are practical habits, not tested remedies:
 - **Check whether the claim is sourced.** "Most people choose this" is easy to print. Look for who counted, when, and among whom. A claim with no source is a sales line.
 - **Separate "common" from "right."** Something can be both popular and a poor choice for you. Ask what you would pick if nobody else's choice were shown.
 - **Notice when attention is being steered.** Norms changed behavior mainly when attention was drawn to them at the moment of choice.[^ch07-1] If a badge appears right beside the "buy" button, that placement is deliberate.
+- **Compare the whole menu, not just the badge.** If one option is marked "most popular," check what the others offer and cost. A label draws attention to one choice; your job is to compare all of them.
 
 **How companies and governments use it**
+
+Most of these uses are honest: a real count of what people do. The trouble starts when the count is exaggerated or the comparison group is chosen to flatter the product.
 
 - **"Most chosen" labels.** Restaurants and shops label options as the most popular. The best evidence comes from a restaurant chain's menu, covered in "Following the Crowd" below and in Chapter 16.
 - **Utilities.** Energy and water companies send households comparisons with their neighbors. The large energy-report programs are described in Chapter 16. Water feedback has been tested too, with the personal-norms catch above.[^ch07-x1]
 - **Supermarkets.** Signs describing other shoppers' sustainable seafood choices backfired in one German field test; see "The Backfire of 'Average'."[^ch07-11]
-- **Tax and payment letters.** Letters saying most people pay on time are a familiar government tool, but we found no study of them in our sources, so we can't tell you how well they work.
+- **Tax and payment letters.** Illustration: a tax office or utility could add "most people in your area pay on time" to a reminder letter. We found no study of such letters in our sources, so we can't tell you how often this is done or how well it works.
+- **The pushback.** Where the crowd is invented, with fake counts or fake reviews, several countries now have rules; see "The Power of Stars" and Chapter 16.[^ch07-x2]
 
 **Try this:** when you see "most people choose this," ask "most of whom?" Decide what you want before you read the badges.
 
@@ -76,9 +80,9 @@ You'll see approval cues in "expert recommended" labels, thank-you signs, and th
 
 Approval is the softer partner of "what people do." On its own, it moves what people say they'll do more than what they actually do.[^ch07-9] But it strengthens "what people do" messages.[^ch07-13] So if you want a teenager to recycle, or a colleague to file reports on time, the strongest combination is both: "most of the team gets these in by Friday, and the manager really notices when you do."
 
-Praise is a form of approval you can give directly. In a meta-analysis of 128 experiments, positive feedback increased people's freely chosen interest in an activity, while expected tangible rewards tended to undermine it.[^ch07-x2] A sincere "that was well done" may keep a habit going better than a bribe.
+Praise is a form of approval you can give directly. In a meta-analysis of 128 experiments, positive feedback increased people's freely chosen interest in an activity, while expected tangible rewards tended to undermine it.[^ch07-x3] A sincere "that was well done" may keep a habit going better than a bribe.
 
-There's a catch. Approval that sounds like an order can provoke resistance. Across 142 samples, assertive ad language ("you must," "do it now") raised people's sense that their freedom was threatened and made the messages slightly less persuasive, and the push-back was stronger for charity messages than for commercial ones.[^ch07-x3] Approval works best as warmth, not as a command.
+There's a catch. Approval that sounds like an order can provoke resistance. Across 142 samples, assertive ad language ("you must," "do it now") raised people's sense that their freedom was threatened and made the messages slightly less persuasive, and the push-back was stronger for charity messages than for commercial ones.[^ch07-x4] Approval works best as warmth, not as a command.
 
 Notice, too, how good it feels to be told "parents recommend this." That glow is approval at work on you.
 
@@ -90,13 +94,17 @@ These are practical habits, not tested remedies:
 - **Ask whether their approval is about your question.** Experts may approve of a product's safety, not its value for money.
 - **Watch the gap between intention and action.** Approval messages tend to change what we *intend*. If a "you should" message has left you feeling committed to a purchase, check whether you still want it tomorrow.
 - **Notice pressure dressed as praise.** Thank-you signs and "smart shoppers choose…" lines flatter you into compliance. Enjoy the flattery, then decide on the merits.
+- **Check for a reward behind the recommendation.** An "approved by" badge may have been paid for. Ask whether the approver had anything to gain.
 
 **How companies and governments use it**
+
+Approval messages are cheap to print, which is one reason they're so common. The evidence that they change real choices on their own is weak.
 
 - **Smiley faces on bills.** The best-known use is a utility's energy report that added a simple sign of approval or disapproval, such as a smiley face, to a neighborhood comparison. It's covered in the next entry.[^ch07-14]
 - **Cafeterias and canteens.** Researchers have tested approval signs for sustainable and healthy food in workplace restaurants and a campus food court, with weak results.[^ch07-15][^ch07-16]
 - **Approval badges and praise.** Product pages carry "expert recommended" badges, and service scripts praise customers for behavior the company wants. We found no published study testing these specific tactics.
-- **The backfire risk for good causes.** The finding that bossy wording backfires more for nonprofit messages[^ch07-x3] matters for public-health and charity campaigns, which often lean on "you should."
+- **The backfire risk for good causes.** The finding that bossy wording backfires more for nonprofit messages[^ch07-x4] matters for public-health and charity campaigns, which often lean on "you should."
+- **Recognition instead of cash.** Communities that rely on volunteers or contributors can use praise and feedback rather than payment, in line with the meta-analysis above.[^ch07-x3] Chapter 12 covers when rewards backfire.
 
 **Try this:** when a message tells you what you ought to feel, rather than giving you evidence, notice it. Ask who exactly approves, and whether their approval has anything to do with your decision.
 
@@ -137,8 +145,11 @@ These are practical habits, not tested remedies:
 - **Check where you really stand.** In one electricity field experiment, households tended to misjudge their relative use, and those who had overestimated it responded by consuming more.[^ch07-17] Look at your actual numbers, not your impression of them.
 - **Set your own standard first.** Decide what "enough" looks like before you see the comparison.
 - **Read problem statistics carefully.** "Most people don't save enough" is a fact about other people. It isn't a reason to save less yourself.
+- **Ask who you're being compared with.** "Similar homes" or "people like you" may be defined in a way that makes you look better or worse. Find out before you react.
 
 **How companies and governments use it**
+
+Nobody sets out to cause a boomerang. The examples below are mostly accidents, and the lesson for any organization is to test a comparison message on the people already doing well.
 
 - **Energy reports.** Utilities' neighbor-comparison reports are the main real-world setting for this effect, described in this entry and in Chapter 16. The approval cue added to the original reports is the industry's best-known fix.[^ch07-14]
 - **Supermarket sustainability signs.** In Germany, signs about other shoppers' sustainable seafood choices were followed by a decline in sustainable choices.[^ch07-11] That's a warning for any retailer tempted to say "join the other shoppers."
@@ -179,9 +190,12 @@ These are practical habits, not tested remedies:
 - **Ask where the trend started.** Growth from almost nothing can be described as "tripling." Look for the actual numbers.
 - **Ask how long the trend has run.** A week of "rising fast" in a product list may reflect a promotion, not lasting popularity.
 - **Separate the trend from your needs.** Ask whether you would want the product if it weren't trending.
-- **Expect the fear of missing out, and wait it out.** Appeals built on the fear of missing out cut both ways: in one study they could raise purchase intentions through anticipated elation, or lower them through anticipated regret over the expense.[^ch07-x4] If you can feel both, sleep on it.
+- **Expect the fear of missing out, and wait it out.** Appeals built on the fear of missing out cut both ways: in one study they could raise purchase intentions through anticipated elation, or lower them through anticipated regret over the expense.[^ch07-x5] If you can feel both, sleep on it.
+- **Ask who is trending.** "More people are switching" may refer to a small, unusual group. Ask whether the people in the trend are anything like you.
 
 **How companies and governments use it**
+
+The research on trend messages comes from public-interest appeals about meat, water and the environment. The commercial uses haven't been tested in our sources.
 
 - **Cafés and canteens.** The clearest field result is the café where a trend message doubled meatless orders, described above.[^ch07-20] It hasn't held up consistently since.
 - **Water saving.** Trends have also been studied during a drought, where a positive trend was linked with lower water use.[^ch07-20]
@@ -225,11 +239,15 @@ These are practical habits, not tested remedies:
 - **Look for the real numbers.** Students' *perceived* drinking norm predicted their own drinking far better than the *actual* norm on their campus.[^ch07-148] What you believe others do can steer you more than what they actually do.
 - **Ask one or two people privately.** A quiet "did that make sense to you?" after a meeting is a cheap way to test whether the group view is real.
 - **Notice when you're performing for others.** If you're doing something because you think others expect it, ask whether anyone actually told you so.
+- **Note your private view first.** Before a group discussion, jot down what you actually think, so you can tell later whether you changed your mind or just went quiet.
 
 **How companies and governments use it**
 
+Pluralistic ignorance has been studied mostly as a problem for health campaigns, not as a sales tool.
+
 - **Campus and public-health campaigns.** The best-known uses are social-norms campaigns telling students what most of their peers actually do, for example about drinking. They work, but only a little, according to the Cochrane review.[^ch07-149]
 - **Commerce.** We found no published study of a company deliberately using or correcting pluralistic ignorance among shoppers.
+- **Employers and schools.** Anonymous staff surveys and class polls are common ways to bring private views into the open. We found no published study in our sources testing them as a cure for pluralistic ignorance.
 - **Illustration:** a workplace could, for instance, run an anonymous survey and discover that most staff dislike an after-hours drinks culture that everyone joins because they think everyone else enjoys it. Sharing the result might change the culture faster than a policy would.
 
 **Try this:** when a group seems to agree, ask whether people are acting on what they think or on what they believe others expect. Voicing a doubt is often the quickest test; you may find you are not alone.
@@ -267,13 +285,14 @@ These are practical habits, not tested remedies:
 - **Ask people who differ from you.** Friends often share your tastes. Ask someone of a different age, background or opinion.
 - **Prefer data to empathy for predictions.** Perspective-taking made marketers project more, not less, in four studies.[^ch07-135] Surveys, sales and reviews are better guides than imagining.
 - **Beware your feed.** Online, you mostly see people who like what you like, which makes your view look more common than it is.
+- **Poll before you buy for a group.** Before buying in bulk for a party or an office, ask a few people what they actually want. A five-minute poll beats a confident guess.
 
 **How companies and governments use it**
 
 The documented cases here are about organizations fooling themselves, not customers.
 
 - **Marketing teams.** The studies of 480 managers, described above, show the risk inside companies: designing, pricing and advertising for people like themselves.[^ch07-135]
-- **Government letters.** Public agencies face the same trap: assuming that a message that seems clear and persuasive to its designers will work. In six preregistered field experiments with about a million people, varying a letter's content, design, messenger and delivery had no detectable effect on whether people filed for or claimed the EITC, a US tax credit for low-income workers.[^ch07-x5] Testing caught what intuition missed.
+- **Government letters.** Public agencies face the same trap: assuming that a message that seems clear and persuasive to its designers will work. In six preregistered field experiments with about a million people, varying a letter's content, design, messenger and delivery had no detectable effect on whether people filed for or claimed the EITC, a US tax credit for low-income workers.[^ch07-x6] Testing caught what intuition missed.
 - **Testing before launch.** Firms that test ideas on real customers, rather than trusting staff tastes, avoid this. Chapter 5 tells the story of a ride-hailing company that had not been using a well-known pricing effect until researchers tested it.
 - **Commerce aimed at shoppers.** We found no published study of a company deliberately exploiting shoppers' false consensus.
 
@@ -316,12 +335,16 @@ These are practical habits, not tested remedies:
 - **Ask what kind of agreement it is.** Is the group sharing information you lack, or just avoiding awkwardness? Only the first is a reason to change your mind.
 - **Find one ally or one dissenter.** Hearing even one different view makes it easier to hold your own. If nobody disagrees, ask yourself what a skeptic would say.
 - **Give yourself time to justify the decision.** A choice you have to explain to yourself is harder for group pressure to sway.
+- **Notice who spoke first.** In a group, the first confident opinion can set the direction for everyone else. Ask whether you're agreeing with the argument or with the order in which people spoke.
 
 **How companies and governments use it**
 
+Most of the evidence on conformity comes from the laboratory. In shopping, what we can document is mainly the staging of crowds.
+
 - **Live-stream and group shopping.** Sellers use visible comments, purchase notifications and group-buying deals to show a crowd moving together. We found no published study measuring these specific tactics.
-- **Bandwagon cues in dark patterns.** In an experiment testing manipulative website designs, "bandwagon" cues (messages implying many others had signed up) worked moderately well at getting people to sign up for a dubious service. Hidden information, trick questions and obstruction (making it hard to say no) worked better.[^ch07-x6]
-- **Faked crowds.** Planted buyers, fake live-chat activity and bought followers manufacture conformity. In the United States, the Federal Trade Commission's 2024 rule bans fake social-media indicators such as bought followers or views.[^ch07-x7] Chapter 16 covers this rule and its EU and UK counterparts.
+- **Bandwagon cues in dark patterns.** In an experiment testing manipulative website designs, "bandwagon" cues (messages implying many others had signed up) worked moderately well at getting people to sign up for a dubious service. Hidden information, trick questions and obstruction (making it hard to say no) worked better.[^ch07-x7]
+- **Faked crowds.** Planted buyers, fake live-chat activity and bought followers manufacture conformity. In the United States, the Federal Trade Commission's 2024 rule bans fake social-media indicators such as bought followers or views.[^ch07-x2] Chapter 16 covers this rule and its EU and UK counterparts.
+- **Differences between countries.** Collectivist countries show more conformity than individualist ones.[^ch07-27] That suggests group-based selling may work differently across markets, though we found no study testing it in commerce.
 
 **Try this:** before you check what others think, write down your own first judgment. If a group is unanimous and you disagree, ask whether you have information they lack, or they have information you lack.
 
@@ -362,13 +385,16 @@ These are practical habits, not tested remedies:
 - **Don't read others' refusals as proof.** Patients waiting for kidneys inferred low quality from earlier refusals and refused good kidneys themselves.[^ch07-36] Ask *why* others passed on something before you pass on it too.
 - **Slow down when choices are fast and popularity is displayed.** Strong copying seems to come from exactly that combination.[^ch07-31] A short pause lets your own information back in.
 - **Look for a signal that isn't a count.** An expert test, a detailed review or your own trial tells you something a sales ranking can't.
+- **Remember that rankings can be luck.** In the music experiment, apart from the very best and worst songs, any result was possible.[^ch07-32] A best-seller may simply have been lucky early.
 
 **How companies and governments use it**
+
+Showing genuine popularity is legitimate and often helpful. The line is crossed when the popularity is faked.
 
 - **Popularity rankings and "most popular" labels.** A restaurant chain's randomized test of a "most popular dishes" list is described above and in Chapter 16.[^ch07-33]
 - **Ranking positions.** Being placed at the top of a list is a related lever. Chapter 8 describes a travel site's experiment in which rankings changed which hotels people looked at, not what they booked once they had looked.
 - **Healthcare.** The kidney example shows that herding can happen in public systems as well as in shops: earlier refusals became a self-reinforcing chain.[^ch07-36]
-- **The pushback.** Faking popularity, with bought followers, views or reviews, is now illegal in the United States under the Federal Trade Commission's 2024 rule, and the EU and UK ban fake reviews.[^ch07-x7] Chapter 16 has the details.
+- **The pushback.** Faking popularity, with bought followers, views or reviews, is now illegal in the United States under the Federal Trade Commission's 2024 rule, and the EU and UK ban fake reviews.[^ch07-x2] Chapter 16 has the details.
 
 **Try this:** when something is popular, ask what the crowd knew that you don't, or whether they were simply following each other. Look for independent signals, like expert tests or detailed reviews, and be wary of early ratings.
 
@@ -409,8 +435,11 @@ These are practical habits, not tested remedies:
 - **Ask whether the crowd could share a bias.** Fans of a team, owners of a brand and buyers of an expensive item all have reasons to see things the same way.
 - **Trust crowds more on facts than on taste.** Pooled answers about fit and size are more reliable than pooled opinions about quality. Star ratings agreed poorly with independent quality tests.[^ch07-37]
 - **Prefer decentralized advice.** Influence improved accuracy in networks where no single person dominated.[^ch07-55] Be cautious when one loud voice sets everyone's expectations.
+- **Ask how a rating was collected.** Did people answer independently, or after seeing others' answers? A score built from people who saw each other's votes is less wise than it looks.
 
 **How companies and governments use it**
+
+Organizations mostly use crowd wisdom for forecasting. Shoppers meet it as pooled ratings and answers.
 
 - **Prediction markets.** Organizations use markets in which people trade on the likelihood of future events. A review found their forecasts were typically fairly accurate.[^ch07-56]
 - **Fit and sizing feedback.** Clothing sites pool customers' answers about whether items run small or large, and many sites host customer question-and-answer sections. We found no published study testing these features.
@@ -456,13 +485,16 @@ These are practical habits, not tested remedies:
 - **Read the text, not just the stars.** Look for specific, checkable details. Vague praise is easy to fake.
 - **Weigh reviews by how hard the product is to judge.** For a phone case, reviews are fine. For a child's car seat, look for independent safety tests.
 - **Check for a pattern of complaints.** One angry review may be bad luck. The same fault mentioned again and again is evidence.
+- **Check the reviewer, not just the review.** On many sites you can see a reviewer's other reviews. Someone who has given five stars to everything they've ever bought tells you less.
 
 **How companies and governments use it**
+
+None of this means reviews are useless. They move sales because, on average, they carry real information.[^ch07-40] The problems are at the edges: fake, paid and selectively gathered reviews.
 
 - **Restaurants and review sites.** The Yelp half-star and review-fraud studies are described above and in Chapter 16.[^ch07-39][^ch07-42]
 - **Paying for reviews.** Platforms and sellers have tried paying for reviews. The natural experiment above found that it produced more positive but lower-quality reviews, and that the new reviews clustered disproportionately on products that were already highly rated.[^ch07-x8]
 - **Displaying ratings everywhere.** Retailers put star ratings on product pages, search results and ads, because they move sales.[^ch07-40]
-- **The pushback.** The US Federal Trade Commission's 2024 rule bans fake reviews and buying reviews. In the EU, sellers must tell shoppers whether and how they check that reviews come from real customers, and the UK bans fake reviews and reviews that hide incentives.[^ch07-x7] Chapter 16 has more on these rules.
+- **The pushback.** The US Federal Trade Commission's 2024 rule bans fake reviews and buying reviews. In the EU, sellers must tell shoppers whether and how they check that reviews come from real customers, and the UK bans fake reviews and reviews that hide incentives.[^ch07-x2] Chapter 16 has more on these rules.
 
 **Try this:** check how many ratings sit behind the average; a 4.8 from 12 people is weak evidence. Where quality really matters, such as safety or durability, look for independent tests. And read the most recent and middle-rated reviews, not just the score.
 
@@ -501,12 +533,13 @@ These are practical habits, not tested remedies:
 - **Be most careful when ratings are middling.** That's when the review count sways people most, sometimes toward lower-rated options.[^ch07-44]
 - **Read a few negative reviews.** For a product with a 4.4, find out what the unhappy buyers complained about, and whether it would matter to you.
 - **Check when the reviews were written.** A big count built up over years may describe an older version of the product.
+- **Prefer detail to volume.** Ten reviews that describe how a product held up over months can tell you more than a hundred that just say "great."
 
 **How companies and governments use it**
 
 - **Rewarding buyers for feedback.** On China's Taobao marketplace, sellers could pay buyers a reward for leaving feedback. High-quality products, especially those without an established record, were the ones sellers chose to reward, and the rewards raised sales by 36%.[^ch07-x9] Here, paying for reviews worked as an honest signal of confidence, unlike the paid-review case in the previous entry.
 - **Collecting volume.** Sellers ask every buyer for a rating to build up their count. That's legitimate as long as all buyers are asked.
-- **Suppressing bad reviews.** Hiding negative reviews makes the average look better than it is. The US Federal Trade Commission's 2024 rule bans certain kinds of review suppression.[^ch07-x7]
+- **Suppressing bad reviews.** Hiding negative reviews makes the average look better than it is. The US Federal Trade Commission's 2024 rule bans certain kinds of review suppression.[^ch07-x2]
 - **Illustration:** a seller could, for instance, launch a new product page that inherits all the reviews of an older model, so the big count and high score describe something else. When you see a very large count on a brand-new item, check what it refers to.
 
 **Try this:** a high count isn't a quality score. Where you can, compare products with similar numbers of reviews. Remember that a small number of reviews makes the average unreliable in either direction, and a rating a little below perfect is not a red flag; read the negative reviews to see what actually went wrong.
@@ -548,11 +581,14 @@ These are practical habits, not tested remedies:
 - **Read what the one-star reviewers say.** Are they complaining about the product, or about delivery and customer service? Only some complaints will matter to you.
 - **Discount early ratings.** Early buyers are usually fans with different tastes from later buyers.[^ch07-51]
 - **Remember who stays.** Reviewers with moderate experiences tend to drop out of the pool over time,[^ch07-48] so a long-running product's reviews may come more and more from the extremes.
+- **Check whether reviewers were rewarded.** Paid reviews were more positive,[^ch07-x8] which adds to the tall five-star bar of the J.
 
 **How companies and governments use it**
 
+Platforms control much of the J: who gets asked for a review, when, and whether any reward is offered.
+
 - **Review requests.** Platforms send review requests after a purchase or a stay. The travel-site experiment above shows that an unpaid request makes ratings more representative.[^ch07-48]
-- **Review gating.** Some businesses ask only their happiest customers for reviews, which exaggerates the J. Regulators treat selectively soliciting or publishing reviews as a deceptive practice. The US Federal Trade Commission's 2024 rule bans certain kinds of review suppression, and in the EU, whether and how a seller checks its reviews counts as information shoppers are entitled to.[^ch07-x7]
+- **Review gating.** Some businesses ask only their happiest customers for reviews, which exaggerates the J. Regulators treat selectively soliciting or publishing reviews as a deceptive practice. The US Federal Trade Commission's 2024 rule bans certain kinds of review suppression, and in the EU, whether and how a seller checks its reviews counts as information shoppers are entitled to.[^ch07-x2]
 - **Showing the full distribution.** Many sites show the bar chart of ratings, not just the average. We found no published study of whether this changes what people buy.
 - **Platform differences.** Across 25 major platforms, those whose customers were more selective about what they reviewed had more polarized, less informative ratings.[^ch07-50]
 
@@ -595,8 +631,11 @@ These are practical habits, not tested remedies:
 - **Swap the messenger.** Ask whether you'd believe the same review or advice if it came from someone outside your group.
 - **Separate liking the group from judging the product.** A brand community can be a pleasure to belong to while selling an average product.
 - **Watch for "people like us don't buy that."** In-group pride can stop you from considering a better option from the "wrong" brand or the "wrong" country.
+- **Notice when you dismiss a product because of who buys it.** If "people like them" buy it and that's your main objection, ask whether you've looked at the product at all.
 
 **How companies and governments use it**
+
+None of the organizations below need to invent a rivalry. A shared label and a sense of belonging are often enough.
 
 - **Brand communities.** Companies build membership identities, fan clubs and "family" language, and pick spokespeople who look like their target audience. The brand studies above show why: brands that fit our groups feel closer.[^ch07-61]
 - **"People like you" norms.** Norm messages that named close group members worked better than general ones across 250 results.[^ch07-3]
@@ -638,6 +677,7 @@ These are practical habits, not tested remedies:
 - **Price the identity premium.** Compare the identity-branded version with a plain equivalent. The difference is what you're paying for the self-image.
 - **Notice when an ad seems to know who you are.** If a message feels uncannily aimed at you, it may be. That's a reason to slow down, not to trust it more.
 - **Keep your identity bigger than your purchases.** You can be a runner in old shoes.
+- **Watch for labels that flatter.** "Smart shoppers" and "discerning buyers" are labels you'd like to live up to, which can make you agree before you've thought. Decide what you need first, then see whether the label fits.
 
 **How companies and governments use it**
 
@@ -681,8 +721,11 @@ These are practical habits, not tested remedies:
 - **Check what the label means.** "Made in" can mean final assembly. If origin matters to you, look for where the parts or ingredients come from.
 - **Put a price on loyalty.** Decide how much extra you're willing to pay for local origin, and stick to that amount.
 - **Be most careful with big purchases.** That's where the effect is strongest.[^ch07-131]
+- **Notice where your loyalty applies.** If you happily buy imported coffee but feel guilty about an imported car, that's the category effect at work.[^ch07-131] Ask whether the guilt matches your values.
 
 **How companies and governments use it**
+
+Origin claims are among the simplest marketing tools there are: a flag, a map or a "proudly made in" line.
 
 - **Local roots in marketing.** Companies emphasize local roots and local jobs, and print flags and "made in" claims on packs. The meta-analysis's authors suggest this approach,[^ch07-130] but we found no published study testing a specific campaign.
 - **"Buy national" campaigns.** Governments and industry groups run campaigns urging people to buy domestic products. We found no study of their effects in our sources.
@@ -728,8 +771,11 @@ These are practical habits, not tested remedies:
 - **Imagine nobody saw it.** Would you still want this version if it were never seen in public?
 - **Notice the reference group.** Ask whose opinion you're spending for, and whether they would even notice.
 - **Watch the tier ladder.** Loyalty statuses such as "gold" and "platinum" are designed to make you feel elite. Ask whether keeping the status is worth the extra spending it takes.
+- **Separate quality from logo.** Ask which features you're paying for and which are a badge. A quiet version may offer the same quality without the loud signal.
 
 **How companies and governments use it**
+
+Status selling rarely says "buy this to impress people." It works through design: visible markers, exclusive tiers and limited access.
 
 - **Status cards.** The bank's platinum card, which sold better than an identical plain card, is described above.[^ch07-69]
 - **Loyalty tiers.** How a loyalty program is structured changes how much status members feel. Letting more people into the top tier diluted the sense of status, while adding a lower tier made the tier above it feel more elite.[^ch07-x17] Labels like "gold" and "silver" alone signalled a selective hierarchy.[^ch07-x17]
@@ -775,8 +821,11 @@ These are practical habits, not tested remedies:
 - **Discount the brag.** A friend's glowing account of a purchase is partly self-presentation. Ask what they paid and what went wrong.
 - **Notice the emotion you're feeling.** Content that makes you amused, anxious or angry is designed, or selected, to be passed on. That's a reason to check it first.
 - **Remember that being reminded isn't evidence.** A product you keep hearing about may simply be cued by everyday life,[^ch07-73] not better than the alternatives.
+- **Check before you forward.** Surprising, useful content is exactly the kind that travels.[^ch07-72] Take a minute to check that it's true before you pass it on.
 
 **How companies and governments use it**
+
+Companies can't make you share, but they can design content and products that are easy to talk about.
 
 - **Shareable ads.** In two field studies of online video ads covering 11 emotions and more than 60 ad features, positive emotions such as amusement, excitement, inspiration and warmth increased sharing. Information-focused content reduced sharing, except in risky contexts, and a prominent brand placement hurt it.[^ch07-x20] Advertisers therefore have a reason to keep the logo out of the way.
 - **Products designed to be seen.** Brands design packaging and products to be visible in use, and link them to everyday cues, as the field evidence above suggests.[^ch07-73]
@@ -820,13 +869,16 @@ These are practical habits, not tested remedies:
 - **Read the ongoing terms.** A generous sign-up bonus is a one-off. The fees, interest rate or contract length are what you'll live with.
 - **Ask about your friend's expertise.** A friend who loves their bank may never have compared it with another.
 - **Watch the tie.** Referred customers stayed longer only while their referrer remained a customer.[^ch07-76] If you find yourself staying with a provider mainly because a friend does, check whether it still suits you.
+- **Be wary of recommendation chains.** Referred customers made more referrals themselves.[^ch07-79] A product spreading through your circle may reflect the reward scheme as much as the product.
 
 **How companies and governments use it**
+
+Referral schemes are among the best-studied social tactics in business, because firms can track exactly who brought in whom.
 
 - **Banks and phone companies.** A German bank's referral program and a cellular provider's field experiment are described above.[^ch07-78][^ch07-77]
 - **Designing the reward.** Firms test how to split rewards. In a randomized experiment with more than 160,000 users, an uncertain reward for the sender increased referrals, while an uncertain reward for the recipient reduced them.[^ch07-80]
 - **Reminding referred customers.** Telling referred customers that they joined through a referral made them more likely to refer others.[^ch07-79]
-- **When referrals become reviews.** If a rewarded customer writes a public review, the reward matters legally. The UK bans reviews that conceal incentives, and the US Federal Trade Commission's 2024 rule bans buying reviews.[^ch07-x7]
+- **When referrals become reviews.** If a rewarded customer writes a public review, the reward matters legally. The UK bans reviews that conceal incentives, and the US Federal Trade Commission's 2024 rule bans buying reviews.[^ch07-x2]
 
 **Try this:** a friend's referral is real information, but the reward is an incentive. Ask whether they would recommend it unpaid. And check whether a generous sign-up bonus hides worse ongoing terms.
 
@@ -861,8 +913,9 @@ These are practical habits, not tested remedies:
 
 - **Name the gift's value.** A sample, a pen or a free consultation is usually worth very little. Say to yourself what it cost the giver.
 - **Repay in kind, if at all.** You can return a favor with a thank-you or a favor, not with a purchase.
-- **Leave before deciding.** The pull to reciprocate is strongest face to face. Take the brochure home and decide later.
+- **Leave before deciding.** Take the brochure home and decide later, away from the person who gave you something. A little distance makes it easier to judge the offer on its merits.
 - **Watch for the gift that comes first.** When a request follows soon after a gift, the order is often deliberate.
+- **Count the cost of what you're repaying.** A free consultation that leads to an expensive contract isn't a fair trade, however grateful you feel.
 
 **How companies and governments use it**
 
@@ -870,6 +923,7 @@ These are practical habits, not tested remedies:
 - **Restaurants.** In two field experiments, servers who gave diners candy with the bill received bigger tips, and tips also varied with how much candy was given and how it was offered.[^ch07-x23]
 - **Surveys.** Anyone running a mail survey, from a company to a public body, has a reason to put a small incentive in the first envelope: prepaid rewards worked and promised ones didn't.[^ch07-x21]
 - **Employers.** Paying more than the market wage as a "gift" raised effort only briefly; overall, the employer in the field experiment would have done better paying the market wage.[^ch07-x22]
+- **Timing the gift.** In a recent restaurant field experiment, a free dish at the end of the meal raised tips more than one at the start, and food gifts mattered while drink gifts did not.[^ch07-x24]
 
 **Try this:** treat a free gift as part of a sales or fundraising technique, and decide as if you hadn't received it. When you are the giver, think about how useful the present will be after it's unwrapped.
 
@@ -912,13 +966,16 @@ These are practical habits, not tested remedies:
 - **Ask what the creator actually knows.** Feeling similar to someone is not the same as their being an expert.
 - **Wait a day before buying from a stream.** Live shopping combines warmth, chat and urgency. A delay lets you judge the product on its own.
 - **Check the product elsewhere.** Look for reviews or tests from people with no connection to the creator.
+- **Notice when a channel becomes a catalogue.** If most videos feature products, the relationship may be closer to advertising than to friendship.
 
 **How companies and governments use it**
 
+Influencer marketing is one of the ways companies borrow trust. The research suggests it works less through expertise than through feeling close.[^ch07-85]
+
 - **Influencer partnerships.** Brands pay creators to feature products, and host-read podcast ads trade on the host's voice. Across 251 papers, characteristics of posts, followers and influencers drove outcomes including actual sales.[^ch07-86]
-- **Disclosure labels.** A meta-analysis of 61 papers found that disclosing sponsored content reduced brand attitudes and credibility, and increased people's recognition of advertising and their resistance to it.[^ch07-x24] Disclosure helps on average, even if it helps devoted followers less.[^ch07-84]
+- **Disclosure labels.** A meta-analysis of 61 papers found that disclosing sponsored content reduced brand attitudes and credibility, and increased people's recognition of advertising and their resistance to it.[^ch07-x25] Disclosure helps on average, even if it helps devoted followers less.[^ch07-84]
 - **Live-stream shopping.** Sellers combine a creator's chat with in-the-moment purchasing. We found no published study of its effect on sales in our sources.
-- **The rules.** Many countries require paid endorsements to be disclosed. The US Federal Trade Commission's 2024 rule also bans undisclosed insider reviews and fake social-media indicators such as bought followers.[^ch07-x7]
+- **The rules.** Many countries require paid endorsements to be disclosed. The US Federal Trade Commission's 2024 rule also bans undisclosed insider reviews and fake social-media indicators such as bought followers.[^ch07-x2]
 
 **Try this:** remember the relationship runs one way: the creator is often paid, and doesn't know you. Ask yourself whether you would buy the product if a stranger recommended it.
 
@@ -943,7 +1000,7 @@ You'll see credibility cues in "dentist recommended" claims, verified-purchase b
 
 When you're the one persuading, credibility is earned by being specific and open. Say what you know and how you know it, mention anything you stand to gain, and point to independent evidence where it exists. Studies comparing high- and low-credibility sources generally favor the credible one.[^ch07-90]
 
-When you're being persuaded, the shortcut works in reverse. A white coat, a title or a uniform is a cue, not evidence. In two field experiments, people complied more with a requester dressed as a guard than with one in ordinary clothes or a milkman's uniform, for requests such as picking up a bag or handing over a dime.[^ch07-x25] Symbols of authority alone changed behavior.
+When you're being persuaded, the shortcut works in reverse. A white coat, a title or a uniform is a cue, not evidence. In two field experiments, people complied more with a requester dressed as a guard than with one in ordinary clothes or a milkman's uniform, for requests such as picking up a bag or handing over a dime.[^ch07-x26] Symbols of authority alone changed behavior.
 
 The catch is that knowing about persuasion protects you only partly. Recognizing a sales attempt made people judge it less favorably, but it couldn't cancel persuasion.[^ch07-91]
 
@@ -955,15 +1012,18 @@ These are practical habits, not tested remedies:
 
 - **Check the expert's field.** A doctor endorsing a supplement is speaking outside their training if they're not a specialist in it.
 - **Ask who paid.** An endorsement can be sincere and paid at the same time. Knowing about the payment changes how much it should count.
-- **Check the seal.** Look up an unfamiliar badge. Consumers became skeptical of web seals that seemed unreliable or came from non-credible authorities, and that skepticism made them trust the provider less.[^ch07-x26]
-- **Spot tactics when you're not distracted.** This one has been tested: when a salesperson's ulterior motive wasn't obvious, people who were mentally busy rated the salesperson as more sincere than unbusy observers did.[^ch07-x27] Save important decisions for when you can concentrate.
+- **Check the seal.** Look up an unfamiliar badge. Consumers became skeptical of web seals that seemed unreliable or came from non-credible authorities, and that skepticism made them trust the provider less.[^ch07-x27]
+- **Spot tactics when you're not distracted.** This one has been tested: when a salesperson's ulterior motive wasn't obvious, people who were mentally busy rated the salesperson as more sincere than unbusy observers did.[^ch07-x28] Save important decisions for when you can concentrate.
+- **Look for the evidence behind the credential.** A title tells you someone could know. Ask what they actually found, and whether others in the field agree.
 
 **How companies and governments use it**
 
-- **Trust seals.** In a randomized field experiment on an online retailer's site covering 9,098 shopping sessions, showing an assurance seal increased the chance of a purchase.[^ch07-x28]
-- **Certification.** In a field experiment selling solar lamps in Senegal, third-party certification and warranties raised demand for high-quality lamps. But the signals also raised demand for low-quality lamps among the people least familiar with the product.[^ch07-x29]
+Credibility is something companies can earn, borrow or fake. Only the first two are legitimate.
+
+- **Trust seals.** In a randomized field experiment on an online retailer's site covering 9,098 shopping sessions, showing an assurance seal increased the chance of a purchase.[^ch07-x29]
+- **Certification.** In a field experiment selling solar lamps in Senegal, third-party certification and warranties raised demand for high-quality lamps. But the signals also raised demand for low-quality lamps among the people least familiar with the product.[^ch07-x30]
 - **Expert endorsements and press badges.** Companies quote professionals, awards and "as featured in" logos. Quality seals and awards beat celebrities in the meta-analysis covered in the next entry.[^ch07-93]
-- **Government messengers.** Public agencies vary who signs a letter. In the tax-credit experiments described in "Everyone Thinks Like Me," changing the messenger, along with content, design and delivery, had no detectable effect.[^ch07-x5]
+- **Government messengers.** Public agencies vary who signs a letter. In the tax-credit experiments described in "Everyone Thinks Like Me," changing the messenger, along with content, design and delivery, had no detectable effect.[^ch07-x6]
 
 **Try this:** separate the messenger from the evidence. What exactly is being claimed? Check whether the expert is speaking within their own field, and whether they are being paid.
 
@@ -984,7 +1044,7 @@ You'll see this in athletes selling sports drinks, actors fronting fragrances an
 
 **How to use this in daily life**
 
-The match-up idea is useful whenever you choose someone to speak for a cause. If your school needs volunteers for a science fair, a scientist parent will usually persuade better than a famous one with no link to science. The best messenger is the one whose image fits the message.
+The match-up idea is useful whenever you choose someone to speak for a cause. If your school needs volunteers for a science fair, a scientist parent will usually persuade better than a famous one with no link to science. The best messenger is the one whose image fits the message. If you're choosing a speaker for a club event or a fundraiser, ask what the audience will think the speaker knows about the topic. That's the fit that matters.
 
 It also helps you read endorsements. Celebrities did worse, on average, than quality seals, awards or endorsements from other brands.[^ch07-93] So when you're weighing a product, an independent award usually tells you more than a famous face.
 
@@ -1000,8 +1060,11 @@ These are practical habits, not tested remedies:
 - **Ask whether they're paid.** A famous face is usually there because of a contract, not because of a test.
 - **Watch for borrowed glory.** Sales rose with each major achievement by an endorsing athlete.[^ch07-94] That rise came from the athlete's success, not from anything about the product.
 - **Look for a seal or a test instead.** If the product has none, ask why a famous face was chosen instead.
+- **Notice the halo spreading.** If you like a star, you may like what they endorse. Ask whether you'd rate the product the same with an unknown face beside it.
 
 **How companies and governments use it**
+
+Celebrity endorsement is expensive, so firms and investors watch closely whether it pays.
 
 - **Athlete deals.** Signing an athlete was associated with rising sales, both absolutely and relative to competitors, and sales and stock returns jumped with each major win, with diminishing returns over time.[^ch07-94]
 - **Investors.** The announcement of a celebrity contract had, on average, a positive effect on the company's stock returns.[^ch07-95]
@@ -1048,11 +1111,14 @@ These are practical habits, not tested remedies:
 - **Look at the evidence first.** Read the reviews, credentials or specifications before you look at photos.
 - **Ask whether appearance is relevant.** For a hair product, a model's hair is at least on topic. For a laptop, it isn't.
 - **Follow your own eyes.** Notice where an ad's model is looking. It may be steering your attention, as the next section explains.
+- **Look for buyers' own photos.** If a product is shown on a model, look for photos and descriptions from ordinary buyers before deciding how it will look on you.
 
 **How companies and governments use it**
 
+Attractiveness is one of the oldest tools in advertising, and the evidence suggests it works best when it fits the product.[^ch07-92]
+
 - **Attractive models and spokespeople.** These are standard in fashion and beauty advertising. In one ad experiment, attitudes and purchase intentions changed with an endorser's attractiveness.[^ch07-107]
-- **Where the model looks.** In an eye-tracking study, when a model in a print ad looked at the product, readers spent longer looking at the product, the brand logo and the rest of the ad.[^ch07-x30] Chapter 4 covers this effect in more depth.
+- **Where the model looks.** In an eye-tracking study, when a model in a print ad looked at the product, readers spent longer looking at the product, the brand logo and the rest of the ad.[^ch07-x31] Chapter 4 covers this effect in more depth.
 - **Influencers.** Attractiveness is not always an asset. In a meta-analysis of influencer marketing, an influencer's physical attractiveness had a negative effect on attitudes.[^ch07-85]
 - **Product imagery.** Marketplaces and shops choose attractive imagery for product pages. We found no published study in our sources measuring its effect on sales.
 
@@ -1092,14 +1158,16 @@ These are practical habits, not tested remedies:
 - **Ask "where did I hear that?"** When a claim feels familiar, try to remember its source before you rely on it.
 - **Write down sources for decisions.** If you're researching a big purchase, keep links or notes. Your memory will separate the claim from the site.
 - **Be wary of claims you once rejected.** If something you dismissed now seems plausible, check whether any new evidence has arrived, or only time.
-- **Learn the tricks in advance.** This one has been tested: short "prebunking" videos that explain common manipulation techniques helped people recognize them, including in a field study on YouTube.[^ch07-x31] The protection fades, though: resistance from this kind of training decayed after about two weeks.[^ch07-x32]
+- **Learn the tricks in advance.** This one has been tested: short "prebunking" videos that explain common manipulation techniques helped people recognize them, including in a field study on YouTube.[^ch07-x32] The protection fades, though: resistance from this kind of training decayed after about two weeks.[^ch07-x33]
+- **Be wary of claims that feel true because they're familiar.** Hearing a claim again can make it feel truer (Chapter 1 covers this). Ask whether you have evidence, or only repetition.
 
 **How companies and governments use it**
 
 - **Advertising over time.** A study in a modern advertising setting supported the sleeper effect.[^ch07-99] That suggests a skeptical first reaction to an ad isn't always the end of its influence.
 - **Attack and comparative ads.** Political and comparative ads that seem unfair at first may stick later. We found no study in our sources testing this in commerce.
-- **Prebunking campaigns.** Researchers ran short inoculation videos as YouTube ads. They improved people's recognition of manipulation techniques and the quality of their sharing decisions, across the political spectrum.[^ch07-x31]
+- **Prebunking campaigns.** Researchers ran short inoculation videos as YouTube ads. They improved people's recognition of manipulation techniques and the quality of their sharing decisions, across the political spectrum.[^ch07-x32]
 - **Corrections.** The sleeper effect matters for misinformation: discredited claims can regain influence. Corrections work better when they are memorable and tied to the claim.
+- **When the warning comes.** The effect is strongest when a discounting cue comes after the message rather than before.[^ch07-97] For anyone issuing corrections, the practical lesson is to make the warning as memorable as the claim.
 
 **Try this:** when a claim comes back to you, ask where you first heard it. For claims you might rely on later, save the link or note the source at the time.
 
@@ -1126,7 +1194,7 @@ Gentle mirroring is part of how people bond, and it can help in honest ways. Whe
 
 The research has a clear warning about overdoing it. Subtle mimicry increased liking, but strong mimicry reduced liking and trust. Once people noticed they were being mimicked, liking and trust fell whatever the level.[^ch07-102] Mirroring as a technique tends to fail as soon as it becomes visible.
 
-A related effect is the warmth we feel toward people who share trivial things with us. People who believed they shared a birthday, a first name or similar fingerprints with a requester were more likely to agree to a request.[^ch07-x33] It feels like a connection, but it's usually a coincidence.
+A related effect is the warmth we feel toward people who share trivial things with us. People who believed they shared a birthday, a first name or similar fingerprints with a requester were more likely to agree to a request.[^ch07-x34] It feels like a connection, but it's usually a coincidence.
 
 In your own reactions, notice the feeling of "we just clicked." It may be real. It may also be a well-trained salesperson.
 
@@ -1137,12 +1205,15 @@ These are practical habits, not tested remedies:
 - **Separate rapport from the offer.** After a warm conversation, ask whether the product would look as good if a cold, efficient person had sold it.
 - **Treat coincidences as coincidences.** A shared birthday or home town tells you nothing about the price.
 - **Notice mirroring when it happens.** If someone echoes your words and posture closely, it may be deliberate. Awareness seems to cancel the effect.[^ch07-102]
-- **Decide when you're not busy.** When a salesperson's motive wasn't obvious, mentally busy people rated them as more sincere than unbusy observers did.[^ch07-x27] Long, chatty sales conversations keep you busy.
+- **Decide when you're not busy.** When a salesperson's motive wasn't obvious, mentally busy people rated them as more sincere than unbusy observers did.[^ch07-x28] Long, chatty sales conversations keep you busy.
+- **Watch for scripted similarity.** "Oh, I'm from there too!" may be true. But if a salesperson finds something in common with every customer, it's a technique.
 
 **How companies and governments use it**
 
+Mirroring works best when it's invisible, which makes it hard to study in real shops. Most of the evidence comes from experiments.
+
 - **Sales training.** Salespeople and support staff are trained to mirror customers' language. We found no published study in our sources measuring its effect on real sales.
-- **Shared-birthday sales.** In experiments set in a sales context, a shared birthday or birthplace with the salesperson led to more favorable attitudes and higher purchase intentions. The effect could vanish or reverse when people's need for connection was reduced, and it depended on how the salesperson behaved.[^ch07-x34]
+- **Shared-birthday sales.** In experiments set in a sales context, a shared birthday or birthplace with the salesperson led to more favorable attitudes and higher purchase intentions. The effect could vanish or reverse when people's need for connection was reduced, and it depended on how the salesperson behaved.[^ch07-x35]
 - **Products in the conversation.** Being mimicked made people more prosocial, which raised their preference for products presented during the interaction.[^ch07-101]
 - **Chat scripts.** Customer-service chats that echo your words use the same idea. We found no published study testing them.
 
@@ -1179,14 +1250,17 @@ These are practical habits, not tested remedies:
 
 - **Judge price changes on the numbers.** Ask how much more you're paying and whether competitors charge the same, not whether the brand seems nice.
 - **Remember the bot is software.** A chatbot with a name and a smile has no more ability to help you than one without. If you need a person, ask for one.
-- **Notice when "human" framing makes you trust a machine.** This one has been tested: making an algorithm seem more humanlike, or making a task seem more objective, increased people's reliance on it.[^ch07-x35] Ask what the recommendation is based on.
+- **Notice when "human" framing makes you trust a machine.** This one has been tested: making an algorithm seem more humanlike, or making a task seem more objective, increased people's reliance on it.[^ch07-x36] Ask what the recommendation is based on.
 - **Separate the mascot from the product.** A lovable character is a design choice. It says nothing about quality.
+- **Ask who is speaking.** When a mascot or app "apologizes" or "thanks" you, a company wrote the words. Judge what the company does, not what its character says.
 
 **How companies and governments use it**
 
+Giving products a face is an old design idea. The newer question is what happens when the face can talk back.
+
 - **Car fronts, mascots and characters.** Companies design product "faces" and brand characters. People's evaluations depended on how well a product's features fitted the human image it called up.[^ch07-124]
 - **Chatbots in complaints.** The field data and experiments described above show the risk of giving complaint-handling bots a human persona.[^ch07-128]
-- **Framing algorithms.** In lab studies with over 1,400 participants and online field studies with over 56,000, people trusted and used algorithms less for tasks they saw as subjective. Making the task seem more objective, or the algorithm more humanlike, increased reliance.[^ch07-x35] Chapter 13 covers trust in algorithms.
+- **Framing algorithms.** In lab studies with over 1,400 participants and online field studies with over 56,000, people trusted and used algorithms less for tasks they saw as subjective. Making the task seem more objective, or the algorithm more humanlike, increased reliance.[^ch07-x36] Chapter 13 covers trust in algorithms.
 - **Service robots.** Whether humanlike robots made people more willing to use them depended on the type of robot and service.[^ch07-127]
 
 **Try this:** remember that a friendly mascot or bot is a design choice, not a relationship. Judge price changes on the numbers, not on whether the brand "seems" nice.
@@ -1225,12 +1299,15 @@ These are practical habits, not tested remedies:
 - **Move complex decisions somewhere quiet.** Take the leaflet home, or come back when the shop is empty.
 - **Treat "people viewing now" counters as design.** They're meant to create a sense of audience and urgency. The number may be real or not; either way, it isn't about your needs.
 - **Remember that others are busy.** Shoppers near you are thinking about their own lists. The next entry, on the spotlight effect, shows how much we overestimate being noticed.
-- **Learn the common designs.** In one study of popular mobile apps, most users did not recognize manipulative design patterns, but they did better once they were told about them.[^ch07-x36]
+- **Learn the common designs.** In one study of popular mobile apps, most users did not recognize manipulative design patterns, but they did better once they were told about them.[^ch07-x37]
+- **Shop for awkward items when it suits you.** If an audience makes you rush or buy the wrong thing, choose a quiet time or another channel. Your comfort is a reasonable thing to plan for.
 
 **How companies and governments use it**
 
+Some of these uses rely on real audiences, others on simulated ones.
+
 - **Audience counters.** Shopping sites show how many people are looking at an item. A large crawl of shopping websites found pressure-based designs widespread; see Chapter 16.
-- **Manipulative design in apps.** In a study of 240 popular mobile apps, 95% contained one or more manipulative design patterns, with at least seven types per app on average.[^ch07-x36]
+- **Manipulative design in apps.** In a study of 240 popular mobile apps, 95% contained one or more manipulative design patterns, with at least seven types per app on average.[^ch07-x37]
 - **Eye images on signs.** Shops and public authorities put eyes on anti-theft and anti-litter signs. That's the use the evidence supports best, though modestly.[^ch07-112]
 - **Self-checkouts.** By removing the audience, self-checkouts make awkward purchases easier. We found no published study in our sources measuring this.
 - **Shops and strangers.** In two field experiments, strangers who weren't interacting with shoppers still affected their emotions and how they presented themselves.[^ch07-111]
@@ -1272,12 +1349,15 @@ These are practical habits, not tested remedies:
 - **Ask a friend.** One honest outside view is better than an hour of worrying.
 - **Wait before fixing a "flaw."** If you still want the product a week after the embarrassing moment, it may be worth buying. If not, the urge was the spotlight.
 - **Remember the observer's view.** Observers can imagine being in your shoes, which softens their judgments.[^ch07-138]
+- **Notice when an ad makes you self-conscious.** If an ad's main message is "people are looking at you," ask whether that's true, or whether the ad is relying on how much we overestimate being noticed.
 
 **How companies and governments use it**
 
 - **No commerce study.** We found no published study of companies using the spotlight effect, and no study testing it in shopping.
 - **A plausible link.** Marketing that plays on self-consciousness, such as ads suggesting that others notice your skin, hair or clothes, may draw on it. That connection is speculative.
+- **Self-checkouts and online shopping.** Buying awkward items without an audience is easier online or at a self-checkout. Whether people choose these channels because of the spotlight effect hasn't been studied in our sources.
 - **Illustration:** an ad could, for instance, show a crowded room turning to stare at a small stain on someone's shirt, then offer a stain remover. The real room, the research suggests, would mostly not have noticed.
+- **Embarrassment at the till.** The lab finding that people overestimate how harshly others judge their blunders[^ch07-138] hasn't been tested in shops, but it suggests that much checkout embarrassment is self-inflicted.
 
 **Try this:** before you buy something to fix a flaw you think others notice, ask a friend whether they have ever noticed it. Remember that most people are busy thinking about themselves.
 
@@ -1300,11 +1380,11 @@ You'll recognize the everyday version: working harder when the boss walks past, 
 
 **How to use this in daily life**
 
-The famous Hawthorne story is mostly myth, but a related and better-tested effect is useful: being asked about something can change what you do. Across 116 tests, asking people about their intentions or asking them to predict their own behavior had a small positive effect on what they later did.[^ch07-x37] If you want to start a habit, ask yourself a concrete question ("Will I walk to work on Tuesday?") and answer it.
+The famous Hawthorne story is mostly myth, but a related and better-tested effect is useful: being asked about something can change what you do. Across 116 tests, asking people about their intentions or asking them to predict their own behavior had a small positive effect on what they later did.[^ch07-x38] If you want to start a habit, ask yourself a concrete question ("Will I walk to work on Tuesday?") and answer it.
 
-Keeping a record can work similarly. Measuring your spending or your sleep makes it more noticeable. Just don't expect the boost to last forever without some other change.
+Keeping a record can work similarly. Measuring your spending or your sleep makes it more noticeable. Just don't expect the boost to last forever without some other change. If you're tracking a family goal, such as screen time, share the measurement openly so that everyone knows it's happening; hidden measurement can feel like surveillance.
 
-The catch is size. In the more carefully controlled studies, the question-behavior effect was smaller.[^ch07-x38] Treat it as a small nudge.
+The catch is size. In the more carefully controlled studies, the question-behavior effect was smaller.[^ch07-x39] Treat it as a small nudge.
 
 In your own reactions, notice whether you behave differently when you know you're being observed or measured. Most of us do, a little.
 
@@ -1316,11 +1396,14 @@ These are practical habits, not tested remedies:
 - **Ask whether the gains lasted.** A scheme that works only while the researchers are present isn't the same as one that works.
 - **Notice surveys that steer you.** A satisfaction survey or "how likely are you to…?" question may be measuring you and nudging you at the same time.
 - **Be skeptical of tidy stories.** The Hawthorne lighting story was retold for decades, and the data didn't show it.[^ch07-159]
+- **Wait for the novelty to wear off.** A new app, routine or scheme often gets a burst of attention. Judge it a few months later.
 
 **How companies and governments use it**
 
-- **Customer satisfaction surveys.** In a field experiment with bank customers, simply measuring satisfaction changed purchasing, defection, product use and profitability, with effects that grew for months and persisted a year later.[^ch07-x39] Firms surveying customers may be changing them.
-- **Intention questions.** Pre-purchase quizzes and "how likely are you to…?" questions can work as soft nudges, given the meta-analytic evidence above.[^ch07-x37]
+Measurement is rarely neutral. When a company asks you a question, it may be gathering data and nudging you at the same time.
+
+- **Customer satisfaction surveys.** In a field experiment with bank customers, simply measuring satisfaction changed purchasing, defection, product use and profitability, with effects that grew for months and persisted a year later.[^ch07-x40] Firms surveying customers may be changing them.
+- **Intention questions.** Pre-purchase quizzes and "how likely are you to…?" questions can work as soft nudges, given the meta-analytic evidence above.[^ch07-x38]
 - **Research trials.** In public-health and applied research, the idea that baseline questionnaires change behavior has inconsistent support.[^ch07-160]
 - **Workplace trials.** We found no study in our sources of the Hawthorne effect in commerce. When a company reports dramatic results from a pilot, ask how it was measured.
 
@@ -1359,12 +1442,16 @@ These are practical habits, not tested remedies:
 - **Name a person for shared jobs.** A joint complaint, a shared bill or a group gift goes more smoothly when one person is responsible.
 - **Look behind group totals.** A team's result may hide one person doing most of the work. Before giving credit or blame, find out who did what.
 - **Ask whether the task matters to you.** If it doesn't, loafing is likely. Either find a reason it matters, or say honestly that you can't help.
+- **Make contributions visible when you organize.** When individual contributions can be evaluated, loafing falls.[^ch07-139] If you run a collection or a group task, find a way to show who took part, even without showing amounts.
 
 **How companies and governments use it**
+
+Social loafing is mostly studied at work and in school. In commerce, it shows up less as a sales tactic than as a management problem.
 
 - **Team targets.** Employers make individual contributions visible within team targets, in line with the meta-analysis's finding that evaluating each person's contribution reduces loafing.[^ch07-139] We found no published study in our sources measuring a commercial outcome.
 - **Classrooms.** Peer evaluation during group projects is a tested remedy.[^ch07-141]
 - **Shared collections.** The office envelope in this entry's opening is closely related to conditional cooperation, covered in "I'll Chip In If You Do."
+- **Shared bills and accounts.** Household subscriptions and shared bills are classic settings where nobody's share is visible. We found no study of loafing in these settings.
 - **Illustration:** a shared online grocery order for a house could, for instance, show each person's items and payment, so nobody quietly lets others cover them.
 
 **Try this:** in group tasks, agree who does what, so that contributions are visible. If you are relying on a group to act, for example to sort out a shared bill or a joint complaint, name one person who is responsible.
@@ -1399,15 +1486,19 @@ In your own reactions, notice the glance around to see what others are doing. Th
 These are practical habits, not tested remedies:
 
 - **Ask "if not me, who?"** When you see a problem, assume you might be the only one who'll act.
-- **Don't take others' calm as information.** Other bystanders may be waiting for you, just as you're waiting for them.
+- **Don't take others' calm as information.** Other bystanders may be waiting for you, just as you're waiting for them. In the intercom experiment, the presence of others slowed down reporting.[^ch07-142]
 - **Report faults even if others probably have.** A dangerous product, a broken step in a shop or a scam message: one more report costs little.
 - **Make requests specific.** "Can you, Sam, call the plumber today?" gets a better response than "can someone sort this?"
+- **Don't assume the shop knows.** A broken freezer, a wrong price or a hazard in an aisle may have been seen by many people and reported by none. Tell someone.
 
 **How companies and governments use it**
+
+The bystander effect has been studied in emergencies and public conflicts, not in shops.
 
 - **No commerce study.** We found no published study of companies using or countering the bystander effect.
 - **Public spaces.** The CCTV study of public conflicts above is the strongest real-world evidence, and it's reassuring.[^ch07-144]
 - **Illustration:** a shop could, for instance, put a sign beside a spillage that says "Please tell a member of staff" rather than relying on shoppers to assume someone has. Or a building could name a specific person to call in an emergency, rather than "the management."
+- **Dangerous situations.** The bystander effect was weaker in dangerous emergencies, where other bystanders can also provide physical support.[^ch07-143] Workplaces that name who does what in an emergency use a related idea; we found no study of that practice in our sources.
 
 **Try this:** if you need help in a crowd, point to one specific person and ask them directly. If you see a problem, assume nobody has acted yet.
 
@@ -1446,13 +1537,17 @@ These are practical habits, not tested remedies:
 - **Ask whether they're paid to say it.** An endorser's enthusiasm is part of the job. Treat it as an ad, not as a personal opinion.
 - **Delay the verdict.** One encounter is a small sample. If you'll deal with the person again, wait for more evidence.
 - **Aim complaints at the system.** Ask what the company could change, not what's wrong with the person in front of you.
+- **Read several reviews about staff.** An angry review about rude service may describe a chaotic night, not a bad business. Look for a pattern before you decide.
 
 **How companies and governments use it**
+
+Correspondence bias is a habit of observers, so organizations meet it mostly through how customers read their staff and spokespeople.
 
 - **No commerce study.** We found no published study testing correspondence bias directly in shopping.
 - **Paid endorsements.** It is plausible, though untested in our sources, that audiences read endorsements as personal preference. Disclosure rules exist partly so that viewers know the situation behind the praise; see "The One-Sided Friendship."
 - **Service scripts.** Companies give staff strict scripts. Customers who blame the person rather than the script may be misjudging both.
 - **Illustration:** a company could, for instance, train staff to say "the system only lets me offer this" when a customer is angry. That shifts the blame to the situation, rightly or not.
+- **Reviews of staff.** Review sites are full of verdicts about individual employees. We found no study of how much these reflect the situation rather than the person.
 
 **Try this:** before judging someone, ask what pressures, rules or scripts they might be under. And when an endorser or salesperson enthuses, remember that saying so is their job.
 
@@ -1491,12 +1586,13 @@ These are practical habits, not tested remedies:
 - **Compare with your alternative, not with the other side's gain.** Ask whether the deal is better than what you'd have without it.
 - **Look for the reason behind a price.** A price that seems unfair may have a reason, and one that seems fair may not.
 - **Notice when fairness is used against you.** "We're just being fair" can be a sales line. Check the numbers behind the claim.
+- **Expect others to care about fairness too.** If you're buying from a friend or haggling with a tradesperson, a lowball offer may be refused even when accepting would help them.[^ch07-154]
 
 **How companies and governments use it**
 
-- **Prices people see as unfair.** In a large field test, customers asked to pay a premium for larger sizes saw it as unfair and bought less, and gross profits fell by 6% to 8%.[^ch07-x40] Chapter 5 covers price fairness in more depth.
+- **Prices people see as unfair.** In a large field test, customers asked to pay a premium for larger sizes saw it as unfair and bought less, and gross profits fell by 6% to 8%.[^ch07-x41] Chapter 5 covers price fairness in more depth.
 - **Humanized brands.** Price rises seemed more unfair when the brand felt like a person; see "The Product With a Face."[^ch07-125]
-- **Hidden fees.** In the United States, the Federal Trade Commission's rule on unfair or deceptive fees requires the total price, including mandatory fees, to be shown up front for live-event tickets and short-term lodging.[^ch07-x41]
+- **Hidden fees.** In the United States, the Federal Trade Commission's rule on unfair or deceptive fees requires the total price, including mandatory fees, to be shown up front for live-event tickets and short-term lodging.[^ch07-x42]
 - **Punishing free riders.** In group games, people paid to punish those who didn't contribute, and cooperation was then maintained.[^ch07-153] The next entry shows how fundraisers use the cooperative side of this.
 
 **Try this:** when you reject an offer on principle, pause to check whether you are hurting only yourself. And in a negotiation, explain *why* a split is fair; fairness is a powerful argument.
@@ -1520,11 +1616,11 @@ You'll meet conditional cooperation in tip jars, crowdfunding pages showing how 
 
 Conditional cooperation is a reason to make good contributions visible. In a shared house, a club or a neighborhood scheme, people chip in more when they can see that others do. A simple chart of who has done the washing-up, or a note thanking the people who helped, can keep things going.
 
-It also tells you how to ask. If you're raising money for a school trip or a friend's fundraiser, mentioning a real, generous earlier gift can raise what others give. On public radio, telling callers about a high previous contribution raised gifts by 12% on average, without reducing their future giving.[^ch07-156] Make sure the example is genuine and believable: implausibly large figures stopped working.[^ch07-157]
+It also tells you how to ask. If you're raising money for a school trip or a friend's fundraiser, mentioning a real, generous earlier gift can raise what others give, as the public-radio experiments above showed, especially among first-time donors.[^ch07-156] Make sure the example is genuine and believable: implausibly large figures stopped working.[^ch07-157]
 
 There's a catch. Cooperation decays when cooperators see others free ride.[^ch07-155] One person visibly not contributing can drag everyone down, so deal with it early and kindly.
 
-Low starting points can help too. Adding "even a penny will help" to a door-to-door charity request increased how often people gave, without changing the size of their gifts.[^ch07-x42]
+Low starting points can help too. In the original door-to-door studies, adding "even a penny will help" to a door-to-door charity request increased how often people gave, without changing the size of their gifts.[^ch07-x43]
 
 In your own reactions, notice how a full tip jar makes you more likely to tip.
 
@@ -1534,15 +1630,18 @@ These are practical habits, not tested remedies:
 
 - **Set your own amount first.** Decide what you can afford and how much you care before you see what "others gave."
 - **Check suggested amounts.** Pre-selected donation buttons are design choices, not evidence of what others gave.
-- **Ask whether the example is real.** A quoted "typical gift" may be a real figure or a chosen one.
+- **Ask whether the example is real.** A quoted "typical gift" may be a real figure or a chosen one. Figures too extreme to believe were ignored in field experiments,[^ch07-157] but a high, believable one still pulled gifts up.[^ch07-156]
 - **Don't let others' free riding decide for you.** If you value the cause, your gift matters whatever others do.
+- **Check where the money goes.** On some donation pages, part of what you pay goes to the platform, and default amounts can raise that part.[^ch07-x44] Look before you click.
 
 **How companies and governments use it**
 
+Fundraisers have tested this effect in real campaigns, which is rarer than it should be for the effects in this chapter.
+
 - **Public radio and charities.** The public-radio experiments above are the clearest real-world test.[^ch07-156]
-- **Default donation amounts.** In a large randomized field experiment on a donation platform, default amounts strongly shaped what each person gave, yet total donations were unaffected. The defaults did raise the optional contribution to the platform itself.[^ch07-x43] Chapter 8 covers defaults.
+- **Default donation amounts.** In a large randomized field experiment on a donation platform, default amounts strongly shaped what each person gave, yet total donations were unaffected. The defaults did raise the optional contribution to the platform itself.[^ch07-x44] Chapter 8 covers defaults.
 - **Crowdfunding.** Crowdfunding pages show how many people have already backed a project. We found no published study in our sources measuring this feature.
-- **Small asks.** Charities use "even a penny helps" and round-up prompts. A meta-analysis found that the "penny" phrase raised the number of people who gave; average gifts were smaller, but totals were similar.[^ch07-x44] Chapter 6 covers this technique.
+- **Small asks.** Charities use "even a penny helps" and round-up prompts. A meta-analysis found that the "penny" phrase raised the number of people who gave; average gifts were smaller, but totals were similar.[^ch07-x45] Chapter 6 covers this technique.
 
 **Try this:** when a fundraiser tells you what "others gave," decide your own amount first, based on what you can afford and how much you care about the cause. If a "typical" gift is quoted, ask whether it is real.
 
@@ -1567,11 +1666,11 @@ You'll see this in "1% of every purchase" pledges, pink-ribbon versions of every
 
 If you want your shopping to help a cause, the research suggests being deliberate about it. Cause promotions move attitudes more than behavior,[^ch07-120] and the typical donation in supermarket promotions was a few percent of the price.[^ch07-122] Giving directly to a cause you care about will usually do more good than buying a product to give.
 
-Giving can make you feel good, but probably less than the headlines claim. In three large registered replications, spending money on others raised happiness in some versions, but the differences were small.[^ch07-x45] Enjoy the glow; don't count on it.
+Giving can make you feel good, but probably less than the headlines claim. In three large registered replications, spending money on others raised happiness in some versions, but the differences were small.[^ch07-x46] Enjoy the glow; don't count on it.
 
 If you're the one running a fundraiser, such as a school bake sale linked to a charity, say clearly how much goes to the cause. The most important factor for behavior in the meta-analysis was how visually prominent the donation was.[^ch07-120]
 
-The catch is the halo. Charitable acts unrelated to a company's business made people think its products performed better, even when they could try the products directly, unless the giving seemed self-interested.[^ch07-x46]
+The catch is the halo. Charitable acts unrelated to a company's business made people think its products performed better, even when they could try the products directly, unless the giving seemed self-interested.[^ch07-x47]
 
 In your own reactions, notice the small glow as you reach for the charity pack. It can quietly decide the purchase for you.
 
@@ -1580,16 +1679,17 @@ In your own reactions, notice the small glow as you reach for the charity pack. 
 These are practical habits, not tested remedies:
 
 - **Find the number.** How much goes to the cause, per item or in total? "A portion of proceeds" could be almost nothing.
-- **Judge the product separately.** This one has a tested reason behind it: corporate giving made products seem to perform better.[^ch07-x46] Ask whether you'd buy this product without the cause attached.
+- **Judge the product separately.** This one has a tested reason behind it: corporate giving made products seem to perform better.[^ch07-x47] Ask whether you'd buy this product without the cause attached.
 - **Compare with giving directly.** Work out what you'd give the charity if you bought the cheaper product and donated the difference.
 - **Don't let the good deed justify the purchase.** A donation doesn't make an unneeded product needed.
+- **Watch for the glow that excuses.** Some research suggests a good deed can make us feel licensed to indulge afterwards, though the evidence is mixed (Chapter 12). Notice if a charity purchase is followed by a splurge.
 
 **How companies and governments use it**
 
 - **Supermarket promotions.** The 63 real promotions described above lifted weekly sales by 4.9% on average, more for category leaders and cheaper brands.[^ch07-122]
-- **Pay what you want, for charity.** In a field experiment with 113,047 participants, letting people pay what they wanted for a souvenir photo, with part of the payment going to charity, was substantially more profitable than either a fixed price or a charity component alone.[^ch07-x47]
+- **Pay what you want, for charity.** In a field experiment with 113,047 participants, letting people pay what they wanted for a souvenir photo, with part of the payment going to charity, was substantially more profitable than either a fixed price or a charity component alone.[^ch07-x48]
 - **Checkout requests.** An opera house's very frequent donation requests briefly reduced ticket purchases by non-donors, without changing total revenue.[^ch07-123]
-- **Corporate giving.** Companies give to causes unrelated to their products, which can make the products seem better, as above.[^ch07-x46]
+- **Corporate giving.** Companies give to causes unrelated to their products, which can make the products seem better, as above.[^ch07-x47]
 - **The rules.** Many places regulate charity-linked promotions. Vague claims deserve a second look.
 
 **Try this:** check how much actually goes to the cause; a few percent of the price is typical. If you care about the cause, consider giving to it directly instead. And don't let a donation justify buying something you didn't need.
@@ -1782,12 +1882,12 @@ Before you follow the crowd, run through these questions:
 [^ch07-159]: Levitt, S. D., & List, J. A. (2011). Was There Really a Hawthorne Effect at the Hawthorne Plant? An Analysis of the Original Illumination Experiments. American Economic Journal: Applied Economics, 3(1), 224–238. https://doi.org/10.1257/app.3.1.224
 [^ch07-160]: McCambridge, J., Butor-Bhavsar, K., Witton, J., & Elbourne, D. (2011). Can Research Assessments Themselves Cause Bias in Behaviour Change Trials? A Systematic Review of Evidence from Solomon 4-Group Studies. PLoS ONE, 6(10), e25223. https://doi.org/10.1371/journal.pone.0025223
 [^ch07-x1]: Schultz, P. W., Messina, A., Tronu, G., Limas, E. F., Gupta, R., & Estrada, M. (2016). Personalized normative feedback and the moderating role of personal norms: A field experiment to reduce residential water consumption. Environment and Behavior, 48(5), 686–710. https://doi.org/10.1177/0013916514553835
-[^ch07-x2]: Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychological Bulletin, 125(6), 627–668. https://doi.org/10.1037/0033-2909.125.6.627
-[^ch07-x3]: Chu, T. H., Liu, D., & Gan, H. (2026). Should Ads Be Assertive? A Meta-Analytic Review of the Effects of Assertive Language on Perceived Freedom Threat, State Reactance, and Persuasion Outcomes. Journal of Advertising, 1–20. https://doi.org/10.1080/00913367.2026.2725644
-[^ch07-x4]: Good, M. C., & Hyman, M. R. (2021). Direct and indirect effects of fear‐of‐missing‐out appeals on purchase likelihood. Journal of Consumer Behaviour, 20(3), 564–576. https://doi.org/10.1002/cb.1885
-[^ch07-x5]: Linos, E., Prohofsky, A., Ramesh, A., Rothstein, J., & Unrath, M. (2022). Can Nudges Increase Take-Up of the EITC? Evidence from Multiple Field Experiments. American Economic Journal: Economic Policy, 14(4), 432–452. https://doi.org/10.1257/pol.20200603
-[^ch07-x6]: Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006
-[^ch07-x7]: Federal Trade Commission, Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465, 89 FR 68034 (2024), https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials; Directive (EU) 2019/2161, OJ L 328, 18.12.2019, https://eur-lex.europa.eu/eli/dir/2019/2161/oj; Digital Markets, Competition and Consumers Act 2024 (c. 13), Sch. 20 para 13, https://www.legislation.gov.uk/ukpga/2024/13/contents
+[^ch07-x2]: Federal Trade Commission, Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465, 89 FR 68034 (2024), https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials; Directive (EU) 2019/2161, OJ L 328, 18.12.2019, https://eur-lex.europa.eu/eli/dir/2019/2161/oj; Digital Markets, Competition and Consumers Act 2024 (c. 13), Sch. 20 para 13, https://www.legislation.gov.uk/ukpga/2024/13/contents
+[^ch07-x3]: Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychological Bulletin, 125(6), 627–668. https://doi.org/10.1037/0033-2909.125.6.627
+[^ch07-x4]: Chu, T. H., Liu, D., & Gan, H. (2026). Should Ads Be Assertive? A Meta-Analytic Review of the Effects of Assertive Language on Perceived Freedom Threat, State Reactance, and Persuasion Outcomes. Journal of Advertising, 1–20. https://doi.org/10.1080/00913367.2026.2725644
+[^ch07-x5]: Good, M. C., & Hyman, M. R. (2021). Direct and indirect effects of fear‐of‐missing‐out appeals on purchase likelihood. Journal of Consumer Behaviour, 20(3), 564–576. https://doi.org/10.1002/cb.1885
+[^ch07-x6]: Linos, E., Prohofsky, A., Ramesh, A., Rothstein, J., & Unrath, M. (2022). Can Nudges Increase Take-Up of the EITC? Evidence from Multiple Field Experiments. American Economic Journal: Economic Policy, 14(4), 432–452. https://doi.org/10.1257/pol.20200603
+[^ch07-x7]: Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006
 [^ch07-x8]: Khern-am-nuai, W., Kannan, K., & Ghasemkhani, H. (2018). Extrinsic versus Intrinsic Rewards for Contributing Reviews in an Online Platform. Information Systems Research, 29(4), 871–892. https://doi.org/10.1287/isre.2017.0750
 [^ch07-x9]: Li, L. (., Tadelis, S., & Zhou, X. (2020). Buying reputation as a signal of quality: Evidence from an online marketplace. The RAND Journal of Economics, 51(4), 965–988. https://doi.org/10.1111/1756-2171.12346
 [^ch07-x10]: Linos, E., Reddy, V., & Rothstein, J. (2024). Demystifying college costs: how nudges can and can't help. Behavioural Public Policy, 8(3), 497–518. https://doi.org/10.1017/bpp.2022.1
@@ -1804,27 +1904,28 @@ Before you follow the crowd, run through these questions:
 [^ch07-x21]: Church, A. H. (1993). Estimating the Effect of Incentives on Mail Survey Response Rates: A Meta-Analysis. Public Opinion Quarterly, 57(1), 62. https://doi.org/10.1086/269355
 [^ch07-x22]: Gneezy, U., & List, J. A. (2006). Putting Behavioral Economics to Work: Testing for Gift Exchange in Labor Markets Using Field Experiments. Econometrica, 74(5), 1365–1384. https://doi.org/10.1111/j.1468-0262.2006.00707.x
 [^ch07-x23]: Strohmetz, D. B., Rind, B., Fisher, R., & Lynn, M. (2002). Sweetening the Till: The Use of Candy to Increase Restaurant Tipping. Journal of Applied Social Psychology, 32(2), 300–309. https://doi.org/10.1111/j.1559-1816.2002.tb00216.x
-[^ch07-x24]: Eisend, M., van Reijmersdal, E. A., Boerman, S. C., & Tarrahi, F. (2020). A Meta-Analysis of the Effects of Disclosing Sponsored Content. Journal of Advertising, 49(3), 344–366. https://doi.org/10.1080/00913367.2020.1765909
-[^ch07-x25]: Bickman, L. (1974). The Social Power of a Uniform. Journal of Applied Social Psychology, 4(1), 47–61. https://doi.org/10.1111/j.1559-1816.1974.tb02599.x
-[^ch07-x26]: Lins, S., Greulich, M., Löbbers, J., Benlian, A., & Sunyaev, A. (2024). Why so skeptical? Investigating the emergence and consequences of consumer skepticism toward web seals. Information & Management, 61(2), 103920. https://doi.org/10.1016/j.im.2024.103920
-[^ch07-x27]: Campbell, M. C., & Kirmani, A. (2000). Consumers' Use of Persuasion Knowledge: The Effects of Accessibility and Cognitive Capacity on Perceptions of an Influence Agent. Journal of Consumer Research, 27(1), 69–83. https://doi.org/10.1086/314309
-[^ch07-x28]: Özpolat, K., Gao, G. (., Jank, W., & Viswanathan, S. (2013). Research Note—The Value of Third-Party Assurance Seals in Online Retailing: An Empirical Investigation. Information Systems Research, 24(4), 1100–1111. https://doi.org/10.1287/isre.2013.0489
-[^ch07-x29]: Coville, A., Graff Zivin, J., Reichert, A., & Reitmann, A.-K. (2025). Quality signaling and demand for renewable energy technology: Evidence from a randomized field experiment. Journal of Development Economics, 176, 103514. https://doi.org/10.1016/j.jdeveco.2025.103514
-[^ch07-x30]: Hutton, S. B., & Nolte, S. (2011). The effect of gaze cues on attention to print advertisements. Applied Cognitive Psychology, 25(6), 887–892. https://doi.org/10.1002/acp.1763
-[^ch07-x31]: Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S., & Lewandowsky, S. (2022). Psychological inoculation improves resilience against misinformation on social media. Science Advances, 8(34). https://doi.org/10.1126/sciadv.abo6254
-[^ch07-x32]: Banas, J. A., & Rains, S. A. (2010). A Meta-Analysis of Research on Inoculation Theory. Communication Monographs, 77(3), 281–311. https://doi.org/10.1080/03637751003758193
-[^ch07-x33]: Burger, J. M., Messian, N., Patel, S., del Prado, A., & Anderson, C. (2004). What a Coincidence! The Effects of Incidental Similarity on Compliance. Personality and Social Psychology Bulletin, 30(1), 35–43. https://doi.org/10.1177/0146167203258838
-[^ch07-x34]: Jiang, L., Hoegg, J., Dahl, D. W., & Chattopadhyay, A. (2010). The Persuasive Role of Incidental Similarity on Attitudes and Purchase Intentions in a Sales Context. Journal of Consumer Research, 36(5), 778–791. https://doi.org/10.1086/605364
-[^ch07-x35]: Castelo, N., Bos, M. W., & Lehmann, D. R. (2019). Task-Dependent Algorithm Aversion. Journal of Marketing Research, 56(5), 809–825. https://doi.org/10.1177/0022243719851788
-[^ch07-x36]: Geronimo, L. D., Braz, L., Fregnan, E., Palomba, F., & Bacchelli, A. (2020). UI Dark Patterns and Where to Find Them. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–14. https://doi.org/10.1145/3313831.3376600
-[^ch07-x37]: Wood, C., Conner, M., Miles, E., Sandberg, T., Taylor, N., Godin, G., & Sheeran, P. (2016). The Impact of Asking Intention or Self-Prediction Questions on Subsequent Behavior. Personality and Social Psychology Review, 20(3), 245–268. https://doi.org/10.1177/1088868315592334
-[^ch07-x38]: Wilding, S., Conner, M., Sandberg, T., Prestwich, A., Lawton, R., Wood, C., Miles, E., Godin, G., & Sheeran, P. (2016). The question-behaviour effect: A theoretical and methodological review and meta-analysis. European Review of Social Psychology, 27(1), 196–230. https://doi.org/10.1080/10463283.2016.1245940
-[^ch07-x39]: Dholakia, U. M., & Morwitz, V. G. (2002). The Scope and Persistence of Mere-Measurement Effects: Evidence from a Field Study of Customer Satisfaction Measurement. Journal of Consumer Research, 29(2), 159–167. https://doi.org/10.1086/341568
-[^ch07-x40]: Anderson, E. T., & Simester, D. I. (2008). Research Note—Does Demand Fall When Customers Perceive That Prices Are Unfair? The Case of Premium Pricing for Large Sizes. Marketing Science, 27(3), 492–500. https://doi.org/10.1287/mksc.1070.0323
-[^ch07-x41]: Federal Trade Commission, Trade Regulation Rule on Unfair or Deceptive Fees, 16 CFR Part 464, 90 FR 2066 (2025), https://www.federalregister.gov/documents/2025/01/10/2024-30293/trade-regulation-rule-on-unfair-or-deceptive-fees
-[^ch07-x42]: Cialdini, R. B., & Schroeder, D. A. (1976). Increasing compliance by legitimizing paltry contributions: When even a penny helps. Journal of Personality and Social Psychology, 34(4), 599–604. https://doi.org/10.1037/0022-3514.34.4.599
-[^ch07-x43]: Altmann, S., Falk, A., Heidhues, P., Jayaraman, R., & Teirlinck, M. (2019). Defaults and Donations: Evidence from a Field Experiment. The Review of Economics and Statistics, 101(5), 808–826. https://doi.org/10.1162/rest_a_00774
-[^ch07-x44]: Bolkan, S., & Rains, S. A. (2017). The Legitimization of Paltry Contributions as a Compliance-Gaining Technique: A Meta-Analysis Testing Three Explanations. Communication Research, 44(7), 976–996. https://doi.org/10.1177/0093650215602308
-[^ch07-x45]: Aknin, L. B., Dunn, E. W., Proulx, J., Lok, I., & Norton, M. I. (2020). Does spending money on others promote happiness?: A registered replication report.. Journal of Personality and Social Psychology, 119(2), e15–e26. https://doi.org/10.1037/pspa0000191
-[^ch07-x46]: Chernev, A., & Blair, S. (2015). Doing Well by Doing Good: The Benevolent Halo of Corporate Social Responsibility. Journal of Consumer Research, 41(6), 1412–1425. https://doi.org/10.1086/680089
-[^ch07-x47]: Gneezy, A., Gneezy, U., Nelson, L. D., & Brown, A. (2010). Shared Social Responsibility: A Field Experiment in Pay-What-You-Want Pricing and Charitable Giving. Science, 329(5989), 325–327. https://doi.org/10.1126/science.1186744
+[^ch07-x24]: Malcman, M., Rosenboim, M., Azar, O. H., & Shavit, T. (2026). The impact of gifts on tips and time spent in restaurants: A field experiment. Journal of Economic Psychology, 117, 102938. https://doi.org/10.1016/j.joep.2026.102938
+[^ch07-x25]: Eisend, M., van Reijmersdal, E. A., Boerman, S. C., & Tarrahi, F. (2020). A Meta-Analysis of the Effects of Disclosing Sponsored Content. Journal of Advertising, 49(3), 344–366. https://doi.org/10.1080/00913367.2020.1765909
+[^ch07-x26]: Bickman, L. (1974). The Social Power of a Uniform. Journal of Applied Social Psychology, 4(1), 47–61. https://doi.org/10.1111/j.1559-1816.1974.tb02599.x
+[^ch07-x27]: Lins, S., Greulich, M., Löbbers, J., Benlian, A., & Sunyaev, A. (2024). Why so skeptical? Investigating the emergence and consequences of consumer skepticism toward web seals. Information & Management, 61(2), 103920. https://doi.org/10.1016/j.im.2024.103920
+[^ch07-x28]: Campbell, M. C., & Kirmani, A. (2000). Consumers' Use of Persuasion Knowledge: The Effects of Accessibility and Cognitive Capacity on Perceptions of an Influence Agent. Journal of Consumer Research, 27(1), 69–83. https://doi.org/10.1086/314309
+[^ch07-x29]: Özpolat, K., Gao, G. (., Jank, W., & Viswanathan, S. (2013). Research Note—The Value of Third-Party Assurance Seals in Online Retailing: An Empirical Investigation. Information Systems Research, 24(4), 1100–1111. https://doi.org/10.1287/isre.2013.0489
+[^ch07-x30]: Coville, A., Graff Zivin, J., Reichert, A., & Reitmann, A.-K. (2025). Quality signaling and demand for renewable energy technology: Evidence from a randomized field experiment. Journal of Development Economics, 176, 103514. https://doi.org/10.1016/j.jdeveco.2025.103514
+[^ch07-x31]: Hutton, S. B., & Nolte, S. (2011). The effect of gaze cues on attention to print advertisements. Applied Cognitive Psychology, 25(6), 887–892. https://doi.org/10.1002/acp.1763
+[^ch07-x32]: Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S., & Lewandowsky, S. (2022). Psychological inoculation improves resilience against misinformation on social media. Science Advances, 8(34). https://doi.org/10.1126/sciadv.abo6254
+[^ch07-x33]: Banas, J. A., & Rains, S. A. (2010). A Meta-Analysis of Research on Inoculation Theory. Communication Monographs, 77(3), 281–311. https://doi.org/10.1080/03637751003758193
+[^ch07-x34]: Burger, J. M., Messian, N., Patel, S., del Prado, A., & Anderson, C. (2004). What a Coincidence! The Effects of Incidental Similarity on Compliance. Personality and Social Psychology Bulletin, 30(1), 35–43. https://doi.org/10.1177/0146167203258838
+[^ch07-x35]: Jiang, L., Hoegg, J., Dahl, D. W., & Chattopadhyay, A. (2010). The Persuasive Role of Incidental Similarity on Attitudes and Purchase Intentions in a Sales Context. Journal of Consumer Research, 36(5), 778–791. https://doi.org/10.1086/605364
+[^ch07-x36]: Castelo, N., Bos, M. W., & Lehmann, D. R. (2019). Task-Dependent Algorithm Aversion. Journal of Marketing Research, 56(5), 809–825. https://doi.org/10.1177/0022243719851788
+[^ch07-x37]: Geronimo, L. D., Braz, L., Fregnan, E., Palomba, F., & Bacchelli, A. (2020). UI Dark Patterns and Where to Find Them. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–14. https://doi.org/10.1145/3313831.3376600
+[^ch07-x38]: Wood, C., Conner, M., Miles, E., Sandberg, T., Taylor, N., Godin, G., & Sheeran, P. (2016). The Impact of Asking Intention or Self-Prediction Questions on Subsequent Behavior. Personality and Social Psychology Review, 20(3), 245–268. https://doi.org/10.1177/1088868315592334
+[^ch07-x39]: Wilding, S., Conner, M., Sandberg, T., Prestwich, A., Lawton, R., Wood, C., Miles, E., Godin, G., & Sheeran, P. (2016). The question-behaviour effect: A theoretical and methodological review and meta-analysis. European Review of Social Psychology, 27(1), 196–230. https://doi.org/10.1080/10463283.2016.1245940
+[^ch07-x40]: Dholakia, U. M., & Morwitz, V. G. (2002). The Scope and Persistence of Mere-Measurement Effects: Evidence from a Field Study of Customer Satisfaction Measurement. Journal of Consumer Research, 29(2), 159–167. https://doi.org/10.1086/341568
+[^ch07-x41]: Anderson, E. T., & Simester, D. I. (2008). Research Note—Does Demand Fall When Customers Perceive That Prices Are Unfair? The Case of Premium Pricing for Large Sizes. Marketing Science, 27(3), 492–500. https://doi.org/10.1287/mksc.1070.0323
+[^ch07-x42]: Federal Trade Commission, Trade Regulation Rule on Unfair or Deceptive Fees, 16 CFR Part 464, 90 FR 2066 (2025), https://www.federalregister.gov/documents/2025/01/10/2024-30293/trade-regulation-rule-on-unfair-or-deceptive-fees
+[^ch07-x43]: Cialdini, R. B., & Schroeder, D. A. (1976). Increasing compliance by legitimizing paltry contributions: When even a penny helps. Journal of Personality and Social Psychology, 34(4), 599–604. https://doi.org/10.1037/0022-3514.34.4.599
+[^ch07-x44]: Altmann, S., Falk, A., Heidhues, P., Jayaraman, R., & Teirlinck, M. (2019). Defaults and Donations: Evidence from a Field Experiment. The Review of Economics and Statistics, 101(5), 808–826. https://doi.org/10.1162/rest_a_00774
+[^ch07-x45]: Bolkan, S., & Rains, S. A. (2017). The Legitimization of Paltry Contributions as a Compliance-Gaining Technique: A Meta-Analysis Testing Three Explanations. Communication Research, 44(7), 976–996. https://doi.org/10.1177/0093650215602308
+[^ch07-x46]: Aknin, L. B., Dunn, E. W., Proulx, J., Lok, I., & Norton, M. I. (2020). Does spending money on others promote happiness?: A registered replication report.. Journal of Personality and Social Psychology, 119(2), e15–e26. https://doi.org/10.1037/pspa0000191
+[^ch07-x47]: Chernev, A., & Blair, S. (2015). Doing Well by Doing Good: The Benevolent Halo of Corporate Social Responsibility. Journal of Consumer Research, 41(6), 1412–1425. https://doi.org/10.1086/680089
+[^ch07-x48]: Gneezy, A., Gneezy, U., Nelson, L. D., & Brown, A. (2010). Shared Social Responsibility: A Field Experiment in Pay-What-You-Want Pricing and Charitable Giving. Science, 329(5989), 325–327. https://doi.org/10.1126/science.1186744
