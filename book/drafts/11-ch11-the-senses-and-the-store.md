@@ -50,10 +50,10 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Few businesses publish their atmosphere experiments, so named examples are scarce. Here is what the sources do show.
+We found few published atmosphere experiments from named businesses. Here is what the sources do show.
 
-- **Designing the whole setting.** Bitner's framework was written to help businesses use their physical surroundings to meet their marketing goals and their goals as organizations, including how staff feel and work.[^ch11-1] Choosing music, scent, lighting and color to fit a brand, and testing changes against sales or time spent in the store, are common practices.
-- **Experiments in working businesses.** Several of this chapter's key studies were run inside real ones: a supermarket and a restaurant (The Tempo Trick), a wine shop (Music That Matches) and stores scented with cookies (Scent Marketing).
+- **Designing the whole setting.** Bitner's framework was written to help businesses use their physical surroundings to meet their marketing goals and their goals as organizations, including how staff feel and work.[^ch11-1] Choosing music, scent, lighting and color to fit a brand, and testing changes against sales or time spent in the store, are the main ways businesses apply it.
+- **Experiments in working businesses.** Several of this chapter's key studies were run inside real ones: a supermarket and a restaurant (The Tempo Trick), a shop's wine display (Music That Matches) and real stores where an indulgent food scent was tested (Scent Marketing).
 - **Public health.** The clearest public-sector interest is in store layout rather than mood: moving fruit and vegetables to the entrance of supermarkets, covered in The Long Way Round below and in Chapter 8.
 - **The limits.** None of our sources reports a law aimed at store music or scent. The main check on big promises is the evidence itself, which varies too much from study to study for anyone to guarantee a given lift.[^ch11-2]
 
@@ -467,7 +467,7 @@ These practices are mostly untested; one draws on field data:
 
 **How companies and governments use it**
 
-- **Destination items at the back.** Placing everyday necessities to lengthen the path, and promotions off the main route, are standard practice.
+- **Destination items at the back.** Stores can place everyday necessities so that shoppers walk further to reach them, and put promotions off the main route. We found no published test of that particular layout; the evidence is that longer paths raise unplanned spending.[^ch11-29]
 - **Coupons that send you on a detour.** The field experiment with phone coupons, described above, showed that a coupon for a far-off item raised unplanned spending.[^ch11-29]
 - **Healthier layouts.** Researchers have used the same mechanism in reverse. The supermarket trial above raised fruit and vegetable sales and lowered sweet sales in stores at three months (see Chapter 8).[^ch11-x1]
 - **Canteens.** In a hospital canteen, raising the share of healthy snacks to 75% increased healthy choices, but changing which shelf they sat on made no significant difference.[^ch11-x3]

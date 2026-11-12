@@ -112,7 +112,7 @@ You'll see this in loyalty and onboarding progress bars, and in apps and course 
 
 **How to use this in daily life**
 
-You can use the smaller number on yourself. Early in a goal, count what you've done: "three runs this month." Near the end, count what's left: "two chapters to go." If you're raising money for a club or a school trip, the same switch may help: "We've raised £300!" at the start, "Just £200 to go!" near the end.
+You can use the smaller number on yourself. Early in a goal, count what you've done: "three runs this month." Near the end, count what's left: "two chapters to go." If you're raising money for a club or a school trip, the same switch may help: "We've raised $300!" at the start, "Just $200 to go!" near the end.
 
 Treat it as something to try rather than a rule. Other experiments found the framing mattered mainly at the halfway point, and only for people thinking about the big picture.[^ch12-9] There's also a real backfire. People who wanted a goal to *last*, such as a pleasant course or a book they loved, slowed down when shown the smaller number.[^ch12-8] So don't use it on things you want to savor.
 
@@ -776,7 +776,7 @@ These are practical habits, not tested remedies:
 - **Loyalty apps and brand communities.** Gamified loyalty apps with levels and quests, leaderboards in brand communities, and spin-to-win and scratch-card promotions are the commercial uses. The evidence for sales and loyalty is thinner than for health and learning, and gamified loyalty programs produced uneven motivation across stages rather than a steady climb.[^ch12-10]
 - **Dark patterns in apps.** In a study of 240 popular mobile apps, 95% contained one or more dark patterns, with at least seven types per app on average.[^ch12-x13] Not every game feature is a dark pattern, but game layers can hide them.
 - **Workplaces.** *Illustration:* an employer could, for instance, run a step challenge with team leaderboards. We found no published study in our sources measuring one.
-- **Health programs.** The best evidence for gamification comes from health and exercise trials, including health apps where game features produced slight improvements over plain versions.[^ch12-71] We found no study in our sources of a government-run gamified program.
+- **Health programs.** Some of the strongest evidence for gamification comes from health and exercise trials, including health apps where game features produced slight improvements over plain versions.[^ch12-71] We found no study in our sources of a government-run gamified program.
 - **Where it blurs.** In commerce, gamification can blend into variable-reward and loot-box mechanics, which some countries regulate; see Appendix B.
 
 **Try this:** use the game features that serve your own goals, like exercise or learning, and ignore the ones that only serve the app's engagement figures.
