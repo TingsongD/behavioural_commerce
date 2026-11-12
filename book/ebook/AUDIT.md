@@ -81,3 +81,96 @@ None of the errors found was invented content, a wrong sample size, a changed cu
 5. **PER-02 verdict.** "Studies show these patterns reliably in lab experiments" is borderline for grade B. It matches the manuscript's "well-established in lab experiments", so I left it.
 6. **US English.** EMO-16 uses "crisps"; the US term is "chips".
 7. **SOC-81.** "Thought about half the people would notice it" describes the embarrassing-shirt condition in the manuscript. The draft puts it right after "flattering or potentially embarrassing". Consider saying which shirt.
+
+## Audit of practical sections (2026-11-12)
+
+### Method
+
+- **Rules applied:** `book/EXPANSION.md` and `book/STYLE.md`, with the chapter 16 model entry ("The Brain's 'You're Out of Step' Signal") as the benchmark.
+- **Deep check (Part 1):** for each sampled entry I read the three new blocks ("How to use this in daily life", "Keeping it from clouding your judgment", "How companies and governments use it"). For every footnote I looked up the study in `book/manuscript/*.md` by its full reference text and compared each claim and number with the manuscript summary, or with `verified_findings` in `data/ethics.json`. For each named company, brand, agency or place I checked that the source names it. Where a draft relied on a ‡ item, I ran `python3 scripts/oa.py check <DOI>` and read the abstract. Regulation statements were compared with the `verified-primary-source` items and their `reader_summary` lines.
+- **Footnotes:** a script compared every new-label definition (`[^chNN-xN]`) in chapters 01–14 with every manuscript footnote line and every ethics.json `apa` string, character for character.
+- **Whole-book scan (Part 2):** a regex scan of the new blocks in chapters 01–14 for prevalence and authority phrasings ("familiar", "common/standard practice", "many firms/retailers/shops", "routinely", "widely", "often use", "everywhere", "best-known", "most common", "increasingly", "studies/research show(s)" without a footnote) and for about 150 brand and organization names. I checked each hit against the manuscript.
+- **Fixes:** minimal edits only (correct, hedge or delete); no footnote labels were added or removed. Chapters 15–17 were not touched. `python3 scripts/check_draft.py book/drafts/0*.md book/drafts/1[0-4]*.md` reports 0 problems after the edits.
+
+### Sample
+
+28 entries, 2 per chapter for chapters 01–14 (the list set by the commissioning editor). Together they contain about 510 sentences in the new blocks, 224 footnote markers (155 distinct labels, 63 of them new `-x` labels) and about 300 checkable factual claims (findings, numbers, descriptions of practice, legal statements).
+
+### Results
+
+| Chapter | Entry | Verdict | Issue |
+|---|---|---|---|
+| 01 | HEU-17 Easy feels true | fixed | The EITC study was described as covering "a million **people**"; the manuscript says 1 million **households**, all non-filers. Corrected and scope added. The bullet heading "Simpler **government** letters" and "Public agencies have tested…" attributed the letters to agencies the source doesn't name; renamed "Simpler letters for public programs". Deleted the unsourced "readable fonts… are standard practice". |
+| 01 | HEU-20 Power of "because" | fixed | "Shops **often** give reasons for…" (unsourced prevalence) changed to "may give". The Luguri claim matches ethics.json. |
+| 02 | HEU-62 Healthy must mean boring | OK | See judgment calls 4 and 5 (the "taste-first marketing" bullet; an interpretive clause on ch02-79). |
+| 02 | HEU-60 Touched by others | fixed | Three claims were stated as fact without a source: open-box items "are discounted **because** buyers feel they've been handled"; condition reports "counter" contamination; the instinct "explains" children's views of hand-me-downs. All three hedged. |
+| 03 | VAL-60 Smallest debt first | fixed | **Invented findings.** The "Ignore the minimum" bullet said the 248-person survey found the minimum "strongly correlated" with payments and that showing it "lowered repayments". The manuscript gives only the design of Stewart (2009) and the anchoring explanation. Rewritten from the manuscript: the minimum is the most prominent number and acts as an anchor (ch03-x43); repayments anchored on it are lower and cost more interest (ch03-x44, Sakaguchi). |
+| 03 | VAL-05 Sticking with what we've got | fixed | "Automatic enrollment is the **best-known** public use" (unsourced, and the 401(k) case is an employer) changed to workplace pensions plus the existing ch03-24 citation. "Will be used far more" hedged. The EU Art. 22 and FTC click-to-cancel statements match ethics.json. |
+| 04 | ATT-19 Hearing your own name | fixed | "One of the few cues that **reliably** cuts through" contradicted the 34.6% re-test; changed to "can". Hedged the unsourced "people tune it out". Changed "among the **best-tested** tools" to "tested at scale". Deleted the causal "That is why so many marketing emails now greet you by name". |
+| 04 | ATT-20 It's all about me | fixed | "One of the most reliable memory aids there is" changed to "a well-established memory aid". "Tailoring… is **widespread**" changed to "has been tested". Numbers match (57 studies, 58,454 people; 3.5 million; 40%/50%). |
+| 05 | PRC-28 Price fairness | fixed | "Rises blamed on higher costs are judged very differently from ones that seem to exploit a shortage… and helps" is the classic survey claim that this entry's own verdict says "still needs checking"; it isn't in Xia et al. Rewritten to what ch05-90 supports. Deleted "which is where pricing decisions draw the most anger" (not in Campbell et al.). The 6–8% and payday-pricing claims match the sources. |
+| 05 | PRC-05 Thrill of the deal | OK | "You saved" messages and deal-led sales events are listed uses in the manuscript; the daily-deal and bundle claims match. |
+| 06 | CMP-05 Even a penny helps | fixed | "**Consistently** raises" is grade-A wording; changed to "in the original experiments and later meta-analyses… raised". "Which is **exactly** what the research tests" overclaimed: "round up" and "Every little helps" weren't tested. Hedged. The Altmann and opera-house (Adena & Huck) numbers match. |
+| 06 | INF-06 Scarcity | fixed | "These are **everywhere** online" (unsourced) changed to "Shops use…". The urgency and Luguri claims match. The fake-scarcity law line is a general statement, which STYLE.md allows. |
+| 07 | SOC-17 One-sided friendship | OK | ‡ sources (Tukachinsky, Breves, Nadroo, Pan) are used as the manuscript summarizes them. The FTC statement matches the reader_summary. See judgment call 6. |
+| 07 | SOC-07 Power of stars | fixed | "Retailers put star ratings on product pages, search results **and ads, because** they move sales" was unsourced; reworded to the meta-analytic link (ch07-40). The "clustered on highly rated products" clause comes from the ‡ Khern-am-nuai abstract, checked with oa.py: OK. FTC/EU/UK statements match. |
+| 08 | CHO-04 Hassle factor | fixed | "Nobody set out to screen people out" asserted intent the source doesn't address; reworded to the manuscript's congestion channel. Hedged "Businesses mostly… public services often…". The 6/11/18% and 1.4-point figures match. |
+| 08 | CHO-03 Make me choose | fixed | "Active choice is **popular with public bodies because**…" (unsourced) cut to the mechanism. Hedged "that's often a sign". The 28 points, EU Art. 22 and GDPR wording match. |
+| 09 | TIM-06 Psychology of waiting | fixed | The anger line cited Taylor (1994) for "not knowing why or how long", but Taylor's finding is about provider control and unfilled time; and "can calm you as much as the wait ending" was unsourced. Rewritten to Taylor's finding. "City of Boston" isn't in the manuscript, but the ‡ abstract (oa.py check, 10.1287/msom.2020.0877) names it: OK. The 22.2%/19.2% and 60%/38%/13-month figures match. |
+| 09 | TIM-03 Deadline effect | fixed | "'By Friday' **tends to** beat…" was an untested claim stated as a finding; hedged. Mathur, Luguri, Ladeira, the EU 30-day rule and FTC statements all match. |
+| 10 | EMO-06 Fired up and sharing | OK | New York Times, YouTube and 22,632 are all in the sources. |
+| 10 | EMO-60 Shopping to feel whole | fixed | "Only the first one actually closes the gap" goes beyond Mandel et al.'s typology; changed to "tackles the gap itself". "Indonesian bank that markets platinum credit cards to high-income customers" isn't in the manuscript but is verbatim in the ‡ Bursztyn abstract (oa.py check): OK. |
+| 11 | SEN-10 The long way round | fixed | "Placing everyday necessities to lengthen the path… are **standard practice**" (and see audit judgment call 1 on trade-book lore) replaced by a hedged line that says no published test of that layout exists, plus the Hui et al. citation. The Vogel, Rozin and van Kleef numbers match. |
+| 11 | SEN-01 Store atmosphere | fixed | The draft called North et al.'s study "a **wine shop**" (it was a wine display in a shop) and Biswas & Szocs "stores **scented with cookies**" (indulgent-scent studies partly run in stores). Corrected. Hedged "Few businesses publish…" and "are common practices". |
+| 12 | MOT-19 Turning life into a game | fixed | "**The best** evidence for gamification comes from health" changed to "Some of the strongest". 240 apps / 95% / seven types matches ethics.json. |
+| 12 | MOT-03 Focus on the smaller number | fixed | Style only: "£300 / £200" changed to "$300 / $200" for US English. Claims match Koo & Fishbach, Wiebenga & Fennis, Kluger & DeNisi and Villar et al. |
+| 13 | TRU-01 Putting your money where your mouth is | fixed | Three overstatements of signaling theory: "are the ones people believe", "a signal persuades… because people assume", and "**increasingly** illegal". All hedged. Taobao, eBay and Senegal are named in the sources; FTC/EU/UK statements match. |
+| 13 | TRU-11 Trusting the machine | fixed | "A simple formula or app **often** does better than gut feel" changed to "can". Castelo, Burton, Dargnies, Tucker and Crolic match. |
+| 14 | RET-03 Sticking with what you've got | fixed | Hedged "often smaller than they feel" (an untested bullet stated as fact). The 401(k), 28-point, fresh-start, Handel and Ascarza claims match. |
+| 14 | RET-60 Double jeopardy | fixed | "A lesson drawn **widely** in this literature" changed to "an implication drawn in this literature" (the manuscript's words). "Firms can't escape it by switching to a different loyalty measure" overgeneralized Dawes et al.'s single spend-per-buyer result; narrowed. |
+
+**Totals:** 4 OK, 24 fixed, 0 needs-author. Most fixes are one-clause hedges. The substantive ones are VAL-60, PRC-28, TIM-06, HEU-17 and SEN-01.
+
+### Error rates (sample)
+
+| Measure | Checked | Errors | Rate |
+|---|---|---|---|
+| Factual claims (findings, numbers, practice descriptions, legal statements) | ~300 | 40 unsupported or overstated. **7 substantive:** invented Stewart findings (VAL-60), the unverified cost/shortage claim (PRC-28), the misattributed Taylor finding (TIM-06), people vs households in the EITC study (HEU-17), the unsourced "government" attribution (HEU-17), the wine-shop and cookie-store descriptions (SEN-01), and "reliably" against a 34.6% result (ATT-19). **33 unsourced generalizations** ("often", "standard practice", "best-known", causal "that is why", intent). | ~13% overall; ~2.3% substantive |
+| Named real companies, brands, agencies, places and government actions | 19 (FTC ×5, EU rules ×6, UK DMCC ×2, Taobao, eBay, Yelp, YouTube, *New York Times*, City of Boston, Indonesian bank, Senegal) | 1 unsourced attribution ("government letters / public agencies", HEU-17). Boston and the Indonesian bank are sourced only through ‡ abstracts (oa.py-checked). | ~5% |
+| New footnote definitions in the sample | 63 (55 research, 8 regulation) | 0 not verbatim. The 55 research definitions match a manuscript footnote line or an ethics.json `apa` exactly. The 8 regulation definitions follow the ch16-x11 style and cite only instruments marked `verified-primary-source`. | 0% |
+| New footnote definitions, whole of chapters 01–14 | 488 | 0 wrong. 441 match a manuscript footnote line or `apa` exactly. 46 are regulation-style, built from verified-primary-source items (FR/OJ/legislation.gov.uk citations, all present in ethics.json). 1 (ch08-x1, Reeck et al.) is copied verbatim from the Appendix D bibliography line rather than a footnote line. | 0% |
+| Regulation statements in the sample | 13 | 0 mismatches with `reader_summary` or the instrument text | 0% |
+| "Illustration:" items | 9 in the sample; all in chapters 01–14 grep-checked | 0 imply a real event (every one uses "could…" or "hypothetical") | 0% |
+
+### Part 2: whole-book scan (chapters 01–14, new blocks only)
+
+The scan returned 189 hits. Most were benign: "unfamiliar" or "familiarity", existence statements followed by "we found no study", or sourced names. Every brand or organization name the scan found is named in the manuscript or a checked ‡ abstract: Amazon, Lyft, Expedia, Opower, Facebook (the A/B tests), Pepsi and Coke, eBay and eBay Motors, Taobao, YouTube, Yelp, *New York Times*, Boston (the condo study and the city app), Senegal and Indonesia. No unsourced brand was found.
+
+Fixed or softened (beyond the sample):
+
+| Chapter | Hit | Change |
+|---|---|---|
+| 01 | "'Was' prices… are the **most common** commercial anchors" | "everyday commercial anchors" |
+| 01 | Identical logo "is a **standard way**" | "is one way" |
+| 02 | "**Many firms** under-promise and over-deliver…" | Attributed to the research notes, "we found no study naming a firm" |
+| 02 | Self-deprecating ads "**are common**"; going off a band "**is common**" | "Some ads…"; recast as a conditional |
+| 03 | "That's one reason **many shops** let you pick products up" | "may be one reason shops…" |
+| 04 | "**Many firms** invest in visual polish"; image-led ads "are **standard practice**. The research shows why"; "Ending on a high is **common practice**" | "Firms can…"; "Businesses use… The research suggests why this can work"; "Businesses try to end on a high" |
+| 05 | Reference prices "one of the **most regulated** corners… **because** the research shows"; wine-scanner studies "**often used** to sell neuromarketing"; "**most common** 'free'"; "Mental accounting is **so familiar** that much of it is built in"; "**among the most common** framings"; BNPL "**increasingly** regulated"; "**best-known** case" of a charity test; "Discount stores… and **many retailers** use 9-endings"; "**Boutiques and upmarket restaurants** favor whole numbers" | Each hedged or cut back to the manuscript's listed use ("Sellers use 99-endings to signal value", etc.) |
+| 06 | "That reward is **why ratings appear everywhere**"; endorsements "**increasingly** illegal" | "helps explain why sellers display ratings"; "now illegal in several places" |
+| 07 | "The best-known use is **a utility's energy report** that added a smiley face" (SOC-02) | **Factual fix.** Schultz et al. (2007) was a researchers' field experiment, not a utility's report. Also changed "the **industry's** best-known fix" (SOC-03) and "The best-known uses are…" |
+| 08 | "Defaults are the **signature tool** of government nudge units, and **one of the most common** in business" | "Defaults are used both by governments and by businesses." |
+| 09, 10, 13 | "**increasingly** regulated", "Rules **increasingly** require", "Governments **increasingly** force" | "regulated in some places", "Some rules now require", "Some governments now require" (the FTC and UK specifics that follow are verified-primary-source) |
+
+Left as they are (sourced as practices, wording only): the chapter 11 "is a common practice" / "standard practice" bullets (tempo, themed playlists, red tags, lighting, open displays, packaging sounds, queues, elongated packs, product photography, food photography). Each matches a "How businesses use it" line in the ch11 manuscript, and none names a firm. See judgment call 2.
+
+### Judgment calls for the author
+
+1. **‡ abstracts as the only source for names.** "City of Boston" (TIM-06, ch09-x13) and "an Indonesian bank" (EMO-60, ch10-x12) aren't in the manuscript. They come from abstracts I checked with `oa.py`, which EXPANSION.md allows. Kept. Consider adding these details to the manuscript so the next fact-checker doesn't have to re-run the check.
+2. **Prevalence words over listed practices.** Many "How companies… use it" bullets turn a manuscript "How businesses use it" line into "X is common/standard practice". The practice is sourced; its prevalence isn't. I softened these where they made a causal or superlative claim, and left chapter 11's neutral ones. A house rule would settle it, for example "describe the practice; don't rate how widespread it is".
+3. **Non-standard openers.** Chapter 11 opens seven "Keeping it…" lists with "These practices are mostly untested; one…", and chapter 12 puts the tested bullets first and then "The rest are practical habits…". Both stay honest about which bullets are tested, but they depart from the required opening sentence. Not changed.
+4. **HEU-62 "Taste-first marketing".** A plausible hypothetical written as a plain statement ("Food brands may lead with taste…"), with a note that no study names a firm. Acceptable under the "say plainly" option. Could be relabelled "Illustration:" for consistency.
+5. **Footnote stretched to an interpretation.** In HEU-62, ch02-79 (Briers et al.) is attached to "it tells everyone… that the vegetables are the unpleasant part". The study reports the backfire, not this mechanism. Consider moving the marker to the first clause only.
+6. **SOC-17 disclosure.** "Disclosure helps on average" rests on Eisend et al. (ch07-x25). The same chapter's Nadroo meta-analysis found no significant effect of disclosure on purchase intentions. Both are cited, but a reader may sense the tension. Consider "Disclosure helps most people recognize an ad…".
+7. **ch08-x1** is verbatim from the Appendix D bibliography, not from a chapter footnote line. It counts as a manuscript source, but the matching claim ("defaultless defaults") appears in the ch08 manuscript only as a business-use bullet, with no study summary.
+8. **Repetition across entries.** The Opower energy reports, the Vogel supermarket trial, the YouTube prebunking study, Luguri & Strahilevitz, and the Senegal lamps each appear in three to six entries' new blocks, sometimes at full length. EXPANSION.md asks for one line and a pointer after the first use. A copy-edit pass could trim them.
