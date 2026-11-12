@@ -117,8 +117,28 @@ def main():
     ap += ["", "Some well-known ideas were left out because no peer-reviewed test of them could be found, and others appear only in "
            "Part IX, *Myths*, because they did not hold up when other researchers tried to repeat them."]
     add("appA", "\n".join(ap))
+    eth = json.load(open(os.path.join(ROOT, "data/ethics.json")))
+    eb = ["# Appendix B: Persuasion, Ethics and the Law", "",
+          "The same knowledge that helps you shop smarter can be used to manipulate. Designers call manipulative designs "
+          "\"dark patterns\": interfaces that steer people toward choices they would not otherwise make. A study of about 11,000 "
+          "shopping websites found 1,818 of them, and an experiment found that mild versions more than doubled sign-ups for a "
+          "dubious service, while aggressive versions nearly quadrupled them.[^appB-1][^appB-2]", "",
+          "## Common dark patterns, and the honest alternative", "", "| Dark pattern | The honest alternative |", "|---|---|"]
+    eb += [f"| {x['pattern']} | {x['ethical_alternative']} |" for x in eth.get("patterns", []) if isinstance(x, dict)]
+    eb += ["", "## Some of the rules", "",
+           "Laws differ by country and change often. The rules below were checked against official texts in November "
+           f"{year}; check the current law before relying on any of them. This is not legal advice.", ""]
+    for x in eth.get("regulation", []):
+        if isinstance(x, dict) and x.get("verification") == "verified-primary-source":
+            if x.get("reader_summary"):
+                head, _, rest = x["reader_summary"].partition(": ")
+                eb.append(f"- **{head}:** {rest}")
+    refs_e = {r["doi"]: r["apa"] for r in eth.get("research", []) if r.get("doi")}
+    eb += ["", f"[^appB-1]: {refs_e.get('10.1145/3359183', 'Mathur et al. (2019). https://doi.org/10.1145/3359183')}",
+           f"[^appB-2]: {refs_e.get('10.1093/jla/laaa006', 'Luguri & Strahilevitz (2021). https://doi.org/10.1093/jla/laaa006')}"]
+    add("appB", "\n".join(eb))
     ids = [i for i in dict.fromkeys(used_ids) if i in recs]
-    gl = ["# Appendix B: Glossary", "", "| Term | Researchers' name | In one line |", "|---|---|---|"]
+    gl = ["# Appendix C: Glossary", "", "| Term | Researchers' name | In one line |", "|---|---|---|"]
     for r in sorted((recs[i] for i in ids), key=lambda r: r["naming"]["display_name"].lower()):
         gl.append(f"| {r['naming']['display_name']} | {r['naming'].get('scientific_name', '')} | "
                   f"{(r.get('summary', {}).get('one_liner') or '').replace('|', '/')} |")
