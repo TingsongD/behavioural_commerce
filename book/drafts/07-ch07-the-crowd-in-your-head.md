@@ -493,7 +493,7 @@ None of this means reviews are useless. They move sales because, on average, the
 
 - **Restaurants and review sites.** The Yelp half-star and review-fraud studies are described above and in Chapter 16.[^ch07-39][^ch07-42]
 - **Paying for reviews.** Platforms and sellers have tried paying for reviews. The natural experiment above found that it produced more positive but lower-quality reviews, and that the new reviews clustered disproportionately on products that were already highly rated.[^ch07-x8]
-- **Displaying ratings everywhere.** Retailers put star ratings on product pages, search results and ads, because they move sales.[^ch07-40]
+- **Displaying ratings.** Star ratings sit on product pages for a reason: on average, online reviews are linked to higher sales, though the link is modest.[^ch07-40]
 - **The pushback.** The US Federal Trade Commission's 2024 rule bans fake reviews and buying reviews. In the EU, sellers must tell shoppers whether and how they check that reviews come from real customers, and the UK bans fake reviews and reviews that hide incentives.[^ch07-x2] Chapter 16 has more on these rules.
 
 **Try this:** check how many ratings sit behind the average; a 4.8 from 12 people is weak evidence. Where quality really matters, such as safety or durability, look for independent tests. And read the most recent and middle-rated reviews, not just the score.

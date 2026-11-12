@@ -307,7 +307,7 @@ You'll meet it in auto-renewal and rollover plans, upgrade screens with your cur
 
 **How to use this in daily life**
 
-If whatever is already in place tends to stay, the most useful thing you can do is put good things in place. Set up automatic transfers into savings, so that saving happens unless you stop it. Sign up for your workplace pension if it isn't automatic. The 401(k) study showed how strongly people stay with what has been set up for them.[^ch03-24] For a team, a sensible standard setting, such as a shared template, will be used far more than a recommended one.
+If whatever is already in place tends to stay, the most useful thing you can do is put good things in place. Set up automatic transfers into savings, so that saving happens unless you stop it. Sign up for your workplace pension if it isn't automatic. The 401(k) study showed how strongly people stay with what has been set up for them.[^ch03-24] For a team, a sensible standard setting, such as a shared template, is likely to be used more than one that is merely recommended.
 
 The catch is that defaults don't always work. In the 2019 meta-analysis, several studies found no effect, and two found that the default pushed people the other way.[^ch03-26] And effects are smaller at scale: across many trials, nudges in general averaged 8.7 percentage points in academic journals but 1.4 percentage points when two nudge units ran them at scale.[^ch03-x20] That study covers nudges in general, not only defaults.
 
@@ -324,7 +324,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-- **Pensions.** Automatic enrollment is the best-known public use of the status quo. A related design requires a choice: when one company asked new hires to make an explicit 401(k) decision, enrollment rose by 28 percentage points compared with opt-in.[^ch03-x22]
+- **Pensions.** Workplace pensions with automatic enrollment put the status quo to work for savers, as in the 401(k) study above.[^ch03-24] A related design requires a choice: when one company asked new hires to make an explicit 401(k) decision, enrollment rose by 28 percentage points compared with opt-in.[^ch03-x22]
 - **Upgrades by default.** In two field experiments, couples were more likely to book a better room and extra meals when the higher-grade option was the default; solo travelers were not affected.[^ch03-x23]
 - **Subscriptions.** Compared with fully attentive consumers, inattention raises subscription sellers' revenues by between 14% and more than 200%.[^ch03-x21] In one field experiment, recommending cheaper plans to customers raised churn from 6% to 10% over three months, partly by lowering their inertia.[^ch03-x24]
 - **Organ donation.** The famous default story is more complicated than it looks: switching to opt-out laws was followed by a non-significant 7% rise in deceased donors and a significant 29% drop in living donors.[^ch03-x25]
@@ -785,7 +785,7 @@ In your own reactions, the satisfaction of clearing a small debt is a real rewar
 These are practical habits, not tested remedies:
 
 - **Show yourself the interest.** Highlighting accumulated interest helped people repay more efficiently in experiments.[^ch03-60]
-- **Ignore the minimum payment.** In a survey of 248 UK credit-card holders, the size of the minimum repayment was strongly correlated with what people actually paid, and in an experiment, showing minimum-repayment information lowered repayments.[^ch03-x43] Start from the full balance and work down.
+- **Ignore the minimum payment.** The minimum is the most prominent number on a card statement and acts as an anchor, according to a survey of 248 UK credit-card holders and an experiment.[^ch03-x43] Repayments anchored on the minimum are lower and cost more interest.[^ch03-x44] Start from the full balance and work down.
 - **Don't autopay the minimum.** After people set an automatic minimum payment, they stopped making the occasional larger repayments they had made before; about 8% of all interest ever paid was due to this effect.[^ch03-x44] Set the automatic payment to the full balance or a fixed amount you choose.
 - **Compare savings and debt rates.** If your savings earn less than your card charges, consider using some savings to clear the debt.
 

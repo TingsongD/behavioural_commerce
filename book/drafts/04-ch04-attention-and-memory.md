@@ -257,9 +257,9 @@ You'll see this whenever an email seems to be addressed to you personally.
 
 **How to use this in daily life**
 
-A name is one of the few cues that reliably cuts through, so use it when it matters. In a noisy room, at a sports practice or in a meeting where attention has drifted, say the person's name before the important sentence, not after it. In a group message, address the one person who needs to act by name.
+A name is one of the cues that can cut through, so use it when it matters. In a noisy room, at a sports practice or in a meeting where attention has drifted, say the person's name before the important sentence, not after it. In a group message, address the one person who needs to act by name.
 
-There are two catches. First, the effect is smaller than the legend: in the careful re-test, only 34.6% of people noticed their name in the ignored message.[^ch04-60] A name gets you a chance at attention, not a guarantee. Second, it wears thin. A name used in every sentence starts to feel like a sales script, and people tune it out.
+There are two catches. First, the effect is smaller than the legend: in the careful re-test, only 34.6% of people noticed their name in the ignored message.[^ch04-60] A name gets you a chance at attention, not a guarantee. Second, it may wear thin: a name used in every sentence can start to feel like a sales script.
 
 Notice your own reaction too. The small lift you feel when a message uses your name is real, and it says nothing about whether the message is any good. It is your attention being switched on, not your judgment.
 
@@ -275,9 +275,9 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Personal cues are among the best-tested tools in marketing and public health.
+Personal cues have been tested at scale in both marketing and public health.
 
-- **Names in subject lines.** The field experiments with millions of email recipients, described above, showed that adding a name raised opens, sales leads and kept more people subscribed.[^ch04-62] That is why so many marketing emails now greet you by name.
+- **Names in subject lines.** The field experiments with millions of email recipients, described above, showed that adding a name raised opens, sales leads and kept more people subscribed.[^ch04-62]
 - **"Reserved for you" in health messages.** In a megastudy of 47,306 patients testing 19 text messages, texts sent before a doctor's appointment boosted flu vaccination rates by an average of 5%. The best message reminded patients twice that a flu shot was reserved for them.[^ch04-x16] Framing something as already yours is a personal cue that public-health services can use honestly.
 - **When personal feels too personal.** Personalization has limits. After a social network gave users more control over their privacy, they were nearly twice as likely to click on personalized ads.[^ch04-x17] Revealing how an ad was targeted reduced its effectiveness when the information flow seemed unacceptable, and increased it on a trusted platform when the flow seemed acceptable.[^ch04-x18] More on this in Chapter 15.
 
@@ -763,7 +763,7 @@ You'll see this in ads that ask "Remember when you…?" and in recommendations t
 
 **How to use this in daily life**
 
-Relating information to yourself is one of the most reliable memory aids there is. When you need to remember something, such as a new colleague's name, a medication schedule or the key points of a talk, ask how it connects to you: "She's from the town where I grew up," "I take this one with my morning coffee." The same works when you teach: ask a child how a history lesson would have affected them.
+Relating information to yourself is a well-established memory aid. When you need to remember something, such as a new colleague's name, a medication schedule or the key points of a talk, ask how it connects to you: "She's from the town where I grew up," "I take this one with my morning coffee." The same works when you teach: ask a child how a history lesson would have affected them.
 
 The catch is that the advantage is smaller than it first looked when compared with thinking about other people, or with tasks that already get people to connect new information to what they know.[^ch04-63] And in persuasion, the effect can reverse: self-referencing combined with other things that made people think harder shrank or reversed the benefit.[^ch04-65]
 
@@ -781,7 +781,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Tailoring messages to the person is widespread in both marketing and public health. The effects are real but often smaller than the headlines.
+Tailoring messages to the person has been tested in both marketing and public health. The effects are real but often smaller than the headlines.
 
 - **Tailored health messages.** A meta-analysis of 57 studies with 58,454 people found that tailored print health materials had a small average effect on behavior change.[^ch04-x46] That is a small effect: tailoring helps, but modestly.
 - **Personality-targeted ads.** In field experiments reaching over 3.5 million people, ads matched to people's extraversion or openness produced up to 40% more clicks and up to 50% more purchases than mismatched or unpersonalized ads.[^ch04-x47] Other researchers have argued that field studies like this face threats to internal validity,[^ch04-x48] so treat the numbers as contested (see "Made Just for You" in Chapter 15).

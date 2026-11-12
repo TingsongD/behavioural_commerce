@@ -687,9 +687,9 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-- **Easy names and clean design.** Readable fonts, simple product names and clean layouts are standard practice. Design polish isn't purely cosmetic: a meta-analysis of 31 studies found that attractive interfaces produced a small to medium improvement in how well people actually performed tasks, though results varied widely (see Chapter 4).[^ch01-x42]
+- **Easy names and clean design.** Design polish isn't purely cosmetic: a meta-analysis of 31 studies found that attractive interfaces produced a small to medium improvement in how well people actually performed tasks, though results varied widely (see Chapter 4).[^ch01-x42]
 - **Stock names and ad contexts.** Shares with easy-to-say names did better in the short term, and products were liked more after ads that made them easy to think of, both described above.[^ch01-68][^ch01-69]
-- **Simpler government letters.** Public agencies have tested plain-language outreach. In two field experiments with 265,570 students in California, simplified communication increased scholarship registrations by 9%, but didn't change whether students ultimately received the scholarship.[^ch01-x43] Six large field experiments covering a million people found that varying the content, design, messenger and mode of letters had no detectable effect on claiming a US tax credit for low earners (see Chapter 8).[^ch01-x44] Ease moves the first step more reliably than the final outcome.
+- **Simpler letters for public programs.** In two field experiments with 265,570 students in California, simplified communication increased scholarship registrations by 9%, but didn't change whether students ultimately received the scholarship.[^ch01-x43] Six large field experiments covering a million households found that varying the content, design, messenger and mode of letters had no detectable effect on claiming a US tax credit for low earners among households that didn't file tax returns (see Chapter 8).[^ch01-x44] Ease moves the first step more reliably than the final outcome.
 
 **Try this:** don't confuse "easy to read" with "true" or "good." When a page makes the brand the easy cue, go looking for the specs.
 
@@ -812,7 +812,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-- **Reasons for urgency.** Shops often give reasons for delivery cutoffs, price rises or limited stock. Whether those reasons work like "because" in the copier study hasn't been tested in shops. In two large online experiments on manipulative design, "must act now" messages did not increase purchase, while hidden information, trick questions and obstruction were particularly effective.[^ch01-x46]
+- **Reasons for urgency.** Shops may give reasons for delivery cutoffs, price rises or limited stock. Whether those reasons work like "because" in the copier study hasn't been tested in shops. In two large online experiments on manipulative design, "must act now" messages did not increase purchase, while hidden information, trick questions and obstruction were particularly effective.[^ch01-x46]
 - **Reasons in sales scripts.** *Illustration:* a phone company could, for instance, train staff to say "I can only offer this today because the system resets tonight," whether or not the reason is meaningful. We found no published study of any company doing this to exploit placebic reasons.
 - **Governments.** We found no published study of a government deliberately using empty reasons to gain compliance.
 

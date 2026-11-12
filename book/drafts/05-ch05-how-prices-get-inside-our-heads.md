@@ -1408,11 +1408,11 @@ You'll see fairness judgments at work in anger at price rises after a storm, in 
 
 **How to use this in daily life**
 
-If you ever have to raise a price, for a lodger, a club subscription or your own small business, the research gives clear advice: explain the reason. Rises blamed on higher costs are judged very differently from ones that seem to exploit a shortage, and prices that seem to exploit buyers trigger anger and reduced buying.[^ch05-90] Saying "our costs went up by this much" is honest and helps.
+If you ever have to raise a price, for a lodger, a club subscription or your own small business, it makes sense to explain the reason. Prices that seem to exploit buyers are judged unfair and trigger anger and reduced buying.[^ch05-90] Saying "our costs went up by this much" is honest, and it speaks directly to that worry.
 
 Avoid charging similar people visibly different amounts without a good reason. When a catalog retailer charged more for larger sizes, those customers saw the premium as unfair and bought less, and gross profits fell by 6% to 8%.[^ch05-92]
 
-The catch is that fairness is more subtle than "same price for everyone." A recent model found that charging different people different prices can sometimes seem fairer, depending on how vulnerable the buyer is and how much the product affects their welfare.[^ch05-91] A discount for students or pensioners can feel fairer than a single price.
+The catch is that fairness is more subtle than "same price for everyone." A recent model found that charging different people different prices can sometimes seem fairer, depending on how vulnerable the buyer is and how much the product affects their welfare.[^ch05-91] A discount for students or pensioners may feel fairer than a single price.
 
 In your own reactions, notice that outrage at a price is a moral feeling. It may be right, but it isn't the same as a judgment of value.
 
@@ -1431,7 +1431,7 @@ These are practical habits, not tested remedies:
 - **Explaining rises.** Firms explain price increases by pointing to rising costs, and avoid visibly different prices for similar customers.
 - **The backfire.** The large-size premium in the catalog test cost the retailer 6% to 8% of gross profits.[^ch05-92]
 - **Prices that follow paydays.** In grocery data, prices for foods bought by households receiving benefits moved with the demand around the start of the month, so those households could have saved by buying later.[^ch05-x33] See Chapter 9.
-- **Where scrutiny is highest.** The moral harm model suggests prices feel most unfair when buyers are vulnerable and the product matters to their welfare,[^ch05-91] which is where pricing decisions draw the most anger.
+- **Where scrutiny is highest.** The moral harm model suggests prices are judged most harshly when buyers are vulnerable and the product matters to their welfare.[^ch05-91]
 - **The pushback.** Fairness itself isn't a legal standard in most retail settings, but price gouging in emergencies and some discriminatory pricing are regulated in some places. Check the current local rules before relying on them.
 
 **Try this:** ask for the reason behind a price rise; it is legitimate information. And compare prices across sellers before deciding whether a rise is fair or unfair.

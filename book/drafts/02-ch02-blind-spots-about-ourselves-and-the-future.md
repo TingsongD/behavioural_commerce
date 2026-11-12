@@ -1313,15 +1313,15 @@ You will see this with open-box items, rented clothes and shared helmets, sealed
 
 **How to use this in daily life**
 
-Knowing about contagion can save you money. Open-box items, returned goods and display models are often discounted because buyers feel they've been "handled," not because anything is wrong. If the item is in good condition and comes with the normal warranty, the discount may be worth taking.
+Knowing about contagion can save you money. Open-box items, returned goods and display models are often discounted, and the hesitation you feel about them may be the sense that they've been "handled" rather than any real fault. If the item is in good condition and comes with the normal warranty, the discount may be worth taking.
 
-It also helps if you sell second-hand. Clean, well-presented items with a clear condition report counter the vague feeling of contamination. In the sharing-economy experiments, a strong brand reduced contamination concerns.[^ch02-72]
+It also helps if you sell second-hand. Clean, well-presented items with a clear condition report may help counter the vague feeling of contamination. In the sharing-economy experiments, a strong brand reduced contamination concerns.[^ch02-72]
 
 Positive contagion is worth enjoying too. A grandparent's watch or a friend's old guitar can feel special because of who held it, and that is a fine reason to treasure it. It just isn't a reason to pay a stranger extra.
 
 The catch: reassurance can backfire. Ads showing other users touching shared items made worried people more concerned, not less.[^ch02-72]
 
-In families, the same instinct explains why children resist hand-me-downs from strangers but treasure an older sibling's jacket. Who touched it matters more than how clean it is.
+In families, the same instinct may be part of why children resist hand-me-downs from strangers but treasure an older sibling's jacket. Who touched it matters more than how clean it is.
 
 You'll notice contagion in yourself as the small hesitation before you take the item at the front of the shelf.
 

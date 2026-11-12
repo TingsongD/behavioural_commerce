@@ -163,7 +163,7 @@ You'll see it as "every little helps" on collection tins, as "round up your purc
 
 **How to use this in daily life**
 
-If you run a school fund-raiser, a sponsored walk or a collection at work, this is one of the kindest levers you can use. It doesn't pressure anyone to give more. It just removes the embarrassment of giving a little. A line such as "Any amount helps, even a dollar" consistently raises the number of people who give.[^ch06-20][^ch06-23]
+If you run a school fund-raiser, a sponsored walk or a collection at work, this is one of the kindest levers you can use. It doesn't pressure anyone to give more. It just removes the embarrassment of giving a little. In the original experiments and in later meta-analyses, a line such as "Any amount helps, even a dollar" raised the number of people who give.[^ch06-20][^ch06-23]
 
 There's a catch, and the studies disagree about how big it is. One meta-analysis found average donations were smaller, so the total came out about the same as a standard request.[^ch06-21] Another found totals came out higher.[^ch06-22] If you care about the total, test it, or pair the line with a suggested amount.
 
@@ -184,7 +184,7 @@ These are practical habits, not tested remedies:
 **How companies and governments use it**
 
 - **Door-to-door collections.** The original study was a door-to-door charity collection, where adding "Even a penny will help" raised how often people gave without changing the size of the donations.[^ch06-20]
-- **Collection tins and checkout appeals.** "Every little helps," "round up your purchase" and "donate from $1" all lower the bar to giving, which is exactly what the research tests.[^ch06-21]
+- **Collection tins and checkout appeals.** "Every little helps," "round up your purchase" and "donate from $1" all lower the bar to giving in the same way as the lines the research tested, though these exact phrases weren't tested in our sources.[^ch06-21]
 - **Default and suggested amounts.** In a large field experiment on an online giving platform, default donation amounts strongly shaped what individuals gave, yet total donations were unaffected.[^ch06-x1] A suggested amount can change each gift without changing the bottom line.
 - **The cost of asking too hard.** In two large field experiments with over 50,000 customers, an opera house's very pervasive donation ask at checkout briefly reduced ticket purchases by people who didn't donate, though total revenue from tickets and donations didn't change in the short or long run.[^ch06-x2] Asking customers to give at the till isn't free.
 - **Crowdfunding.** Low minimum pledges on crowdfunding pages follow the same logic, although we found no published study in our sources that tested them directly.
@@ -667,7 +667,7 @@ These are practical habits, not tested remedies:
 Real scarcity is lawful and often useful information. The problems start when it's invented.
 
 - **Drops and limited editions.** "Limited edition" and "selling fast" appeal to different people.[^ch06-x18] Most of this evidence measures intentions rather than actual purchases.
-- **Low-stock warnings and countdown timers.** These are everywhere online, even though time-limited urgency looks like the weakest form of scarcity in the research above. Chapter 9 looks at deadlines and urgency.
+- **Low-stock warnings and countdown timers.** Shops use low-stock indicators and countdown timers on deals, even though time-limited urgency looks like the weakest form of scarcity in the research above. Chapter 9 looks at deadlines and urgency.
 - **Member-only sales.** These combine scarcity with a sense of belonging. We found no published study in our sources that isolated their effect.
 - **The pushback.** Fake scarcity, such as invented stock levels or timers that quietly reset, is restricted in many places. Appendix B lists the rules we checked.
 
