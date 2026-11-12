@@ -783,7 +783,7 @@ These are practical habits, not tested remedies:
 
 Tailoring messages to the person is widespread in both marketing and public health. The effects are real but often smaller than the headlines.
 
-- **Tailored health messages.** A meta-analysis of 57 studies with 58,454 people found that tailored print health materials had a weighted mean effect on behavior change of r = .074.[^ch04-x46] That is a small effect: tailoring helps, but modestly.
+- **Tailored health messages.** A meta-analysis of 57 studies with 58,454 people found that tailored print health materials had a small average effect on behavior change.[^ch04-x46] That is a small effect: tailoring helps, but modestly.
 - **Personality-targeted ads.** In field experiments reaching over 3.5 million people, ads matched to people's extraversion or openness produced up to 40% more clicks and up to 50% more purchases than mismatched or unpersonalized ads.[^ch04-x47] Other researchers have argued that field studies like this face threats to internal validity,[^ch04-x48] so treat the numbers as contested (see "Made Just for You" in Chapter 15).
 - **Transparency that cuts both ways.** "Why am I seeing this ad?" notices reduced ad effectiveness when they revealed unacceptable information flows, and increased it on a trusted platform when the flows seemed acceptable.[^ch04-x18]
 

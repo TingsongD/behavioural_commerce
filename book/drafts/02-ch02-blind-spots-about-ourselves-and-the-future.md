@@ -280,7 +280,7 @@ You will notice the fallacy in yourself when a plan feels realistic because you 
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except the first:
+These are practical habits, not tested remedies:
 
 - **Use your track record.** This one is tested: it removed the bias in one of Buehler's studies.[^ch02-5] Look up the real duration or cost of your last comparable job.
 - **Budget from the statement, not the goal.** Savings goals lowered people's spending predictions but not their spending.[^ch02-8] Base next month's budget on last month's actual figures.
@@ -513,7 +513,7 @@ You'll notice the blind spot in your own reactions whenever you think, "That adv
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where noted:
+These are practical habits, not tested remedies:
 
 - **Practice spotting tactics in advance.** This one is tested: in six preregistered studies with 6,464 people and a field study on YouTube with 22,632, short "prebunking" videos improved people's ability to recognize manipulation techniques.[^ch02-x31] Learning the common tactics before you meet them helps.
 - **Be most careful when you're busy.** When a salesperson's motive was less obvious, people who were distracted rated the salesperson as more sincere than people who weren't.[^ch02-x32] Postpone decisions you can't give your full attention.
@@ -566,6 +566,7 @@ These are practical habits, not tested remedies:
 - **Give a range, not a point.** When estimating a cost or a date, give a low and a high figure. If the truth often falls outside your range, your ranges are too narrow.
 - **Trust track records over confidence.** For tradespeople, advisers and yourself, past results are better evidence than how sure someone sounds.
 - **Be wary of quick wins.** After one good lesson or one good trade, a skill can feel easy. Wait for more evidence.
+- **Know which kind of task you're on.** On hard tasks people tend to overestimate their own score while underrating themselves against others; on easy tasks the reverse.[^ch02-x35] Ask whether the task is hard or easy before trusting how you rank yourself.
 
 **How companies and governments use it**
 
@@ -662,7 +663,7 @@ These are practical habits, not tested remedies:
 
 - **Near-misses in gambling design.** In one experiment, a 30% near-miss rate kept people playing longer after wins stopped than rates of 15% or 45%.[^ch02-x39] In preregistered online replications, near-misses led to faster gambling and larger bets than clear misses.[^ch02-x40] As described above, near-misses increased the desire to play only when people had personal control over the gamble.[^ch02-89] Chapter 16 covers the brain side.
 - **Skill-like features.** Gambling products that let players pick numbers, stop the reels or "nudge" an outcome draw on the illusion, and regulators look closely at such features.[^ch02-85]
-- **Random rewards in games.** Loot boxes are paid, randomized rewards in video games. A meta-analysis found that loot-box spending correlated with problem-gambling symptoms (r = 0.26) and excessive gaming (r = 0.25).[^ch02-x41] The link is a correlation, not proof that loot boxes cause gambling problems (see Chapter 12).
+- **Random rewards in games.** Loot boxes are paid, randomized rewards in video games. A meta-analysis found that loot-box spending had a modest link with problem-gambling symptoms and with excessive gaming.[^ch02-x41] The link is a correlation, not proof that loot boxes cause gambling problems (see Chapter 12).
 - **The pushback.** Some countries restrict or regulate paid loot boxes because of these links; Chapter 12 has more.
 
 **Try this:** ask whether the odds would change if someone else made the choice. If not, the choice is decoration. Treat an early winning streak as luck, not skill, and be wary of any game that lets you "help" a random outcome.
@@ -754,7 +755,7 @@ These are practical habits, not tested remedies:
 - **Designing against cancellation.** An audit of subscription flows found cancellation processes with deliberate barriers, such as forcing a phone call or typing a phrase, and sign-up flows that did not adequately disclose recurring charges.[^ch02-x51]
 - **Set-and-forget defaults.** After people set the minimum automatic repayment on a credit card, they stopped making occasional larger repayments; about 8% of all interest ever paid was due to this effect.[^ch02-x52]
 - **Regulators, and a reversal.** The US Federal Trade Commission adopted a "click-to-cancel" rule in 2024, but a federal appeals court vacated it in July 2025 before its main provisions took effect. The FTC then restored its older rule and opened a new rulemaking in 2026.[^ch02-x53] Chapter 14 covers subscription rules in more detail.
-- **Energy reports.** Utilities that send home energy reports help customers look at information they would otherwise avoid; see Chapters 8 and 16.
+- **Energy reports.** Utilities send home energy reports that put usage information in front of customers, with lasting effects; see Chapters 8 and 16.
 
 **Try this:** schedule a fixed monthly "money check," so that looking doesn't depend on your mood. And set automatic alerts for large or recurring charges.
 
@@ -775,7 +776,7 @@ You will see businesses respond quickly and publicly to bad reviews, and you wil
 
 **How to use this in daily life**
 
-Because bad weighs more than good, small kindnesses have to work harder. In families, friendships and teams, one sharp remark can outweigh several warm ones, as Baumeister's review found across relationships and feedback.[^ch02-44] If you need to criticize, be specific, keep it about the task, and make sure the good news is said out loud too.
+Because bad weighs more than good, small kindnesses have to work harder. In families, friendships and teams, a sharp remark can outweigh a warm one, as Baumeister's review found across relationships and feedback.[^ch02-44] If you need to criticize, be specific, keep it about the task, and make sure the good news is said out loud too.
 
 The same asymmetry argues for gentle persuasion. A frightening message may get attention, but it can also make the whole topic feel unpleasant. When you want someone to change a habit, a clear picture of what to do usually travels further than a list of disasters.
 
@@ -830,9 +831,9 @@ In your own reactions, the effect shows up as a little burst of trust when a sel
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where noted:
+These are practical habits, not tested remedies:
 
-- **Slow down when a flaw reassures you.** In the original studies, the blemish helped only when people processed the information effortlessly.[^ch02-53] Reading carefully removes the bias.
+- **Slow down when a flaw reassures you.** This one has research behind it: in the original studies, the blemish helped only when people processed the information effortlessly.[^ch02-53] Reading carefully removes the bias.
 - **Ask what else hasn't been said.** A minor admission can make you stop looking for major problems.
 - **Don't take claims at face value.** In an eBay field experiment buying trading cards, some buyers paid more for cards with high seller claims of quality, but did not get better cards and were defrauded more often.[^ch02-x57] Admissions and claims are both cheap to make.
 - **Look for independent evidence.** Reviews from other buyers and test results are harder to stage than the seller's own copy.
@@ -869,6 +870,8 @@ What you shouldn't do is stage blunders to seem likeable. A staged slip is a for
 
 The catch is that the original evidence has not been checked for this book, and later work suggested the effect depends on who is judging and who blunders. Treat it as an interesting idea, not a technique.
 
+At work, owning up quickly to a genuine small mistake is good practice for its own sake: it lets others correct course. Just don't expect the admission to make up for weak work.
+
 You may notice the feeling in yourself when a celebrity's clumsy moment makes you warm to them.
 
 **Keeping it from clouding your judgment**
@@ -878,6 +881,7 @@ These are practical habits, not tested remedies:
 - **Separate likeable from capable.** Warming to someone after a slip says nothing about whether their product or advice is good.
 - **Ask whether the slip was staged.** Self-deprecating jokes in advertising are scripted.
 - **Check the record.** Judge competence by results, not by charm.
+- **Watch for the reverse.** A slick, flawless pitch is no better evidence than a charming fumble. Ask for the same proof either way.
 
 **How companies and governments use it**
 
@@ -997,7 +1001,7 @@ You will see phantoms in a "sold out" premium model listed next to a slightly le
 
 When your first choice is gone, the phantom pulls you toward whatever looks most like it. The fix is to restart the comparison. Write down your two or three must-have features, then judge every remaining option against that list, including ones that look different.
 
-If you are the one selling, say a stall-holder or a small business, the honest version is simple: if something has sold out, say so clearly and suggest the options that really match what the customer wanted.
+If you are the one selling, say a stall-holder, a small business or someone clearing out the garage online, the honest version is simple: if something has sold out, say so clearly and suggest the options that really match what the customer wanted.
 
 The catch is that the effect can run either way. When people knew in advance that the phantom was unavailable, it favored the similar option; when the sell-out came as a surprise, it favored the *competitor*, and the surprise also shaped how fairly people felt treated.[^ch02-74] Consumers who missed out on a product advertised as limited in quantity were more likely to switch to a competitor, driven by anger.[^ch02-x64]
 
@@ -1011,6 +1015,7 @@ These are practical habits, not tested remedies:
 - **Wait out the disappointment.** Annoyance at a sell-out can push you toward a hasty choice, or away from a decent seller.
 - **Check whether the sell-out is permanent.** If the best option is always sold out, be suspicious.
 - **Ask whether you'd have chosen this anyway.** Imagine the phantom had never been listed.
+- **Consider waiting.** If the sold-out option really was the right one, a restock or a different seller may be worth the delay.
 
 **How companies and governments use it**
 
@@ -1046,7 +1051,7 @@ Wanting to be different is healthy, and there are cheaper ways to satisfy it tha
 
 For parents of teenagers, the need for uniqueness is worth respecting. Channeling it into creating, such as designing, modifying or building, usually costs less than buying exclusivity.
 
-The catch is that "limited" may not change the product at all. And people differ: those high in the need for uniqueness responded more to "limited edition" messages, while others responded more to "selling fast."[^ch02-57] Knowing which type you are helps you spot which pitch is aimed at you.
+The catch is that "limited" may not change the product at all, and chasing scarcity can leave you disappointed when you miss out. And people differ: those high in the need for uniqueness responded more to "limited edition" messages, while others responded more to "selling fast."[^ch02-57] Knowing which type you are helps you spot which pitch is aimed at you.
 
 You'll notice the need in yourself as a sharper interest when a product is "one of only 500."
 
@@ -1058,6 +1063,7 @@ These are practical habits, not tested remedies:
 - **Check whether the limit is real.** Some scarcity claims are invented (see below).
 - **Work out the uniqueness premium.** Compare the price with the standard version. Is the difference worth it to you?
 - **Look ahead a year.** Will the limited version still feel special when the next limited version arrives?
+- **Notice the anger of missing out.** People who missed a limited product were more likely to switch brands out of anger.[^ch02-x64] If you feel that sting, wait before buying the nearest alternative.
 
 **How companies and governments use it**
 
@@ -1087,7 +1093,7 @@ You will see the snob effect in limited editions and waitlists, logo-free produc
 
 Knowing that we diverge mainly in identity areas, such as music, clothes and hairstyles,[^ch02-33] helps you persuade gently. If you want a teenager to try something, presenting it as what "everyone" does may backfire if the product says something about who they are. For practical things, such as a backpack or a bike lock, popularity is still a reasonable selling point.
 
-It also helps you understand your own changes of taste. Going off a band once it becomes popular is common, and it is not a sign that the music got worse.
+It also helps you understand your own changes of taste. Going off a band once it becomes popular is common, and it is not a sign that the music got worse. If you notice the urge to drop something you enjoy, it's worth asking whether you would miss it, and keeping it if the answer is yes. Taste that only exists to be different from other people is expensive to maintain.
 
 The catch is that the snob effect only appears in some domains. For most functional products, a popular choice is often popular because it works.
 
@@ -1101,12 +1107,14 @@ These are practical habits, not tested remedies:
 - **Separate signal from function.** For the item you want, list what it does and what it says about you. Which are you paying for?
 - **Notice "quiet" premiums.** Logo-free luxury can cost as much as the loud kind.[^ch02-34] Paying to be recognized by insiders is still paying for a signal.
 - **Check the other side.** If you are avoiding something because it's popular, ask whether you're giving up a good product to avoid an unwanted image.
+- **Give it time.** Fashions move on. Wait a season before replacing something that still works just because it has become common.
 
 **How companies and governments use it**
 
 - **Quiet and loud luxury.** As described above, wealthy consumers low in need for status pay a premium for "quiet" goods only peers recognize.[^ch02-34]
 - **Exclusivity and price.** A desire for uniqueness can lead to higher prices and profits.[^ch02-36]
 - **Limited editions and waitlists.** Brands restrict where they are sold and how many they make. The risk is anger: customers who miss out on limited products may switch to competitors.[^ch02-x64]
+- **Illustration:** a fashion label could, for instance, pull a line from discount outlets once it starts to appear everywhere, to keep its image exclusive. This is hypothetical; we cite no real brand.
 - **The public side.** We found no published example of governments using the snob effect.
 
 **Try this:** ask whether you want the item itself or what it says about you, and whether that signal is worth the premium.
@@ -1131,6 +1139,8 @@ Paying for a signal isn't always foolish. A gift's price can be part of what it 
 Price can also change the experience itself, which is worth knowing when you're the host. In a wine experiment, revealing a high price before tasting produced considerably higher ratings, but only from women, and revealing a low price did not lower ratings.[^ch02-x70] Telling guests what the wine cost may change how they taste it, so a blind tasting is the fairer test.
 
 The catch is that a high price is also a promise. In experiments at a winery, when a high price was matched by high quality people liked the product more, but when the price was high and the quality low they judged it more harshly than the same product at a low price.[^ch02-x71]
+
+When you give a gift, it may help to know that the recipient's pleasure can depend on what they think it cost. That's a reason to choose well, not necessarily to spend more.
 
 You'll notice the effect in yourself when an expensive version seems obviously better before you've tried it.
 
@@ -1185,6 +1195,7 @@ These are practical habits, not tested remedies:
 - **Test blind.** For food and drink, try two brands without labels.
 - **Review your habits now and then.** Brand inertia in grocery buying is robust and consistent with loyalty rather than active searching.[^ch02-x73] Every few months, look again at what you buy automatically.
 - **Ask what the brand guarantees.** Sometimes it is consistency or good service; sometimes it is only the name.
+- **Notice when uncertainty is steering you.** If you reach for the famous name because you feel unsure, look for the information that would settle the doubt instead.
 
 **How companies and governments use it**
 
@@ -1216,6 +1227,8 @@ When you choose for quality rather than values, try separating the two. Ask whet
 
 The catch is that origin effects depend on culture, category and the kind of cue,[^ch02-62] so a "made in" label that impresses one buyer may mean nothing to another. And the evidence here comes mostly from ratings and intentions, not from verified sales.
 
+The same goes for food and drink you buy as a treat. If the origin is part of the pleasure, as with a regional cheese, that's a fair thing to pay for, as long as you know that's what you're paying for.
+
 You'll notice the effect in yourself as a small lift of confidence when you see a familiar country name on the packaging.
 
 **Keeping it from clouding your judgment**
@@ -1226,6 +1239,7 @@ These are practical habits, not tested remedies:
 - **Separate origin from quality.** Compare specifications, warranties and reviews before letting the flag decide.
 - **Beware foreign-sounding names.** A name can suggest an origin the product doesn't have.
 - **Decide what origin means to you.** If it's about values, look for evidence on the values you care about, not just the country.
+- **Compare the intention with the purchase.** Origin moved intention to buy more than it moved product ratings.[^ch02-62] If a label makes you want something you don't rate highly, pause.
 
 **How companies and governments use it**
 
@@ -1269,6 +1283,7 @@ These are practical habits, not tested remedies:
 - **Ask whether you'd buy it as a stranger.** If you didn't work there or shop there, would you choose this investment?
 - **Notice ambiguity aversion.** People who dislike ambiguity hold less foreign stock and more own-company stock, and were more likely to sell stocks in the financial crisis.[^ch02-x77] The unfamiliar feels riskier than it may be.
 - **Read the menu critically.** Check how the fund list in your plan steers you before spreading money across it.
+- **Check the default.** If you were enrolled automatically, look at which fund you are in and whether you chose it.
 
 **How companies and governments use it**
 
@@ -1305,6 +1320,8 @@ It also helps if you sell second-hand. Clean, well-presented items with a clear 
 Positive contagion is worth enjoying too. A grandparent's watch or a friend's old guitar can feel special because of who held it, and that is a fine reason to treasure it. It just isn't a reason to pay a stranger extra.
 
 The catch: reassurance can backfire. Ads showing other users touching shared items made worried people more concerned, not less.[^ch02-72]
+
+In families, the same instinct explains why children resist hand-me-downs from strangers but treasure an older sibling's jacket. Who touched it matters more than how clean it is.
 
 You'll notice contagion in yourself as the small hesitation before you take the item at the front of the shelf.
 
@@ -1359,6 +1376,7 @@ These are practical habits, not tested remedies:
 - **Notice the label's effect.** Ask whether "light" or "low fat" changed your expectations.
 - **Check the claim, not just the word.** Look at the nutrition panel rather than the front-of-pack promise.
 - **Use deliberate thinking.** Being health-conscious weakened the intuition only through deliberate thought, not at the gut level.[^ch02-78] Stop and think at the moment of choosing.
+- **Drop the reward deal.** If you catch yourself offering a treat as payment for eating vegetables, notice that it tells everyone, including you, that the vegetables are the unpleasant part.[^ch02-79]
 
 **How companies and governments use it**
 
@@ -1429,7 +1447,7 @@ You will meet the idea in "baby genius" products and brain-boosting claims.
 
 The part of the Mozart story that survives is useful: pleasant, energetic music can lift your mood and arousal for a while, and that can briefly help performance.[^ch02-100] So choose music you enjoy when you need energy, whether it's Mozart or anything else.
 
-For children, music is worth it for its own sake: the fun, the skill, the social side. There's no need to justify it with intelligence claims, and no need to buy a product promising a smarter baby.
+For children, music is worth it for its own sake: the fun, the skill, the social side. There's no need to justify it with intelligence claims, and no need to buy a product promising a smarter baby. The same skepticism helps with any "brain training" pitch: ask what was tested, against what, and whether anyone else found the same result.
 
 The catch is that the claim has spread far beyond its evidence, even into medicine, where a multiverse meta-analysis found only trivial-to-small, non-significant effects in epilepsy.[^ch02-103] Popularity is not evidence.
 
@@ -1437,16 +1455,18 @@ You'll notice the myth's pull in yourself if a claim feels true simply because y
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where noted:
+These are practical habits, not tested remedies:
 
 - **Remember that repetition fools experts too.** Repeated statements became more believable even when people knew the correct answer.[^ch02-x30] Familiarity is not truth.
 - **Learn the warning signs in advance.** This one is tested: across 42 studies with 42,530 participants, inoculation reduced how credible people found misinformation.[^ch02-x88] Knowing how myths are packaged helps you spot them.
 - **Ask for the replication.** One small study, however famous, is a starting point.
 - **Look for the comparison.** The music advantage disappeared when the comparison was a narrated story rather than silence.[^ch02-101] Ask "compared with what?"
+- **Check who is making the claim.** If the person citing the study also sells the product, look up the study yourself.
 
 **How companies and governments use it**
 
 - **"Baby genius" products.** Products are marketed with Mozart-effect claims about boosting brain power. We found no study testing their sales or marketing effects.
+- **Myths at scale.** Claims like the Mozart effect spread by repetition, and repetition makes statements feel true even to people who know better (see Chapter 1).[^ch02-x30] The YouTube field study described under the bias blind spot shows that inoculation against manipulation can be delivered on a video platform.[^ch02-x31]
 - **Claims and the law.** Claims that a product raises intelligence can fall foul of advertising rules in many countries. Laws vary, so check local rules.
 - **Medicine.** Studies of Mozart's music for epilepsy were pooled in the meta-analysis above, which found little reason to suspect a specific Mozart effect.[^ch02-103]
 - **Illustration:** a toy company could, for instance, advertise a "brain-boosting" musical mobile. This is hypothetical; we cite no real firm.
