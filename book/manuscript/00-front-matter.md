@@ -5,7 +5,7 @@
 
 ## The Science of Why We Buy, and How to Shop Smarter
 
-*[Author]*
+*Tingsong Dai*
 
 # How to Read This Book
 

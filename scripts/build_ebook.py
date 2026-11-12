@@ -188,6 +188,9 @@ def main():
         print("NOTE no cover image found at", S.get("cover_image"), "- building without one (stores take the cover as a separate upload)")
     subprocess.run(epub, check=True)
     subprocess.run(common + ["-t", "docx", "-o", out + ".docx"], check=True)
+    # single-file HTML preview for reading in a browser (not for upload)
+    subprocess.run(common + ["-t", "html5", "-s", "--embed-resources", "--css", os.path.join(EB, "ebook.css"),
+                             "--metadata", "pagetitle=" + S["title"], "-o", os.path.join(EB, "build", "preview.html")], check=True)
     print("built", os.path.relpath(out + ".epub", ROOT), "and .docx", "(REVIEW EDITION)" if review else "(FINAL)")
     return 0
 
