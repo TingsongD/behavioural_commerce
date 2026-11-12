@@ -33,9 +33,36 @@ Not every famous example has held up, though. In a well-known 1997 study of New 
 
 You'll meet reference points in a pay rise that disappoints because you expected more, and in shares you refuse to sell for less than you paid. Shops supply them with "was" prices and comparison tables that include an expensive anchor.
 
+**How to use this in daily life**
+
+Because we keep score against a reference point, you can choose good ones on purpose. Round numbers make strong goals: marathon runners put in extra effort near the finish to beat four hours, a target with no prize attached.[^ch03-10] A round target for savings, steps or pages read may pull on you the same way. When you give news to family or colleagues, remember that their expectations are the yardstick. A modest result that matches what people were told tends to land better than a good one that falls short of an inflated promise.
+
+There's a catch. A target that works as a goal can also become a stopping point, the idea behind the cab-driver study. That example is disputed,[^ch03-13] but the risk is worth keeping in mind: once the number is hit, effort can stop.
+
+In your own reactions, disappointment is often a signal about the reference point, not the outcome. If a pay rise stings, ask what you were comparing it with before deciding it is bad.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Name your reference point.** Before judging a price or a result, say out loud what you're comparing it with: what you paid, what you hoped for, or last year's figure. Then ask whether that comparison is relevant now.
+- **Don't trust your own skepticism about "was" prices.** In experiments, exaggerated reference prices raised perceived value about as much as plausible ones, even for more skeptical shoppers, and made people buy without checking other stores.[^ch03-x1] A price tracker is a better check than a hunch.
+- **Swap the purchase price for the market price.** The Boston condo owners who anchored on what they had paid held out for more and sold more slowly.[^ch03-7] What you paid is history; what similar items sell for today is information.
+- **Compare with the next-best option,** not with a number the seller chose. A comparison you pick yourself is harder to rig.
+
+**How companies and governments use it**
+
+Sellers rarely leave the reference point to chance:
+
+- **"Was" and "compare at" prices.** A meta-analysis of comparative price advertising called it a powerful tool with a strong opportunity for deception, needing careful management and monitoring.[^ch03-x2] Chapter 5 covers reference prices in more depth.
+- **Rules for "was" prices.** In the EU, a shop that announces a price reduction must give, as the earlier price, the lowest price it charged in at least the 30 days before.[^ch03-x3] The aim is to stop a briefly inflated price from serving as the reference.
+- **The limits of "losses hurt more".** Pricing teams sometimes assume that a price above the reference stings far more than an equal discount pleases. When researchers re-analyzed supermarket scanner data, allowing for differences between shoppers' price sensitivity, the estimates of loss aversion became lower and frequently not significant, although the effect didn't vanish in every category.[^ch03-x4]
+
+We found no published study of a government deliberately setting consumers' reference points, though price-display rules like the EU's are aimed squarely at them.
+
 **Try this:** ask what an item is worth to you now, not what it used to cost or what you paid for it. Treat a "was" price with suspicion until you've checked it.
 
-*How sure are we?* Research consistently shows, including in very large real-world studies, that we judge outcomes relative to reference points. Some individual examples, like the cab drivers, remain disputed.
+*How sure are we?* Research consistently shows, including in very large real-world studies, that we judge outcomes relative to reference points. Some individual examples, like the cab drivers, remain disputed. The rules on "was" prices come from legal texts; we found no study of how well they work.
 
 ## Loss Aversion
 <!-- VAL-01 -->
@@ -51,6 +78,33 @@ But other researchers, looking at the evidence a different way, have found much 
 Defenders of the idea have strong evidence too. Mrkva and colleagues studied 17,720 people and found that people at every level of knowledge and experience were loss averse, although more knowledge went with less of it and older consumers showed more.[^ch03-2] That fits the view that we build our preferences on the spot, leaning harder on losses when we know less.[^ch03-2] Why loss aversion happens at all, whether through emotion, attention, ownership or the way preferences are built, is still debated.[^ch03-1][^ch03-2] Field data point the same way: in more than 1.6 million putts on the professional golf tour, even the best players, Tiger Woods included, putted differently depending on where they stood relative to par, in a way consistent with loss aversion. It cost top golfers over $1.2 million a year in winnings.[^ch03-6]
 
 You'll meet loss aversion in "Don't lose your points" reminders, "You'll miss out" copy, and free trials where canceling means "losing" features. Loss framing is lawful; it crosses a line when the loss is false, like fake expiring rewards, or when it is used to make canceling harder.
+
+**How to use this in daily life**
+
+If losses loom larger, you can put that to work on your own goals by putting something at stake. In one field experiment, smokers could deposit money that they would forfeit if they failed a nicotine test six months later. Only 11 percent of those offered the contract took it up, but those offered it were 3 percentage points more likely to pass the test, and the effect persisted in surprise tests at 12 months.[^ch03-x5] A pledge to a friend that costs you something if you skip the gym works on the same principle.
+
+The catch is that the stake has to be big enough. In another field experiment with a savings commitment account that clients designed themselves, average savings rose a lot, but 55% of clients defaulted on their own plan and lost money, apparently because they had chosen penalties too low to overcome their temptation.[^ch03-x6] And since loss aversion may vanish for small sums,[^ch03-5] a tiny penalty may simply not bite.
+
+In your own reactions, the sharper sting of a loss is a feeling, not a fact about value. When "Don't lose your points!" makes your stomach tighten, that tightening is the message working.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Put gains and losses side by side.** When gains and losses were presented evenly and in random order, small amounts showed no loss aversion at all.[^ch03-5] Lay out what you'd gain and what you'd give up in the same format before deciding.
+- **Convert "losses" into money.** Expiring points or a "lost" feature are worth a definite amount. Ask what that amount is, and whether you'd pay it in cash.
+- **Learn the market.** In a study of 17,720 people, more knowledge went with less loss aversion.[^ch03-2] Knowing typical prices makes a "loss" easier to judge.
+- **Ask what is really being lost.** Often it is a bonus the seller created and can withdraw: a discount, a streak, a status level. Losing something that was never really yours is not much of a loss.
+
+**How companies and governments use it**
+
+None of these firms is measuring your personal loss aversion. They use the framing:
+
+- **Points and rewards.** In one loyalty program, customers stockpiled points mainly for cognitive and psychological reasons, valuing points differently from cash, not for economic ones.[^ch03-x7] Reminders that points will "expire" lean on that attachment. Chapter 14 covers loyalty schemes.
+- **Loss-flavored dark patterns.** In experiments with representative samples of American consumers, mild dark patterns more than doubled sign-ups for a dubious service, and aggressive ones made sign-up almost four times as likely.[^ch03-x8] Hidden information, trick questions and obstruction were especially effective; "must act now" messages did not increase purchase.[^ch03-x8]
+- **Cancelling as "losing".** Free trials and subscriptions that describe cancelling as losing features rely on the same pull. Chapter 14 shows how much inattention to subscriptions is worth to sellers.
+- **Health and public policy.** Commitment contracts like the smoking deposit above put a loss-based design to public-health use.[^ch03-x5]
+- **The pushback.** Luguri and Strahilevitz argue that many such designs may violate US laws against unfair and deceptive practices. Loss framing itself is lawful; making the loss false, or using it to block cancellation, is where regulators look.
 
 **Try this:** reframe the choice. Ask what you would choose if you didn't already own the thing, or hadn't been told you were about to "lose" it. For small stakes, try treating gains and losses the same; the evidence suggests that is closer to how you will actually feel.
 
@@ -71,6 +125,32 @@ Later research found a bigger limit. A 2022 meta-analysis of attribute-framing s
 
 You'll see framing on "95% fat-free" yogurt, in a doctor's "90% survival rate" rather than "10% mortality rate," and in the choice between "save $20" and "avoid a $20 fee." Sellers use it when they describe the same price gap as a discount rather than a surcharge.
 
+**How to use this in daily life**
+
+You can't avoid framing a choice when you describe it, so frame it fairly. When you explain a decision to your family or team, give both versions: "nine in ten patients survive this operation, one in ten doesn't." Hearing both makes it less likely that the wording, rather than the facts, decides.
+
+Framing can also help you start something good. A positive description makes things more appealing before people have tried them, so describing a new habit by what it gives you ("an hour of quiet") rather than what it costs ("an hour less sleep") may make it easier to begin.
+
+The catch is that the effect fades with experience. In the beef study, the gap between "75% lean" and "25% fat" shrank once people had tasted the meat.[^ch03-33] And framing shifted people's attitudes far more reliably than their intention to buy.[^ch03-34] A good frame gets someone to try something; it won't keep them coming back.
+
+In your own reactions, the warm feeling from "95% fat-free" is real, but it's a feeling about the label, not the yogurt.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Let experience correct the label.** Tasting the beef narrowed the gap that the frame had created.[^ch03-33] Where you can, try a sample, read the full specification or test the product before trusting the description.
+- **Ask for the all-in number.** In a grocery store, posting price tags that included sales tax reduced demand by 8 percent: shoppers under-react to costs that aren't shown on the tag.[^ch03-x9] Add the extras before you compare.
+- **Use one unit for everything.** Turn "% fat-free" into grams of fat, and turn "per day" prices into yearly ones.
+- **Separate liking from buying.** If a description makes you feel good, ask whether that feeling tells you anything about whether you need the product.
+
+**How companies and governments use it**
+
+- **Positive labels.** "95% fat-free" and "75% lean" choose the flattering side of the same number. The research suggests these labels shift how much people like a food more than whether they intend to buy it.[^ch03-34]
+- **Prices split into parts.** Showing a base price and adding fees later is a framing choice. When a grocery store showed tax-inclusive prices, demand fell by 8 percent.[^ch03-x9] Chapter 5 covers drip pricing and partitioned prices.
+- **Rules on the total price.** Governments now regulate this frame. In the US, the Federal Trade Commission's fees rule, in force since May 2025, requires the total price, including mandatory fees, to be shown up front for live-event tickets and short-term lodging. In the UK, the Digital Markets, Competition and Consumers Act 2024 treats the total price, including mandatory fees, as material information when a product is offered for sale.[^ch03-x10]
+- **Health communication.** Doctors and health agencies choose between survival and mortality wording every day. The classic studies show that the choice can reverse preferences,[^ch03-32] which is why giving both versions is good practice.
+
 **Try this:** flip the frame. Restate "75% lean" as "25% fat" and see if you still feel the same. Where you can, compare products on the same measure, not on whichever number each label chose to show you.
 
 *How sure are we?* Studies show that framing changes how we judge things, especially before we have tried them. The evidence that it changes what we actually buy is weaker.
@@ -87,6 +167,32 @@ The leading theory came from Alexander Rothman and Peter Salovey in 1997.[^ch03-
 It was a neat idea, and big tests have found only tiny differences. O'Keefe and Jensen pooled 93 studies with 21,656 people on prevention messages.[^ch03-36] Gain frames came out ahead, but the difference was tiny and driven by messages about dental hygiene. There was no difference for safer sex, skin cancer prevention or diet.[^ch03-36] For detection messages, such as screening, the same researchers pooled 53 studies with 9,145 people and found that loss frames were only slightly more persuasive, with a real advantage only for breast cancer detection.[^ch03-37] A third meta-analysis, by Gallagher and Updegraff, combined 94 studies and looked at actual behavior as well as attitudes.[^ch03-38] Gain frames were somewhat more likely to get people to carry out prevention behaviors, but there was no framing effect on attitudes or intentions, and none for detection.[^ch03-38]
 
 You'll see this choice in public-health campaigns ("Quit smoking and add years to your life" versus "Smoking takes years off your life"), and in company emails that stress what you'll gain by signing up or lose by leaving, though no verified test shows how much the commercial versions matter.
+
+**How to use this in daily life**
+
+Since the frame makes so little difference, spend your effort on the content of the message instead. If you want a parent to book a check-up or a colleague to back up their files, say clearly what to do and why it works. Research on fear appeals shows they are more effective when they include statements about what people can do,[^ch03-x11] and especially information that the recommended action works.[^ch03-x12]
+
+A field example makes the point. Three banks sent reminders to clients who had recently opened commitment savings accounts. Reminders increased the share of clients who reached their savings goals, and messages that mentioned both the goal and the financial incentive were especially effective. Whether the message was framed as a gain or a loss made no significant difference.[^ch03-x13]
+
+The catch: fear appeals have serious critics. One review of methodologically sound tests concluded that the evidence does not support positive effects of fear appeals.[^ch03-x14] If you use a warning, pair it with a clear, doable step.
+
+In your own reactions, notice when a message leaves you anxious but with nothing to do. That's a sign it was built to grab attention, not to help.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Strip off the frame.** Rewrite "you'll lose $300 a year" as "this saves $300 a year" and see whether your view changes. If it does, the wording was doing the work.
+- **Find the number underneath.** Ask how big the benefit or risk is, and for whom. A frame without a number is just tone.
+- **Ask what the action is, and whether it works.** A message that scares you should also tell you what to do. If it only sells you a product as the solution, check whether there is a cheaper or better way to reduce the risk.
+- **Wait before acting on alarm.** A short pause lets the feeling fade so you can look at the facts.
+
+**How companies and governments use it**
+
+- **Public health.** Health campaigns choose between gain and loss frames all the time. Across the large meta-analyses of such messages, the differences were small and mostly limited to particular topics such as dental hygiene and breast cancer detection.[^ch03-36][^ch03-37]
+- **Banks and savings.** In the three-bank reminder study, the content of the message mattered, and the gain-or-loss frame did not.[^ch03-x13]
+- **Fear-based health warnings.** Graphic cigarette-pack warnings are a government use of fear rather than of framing alone. Whether such appeals work is debated (see Chapter 10).[^ch03-x11][^ch03-x14]
+- **Retention emails.** Illustration: a streaming service could, for instance, email lapsing subscribers "Don't lose your watchlist" rather than "Keep enjoying your watchlist." We found no verified test of whether such commercial frames change what people do.
 
 **Try this:** when a message leans on fear of loss, notice it, and then look past it. The evidence suggests that the frame shouldn't sway you more than the facts underneath.
 
@@ -109,6 +215,34 @@ Experience matters too. John List studied real trading-card markets and ran a fi
 
 You'll see it when you ask too much for your car in a private sale, and in the drawer of things you'd never buy again but can't bear to throw out. Businesses lean on it with free trials, try-before-you-buy offers, "your cart" language and invitations to pick a product up.
 
+**How to use this in daily life**
+
+Knowing that owners ask more than buyers will pay helps in everyday trades. When you buy secondhand from a neighbor, expect their price to be high, and acknowledge their attachment instead of arguing about it ("I can see you've looked after it"). When you sell, assume buyers won't share your sense of the item's worth.
+
+It can also help with clutter. Ask of each item in the drawer: if I didn't own this, would I buy it today, at today's price? If the answer is no, the reluctance to part with it may simply be the gap between selling and buying.
+
+Practice helps too. In John List's study of trading-card markets, experience with trading played a significant role in eliminating the effect.[^ch03-17] Selling a few things you don't need is one way to get that experience.
+
+The catch is that researchers still argue about what causes the gap. Some of it may come from how the questions are asked rather than from ownership itself.[^ch03-14] So don't assume every high asking price is irrational: sometimes the seller knows the item better than you do.
+
+In your own reactions, the thought "it's worth more than that" often arrives the moment something becomes yours.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Look up the market price first,** before you name a price, so your feeling of ownership isn't the only number in your head.
+- **Trade more often.** In List's research, market experience moved traders toward the standard economic prediction.[^ch03-17] Regular selling seems to wear the effect down.
+- **Decide before the box arrives.** When you order online, decide whether you would buy the item at full price before it is in your hands, so that the feeling of owning it doesn't make the keep-or-return decision for you.
+- **Flip the question.** Instead of "what would I accept for this?", ask "what would I pay to get it back if I'd already sold it?" The two answers should be close; if they aren't, you're seeing the effect.
+
+**How companies and governments use it**
+
+- **Lenient return policies.** In three experiments on remote shopping, the decision to order and the decision to keep were separate, and the feeling of ownership depended more on perception than possession. The researcher concluded this can make lenient return policies benefit retailers.[^ch03-x15]
+- **Free returns.** In two long-term field studies, customers who paid for their own return cut their later spending at the retailer by 75%–100% within two years. Customers who got free returns spent 158%–457% of what they had spent before.[^ch03-x16] Easy returns lower the risk of buying, and once the item is at home, many people keep it.
+- **Free trials.** A trial puts the product in your hands before you pay. Chapter 14 shows how inattention then keeps paid subscriptions running.
+- **Government.** We found no published study of a government deliberately using the endowment effect. Defaults, which may draw partly on it, appear in "Sticking With What We've Got" below.
+
 **Try this:** when selling, check what similar items actually sell for, not what feels fair to you. When a free trial ends, ask whether you would buy the product fresh, at that price, today.
 
 *How sure are we?* The evidence is mixed. The gap is often found but is contested, and it shrinks or disappears with experience and careful procedures.
@@ -127,6 +261,30 @@ Designing something yourself does it too. In five studies, Franke, Schreier and 
 And the screen in your hand may play a part. In two lab studies, Brasel and Gips found that touchscreens raised feelings of ownership and magnified the endowment effect compared with traditional computers, leading to higher valuations.[^ch03-18] The effect was strongest for products where touch matters, viewed on a device the shopper owned.[^ch03-18] A 2023 review by Peck and Luangrath brings this whole body of work together.[^ch03-23]
 
 You'll see psychological ownership at work in product configurators, "see it in your room" tools, shops that invite you to handle the goods, and services that let you name your account.
+
+**How to use this in daily life**
+
+The feeling of "mine" is a powerful motivator, so you can share it. At work, letting people shape a project, rather than handing them a finished plan, gives them a stake in it. The idea of psychological ownership was developed in research on organizations.[^ch03-19] At home, letting children help design a meal or build their own bookshelf may make them value the result more.
+
+The catch is that ownership comes from success, not just effort. In the studies behind the "IKEA effect," people valued their own amateur creations about as highly as experts' work, but the effect disappeared when they built something and then destroyed it, or failed to finish it.[^ch03-x17] So give people tasks they can finish. And how something feels matters too: an unpleasant touch can lower an object's value.[^ch03-20]
+
+In your own reactions, a growing sense that an item is already yours, while you're still in the shop, is a sign the process has started.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Put it down and walk away.** After trying on or handling something, put it back and leave for a few minutes. If you still want it, you'll know it isn't just the feeling of holding it.
+- **Price the customization separately.** After designing your own trainers or configuring a laptop, look up the closest ready-made version and compare. The pride of having designed it yourself is part of what you're paying for.[^ch03-21]
+- **Watch your own phone.** Touchscreens magnified the endowment effect, most strongly on a device the shopper owned.[^ch03-18] Shopping on your own phone may be when ownership feelings run strongest.
+- **Notice imagined touch.** Ads that invite you to picture holding a product can create ownership feelings too.[^ch03-20] Ask whether you want the item or just the picture.
+
+**How companies and governments use it**
+
+- **Configurators and co-design.** Self-designed products drew significantly higher willingness to pay in five studies.[^ch03-21] Product configurators, build-your-own toys and meal kits that leave the last step to you all invite this.
+- **Open displays.** In two experiments, barriers to touch, such as a display case, lowered shoppers' confidence in their judgments and increased frustration among people more motivated to touch.[^ch03-x18] That's one reason many shops let you pick products up.
+- **Free returns as a stand-in for touch.** Online sellers that can't let you handle goods often offer easy returns instead; see the endowment effect above.
+- **Health messages.** In a megastudy of 47,306 patients, the most effective text reminder told patients twice that a flu shot was reserved for them.[^ch03-x19] The wording hints at ownership, though the study did not test whether that is why it worked.
 
 **Try this:** notice when you've started calling an item "mine" before you've bought it. And after customizing a product, compare its price with ready-made alternatives before you check out.
 
@@ -147,9 +305,34 @@ How strong is it? A 2019 meta-analysis of defaults pooled 58 studies with 73,675
 
 You'll meet it in auto-renewal and rollover plans, upgrade screens with your current plan already selected, and opt-out add-ons, which are restricted in many places.
 
+**How to use this in daily life**
+
+If whatever is already in place tends to stay, the most useful thing you can do is put good things in place. Set up automatic transfers into savings, so that saving happens unless you stop it. Sign up for your workplace pension if it isn't automatic. The 401(k) study showed how strongly people stay with what has been set up for them.[^ch03-24] For a team, a sensible standard setting, such as a shared template, will be used far more than a recommended one.
+
+The catch is that defaults don't always work. In the 2019 meta-analysis, several studies found no effect, and two found that the default pushed people the other way.[^ch03-26] And effects are smaller at scale: across many trials, nudges in general averaged 8.7 percentage points in academic journals but 1.4 percentage points when two nudge units ran them at scale.[^ch03-x20] That study covers nudges in general, not only defaults.
+
+In your own reactions, the comfort of "I'll just keep what I have" is often relief at not having to decide, not a judgment that what you have is best.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Use the blank-list test.** For each contract you hold, ask whether you would choose it today from a blank list of options.
+- **Use the moments that force a decision.** In payment-card data, months in which cards were replaced had much higher subscription cancellation rates.[^ch03-x21] A new card, a move or a birthday is a good time to review.
+- **Ask who set the default and why.** People often treat a default as advice.[^ch03-24] The firm that pre-selected your plan may not have your interests at heart.
+- **Review once a year.** A fixed date keeps reviews from depending on your mood.
+
+**How companies and governments use it**
+
+- **Pensions.** Automatic enrollment is the best-known public use of the status quo. A related design requires a choice: when one company asked new hires to make an explicit 401(k) decision, enrollment rose by 28 percentage points compared with opt-in.[^ch03-x22]
+- **Upgrades by default.** In two field experiments, couples were more likely to book a better room and extra meals when the higher-grade option was the default; solo travelers were not affected.[^ch03-x23]
+- **Subscriptions.** Compared with fully attentive consumers, inattention raises subscription sellers' revenues by between 14% and more than 200%.[^ch03-x21] In one field experiment, recommending cheaper plans to customers raised churn from 6% to 10% over three months, partly by lowering their inertia.[^ch03-x24]
+- **Organ donation.** The famous default story is more complicated than it looks: switching to opt-out laws was followed by a non-significant 7% rise in deceased donors and a significant 29% drop in living donors.[^ch03-x25]
+- **The pushback.** In the EU, consumers must expressly agree to any extra payment, and if consent was inferred from a default option such as a pre-ticked box, they are entitled to a refund.[^ch03-x26] In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was struck down by a federal appeals court in July 2025; the older rule was restored and new rulemaking began in 2026.[^ch03-x27] An audit of subscription sites found cancellation flows with deliberate barriers, such as forcing a phone call.[^ch03-x28]
+
 **Try this:** put an annual reminder in your calendar to review your subscriptions and suppliers. When you see a pre-selected option, ask whether you would pick it from a blank list.
 
-*How sure are we?* Studies show this effect in many settings, from lab scenarios to real retirement plans: we really do tend to stick with what's already in place. How large it is, once the tendency to publish striking results is accounted for, is less certain.
+*How sure are we?* Studies show this effect in many settings, from lab scenarios to real retirement plans: we really do tend to stick with what's already in place. How large it is, once the tendency to publish striking results is accounted for, is less certain. The pension, subscription and upgrade examples rest on large field studies, stronger evidence than the lab scenarios.
 
 ## Harm by Doing vs Not Doing
 <!-- VAL-13 -->
@@ -165,6 +348,34 @@ A year later, Spranca, Minsk and Baron gave people scenarios in which an action 
 Does it hold up? A 2022 preregistered meta-analysis by Yeung, Yay and Feldman pooled 21 samples from 13 articles.[^ch03-54] It found a clear omission bias that mostly survived adjustments for the tendency to publish striking results, though the tests were mixed and the evidence base is small.[^ch03-54] Importantly, the effect was stronger for judgments of morality and blame than for people's own decisions.[^ch03-54]
 
 You'll see it in leaving a poor investment where it is rather than switching, and in sticking with an opt-out default partly because changing it would feel like a decision you'd be responsible for (a plausible link rather than a tested one).
+
+**How to use this in daily life**
+
+The bias makes doing nothing feel safe, so the most useful move is to make inaction visible as a choice. When you're helping a relative decide about a treatment or a vaccine, set out what happens if they act and what happens if they don't, in the same terms. When a team is stuck on a risky change, ask what the cost of keeping things as they are will be next year.
+
+Researchers have built this into a design called "enhanced active choice," which asks people to choose while highlighting what they lose by the option they don't prefer. Its inventors proposed it as an alternative where automatic enrollment is infeasible or unethical, and tested it in a series of studies including two field experiments.[^ch03-x29]
+
+The catch is that the bias is stronger when we judge others than when we choose for ourselves.[^ch03-54] It may shape blame, at work or in families, more than it shapes your own decisions.
+
+In your own reactions, notice the relief of "at least it wasn't my fault." It can make a bad outcome feel more acceptable than it should.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Write a "do nothing" column.** List the likely outcomes of not acting next to those of acting, with the same level of detail.
+- **Judge others as you'd judge yourself.** If a colleague's action went wrong, ask whether you would have blamed them as much if the same harm had come from a decision to wait.
+- **Set a review date for passive choices.** Leaving a fund or contract as it is should be a decision you revisit, not a default you forget.
+- **Separate blame from outcome.** Ask which choice leads to the best expected result, then, separately, which one you could defend. They aren't always the same.
+
+**How companies and governments use it**
+
+We found no published study of a company deliberately exploiting omission bias. What organizations do use is the contrast between acting and not acting:
+
+- **Active choice.** Requiring a decision removes "doing nothing" as an option. In the 401(k) study described above, it raised enrollment by 28 percentage points.[^ch03-x22]
+- **Enhanced active choice.** Highlighting what is lost by not taking the preferred option is designed to counter the comfort of inaction.[^ch03-x29]
+- **Vaccination.** The classic studies of omission bias used hypothetical vaccine decisions.[^ch03-53] Health systems trying to raise vaccination rates face the same reluctance; Chapter 8 covers text reminders that raised flu vaccination.
+- **Defaults.** Illustration: an insurer could, for instance, renew a policy automatically, knowing that switching feels like a choice you'd be responsible for if the new insurer let you down. The link is plausible but hasn't been tested.
 
 **Try this:** compare the likely outcomes of acting and of not acting side by side. Doing nothing is also a choice, and it has consequences too.
 
@@ -187,6 +398,34 @@ Schneider and Shor asked 158 people about the same bets in three ways: by choosi
 
 You'll recognize it in preferring a guaranteed small refund over a chance at a bigger one, or in paying extra for a guaranteed delivery date. Shops offer "guaranteed" promises and price locks, and sure discounts instead of prize draws, though these uses haven't been tested in the studies above.
 
+**How to use this in daily life**
+
+People value certainty highly, so when you make a promise to your children, your team or a client, a firm small commitment may be worth more to them than a vague larger one. "I'll definitely be there for the first half" can mean more than "I'll try to make the whole thing."
+
+You can also use what weakens the effect. In the 2023 re-analysis, the certainty effect weakened when bets were presented in steps or as frequencies.[^ch03-28] If you want a group to weigh options fairly, describe chances as "8 in 10" rather than "80%," and lay out the steps.
+
+The catch is that the certainty premium isn't always a mistake. Sometimes a sure thing really is worth paying for: if a late delivery would ruin a wedding, a guaranteed date is sensible insurance.
+
+The same pattern runs the other way. Prospect theory predicts that people play it safe when a gain is sure but gamble when the alternative is a sure loss.[^ch03-1] If you're settling a dispute with someone facing a certain loss, expect them to hold out for a long shot, and consider offering a certain, partial solution instead of an all-or-nothing one.
+
+In your own reactions, the relief at seeing "guaranteed" is a feeling about certainty, not a measure of how likely the ordinary option is to fail.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Name a price instead of picking.** When Schneider and Shor asked people to name prices, the most common answers maximized the average payoff, even though the most common choices showed the certainty effect.[^ch03-29] Asking yourself "what is this guarantee worth to me in dollars?" may put you in that calmer mode.
+- **Turn percentages into frequencies.** "Arrives on time 9 times in 10" is easier to judge than "90% on time," and frequency formats weakened the effect in the lab.[^ch03-28]
+- **Read what the guarantee covers.** A promise is only as good as its terms and the firm behind it.
+- **Ask what failure would cost you.** If the ordinary option falls short, how bad is that really?
+
+**How companies and governments use it**
+
+- **Warranties as reassurance.** In five classic experiments, a good warranty consistently reduced consumers' perceived financial risk.[^ch03-x30]
+- **Not every guarantee works.** In a randomized field experiment selling solar lamps in Senegal, third-party certification and warranties increased demand for high-quality lamps, but a money-back guarantee did not.[^ch03-x31]
+- **Guaranteed delivery and price locks.** Illustration: an online shop could, for instance, charge extra for a guaranteed delivery date, knowing that certainty feels worth more than a small improvement in the odds. We found no published test of how much such offers rely on the certainty effect.
+- **Government.** We found no published study of a government deliberately using the certainty effect.
+
 **Try this:** when a "guaranteed" option costs extra, estimate how likely the ordinary option really is to fall short, and what it would cost you if it did.
 
 *How sure are we?* Studies show this effect reliably in standard lab formats, but it is sensitive to how the choice is presented, and there is little direct evidence from shopping.
@@ -206,9 +445,37 @@ A 2012 review by Fehr-Duda and Epper found a large body of evidence that our app
 
 You'll meet this in lottery tickets, extended warranties on cheap electronics, gadget insurance, low-deductible policies and "1 in 10 orders free" prize draws. Selling add-on insurance by exaggerating the chance of loss counts as mis-selling in many markets.
 
+**How to use this in daily life**
+
+Because we overweight small chances, a simple rule helps: insure the big things, and cover the small ones yourself. Home, health and liability cover protect you against losses you couldn't absorb. Warranties on cheap gadgets protect you against losses you could. Putting the money you'd have spent on small warranties into a savings pot is a practical way to self-insure.
+
+You can use the same tendency for fun on purpose. If you enjoy the occasional lottery ticket, treat it as entertainment with a fixed budget, not as a plan.
+
+When you explain a risk to family or colleagues, turn chances into people: "about 2 in 100" is easier to picture than "2%."
+
+The catch is that weighting cuts both ways. We also treat large chances as smaller than they are,[^ch03-1] so a "very likely" problem can get too little attention. A common, boring risk, like a car needing new tires, often deserves more planning than a rare, dramatic one.
+
+In your own reactions, the "what if" tug you feel at the warranty checkbox is the small probability getting extra weight.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Look up the real rate.** Ask how often the problem actually happens, not how vivid it feels. A seller's description of what could go wrong is not a frequency.
+- **Beware the post-disaster spike.** In the United States, flood insurance take-up spikes the year after a flood and then steadily declines back to where it was.[^ch03-x32] Coverage you need doesn't stop being needed when the news moves on.
+- **Compare the price with the likely cost.** Multiply the chance of the problem by what it would cost to fix, then compare that with the price of the cover.
+- **Pick your deductible by your budget.** Choose the highest deductible you could comfortably pay tomorrow, rather than the lowest one on offer.
+
+**How companies and governments use it**
+
+- **Small-scale insurance.** People buy small-scale insurance at exorbitant prices, and bettors overvalue long shots.[^ch03-31] In real insurance choices, substantial overweighting of small probabilities helped explain people's choice of deductibles.[^ch03-30]
+- **News-driven demand.** After large floods, even communities in the same TV market that were not flooded increased flood-insurance take-up, at one-third the rate of flooded ones.[^ch03-x32] What people see in the news shapes the risks they insure.
+- **Better insurance menus.** On health-insurance exchanges, ordering plans from best to worst and grouping them into tiers together improved people's insurance choices in a field study and three experiments.[^ch03-x33]
+- **The pushback.** Selling add-on insurance by exaggerating the chance of loss is treated as mis-selling in many markets.
+
 **Try this:** turn chances into people. "A 2% chance" becomes "20 out of 1,000 people," which is easier to picture. For small, cheap items, consider insuring yourself: skip the warranty and put the money aside.
 
-*How sure are we?* Studies show this effect well, including in real insurance purchases.
+*How sure are we?* Studies show this effect well, including in real insurance purchases. The insurance examples come from large real-world data, which is where this effect is best supported.
 
 ## The Lure of Zero Risk
 <!-- VAL-10 -->
@@ -224,6 +491,32 @@ The pull toward zero can lead people to want risks removed that barely matter. I
 A 2017 set of four studies by Schneider and colleagues showed that the bias is real but very sensitive to context.[^ch03-39] It persisted across methods, but was more common in abstract tasks than concrete ones and depended on whether the zero-risk option seemed appropriate for the decision.[^ch03-39] People who chose zero risk in one area were no more likely to do so in another, which suggests it isn't a fixed personality trait.[^ch03-39] The researchers' explanation is that we find uncertainty uncomfortable and tend to overvalue certainty, so a zero-risk option feels uniquely attractive even when it leads to a worse overall result.[^ch03-39]
 
 You'll see it in "100% money-back guarantees," "zero fraud liability" on cards, and "free from" labels on products that remove one ingredient entirely.
+
+**How to use this in daily life**
+
+The pull of zero can be helpful when zero really is the right goal. "No phones at the dinner table" is easier to keep than "fewer phones," because a complete rule needs no judgment each time. Clear rules of this kind can make family habits stick.
+
+But for safety and money, start with the biggest risk, not the one you can remove completely. If you're childproofing a home, securing heavy furniture may matter more than buying a "100% safe" product for a smaller hazard.
+
+The catch is that the bias depends a great deal on the situation, and choosing zero risk in one area doesn't predict choosing it in another.[^ch03-39] So it's worth checking each decision on its own terms.
+
+In your own reactions, the satisfying click of "100%" or "zero" is a feeling about certainty. It doesn't tell you how much risk you've actually removed. Notice, too, that a new risk tends to feel bigger than an old one of the same size: in the classic study, increases in risk were valued much more than decreases of the same size.[^ch03-40]
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Rank risks by size first.** Before choosing, list the risks you face and how large each one is. Then ask which option removes the most risk overall.
+- **Ask "zero of what?"** A "free from" label removes one ingredient. It says nothing about the rest of the product.
+- **Make it concrete.** The bias was more common in abstract tasks than concrete ones.[^ch03-39] Picture the actual harm you're avoiding, and how often it would happen.
+- **Compare absolute reductions.** Cutting a risk from 5% to zero removes 5 points. Cutting another from 30% to 20% removes 10. Write the numbers down.
+
+**How companies and governments use it**
+
+- **"Risk-free" offers.** Free returns let shoppers try a product at no risk. In a field experiment, offering free returns late in the shopping process raised purchase rates by 31.6%, and worked best for younger, less experienced customers and higher-value products.[^ch03-x34]
+- **"Zero liability" and "100% guarantees."** Cards that promise zero fraud liability and products sold with "100% money-back guarantees" offer a zero, but a guarantee doesn't always raise demand (see the solar-lamp study under the certainty effect).[^ch03-x31]
+- **"Free from" labels.** Products that remove one ingredient entirely appeal to the same preference for a clean zero.
+- **Public policy.** The early research looked at how people value cutting health risks. In a survey about hazardous waste, most respondents cared more about polluters paying than about deterrence or future benefit, even wanting "harmless" sites cleaned up.[^ch03-41] Preferences like these matter for public policy, since they shape which risks people want removed. We found no study of a government deliberately exploiting the bias.
 
 **Try this:** before paying for zero, ask how big the risk was to begin with, and whether a different option would reduce your overall risk by more.
 
@@ -246,6 +539,32 @@ Can learning about the bias help? Partly: learning about the Ellsberg paradox re
 
 You'll meet businesses reducing ambiguity for you with precise delivery dates instead of ranges, fixed prices instead of "from" prices, and clear return terms.
 
+**How to use this in daily life**
+
+If people dislike not knowing the odds, you can help them by removing ambiguity. Give a clear time rather than "sometime this afternoon," and a price rather than "it depends." At work, a proposal that spells out the likely range of outcomes, with its midpoint, will get a fairer hearing than one that leaves people guessing.
+
+You can also loosen the bias in yourself. Simply learning about the Ellsberg paradox reduced ambiguity aversion, though it didn't abolish it.[^ch03-46] Reading this entry may already help a little.
+
+The catch is that precision persuades even when it isn't earned. A precise value looks better than a range with the same average.[^ch03-43] So a confident single number from a seller, a forecaster or a colleague can look more reliable than an honest range.
+
+In your own reactions, unease about an unfamiliar brand or investment is a feeling about not knowing, which isn't the same as knowing it's worse.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Learn the trap.** Learning about the Ellsberg paradox reduced ambiguity aversion in a study, though not completely.[^ch03-46]
+- **Check whether familiar means better or just better known.** Sometimes it does mean better: one large study found that households earned an extra 3.2% a year on local stock holdings, suggesting real local knowledge.[^ch03-x35] At other times it doesn't: employees of the worst-performing firms put 10.37% of their discretionary retirement contributions into company stock, those at the best performers 39.70%, and these choices didn't predict future performance.[^ch03-x36]
+- **Ask whether you're choosing for an audience.** The preference for established brands was stronger when people expected others to judge their choices.[^ch03-44] Choose what you'd pick if no one would ever know.
+- **Look at the range's midpoint and worst case,** not just the precise number next to it.
+
+**How companies and governments use it**
+
+- **Established brands.** Shoppers who disliked ambiguity were more likely to prefer an established brand, even a clearly weaker one, and making the ambiguity more noticeable strengthened that preference.[^ch03-44]
+- **Quality signals.** In the Senegal solar-lamp experiment, certification and warranties raised demand for high-quality lamps, but they also raised demand for low-quality lamps among people least familiar with the product.[^ch03-x31] A label that reduces uncertainty can help imitators too.
+- **Employer stock.** Retirement plans that offer the employer's own shares tap familiarity. In large plans, about a third of assets were in company stock.[^ch03-x36]
+- **Precise promises.** Many sellers give precise delivery dates, fixed prices and clear return terms, which reduce ambiguity for shoppers. We found no published study measuring how much those choices rely on ambiguity aversion, or of a government deliberately using it.
+
 **Try this:** when a range puts you off, look at its midpoint and its worst case directly. And ask whether the "safe" brand is actually better, or just more familiar.
 
 *How sure are we?* Studies show this effect in many settings, including brand choice and real investing.
@@ -266,6 +585,32 @@ A 2016 meta-analysis of 81 studies with 45,618 people, focused on health behavio
 Regret doesn't always make us cautious either. Reviewing the research, Marcel Zeelenberg found that it matters a great deal whether we expect to find out how the option we turned down would have worked out.[^ch03-47] Depending on that, anticipated regret can push people toward safer choices or riskier ones.[^ch03-47]
 
 You'll meet it in price-match guarantees and "lowest price" promises, easy exchanges and returns, and expiry dates on coupons and offers. Fake deadlines designed to trigger regret are a form of false urgency.
+
+**How to use this in daily life**
+
+Anticipated regret can work in your favor. Across 81 studies of health behavior, regret about not acting was a stronger predictor than regret about acting.[^ch03-50] Asking "will I regret not going?" before skipping a check-up, a workout or a call to an old friend may tip you toward doing it.
+
+The catch is that deliberately stirring regret seems to work only briefly. In a meta-analysis of interventions, effects on behavior appeared immediately afterwards, but effects on intentions and regret had faded by later follow-up.[^ch03-51] A regret prompt can get someone through the door once; it won't build a habit.
+
+There's another catch for decisions about money. Regret can push you toward the defensible brand-name choice rather than the best one,[^ch03-48] and toward cashing a coupon just before it expires, whether or not you need the item.[^ch03-49]
+
+In your own reactions, the "I'd kick myself" feeling is a forecast, and how much it should count depends partly on whether you'll ever learn how the other option turned out.[^ch03-47]
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Ask whether you'll ever find out.** If you won't learn how the cheaper option would have worked, the regret you fear may never come.
+- **Separate "best" from "easiest to defend."** Write down which option you think is best, then which one you'd find easiest to explain if it went wrong. If they differ, decide which matters more.
+- **Set your own deadlines.** People who had long deadlines on gift cards and certificates procrastinated more and redeemed less, against their own predictions.[^ch03-x37] Put a date in your calendar well before an offer runs out, then ignore the seller's countdown.
+- **Treat a sudden deadline as a sales tool.** If the offer is something you'd buy anyway, fine. If not, the deadline is the only reason you're interested.
+
+**How companies and governments use it**
+
+- **Expiry dates.** Coupon redemptions show a second peak just before the expiry date, consistent with regret theory.[^ch03-49] Retailers use expiry dates on coupons and offers.
+- **Fake urgency doesn't help much.** In the large dark-patterns experiment, "must act now" messages did not increase purchase.[^ch03-x8] Fake deadlines designed to trigger regret are treated as false urgency.
+- **Health deadlines.** In two natural field experiments, deadlines for booking dental check-ups made patients act earlier and at a persistently higher frequency, even when no reward was attached.[^ch03-x38] Limits on memory and attention seemed to explain the response, not regret alone.
+- **Price-match guarantees.** Illustration: a store could, for instance, promise to refund the difference if you find the same item cheaper, removing the fear of regret that keeps people searching. We found no published study measuring how much such promises rely on regret.
 
 **Try this:** ask whether you're choosing the best option or simply the one that's easiest to defend. And remember that you usually won't find out how the other option would have turned out.
 
@@ -288,6 +633,34 @@ Grinblatt and Keloharju then tested the idea in a different country, using data 
 
 You'll see the disposition effect beyond the stock market whenever someone refuses to sell a house or car for less than they paid.
 
+**How to use this in daily life**
+
+If selling a loser hurts, decide your selling rules before you're in the situation. For example, write down when you'll review a holding and what would make you sell, whether the price has risen or fallen. A rule set in calm moments is easier to follow than a judgment made while looking at a red number.
+
+Tax can give you a constructive reason to sell losers. Investors in the 1998 study sold more losers in December, when there was a tax reason to do so.[^ch03-56] If your tax system rewards realizing losses, that gives you a reason to act rather than wait.
+
+The same pattern shows up outside investing. The condo owners facing a loss held out for more and sold more slowly.[^ch03-7] When you sell a house, car or bike, the price you paid tells buyers nothing.
+
+The catch is that a strict rule can force sales at bad moments. Set it as a trigger for review, not an automatic sale.
+
+In your own reactions, the urge to "wait until it comes back" is often the wish to avoid admitting a loss.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Use the cash test.** Ask, "If I had cash instead of this share, would I buy it today?" The answer doesn't depend on what you paid.
+- **Look at the whole portfolio,** not each holding. A loss in one place may be balanced by a gain elsewhere.
+- **Notice where your attention goes.** Investors pay disproportionate attention to positive news about their stocks that they already know, and that attention affects their trading.[^ch03-x39] Read the bad news on a holding as carefully as the good.
+- **Ask someone without a stake.** A friend who didn't buy the share won't feel the loss you feel.
+
+**How companies and governments use it**
+
+- **Brokerage data.** The best evidence for this effect comes from brokerage accounts, where investors' preference for selling winners lowered their after-tax returns.[^ch03-56] The pattern also appeared across the Finnish stock market.[^ch03-57]
+- **Investing apps.** Illustration: an investing app could, for instance, show your gains prominently and your losses less so, making winners feel worth selling and losers easy to ignore. We found no published test of an app doing this.
+- **Resale marketplaces.** Sellers on resale sites often anchor on what they paid, as the condo owners did.[^ch03-7] This is an inference from the housing research, not a tested finding about any marketplace.
+- **Government.** Tax rules shape when people sell, as the December pattern shows,[^ch03-55] but we found no published study of a government designing them to counter the disposition effect.
+
 **Try this:** ask yourself, "If I had cash instead of this share, would I buy it today?" Set rules for selling in advance. And remember that tax rules may actually favor realizing losses.
 
 *How sure are we?* Research consistently shows this effect, in large real-world studies covering huge numbers of trades.
@@ -307,6 +680,34 @@ But a more realistic test cast doubt on the obvious remedy. Beshears, Choi, Laib
 
 You'll meet this in investment apps that push daily performance notifications, and in the urge to switch to cash after a bad week. Some advisers counter it by showing charts of long-term returns.
 
+**How to use this in daily life**
+
+Checking less often is worth trying for your peace of mind. In lab experiments, people who saw their results less often took more risk and, in one study, earned more.[^ch03-65] Deciding to review your pension once or twice a year spares you the weekly sting of red numbers.
+
+You can use this when helping family members too. If a parent is anxious about savings in a falling market, showing a long-term chart may help more than reassurance about a single week.
+
+The catch is that the realistic test didn't find the expected benefit. When Beshears and colleagues showed people their returns less often, or as long-term ranges, it did not change how much they put into stocks overall.[^ch03-67] So checking less may make you feel better without changing what you do.
+
+In your own reactions, notice that the urge to check is uneven. After market declines, investors logged into their accounts 9.5% less often, and they paid less attention when markets were volatile.[^ch03-x40] Looking only when it feels safe is a bias of its own.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Schedule your reviews.** Pick fixed dates, so that looking doesn't depend on whether the news is good or bad.
+- **Turn off daily performance alerts** for long-term accounts. A daily number invites a daily decision.
+- **Decide in advance what a fall would mean.** Write down what you'd do if your savings dropped by a set amount. Then you can check the plan, not your nerves.
+- **Know which way you lean.** Not everyone looks away from losses. In one sample, investors monitored their portfolios more after both positive and negative daily returns, more like hyper-vigilant meerkats than ostriches.[^ch03-x45] If you check more when things go wrong, that is the moment to step back.
+- **Don't expect expertise to protect you.** Professional traders showed the pattern more strongly than students did.[^ch03-66]
+
+**How companies and governments use it**
+
+- **Attention to good news.** Investors pay disproportionate attention to good news about stocks they own, and that attention affects their trading (see "Selling Winners, Keeping Losers").[^ch03-x39] Any service that wants you to keep looking has a reason to lead with gains.
+- **Investment apps.** Many apps push daily performance notifications. We found no published study measuring their effect on how much risk people take.
+- **Advisers and pension providers.** Some advisers show long-horizon return charts to counter short-term reactions. The realistic experiment above suggests this may not change what people invest.[^ch03-67]
+- **The academic case.** Myopic loss aversion was proposed to explain why stocks have paid so much more than bonds: investors who evaluate their portfolios often demand a bigger reward for holding them.[^ch03-63]
+- **Pension design.** Illustration: a pension provider could, for instance, make its app show annual results by default, with daily figures one tap away. We found no published study of a provider or government doing this.
+
 **Try this:** decide in advance how often you'll review long-term investments, say once or twice a year. Turn off daily performance notifications for long-term accounts, and look at the range of long-term outcomes before reacting to a short-term loss.
 
 *How sure are we?* The evidence is mixed. The effect is clear in lab experiments, but less clear in realistic investing, and simply showing people their returns less often may not change what they do.
@@ -323,6 +724,32 @@ The classic study was by Richard Thaler and Eric Johnson, published in 1990.[^ch
 A 2025 meta-analysis by Kasumi Dan pooled 36 studies.[^ch03-59] It confirmed a house-money effect of low-to-moderate size, with a lot of variation between studies.[^ch03-59] The effect was strong in controlled experiments but weaker in settings closer to the real world.[^ch03-59] It also shrank in more recent studies, and there were slight signs of publication bias, the habit of striking results getting published more often than dull ones.[^ch03-59]
 
 You'll see it in a tax refund or bonus spent on treats, or winnings bet rather than pocketed. Casinos offer "free play" credits, and store credit, gift cards and cashback wallets may work in a similar way, though those haven't been tested in the studies above. The use of free credits by gambling companies is regulated in many places.
+
+**How to use this in daily life**
+
+You can turn the house-money feeling into something useful by deciding in advance what windfalls are for. A rule such as "half of any bonus or refund goes into savings" makes the choice before the money arrives.
+
+A savings account that locks money away can help. When a Philippine bank offered a commitment savings account that restricted access to savings, 28.4 percent of clients offered it opened one, and after twelve months average savings balances in the group offered it rose by 81 percentage points relative to the control group.[^ch03-x41] Putting a windfall somewhere hard to reach makes it harder to treat as play money.
+
+The catch is that most people decline such products, and commitments can backfire if the penalty is too weak (see "Loss Aversion").[^ch03-x6]
+
+In your own reactions, a windfall feels lighter than wages. That lightness is the effect, not a fact about the money.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Wait a day.** Leave windfall money untouched for at least a day before deciding what to do with it.
+- **Count it in hours of work.** Ask how many hours you'd have to work to earn the windfall. Thinking of it as wages you didn't have to earn may make it harder to treat as play money.
+- **Set a limit before you play.** A near-miss is a loss, but near-misses increased the motivation to continue, led to faster gambling and to larger bets than full misses in online slot experiments.[^ch03-x42] Decide your stop point before any win or "almost" win.
+- **Watch the "breaking even" urge.** After a loss, a chance to break even was especially attractive.[^ch03-58] Chasing losses is the mirror image of playing with house money.
+
+**How companies and governments use it**
+
+- **Casino "free play."** Casinos offer free-play credits, and gambling companies' use of free credits is regulated in many places.
+- **Near-misses.** Gambling products can engineer how often near-misses occur, which Palmer and colleagues describe as a structural feature of the games.[^ch03-x42] In one experiment, a 30% near-miss rate produced the most persistent slot play, compared with 15% and 45%.[^ch03-x46] Chapter 16 covers near-misses.
+- **Gift cards and store credit.** These may feel like house money too, though the studies above didn't test them. People also procrastinate on using gift cards with long deadlines, which lowers redemption.[^ch03-x37] Chapter 14 covers unredeemed value.
+- **Government.** We found no published study of a government deliberately using the house-money effect. Commitment savings products like the Philippine one were tested by researchers working with a bank.[^ch03-x41]
 
 **Try this:** move any windfall into your normal account before deciding what to do with it. Then treat $50 of winnings exactly like $50 of wages, because that is what it is.
 
@@ -343,9 +770,35 @@ And in real credit card data, people mostly do something else. Gathergood, Mahon
 
 You'll see these patterns in a small store card cleared before a big high-interest one. Debt apps that show "accounts closed" as a progress measure may play to the same feeling.
 
+**How to use this in daily life**
+
+The math says to pay off the highest interest rate first. But motivation matters too: in a debt-settlement program, closing accounts predicted getting out of debt, whatever their dollar balance.[^ch03-61] If you need early wins to keep going, you can combine both: clear one tiny balance for the boost, then send everything extra to the highest rate.
+
+If you help a partner or a grown-up child with their debts, start by listing every debt with its interest rate. Simply seeing the interest helps: in the debt-management experiments, highlighting how much interest each debt had built up helped people cut their total debt faster.[^ch03-60]
+
+The catch is that real people mostly don't do either. In credit card data, people split their payments in proportion to what they owed on each card.[^ch03-62] That rule of thumb feels fair but costs interest.
+
+In your own reactions, the satisfaction of clearing a small debt is a real reward. Just know what it costs.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Show yourself the interest.** Highlighting accumulated interest helped people repay more efficiently in experiments.[^ch03-60]
+- **Ignore the minimum payment.** In a survey of 248 UK credit-card holders, the size of the minimum repayment was strongly correlated with what people actually paid, and in an experiment, showing minimum-repayment information lowered repayments.[^ch03-x43] Start from the full balance and work down.
+- **Don't autopay the minimum.** After people set an automatic minimum payment, they stopped making the occasional larger repayments they had made before; about 8% of all interest ever paid was due to this effect.[^ch03-x44] Set the automatic payment to the full balance or a fixed amount you choose.
+- **Compare savings and debt rates.** If your savings earn less than your card charges, consider using some savings to clear the debt.
+
+**How companies and governments use it**
+
+- **The minimum payment.** The minimum is the most prominent number on a card statement and acts as an anchor.[^ch03-x43] How it is presented, and whether autopay offers the minimum first, are design choices that affect how much interest people pay.[^ch03-x44]
+- **Prompts that help.** In the same research, prompts for full repayment produced large counter-effects in an experiment.[^ch03-x44] Card issuers and regulators could use such prompts; we found no published study of one doing so at scale.
+- **Debt apps.** Illustration: a debt app could, for instance, celebrate each account closed with a badge, playing to the small-victories feeling, whether or not that order saves money.
+- **Debt-settlement programs.** The program in Gal and McShane's study shows that tracking accounts closed can be useful as a motivator.[^ch03-61]
+
 **Try this:** list your debts by interest rate and send any extra money to the highest rate first. If you need motivation, track the total interest you've saved rather than the number of accounts closed.
 
-*How sure are we?* The evidence is mixed. The habit is clear in experiments, but in real credit card data people mostly use a different shortcut, and closing accounts may even help some people stay on track.
+*How sure are we?* The evidence is mixed. The habit is clear in experiments, but in real credit card data people mostly use a different shortcut, and closing accounts may even help some people stay on track. The minimum-payment findings come from large field data and are stronger than the evidence on debt order itself.
 
 ## The Takeaways
 
@@ -438,3 +891,49 @@ Before you decide, run through these questions:
 [^ch03-65]: Thaler, R. H., Tversky, A., Kahneman, D., & Schwartz, A. (1997). The Effect of Myopia and Loss Aversion on Risk Taking: An Experimental Test. The Quarterly Journal of Economics, 112(2), 647–661. https://doi.org/10.1162/003355397555226
 [^ch03-66]: Haigh, M. S., & List, J. A. (2005). Do Professional Traders Exhibit Myopic Loss Aversion? An Experimental Analysis. The Journal of Finance, 60(1), 523–534. https://doi.org/10.1111/j.1540-6261.2005.00737.x
 [^ch03-67]: Beshears, J., Choi, J. J., Laibson, D., & Madrian, B. C. (2017). Does Aggregated Returns Disclosure Increase Portfolio Risk Taking? The Review of Financial Studies, 30(6), 1971–2005. https://doi.org/10.1093/rfs/hhw086
+[^ch03-x1]: Urbany, J. E., Bearden, W. O., & Weilbaker, D. C. (1988). The Effect of Plausible and Exaggerated Reference Prices on Consumer Perceptions and Price Search. Journal of Consumer Research, 15(1), 95. https://doi.org/10.1086/209148
+[^ch03-x2]: Compeau, L. D., & Grewal, D. (1998). Comparative Price Advertising: An Integrative Review. Journal of Public Policy & Marketing, 17(2), 257–273. https://doi.org/10.1177/074391569801700209
+[^ch03-x3]: Directive (EU) 2019/2161, OJ L 328, 18.12.2019, Art. 2 (new Art. 6a of Directive 98/6/EC), https://eur-lex.europa.eu/eli/dir/2019/2161/oj
+[^ch03-x4]: Bell, D. R., & Lattin, J. M. (2000). Looking for Loss Aversion in Scanner Panel Data: The Confounding Effect of Price Response Heterogeneity. Marketing Science, 19(2), 185–200. https://doi.org/10.1287/mksc.19.2.185.11802
+[^ch03-x5]: Giné, X., Karlan, D., & Zinman, J. (2010). Put Your Money Where Your Butt Is: A Commitment Contract for Smoking Cessation. American Economic Journal: Applied Economics, 2(4), 213–235. https://doi.org/10.1257/app.2.4.213
+[^ch03-x6]: John, A. (2020). When Commitment Fails: Evidence from a Field Experiment. Management Science, 66(2), 503–529. https://doi.org/10.1287/mnsc.2018.3236
+[^ch03-x7]: Stourm, V., Bradlow, E. T., & Fader, P. S. (2015). Stockpiling Points in Linear Loyalty Programs. Journal of Marketing Research, 52(2), 253–267. https://doi.org/10.1509/jmr.12.0354
+[^ch03-x8]: Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006
+[^ch03-x9]: Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. American Economic Review, 99(4), 1145–1177. https://doi.org/10.1257/aer.99.4.1145
+[^ch03-x10]: Federal Trade Commission, Trade Regulation Rule on Unfair or Deceptive Fees, 16 CFR Part 464, 90 FR 2066 (2025), https://www.federalregister.gov/documents/2025/01/10/2024-30293/trade-regulation-rule-on-unfair-or-deceptive-fees; Digital Markets, Competition and Consumers Act 2024 (c. 13), s. 230, https://www.legislation.gov.uk/ukpga/2024/13/contents
+[^ch03-x11]: Tannenbaum, M. B., Hepler, J., Zimmerman, R. S., Saul, L., Jacobs, S., Wilson, K., & Albarracín, D. (2015). Appealing to fear: A meta-analysis of fear appeal effectiveness and theories. Psychological Bulletin, 141(6), 1178–1204. https://doi.org/10.1037/a0039729
+[^ch03-x12]: Bigsby, E., & Albarracín, D. (2022). Self- and Response Efficacy Information in Fear Appeals: A Meta-Analysis. Journal of Communication, 72(2), 241–263. https://doi.org/10.1093/joc/jqab048
+[^ch03-x13]: Karlan, D., McConnell, M., Mullainathan, S., & Zinman, J. (2016). Getting to the Top of Mind: How Reminders Increase Saving. Management Science, 62(12), 3393–3411. https://doi.org/10.1287/mnsc.2015.2296
+[^ch03-x14]: Kok, G., Peters, G.-J. Y., Kessels, L. T. E., ten Hoor, G. A., & Ruiter, R. A. C. (2018). Ignoring theory and misinterpreting evidence: the false belief in fear appeals. Health Psychology Review, 12(2), 111–125. https://doi.org/10.1080/17437199.2017.1415767
+[^ch03-x15]: Wood, S. L. (2001). Remote Purchase Environments: The Influence of Return Policy Leniency on Two-Stage Decision Processes. Journal of Marketing Research, 38(2), 157–169. https://doi.org/10.1509/jmkr.38.2.157.18847
+[^ch03-x16]: Bower, A. B., & Maxham, J. G. (2012). Return Shipping Policies of Online Retailers: Normative Assumptions and the Long-Term Consequences of Fee and Free Returns. Journal of Marketing, 76(5), 110–124. https://doi.org/10.1509/jm.10.0419
+[^ch03-x17]: Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453–460. https://doi.org/10.1016/j.jcps.2011.08.002
+[^ch03-x18]: Peck, J., & Childers, T. L. (2003). To have and to Hold: The Influence of Haptic Information on Product Judgments. Journal of Marketing, 67(2), 35–48. https://doi.org/10.1509/jmkg.67.2.35.18612
+[^ch03-x19]: Milkman, K. L., Patel, M. S., Gandhi, L., Graci, H. N., Gromet, D. M., Ho, H., Kay, J. S., Lee, T. W., Akinola, M., Beshears, J., Bogard, J. E., Buttenheim, A., Chabris, C. F., Chapman, G. B., Choi, J. J., Dai, H., Fox, C. R., Goren, A., Hilchey, M. D., ... Duckworth, A. L. (2021). A megastudy of text-based nudges encouraging patients to get vaccinated at an upcoming doctor’s appointment. Proceedings of the National Academy of Sciences, 118(20), e2101165118. https://doi.org/10.1073/pnas.2101165118
+[^ch03-x20]: DellaVigna, S., & Linos, E. (2022). RCTs to Scale: Comprehensive Evidence From Two Nudge Units. Econometrica, 90(1), 81–116. https://doi.org/10.3982/ecta18709
+[^ch03-x21]: Einav, L., Klopack, B., & Mahoney, N. (2025). Selling Subscriptions. American Economic Review, 115(5), 1650–1671. https://doi.org/10.1257/aer.20231612
+[^ch03-x22]: Carroll, G. D., Choi, J. J., Laibson, D., Madrian, B. C., & Metrick, A. (2009). Optimal Defaults and Active Decisions*. Quarterly Journal of Economics, 124(4), 1639–1674. https://doi.org/10.1162/qjec.2009.124.4.1639
+[^ch03-x23]: Steffen, A., Weibel, C., Stämpfli, A. E., & von Arx, W. (2020). Upselling by Default: The Effect of Default Options on Travelers’ Board and Lodging Choices. Journal of Travel Research, 59(7), 1253–1267. https://doi.org/10.1177/0047287519877250
+[^ch03-x24]: Ascarza, E., Iyengar, R., & Schleicher, M. (2016). The Perils of Proactive Churn Prevention Using Plan Recommendations: Evidence from a Field Experiment. Journal of Marketing Research, 53(1), 46–60. https://doi.org/10.1509/jmr.13.0483
+[^ch03-x25]: Güntürkün, P., Studte, S., Winkler, D., Clement, M., Tan, J. H. W., Merz, E.-M., Huis in ‘t Veld, E., & Ferguson, E. (2025). Crowding-out effects of opt-out defaults: Evidence from organ donation policies. PNAS Nexus, 4(10), pgaf311. https://doi.org/10.1093/pnasnexus/pgaf311
+[^ch03-x26]: Directive 2011/83/EU (Consumer Rights Directive), OJ L 304, 22.11.2011, Art. 22, https://eur-lex.europa.eu/eli/dir/2011/83/oj
+[^ch03-x27]: Federal Trade Commission, Rule Concerning the Use of Prenotification Negative Option Plans, 16 CFR Part 425: 2024 amended rule (89 FR 90476) vacated by the U.S. Court of Appeals for the Eighth Circuit on 8 July 2025; prior rule restored, 91 FR 6507 (2026); advance notice of proposed rulemaking, 91 FR 12318 (2026), https://www.federalregister.gov/documents/2026/03/13/2026-04952/rule-concerning-the-use-of-prenotification-negative-option-plans
+[^ch03-x28]: Sheil, A., Acar, G., Schraffenberger, H., Gellert, R., & Malone, D. (2024). Staying at the Roach Motel: Cross-Country Analysis of Manipulative Subscription and Cancellation Flows. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–24. https://doi.org/10.1145/3613904.3642881
+[^ch03-x29]: Keller, P. A., Harlam, B., Loewenstein, G., & Volpp, K. G. (2011). Enhanced active choice: A new method to motivate behavior change. Journal of Consumer Psychology, 21(4), 376–383. https://doi.org/10.1016/j.jcps.2011.06.003
+[^ch03-x30]: Shimp, T. A., & Bearden, W. O. (1982). Warranty and Other Extrinsic Cue Effects on Consumers' Risk Perceptions. Journal of Consumer Research, 9(1), 38. https://doi.org/10.1086/208894
+[^ch03-x31]: Coville, A., Graff Zivin, J., Reichert, A., & Reitmann, A.-K. (2025). Quality signaling and demand for renewable energy technology: Evidence from a randomized field experiment. Journal of Development Economics, 176, 103514. https://doi.org/10.1016/j.jdeveco.2025.103514
+[^ch03-x32]: Gallagher, J. (2014). Learning about an Infrequent Event: Evidence from Flood Insurance Take-Up in the United States. American Economic Journal: Applied Economics, 6(3), 206–233. https://doi.org/10.1257/app.6.3.206
+[^ch03-x33]: Dellaert, B. G. C., Johnson, E. J., Duncan, S., & Baker, T. (2024). Choice Architecture for Healthier Insurance Decisions: Ordering and Partitioning Together Can Improve Consumer Choice. Journal of Marketing, 88(1), 15–30. https://doi.org/10.1177/00222429221119086
+[^ch03-x34]: Luo, X., Wang, L., Wu, Q., & Moriguchi, T. (2025). From Stopping to Shopping: A Field Experiment on Free Return and Free Shipping Retargeting Policies in Online Retail Operations. Manufacturing & Service Operations Management, 27(4), 1224–1241. https://doi.org/10.1287/msom.2024.0779
+[^ch03-x35]: IVKOVIĆ, Z., & WEISBENNER, S. (2005). Local Does as Local Is: Information Content of the Geography of Individual Investors' Common Stock Investments. The Journal of Finance, 60(1), 267–306. https://doi.org/10.1111/j.1540-6261.2005.00730.x
+[^ch03-x36]: Benartzi, S. (2001). Excessive Extrapolation and the Allocation of 401(k) Accounts to Company Stock. The Journal of Finance, 56(5), 1747–1764. https://doi.org/10.1111/0022-1082.00388
+[^ch03-x37]: Shu, S. B., & Gneezy, A. (2010). Procrastination of Enjoyable Experiences. Journal of Marketing Research, 47(5), 933–944. https://doi.org/10.1509/jmkr.47.5.933
+[^ch03-x38]: Altmann, S., Traxler, C., & Weinschenk, P. (2022). Deadlines and Memory Limitations. Management Science, 68(9), 6733–6750. https://doi.org/10.1287/mnsc.2021.4227
+[^ch03-x39]: Quispe-Torreblanca, E., Gathergood, J., Loewenstein, G., & Stewart, N. (2026). Attention Utility: Evidence from Individual Investors. Review of Economic Studies, 93(1), 664–696. https://doi.org/10.1093/restud/rdaf028
+[^ch03-x40]: Sicherman, N., Loewenstein, G., Seppi, D. J., & Utkus, S. P. (2016). Financial Attention. Review of Financial Studies, 29(4), 863–897. https://doi.org/10.1093/rfs/hhv073
+[^ch03-x41]: Ashraf, N., Karlan, D., & Yin, W. (2006). Tying Odysseus to the Mast: Evidence From a Commitment Savings Product in the Philippines. The Quarterly Journal of Economics, 121(2), 635–672. https://doi.org/10.1162/qjec.2006.121.2.635
+[^ch03-x42]: Palmer, L., Ferrari, M. A., & Clark, L. (2024). The near-miss effect in online slot machine gambling: A series of conceptual replications. Psychology of Addictive Behaviors, 38(6), 716–727. https://doi.org/10.1037/adb0000999
+[^ch03-x43]: Stewart, N. (2009). The Cost of Anchoring on Credit-Card Minimum Repayments. Psychological Science, 20(1), 39–41. https://doi.org/10.1111/j.1467-9280.2008.02255.x
+[^ch03-x44]: Sakaguchi, H., Stewart, N., Gathergood, J., Adams, P., Guttman-Kenney, B., Hayes, L., & Hunt, S. (2022). Default Effects of Credit Card Minimum Payments. Journal of Marketing Research, 59(4), 775–796. https://doi.org/10.1177/00222437211070589
+[^ch03-x45]: Gherzi, S., Egan, D., Stewart, N., Haisley, E., & Ayton, P. (2014). The meerkat effect: Personality and market returns affect investors’ portfolio monitoring behaviour. Journal of Economic Behavior &amp; Organization, 107, 512–526. https://doi.org/10.1016/j.jebo.2014.07.013
+[^ch03-x46]: Kassinove, J. I., & Schare, M. L. (2001). Effects of the "near miss" and the "big win" on persistence at slot machine gambling. Psychology of Addictive Behaviors, 15(2), 155–158. https://doi.org/10.1037/0893-164x.15.2.155
