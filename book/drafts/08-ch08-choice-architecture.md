@@ -46,7 +46,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Defaults are the signature tool of government "nudge units," and one of the most common in business.
+Defaults are used both by governments and by businesses.
 
 - **Automatic enrollment.** The classic case is the US employer whose switch to automatic enrollment raised participation in its retirement plan without changing anything else about it.[^ch08-3] Workplace pensions with automatic enrollment are now a familiar sight.
 - **Upselling.** In two field experiments with travelers, making the higher-grade room and board the default led couples to book better rooms and extra meals. People traveling alone were not affected.[^ch08-5]

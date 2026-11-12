@@ -293,7 +293,7 @@ These are practical habits, not tested remedies:
 - **Commitment products can backfire.** A bank's savings account that let clients set their own instalments and penalties raised average savings a lot, but 55% of clients defaulted on their own plan and lost money, apparently because they set penalties too low.[^ch02-x22]
 - **Public reminders.** Governments face the planning fallacy whenever citizens leave paperwork too late. Letters reminding 87,000 households about a health-insurance enrollment deadline raised enrollment by 1.3 percentage points, or 16 percent.[^ch02-x23]
 - **Public works.** Cost estimates for 258 transport projects worth US$90 billion were systematically too low, and the authors blamed strategic misrepresentation more than honest error.[^ch02-9]
-- **Delivery windows.** Many firms under-promise and over-deliver on delivery times, which the book's research notes describe as a common customer-service practice.
+- **Delivery windows.** Under-promising and over-delivering on delivery times is described in the book's research notes as a common customer-service practice; we found no study naming a firm.
 
 **Try this:** before you predict, ask how long the last similar job actually took; that simple step reduced the bias in the original research. Ask someone else to estimate for you, break the task into steps, and for spending, check last month's statement rather than trusting next month's plan.
 
@@ -887,7 +887,7 @@ These are practical habits, not tested remedies:
 
 We found no published study of companies deliberately using the pratfall effect, and no verified modern evidence for it in commerce.
 
-- **Self-deprecating advertising.** Ads that poke fun at a product's weaknesses are common. The closest tested version is the blemishing effect, in the previous entry, which comes from a single research team.[^ch02-53]
+- **Self-deprecating advertising.** Some ads poke fun at a product's weaknesses. The closest tested version is the blemishing effect, in the previous entry, which comes from a single research team.[^ch02-53]
 - **Illustration:** a phone maker could, for instance, run an ad in which its own presenter fumbles a demo, hoping to seem approachable. This is hypothetical, and we have no evidence that it would work.
 
 **Try this:** remember that charm after a slip is not evidence of competence. Judge the product, or the person, on substance.
@@ -1093,7 +1093,7 @@ You will see the snob effect in limited editions and waitlists, logo-free produc
 
 Knowing that we diverge mainly in identity areas, such as music, clothes and hairstyles,[^ch02-33] helps you persuade gently. If you want a teenager to try something, presenting it as what "everyone" does may backfire if the product says something about who they are. For practical things, such as a backpack or a bike lock, popularity is still a reasonable selling point.
 
-It also helps you understand your own changes of taste. Going off a band once it becomes popular is common, and it is not a sign that the music got worse. If you notice the urge to drop something you enjoy, it's worth asking whether you would miss it, and keeping it if the answer is yes. Taste that only exists to be different from other people is expensive to maintain.
+It also helps you understand your own changes of taste. If you've gone off a band once it became popular, that is not a sign that the music got worse. If you notice the urge to drop something you enjoy, it's worth asking whether you would miss it, and keeping it if the answer is yes. Taste that only exists to be different from other people is expensive to maintain.
 
 The catch is that the snob effect only appears in some domains. For most functional products, a popular choice is often popular because it works.
 

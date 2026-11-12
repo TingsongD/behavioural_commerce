@@ -282,7 +282,7 @@ These are practical habits, not tested remedies:
 **How companies and governments use it**
 
 - **Configurators and co-design.** Self-designed products drew significantly higher willingness to pay in five studies.[^ch03-21] Product configurators, build-your-own toys and meal kits that leave the last step to you all invite this.
-- **Open displays.** In two experiments, barriers to touch, such as a display case, lowered shoppers' confidence in their judgments and increased frustration among people more motivated to touch.[^ch03-x18] That's one reason many shops let you pick products up.
+- **Open displays.** In two experiments, barriers to touch, such as a display case, lowered shoppers' confidence in their judgments and increased frustration among people more motivated to touch.[^ch03-x18] That may be one reason shops let you pick products up.
 - **Free returns as a stand-in for touch.** Online sellers that can't let you handle goods often offer easy returns instead; see the endowment effect above.
 - **Health messages.** In a megastudy of 47,306 patients, the most effective text reminder told patients twice that a flu shot was reserved for them.[^ch03-x19] The wording hints at ownership, though the study did not test whether that is why it worked.
 

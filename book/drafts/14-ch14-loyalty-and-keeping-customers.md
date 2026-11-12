@@ -422,7 +422,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-- **Growth targets built on reach.** Marketers set growth targets on penetration, meaning the number of buyers, rather than on loyalty alone, a lesson drawn widely in this literature.
+- **Growth targets built on reach.** Marketers set growth targets on penetration, meaning the number of buyers, rather than on loyalty alone, an implication drawn in this literature.
 - **Spend per buyer.** The pattern also holds for money spent per buyer, across thirteen categories,[^ch14-32] so measuring loyalty in money rather than purchase frequency doesn't make it go away.
 - **Illustration:** a retailer could, for instance, compare its loyalty figures with what a brand of its size would normally achieve before crediting a new loyalty program with any gain. A program that merely matches the expected figure has not shown that it built loyalty.
 - **Governments.** We found no published study of a government using double jeopardy. Its main use is in analyzing markets, and it is a useful check on any claim that a small brand's buyers are unusually devoted.

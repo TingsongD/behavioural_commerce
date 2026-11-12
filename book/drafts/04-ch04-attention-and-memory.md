@@ -692,7 +692,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Many firms invest in the visual polish of product pages and checkouts, though the effects of polish on commerce haven't been verified in the research here. Two nearby findings help.
+Firms can invest in the visual polish of product pages and checkouts, though the effects of polish on commerce haven't been verified in the research here. Two nearby findings help.
 
 - **Trust cues that change behavior.** In a randomized field experiment, displaying a third-party assurance seal increased purchase conversion.[^ch04-x41] Visual signals of safety can move real purchases, which is why they are worth checking rather than trusting (see "The Little Padlock Badge" in Chapter 13).
 - **Trust is more than looks.** The online-trust research links trust to beliefs about safeguards and the vendor's incentives, not just appearance.[^ch04-x40]
@@ -738,7 +738,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Image-led ads, visual-first product pages and brand names paired with product pictures are standard practice. The research shows why, and where it stops.
+Businesses use image-led ads, visual-first product pages and brand names paired with product pictures. The research suggests why this can work, and where it stops.
 
 - **Food photography.** A meta-analysis of 45 reports and 3,292 participants found that food cue reactivity and craving predicted eating and weight gain. Pictures and videos of food had effects similar to real food, and stronger than smells.[^ch04-x44] That is the evidence behind glossy menu photos and food-app images (see "Eating With Your Eyes" in Chapter 11).
 - **Vivid messages, modest effects.** Across 43 effects with 7,575 people, vivid messages had a small to medium persuasive advantage.[^ch04-x45] Graphic images on warning labels are one public-health use of vividness (see "Vivid Beats Dull, Sometimes" in Chapter 15).
@@ -917,7 +917,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Ending on a high is common practice, through a thank-you or small gift at checkout and "signature moments" in hotels and theme parks. The evidence on what such endings achieve is more mixed than the practice.
+Businesses try to end on a high, through a thank-you or small gift at checkout and "signature moments" in hotels and theme parks. The evidence on what such endings achieve is more mixed than the practice.
 
 - **Medicine.** The colonoscopy trial shows the rule can be used for patients' benefit: a deliberately gentler ending changed memories and later behavior.[^ch04-7]
 - **Sweets with the bill.** In two field experiments, diners who received a small piece of chocolate with the bill tipped more. The authors argue reciprocity explains this better than good mood.[^ch04-x53] So a pleasant ending may work through more than memory (see Chapter 6).

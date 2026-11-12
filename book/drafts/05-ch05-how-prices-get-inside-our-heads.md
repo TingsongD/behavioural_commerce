@@ -98,8 +98,8 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-- **Endings as a value signal.** Discount stores price at $x.99 to say "value," and many retailers use 9-endings for the same reason.
-- **Round prices for premium positioning.** Boutiques and upmarket restaurants favor whole numbers. This is a convention, not a proven quality signal.
+- **Endings as a value signal.** Sellers use 99-endings to signal value.
+- **Round prices for premium positioning.** Sellers aiming upmarket may use whole numbers. This is a convention, not a proven quality signal.
 - **Testing in the field.** The direct-mail clothing retailer described above is one of the few published cases where a seller compared endings directly and found 99 endings increased purchasing.[^ch05-101]
 - Illustration: a café could, for instance, print round prices on its menu to fit a relaxed, upmarket feel while pricing its take-away snacks at .99 to look like value. Whether either choice changes sales would need testing, and the evidence suggests any effect would be small.
 - **Modeling sales.** In supermarket scanner data, taking price endings into account improved models of what people bought, with signs of both a value effect and a quality effect.[^ch05-103] That gives retailers that track their own sales a reason to keep testing.
@@ -283,7 +283,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Reference prices are one of the most regulated corners of pricing, because the research shows so clearly how well they work.
+Reference prices are one corner of pricing where regulators have stepped in, and the research shows how well they work.
 
 - **"Was" and "compare at" labels.** Shops show a regular or "compare at" price next to the sale price, and some keep regular prices stable so that the price in your head stays high.
 - **Sellers anchor on their own past prices.** Owners facing a loss against what they paid for a condo set higher asking prices, by 25–35 percent of the gap, achieved higher prices and sold more slowly.[^ch05-x4] See Chapter 3.
@@ -375,7 +375,7 @@ These are practical habits, not tested remedies:
 - **Premium pricing as a quality signal.** Sellers of products that are hard to judge in advance, such as wine and skincare, use high prices to suggest high quality.
 - **Avoiding deep discounts.** Some firms avoid steep discounts on products whose effect people care about, in case the discount lowers expectations, as in the energy-drink study.[^ch05-17]
 - **The backfire.** A premium price makes customers harder on you when quality falls short.[^ch05-13]
-- **Brain-scan marketing.** The wine-scanner studies are often used to sell "neuromarketing"; Chapter 16 looks at what they can and can't tell us.
+- **Brain-scan marketing.** For what brain-scan studies like the wine-tasting one can and can't tell marketers, see Chapter 16.
 - **Status pricing.** For some luxury goods, a higher price is part of the appeal; see "The Veblen Effect" in Chapter 2.
 - **Governments.** We found no published study of public bodies using the price–quality shortcut deliberately.
 
@@ -659,7 +659,7 @@ These are practical habits, not tested remedies:
 - **Free extras on the cheaper option.** A free breakfast pulled demand toward the cheaper of two hotel options.[^ch05-61]
 - **Sign-up designs that override price.** In experiments, designs that pressure or mislead people into signing up made the price of a dubious service almost irrelevant to whether people joined.[^ch05-x10] See "Sludge" in Chapter 8.
 - **A chance of free.** Retailers also offer a chance to get something free instead of a sure discount. People preferred the chance, though the researchers concluded the zero-price effect probably wasn't the reason.[^ch05-63]
-- **Free delivery.** The most common "free" of all is shipping; see the next entry.
+- **Free delivery.** Free shipping is one of the most visible "free" offers; see the next entry.
 - **The pushback.** "Free" offers that hide conditions or charges are a consumer-protection concern in many places. We found no published study of governments using the zero-price effect deliberately.
 
 **Try this:** ask what "free" costs you in time, data or future commitments. Then compare the free offer with what you would pay for the thing you actually want.
@@ -880,7 +880,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Mental accounting is so familiar that much of it is built into everyday financial products.
+Mental accounting is built into some everyday financial products.
 
 - **Gift cards, store credit and "treat yourself."** Retailers sell money that can only be spent with them, and position products as "fun money" purchases.
 - **Savings pots.** Banking apps offer named pots and holiday budgets, building mental accounts into the app.
@@ -1113,7 +1113,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-Quoting a big price as a small periodic one is among the most common framings in advertising.
+Quoting a big price as a small periodic one is a familiar framing in advertising.
 
 - **Per-day and per-month framing.** Sellers quote annual plans per day or per month and show installment prices on product pages.
 - **Charity appeals.** "Just $1 a day" is a familiar fundraising line.
@@ -1165,7 +1165,7 @@ BNPL is now a standard checkout option, and its design draws on several effects 
 - **Installments on the product page.** Sellers display installment prices under the full price and offer BNPL at checkout.
 - **Designing the plan.** Because more installments and a smaller first payment raised spending,[^ch05-50] the structure of a plan is itself a sales tool.
 - **Moving the pain to later.** Deferred payment plans fit a broader pattern of selling to our present bias; see Chapter 9.
-- **The pushback.** BNPL is a form of credit and is increasingly regulated, though the rules differ from place to place and are changing. Messaging that hides the total cost or encourages over-borrowing is a consumer-protection concern.
+- **The pushback.** BNPL is a form of credit and is regulated in some places, though the rules differ from place to place and are changing. Messaging that hides the total cost or encourages over-borrowing is a consumer-protection concern.
 
 **Try this:** look at the full price, not the installment. Before choosing BNPL, check that you could pay the whole amount today; if you couldn't, that's important information.
 
@@ -1519,7 +1519,7 @@ These are practical habits, not tested remedies:
 **How companies and governments use it**
 
 - **Digital goods and suggested prices.** Sellers use pay-what-you-want for digital goods that cost little to copy, often with suggested prices or charity tie-ins.
-- **Souvenir photos and charity.** The field experiment above is the best-known case of a business testing the charity combination.[^ch05-89]
+- **Souvenir photos and charity.** The field experiment above is a published case of a business testing the charity combination.[^ch05-89]
 - **Defaults on donation platforms.** In the same default experiment, defaults raised the optional contribution to the platform itself.[^ch05-x34] The suggested figure can serve the organizer as well as the cause.
 - **Asking for one first.** Fundraisers have raised more by asking donors to name an amount for one person before giving for many; see "Ask for One First" in Chapter 6.[^ch05-x35]
 - **Governments.** Museums with suggested donations are familiar, but we found no published study of public bodies testing pay-what-you-want pricing.

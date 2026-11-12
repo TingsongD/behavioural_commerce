@@ -100,7 +100,7 @@ These are practical habits, not tested remedies:
 
 Approval messages are cheap to print, which is one reason they're so common. The evidence that they change real choices on their own is weak.
 
-- **Smiley faces on bills.** The best-known use is a utility's energy report that added a simple sign of approval or disapproval, such as a smiley face, to a neighborhood comparison. It's covered in the next entry.[^ch07-14]
+- **Smiley faces on bills.** The best-known case is a field experiment in which households' energy feedback added a simple sign of approval or disapproval, such as a smiley face, to a neighborhood comparison. It's covered in the next entry.[^ch07-14]
 - **Cafeterias and canteens.** Researchers have tested approval signs for sustainable and healthy food in workplace restaurants and a campus food court, with weak results.[^ch07-15][^ch07-16]
 - **Approval badges and praise.** Product pages carry "expert recommended" badges, and service scripts praise customers for behavior the company wants. We found no published study testing these specific tactics.
 - **The backfire risk for good causes.** The finding that bossy wording backfires more for nonprofit messages[^ch07-x4] matters for public-health and charity campaigns, which often lean on "you should."
@@ -151,7 +151,7 @@ These are practical habits, not tested remedies:
 
 Nobody sets out to cause a boomerang. The examples below are mostly accidents, and the lesson for any organization is to test a comparison message on the people already doing well.
 
-- **Energy reports.** Utilities' neighbor-comparison reports are the main real-world setting for this effect, described in this entry and in Chapter 16. The approval cue added to the original reports is the industry's best-known fix.[^ch07-14]
+- **Energy reports.** Utilities' neighbor-comparison reports are the main real-world setting for this effect, described in this entry and in Chapter 16. The approval cue from the 2007 field experiment is the best-known fix for the backfire.[^ch07-14]
 - **Supermarket sustainability signs.** In Germany, signs about other shoppers' sustainable seafood choices were followed by a decline in sustainable choices.[^ch07-11] That's a warning for any retailer tempted to say "join the other shoppers."
 - **Campaigns about common problems.** Public campaigns that stress how widespread a bad behavior is carry the hidden message that everyone does it.[^ch07-18]
 - **Illustration:** a fitness app could, for instance, show members the average number of weekly workouts. Members above the average might then ease off. A version that praised them for beating it, or showed a personal goal instead, would avoid the trap.
@@ -245,7 +245,7 @@ These are practical habits, not tested remedies:
 
 Pluralistic ignorance has been studied mostly as a problem for health campaigns, not as a sales tool.
 
-- **Campus and public-health campaigns.** The best-known uses are social-norms campaigns telling students what most of their peers actually do, for example about drinking. They work, but only a little, according to the Cochrane review.[^ch07-149]
+- **Campus and public-health campaigns.** Well-known uses include social-norms campaigns telling students what most of their peers actually do, for example about drinking. They work, but only a little, according to the Cochrane review.[^ch07-149]
 - **Commerce.** We found no published study of a company deliberately using or correcting pluralistic ignorance among shoppers.
 - **Employers and schools.** Anonymous staff surveys and class polls are common ways to bring private views into the open. We found no published study in our sources testing them as a cure for pluralistic ignorance.
 - **Illustration:** a workplace could, for instance, run an anonymous survey and discover that most staff dislike an after-hours drinks culture that everyone joins because they think everyone else enjoys it. Sharing the result might change the culture faster than a policy would.

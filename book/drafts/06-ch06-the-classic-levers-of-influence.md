@@ -533,7 +533,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-- **Bestseller badges and reviews.** On two big online booksellers, one of them Amazon, better reviews led to higher relative sales.[^ch06-52] That reward is why ratings appear everywhere, and why Chapter 7 looks at how they can mislead.
+- **Bestseller badges and reviews.** On two big online booksellers, one of them Amazon, better reviews led to higher relative sales.[^ch06-52] That reward helps explain why sellers display ratings, and why Chapter 7 looks at how they can mislead.
 - **Engineered and fake social proof.** A sweep of about 11,000 shopping websites found 1,818 instances of dark patterns, some offered by third-party companies as ready-made tools.[^ch06-x13] In experiments, "bandwagon" cues worked moderately well.[^ch06-x11] Chapter 16 has more detail.
 - **Popularity labels.** "Most popular" tags and "1,200 bought this week" badges are the simplest form. Chapter 16 describes a restaurant experiment that tested them.
 - **Public campaigns.** Utilities and governments use comparisons with neighbours to cut energy use; Chapter 8 covers these programs.
@@ -581,7 +581,7 @@ These are practical habits, not tested remedies:
 - **Endorsements.** Quality seals, awards and endorsements from other brands did better on average than celebrities.[^ch06-60] Chapter 7 covers when a famous face helps.
 - **Uniforms and titles.** In Bickman's field experiments, a guard's uniform was enough to make passersby obey small requests more than a civilian's or a milkman's clothes.[^ch06-56] Hi-vis vests, lab coats and job titles in adverts draw on the same signal.
 - **Labels and logos.** "Dermatologist-tested" labels, "as seen in" press logos and certifications are common. We found no published study in our sources that measured particular labels of this kind.
-- **The pushback.** Faking endorsements is increasingly illegal. The US Federal Trade Commission's 2024 rule covers testimonials as well as reviews, and the EU and UK ban fake reviews.[^ch06-x14]
+- **The pushback.** Faking endorsements is now illegal in several places. The US Federal Trade Commission's 2024 rule covers testimonials as well as reviews, and the EU and UK ban fake reviews.[^ch06-x14]
 
 **Try this:** check whether the authority is relevant (a famous actor isn't a skincare expert), look up who issues a seal and what it tests, and notice when you believe a claim mainly because of who said it.
 

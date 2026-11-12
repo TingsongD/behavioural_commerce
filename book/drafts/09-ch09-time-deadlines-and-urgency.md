@@ -49,7 +49,7 @@ These are practical habits, not tested remedies:
 - **Flat-fee memberships.** Clubs and subscription services gain when customers overestimate how much they'll use them. The gym members above forwent savings of $600 on average during their membership.[^ch09-3]
 - **"Now" at a price.** Same-day delivery, instant credit and deferred payment plans all sell immediacy or push the cost later. With buy-now-pay-later, showing the price as small instalments drove the extra spending, and more instalments or a smaller first payment raised spending further.[^ch09-x3]
 - **Commitment products.** Some banks offer savings that are deliberately hard to reach. When a Philippine bank offered a locked savings account to randomly chosen clients, 28.4 percent opened one (see Chapter 8 for the results).[^ch09-x4]
-- **The pushback.** Buy-now-pay-later, payday lending and auto-renewing subscriptions that profit from present bias are increasingly regulated. The rules change quickly; the US "click-to-cancel" story under the Deadline Effect below shows how quickly. See Appendix B.
+- **The pushback.** Buy-now-pay-later, payday lending and auto-renewing subscriptions that profit from present bias are regulated in some places. The rules change quickly; the US "click-to-cancel" story under the Deadline Effect below shows how quickly. See Appendix B.
 
 **Try this:** tonight, while next week still feels far away, set up one automatic savings transfer or delete one shopping app.
 

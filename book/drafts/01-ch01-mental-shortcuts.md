@@ -49,7 +49,7 @@ These are practical habits, not tested remedies:
 
 **How companies and governments use it**
 
-- **Reference prices.** "Was" and "compare at" prices beside a sale price are the most common commercial anchors. A review that pooled studies of comparative price advertising called it a powerful tool with a strong opportunity for deception that requires careful management and monitoring.[^ch01-x4] (Chapter 5 covers reference prices in detail.)
+- **Reference prices.** "Was" and "compare at" prices beside a sale price are everyday commercial anchors. A review that pooled studies of comparative price advertising called it a powerful tool with a strong opportunity for deception that requires careful management and monitoring.[^ch01-x4] (Chapter 5 covers reference prices in detail.)
 - **Credit card minimum payments.** The minimum payment on a card statement is an anchor with a real cost. In account data, after people set their automatic repayment to the minimum, they stopped making the occasional larger repayments they had made before; about 8% of all the interest they ever paid was due to this effect.[^ch01-x5] In an experiment, prompts to repay in full produced large counter-effects.[^ch01-x5] The UK's Financial Conduct Authority worked with the researchers on how the minimum is presented (see Chapter 5).
 - **Suggested amounts.** Charities, tip screens and donation forms pre-fill amounts. As the field experiments above show, these move individual gifts more reliably than totals.[^ch01-x1][^ch01-x2]
 - **The pushback.** In the EU, any announced price reduction must state the prior price, defined as the lowest price the seller charged over a period of at least 30 days before the reduction. That makes it harder to anchor shoppers on an inflated "was" price.[^ch01-x6]
@@ -595,7 +595,7 @@ These are practical habits, not tested remedies:
 - **Repeated advertising.** Advertisers repeat ads to build familiarity, and the research gives them a target: in a meta-analysis of repetition experiments, attitudes peaked at about ten exposures while recall kept rising through at least the eighth (see Chapter 15).[^ch01-x37]
 - **Ads seen in passing.** The banner-ad study described above found the classic effect for ads people barely noticed.[^ch01-55]
 - **Retargeting.** Ads that follow you around the web after you've viewed a product combine repetition with personalization. In two large field experiments, personalized banners worked best early in the purchase process, but highly personalized banners lost effectiveness quickly.[^ch01-x38]
-- **Consistent logos.** Keeping a logo identical everywhere is a standard way to make each sighting count.
+- **Consistent logos.** Keeping a logo identical wherever it appears is one way to make each sighting count.
 - **Governments.** We found no published study of a government deliberately using mere exposure.
 
 **Try this:** when a brand feels right, ask whether you actually know anything about it, or have simply seen it a lot. Familiar is not the same as good.
