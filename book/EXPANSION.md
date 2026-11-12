@@ -48,6 +48,11 @@ The examples you may use come from:
 - Copy the definition **verbatim** from the source line in `book/manuscript/` (or the `apa` field in `data/ethics.json`), and add it at the end of your file.
 - Never reuse another chapter's label. If you cite something already footnoted in your own chapter, reuse that label.
 
+## Pointers and statistics
+
+- **Appendices:** the book's appendices are Appendix A (how the evidence was checked), Appendix B (Persuasion, Ethics and the Law: dark patterns and regulation) and Appendix C (glossary). Point readers to Appendix B for laws.
+- **No effect-size statistics** (r, d, g and so on) in reader text. Describe the size in words. `check_draft.py` flags them.
+
 ## Myths chapter (chapter 17)
 
 For the seven grade-D entries, use three adapted sections:
