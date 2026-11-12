@@ -40,6 +40,8 @@ The examples you may use come from:
 - write a short, clearly hypothetical illustration starting with *"Illustration:"* ("A retailer could, for instance…"), and never imply it actually happened; or
 - say plainly that you found no published study of the effect being used deliberately.
 
+**Describe a practice; don't rate how common it is.** "Some retailers show…" is fine when a source shows the practice. "Most retailers", "standard practice", "increasingly" or "the signature tool of…" need a source that measures prevalence.
+
 **Never invent statistics.** Numbers must appear in the source you cite.
 
 ## Footnotes for new citations

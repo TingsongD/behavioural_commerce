@@ -43,6 +43,7 @@ Mention the grade in plain words at the end of each entry ("How sure are we?"). 
 - **Quote numbers exactly as the source gives them** ("about half", "21 million passengers"). Don't round them up or make them sound more dramatic.
 - **Never cite a retracted paper as evidence.** Retracted work appears only in the Myths part, labelled as retracted.
 - **Don't name individual researchers' misconduct** beyond what is in `data/watchlist.json` and verified. If in doubt, describe the retraction, not the person.
+- **Describe a practice; don't rate how common it is.** Words like "most", "standard practice" and "increasingly" need a source that measures how widespread it is.
 - **Reader tips are advice, not findings.** Phrase them as suggestions ("Try rounding prices up in your head") unless a study tested the tip.
 
 ## Regulation
