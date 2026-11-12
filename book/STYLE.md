@@ -9,7 +9,7 @@ These are the rules for turning the research manuscript into chapters. They keep
 - **Use the reader-friendly name** (the `display_name`) as the heading, and give the researchers' name once: "*Researchers call this left-digit bias.*"
 - Be warm but not breathless. Avoid "shocking", "mind-blowing" and "scientists have proven".
 
-## A suggested shape for each entry (about 800–1,500 words)
+## The shape of each entry
 
 1. A hook: a scene, a question or the one-liner
 2. What it is, in plain words
@@ -17,7 +17,12 @@ These are the rules for turning the research manuscript into chapters. They keep
 4. What later research found, including where it didn't hold up
 5. Where you'll see it, and how businesses use it
 6. How to protect yourself
-7. How sure are we? (one or two sentences)
+7. How to use this in daily life
+8. Keeping it from clouding your judgment (practical habits, labelled as untested unless a study backs one)
+9. How companies and governments use it (real, sourced examples only; otherwise a labelled "Illustration:")
+10. How sure are we? (one or two sentences)
+
+Approved 2026-11-12: every entry has all three practical sections (6–8 before *How sure are we?*). See [`EXPANSION.md`](EXPANSION.md) and the model entry "The Brain's 'You're Out of Step' Signal" in chapter 16. With them, an entry is about 1,000–1,200 words.
 
 ## Match your words to the evidence grade
 

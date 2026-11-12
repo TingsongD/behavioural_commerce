@@ -227,11 +227,39 @@ A more direct test came from Klucharev and colleagues.[^ch16-37] They used magne
 
 That led to a tidy story: the brain treats being out of step as an error, using its machinery for learning from mistakes. Here the evidence is mixed. When Levorsen and colleagues tested it directly, the same group of people did both a conformity task and a learning task in the scanner.[^ch16-38] The two tasks activated overlapping areas.[^ch16-38] But a finer analysis, which compares the detailed patterns of activity rather than just where activity rises, found the patterns for social conflict and for learning errors were largely distinct.[^ch16-38] This is a good example of why "the same region lit up" is weak evidence that the same thing is happening.
 
-You'll see this when you revise your opinion of a product after seeing its average rating. Shops can put group ratings next to a product before you've formed a view, although these studies didn't test that.
+You'll see this when you revise your opinion of a product after seeing its average rating.
 
-**Try this:** that jolt of discomfort when you disagree with the crowd is normal. It isn't evidence that you are wrong. Try forming your own opinion before you look at the star rating.
+**How to use this in daily life**
 
-*How sure are we?* The evidence is mixed. Some studies find that the brain clearly responds to disagreeing with a group, but what that signal means is still debated.
+The pull toward the group isn't only a weakness. It is one of the most reliable levers there is for changing a habit, your own or other people's. When a utility mailed more than six million households a report comparing their energy use with their neighbours', usage fell, and the effect lasted, fading only 10–20% a year after the reports stopped.[^ch16-x1] If you want a household, a team or a club to adopt something, showing that people like them already do it tends to work better than a lecture.
+
+There's a catch worth knowing. Telling people the *average* can backfire on those already doing better than average: low energy users told about their neighbourhood average started using more.[^ch16-x2] So if you're the one sharing the numbers, pair them with a clear signal of what's good, not just what's typical.
+
+And the jolt itself is useful information about *you*. When you feel it in a meeting, it's a cue that you're about to drift toward the room. Notice it before deciding whether you should.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Decide before you look.** Write down your rating, your choice or your price limit *before* you see the stars, the reviews or the room's opinion. Then you can tell your own view apart from the group's.
+- **Check whether the crowd is independent.** One early opinion can steer everyone after it. On a news site, researchers secretly added a single positive vote to some comments. Those comments became 32% more likely to receive further positive ratings, and their final scores ended up 25% higher on average.[^ch16-x3] A crowd that saw each other's votes isn't a hundred opinions; it may be one opinion, copied.
+- **Treat star ratings as a weak signal.** Across 1,272 products, average online ratings agreed poorly with expert quality tests and often rested on too few reviews. Yet shoppers relied on them heavily.[^ch16-x4]
+- **Separate "they disagree" from "I'm wrong."** The discomfort arrives in a fraction of a second, long before you've weighed any evidence. Ask what the others know that you don't. If the answer is "nothing, they just disagree," hold your view.
+- **When the stakes are high, gather opinions privately first.** Ask people for their view one by one before any group discussion, so that the first person to speak doesn't set everyone else's anchor.
+
+**How companies and governments use it**
+
+None of the organizations below are reading your brainwaves. What they use is the behavior this signal drives: our readiness to move toward the crowd.
+
+- **"Most popular" labels.** When a restaurant chain listed its five most popular dishes, demand for those dishes rose by 13–20%. Simply listing a few sample dishes, without calling them popular, had no measurable effect.[^ch16-x5]
+- **Ratings and reviews.** An extra half-star on Yelp made restaurants 49% more likely to sell out at peak times.[^ch16-x6] That reward is why fake reviews exist. On Yelp, about 16% of restaurant reviews were filtered as suspicious, and restaurants with weaker reputations were more likely to commit review fraud.[^ch16-x7]
+- **Engineered social proof.** A sweep of about 11,000 shopping websites found 1,818 instances of "dark patterns," designs that pressure or mislead shoppers. Some came from third-party companies selling them as ready-made tools.[^ch16-x8]
+- **Public campaigns and utilities.** Governments, utilities and campaigners use social norms to change behavior: energy reports, health campaigns, and messages like "most guests reuse their towels." The results are real but often small and uneven. In two German hotels, the "most guests" sign was no more effective than an ordinary environmental message,[^ch16-x9] and campaigns that stress how *common* a problem is can quietly tell people that everyone does it.[^ch16-x10]
+- **The pushback.** Faking the crowd is now illegal in several places. The US Federal Trade Commission's 2024 rule bans fake reviews and fake social-media indicators such as bought followers or views. The EU and UK ban fake reviews and require sellers to take reasonable steps to keep them out.[^ch16-x11]
+
+**Try this:** next time you're about to buy something with a big star rating on it, cover the stars with your thumb, decide what you think of the product, then look.
+
+*How sure are we?* The evidence is mixed. Studies clearly find that the brain responds to disagreeing with a group, but what that signal means is still debated. The behavior it drives, moving toward the crowd, is far better established. The examples above come from large real-world studies.
 
 We end with two brain stories that became popular because they were tidy, and that have become messier as researchers looked again.
 
@@ -340,3 +368,14 @@ Before you buy, run through these questions:
 [^ch16-40]: Kable, J. W., & Glimcher, P. W. (2010). An “As Soon As Possible” Effect in Human Intertemporal Decision Making: Behavioral Evidence and Neural Mechanisms. Journal of Neurophysiology, 103(5), 2513–2531. https://doi.org/10.1152/jn.00177.2009
 [^ch16-41]: McClure, S. M., Ericson, K. M., Laibson, D. I., Loewenstein, G., & Cohen, J. D. (2007). Time Discounting for Primary Rewards. The Journal of Neuroscience, 27(21), 5796–5804. https://doi.org/10.1523/jneurosci.4246-06.2007
 [^ch16-42]: Peters, J., & Büchel, C. (2009). Overlapping and Distinct Neural Systems Code for Subjective Value during Intertemporal and Risky Decision Making. The Journal of Neuroscience, 29(50), 15727–15734. https://doi.org/10.1523/jneurosci.3489-09.2009
+[^ch16-x1]: Allcott, H., & Rogers, T. (2014). The Short-Run and Long-Run Effects of Behavioral Interventions: Experimental Evidence from Energy Conservation. American Economic Review, 104(10), 3003–3037. https://doi.org/10.1257/aer.104.10.3003
+[^ch16-x2]: Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2007). The Constructive, Destructive, and Reconstructive Power of Social Norms. Psychological Science, 18(5), 429–434. https://doi.org/10.1111/j.1467-9280.2007.01917.x
+[^ch16-x3]: Muchnik, L., Aral, S., & Taylor, S. J. (2013). Social Influence Bias: A Randomized Experiment. Science, 341(6146), 647–651. https://doi.org/10.1126/science.1240466
+[^ch16-x4]: de Langhe, B., Fernbach, P. M., & Lichtenstein, D. R. (2016). Navigating by the Stars: Investigating the Actual and Perceived Validity of Online User Ratings. Journal of Consumer Research, 42(6), 817–833. https://doi.org/10.1093/jcr/ucv047
+[^ch16-x5]: Cai, H., Chen, Y., & Fang, H. (2009). Observational Learning: Evidence from a Randomized Natural Field Experiment. American Economic Review, 99(3), 864–882. https://doi.org/10.1257/aer.99.3.864
+[^ch16-x6]: Anderson, M., & Magruder, J. (2012). Learning from the Crowd: Regression Discontinuity Estimates of the Effects of an Online Review Database. The Economic Journal, 122(563), 957–989. https://doi.org/10.1111/j.1468-0297.2012.02512.x
+[^ch16-x7]: Luca, M., & Zervas, G. (2016). Fake It Till You Make It: Reputation, Competition, and Yelp Review Fraud. Management Science, 62(12), 3412–3427. https://doi.org/10.1287/mnsc.2015.2304
+[^ch16-x8]: Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & Narayanan, A. (2019). Dark Patterns at Scale. Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), 1–32. https://doi.org/10.1145/3359183
+[^ch16-x9]: Bohner, G., & Schlüter, L. E. (2014). A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests' Towel Reuse Behavior. PLoS ONE, 9(8), e104086. https://doi.org/10.1371/journal.pone.0104086
+[^ch16-x10]: Cialdini, R. B. (2003). Crafting Normative Messages to Protect the Environment. Current Directions in Psychological Science, 12(4), 105–109. https://doi.org/10.1111/1467-8721.01242
+[^ch16-x11]: Federal Trade Commission, Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR Part 465, 89 FR 68034 (2024), https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials; Directive (EU) 2019/2161, OJ L 328, 18.12.2019, https://eur-lex.europa.eu/eli/dir/2019/2161/oj; Digital Markets, Competition and Consumers Act 2024 (c. 13), Sch. 20 para 13, https://www.legislation.gov.uk/ukpga/2024/13/contents
