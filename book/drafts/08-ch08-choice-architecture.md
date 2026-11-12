@@ -77,7 +77,7 @@ When you keep putting something off, the fix may be a deadline for the decision 
 
 The catch is in the same study's model. Forcing a choice is best when people tend to procrastinate and want different things. When people lack the knowledge to choose well, a sensible default does better.[^ch08-12] So don't hand a relative a complicated fund menu and demand an answer by Friday; set them up with a good default and offer to talk it through.
 
-If a forced choice makes you mildly irritated, that's often a sign it has caught something you'd been avoiding.
+If a forced choice makes you mildly irritated, that may be a sign it has caught something you'd been avoiding.
 
 **Keeping it from clouding your judgment**
 
@@ -90,7 +90,7 @@ These are practical habits, not tested remedies, except where a study is cited:
 
 **How companies and governments use it**
 
-Active choice is popular with public bodies because it steers less than a default: it only insists that you decide.
+Active choice steers less than a default: it only insists that you decide.
 
 - **Retirement plans and blood donation.** The two studies above are the best evidence, from an employer's pension plan and a field experiment on blood donation.[^ch08-12][^ch08-13] Organ-donor questions at license renewal follow the same logic.
 - **Why sellers often avoid it.** For subscriptions, not asking you to decide again is valuable. Compared with fully attentive customers, inattention raises sellers' subscription revenues by between 14% and more than 200%.[^ch08-x4] See "The Subscription You Forgot" in Chapter 14.
@@ -137,11 +137,11 @@ These are practical habits, not tested remedies, except where a study is cited:
 
 **How companies and governments use it**
 
-Businesses mostly remove friction on the way in; public services often add it without meaning to.
+Businesses can remove friction on the way in and add it on the way out; public services can add it without meaning to.
 
 - **Smoother buying.** Saved payment details and addresses, guest checkout instead of forced account creation, and one-click reordering all cut the steps between wanting and buying.
 - **Friction on the way out.** Making it harder to say no is one of the most effective dark-pattern tactics in experiments.[^ch08-18] See the next entry.
-- **Public services as friction.** The benefits-office closures above are a public-sector example: nobody set out to screen people out, but congestion at neighboring offices did.[^ch08-17] The most successful public interventions in this entry, for student aid and food aid, worked by giving people hands-on help.[^ch08-15][^ch08-16]
+- **Public services as friction.** The benefits-office closures above are a public-sector example: whatever the intent, congestion at neighboring offices was the main channel, and it screened out people who qualified.[^ch08-17] The most successful public interventions in this entry, for student aid and food aid, worked by giving people hands-on help.[^ch08-15][^ch08-16]
 - **Pre-filled forms.** Pre-filled tax returns apply the same idea: the authority fills in what it already knows, so there is less to do.
 - **Keeping expectations modest.** Across the trials run by two government nudge units, the average nudge moved behavior by 1.4 percentage points.[^ch08-7] Removing a real barrier, as in the studies above, can do much more than a cleverly worded message.
 

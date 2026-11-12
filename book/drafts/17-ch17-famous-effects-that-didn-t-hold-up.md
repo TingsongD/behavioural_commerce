@@ -35,6 +35,25 @@ The cracks appeared when researchers pooled the evidence. A meta-analysis, which
 
 What survives? Stories still move people, and charities are not wrong to tell them. What has not survived is the confident rule that one named face reliably multiplies giving.
 
+**What to do instead**
+
+Keep the story, but don't let it do the judging. If your aim is to give well, the better-supported ideas sit elsewhere in this book. "Scope Insensitivity" in Chapter 2 explains the deeper problem: when we go by feeling, we respond to whether a cause is there at all and barely to how much is at stake, but when we calculate, the numbers start to count again.[^ch17-x3] So for your own giving, work out roughly what a donation achieves per person helped, and compare charities on that.
+
+If you are the one raising money, there is a tested technique worth knowing. "Unit asking" (Chapter 6, "Ask for One First") first asks people how much they would give to help one person, then asks for a real donation for the whole group. In real fund-raisers this greatly increased donations,[^ch17-x1] and an independent team later replicated it for children, animals and the environment.[^ch17-x2] Stories do have a real but modest pull on beliefs; see "Lost in a Story" in Chapter 15.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Notice the face, then look for the figure.** When one photo moves you, treat the feeling as a reason to look closer, not as the answer. Find the total the appeal is about and what your money actually buys.
+- **Set your giving budget first.** Decide how much you will give this year before the letters arrive, then share it out. Each vivid appeal then competes for a slice rather than setting the size of the cake.
+- **Ask whether the story is typical.** The child on the envelope may be the most moving case the charity has, not the usual one. Ask what happens for most of the people it helps.
+- **Be wary of the multiplier promise.** If a fundraising guide or course tells you that one named face will reliably multiply donations, remember that large preregistered tests and a real mail campaign found no such advantage.[^ch17-4][^ch17-5][^ch17-6]
+
+**Who still sells it**
+
+The one-face appeal is everywhere: charity letters built around one child's photo, crowdfunding pages built around one person's story, and cause marketing and testimonials built around a single customer or beneficiary. Using a story is not the problem, and it is not evidence that anyone is selling a myth; a story is a reasonable way to show what a charity does. What failed is the confident rule that the single face is a reliable lever in its own right. We found no published study documenting how often fundraising advice still promises that rule, so we can't say how widespread it is. The best real-world check we have points the other way: in a campaign sent to prior donors, the single-victim letter did not raise significantly larger donations than the letter about statistical victims.[^ch17-6]
+
 **What to take from it:** when one story moves you, let it start your thinking rather than finish it. Ask what the charity achieves per donation overall.
 
 *How sure are we?* A famous claim that didn't survive replication. Large preregistered tests and a real mail campaign found no reliable advantage for one identified victim.
@@ -56,6 +75,27 @@ So what survives? Oxytocin is a real hormone with real roles in the body. What d
 
 You will still meet the idea in headlines about "hugging hormones" and in marketing pitches that promise to build trust through brain chemistry. None of those pitches rests on solid ground.[^ch17-7]
 
+**What to do instead**
+
+If you want to know whether to trust a seller, look at signals that are costly to fake, not at claims about your hormones. Chapter 13 covers the better-supported ideas, including warranties ("Putting Your Money Where Your Mouth Is") and generous returns ("No-Questions-Asked Returns"). Cheap claims are not signals: in a field experiment on eBay, some buyers paid more for cards whose sellers made high claims of quality, did not receive better cards, and were defrauded more often, while seller reputation helped pick out the sellers acting in good faith.[^ch17-x4] Even real signals have limits. In a field experiment with solar lamps, third-party certification and warranties increased demand for high-quality lamps, but a money-back guarantee did not.[^ch17-x5]
+
+For a business, the lesson runs the same way: trust grows from how you behave when something goes wrong. In two field studies over four years, customers who paid for their own return cut their later spending at the retailer by 75%–100% within two years, while customers whose returns were free went on to spend more than they had before.[^ch17-x6]
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Translate the chemistry into a promise.** When a pitch says it "builds trust through oxytocin," ask what it actually offers: a guarantee, a return policy, a track record. If there is nothing under the hormone talk, there is nothing to trust.
+- **Check behavior you can verify.** Read the returns policy, see who pays for return shipping, and look at the seller's history. You can check those things; you can't check your hormone levels.
+- **Treat a warm feeling as a verdict on the ad, not the company.** A friendly shop or a touching advert may make you feel good. That shows the ad is well made. It says little about whether the product will hold up.
+- **Ask which study is behind the claim.** If someone quotes the 2005 nasal-spray study, remember that it has not held up and that a registered replication did not find reliable effects.[^ch17-77][^ch17-78]
+
+**Who still sells it**
+
+As noted above, the "trust hormone" still turns up in headlines and marketing pitches, and the research behind this book lists claims that ads or stores "release oxytocin" as unsupported. We found no published study measuring how often such claims are made, or by whom, so we name no one.
+
+Illustration: an agency could, for instance, offer a "trust chemistry" review of a client's website, promising that warmer photos and softer colors will raise visitors' oxytocin and, with it, their trust. Nothing in the evidence supports the middle step, and nobody would be measuring it. If the redesign helped, a simple comparison of the old and new pages would show that without any mention of hormones.
+
 **What to take from it:** be skeptical of any marketing claim that says it works by triggering a hormone. Trust is built by how a company behaves, and that is something you can check.
 
 *How sure are we?* A famous claim that didn't survive replication. The original study has not held up, and the wider evidence does not reliably link oxytocin to trust.
@@ -74,6 +114,27 @@ The discovery came from monkeys. In 1996, Gallese, Fadiga, Fogassi and Rizzolatt
 That was a big idea, and it spread quickly into claims about empathy, culture and, eventually, shopping. But even the scientific version is contested. In 2009, the neuroscientist Hickok laid out eight problems for the theory.[^ch17-9] He argued that there is no monkey evidence directly testing whether mirror neurons explain action understanding, and that human evidence makes a strong case against it.[^ch17-9] The marketing version is on even weaker ground: no strong study testing the claim that mirror neurons make consumers buy what they see others enjoying was found for this book.[^ch17-9]
 
 So what survives? The monkey neurons are real, and the original discovery stands. The leap from "some cells in monkeys respond to watching an action" to "your mirror neurons make you buy the product in the ad" has no research behind it. If ads showing people enjoying a product work, other explanations, such as social proof or imagining yourself using the product, do a better job of explaining why.
+
+**What to do instead**
+
+If an ad showing someone enjoying a product pulls you in, there are better-supported explanations, and they are more useful because they tell you what is actually being done. One is mental simulation ("Picture Yourself Using It," Chapter 4). In four studies, ads that made it easier to imagine using a product, for example by turning its handle toward the viewer's dominant hand, increased purchase intentions; for products people disliked, the same trick lowered them.[^ch17-x7] Those were intentions, not sales. Another is social proof ("Social Proof" in Chapter 6 and "Everybody's Doing It" in Chapter 7): seeing other people pick something is itself a hint that it might be good.
+
+If you are a marketer curious about brain measures, Chapter 16 covers the work that has actually been tested. In a handful of small studies, brain data added some predictive power to market forecasts, which is a long way from certainty,[^ch17-x8] and further still from "mirror neurons make people buy."
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Strip out the neuroscience and see what's left.** "This ad activates your mirror neurons" usually means "this ad shows a person enjoying the product." Judge it on that plainer description.
+- **Ask about the jump from monkeys to shoppers.** The original cells were recorded in two macaque monkeys.[^ch17-8] Ask anyone citing them which study tested the claim on people buying things. None was found for this book.[^ch17-9]
+- **Finish the picture.** If an ad makes you imagine the product in your hands, imagine the rest honestly too: the price, the space it takes up, how often you would really use it.
+- **Be extra careful when the story is the product.** A course or consultancy selling "mirror-neuron marketing" is selling the brain story itself. That calls for more checking, not less.
+
+**Who still sells it**
+
+The research behind this book lists "mirror-neuron marketing" claims among the ways businesses use this idea, and marks them as unsupported. We found no published study documenting who makes these claims or how widely, so we name no one.
+
+Illustration: a sales-training workshop could, for instance, teach staff to copy customers' gestures "to fire their mirror neurons and build instant rapport." Copying other people's behavior has its own research (see "The Chameleon Effect" in Chapter 7), but the brain story bolted onto it adds nothing that has been tested.
 
 **What to take from it:** treat any claim that an ad "activates your mirror neurons" as marketing jargon. Ask what the ad is actually telling you about the product.
 
@@ -96,6 +157,27 @@ The other classic method, in which people rate options, choose between them and 
 
 What survives? Post-purchase doubt is real enough to measure, and it matters to businesses: in one study of chocolate packaging, higher expectations about how full a pack would be were linked to post-purchase dissonance, and that was linked to lower intentions to buy again.[^ch17-16] There is also a related finding that people who could change their minds about a choice liked it less, although most still wanted the option to change.[^ch17-15] What has not survived is the evidence from the flagship experiments that made the theory famous.
 
+**What to do instead**
+
+The flagship experiments failed, but better-supported ideas explain much of the post-purchase experience that made this theory famous. One is choice-supportive memory ("Choice-Supportive Bias," Chapter 2): in a lab study, people later credited the option they had chosen with more positive features, correctly and incorrectly, and sometimes gave the rejected option more negative ones.[^ch17-x9] Expectations matter too. "Expectations Set the Bar" in Chapter 14 shows how satisfaction depends on what you expected, and the chocolate-packaging study above linked disappointed expectations to doubt and to lower intentions to buy again.[^ch17-16] And "The Fading Thrill" in Chapter 10 explains why the glow of a new purchase wears off, whatever you tell yourself.
+
+The practical upshot is to judge a purchase on evidence you gather after it arrives, while you can still act on it. Generous return windows ("No-Questions-Asked Returns," Chapter 13) give you that chance, as long as you use them on purpose.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Write down what you expect before it arrives.** One sentence on what the product must do for you gives you something to check it against later, before memory starts tidying up.
+- **Read the critical reviews after you buy, too.** If you catch yourself searching only for praise of what you chose, deliberately read two of the most critical reviews and ask whether they apply to you.
+- **Put a decision date in your calendar.** Pick a day a few days before the return deadline to make an active keep-or-return call, so the outcome isn't decided by drift.
+- **Be wary of "they'll love it because they chose it."** If someone tells you that choosing makes people like a product more, remember that the classic method behind that claim can produce the pattern even when preferences don't change.[^ch17-14]
+
+**Who still sells it**
+
+We found no published study of companies deliberately applying dissonance theory. The research behind this book lists post-purchase confirmation emails that reassure buyers only as an illustrative, untested use.
+
+Illustration: an online furniture shop could, for instance, send a "You made a great choice!" email the day after an order, with a few glowing reviews of the exact sofa you bought, on the theory that reassurance will cut returns. Whether emails like that work has not been tested in the research for this book. Your defence is the same either way: judge the sofa when it arrives, not the email.
+
 **What to take from it:** after a big purchase, judge it by how it performs, not by reassuring emails or reviews you went looking for. And use return windows on purpose, rather than talking yourself into keeping something.
 
 *How sure are we?* A famous claim that didn't survive replication. Its best-known experiments have not held up, so treat confident claims about it with caution.
@@ -116,6 +198,25 @@ Then Gerber, Huber and colleagues repeated and extended the design in a large fi
 The original authors pushed back, arguing that flexibility in how a replication is designed and analyzed, which they called "replicator degrees of freedom," can make a real finding look as though it failed.[^ch17-21] That debate is worth knowing about. But the burden of proof now lies with the effect.
 
 What survives? Possibly a narrower version about avoiding a bad identity rather than claiming a good one. In 2013, people told "please don't be a cheater" showed no evidence of cheating, while those told "please don't cheat" claimed significantly more money they weren't entitled to.[^ch17-18] A registered replication in Japan, with 768 participants in its first experiment, reported reproducing that result.[^ch17-22] It still needs more independent tests.
+
+**What to do instead**
+
+If you want to get yourself or someone else to act, the better-supported tools are about plans, timing and making the action easy, not about one word. Chapter 8 has the details. In a field experiment, employees prompted to write down the date and time they planned to get a flu shot were vaccinated 4.2 percentage points more often than a control group, whose rate was 33.1%; writing down only a date had no significant effect.[^ch17-x10] Timely reminders also have strong evidence in savings and health ("Just a Reminder"). And for voting itself, a short, standard get-out-the-vote message did better than either version of the identity wording.[^ch17-19]
+
+If identity is what interests you, "Buying Who We Are" in Chapter 7 covers the better-supported work on how people choose products that fit their sense of self. "Asking Changes Doing" in Chapter 6 shows that simply asking people whether they intend to do something nudges what they do, a real effect but a small one. The "don't be a cheater" version described above is promising but still needs more independent tests.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Read past the noun.** "Be a member," "be a hero," "be a donor": translate each one back into the action and its cost. "Be a member" often means "pay every month."
+- **Notice when flattery is doing the work.** An identity label invites you to buy a picture of yourself. Ask whether you would still want the offer if it were worded as a plain verb.
+- **Distrust big effects from tiny tweaks.** A one-word change that claims double-digit gains should send you looking for a replication. Here, two large field tests found none.[^ch17-19][^ch17-20]
+- **If you write the message, test it.** Wording that worked once may not travel. Run the plain version against the clever one before assuming the clever one wins.
+
+**Who still sells it**
+
+Identity wording is easy to find. The research behind this book points to "be a donor" campaigns, "Be a hero: give blood" appeals, "Don't be a litterbug" signs, "be a member" calls to action, and identity-style taglines such as "Be a Pepper." These are examples of the style, not evidence that anyone chose them because of the 2011 study, and no strong test of noun-versus-verb wording in shopping was found for this book. Some, like "Don't be a litterbug," match the narrower avoid-a-bad-identity version that may survive, but whether they work in practice hasn't been tested here. We found no published study documenting persuasion courses or consultancies still teaching the voting result as settled, so we can't say how often that happens.
 
 **What to take from it:** treat one-word "identity" wording as a style choice, not a proven persuasion trick. If a "be a member" button nudges you, it is the offer you should be weighing.
 
@@ -138,6 +239,27 @@ The theory's authors disagree. They argue that the replication fell short of sta
 
 What survives? The debate is live. But the contrast is itself a lesson: a literature that looked strong in published studies looked very different in the largest test to date.
 
+**What to do instead**
+
+Whether or not distance makes our thinking more abstract, the practical problem this theory was used to explain is real, and it has better-supported answers. "The Planning Fallacy" in Chapter 2 shows that people's predictions of when they will finish tasks are too optimistic; in one study, that optimism disappeared when people were told to connect relevant past experiences to their predictions.[^ch17-x11] "Sunny-Day Shopping," in the same chapter, shows how we project today's state onto future choices, and "Present Bias" in Chapter 9 covers the much better-supported pull of now over later.
+
+For goals and plans, "Dream, Then Face the Obstacle" in Chapter 12 is a good replacement. In four experiments, contrasting a wished-for future with the obstacles in the way made commitment track the real chances of success, while fantasy alone produced only moderate commitment, whatever the chances.[^ch17-x12] Pair that with if-then plans ("If-Then Planning," Chapter 8) to turn a distant wish into a concrete next step.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Ask the "how" questions now.** When you book something far ahead, list three practical details (getting there, the total cost, what could go wrong) before you pay the deposit.
+- **Check your own track record.** Before committing to a future plan, recall how similar plans went last time. This one has a study behind it: linking past experience to a prediction removed the optimistic bias.[^ch17-x11]
+- **Treat "sell the dream for later, the features for now" as a guess.** It may be sensible copywriting, but it is no longer backed by a settled theory. If you use it, test it.
+- **Hold both sides of a live debate.** The theory's authors dispute the replication.[^ch17-24] When experts disagree this sharply, the safe label is "unproven," not "proven" or "debunked."
+
+**Who still sells it**
+
+The research behind this book lists one business use: abstract, benefit-led messages for distant purchases and concrete, feature-led messages for immediate ones. We found no published study documenting a company doing this deliberately because of the theory, so we name no one.
+
+Illustration: a travel company could, for instance, send dreamy "imagine yourself here" emails a year before a trip, then switch to packing lists and transfer times in the final week. That may be good service either way. What the 27-country replication undermines is the claim that the switch works because of a reliable shift in how abstractly the mind sees the future.[^ch17-26]
+
 **What to take from it:** whatever your mind does with distant plans, check the practical details now as well as the appeal, before the deposit is paid.
 
 *How sure are we?* A famous claim that didn't survive replication. The core prediction failed its biggest test, and the theory's authors dispute that test.
@@ -158,6 +280,25 @@ Related claims are weak on average too. A meta-analysis of 50 experiments, with 
 What survives? People do put off decisions, just perhaps not for the reason in the textbook. One set of studies found that people deferred important decisions more than unimportant ones, regardless of how the options were set up and even when waiting was costly; the exception was when one option was clearly best.[^ch17-30] Another meta-analysis found that overload, measured partly by deferral, is more likely when choice sets are complex, tasks are difficult, preferences are uncertain and people want to minimize effort.[^ch17-33] In other words, we may postpone because a choice feels important, not because it is hard.
 
 You will meet businesses working around deferral with "best for most people" labels and "save for later" reminders.
+
+**What to do instead**
+
+If you keep putting off a purchase, the better-supported explanations point to different fixes. When a decision feels important, people tend to defer it however the options are set up, unless one option is clearly best.[^ch17-30] Overload is more likely when options are complex, tasks are difficult or you don't know what you want ("Too Many Choices" in Chapter 1, "Keep It Simple" in Chapter 8).[^ch17-33] So the remedy is usually to get clear on what matters to you, not to cut the options to two. If you are the seller, the honest version is the same: help each customer see which option is best for their need, and show the trade-offs plainly rather than hiding them.
+
+Deadlines help too. In a multi-city field study and gift-card experiments, people with long or unlimited time windows procrastinated more, and long gift-card deadlines led to lower overall redemption, contrary to people's own predictions ("The Deadline Effect," Chapter 9).[^ch17-x13] "Avoiding Regret" and "Sticking With What We've Got" in Chapter 3 are also worth reading: some delay is fear of choosing wrongly, and doing nothing is itself a choice.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Name the reason you are waiting.** Is it missing information, an important decision, or just discomfort? Only the first is fixed by waiting.
+- **Write down your two or three must-haves.** Compare the options against them. If one clearly wins, decide.
+- **Set yourself a decision date.** The famous study of self-imposed deadlines has been retracted (see later in this chapter), so this is a habit rather than a proven fix. Deadlines set by others, though, do make people act.[^ch17-x13]
+- **Notice who benefits from your delay, and from your hurry.** "Save for later" keeps you coming back to the shop; a countdown timer pushes you to skip thinking. Neither tells you what's right for you.
+
+**Who still sells it**
+
+What shops mostly do is work around deferral: "best for most people" labels that make one option clearly best, and "save for later" buttons with reminders. Those fit the better-supported explanation, not the debunked one. Reminders have limits, though: in a field experiment with online shoppers who had abandoned their carts, simple product reminders did not significantly increase purchases, whereas offers of free shipping or free returns did.[^ch17-x14] We found no published study documenting courses or consultancies still teaching the 1992 conflict-and-deferral result as settled, so we name no one.
 
 **What to take from it:** if you are postponing, ask whether the decision is genuinely important or just uncomfortable, and set yourself a decision date.
 
@@ -342,3 +483,17 @@ When a headline, a book or a sales pitch offers you a neat psychological trick, 
 [^ch17-97]: Hyndman, K., & Bisin, A. (2026). Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”. Psychological Science, 37(8), 557–571. https://doi.org/10.1177/09567976261460772
 [^ch17-98]: Heo, I., & Jeon, M. (2026). Rethinking the Evaluation of Psychological Theories: A Commentary on Calderon et al.’s Registered Replication Report. Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459261440485
 [^ch17-99]: Small, D. A., Loewenstein, G., & Slovic, P. (2007). Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims. Organizational Behavior and Human Decision Processes, 102(2), 143–153. https://doi.org/10.1016/j.obhdp.2006.01.005
+[^ch17-x1]: Hsee, C. K., Zhang, J., Lu, Z. Y., & Xu, F. (2013). Unit Asking. Psychological Science, 24(9), 1801–1808. https://doi.org/10.1177/0956797613482947
+[^ch17-x2]: Karlsson, H., Hellström, S., Moche, H., & Västfjäll, D. (2020). Unit Asking — a method for increasing donations: A replication and extension. Judgment and Decision Making, 15(6), 989–993. https://doi.org/10.1017/s1930297500008184
+[^ch17-x3]: Hsee, C. K., & Rottenstreich, Y. (2004). Music, Pandas, and Muggers: On the Affective Psychology of Value. Journal of Experimental Psychology: General, 133(1), 23–30. https://doi.org/10.1037/0096-3445.133.1.23
+[^ch17-x4]: Jin, G. Z., & Kato, A. (2006). Price, quality, and reputation: evidence from an online field experiment. The RAND Journal of Economics, 37(4), 983–1005. https://doi.org/10.1111/j.1756-2171.2006.tb00067.x
+[^ch17-x5]: Coville, A., Graff Zivin, J., Reichert, A., & Reitmann, A.-K. (2025). Quality signaling and demand for renewable energy technology: Evidence from a randomized field experiment. Journal of Development Economics, 176, 103514. https://doi.org/10.1016/j.jdeveco.2025.103514
+[^ch17-x6]: Bower, A. B., & Maxham, J. G. (2012). Return Shipping Policies of Online Retailers: Normative Assumptions and the Long-Term Consequences of Fee and Free Returns. Journal of Marketing, 76(5), 110–124. https://doi.org/10.1509/jm.10.0419
+[^ch17-x7]: Elder, R. S., & Krishna, A. (2012). The “Visual Depiction Effect” in Advertising: Facilitating Embodied Mental Simulation through Product Orientation. Journal of Consumer Research, 38(6), 988–1003. https://doi.org/10.1086/661531
+[^ch17-x8]: Knutson, B., & Genevsky, A. (2018). Neuroforecasting Aggregate Choice. Current Directions in Psychological Science, 27(2), 110–115. https://doi.org/10.1177/0963721417737877
+[^ch17-x9]: Mather, M., Shafir, E., & Johnson, M. K. (2000). Misremembrance of Options Past: Source Monitoring and Choice. Psychological Science, 11(2), 132–138. https://doi.org/10.1111/1467-9280.00228
+[^ch17-x10]: Milkman, K. L., Beshears, J., Choi, J. J., Laibson, D., & Madrian, B. C. (2011). Using implementation intentions prompts to enhance influenza vaccination rates. Proceedings of the National Academy of Sciences, 108(26), 10415–10420. https://doi.org/10.1073/pnas.1103170108
+[^ch17-x11]: Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. Journal of Personality and Social Psychology, 67(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366
+[^ch17-x12]: Oettingen, G., Pak, H. J., & Schnetter, K. (2001). Self-regulation of goal-setting: Turning free fantasies about the future into binding goals. Journal of Personality and Social Psychology, 80(5), 736–753. https://doi.org/10.1037/0022-3514.80.5.736
+[^ch17-x13]: Shu, S. B., & Gneezy, A. (2010). Procrastination of Enjoyable Experiences. Journal of Marketing Research, 47(5), 933–944. https://doi.org/10.1509/jmkr.47.5.933
+[^ch17-x14]: Luo, X., Wang, L., Wu, Q., & Moriguchi, T. (2025). From Stopping to Shopping: A Field Experiment on Free Return and Free Shipping Retargeting Policies in Online Retail Operations. Manufacturing & Service Operations Management, 27(4), 1224–1241. https://doi.org/10.1287/msom.2024.0779
