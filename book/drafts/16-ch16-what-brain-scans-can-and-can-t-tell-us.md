@@ -374,7 +374,7 @@ Notice the jolt in yourself: the little surge of "go again" after an almost-win.
 These are practical habits, not tested remedies:
 
 - **Ask: skill or chance?** If nothing you do changes the odds, a near-miss carries no information about the next play.
-- **Make a rule for the moment after a near-miss.** For example, "after any 'so close,' I take a ten-minute break." The urge is strongest straight away.
+- **Make a rule for the moment after a near-miss.** For example, "after any 'so close,' I take a ten-minute break." A pause puts some distance between you and the urge.
 - **Log near-misses as losses.** If you keep track of what you spend on lottery tickets or games, record each "almost" as money lost. On paper, a near-miss looks exactly like what it is.
 - **Distrust the feeling of control.** Choosing, stopping or pressing a button doesn't change a random outcome, even though it makes near-misses feel more meaningful.
 - **Watch young players closely.** In a survey of 1155 adolescents, the link between spending on loot boxes and problem gambling was more than twice as strong as in adults.[^ch16-x26] Loot boxes aren't the same as near-misses, but both pair chance with "almost" rewards.
@@ -433,7 +433,7 @@ These are practical habits, not tested remedies:
 We found no source showing a company measuring customers' skin sweat or body signals to steer choices. What the sources show is firms working on feelings more broadly:
 
 - **Promotions that switch off deliberation.** The daily-deal research above suggests discounts can move shoppers from careful thought to feeling.[^ch16-x28] See "Fast Brain, Slow Brain" in Chapter 10.
-- **Emotional brand imagery.** Warm, emotional imagery around products with real risks is a common approach (see "Gut-Feeling Risk" in Chapter 1), but no commerce test of it appears in our sources.
+- **Emotional brand imagery.** Wrapping products that carry real risks in warm, emotional imagery is a possible use (see "Gut-Feeling Risk" in Chapter 1), but our sources document no company doing it and no commerce test of it.
 - **Illustration:** A lender could, for instance, surround a high-interest loan with warm family imagery so that the product feels safe before anyone reads the terms. Emotional framing is lawful, but downplaying real risks through imagery can be misleading in regulated sectors such as finance and health.
 
 We found no sourced example of a government using somatic-marker research.

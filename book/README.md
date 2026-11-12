@@ -45,14 +45,19 @@ Drafts are named `book/drafts/NN-<chapter id>-<slug>.md`, plus `00-introduction.
 
 To work in Word or Google Docs instead, open `build/manuscript.docx`, or import it into Google Docs. If you then change research facts, change them in `data/principles/*.json` too, so the catalog stays the source of truth.
 
-## Current state (2026-11-11)
+## Current state (2026-11-12)
 
-**The ebook *The Price in Your Head* is fully drafted (review edition).**
+**The ebook *The Price in Your Head* by Tingsong Dai is fully drafted (review edition).**
 
-- **Contents:** an introduction, 17 chapters in 9 parts, a conclusion, and appendices (how the evidence was checked; glossary).
-- **Size:** about 144,000 words of prose covering all 316 effects, with 2,783 footnotes. The EPUB is 0.6 MB.
-- **Build:** `book/ebook/build/the-price-in-your-head.epub` (EPUB 3) and `.docx`, via `python3 scripts/build_ebook.py`.
-- **Fact-check sample** ([`ebook/AUDIT.md`](ebook/AUDIT.md)): 32 random sections and about 575 sentences checked against the sources. 0.7% of sentences were unsupported and fixed; 0 footnotes were misattached.
-- **Before the final edition:** clear [`ebook/CHECKS.md`](ebook/CHECKS.md), which has 3 CHECK notes plus the open research items on the entries used. Set the author name, add the cover, then set `edition` to `"final"` (see [`ebook/PUBLISHING.md`](ebook/PUBLISHING.md)).
+- **Contents:** an introduction, 17 chapters in 9 parts, a conclusion, and three appendices: how the evidence was checked; persuasion, ethics and the law; glossary.
+- **Size:** about 297,000 words of prose covering all 316 effects. The EPUB is 1.0 MB.
+- **Each entry has:** the science (story, studies, limits), plus **How to use this in daily life**, **Keeping it from clouding your judgment**, **How companies and governments use it**, **Try this**, and *How sure are we?* The myths chapter uses adapted sections instead.
+- **Fact-checks** ([`ebook/AUDIT.md`](ebook/AUDIT.md), [`ebook/AUDIT-ch15-17.md`](ebook/AUDIT-ch15-17.md)):
+  - **Science sections:** 0.7% of sampled sentences were unsupported.
+  - **Practical sections, chapters 1–14:** about 13% of sampled claims were overstated, mostly loose words like "often" or "standard practice", and 2.3% were substantive. The sampled entries were fixed, and a whole-book scan softened about 30 claims about how common a practice is.
+  - **Practical sections, chapters 15–17:** about 3% of sampled claims needed a fix.
+
+  Unsampled entries have not had a full check yet.
+- **Before the final edition:** add the cover, run a full fact-check of the practical sections, clear [`ebook/CHECKS.md`](ebook/CHECKS.md), and set `edition` to `"final"` (see [`ebook/PUBLISHING.md`](ebook/PUBLISHING.md)).
 
 The research manuscript (`manuscript/`, about 290,000 words) remains the source material.

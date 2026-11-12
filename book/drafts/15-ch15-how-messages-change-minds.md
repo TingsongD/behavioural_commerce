@@ -397,8 +397,8 @@ The third habit rests on research; the others are practical habits, not tested r
 **How companies and governments use it**
 
 - **Questions as soft nudges.** Businesses use purchase-intent questions, satisfaction surveys and pre-purchase quizzes. In a bank field experiment, merely measuring customer satisfaction changed purchasing, defection, product use and profitability, with effects lasting a year.[^ch15-x22] Across 116 tests, asking intention or self-prediction questions had a small positive effect on behavior,[^ch15-x23] though the effect was smaller in the more carefully controlled studies[^ch15-x24] (see Chapter 6).
-- **Assertive ads backfire a little.** In a meta-analysis of 142 samples, assertive ad language increased people's sense that their freedom was threatened and slightly reduced persuasion. Ads from nonprofits provoked stronger pushback than ads from companies.[^ch15-x25] Charities and public-sector campaigns have particular reason to ask rather than order.
-- **Talking to "you".** Question headlines that referred to the readers themselves drew the most readers,[^ch15-53] and many headlines and subject lines address "you" directly.
+- **Assertive ads backfire a little.** In a meta-analysis of 142 samples, assertive ad language increased people's sense that their freedom was threatened and slightly reduced persuasion. Ads from nonprofits provoked stronger pushback than ads from companies.[^ch15-x25] Charities have particular reason to ask rather than order.
+- **Talking to "you".** Question headlines that referred to the readers themselves drew the most readers,[^ch15-53] though the effect varied from topic to topic.[^ch15-53]
 - **Question headlines.** *Illustration:* an energy supplier could, for instance, open every email with "Tired of high bills?". The question would raise opens, but on the evidence it measures attention, not conviction.
 
 **Try this:** when an ad asks you a question, answer it honestly in your head. "Am I tired of high energy bills?" Maybe. "Is this product the answer?" That's a separate question, and it may not be the answer they expect.
@@ -623,7 +623,7 @@ The second habit rests on research; the others are practical habits, not tested 
 
 **How companies and governments use it**
 
-- **Demographic targeting feels unfair.** In 14 experiments and two Facebook A/B tests reaching 513,151 people, when consumers learned or inferred that an ad's targeting was based on demographic characteristics, their sense of fairness and their support for the brand suffered compared with broad advertising. Relevance, a sense of control and a less deliberate-seeming targeting reduced the effect.[^ch15-x37]
+- **Demographic targeting feels unfair.** In 14 experiments and two Facebook A/B tests (the A/B tests alone involved 513,151 people), when consumers learned or inferred that an ad's targeting was based on demographic characteristics, their sense of fairness and their support for the brand suffered compared with broad advertising. Relevance, a sense of control and a less deliberate-seeming targeting reduced the effect.[^ch15-x37]
 - **Transparency tools.** Companies offer "Why am I seeing this ad?" links and privacy dashboards. The field evidence above suggests these can help when the flow of information is acceptable and the platform is trusted.[^ch15-59][^ch15-60]
 - **Privacy rules.** The EU's GDPR and ePrivacy rules require that consent to data use is freely given, specific, informed and unambiguous, and they govern cookie banners and consent screens.[^ch15-x36] After earlier European privacy rules restricted data use, display ads there became far less effective at changing purchase intentions,[^ch15-62] which shows what's at stake for advertisers. Other countries and some US states have their own privacy laws; see Appendix B.
 
@@ -858,7 +858,7 @@ These are practical habits, not tested remedies:
 
 - **Your effort.** Self-assembly products, product configurators and meal kits that leave the last step to the customer all ask for a little of your work. The evidence that this raises how much people value what they made comes from experiments with adults[^ch15-40] (see Chapter 12).
 - **Their effort.** The mirror image is showing the seller's work. In experiments simulating travel and dating websites, people could prefer sites with longer waits that showed the work being done over sites returning identical results instantly.[^ch15-x46] A city government used the same idea: app users who received photos of the city fixing the problems they had reported submitted 60% more requests over the next 13 months.[^ch15-x47]
-- **Waitlists and applications.** *Illustration:* a members-only app could, for instance, make people apply and wait weeks for approval. Exclusive application processes and waitlists are common, but we found no published study showing that they work through effort justification.
+- **Waitlists and applications.** *Illustration:* a members-only app could, for instance, make people apply and wait weeks for approval. Whatever such processes do for a brand, we found no published study showing that they work through effort justification.
 
 **Try this:** ask whether you value something for what it is, or for what it cost you to get. If you can't tell, imagine someone had handed it to you for free.
 

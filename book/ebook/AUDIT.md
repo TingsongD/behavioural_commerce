@@ -174,3 +174,6 @@ Left as they are (sourced as practices, wording only): the chapter 11 "is a comm
 6. **SOC-17 disclosure.** "Disclosure helps on average" rests on Eisend et al. (ch07-x25). The same chapter's Nadroo meta-analysis found no significant effect of disclosure on purchase intentions. Both are cited, but a reader may sense the tension. Consider "Disclosure helps most people recognize an ad…".
 7. **ch08-x1** is verbatim from the Appendix D bibliography, not from a chapter footnote line. It counts as a manuscript source, but the matching claim ("defaultless defaults") appears in the ch08 manuscript only as a business-use bullet, with no study summary.
 8. **Repetition across entries.** The Opower energy reports, the Vogel supermarket trial, the YouTube prebunking study, Luguri & Strahilevitz, and the Senegal lamps each appear in three to six entries' new blocks, sometimes at full length. EXPANSION.md asks for one line and a pointer after the first use. A copy-edit pass could trim them.
+
+
+The fact-check of the practical sections in chapters 15–17 is in [AUDIT-ch15-17.md](AUDIT-ch15-17.md).
