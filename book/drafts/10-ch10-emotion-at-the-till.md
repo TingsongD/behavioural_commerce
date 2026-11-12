@@ -262,7 +262,7 @@ You'll meet this in the designer item bought after a humiliating day, the "smart
 
 **How to use this in daily life**
 
-The most useful insight is that the urge to buy a status item can be a symptom of a bruise somewhere else. If you find yourself drawn to a designer item after a bad meeting, the better fix may be dealing with the meeting. Mandel and colleagues describe a range of ways people cope with these gaps, from tackling the real problem directly to buying symbols of the missing quality.[^ch10-63] Only the first one actually closes the gap.
+The most useful insight is that the urge to buy a status item can be a symptom of a bruise somewhere else. If you find yourself drawn to a designer item after a bad meeting, the better fix may be dealing with the meeting. Mandel and colleagues describe a range of ways people cope with these gaps, from tackling the real problem directly to buying symbols of the missing quality.[^ch10-63] Only the first tackles the gap itself.
 
 There's encouraging evidence too: when people could restore their confidence first, the pull toward self-bolstering products weakened.[^ch10-65] Doing something you're good at, or recalling a time you handled a hard situation well, may do the job a purchase was going to do. With children and teams, honest recognition of real achievements may reduce the appetite for symbols of them.
 

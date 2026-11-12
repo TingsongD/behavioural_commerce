@@ -170,7 +170,7 @@ You'll meet deadlines in coupon expiry dates, free trials that roll into paid pl
 
 The most useful lesson from Shu and Gneezy is that "whenever" often means "never," even for things we enjoy.[^ch09-6] If there's a museum you keep meaning to visit or a friend you keep meaning to see, give it a date. When you give someone a voucher or an experience, a short window may do them more good than a long one.
 
-Deadlines work for other people too. In the dental check-up experiments, a deadline got patients booking earlier even when no reward was attached.[^ch09-7] For a family or a team, "by Friday" tends to beat "when you get a chance." It works better still with a specific plan: in a workplace flu-jab study, writing down the date and time to get vaccinated raised vaccination by 4.2 percentage points (see Chapter 8).[^ch09-x11]
+Deadlines work for other people too. In the dental check-up experiments, a deadline got patients booking earlier even when no reward was attached.[^ch09-7] For a family or a team, "by Friday" may well beat "when you get a chance." It works better still with a specific plan: in a workplace flu-jab study, writing down the date and time to get vaccinated raised vaccination by 4.2 percentage points (see Chapter 8).[^ch09-x11]
 
 The catch is the retracted study. The best-known evidence that deadlines you set for yourself improve your work has gone, and the replication found negligible effects.[^ch09-9] What holds up is narrower: deadlines prompt action and help memory. Use them to get started, not as a guarantee of good work.
 
@@ -224,7 +224,7 @@ Showing the work can be honest and helpful. In food-service field experiments, l
 
 The catch: information made no difference for short waits, and being busy helped less as the wait got longer.[^ch09-17][^ch09-19] Nothing makes a very long wait pleasant. Shortening it still matters most.
 
-In your own reactions, much of the anger at a delayed train or a stalled delivery comes from not knowing why or how long.[^ch09-16] Asking for that information can calm you as much as the wait ending would.
+In your own reactions, anger at a delay grows when it seems the company could have prevented it and you have nothing to fill the time.[^ch09-16] Finding out why it's happening, and having something to do, may take some of the heat out of it.
 
 **Keeping it from clouding your judgment**
 
