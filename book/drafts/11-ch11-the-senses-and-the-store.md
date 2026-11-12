@@ -31,6 +31,32 @@ So atmosphere matters, but modestly. Anyone who promises that the right playlist
 
 You'll see it in candle-lit restaurants, in upbeat music at fashion stores and in the signature scent of a hotel lobby.
 
+**How to use this in daily life**
+
+The same research that shops lean on can help you shape any space you're responsible for: a café, a waiting room, a classroom, the kitchen where your family eats. Across the pooled experiments, pleasant music or scent made people feel better about a place and more willing to come back, and the gains were largest in services such as restaurants.[^ch11-2] A calmer, more pleasant room is a cheap, modest improvement worth making.
+
+Keep your expectations in proportion, though. The average effects were small to medium, and they varied a lot between studies,[^ch11-2] so what worked in one place may do little in the next. If you change the atmosphere of something you run, try the change on some days and not others and compare. That tells you more than a supplier's promise.
+
+You can also turn the idea on yourself. When a place feels unusually good, the good feeling belongs to the room. It may tell you very little about the meal, the haircut or the sofa you're about to buy.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Name the feeling and where it comes from.** "I feel relaxed" is true. "So this jacket is good" doesn't follow. Saying the first part to yourself makes the jump easier to spot.
+- **Picture the plain version.** Imagine the same product on a metal shelf under harsh lights. If it loses most of its appeal, the room was doing the selling.
+- **Judge the thing you'll take home.** The sofa will live in your lounge, not under showroom spotlights with soft music playing. Ask how it will look and feel there.
+- **For big purchases, come back another day.** A second visit at a different time, in a different mood, gives you a second reading that the atmosphere didn't set.
+
+**How companies and governments use it**
+
+Few businesses publish their atmosphere experiments, so named examples are scarce. Here is what the sources do show.
+
+- **Designing the whole setting.** Bitner's framework was written to help businesses use their physical surroundings to meet their marketing goals and their goals as organizations, including how staff feel and work.[^ch11-1] Choosing music, scent, lighting and color to fit a brand, and testing changes against sales or time spent in the store, are common practices.
+- **Experiments in working businesses.** Several of this chapter's key studies were run inside real ones: a supermarket and a restaurant (The Tempo Trick), a wine shop (Music That Matches) and stores scented with cookies (Scent Marketing).
+- **Public health.** The clearest public-sector interest is in store layout rather than mood: moving fruit and vegetables to the entrance of supermarkets, covered in The Long Way Round below and in Chapter 8.
+- **The limits.** None of our sources reports a law aimed at store music or scent. The main check on big promises is the evidence itself, which varies too much from study to study for anyone to guarantee a given lift.[^ch11-2]
+
 **Try this:** decide what you need before you walk in. If a shop feels unusually pleasant, ask yourself whether you would still buy the item online at the same price.
 
 *How sure are we?* Studies show that atmosphere shapes how we feel and what we intend to do, especially in restaurants and other services. But the effects are modest and vary a lot from place to place.
@@ -50,6 +76,31 @@ Put together, the picture looks like this. The best-known evidence for tempo its
 
 You'll meet this in mellow supermarket playlists and in fast, loud music at fast-food places during the lunch rush.
 
+**How to use this in daily life**
+
+If you host dinners or run a café, the most useful finding here isn't about speed at all. In the restaurant study that measured it, how much diners liked the music explained how long they stayed better than its tempo did, and time at the table was the strongest predictor of what they spent.[^ch11-6] So if you want guests to linger and enjoy themselves, pick music they like, and don't worry much about the beats per minute.
+
+Tempo may still be worth playing with in small ways. Milliman found that it changed how fast shoppers moved through a supermarket.[^ch11-3] It costs nothing to see whether an upbeat playlist gets you through a dull chore faster, or whether slower music helps a meal feel less rushed. Just treat it as an experiment on yourself, not a law of nature.
+
+The catch is how thin the evidence is. Two field studies by one researcher carry most of the weight,[^ch11-3][^ch11-7] and the later restaurant study found that, once taste in music was counted, tempo didn't change enjoyment.[^ch11-6]
+
+Notice it in yourself when you find you've stayed an hour longer than you meant to because the playlist was good.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Let a clock, not the music, set your pace.** Set a timer on your phone for a shopping trip. Music you enjoy makes time pass pleasantly, which is exactly when you lose track of it.
+- **Decide the size of the meal before you settle in.** Since time at the table went hand in hand with a bigger bill,[^ch11-6] choose how many courses or drinks you want when you order, not as the evening drifts on.
+- **Ask why you're still here.** If you're lingering in a shop, check whether you're looking for something or just enjoying the sound.
+- **Be wary of "proven" claims about tempo.** If a supplier or article says slow music reliably boosts spending, remember it rests on very few studies.
+
+**How companies and governments use it**
+
+- **Setting the pace.** Matching the tempo of a playlist to the pace a business wants is a common practice. Milliman's original tests were run in a working supermarket and a working restaurant.[^ch11-3][^ch11-7]
+- **Illustration:** A café could, for instance, play slower music during quiet afternoons and faster music at the lunchtime rush, hoping to turn tables quicker. We found no published study of a named business doing this and reporting the results.
+- **The pushback is the evidence.** The later study that found liking mattered more than tempo[^ch11-6] is the main check on the idea. We found no published example of a public body using music tempo deliberately, and no regulation aimed at it.
+
 **Try this:** shop with a list and a time limit.
 
 *How sure are we?* The evidence is mixed. The idea is famous and plausible, but the support for tempo itself is thin, and some studies suggest liking the music matters more than its speed.
@@ -68,6 +119,30 @@ But there is a big gap between one memorable study and a reliable effect. The ch
 So the claim that a shop can steer you to any product with the right soundtrack goes well beyond what was found.[^ch11-8]
 
 You'll hear it in Italian music in an Italian restaurant and classical music in a wine shop.
+
+**How to use this in daily life**
+
+The honest use of musical fit is about setting a mood that matches what you're offering. If you host an evening around one country's food, music from that country helps the occasion hang together, and nobody is misled by it. The same goes for a small business choosing a playlist that suits what it sells.
+
+Don't expect it to steer people reliably. The best-known evidence is one field study of two kinds of wine, with music that left little doubt about its country,[^ch11-8] and no independent repeat was found. Treat it as a pleasant touch, not a sales tool you can count on.
+
+The most interesting detail is about you. When customers were asked afterward, they seemed unaware that the music had influenced what they picked.[^ch11-8] If an effect like this works on you at all, you probably won't feel it happening.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Assume you won't notice.** Since shoppers in the wine study didn't seem to realize the music had swayed them,[^ch11-8] you can't rely on a gut sense of "that didn't affect me."
+- **Decide the category before you walk in.** "A red under a set price, for Saturday's dinner" is harder for a soundtrack to bend than "something nice."
+- **Read the label first.** Grape, region and price are facts. A matching tune is a mood. Let the facts lead.
+- **Be wary of a story that's too neat.** One memorable study isn't a rule about how music controls shoppers. The same caution applies whenever a single charming result is presented as settled.
+
+**How companies and governments use it**
+
+- **Themed playlists.** Choosing music that fits a product theme or brand is a common practice, from Italian music in Italian restaurants to classical music in wine shops.
+- **The original test was in a real shop.** North and colleagues ran their experiment in a working store, switching the music on alternate days for two weeks.[^ch11-8]
+- **Illustration:** A wine merchant could, for instance, play Spanish guitar music during a promotion of Spanish wines. We found no published study showing that a campaign like this lifts sales outside the original experiment.
+- **No public-sector use found.** We found no published example of a government using matching music, and no regulation aimed at it.
 
 **Try this:** when you notice the soundtrack, ask whether it is pointing you toward a particular shelf. If it is, choose as you would in silence.
 
@@ -92,6 +167,30 @@ So not every nice smell boosts sales. Timing and fit both shape what happens.[^c
 
 You'll smell it in hotel lobbies and near the bakery at the supermarket entrance.
 
+**How to use this in daily life**
+
+If you run a space where people spend time, such as a shop, a guesthouse or a waiting room, a pleasant scent that suits the place is a modest, honest improvement. Pleasant scents had their clearest effects in hotels and restaurants,[^ch11-10] and fit matters: a scent that suits the product kept shaping judgments even when people noticed it, while one that didn't fit tended to be discounted once noticed.[^ch11-9] Pick something that belongs, and don't overdo it.
+
+It's tempting to turn the cookie studies into a diet trick: linger by the bakery to curb your sweet tooth. Be careful. People who smelled an indulgent food for more than two minutes bought fewer unhealthy foods, but a brief whiff of under 30 seconds did the opposite.[^ch11-11] The short pass by the bakery door is the version most of us actually get.
+
+In your own reactions, scent often arrives as a mood rather than a thought. You feel cheerful, and the cheer quietly attaches itself to whatever you're looking at.
+
+**Keeping it from clouding your judgment**
+
+These practices are mostly untested; the first has some support:
+
+- **Notice the scent on purpose, but don't stop there.** Noticing helped people correct for a scent that didn't fit the product. It did not stop a well-matched scent from working.[^ch11-9] So name the smell, then ask the harder question: would I want this without it?
+- **Treat the quick pass with suspicion.** A brief whiff of an indulgent food was the version linked with more unhealthy buying.[^ch11-11] If you've just walked past the bakery, that's the moment to stick to your list.
+- **Ask whose smell it is.** The scent belongs to the building, not to the towels, the shoes or the holiday package you're judging.
+- **Compare somewhere neutral.** For anything expensive, check the price and details again at home or online, where the air smells of nothing in particular.
+
+**How companies and governments use it**
+
+- **Scenting came before the science.** When Spangenberg and colleagues studied ambient scent in 1996, retailers had already started scenting their stores without any research to say it worked.[^ch11-4] Diffusers matched to a brand or product category are now a routine practice.
+- **Hotels and restaurants.** The effects on what people thought and did were stronger in hospitality than in shops,[^ch11-10] which fits the signature scents of hotel lobbies.
+- **A possible health use.** Biswas and Szocs tested indulgent food scents partly in real stores, and the long exposure reduced unhealthy purchases.[^ch11-11] That points to a use that helps shoppers rather than sellers, but we found no published case of a retailer or public body adopting it.
+- **No specific rules found.** None of our sources reports a law aimed at scenting shops. The general rules on misleading selling still apply (see Appendix B).
+
 **Try this:** if a scent is making you feel good, try to separate that feeling from the product.
 
 *How sure are we?* Studies show modest effects of pleasant scents on mood and judgment, especially when the scent fits the product and in hotels and restaurants.
@@ -113,6 +212,32 @@ A 2025 set of experiments added a twist about where the color sits.[^ch11-17] Pe
 
 You'll see this in red "SALE" tags, blue logos in banking and technology, and red interiors in fast-food chains.
 
+**How to use this in daily life**
+
+Color's meaning depends on where it sits, and you can use that at home. In the 2025 experiments, red on the product itself, such as a label, steered people away from unhealthy food, while red surroundings did the opposite.[^ch11-17] A red sticker on the treats shelf is a cheap thing to try with your family. Keep in mind that the studies tested labels and rooms, not home stickers, so treat it as an experiment.
+
+The mood finding is broader. Warm colors such as red and orange made people more aroused, and cool colors such as blue left them more satisfied.[^ch11-2] If you're decorating a space meant for calm, like a waiting area or a bedroom, cooler colors fit that goal, though the effects are only small to medium.
+
+The catch is the red-price claim. It appeared in men but not women, and the online repeat found only part of the original result.[^ch11-18][^ch11-19] Don't build a sales plan on it.
+
+In yourself, watch for the moment a red tag makes a saving feel bigger before you've done any arithmetic.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies, except where noted:
+
+- **Read the number, then the color.** Work out the saving in money before you let the tag's color tell you how good it is.
+- **Check the "was" price.** A sale tag is only as honest as the price it compares with. In the EU, a price reduction must compare with the lowest price charged in the previous 30 days.[^ch11-x8] Elsewhere, look up what the item cost last month if you can.
+- **Know whether you're the target.** Men saw red prices as better value in both the original study and the online repeat.[^ch11-18][^ch11-19] If that's you, give red tags an extra second.
+- **Notice the walls as well as the labels.** Red surroundings made people prefer unhealthy food.[^ch11-17] In a red-walled restaurant, decide what you want before the room decides for you.
+
+**How companies and governments use it**
+
+- **Color-coded promotions.** Red sale tags and color-coded price promotions are standard practice, and the red-price studies used realistic formats: print flyers in the original and an online setting in the repeat.[^ch11-18][^ch11-19]
+- **Interiors chosen for mood.** Businesses pick interior colors to match the mood they want. The 2025 experiments found that people link red surroundings with unhealthy restaurants.[^ch11-17]
+- **Health labels.** The finding that red on a label signals "careful" is relevant to color-coded nutrition labels, but our sources don't include a test of any particular government scheme.[^ch11-17]
+- **The pushback.** A red tag can't make a fake discount legal. Under the EU's Omnibus Directive, a "was" price in a price reduction must be the lowest price of the previous 30 days, applied from May 2022.[^ch11-x8] See Appendix B for more on pricing rules.
+
 **Try this:** ignore the color of the price tag and compare the number. A red tag is a design choice, not proof of a discount.
 
 *How sure are we?* Studies show that color affects mood in shops. Claims about specific colors, like red prices, are weaker and depend heavily on context.
@@ -131,6 +256,32 @@ That finding sits next to a cautionary tale. A related and once-famous idea held
 Now lighting. A 2017 paper reported, from a field study and experiments, that diners chose less healthy dishes when the lights were dim, apparently because dim light made them less mentally alert.[^ch11-23] But this evidence comes mainly from one paper, and one of its co-authors is a researcher several of whose other food studies have since been retracted.[^ch11-23] That doesn't mean this result is wrong. It does mean it needs an independent repeat before anyone should lean on it.
 
 You'll meet these settings in candle-lit restaurants, brightly lit supermarkets and heated shop entrances in winter.
+
+**How to use this in daily life**
+
+Because the evidence here is thin, the honest uses are small ones. Warm rooms made people lean more on other people's opinions in the lab experiments.[^ch11-24] If you want independent judgments, for a hiring panel, a family budget or a team forecast, a comfortably cool room costs nothing. More importantly, ask people for their views privately before anyone speaks (see Chapter 16).
+
+What not to do is just as clear. Don't hand someone a hot coffee hoping it will warm them to you. In three independent labs, and then in a larger double-blind repeat, brief physical warmth made no reliable difference to how people treated others.[^ch11-25][^ch11-26]
+
+The dim-lighting idea is best set aside for now. It rests mainly on one paper whose co-author has had several other food studies retracted,[^ch11-23] so it isn't a good basis for planning your meals.
+
+In your own reactions, the warm-room finding suggests a specific cue: when you're comfortable and drifting toward what everyone else is choosing, that drift may be the room as much as the evidence.
+
+**Keeping it from clouding your judgment**
+
+These practices are mostly untested; one has evidence behind it:
+
+- **Ignore the hot-drink trick, in both directions.** The large repeats found no effect of brief physical warmth on generosity.[^ch11-25][^ch11-26] You needn't worry that a warm cup is bending your judgment, and you shouldn't use one to bend anyone else's.
+- **Check a popular choice against your own reasons.** On warm days at the racetrack, bets bunched up more on the favorite.[^ch11-24] When you're about to go with the crowd's pick, write down one reason that is yours.
+- **Read the menu before you sit down.** Dim light is the wrong setting to compare options. Look at the menu online or by the door first.
+- **Slow down when you're cozy.** A pleasant, warm room is a good place to relax and a poor place to sign anything.
+
+**How companies and governments use it**
+
+- **Lighting by zone and time of day.** Adjusting light levels across a store or through the day is a common practice, from bright supermarkets to dim restaurants.
+- **Illustration:** A retailer could, for instance, keep its showroom warm in the hope that shoppers follow the "bestseller" signs. No published study shows a business doing this deliberately, and the warmth evidence comes mainly from lab experiments and racetrack betting data.[^ch11-24]
+- **A cautionary case.** The best-known lighting study is co-authored by a researcher with several retracted food papers.[^ch11-23] Until an independent team repeats it, any business case built on it rests on weak ground.
+- **No public-sector use found.** We found no published example of governments using room temperature or lighting to steer choices, and no regulation aimed at it.
 
 **Try this:** decide what to order before you sit down in a dim restaurant, and when a warm, cozy shop has you following the crowd, ask what you would pick on your own.
 
@@ -153,6 +304,33 @@ Later work showed you don't even need to touch. In a 2013 set of experiments, vi
 
 You'll meet this at open phone display tables, in "try me" buttons and fabric swatches, and in ads that invite you to imagine holding a product.
 
+**How to use this in daily life**
+
+If you sell anything in person, such as crafts at a market or furniture second-hand, let people handle it. Barriers like a display case made people use less touch information, lowered their confidence and frustrated the people who most wanted to touch.[^ch11-12] Touch matters most for things whose texture, hardness, temperature or weight vary,[^ch11-12] so a wool blanket gains more from handling than a boxed phone charger.
+
+Touch is also good information for you as a buyer. Peck and Childers' questionnaire separates touching for pleasure from touching for information.[^ch11-15] Use the second kind on purpose: check the weight of a pan or the seams of a coat.
+
+There's a catch for sellers. How much people valued an object depended on how pleasant it felt to touch as well as on the sense of ownership.[^ch11-14] Inviting people to handle something rough or flimsy can work against you.
+
+In your own reactions, the sign is the word "my." Once you've started thinking of the sweater as yours, putting it back feels like a small loss.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies, except where a study is cited:
+
+- **Separate information from ownership.** Ask what your hands just told you about quality, such as weight, stitching or texture, and set aside the feeling that it's already yours.
+- **Watch for "mine" before you've paid.** If you notice yourself planning where it will go at home, that's the ownership feeling at work.
+- **Be extra careful on a touchscreen.** Shopping by touchscreen, rather than with a mouse, raised the sense of ownership and made people value things more.[^ch11-16] Late-night tablet shopping deserves a pause before checkout.
+- **Practice putting things back.** In trading-card markets, market experience played a significant role in eliminating the endowment effect.[^ch11-x11] Regularly handling and then declining things may help you treat them less as yours, though this wasn't tested as a remedy.
+
+**How companies and governments use it**
+
+- **Open displays.** Removing barriers so products can be handled is common practice, as with open phone tables and fabric swatches.
+- **Ads that ask you to imagine holding it.** In two studies with more than 800 participants, ads using imagery were systematically linked with a sense of ownership, which drove a range of consumer responses.[^ch11-x10]
+- **Design-it-yourself tools.** Across five studies, products people designed themselves drew a higher willingness to pay, through a feeling of accomplishment.[^ch11-x9] Configurators and personalization tools build on this (see Chapter 3).
+- **Free returns as a substitute for touch.** Free returns are offered as a stand-in for in-store touch, letting online shoppers handle a product at home before they decide to keep it.
+- **No public-sector use found.** We found no published example of governments using touch deliberately in this way.
+
 **Try this:** before buying something you have just handled, put it down and walk away for a minute.
 
 *How sure are we?* Studies show, especially in the lab, that touch and imagined touch make products feel more like ours. Their effect on real-world sales is less well documented.
@@ -173,6 +351,32 @@ These links can reach the shopping basket. The cookie-scent studies from earlier
 Not every pairing is solid, though. Some people say that certain colors "go with" certain shapes, red with angular, say. Dreksler and Spence tested this with three experiments using different sets of shapes.[^ch11-22] They did find links between colors and shapes, but which features of a shape predicted which color people chose was not consistent from one set to the next.[^ch11-22] So the field's own researchers urge caution about treating any one pairing as universal.
 
 You'll meet this in snack bags that rustle loudly, airline playlists designed to "season" the meal, and color-coded flavors on snack packs.
+
+**How to use this in daily life**
+
+The sound-and-taste research suggests a few pleasant uses at home. Familiar music, custom soundtracks and noise had the strongest support for changing how food tastes.[^ch11-20] For a family meal, that means the setting is part of the flavor: a noisy room or a blaring TV may change how food comes across, and music people enjoy is a reasonable thing to try.
+
+Expectations are a sense of their own. In a wine experiment, revealing a high price before tasting raised ratings, though only among women, while revealing a low price didn't lower them.[^ch11-x5] Telling guests the wine was expensive may make it taste better to some of them. That's worth knowing whether you're the host or the guest.
+
+The catch is that not every pairing is reliable. Color-shape matches, for example, were inconsistent from one set of shapes to the next.[^ch11-22]
+
+In yourself, the effect is that your judgment of taste includes things your tongue never touched: the crunch, the music and the label.
+
+**Keeping it from clouding your judgment**
+
+These practices are mostly untested; the first has some support:
+
+- **Taste before you look at the price.** Since a high price shown before tasting raised ratings in the wine study,[^ch11-x5] compare foods or drinks without the labels when you can. A blind taste test with a friend takes five minutes.
+- **Separate the package from the product.** A loud, crinkly bag and a satisfying crunch tell you about the packaging and the recipe's texture, not about nutrition or value.
+- **Treat "this color means this flavor" as marketing, not physics.** Some sensory pairings are well supported; others don't hold up across tests.[^ch11-22]
+- **Rate it again later.** If you loved a dish in a buzzing restaurant, try it at home before deciding it's your new favorite.
+
+**How companies and governments use it**
+
+- **Packaging sounds and colors.** Designing packaging sounds and colors to match a flavor is a common practice, from loudly rustling snack bags to color-coded flavors.
+- **Music matched to food.** Airline playlists designed to "season" the meal and music pairings in restaurants build on the sound-and-taste findings.[^ch11-20]
+- **Price as part of the flavor.** In experiments at a winery, a higher price set higher expectations. When quality met them, people liked the wine more; when the price was high and quality low, they judged it more harshly than the same product at a low price.[^ch11-x13] A premium price is a promise (see Chapter 5).
+- **No public-sector use found.** We found no published example of governments using crossmodal effects deliberately.
 
 **Try this:** judge freshness by the date and the smell, not the crunch.
 
@@ -195,6 +399,32 @@ The online version of the crowd is worth a thought. Websites show "busy" badges 
 
 You'll meet this at Black Friday crowds, in queues managed with ropes and wide aisles, and in online counters of live viewers.
 
+**How to use this in daily life**
+
+If you organize anything people queue for, such as a school fair, a clinic or a pop-up shop, the crowding research gives you two levers. First, expectations matter: people who expected a crowd were less bothered by it.[^ch11-27] Telling people in advance that it will be busy is a simple kindness. Second, information about the wait helps for medium-length waits. In one study, saying how long the wait would be helped more than saying someone's place in the queue, and for short waits neither made much difference.[^ch11-x6]
+
+For yourself, the simplest use is timing. If crowds sour your mood, shop when it's quiet, and set your family's expectations before a busy outing.
+
+The catch for organizers is that crowds pull people in even as they push them away. In grocery-store tracking, other shoppers drew people to an area but made them less likely to buy there.[^ch11-28]
+
+In your own reactions, notice the double pull: curiosity drawing you toward a crowd, and irritation building once you're in it.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies, except where noted:
+
+- **Ask why the crowd is there.** A cluster of people might mean a great deal, a free sample or just a narrow aisle. Find out before you join.
+- **Expect the crowd in advance.** People who expected crowding were less dissatisfied by it.[^ch11-27] If you know it'll be busy, a crowded shop is less likely to sour your view of everything in it.
+- **Distrust live counters you can't check.** A sweep of about 11,000 shopping websites found 1,818 instances of dark patterns, designs that pressure or mislead shoppers, and 22 third-party companies offering such designs as ready-made tools.[^ch11-x7] A "12 people are viewing this" badge may be real or may be a widget.
+- **Leave and come back.** If the crush has made you irritable, your judgment of the shop and its products may be souring too. A quieter visit gives a fairer read.
+
+**How companies and governments use it**
+
+- **Queues and aisles.** Managing queues with ropes and wide aisles is common practice, as are wait-time estimates and queue positions (see Chapter 9 for the research on waiting).[^ch11-x6]
+- **Activity indicators online.** Websites show "busy" badges and live-viewer counts. Genuine ones convey popularity; some sites use pressure designs supplied by third parties.[^ch11-x7]
+- **The pushback.** Fake reviews and fake popularity signals are now banned in several places (see Chapter 16 and Appendix B).
+- **No public-sector use found.** We found no published study of a public body using crowding deliberately to steer choices, beyond ordinary queue management.
+
 **Try this:** treat a crowd as a sign of popularity, not quality. Check the product and its price as you would on a quiet Tuesday.
 
 *How sure are we?* Studies show that crowding usually lowers shoppers' satisfaction, especially when they didn't expect it, with clear exceptions for people who don't mind crowds and for some types of store.
@@ -216,9 +446,36 @@ One caution. You may have read that shoppers need a "decompression zone" just in
 
 You'll meet this with milk and bread at the back, promotions placed off the main route, and one-way paths through furniture showrooms.
 
+**How to use this in daily life**
+
+The route through a space shapes what people pick up, and you can turn that to good use. In a supermarket trial, moving fruit and vegetables to the entrance and removing sweets from checkouts and aisle ends added about 9,820 portions of fruit and vegetables per store per week at six months.[^ch11-x1] In a cafeteria salad bar, moving a food about 10 inches further away, or swapping the serving utensil, cut how much people took by 8–16%.[^ch11-x2] At home, put the food you want your family to eat on the path they walk, and the treats a little out of the way.
+
+There's a catch. In the supermarket trial, store sales of sweets fell, but the tracked households didn't buy fewer sweets overall.[^ch11-x1] People may make up elsewhere for what the route took away.
+
+For your own shopping, the habits linked with fewer unplanned buys are worth borrowing: using a list, visiting fewer aisles, spending less time in the store, shopping more often and paying cash.[^ch11-31]
+
+In yourself, notice the moment a product "reminds" you that you need it. Sometimes that's useful. Often it's the route doing its job.
+
+**Keeping it from clouding your judgment**
+
+These practices are mostly untested; one draws on field data:
+
+- **Separate "reminded" from "needed."** Before an unplanned item goes in the basket, ask whether you'd have added it to your list at home.
+- **Borrow the habits of low-impulse shoppers.** List users and people who visit fewer aisles made fewer unplanned buys.[^ch11-31] That study shows a link, not proof that changing your habits will cut your spending, but the habits are cheap to try.
+- **Count the detours.** When an app or a sign sends you to the far side of the store, remember that the longer route itself tends to raise spending.[^ch11-29]
+- **Online, scrolling is the long way round.** Searching directly for what you need, rather than browsing category pages, is the digital version of going straight to the aisle.
+
+**How companies and governments use it**
+
+- **Destination items at the back.** Placing everyday necessities to lengthen the path, and promotions off the main route, are standard practice.
+- **Coupons that send you on a detour.** The field experiment with phone coupons, described above, showed that a coupon for a far-off item raised unplanned spending.[^ch11-29]
+- **Healthier layouts.** Researchers have used the same mechanism in reverse. The supermarket trial above raised fruit and vegetable sales and lowered sweet sales in stores at three months (see Chapter 8).[^ch11-x1]
+- **Canteens.** In a hospital canteen, raising the share of healthy snacks to 75% increased healthy choices, but changing which shelf they sat on made no significant difference.[^ch11-x3]
+- **The limits.** A systematic review found that the order and position of food can influence choice but that high-quality studies measuring how much people actually eat are lacking.[^ch11-x12]
+
 **Try this:** shop with a list, go straight to the aisles you need and set yourself a time limit. If an app offers you a coupon on the far side of the store, ask whether it's worth the walk.
 
-*How sure are we?* Studies show, from real shopping data and a field experiment, that longer routes through a store lead to more unplanned buying.
+*How sure are we?* Studies show, from real shopping data and a field experiment, that longer routes through a store lead to more unplanned buying. The healthier-layout trial was a pilot study, so its numbers are a promising start rather than a settled estimate.
 
 Finally, we turn to what the eye sees on the shelf and on the screen: the shape of a pack, the angle of a product photo and the pull of a picture of food.
 
@@ -236,6 +493,32 @@ Then there is portion size, which has been studied on a large scale. A meta-anal
 A word of warning about the stories you may have heard, such as the "bottomless soup bowl." Many of the best-known studies in this area came from a researcher several of whose papers have since been retracted. This chapter relies instead on other researchers' experiments and on the pooled reviews, which still find a portion-size effect.[^ch11-35][^ch11-36]
 
 You'll see this in tall, slim shampoo bottles, family-size snack bags and the difference between a wide tumbler and a tall highball glass.
+
+**How to use this in daily life**
+
+The portion-size research is one of the most useful in this chapter for everyday life, because it works whether or not you're paying attention. Bigger portions, packages and plates led people to eat more, in both children and adults.[^ch11-36] So the simplest step is to serve smaller amounts and let people come back for more. In a cafeteria, even swapping a spoon for tongs reduced how much people took.[^ch11-x2]
+
+The glass finding suggests a small experiment. Drinking from a tall container made people feel they'd drunk less, which led them to drink more.[^ch11-33] If you want to cut back on juice or wine, a shorter, wider glass might help, though that's an inference from lab studies, not a tested tip.
+
+The catch is that the effect isn't endless. It levels off as portions grow very large, and it was weaker when people paid more attention to what they were eating.[^ch11-35]
+
+In yourself, the sign is finishing a package because it was there, not because you were still hungry.
+
+**Keeping it from clouding your judgment**
+
+These practices are mostly untested; one has evidence behind it:
+
+- **Pay attention while you eat.** The portion-size effect was weaker when people attended to their food.[^ch11-35] Eating away from a screen is the simplest way to do that.
+- **Decide the amount before you start.** Pour a portion into a bowl, close the bag and put it away.
+- **Calibrate your eye once.** Pour a familiar drink into a measuring jug and see how much your usual glass really holds. It's a quick check on the height illusion.
+- **Be suspicious of eye-catching shapes.** Packages that grab attention were judged to hold more, though the effect faded once people got used to the container.[^ch11-34] Read the stated volume.
+
+**How companies and governments use it**
+
+- **Elongated packs and bigger defaults.** Tall, slim packaging that looks larger on the shelf and larger default portion sizes are standard practices.
+- **Slack fill.** Packages bigger than their contents need are regulated in some places, though the rules vary (see Appendix B for the general picture).
+- **Public health.** The Cochrane review's estimate that whole-diet exposure to smaller sizes could cut average daily intake in the UK by 144 to 228 kcal, if sustained, shows why health researchers take portions seriously.[^ch11-36] Cafeteria tests like the one with serving utensils show that small changes in how food is offered can shift intake.[^ch11-x2]
+- **The cautionary tale.** This is also the field where several famous studies were retracted. The pooled reviews still find a portion-size effect,[^ch11-35][^ch11-36] but any policy or business case should rest on them, not on the old stories.
 
 **Try this:** compare the stated volume and the price per unit, not the size of the package. And serve snacks into a bowl rather than eating straight from a large bag.
 
@@ -258,6 +541,32 @@ It's important to see what this evidence is and isn't. It comes from lab studies
 
 You'll see this in product photos with mug handles on the right and in ads with the fork placed to the right of the cake.
 
+**How to use this in daily life**
+
+If you sell things online, such as second-hand goods or crafts, photograph them the way a buyer would use them: the mug handle toward the right hand, the fork beside the cake. Pictures that made it easier to imagine using a product raised people's intentions to buy it.[^ch11-38] That is honest persuasion. You're showing the product as it will be used.
+
+The same idea works when you're explaining something. Show a tool, a form or a gadget the way the other person would hold it, not the way you see it from across the table.
+
+The catch is that this only amplifies what's already there. For unappealing products, making it easier to imagine using them lowered intentions to buy.[^ch11-38] A well-angled photo of a cracked mug won't help.
+
+In yourself, the effect feels like a flicker of "I can see myself using that," which arrives before any thought about whether you need it.
+
+**Keeping it from clouding your judgment**
+
+These practices are mostly untested; one has evidence behind it:
+
+- **Notice the mental rehearsal.** When you catch yourself imagining reaching for a product, that's the picture at work. Name it, then move on to the specs.
+- **Judge facts without time pressure.** In the swiping studies, the direction effect disappeared when people made factual judgments without time pressure.[^ch11-40] Slowing down and asking factual questions (size, material, price) is backed by that finding.
+- **Swipe less, compare more.** Swiped evaluations were influenced by the direction a product faced, but button presses were not.[^ch11-40] For anything costly, switch from quick swiping to a side-by-side comparison.
+- **Imagine the awkward use.** Picture the mug half-full and cold on your desk, or the gadget in a drawer six months from now. That evens out the flattering version the photo offers.
+
+**How companies and governments use it**
+
+- **Product photography.** Orienting products toward the usually right dominant hand in photos is a common practice, as in mug ads and cake photos with the fork on the right.
+- **Ads that invite imagined use.** Imagery ads work partly by making products feel like ours (see The Power of Touch above).[^ch11-x10]
+- **Illustration:** A shopping app could, for instance, show products facing the direction of its "like" swipe. We found no published study of a company doing this.
+- **The limits.** All the evidence comes from lab studies of what people say they intend to buy, not from tests of real sales.[^ch11-38][^ch11-40] We found no published example of a public body using product orientation.
+
 **Try this:** when an ad seems to invite you to imagine using a product, notice the invitation, then judge the product on its specs and price.
 
 *How sure are we?* Studies show a consistent effect in the lab, especially for appealing products. There are no real-world sales tests yet.
@@ -278,6 +587,32 @@ The strength of the link did not differ significantly by body weight, age or how
 What the research does less to show is how much food advertising moves sales. The evidence here is about cravings, eating and weight, not about the effect of a given billboard on a given restaurant's takings. Some countries restrict advertising of foods high in fat, sugar or salt, especially to children, though the rules vary from place to place.
 
 You'll see this in food-delivery apps full of glossy photos, fast-food billboards and cooking videos on social media.
+
+**How to use this in daily life**
+
+Because pictures and videos of food had effects similar to real food in front of people,[^ch11-41] your screen is part of your kitchen. If you're trying to eat differently, what you see matters as much as what you store. Keep treats out of sight at home, and think about which food accounts and apps sit on your phone's home screen.
+
+The same mechanism may help in the other direction. Leaving fruit in a clear bowl in plain view is a small experiment worth trying, though the research here is about cravings for tempting food, not about making vegetables appealing.
+
+The catch is that nobody is simply immune. The link between food cues, craving and eating didn't differ significantly by body weight, age or how much people tried to restrict their eating.[^ch11-41] People who think of themselves as disciplined are affected too.
+
+In yourself, the effect often feels like sudden hunger that wasn't there a minute ago. It's worth asking whether it came from your stomach or your screen.
+
+**Keeping it from clouding your judgment**
+
+These practices are mostly untested; one draws on an experiment:
+
+- **Don't choose food while your mind is busy.** In a randomized experiment, food ads raised unhealthy snack choices by 28% overall. Among people whose minds were busy with another task, the ads led to 43% more unhealthy snacks and 94 more calories, while among people with little on their minds the effect wasn't significant.[^ch11-x4] Order when you can give it your attention.
+- **Wait ten minutes after the picture.** If a photo has made you hungry, wait a short while before ordering. A craving set off by a picture may fade.
+- **Remember the photo is styled.** Food in ads and apps is lit, arranged and often enhanced. Judge the menu by the description and the price.
+- **Don't assume you're the exception.** The cue-craving link held across body weight, age and dieting.[^ch11-41]
+
+**How companies and governments use it**
+
+- **Food photography everywhere.** High-quality food photos in menus, apps and billboards are standard practice.
+- **Ads aimed at distracted minds.** The cognitive-load experiment suggests food ads work best on people whose attention is elsewhere (see Chapter 4).[^ch11-x4]
+- **Advertising restrictions.** As noted above, some countries restrict advertising of foods high in fat, sugar or salt, especially to children. The rules vary; see Appendix B.
+- **Illustration:** A school canteen could, for instance, put appealing photos of its healthiest dish on the menu board. We found no published test of this in our sources.
 
 **Try this:** if you're trying to cut back, turn off food-app notifications and unfollow a few of the accounts that make you hungry.
 
@@ -348,3 +683,16 @@ Before you shop, and while you're in the store, try these:
 [^ch11-39]: Eelen, J., Dewitte, S., & Warlop, L. (2013). Situated embodied cognition: Monitoring orientation cues affects product evaluation and choice. Journal of Consumer Psychology, 23(4), 424–433. https://doi.org/10.1016/j.jcps.2013.04.004
 [^ch11-40]: van Kerckhove, A., & Pandelaere, M. (2018). Why Are You Swiping Right? The Impact of Product Orientation on Swiping Responses. Journal of Consumer Research. https://doi.org/10.1093/jcr/ucy013
 [^ch11-41]: Boswell, R. G., & Kober, H. (2016). Food cue reactivity and craving predict eating and weight gain: a meta‐analytic review. Obesity Reviews, 17(2), 159–177. https://doi.org/10.1111/obr.12354
+[^ch11-x1]: Vogel, C., Crozier, S., Penn-Newman, D., Ball, K., Moon, G., Lord, J., Cooper, C., & Baird, J. (2021). Altering product placement to create a healthier layout in supermarkets: Outcomes on store sales, customer purchasing, and diet in a prospective matched controlled cluster study. PLOS Medicine, 18(9), e1003729. https://doi.org/10.1371/journal.pmed.1003729
+[^ch11-x2]: Rozin, P., Scott, S., Dingley, M., Urbanek, J. K., Jiang, H., & Kaltenbach, M. (2011). Nudge to nobesity I: Minor changes in accessibility decrease food intake. Judgment and Decision Making, 6(4), 323–332. https://doi.org/10.1017/s1930297500001935
+[^ch11-x3]: van Kleef, E., Otten, K., & van Trijp, H. C. (2012). Healthy snacks at the checkout counter: A lab and field study on the impact of shelf arrangement and assortment structure on consumer choices. BMC Public Health, 12(1). https://doi.org/10.1186/1471-2458-12-1072
+[^ch11-x4]: Zimmerman, F. J., & Shimoga, S. V. (2014). The effects of food advertising and cognitive load on food choices. BMC Public Health, 14(1). https://doi.org/10.1186/1471-2458-14-342
+[^ch11-x5]: Almenberg, J., & Dreber, A. (2011). When Does the Price Affect the Taste? Results from a Wine Experiment. Journal of Wine Economics, 6(1), 111–121. https://doi.org/10.1017/s1931436100001085
+[^ch11-x6]: Hui, M. K., & Tse, D. K. (1996). What to Tell Consumers in Waits of Different Lengths: An Integrative Model of Service Evaluation. Journal of Marketing, 60(2), 81–90. https://doi.org/10.1177/002224299606000206
+[^ch11-x7]: Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & Narayanan, A. (2019). Dark Patterns at Scale. Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), 1–32. https://doi.org/10.1145/3359183
+[^ch11-x8]: Directive (EU) 2019/2161, OJ L 328, 18.12.2019, https://eur-lex.europa.eu/eli/dir/2019/2161/oj
+[^ch11-x9]: Franke, N., Schreier, M., & Kaiser, U. (2010). The “I Designed It Myself” Effect in Mass Customization. Management Science, 56(1), 125–140. https://doi.org/10.1287/mnsc.1090.1077
+[^ch11-x10]: Kamleitner, B., & Feuchtl, S. (2015). “As if It Were Mine”: Imagery Works by Inducing Psychological Ownership. Journal of Marketing Theory and Practice, 23(2), 208–223. https://doi.org/10.1080/10696679.2015.1002337
+[^ch11-x11]: List, J. A. (2003). Does Market Experience Eliminate Market Anomalies?. The Quarterly Journal of Economics, 118(1), 41–71. https://doi.org/10.1162/00335530360535144
+[^ch11-x12]: Bucher, T., Collins, C., Rollo, M. E., McCaffrey, T. A., De Vlieger, N., Van der Bend, D., Truby, H., & Perez-Cueto, F. J. A. (2016). Nudging consumers towards healthier choices: a systematic review of positional influences on food choice. British Journal of Nutrition, 115(12), 2252–2263. https://doi.org/10.1017/s0007114516001653
+[^ch11-x13]: Gneezy, A., Gneezy, U., & Lauga, D. O. (2014). A Reference-Dependent Model of the Price–Quality Heuristic. Journal of Marketing Research, 51(2), 153–164. https://doi.org/10.1509/jmr.12.0407
