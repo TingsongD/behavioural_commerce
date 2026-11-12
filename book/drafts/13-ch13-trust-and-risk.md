@@ -27,9 +27,9 @@ You'll see signals in ten-year appliance warranties, "as seen on TV" campaigns, 
 
 **How to use this in daily life**
 
-The logic works in both directions. When you are the one asking to be trusted, back your claim with something it would cost you to break. Selling a used bike? Offer a test ride and your phone number, not just "excellent condition." Pitching for a job or a client? A trial period, or references they can actually call, says more than adjectives. Promises that would hurt you if they were false are the ones people believe, and they also keep you honest.
+The logic works in both directions. When you are the one asking to be trusted, back your claim with something it would cost you to break. Selling a used bike? Offer a test ride and your phone number, not just "excellent condition." Pitching for a job or a client? A trial period, or references they can actually call, says more than adjectives. Signaling research suggests that promises which would hurt you if they were false are the ones that carry weight, and they also keep you honest.
 
-There's a catch. Signals don't only help good products. In the Senegal experiment, certification and warranties also raised demand for low-quality lamps among the buyers least familiar with them, and a money-back guarantee did nothing at all.[^ch13-6] A signal persuades partly because people *assume* it is costly, whether or not it really is.
+There's a catch. Signals don't only help good products. In the Senegal experiment, certification and warranties also raised demand for low-quality lamps among the buyers least familiar with them, and a money-back guarantee did nothing at all.[^ch13-6] A signal may persuade partly because people *assume* it is costly, whether or not it really is.
 
 Notice how this works on you. A long warranty or a famous brand partner produces a quick, warm sense that "they must be good." That feeling is a guess about the seller's costs, not a fact about the product.
 
@@ -50,7 +50,7 @@ Most of this is ordinary marketing. The question is always whether the signal is
 - **Longer warranties and co-branding.** Offering a longer warranty than competitors, or teaming up with a well-known partner, are standard ways to signal quality. Researchers argue they work only when a false promise would cost the seller money or reputation.[^ch13-2][^ch13-3]
 - **Paying for feedback.** On Taobao, sellers of good products used rewards for reviews to get noticed, as we saw above.[^ch13-5]
 - **Illustration:** an appliance maker could, for instance, advertise a long warranty that excludes the parts most likely to fail. The promise would look costly without being costly. We know of no study of this; it is simply the pattern to check for.
-- **The pushback.** Cheap imitations of costly signals are increasingly illegal. The US Federal Trade Commission's 2024 rule bans buying reviews and fake social-media indicators. The EU bans commissioning fake reviews, and UK law bans fake reviews and reviews that conceal incentives.[^ch13-x1] For more on the law, see Appendix B.
+- **The pushback.** Some cheap imitations of costly signals are now illegal. The US Federal Trade Commission's 2024 rule bans buying reviews and fake social-media indicators. The EU bans commissioning fake reviews, and UK law bans fake reviews and reviews that conceal incentives.[^ch13-x1] For more on the law, see Appendix B.
 
 **Try this:** ask what it would cost the seller if the promise turned out to be false. If the answer is "nothing," give it little weight. And check who stands behind a warranty, and whether they will still be around to honor it.
 
@@ -426,7 +426,7 @@ You'll meet this in recommendation engines for films, AI shopping assistants and
 
 **How to use this in daily life**
 
-The useful lesson is to give good tools a fair trial. For objective, repeatable judgments, such as journey times, a household budget or how long a task really takes, a simple formula or app often does better than gut feel. Yet people abandoned an algorithm after watching it err, even when it beat the human.[^ch13-34] If you're bringing a tool into your family or team, letting people adjust or override its suggestions is one of the remedies the research identified.[^ch13-36]
+The useful lesson is to give good tools a fair trial. For objective, repeatable judgments, such as journey times, a household budget or how long a task really takes, a simple formula or app can do better than gut feel. Yet people abandoned an algorithm after watching it err, even when it beat the human.[^ch13-34] If you're bringing a tool into your family or team, letting people adjust or override its suggestions is one of the remedies the research identified.[^ch13-36]
 
 The catch: explaining how an algorithm works may not be enough. In the hiring study, explanations didn't reduce aversion, while knowing the algorithm didn't use gender, or getting feedback on one's own overconfidence, did.[^ch13-37] And the opposite error exists too. For tasks that seem objective, or when an algorithm seems human-like, people rely on it more,[^ch13-35] sometimes more than it deserves.
 

@@ -185,7 +185,7 @@ These are practical habits, not tested remedies:
 - **Separate "satisfied" from "stuck."** Ask whether you'd choose your current provider if you were signing up today. If you can't say yes, you may be staying out of inertia.
 - **Get one fresh quote.** You don't have to move. One comparison tells you what staying costs.
 - **Don't read the default as advice.** Employees treated their plan's default as the company's advice.[^ch14-x5] A renewal offer is the seller's suggestion, not a verdict on value.
-- **Price what you'd lose.** Benefits that vanish when you leave are real, but often smaller than they feel. Put a money value on them.
+- **Price what you'd lose.** Benefits that vanish when you leave are real, but they may be smaller than they feel. Put a money value on them.
 - **Break the shopping-list habit now and then.** Grocery shoppers kept buying the same brand even after allowing for their tastes.[^ch14-8] Occasionally try the alternative.
 
 **How companies and governments use it**
@@ -423,7 +423,7 @@ These are practical habits, not tested remedies:
 **How companies and governments use it**
 
 - **Growth targets built on reach.** Marketers set growth targets on penetration, meaning the number of buyers, rather than on loyalty alone, a lesson drawn widely in this literature.
-- **Spend per buyer.** The pattern also holds for money spent per buyer, across thirteen categories,[^ch14-32] so firms can't escape it by switching to a different loyalty measure.
+- **Spend per buyer.** The pattern also holds for money spent per buyer, across thirteen categories,[^ch14-32] so measuring loyalty in money rather than purchase frequency doesn't make it go away.
 - **Illustration:** a retailer could, for instance, compare its loyalty figures with what a brand of its size would normally achieve before crediting a new loyalty program with any gain. A program that merely matches the expected figure has not shown that it built loyalty.
 - **Governments.** We found no published study of a government using double jeopardy. Its main use is in analyzing markets, and it is a useful check on any claim that a small brand's buyers are unusually devoted.
 
