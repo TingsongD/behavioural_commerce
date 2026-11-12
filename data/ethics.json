@@ -404,7 +404,8 @@
     "https://www.mondaq.com/uk/dodd-frank-consumer-protection-act/1197348/european-commission-publishes-revised-guidance-on-the-omnibus-directive"
    ],
    "verification_detail": "Checked Arts 2 (Art. 6a price reductions, 30-day lowest price), 3 (UCPD Art. 7(6) and Annex I review points), 7 and 8 in the adopted text. Current consolidated status not checked on EUR-Lex (blocked).",
-   "notes": "Corrected wording: the Directive does not impose a general duty to verify all reviews; it requires disclosure of whether/how reviews are checked and bans claiming reviews are genuine without reasonable and proportionate steps. Added OJ reference."
+   "notes": "Corrected wording: the Directive does not impose a general duty to verify all reviews; it requires disclosure of whether/how reviews are checked and bans claiming reviews are genuine without reasonable and proportionate steps. Added OJ reference.",
+   "reader_summary": "EU, Omnibus Directive (2019/2161): a \"was\" price in a discount must be the lowest price of the previous 30 days; fake reviews are banned, and sellers must say whether and how they check reviews. Applied from May 2022."
   },
   {
    "jurisdiction": "EU",
@@ -416,7 +417,8 @@
    "verification": "verified-primary-source",
    "checked": "2026-11-11",
    "notes": "Date confirmed (was 'from memory'). Wording refined: Art. 22 does not literally say 'no pre-ticked boxes'; it requires express consent and gives a right to reimbursement where consent was inferred from default options.",
-   "verification_detail": "Checked Art. 22 wording and Art. 28 dates in the adopted text."
+   "verification_detail": "Checked Art. 22 wording and Art. 28 dates in the adopted text.",
+   "reader_summary": "EU, Consumer Rights Directive (Art. 22): extra paid options need the buyer's express consent; if consent was assumed from a pre-ticked box, the buyer is entitled to a refund. Applied from June 2014."
   },
   {
    "jurisdiction": "EU",
@@ -443,7 +445,8 @@
    "verification": "verified-primary-source",
    "checked": "2026-11-11",
    "notes": "Date confirmed (was 'from memory'). Added the specific consent provisions.",
-   "verification_detail": "Checked GDPR Art. 99 (application 25 May 2018) and Art. 4(11) consent definition, and Directive 2009/136/EC Art. 2 replacing ePrivacy Art. 5(3), in the adopted texts. How these apply to cookie-banner design (EDPB/CJEU) not checked."
+   "verification_detail": "Checked GDPR Art. 99 (application 25 May 2018) and Art. 4(11) consent definition, and Directive 2009/136/EC Art. 2 replacing ePrivacy Art. 5(3), in the adopted texts. How these apply to cookie-banner design (EDPB/CJEU) not checked.",
+   "reader_summary": "EU, GDPR and ePrivacy rules: consent to data use must be freely given, specific, informed and unambiguous, given by a clear action; this governs cookie banners and consent screens. GDPR applied from May 2018."
   },
   {
    "jurisdiction": "EU",
@@ -476,7 +479,8 @@
     "https://www.cooley.com/news/insight/2025/2025-04-14-new-uk-consumer-law-regime-comes-into-force"
    ],
    "notes": "Corrected: ss. 232, 234 and 235 (consumers' private rights of redress) were excluded from the 6 April 2025 commencement. CMA gave a ~3-month grace period on fake reviews and said it would initially act only on clear drip-pricing breaches pending final guidance (secondary). Act: https://www.legislation.gov.uk/ukpga/2024/13/contents",
-   "verification_detail": "Read SI 2025/272 reg. 2 (Part 3 and Part 4 Ch. 1 in force 6 April 2025, except ss. 232, 234, 235; Sch. 20 included); DMCC Act s. 230, s. 251(1), Sch. 20 para 13 on legislation.gov.uk. CMA grace-period statements not checked (gov.uk unreachable)."
+   "verification_detail": "Read SI 2025/272 reg. 2 (Part 3 and Part 4 Ch. 1 in force 6 April 2025, except ss. 232, 234, 235; Sch. 20 included); DMCC Act s. 230, s. 251(1), Sch. 20 para 13 on legislation.gov.uk. CMA grace-period statements not checked (gov.uk unreachable).",
+   "reader_summary": "UK, Digital Markets, Competition and Consumers Act 2024: bans fake reviews and hidden incentives in reviews, requires the total price including mandatory fees to be shown, and lets the regulator fine firms directly. In force from April 2025."
   },
   {
    "jurisdiction": "UK",
@@ -529,7 +533,8 @@
    "verification": "verified-primary-source",
    "checked": "2026-11-11",
    "verification_detail": "Federal Register API: final rule abstract, 'effective October 21, 2024', 89 FR 68034, CFR part 465; searched FR for later documents amending 16 CFR 465 (none).",
-   "notes": "Source changed from govinfo to the Federal Register document page. 'AI-generated' is not in the abstract; confirm wording in § 465.2 before publication."
+   "notes": "Source changed from govinfo to the Federal Register document page. 'AI-generated' is not in the abstract; confirm wording in § 465.2 before publication.",
+   "reader_summary": "US, FTC rule on consumer reviews and testimonials (16 CFR Part 465): bans fake reviews, buying reviews, undisclosed insider reviews and fake social-media indicators such as bought followers. In force from October 2024."
   },
   {
    "jurisdiction": "US",
@@ -541,7 +546,8 @@
    "verification": "verified-primary-source",
    "checked": "2026-11-11",
    "verification_detail": "Federal Register API: final rule abstract (live-event tickets and short-term lodging; total price), 'effective May 12, 2025', 90 FR 2066, CFR part 464; searched FR for later documents amending 16 CFR 464 (none).",
-   "notes": "Added FR citation. Separate 2026 FTC proposals (not yet rules): online food delivery fees (NPRM 91 FR 20381, 2026-04-16) and rental housing fees (91 FR 12325, 2026-03-13)."
+   "notes": "Added FR citation. Separate 2026 FTC proposals (not yet rules): online food delivery fees (NPRM 91 FR 20381, 2026-04-16) and rental housing fees (91 FR 12325, 2026-03-13).",
+   "reader_summary": "US, FTC rule on unfair or deceptive fees (16 CFR Part 464): live-event tickets and short-term lodging must show the total price, including mandatory fees, up front. In force from May 2025."
   },
   {
    "jurisdiction": "US",
@@ -558,7 +564,8 @@
     "https://www.gtlaw.com/en/insights/2025/7/eighth-circuit-vacates-ftcs-click-to-cancel-rule"
    ],
    "notes": "Federal Register citations now confirmed (previously unverified). Added the original 2024 final-rule citation and ANPRM comment deadline.",
-   "verification_detail": "Federal Register API: 91 FR 6507 (final rule, effective 2026-02-12, recodifies pre-2024 text); 91 FR 12318 (ANPRM, comments due 2026-04-13); 91 FR 65213 states 'On July 8, 2025, the U.S. Court of Appeals for the Eighth Circuit vacated the 2024 Rule'. Searched FR for later 16 CFR 425 documents (none). Compliance date 2025-07-14 appears in the ANPRM text but was not read in context."
+   "verification_detail": "Federal Register API: 91 FR 6507 (final rule, effective 2026-02-12, recodifies pre-2024 text); 91 FR 12318 (ANPRM, comments due 2026-04-13); 91 FR 65213 states 'On July 8, 2025, the U.S. Court of Appeals for the Eighth Circuit vacated the 2024 Rule'. Searched FR for later 16 CFR 425 documents (none). Compliance date 2025-07-14 appears in the ANPRM text but was not read in context.",
+   "reader_summary": "US, FTC \"click-to-cancel\" rule: the 2024 amendments were struck down by a federal appeals court in July 2025; the FTC restored its earlier rule in February 2026 and began a new rulemaking in March 2026."
   },
   {
    "jurisdiction": "US",

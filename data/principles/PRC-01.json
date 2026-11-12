@@ -87,7 +87,8 @@
      "provenance": "verified-abstract"
     }
    ],
-   "why_it_matters_for_readers": "Shows the effect is alive in a modern, data-driven company and a competitive market, not just in old catalogues or lab studies."
+   "why_it_matters_for_readers": "Shows the effect is alive in a modern, data-driven company and a competitive market, not just in old catalogues or lab studies.",
+   "provenance": "verified-abstract"
   },
   {
    "doi": "10.1093/restud/rdac082",
@@ -106,7 +107,8 @@
      "provenance": "verified-abstract"
     }
    ],
-   "why_it_matters_for_readers": "Even the shops underestimate how strongly their customers are affected."
+   "why_it_matters_for_readers": "Even the shops underestimate how strongly their customers are affected.",
+   "provenance": "verified-abstract"
   },
   {
    "doi": "10.1257/aer.102.5.2206",
@@ -122,7 +124,8 @@
     }
    ],
    "why_it_matters_for_readers": "It isn't only about prices: big-ticket buyers make the same error with other numbers.",
-   "note": "The '79,900 to 80,000' example is illustrative; the abstract states 10,000-mile thresholds."
+   "note": "The '79,900 to 80,000' example is illustrative; the abstract states 10,000-mile thresholds.",
+   "provenance": "verified-abstract"
   },
   {
    "doi": "10.1023/a:1023581927405",
@@ -198,7 +201,11 @@
   {
    "myth": "Charm pricing is a huge, universal effect in every experiment.",
    "reality": "In controlled studies the average effect on purchase decisions is small (g = 0.13) and varies a lot. The very large effects come from field data on fast, everyday decisions such as rides and groceries.",
-   "doi": "10.1002/jcpy.1353",
+   "doi": [
+    "10.1002/jcpy.1353",
+    "10.1093/restud/rdad014",
+    "10.1093/restud/rdac082"
+   ],
    "provenance": "verified-abstract"
   },
   {
