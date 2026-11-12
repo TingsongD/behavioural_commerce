@@ -27,9 +27,35 @@ The evidence is about word lists in a lab. No test of whether shoppers remember,
 
 You'll see the standout effect in the highlighted "most popular" plan, the one bright product on a shelf of muted packaging, and the single bold sentence in a long email.
 
+**How to use this in daily life**
+
+Because the odd one out gets noticed and remembered, you can use it on purpose. If one line in an email matters, make it the only bold line; when everything is highlighted, nothing stands out. One bright note on the fridge works better than ten. When you brief a team or explain something to a child, put the single key point in a different form from the rest: a picture among words, or a question among statements.
+
+The research comes with two catches. The advantage is clearest when people later recall things freely, and much weaker when they only have to recognize them,[^ch04-2] so a highlight helps something come to mind, not necessarily to be judged better. And it depends on what people are attending to: a visually odd word got its boost when people were focused on how the words looked.[^ch04-1] Making something stand out doesn't make it chosen.
+
+Watch for it in yourself, too. The option you can describe after closing a tab is often just the one that was colored differently.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Ask who chose the highlight.** A "Most popular" badge or a colored box is a design decision by the seller. Treat it as part of the advert, not as information about other customers.
+- **Put every option on the same few points.** Write down the price, the key features and the contract length for each option in a simple list. A highlight can't change a row of numbers.
+- **Check whether what you remember is what matters.** If the one thing you recall about a product is its striking feature, go back for the plain details: the fee, the length of the contract, the exclusions.
+- **Look for what has been made to blend in.** If one option is made to stand out, something else may have been made to fade: small gray text, a link at the very bottom. The same design choice works in both directions.
+
+**How companies and governments use it**
+
+No study verified for this book tracks a company highlighting one plan and measuring the effect on sales. There is strong field evidence, though, that what is made to stand out, or to disappear, changes what people do.
+
+- **Showing a cost, or hiding it.** When a grocery store put sales tax on its shelf tags, demand for those products fell by 8 percent.[^ch04-x1] Costs that sit out of view get less weight; see "Out of Sight, Out of Budget" in Chapter 8.
+- **Governments making a benefit stand out.** The US tax authority, the IRS, sent experimental mailings to 35,050 tax filers who had not claimed a tax credit they were owed. Simplified mailings, and mailings that made the benefit more salient, led to substantial additional claiming.[^ch04-x2]
+- **The limit.** Six later pre-registered experiments with 1 million households found no evidence that behaviorally designed letters increased claims among people who did not file tax returns at all.[^ch04-x3] Standing out only helps if the message reaches someone already in a position to act.
+- **Menus.** In a lab and in a real restaurant, dishes at the beginning or end of their section of the menu were up to twice as popular as when placed in the middle.[^ch04-x4] That is position rather than color, but it shows how a layout decides what gets noticed (see Chapter 8).
+
 **Try this:** when one option has been highlighted for you, ask why it was chosen. Then compare every option on the same few points.
 
-*How sure are we?* Studies show a reliable memory advantage for the odd one out, especially when people recall freely. Evidence that it drives buying is indirect.
+*How sure are we?* Studies show a reliable memory advantage for the odd one out, especially when people recall freely. Evidence that it drives buying is indirect. The examples above come from large field experiments on salience, which rest on stronger evidence than the lab memory effect itself.
 
 ## Eye-Catching Packaging
 <!-- ATT-14 -->
@@ -45,6 +71,32 @@ Later work put this in proportion. Towal, Mormann and Koch built mathematical mo
 A large review by Orquin, Lahm and Stojić pooled 122 results on what steers our eyes during decisions.[^ch04-48] Visual factors played a similar or larger role than mental ones.[^ch04-48] But of the four visual factors compared, salience was the weakest: a central position mattered most, then size, then having fewer competing elements nearby.[^ch04-48] A brighter pack does not beat a product people like; it matters most in fast choices among options people feel about equally.[^ch04-46]
 
 You'll see this when you grab the brightest drink in a hurry, or notice a red "sale" sticker before anything else. Manufacturers use high-contrast packaging, and apps highlight the option they want tapped.
+
+**How to use this in daily life**
+
+The bias is strongest in fast decisions, under mental strain, and between options you like about equally.[^ch04-47] That makes it a handy tool for small, everyday choices where you'd rather the healthier or cheaper option won. Put the fruit in a clear bowl at eye height and the biscuits in an opaque tin. In a shared office kitchen, the water jug can be the brightest thing on the counter.
+
+The catch is that brightness is the weakest of the visual levers. In the large review of what steers our eyes, a central position mattered most, then size, then having fewer competing items nearby; salience came last.[^ch04-48] So if you want something chosen, put it in the middle and make it bigger before you make it brighter. And looks don't beat a real preference: if your family hates the fruit, no bowl will save it.
+
+You can catch it working on you. If you find your hand closing on the brightest packet while you're in a hurry, that is the effect in action.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Know what you want before you look.** The bias was strongest when people had no strong preference among the options.[^ch04-47] A decision made before you reach the fridge leaves less for the packaging to decide.
+- **Add a few seconds when you're rushed.** Looks did the most work at rapid decision speeds.[^ch04-47] Even a short pause lets your taste catch up.
+- **Read the number, not the color.** A red sticker draws the eye but says nothing about the size of the saving. Compare the price itself.
+- **Scan the whole display once.** Look top to bottom and side to side before picking, so the brightest item isn't the only one you've seen.
+- **Picture it in plain packaging.** Ask which product you'd pick if every one came in the same white box, judged on price and ingredients. That answer is your preference; any difference is the packaging's vote.
+
+**How companies and governments use it**
+
+We found no published test of a brand changing its packaging color and measuring sales. What has been studied is how color and highlighting shift judgments and taps.
+
+- **Red prices.** In an online replication of a well-known study, men again judged a store with red prices as offering better value, though the original finding that red prices made them feel more positive did not repeat.[^ch04-x5] More on color in Chapter 11.
+- **Color as a health signal.** Context changes what a color means. Red surroundings increased people's preference for unhealthy food, while red on a product itself, such as on a label, can lead people to avoid unhealthy foods.[^ch04-x6] The same color can push in opposite directions depending on where it appears.
+- **Highlighted buttons in apps.** In an analysis of 240 popular mobile apps, 95% contained at least one dark pattern, a design that pressures or misleads users, and on average at least seven types per app.[^ch04-x7] Making the option the company prefers bright, and the alternative dull, is one of the simplest.
 
 **Try this:** slow down when choosing between things you like about equally, because that is when looks do the most work. Let your eyes travel over every option, not just the brightest.
 
@@ -65,6 +117,33 @@ The wider science is mature: a major review by Frischen, Bayliss and Tipper surv
 
 You'll see gaze cues in perfume ads and in a baby on a diaper pack looking toward the headline.
 
+**How to use this in daily life**
+
+You can use gaze honestly whenever you want people to look at one thing. In a presentation, turn and look at the chart you want the room to read; people tend to follow your eyes before your words. On a poster or a slide with a photo, choose a picture in which the person is looking toward the message, not out at the viewer. The banner study found that a face looking straight out pulled attention to itself and away from the text.[^ch04-42]
+
+The catch is the same one: faces are powerful, and they compete. If you put a friendly face on a notice, make sure it points somewhere useful, or it may become the only thing people remember.
+
+It works on you, too. When you glance where someone else is looking, at a shop counter or on a screen, notice that your attention moved before you decided to move it. The experiment showed that this happens even when it works against what you're trying to do.[^ch04-43]
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Follow the gaze, then look the other way.** When the people in an ad are looking at something, ask what they are *not* looking at: the price, the contract length, the small print.
+- **Separate where you looked from what you think.** Spending longer on a product because a model pointed you there doesn't mean you like it more. Ask whether you'd still pick it if the photo had no person in it.
+- **Be extra careful with screens full of faces.** Faces pull the eye automatically, so on busy pages slow down and read the parts with no faces near them.
+- **Read the words after the picture.** Once an ad has steered your eyes to the product, go back and read the text in full. The gaze leads you where the advertiser chose, which is rarely the terms.
+- **Imagine a text-only version.** If the claim would look weak written down on its own, the face was doing some of the persuading.
+
+**How companies and governments use it**
+
+We found no published study of a company or government using gaze cues deliberately and measuring the effect on sales or behavior. What exists is advertising research that points designers in a clear direction.
+
+- **Models looking at the product.** Positioning a model's gaze toward the product or the button is a recognized technique in advertising. In the print-ad study, it led readers to spend longer on the product, the brand logo and the ad as a whole.[^ch04-44]
+- **Faces in web banners.** In the banner study, faces looking toward the content improved memory for the brand and message, while faces looking straight at the viewer weakened those benefits.[^ch04-42] By that measure, a model smiling straight out of a banner is a common design mistake.
+- **Illustration:** A public-health poster could, for instance, show a person looking toward the one line that matters, such as a helpline number, rather than out at passers-by. That would follow the lab findings, but we found no test of it.
+- **No rulebook.** We found no regulation aimed at gaze cues. They don't hide anything in themselves; the thing to watch is what they lead you away from.
+
 **Try this:** notice where the people in an ad are looking. That is where the advertiser wants you to look, so make a point of checking what they are not pointing at, such as the price and the small print.
 
 *How sure are we?* Studies show a robust effect in the lab, and consistent evidence that it steers attention in ads. Whether it raises sales is untested here.
@@ -83,6 +162,31 @@ The name comes from a 1998 study by Jan Panero Benway, whose title called it "th
 Later research refined the picture. Burke, Hornof, Nilsen and Gorman found that people rarely looked straight at banners and remembered them poorly, yet the banners still slowed their search of the page.[^ch04-40] Ignored ads are not free. Hervet and colleagues, using eye tracking, found that most people did look at the ads at least once, and ads that matched the page's content were remembered better even though people didn't look at them longer.[^ch04-41] "Blindness" is partly a matter of memory, not total avoidance. On online shops' home pages, Resnick and Albert found it was strongest for banners on the right-hand side and during goal-directed tasks.[^ch04-39] And as we just saw, a face looking toward the message can help an ad fight back.[^ch04-42]
 
 You'll see this when you skip a site's right-hand column, or miss a shipping notice styled like a promotion. Advertisers respond with "native" ads designed to look like the surrounding content, which in many countries are supposed to be labeled as advertising.
+
+**How to use this in daily life**
+
+Banner blindness is a lesson for anyone who has to put up a notice. If something really matters, don't make it look like an advert. A boxed, colorful announcement at the top of a newsletter, or a flashing panel in the margin of a club website, is exactly the kind of thing people have learned to skip. Put the key line in the main text, in plain words, where people are already reading.
+
+There's a catch in the other direction too. Ignored ads are not harmless: people barely looked at banners and remembered them poorly, yet the banners still slowed their search of the page.[^ch04-40] Clutter costs everyone attention, even when nobody looks at it. If you run a page, every box you add makes the important parts slower to find.
+
+And notice your own habit. The moment your eyes slide past a box because it "looks like an ad," you are making a fast judgment about what matters. Most of the time it's right. Occasionally it skips the one notice you needed.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Search the margins on important pages.** On a booking, payment or contract page, read the side panels and colored boxes once on purpose. Fees, delivery notices and conditions sometimes sit there.
+- **Ask "is this an advert?" about anything that matches the page.** Ads that matched the page's content were remembered better, even though people didn't look at them longer.[^ch04-41] Content that blends in is easier to absorb without noticing where it came from.
+- **Look for the label.** Sponsored content is often marked in small print near the top or bottom. Check for it before you treat a recommendation as independent.
+- **Notice when an ad seems to follow you.** An ad for the shoes you looked at yesterday is not a coincidence; it is targeting, which we look at in Chapter 15.
+
+**How companies and governments use it**
+
+Advertisers have responded to banner blindness by making ads look less like ads and more like they were meant for you.
+
+- **Ads that blend in.** The research gives the reason. Ads that matched a page's content were remembered better,[^ch04-41] which is the logic behind "native" ads styled to look like the surrounding articles. Many countries expect these to be labeled as advertising.
+- **Personalized banners.** In two large field experiments, personalized banners worked substantially better, especially early in a purchase process. Highly personalized banners lost effectiveness quickly, and personalized ads on websites that didn't match the shopper's purpose did worse.[^ch04-x8]
+- **Rules that changed the game.** After European privacy rules restricted how advertisers could use personal data, display ads became far less effective at changing stated purchase intent compared with other countries, in a study of 3.3 million survey takers and 9,596 campaigns.[^ch04-x9] Regulation can make advertising less effective, which is exactly why the trade-off is fought over.
 
 **Try this:** before committing to anything online, scan the page deliberately for terms, fees and notices that might be styled like ads. Treat anything that looks like an article but sits where the ads go with a little suspicion.
 
@@ -103,9 +207,38 @@ It isn't only a lab trick. Hyman and colleagues observed people walking along an
 
 You'll see this when a pre-ticked box appears on a new page, or when the price in your basket and on the payment page don't quite match. Changes like these overlap with drip pricing, revealing fees late, which we meet in Chapter 5.
 
+**How to use this in daily life**
+
+The practical lesson is that you can't rely on noticing changes, so build in a moment where you look on purpose. Pilots and surgeons use checklists for this reason. You can do the same for the few decisions where a missed detail is costly: a short list of three things to re-check before you pay for a holiday, sign a tenancy or renew insurance. Total price, dates, what's included.
+
+It also changes how you tell other people about changes. If you change the rota at work or the pick-up time for a child's club, don't assume people will spot the new version. Say what changed, in a sentence, at the top: "The only change is Thursday, now 5 pm."
+
+The catch is that attention is the scarce part. Hyman's phone-users didn't fail because they were careless; they were busy.[^ch04-58] If you're doing two things at once, your checklist won't run itself.
+
+And recognize the feeling: "I'd have noticed if something changed." The research says you often wouldn't.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Compare the first price with the last.** Write down the price you were first shown and check it against the final total, line by line.
+- **Re-read the last page as new.** Treat the payment page as a fresh document. Look for ticked boxes, added extras and changed dates.
+- **Don't multitask on the final step.** Put the phone down and finish the conversation before confirming. The final click is the wrong time to be counting basketball passes.
+- **Be suspicious of a cost you can't see.** A charge that is paid automatically, on a card on file or in a toll tag, is easy to stop noticing. Check statements every few months.
+- **Ask someone else to look.** A second person who hasn't clicked through the whole checkout sees the final page fresh, without the expectations you've built up over three screens.
+
+**How companies and governments use it**
+
+Hiding things from attention isn't always deliberate, but sellers and governments both benefit when costs go unseen, and regulators have started to push back.
+
+- **Invisible tolls.** Once road tolls were paid electronically and drivers became less aware of them, tolls ended up 20 to 40 percent higher than they would otherwise have been, and driving became less sensitive to tolls.[^ch04-x10] Governments, too, gain from costs nobody watches.
+- **Taxes added at the till.** In an experiment with 2,998 consumers, people reacted to taxes added at checkout as if they were only 25% of their size, with large differences between people.[^ch04-x11]
+- **Fees revealed late.** On a ticket site, showing fees up front reduced both how many tickets people bought and how pricey they were.[^ch04-x12] See "Drip Pricing" in Chapter 5.
+- **The pushback.** In the EU, any extra payment needs the customer's express consent; if consent was inferred from a default such as a pre-ticked box, the customer is entitled to a refund.[^ch04-x13] The UK now treats the total price, including mandatory fees, taxes and charges, as material information when a product is offered for sale,[^ch04-x14] and in the US, sellers of live-event tickets and short-term lodging must show the total price including mandatory fees up front.[^ch04-x15]
+
 **Try this:** on the last page before you pay, re-read the total and the terms as if you had never seen them, and compare the final price with the one you were first shown.
 
-*How sure are we?* Studies show this very robustly, in labs and everyday settings, and it has been widely repeated. It has not been tested directly on shoppers in the studies here.
+*How sure are we?* Studies show this very robustly, in labs and everyday settings, and it has been widely repeated. It has not been tested directly on shoppers in the studies here. The real-world examples of hidden costs come from large field studies, which are stronger evidence than the lab demonstrations.
 
 ## Hearing Your Own Name
 <!-- ATT-19 -->
@@ -121,6 +254,32 @@ So how often does your name cut through? Wood and Cowan re-tested the legend in 
 Marketers have tested something related on a huge scale. Sahni, Wheeler and Chintagunta ran randomized field experiments with millions of email recipients.[^ch04-62] Adding the recipient's name to the subject line raised the chance of an email being opened by 20%, from 9.05% to 10.80%.[^ch04-62] It increased sales leads by 31%, from 0.39% to 0.51%, and cut unsubscribes by 17%, from 1.2% to 1.0%.[^ch04-62] The name told people nothing new about the offer. The explanation lies in the extra attention a personal cue earns, which is related to the cocktail-party effect but not necessarily the same thing.[^ch04-62]
 
 You'll see this whenever an email seems to be addressed to you personally.
+
+**How to use this in daily life**
+
+A name is one of the few cues that reliably cuts through, so use it when it matters. In a noisy room, at a sports practice or in a meeting where attention has drifted, say the person's name before the important sentence, not after it. In a group message, address the one person who needs to act by name.
+
+There are two catches. First, the effect is smaller than the legend: in the careful re-test, only 34.6% of people noticed their name in the ignored message.[^ch04-60] A name gets you a chance at attention, not a guarantee. Second, it wears thin. A name used in every sentence starts to feel like a sales script, and people tune it out.
+
+Notice your own reaction too. The small lift you feel when a message uses your name is real, and it says nothing about whether the message is any good. It is your attention being switched on, not your judgment.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Mentally replace your name with "customer."** If the offer would look ordinary in a letter to "Dear customer," it is ordinary.
+- **Remember that the software knows your name, not your needs.** Personalization by name told people nothing new about the offer in the email study.[^ch04-62] It is a mail-merge, not a sign that someone thought about you.
+- **Check the reason, not the greeting.** Ask what the message actually wants you to do and what it costs. Read that part as carefully as you would an unaddressed letter.
+- **Slow down when your name comes with a deadline.** A message that uses your name and also tells you to act today combines two attention-grabbers. Give it more scrutiny, not less.
+- **Ask how they got your details.** If a message seems to know more about you than you remember sharing, find out where the information came from before you respond.
+
+**How companies and governments use it**
+
+Personal cues are among the best-tested tools in marketing and public health.
+
+- **Names in subject lines.** The field experiments with millions of email recipients, described above, showed that adding a name raised opens, sales leads and kept more people subscribed.[^ch04-62] That is why so many marketing emails now greet you by name.
+- **"Reserved for you" in health messages.** In a megastudy of 47,306 patients testing 19 text messages, texts sent before a doctor's appointment boosted flu vaccination rates by an average of 5%. The best message reminded patients twice that a flu shot was reserved for them.[^ch04-x16] Framing something as already yours is a personal cue that public-health services can use honestly.
+- **When personal feels too personal.** Personalization has limits. After a social network gave users more control over their privacy, they were nearly twice as likely to click on personalized ads.[^ch04-x17] Revealing how an ad was targeted reduced its effectiveness when the information flow seemed unacceptable, and increased it on a trusted platform when the flow seemed acceptable.[^ch04-x18] More on this in Chapter 15.
 
 **Try this:** remember that your name in a subject line was put there by software. Judge the offer as you would if it began "Dear customer."
 
@@ -143,6 +302,32 @@ The review by Orquin, Lahm and Stojić confirms how tightly looking and choosing
 
 You'll see this when you hover over one listing before booking it, or keep returning to the same dress in a shop window. Retailers give the products they want chosen the "hero" spot and the biggest images.
 
+**How to use this in daily life**
+
+If looking adds weight to an option, you can steer the process in your own favor by making sure your eyes spend time on all the options you're seriously considering. When you're choosing a holiday or a flat, give each shortlisted option the same time and the same number of photos. Close the tab that keeps drawing you back while you look properly at the others.
+
+You can use it with others, gently. If you want a child to consider the vegetables, put them where they will be looked at, not hidden at the back of the plate. But the evidence limits what to expect. In buying decisions, the gaze effect was about half as big as in simple two-item choices.[^ch04-50] And much of the link runs the other way: we look longer at what we already like.[^ch04-48]
+
+You'll probably recognize the pattern: the more you keep returning to one listing, the more it starts to feel like the obvious choice. That feeling is partly built by the looking.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Give each option equal time.** Set a rough rule, such as two minutes and the same three questions for each shortlisted option, so attention isn't decided by the best photos.
+- **Ask why you keep looking.** Is it the product, or the picture? A hero image or a bigger tile earns attention because of where it was placed, not because of what it is.
+- **Read past the first screen.** Look at the second page of results, not just the top. Where an option sits says more about the seller's choices than about its quality.
+- **Decide your must-haves before browsing.** Write down two or three things the option must have, then check each listing against them, rather than letting the best photo set the standard.
+- **Look properly at the ones lower down.** On the travel site described below, a high ranking changed what people looked at, but not what they booked once they had examined a hotel. Examining an option is what lets your own preferences take over.
+
+**How companies and governments use it**
+
+Retailers can't make you buy by making you look, but they can decide what you look at.
+
+- **Rankings.** A field experiment on the travel site Expedia randomized the order in which hotels were shown. Rankings changed which hotels people looked at, but once someone had examined a hotel, its rank no longer affected whether they booked it. The average effect of a higher position was worth $1.92.[^ch04-x19] Top placement buys attention, not automatic sales (see "First on the List" in Chapter 8).
+- **Walking you past more products.** In a grocery field experiment, a mobile coupon that sent shoppers farther from their planned path raised unplanned spending to $21.29, versus $13.83 for a coupon nearby.[^ch04-x20] More time in front of more products meant more unplanned buying (see Chapter 11).
+- **Illustration:** An online shop could, for instance, give its highest-margin item the largest image and the first slot in every category. The research suggests that would earn it more looks; whether it earns more sales depends on whether shoppers already know what they want.
+
 **Try this:** before you decide, spend a deliberate minute looking properly at the alternatives, especially the ones that didn't grab you at first.
 
 *How sure are we?* Studies show a strong link between looking and choosing in the lab. How much looking actually causes choosing is still debated.
@@ -162,9 +347,35 @@ Now the limits. In three studies, with 119, 184 and 202 people, Venema and colle
 
 You'll see premium brands at the top, store brands at the bottom, and a "featured" product in the middle of a three-option display. Manufacturers often pay retailers fees for prime positions.
 
+**How to use this in daily life**
+
+Position is one of the easiest things to change in your own home. Put the foods you want to eat more of at eye level in the fridge and the cupboard, and the treats on a high shelf or at the back. In a cafeteria experiment, making a food slightly harder to reach, about 10 inches further away, cut how much people took by 8–16%.[^ch04-x21] Small distances matter.
+
+The research also tells you where position will fail. Strong preferences overrode the pull of the center,[^ch04-53] and in the hospital canteen, changing the shelf height of healthy snacks made no significant difference while changing their share did.[^ch04-54] If your teenager loves crisps, moving them won't do much. Changing what's in the cupboard will.
+
+Notice it in yourself when you take the option in the middle and feel it must be the sensible, popular one. The center-stage study found people believed exactly that, and chose it for that reason.[^ch04-51]
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Look up and down.** Before you pick, check the top and bottom shelves, where cheaper and store-brand options often sit.
+- **Don't treat the middle as a recommendation.** The center of a display is where the retailer chose to put something. It is not evidence that other shoppers prefer it.
+- **Decide on the category before the shelf.** If you know you want the cheapest plain oats, look for that, not for whatever is at your eye height.
+- **Use the shelf label.** Compare the unit price on the tags at every height, not just the one in front of you.
+- **Remember what position can't tell you.** Eye level makes a product visible, not better. Position does the most work when you don't know what you want,[^ch04-53] so that is when a quick check of unit prices or reviews helps most.
+
+**How companies and governments use it**
+
+Shelf space is bought and sold, and health researchers have tested whether moving food can change diets.
+
+- **Paying for position.** Manufacturers often pay retailers "slotting" fees for prime shelf positions. The classic eye-tracking study suggests why it isn't a sure thing: top and middle shelves drew more attention, but only the top shelf carried through to better ratings of the brand.[^ch04-52]
+- **A healthier supermarket layout.** In a matched trial, supermarkets moved fruit and vegetables to the store entrance and removed confectionery from checkouts and aisle ends. Store sales of fruit and vegetables rose by about 9,820 extra portions per store per week at six months, and confectionery sales fell at three months.[^ch04-x22]
+- **The limit.** In the same trial, tracked households' confectionery purchasing did not change, even though store sales fell.[^ch04-x22] Fewer sweets sold in one store is not the same as fewer sweets eaten. A review of food-placement studies also found that high-quality studies measuring how much people actually eat are lacking (see "Within Arm's Reach" in Chapter 8).
+
 **Try this:** look up and look down, because the top and bottom shelves are often where cheaper options sit. And don't assume the middle option is the popular one just because of where it is.
 
-*How sure are we?* Studies show that position clearly affects what we notice. Its effects on what we buy are real but smaller, and depend on how set our preferences are.
+*How sure are we?* Studies show that position clearly affects what we notice. Its effects on what we buy are real but smaller, and depend on how set our preferences are. The supermarket-layout example comes from a pilot trial, so treat its numbers as promising rather than settled.
 
 All of this assumes we have some spare mental room to look around. How much room is there?
 
@@ -182,6 +393,34 @@ Later research revised the number downward. Nelson Cowan gathered results from s
 One popular design rule needs a warning label. Menus, it is said, should never have more than seven items "because of Miller's law." But the research is about holding things in your head, and a menu stays on the screen in front of you, so the rule does not follow from it.[^ch04-18]
 
 You'll see the limit when card numbers are printed in groups of four, or when a comparison table has so many columns that you lose your place.
+
+**How to use this in daily life**
+
+If the mind holds about four chunks, the trick is to make each chunk do more work. Give people information in groups of three or four, and label the groups. A shopping list sorted into "dairy, bread, cleaning" is easier to hold than twelve loose items. When you explain a choice to your family, give the three things that matter, not nine.
+
+You can also take load off yourself. Write the comparison down in a small table, and you no longer need to hold any of it in your head. That frees your working memory for the actual judgment.
+
+The catch is that the popular "seven items" design rule doesn't follow from this research, because a menu stays on the screen in front of you.[^ch04-18] Chunking helps with things you must remember, not with everything you see. And making a process into steps isn't automatically better: across 32 experiments, a constant progress bar in online surveys didn't significantly reduce drop-offs, and a bar that moved slowly at the start increased them.[^ch04-x23]
+
+You'll know you've hit the limit when you start re-reading the first option because you've forgotten it.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Write it down before it slips.** Put each option's key numbers on paper or in a note, so your decision isn't made by whichever one you remember best.
+- **Compare in small rounds.** Compare two or three options at a time, then compare the winners, rather than juggling six at once.
+- **Notice which option you remember.** If you can recall only the first and the last, the ones in the middle haven't lost; you've just forgotten them.
+- **Pick your own few attributes.** Decide which three or four features matter to you before you read the comparison table, so the seller's columns don't decide for you.
+- **Put options in the same format.** If one plan is priced by the month and another by the year, convert them to the same unit before comparing. Mismatched formats use up the working memory you need for judging.
+
+**How companies and governments use it**
+
+Most uses of chunking in commerce are design conventions rather than tested strategies: card numbers printed in groups of four, comparison tables limited to a few attributes. The better evidence comes from making comparisons easier.
+
+- **Making the key comparison salient.** In two large California field experiments with 265,570 students, simplifying scholarship communication raised registrations by 9%. A simplified letter that also made cost comparisons salient raised enrolment in the lowest net-cost option by 10.4%.[^ch04-x24] Doing the comparison for people, rather than asking them to hold it in mind, helped them pick the cheaper option.
+- **Shorter steps that don't always help.** Splitting sign-up or checkout into short steps is a common business practice, but it has not been tested in commerce in the research here. The survey evidence on progress bars suggests it can backfire.[^ch04-x23] Chunking is covered from the design side in "Bite-Sized Steps" in Chapter 8.
+- **Illustration:** A phone company could, for instance, show four plans with the same four rows each. That would suit the limit. It could also show twelve plans with eighteen columns, which would leave most shoppers relying on whichever plan was highlighted.
 
 **Try this:** write comparisons down rather than holding them in your head. Compare two or three options at a time, then compare the winners.
 
@@ -202,6 +441,35 @@ But a busy mind is not a broken one. Drichoutis and Nayga loaded people's minds 
 
 You'll see this in impulse buys at a busy checkout, in clicking "accept" on a cluttered cookie banner, and in grabbing the default meal deal when tired. Deliberately overloading people with confusing screens overlaps with "sludge," which we examine in Chapter 8.
 
+**How to use this in daily life**
+
+The most useful thing to do with this finding is to time your decisions. Do the weekly shop, the insurance renewal or the conversation about money when you have room in your head, not at the end of a long day with a toddler on your hip. A written list is a simple way to take load off: it holds the plan so your mind doesn't have to.
+
+You can use it kindly for other people too. If you're asking a colleague or a parent to make a choice, ask when they're not juggling three other things, and give them the information in a form they can read rather than hold.
+
+The catch is that a busy mind isn't a broken one. In the study that loaded people's minds with a number to remember, their spending choices stayed economically consistent and their risk-taking didn't change.[^ch04-16] Load mostly tilts the balance toward temptation and toward easy options such as bundles.[^ch04-13][^ch04-15]
+
+Notice the signal in yourself: when everything on a screen looks confusing and you just want it over with, that is the moment you are most likely to click "accept."
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Shop with a list.** This one has research behind it. In interviews with 2,300 shoppers, the baseline chance of an unplanned purchase was 46%. Using a list, limiting the aisles visited and limiting the time spent in the store reduced unplanned purchases.[^ch04-x25]
+- **Treat confusion as a stop sign.** If a page or a contract feels hard to follow, that is a reason to pause, not to click through faster.
+- **Move big decisions out of busy moments.** If a salesperson wants an answer while you're distracted, ask to take the offer away and decide later.
+- **Know your weak spots.** Load made tempting food more likely to win.[^ch04-13] If you know you'll be tired at the checkout, decide in advance what you'll buy there.
+- **Notice when someone else is adding the load.** Pop-ups, countdowns and a salesperson talking while you read all fill your head. If someone else is crowding your thinking, step away before you sign.
+
+**How companies and governments use it**
+
+Deliberate overload is part of what researchers call sludge: friction and confusion that steer people. Both companies and governments produce it.
+
+- **Dark patterns that exploit tired minds.** In two large online experiments, mild dark patterns made people more than twice as likely to sign up for a dubious service, and aggressive ones almost four times as likely. Less educated participants were significantly more susceptible to the mild ones.[^ch04-x26]
+- **Paperwork as a barrier.** When disability-benefit offices closed, the number of disability recipients nearby fell by a persistent 16 percent, as neighboring offices became congested.[^ch04-x27] Making something harder to do screens people out, whether anyone intends it or not.
+- **Nudge and sludge, side by side.** A meta-analysis of 184 field experiments with over two million participants found that sludge interventions, which add effort, and nudges, which remove it, had similar effect sizes.[^ch04-x28] See "Sludge" in Chapter 8.
+- **The pushback.** In the EU, consent to cookies and data use must be "freely given, specific, informed and unambiguous," given by "clear affirmative action."[^ch04-x29] These are the consent rules behind cookie requests; how they apply to particular banner designs is for regulators and courts to decide.
+
 **Try this:** make important purchases when you are not doing three other things, and take a written list so your memory is free for comparing. If a site feels confusing, take that as a signal to pause.
 
 *How sure are we?* Studies show that a busy mind shifts some choices, especially around tempting food and when ads are involved. It does not make every decision worse.
@@ -216,6 +484,34 @@ In simple reaction-time tasks, the time to respond grows with the number of equa
 In 1952, W. E. Hick ran experiments in which people responded to one of up to ten possible signals.[^ch04-21] He found that people took in information at a roughly constant rate, around five "bits" per second, a bit being the information needed to settle a choice between two equally likely options.[^ch04-21] A year later, Hyman showed that what matters is how much information a signal carries, not just the number of options, so likely options are handled faster.[^ch04-22] A review by Proctor and Schneider called it one of the few widely acknowledged laws in psychology, while listing where it bends: when the right response is obvious from the signal, with practice, with very large numbers of options, and when one trial influences the next.[^ch04-23]
 
 The trouble starts when the law leaves the lab. Designers often cite it as proof that fewer options mean faster decisions. A review by Liu and colleagues argued that Hick's law speaks against, not for, the "less is better" principle, and that its simple signal-and-response setup is rarely relevant to tasks on a screen.[^ch04-24] Seow noted that it never caught on in interface research the way Fitts's law did.[^ch04-25] And where it does apply, it argues for breadth: in a touchscreen study by Landauer and Nachbar, the time spent per menu screen fitted the law's pattern, which favors broad menus over deep ones.[^ch04-26] It works best for expert menu use, where people already know the items and where they sit.[^ch04-27] Freezing in front of a huge range of products is something else, choice overload, which we met in Chapter 1.
+
+You'll see the law at work when you press the right button on a lift panel, or pick a familiar item from a long dropdown when you already know what you want.
+
+**How to use this in daily life**
+
+Hick's law, properly understood, is about how fast you can respond when you already know what each option means. That makes it useful for anything you repeat. Keep the things you reach for often in the same places, in a predictable order: the same spot for keys, the same layout for a family calendar, the same order of buttons on a shared spreadsheet. Speed comes from familiarity, not from having fewer options.
+
+The catch is the popular version of the rule. "Fewer options mean faster decisions" is not what the law says, and the review that looked at it most closely argued it points the other way for menus.[^ch04-24] Hiding options in sub-menus to "simplify" a page can make things slower, because each extra screen costs time.[^ch04-26]
+
+You may recognize the difference in yourself. Picking your usual floor from forty lift buttons is quick. Choosing a new phone from forty models is slow for a different reason: you don't yet know what you want.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Separate "hard to find" from "hard to decide."** If you're slow on a site, ask whether you can't find the option or can't choose between options. The fixes are different.
+- **Check what "simplified" removed.** When a site says it has streamlined its plans, look for the cheaper or more flexible option that may now be a level deeper.
+- **Narrow by your own rules.** Decide your price limit and must-have features first, then filter. That way you shrink the choice, not the seller.
+- **Don't confuse speed with quality.** Finding an option quickly on a well-organized site feels good, but it says nothing about whether it's the right option.
+- **Ask whether a short list serves you or the seller.** A short menu can help you, or it can quietly drop the cheaper options. Check one level deeper before assuming the list is complete.
+
+**How companies and governments use it**
+
+Designers often cite Hick's law to justify short menus, a contested use. The real-money evidence on showing fewer options is mixed.
+
+- **Fewer examples in a mailer.** In a randomized direct-mail experiment by a lender, showing fewer example loans, among other content changes, increased loan demand by about as much as a 25% cut in the interest rate.[^ch04-x30] Fewer options on display can raise sales, though that is not Hick's law at work.
+- **Cutting the range.** After an online grocer cut product lines in 94% of its categories, sales rose an average of 11% across 42 categories.[^ch04-x31] But another analysis of a large assortment reduction found lower store sales, with customers shopping less often and buying less.[^ch04-x32] See "Fewer Products, Same Choice" in Chapter 8.
+- **The overload myth.** A meta-analysis of 50 experiments found an average choice-overload effect of virtually zero, with considerable variation.[^ch04-x33] Big ranges don't reliably paralyze shoppers (see Chapter 1).
 
 **Try this:** be wary when a site hides options to "simplify" things. Check whether the option you need, such as a cheaper plan or a cancel button, has been buried a level deeper.
 
@@ -236,6 +532,36 @@ Phones added a wrinkle: fingers are fuzzy. In three experiments, Bi, Li and Zhai
 
 Be clear about what the law does not say. It predicts pointing time, not persuasion, and no study we found tests whether bigger buttons make people buy more. But it can be turned against you: shrinking or hiding "cancel" and "opt out" makes them harder to use, a form of sludge we return to in Chapter 8.
 
+You'll see it in tiny "unsubscribe" links next to large "buy now" buttons, and in checkout buttons placed within easy reach of your thumb on a phone.
+
+**How to use this in daily life**
+
+Fitts's law is a gift for anyone setting up a space or a screen. Put the thing you want done often within easy reach, and make it big. The recycling bin should be closer than the general waste bin if you want more recycling. On a shared family tablet, put the apps children should use on the first screen within thumb reach, and move the shopping app to a folder.
+
+It also helps you design forms and messages for others. If you send a sign-up link to a club, make the button large and easy to tap on a phone. The thumb study recommended targets of about 9.2 millimeters for single taps.[^ch04-30]
+
+The catch is that the law says nothing about persuasion: a bigger button gets clicked faster, not necessarily more often by people who don't want what it offers. And the same logic can be turned against you.
+
+Notice your own reaction when a link is tiny and gray. The urge to give up is the effect working on you.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Never mistake small for unimportant.** A tiny "cancel" or "no thanks" link is still a real option. Its size was chosen by the seller.
+- **Zoom in and use the keyboard.** On a phone, spread two fingers to enlarge the page; on a computer, use the Tab key to move through links one by one.
+- **Treat obstruction as information.** If leaving is much harder than joining, that tells you something about how the company treats its customers.
+- **Write down how to cancel before you sign up.** Find the cancel route while you're still keen, not after you're trying to leave.
+- **Pause at the big, bright button.** A huge "buy now" button is designed to be pressed quickly. Its size is a cue to take an extra second before you press it.
+
+**How companies and governments use it**
+
+The law is used openly to make buying easy, and less openly to make leaving hard.
+
+- **Obstruction works.** In large online experiments, hidden information, trick questions and obstruction, which means making "no" harder than "yes," were among the most effective dark patterns at pushing people into sign-ups.[^ch04-x26]
+- **The roach motel.** An audit of subscription and cancellation flows across countries found cancellation processes with intentional barriers, such as forcing a phone call or making people type a phrase, and sign-up flows that didn't adequately disclose recurring charges.[^ch04-x34] See "The Subscription You Forgot" in Chapter 14.
+- **A rule that didn't survive.** In 2024 the US Federal Trade Commission adopted a "click-to-cancel" rule for subscriptions. A federal appeals court vacated it in July 2025, before its main provisions took effect; the FTC restored its older rule and opened a new rulemaking in 2026.[^ch04-x35] Regulating how hard it is to leave has proved contentious.
+
 **Try this:** if an opt-out link is tiny, don't give up. Zoom in, or use the keyboard to move through the page.
 
 *How sure are we?* Studies show this is one of the most robust laws in human-computer interaction for how fast we point. It says nothing directly about what we buy.
@@ -253,6 +579,34 @@ That last point is a useful corrective. Gestalt "laws" are sometimes presented i
 
 You'll see grouping on every product page, and in a row of identically styled buttons that you read as alternatives. Grouping can also mislead: visually attaching an add-on to the main product, so that it looks included, overlaps with dark patterns.
 
+**How to use this in daily life**
+
+Grouping is free clarity. When you make a notice, a menu or a budget sheet, put related things close together and separate unrelated things with space or a box. On a family whiteboard, give each person their own boxed area; on a work slide, keep each number next to its label. People will read the groups correctly without being told.
+
+You can also use it to make choices fairer. If you're offering options to a group, such as dates for a meeting, style them identically so that none looks like the "real" one and the others like extras.
+
+The catch is that grouping persuades without words. Whatever sits inside the same box looks like it belongs together, and whatever is pushed away looks less important. Use separation for genuinely minor details, not for things people need to know.
+
+Notice it on your next product page: you'll read the price in the same box as the photo as that product's price, without checking.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Check which item a price belongs to.** On crowded pages, trace the price back to its product. Proximity can attach it to the wrong one.
+- **Ask whether an add-on is really included.** If an extra sits inside the main product's box, check the basket to see whether you're paying for it.
+- **Read what's been separated.** Small print set apart from the main offer has been visually labeled "not important." Read it anyway.
+- **Learn the tricks by name.** This one has been tested. In an online experiment with 589 users, most people did not recognize dark patterns, but they did better when informed about them.[^ch04-x7] Knowing the common tricks helps you spot them.
+- **Read the basket, not the page.** The order summary lists what you're actually paying for, without the grouping. Go through it line by line before you pay.
+
+**How companies and governments use it**
+
+We found no published study of a shop using grouping on purpose and measuring the result. But grouping tricks are part of a family of designs that researchers and regulators now track.
+
+- **Dark patterns at scale.** A sweep of about 53,000 product pages from about 11,000 shopping websites found 1,818 instances of dark patterns of 15 types, 183 websites using deceptive practices, and 22 third-party companies offering dark patterns as a ready-made solution.[^ch04-x36] The same study appears in Chapter 16.
+- **Hard to define.** A review of examples collected by designers found a wide range of ethical issues lumped together under the term "dark patterns."[^ch04-x37] A later effort combined ten regulatory and academic lists into standard definitions for 64 types,[^ch04-x38] and the OECD has proposed a working definition and set out policy responses.[^ch04-x39]
+- **Illustration:** A booking site could, for instance, place a paid seat-selection fee inside the same box as the fare, so it reads as part of the ticket. In the EU, extra payments need the customer's express consent, which is why tricks like these attract regulators' attention (see "The Invisible Gorilla" above).
+
 **Try this:** on busy pages, check which product a price really belongs to. And look for small print that has been visually separated from the main offer, because separation is a way of saying "this is not the important part."
 
 *How sure are we?* Studies show these are core, well-established principles of how we see. Their effects on shopping have not been tested in the studies here.
@@ -269,6 +623,35 @@ The main study, by Roth, Schmutz, Pauwels, Bargas-Avila and Opwis, began with a 
 What happens when a site breaks the rules? The one experiment here, by Santa-Maria and Dyson, compared a conventional site with a rule-breaking one, using 28 people.[^ch04-32] Those on the rule-breaking site did worse and felt more disoriented at first, but improved quickly; by the end of the first part of the study, and throughout the second, they performed as well as everyone else.[^ch04-32] Breaking conventions costs something early on, people seem to adapt fast, and no study tested the effect on sales.[^ch04-32]
 
 You'll see conventions at work whenever you click a logo expecting to go home.
+
+**How to use this in daily life**
+
+Conventions save effort for everyone, so follow them when you make things for others. Put the date at the top of a notice, the "reply by" line where people expect it, and the important button in the bottom right of a form, like most sites do. A school newsletter or a club website that looks like other ones is easier to use, even if it is less original.
+
+When you're the user, conventions are something you can lean on. If you're lost on an unfamiliar site, the search box and the logo are usually where you'd expect, and they rescue most visits.
+
+The catch, from the one experiment here, is that breaking conventions seems to cost less than designers fear: people on the rule-breaking site did worse at first but caught up quickly.[^ch04-32] So don't panic about an odd layout; give yourself a minute.
+
+Notice your own reaction when a site puts things in the "wrong" place: a jolt of disorientation, then a little loss of trust. That feeling is about the layout, not the seller.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Separate "familiar" from "trustworthy."** A site that looks like every other shop is easy to use. It isn't evidence that the seller is honest; a scam site can copy a layout perfectly.
+- **Look outside the site.** Before buying from a new seller, check what others say about it somewhere other than its own pages.
+- **Use the search box.** If the cancel option or the cheaper plan isn't where you expect, search for it before assuming it doesn't exist.
+- **Ask why something is missing from its usual place.** If the cancel option, the price breakdown or the contact details aren't where you'd normally find them, ask why. Sometimes it's just odd design; sometimes it's deliberate.
+- **Give a new layout a minute.** People adapted quickly to a rule-breaking site in the one experiment here.[^ch04-32] Feeling lost at first isn't a reason to give up, or to distrust what the site says.
+
+**How companies and governments use it**
+
+There is little published evidence on companies using conventions deliberately, but there is evidence on why familiar design pays.
+
+- **Familiar design builds trust.** In a survey-based study of online shoppers, trust mattered as much as usefulness and ease of use for purchase intentions. Trust was built by beliefs that the vendor gained nothing by cheating, by built-in safety mechanisms, and by a typical, easy-to-use interface.[^ch04-x40] See "First-Visit Trust" in Chapter 13.
+- **Following standard layouts.** Many online shops follow standard checkout and navigation layouts. That is a sensible design choice, but no sales test of it was verified for this book.
+- **Illustration:** A fraudulent site could, for instance, copy the layout of a well-known shop so closely that visitors feel at home and stop checking. The familiarity that helps honest sellers helps dishonest ones just as much.
+- **Rules aim at outcomes, not layouts.** We found no rule requiring standard layouts. Regulators target what a design achieves instead, such as hidden charges or unclear consent (see "The Invisible Gorilla" and "Mental Overload" above).
 
 **Try this:** if you can't find something on an unfamiliar site, use the search box rather than assuming the item, or the cancel option, doesn't exist.
 
@@ -289,6 +672,33 @@ Does beauty help you get things done? A recent meta-analysis, a study pooling th
 
 You'll see this when a polished app feels easier than a plain one, or when you judge a shop's trustworthiness by how slick its site looks. That polish can lend unearned credibility to scam or low-quality sellers.
 
+**How to use this in daily life**
+
+If people judge good-looking things as easier, it's worth a little polish on things you want others to use. A tidy spreadsheet with clear headings, or a neat sign-up sheet on the noticeboard, will feel easier and get used more, even if it works the same. The meta-analysis suggests there may be a real, small to medium gain in performance too.[^ch04-36]
+
+The catch is that the same halo works on you. In the cash-machine study, how a machine looked shaped judgments of its usability even after people had used it.[^ch04-33] So when you're choosing a tool, an app or a service for your family or team, try the thing itself before you're swayed by how it looks.
+
+You'll notice it the next time a polished app feels "better" before you've done anything with it. That is your eyes making a promise your experience hasn't checked.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Do the task, then judge.** Try the thing you came to do, such as finding the price, booking a slot or cancelling a test order, before forming an opinion about the site.
+- **Rate looks and function separately.** Give the design one score and the usefulness another. If they're very different, trust the second.
+- **Treat polish as a cost, not a credential.** A beautiful site shows that someone paid a designer. It doesn't show that the seller is reliable.
+- **Pay with protection on unfamiliar sites.** If you're unsure about a new seller, use a payment method that offers buyer protection.
+- **Imagine a plain version.** Picture the same offer on a dull, text-only page. If it would look much less appealing, the design was doing some of the selling.
+
+**How companies and governments use it**
+
+Many firms invest in the visual polish of product pages and checkouts, though the effects of polish on commerce haven't been verified in the research here. Two nearby findings help.
+
+- **Trust cues that change behavior.** In a randomized field experiment, displaying a third-party assurance seal increased purchase conversion.[^ch04-x41] Visual signals of safety can move real purchases, which is why they are worth checking rather than trusting (see "The Little Padlock Badge" in Chapter 13).
+- **Trust is more than looks.** The online-trust research links trust to beliefs about safeguards and the vendor's incentives, not just appearance.[^ch04-x40]
+- **Illustration:** A low-quality seller could, for instance, spend heavily on a beautiful storefront and very little on the product. The aesthetic–usability effect suggests shoppers would rate the site as easy and trustworthy before ever receiving an order. We found no study measuring how often this happens.
+- **No rule on beauty.** We found no regulation aimed at polished design as such. The rules that matter target what a site hides or fakes, such as fees and reviews (see Chapter 16 for the rules on fake reviews).
+
 **Try this:** judge a site by whether you can do what you came to do, not by how it looks. A beautiful website proves the seller hired a good designer, not that the seller is trustworthy.
 
 *How sure are we?* Studies show that attractive designs seem easier to use, especially when judged before or soon after use. The benefit for actual performance is smaller and varies a lot.
@@ -308,6 +718,32 @@ Does this carry over to advertising? Childers and Houston tested it in 1984 with
 
 You'll see the effect when you recognize a logo long before you could spell the brand, or remember a product's photo but not its name. Businesses build image-led ads and visual-first product pages, and pair a brand name with a picture of the product so the name has something to hang on.
 
+**How to use this in daily life**
+
+If pictures stick, use them for what you want remembered. A photo of where the spare key is hidden, a picture chart of a child's morning routine, or a single image on a slide will outlast a paragraph. When you learn something new, sketching it can help more than re-reading.
+
+The catch is that the advantage isn't automatic. In the advertising study, pictures helped when people attended to how the ads looked, but when they focused on meaning, words-only ads did just as well at first.[^ch04-4] And vividness can get in the way: when messages were met in passing, vivid versions were less memorable and less persuasive than plain ones.[^ch04-x42] Put the picture on the main point, not on the decoration. Vivid detail persuaded only when it illustrated the central idea, and vividness on side details undercut persuasion.[^ch04-x43]
+
+You'll notice the effect when you remember a product's photo but not its price. That gap matters: memory has kept the part that's easiest to store, not the part that matters most.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Keep the facts with the picture.** When you screenshot a product to think about later, add a note with the price, size and seller.
+- **Ask whether the image is typical.** A vivid photo or story is memorable because it stands out. Check whether it represents what you'd actually get.
+- **Turn off the pictures when you're cutting back.** If food-app notifications with glossy photos keep tempting you, switch them off.
+- **Compare on paper, not on memory.** If one option is remembered as a picture and another as a list of specs, put them side by side in the same form.
+- **Let the image fade before you decide.** The picture advantage is most reliable over time,[^ch04-4] so a striking photo will still be with you tomorrow. If you're still keen a day later, look at the facts again before buying.
+
+**How companies and governments use it**
+
+Image-led ads, visual-first product pages and brand names paired with product pictures are standard practice. The research shows why, and where it stops.
+
+- **Food photography.** A meta-analysis of 45 reports and 3,292 participants found that food cue reactivity and craving predicted eating and weight gain. Pictures and videos of food had effects similar to real food, and stronger than smells.[^ch04-x44] That is the evidence behind glossy menu photos and food-app images (see "Eating With Your Eyes" in Chapter 11).
+- **Vivid messages, modest effects.** Across 43 effects with 7,575 people, vivid messages had a small to medium persuasive advantage.[^ch04-x45] Graphic images on warning labels are one public-health use of vividness (see "Vivid Beats Dull, Sometimes" in Chapter 15).
+- **Backfires.** The same research found vividness can reduce persuasion when it is aimed at side details or meets people in passing.[^ch04-x42][^ch04-x43] A striking picture is not a guaranteed win for advertisers.
+
 **Try this:** before you buy, write down the key facts, such as the price, size and model number, rather than relying on a vivid image. How easily you can picture a product says nothing about how good it is.
 
 *How sure are we?* Studies show a long-established memory advantage for pictures, especially after a delay, with a demonstration in ads. Its strength depends on how people look and how they are later tested.
@@ -325,9 +761,35 @@ Persuasion is a different matter from memory, and here the evidence is condition
 
 You'll see this in ads that ask "Remember when you…?" and in recommendations titled "Picked for you."
 
+**How to use this in daily life**
+
+Relating information to yourself is one of the most reliable memory aids there is. When you need to remember something, such as a new colleague's name, a medication schedule or the key points of a talk, ask how it connects to you: "She's from the town where I grew up," "I take this one with my morning coffee." The same works when you teach: ask a child how a history lesson would have affected them.
+
+The catch is that the advantage is smaller than it first looked when compared with thinking about other people, or with tasks that already get people to connect new information to what they know.[^ch04-63] And in persuasion, the effect can reverse: self-referencing combined with other things that made people think harder shrank or reversed the benefit.[^ch04-65]
+
+You'll feel it working when an ad's question pulls a memory out of you. That warmth belongs to your memory, not to the product.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Separate your story from their claim.** When an ad invites you to remember your first car or picture your future home, list what the ad actually said about the product.
+- **Watch for weak claims riding on stories.** When people imagined themselves in a story, weak arguments did less damage.[^ch04-66] If you feel absorbed, that is the moment to look harder at the arguments.
+- **Treat "picked for you" as an advert.** A recommendation tailored to you was chosen by software with its own goals. Compare it with options you found yourself.
+- **Read it as if it were addressed to a stranger.** If the ad's argument only works because it's about you, it isn't much of an argument. A claim that would convince a stranger is a claim.
+- **Notice when "you" does the work.** Copy full of "you" and "your" made people think harder about the message,[^ch04-65] which helps only when the arguments are strong. Check that they are.
+
+**How companies and governments use it**
+
+Tailoring messages to the person is widespread in both marketing and public health. The effects are real but often smaller than the headlines.
+
+- **Tailored health messages.** A meta-analysis of 57 studies with 58,454 people found that tailored print health materials had a weighted mean effect on behavior change of r = .074.[^ch04-x46] That is a small effect: tailoring helps, but modestly.
+- **Personality-targeted ads.** In field experiments reaching over 3.5 million people, ads matched to people's extraversion or openness produced up to 40% more clicks and up to 50% more purchases than mismatched or unpersonalized ads.[^ch04-x47] Other researchers have argued that field studies like this face threats to internal validity,[^ch04-x48] so treat the numbers as contested (see "Made Just for You" in Chapter 15).
+- **Transparency that cuts both ways.** "Why am I seeing this ad?" notices reduced ad effectiveness when they revealed unacceptable information flows, and increased it on a trusted platform when the flows seemed acceptable.[^ch04-x18]
+
 **Try this:** when an ad invites you into a story about yourself, step out of it for a moment and ask whether the story contains any evidence, or only you.
 
-*How sure are we?* Studies show a well-established memory effect. In advertising it helps under some conditions and can backfire under others.
+*How sure are we?* Studies show a well-established memory effect. In advertising it helps under some conditions and can backfire under others. The personality-targeting numbers above are contested.
 
 ## Picture Yourself Using It
 <!-- ATT-21 -->
@@ -343,6 +805,33 @@ Other work shows how it operates. Escalas found that ads encouraging people to i
 Notice what was measured: intentions to buy, not actual sales. Turning a product toward the viewer's hand is not a guaranteed sales boost.[^ch04-67]
 
 You'll see this in augmented-reality furniture apps and in food ads where a fork sits ready to pick up.
+
+**How to use this in daily life**
+
+Mental simulation is a tool you can point at your own goals. Picture yourself actually doing the thing you've been putting off: lacing your running shoes, opening the laptop, making the phone call. Making the first physical step easy to imagine can make it feel more doable. For a child, laying out their sports kit with the shoes pointing toward the door does a similar job.
+
+The catch is that simulation works in both directions. For unpleasant products, making them easier to imagine using made people less keen.[^ch04-67] And it depends on spare mental capacity: when the resources needed for imagining were kept busy, the effect shrank.[^ch04-67]
+
+Notice it in yourself when you start mentally rearranging your living room around a sofa you haven't bought. Imagined touch can raise your sense that something is already yours: in experiments, imagining touching an object raised perceived ownership much like physical touch.[^ch04-x49] That feeling of ownership arrives before any money has changed hands.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Enjoy the daydream, then end it.** Picture the product in your life, then deliberately close the picture and read the specifications, price and returns policy.
+- **Imagine the awkward parts too.** If you picture the sofa by the window, also picture getting it up the stairs, cleaning it and paying for it.
+- **Notice when ownership feels real.** If you already think of something as "my" sofa or "my" car, remind yourself that you haven't decided yet.
+- **Sleep on simulated purchases.** Augmented-reality and "picture yourself" tools make imagining easy. Give the feeling a night to fade before you buy.
+- **Compare the picture with a tape measure.** A virtual sofa can look right on a screen. Measure the real space and check the real dimensions before trusting the image.
+
+**How companies and governments use it**
+
+Lifestyle imagery and "picture yourself" copy are standard advertising practice, and the product-orientation trick has been studied directly.
+
+- **Handles toward your hand.** Orienting products in photographs toward the viewer's usually dominant right hand is a common technique. The evidence comes from lab studies of purchase intentions, and the effect reverses for unpleasant products (see "Handle Facing Right" in Chapter 11).
+- **Swiping in apps.** In five studies, product orientation influenced evaluations made by swiping but not by button presses, and the effect disappeared with conflicting direction cues.[^ch04-x50] How an app asks you to respond can decide whether the trick works.
+- **Illustration:** A furniture retailer could, for instance, let you place a virtual sofa in your room and then show the "buy" button while the image is still on screen. The research suggests that is the moment interest peaks; we found no published study of such apps' effect on sales.
+- **No real-sales evidence.** As noted above, the studies measured intentions, not purchases. There is no verified evidence here on whether simulation tools raise actual sales.
 
 **Try this:** when an ad asks you to imagine owning something, enjoy the daydream, then put it aside and look at the product facts as though you had never pictured it in your home.
 
@@ -360,6 +849,32 @@ The key study, by Grant Packard and Jonah Berger, combined five studies, includi
 Now the warning. An earlier study by Hansen and Wänke had claimed that concrete wording makes statements seem more likely to be true. Henderson, Vallée-Tourangeau and Simons repeated it in two large replications, planned and registered in advance, one in person and one online.[^ch04-72] The effects on whether people judged trivia statements true were much smaller than in the original, too small to rule out no effect at all, and the overall pattern did not match the original.[^ch04-72] Concrete language may make a conversation feel attentive, but it is not a reliable route to belief.
 
 You'll see this in "Your order ships Tuesday" rather than "Your order will be processed soon," and in "fits a 15-inch laptop" rather than "roomy."
+
+**How to use this in daily life**
+
+Concrete language is easy to adopt and kind to the listener. When you promise something to a colleague, a customer or a child, make it specific: "I'll send the report by 3 pm Thursday," not "I'll get on it." In the customer-service study, concrete wording led customers to infer that the person was listening and understood their needs.[^ch04-70] The same is likely true at home, though that hasn't been tested.
+
+The catch is that concreteness is not a route to belief. The claim that concrete wording makes statements seem truer did not hold up in two large pre-registered replications.[^ch04-72] Specific language makes you sound attentive; it doesn't make you right. And a specific promise is a promise you can be held to, so make only the ones you can keep.
+
+Notice your own reaction when a reply names your exact order and a delivery day. That feeling of being heard is real, and it is separate from whether the delivery will actually arrive.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Check the specific part.** If a seller says "ships Tuesday" or "fits a 15-inch laptop," that is a checkable claim. Check it, and keep the message in case it doesn't.
+- **Separate tone from substance.** A concrete, friendly reply makes you more satisfied. Ask whether it actually solved the problem.
+- **Be wary of precise-sounding numbers.** A claim like "cuts energy use by 23.7%" sounds measured. Ask how it was measured and compared with what.
+- **Ask for specifics when you don't get them.** If a reply is vague, ask what exactly, by when, and who. A vague answer to a direct question tells you something.
+- **Don't let tone stand in for truth.** In large repeat studies, concrete wording didn't reliably make statements seem truer.[^ch04-72] If a precise-sounding claim feels convincing, check whether the feeling comes from its tone or its evidence.
+
+**How companies and governments use it**
+
+Firms train staff and design chatbots to speak concretely, and precise numbers are used to sound competent. The evidence on both is real but bounded.
+
+- **Service staff and chatbots.** Training service staff to use specific language is the practical use suggested by the customer-service study, which found concrete speech raised satisfaction and purchases.[^ch04-70] In three experiments, concrete chatbot language made the chatbot seem more competent and raised satisfaction.[^ch04-71]
+- **Precise green claims.** In four experiments on green advertising, consumers low in advertising skepticism saw companies as more competent when shown precise numbers; highly skeptical consumers were less affected, unless they knew little about the topic.[^ch04-x51]
+- **Not for government numbers.** In a set of experiments with 1,505 people, citizens' evaluations of public-sector performance numbers were largely unaffected by whether the numbers were round or precise.[^ch04-x52] Precision is not a reliable lever everywhere (see "The Power of a Precise Number" in Chapter 15).
 
 **Try this:** enjoy specific answers, but remember that specific-sounding is not the same as accurate. When a claim sounds precise, check the precise part.
 
@@ -382,6 +897,33 @@ But the rule has limits. In three large samples of 810, 820 and 805 people ratin
 
 You'll see this when a meal is remembered by its dessert and the bill. Businesses try to end service on a high, with a thank-you or small gift at checkout, and design "signature moments" in hotels and theme parks.
 
+**How to use this in daily life**
+
+If endings shape memories, it's worth ending things well. Finish a child's swimming lesson with the game they like, not the drill they hate. End a hard meeting with the decision you agreed on, not the leftover argument. Close a family trip with a good last evening rather than a rushed dash to the airport. The colonoscopy trial showed that adding a short, gentler stretch at the end made patients remember the whole procedure as less unpleasant, and made them slightly more likely to come back for a repeat.[^ch04-7]
+
+The catch is that the rule works best for single, coherent experiences. For whole days, the average of feelings, weighted by how long each part lasted, best predicted how people judged them.[^ch04-9] A great ending won't rescue a bad week, and low points may matter more than high points.[^ch04-8]
+
+Notice it in yourself when you recommend a restaurant on the strength of its dessert. Your memory has edited out the slow middle.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Recall the whole sequence.** Before you rebook or recommend, run through the experience from start to finish, including the dull and bad parts.
+- **Make notes during, not just after.** A quick rating on the day, or a note in your phone, gives you something to check memory against.
+- **Watch for a last-minute sweetener.** A gift, a discount or a warm goodbye at the end is pleasant. Ask whether it changes anything about the experience you'd be buying again.
+- **Weigh the low points.** On trips, extreme negative moments may matter more than positive peaks.[^ch04-8] Ask whether the worst moment would put you off, not just whether the best would draw you back.
+- **Compare like with like.** When choosing between two holidays or services you've tried, compare the same parts of each, such as the middle days, the service and the price, not just how each ended.
+
+**How companies and governments use it**
+
+Ending on a high is common practice, through a thank-you or small gift at checkout and "signature moments" in hotels and theme parks. The evidence on what such endings achieve is more mixed than the practice.
+
+- **Medicine.** The colonoscopy trial shows the rule can be used for patients' benefit: a deliberately gentler ending changed memories and later behavior.[^ch04-7]
+- **Sweets with the bill.** In two field experiments, diners who received a small piece of chocolate with the bill tipped more. The authors argue reciprocity explains this better than good mood.[^ch04-x53] So a pleasant ending may work through more than memory (see Chapter 6).
+- **Delight at the end.** Delight and satisfaction are distinct responses that both shape intentions; once satisfaction is above average, delight appears to add more than further satisfaction.[^ch04-x54] See "Surprise and Delight" in Chapter 14.
+- **The limit.** A meta-analysis of the service recovery paradox, the idea that a well-handled failure leaves customers happier than no failure, found a positive effect on satisfaction but no significant effect on repurchase intentions or word of mouth.[^ch04-x55] A good finish isn't the same as a loyal customer (see "The Recovery Bonus" in Chapter 13).
+
 **Try this:** when you judge an experience, list the whole sequence, not just the highlight and the ending. Before you rebook, make yourself recall the worst moments too.
 
 *How sure are we?* Studies show the rule holds well for single, coherent experiences, such as medical procedures. It is weaker for long or complex experiences, like whole days or trips.
@@ -400,6 +942,35 @@ The same pattern appears in the studies from the last section. In the cold-water
 The limit is the same as for the peak–end rule. For stretches made of many separate episodes, such as a whole day, the average of feelings weighted by duration was the best predictor of how the day was judged.[^ch04-9] Duration is not always ignored; its effect is small for single episodes.
 
 You'll see this when you remember a long queue mainly by how it ended. Some service designers try to shrink the remembered pain of a wait by improving its final stage rather than shortening it.
+
+**How to use this in daily life**
+
+Duration neglect has a hopeful side: you don't need long experiences to make good memories. A short, well-paced weekend away can be remembered as fondly as a longer trip. A twenty-minute outing with a child, with one highlight and a happy finish, may count for as much in memory as a whole afternoon.
+
+It can also make hard things easier to repeat. In the cold-water experiment, people preferred a longer trial that ended more gently.[^ch04-5] If you have to do something unpleasant regularly, such as a physiotherapy routine or a dreaded chore, ending on an easier stretch may make it easier to face next time. That is an untested extension of the lab finding.
+
+The catch is that memory then misleads you about time and money. A subscription you barely used, or a long commute you've stopped noticing, costs by the month and the hour whether or not memory registers it. And for experiences made of many separate parts, duration does count.[^ch04-9]
+
+Notice it in yourself when you say a long wait "wasn't too bad." The ending did that.
+
+**Keeping it from clouding your judgment**
+
+These are practical habits, not tested remedies:
+
+- **Count the time on paper.** When comparing services, holidays or commutes, write down the hours or months, then compare.
+- **Price things per use.** For subscriptions and memberships, divide the cost by the number of times you actually used them last month.
+- **Ask how long the bad part lasted.** Before agreeing to repeat an unpleasant experience, put a number on its duration rather than relying on how it felt at the end.
+- **Ask whether the ending was designed.** A pleasant last stage of a queue or a small extra at the end of a long call may be there to make the whole thing feel shorter. Enjoy it, but count the minutes.
+- **Keep a simple record of repeat experiences.** For a regular service, a quick note of how long it took each time gives you something memory can't edit.
+
+**How companies and governments use it**
+
+We found no published study of a business deliberately exploiting duration neglect. Two areas come close.
+
+- **Subscriptions nobody notices.** Payment-card data on subscriptions suggest that, compared with fully attentive customers, inattention raises sellers' revenues by between 14% and more than 200%.[^ch04-x56] Months of an unused service add up in a way memory doesn't track. See "The Subscription You Forgot" in Chapter 14.
+- **Longer but gentler, in medicine.** The colonoscopy trial in the last section added time to a procedure, and patients remembered it as less unpleasant.[^ch04-7] That is duration neglect used for patients' benefit.
+- **Illustration:** A theme park or a call center could, for instance, make the last few minutes of a queue more pleasant rather than shortening it, so the wait is remembered as better than it was. Some service designers try this, but we found no published test of it.
+- **What breaks the spell.** In the same data, months in which a payment card was replaced, forcing an active decision to renew, had much higher cancellation rates.[^ch04-x56] A forced moment of attention does what memory doesn't.
 
 **Try this:** when you compare subscriptions or services, count the hours or months on paper rather than trusting how they felt. Before agreeing to repeat something unpleasant, ask how long the bad part really lasted.
 
@@ -502,3 +1073,59 @@ Before you buy, run through these questions:
 [^ch04-70]: Packard, G., & Berger, J. (2021). How Concrete Language Shapes Customer Satisfaction. Journal of Consumer Research, 47(5), 787–806. https://doi.org/10.1093/jcr/ucaa038
 [^ch04-71]: Jiménez-Barreto, J., Rubio, N., & Molinillo, S. (2023). How Chatbot Language Shapes Consumer Perceptions: The Role of Concreteness and Shared Competence. Journal of Interactive Marketing, 58(4), 380–399. https://doi.org/10.1177/10949968231177618
 [^ch04-72]: Henderson, E. L., Vallée-Tourangeau, F., & Simons, D. J. (2019). The Effect of Concrete Wording on Truth Judgements: A Preregistered Replication and Extension of Hansen & Wänke (). Collabra: Psychology, 5(1). https://doi.org/10.1525/collabra.192
+[^ch04-x1]: Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. American Economic Review, 99(4), 1145–1177. https://doi.org/10.1257/aer.99.4.1145
+[^ch04-x2]: Bhargava, S., & Manoli, D. (2015). Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment. American Economic Review, 105(11), 3489–3529. https://doi.org/10.1257/aer.20121493
+[^ch04-x3]: Linos, E., Prohofsky, A., Ramesh, A., Rothstein, J., & Unrath, M. (2022). Can Nudges Increase Take-Up of the EITC? Evidence from Multiple Field Experiments. American Economic Journal: Economic Policy, 14(4), 432–452. https://doi.org/10.1257/pol.20200603
+[^ch04-x4]: Dayan, E., & Bar-Hillel, M. (2011). Nudge to nobesity II: Menu positions influence food orders. Judgment and Decision Making, 6(4), 333–342. https://doi.org/10.1017/s1930297500001947
+[^ch04-x5]: Van Droogenbroeck, E., Van Hove, L., & Cordemans, S. (2018). Do red prices also work online?: An extension of Puccinelli et al. (2013). Color Research & Application, 43(1), 110–113. https://doi.org/10.1002/col.22147
+[^ch04-x6]: Szocs, C., Abell, A., Ruzeviciute, R., Kim, Y., & Biswas, D. (2025). Contextual effects of color on food choices: Red ambient color induces indulgence. Journal of Consumer Psychology, 35(4), 602–616. https://doi.org/10.1002/jcpy.1445
+[^ch04-x7]: Geronimo, L. D., Braz, L., Fregnan, E., Palomba, F., & Bacchelli, A. (2020). UI Dark Patterns and Where to Find Them. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–14. https://doi.org/10.1145/3313831.3376600
+[^ch04-x8]: Bleier, A., & Eisenbeiss, M. (2015). Personalized Online Advertising Effectiveness: The Interplay of What, When, and Where. Marketing Science, 34(5), 669–688. https://doi.org/10.1287/mksc.2015.0930
+[^ch04-x9]: Goldfarb, A., & Tucker, C. E. (2011). Privacy Regulation and Online Advertising. Management Science, 57(1), 57–71. https://doi.org/10.1287/mnsc.1100.1246
+[^ch04-x10]: Finkelstein, A. (2009). E-ZTAX : Tax Salience and Tax Rates *. Quarterly Journal of Economics, 124(3), 969–1010. https://doi.org/10.1162/qjec.2009.124.3.969
+[^ch04-x11]: Taubinsky, D., & Rees-Jones, A. (2018). Attention Variation and Welfare: Theory and Evidence from a Tax Salience Experiment. The Review of Economic Studies, 85(4), 2462–2496. https://doi.org/10.1093/restud/rdx069
+[^ch04-x12]: Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price Salience and Product Choice. Marketing Science, 40(4), 619–636. https://doi.org/10.1287/mksc.2020.1261
+[^ch04-x13]: Directive 2011/83/EU (Consumer Rights Directive), Art. 22, OJ L 304, 22.11.2011, p. 64, https://eur-lex.europa.eu/eli/dir/2011/83/oj
+[^ch04-x14]: Digital Markets, Competition and Consumers Act 2024 (c. 13), s. 230, https://www.legislation.gov.uk/ukpga/2024/13/contents; in force 6 April 2025 under SI 2025/272, https://www.legislation.gov.uk/uksi/2025/272/made
+[^ch04-x15]: Federal Trade Commission, Trade Regulation Rule on Unfair or Deceptive Fees, 16 CFR Part 464, 90 FR 2066 (2025), https://www.federalregister.gov/documents/2025/01/10/2024-30293/trade-regulation-rule-on-unfair-or-deceptive-fees
+[^ch04-x16]: Milkman, K. L., Patel, M. S., Gandhi, L., Graci, H. N., Gromet, D. M., Ho, H., Kay, J. S., Lee, T. W., Akinola, M., Beshears, J., Bogard, J. E., Buttenheim, A., Chabris, C. F., Chapman, G. B., Choi, J. J., Dai, H., Fox, C. R., Goren, A., Hilchey, M. D., ... Duckworth, A. L. (2021). A megastudy of text-based nudges encouraging patients to get vaccinated at an upcoming doctor’s appointment. Proceedings of the National Academy of Sciences, 118(20), e2101165118. https://doi.org/10.1073/pnas.2101165118
+[^ch04-x17]: Tucker, C. E. (2014). Social Networks, Personalized Advertising, and Privacy Controls. Journal of Marketing Research, 51(5), 546–562. https://doi.org/10.1509/jmr.10.0355
+[^ch04-x18]: Kim, T., Barasz, K., & John, L. K. (2019). Why Am I Seeing This Ad? The Effect of Ad Transparency on Ad Effectiveness. Journal of Consumer Research, 45(5), 906–932. https://doi.org/10.1093/jcr/ucy039
+[^ch04-x19]: Ursu, R. M. (2018). The Power of Rankings: Quantifying the Effect of Rankings on Online Consumer Search and Purchase Decisions. Marketing Science, 37(4), 530–552. https://doi.org/10.1287/mksc.2017.1072
+[^ch04-x20]: Hui, S. K., Inman, J. J., Huang, Y., & Suher, J. (2013). The Effect of In-Store Travel Distance on Unplanned Spending: Applications to Mobile Promotion Strategies. Journal of Marketing, 77(2), 1–16. https://doi.org/10.1509/jm.11.0436
+[^ch04-x21]: Rozin, P., Scott, S., Dingley, M., Urbanek, J. K., Jiang, H., & Kaltenbach, M. (2011). Nudge to nobesity I: Minor changes in accessibility decrease food intake. Judgment and Decision Making, 6(4), 323–332. https://doi.org/10.1017/s1930297500001935
+[^ch04-x22]: Vogel, C., Crozier, S., Penn-Newman, D., Ball, K., Moon, G., Lord, J., Cooper, C., & Baird, J. (2021). Altering product placement to create a healthier layout in supermarkets: Outcomes on store sales, customer purchasing, and diet in a prospective matched controlled cluster study. PLOS Medicine, 18(9), e1003729. https://doi.org/10.1371/journal.pmed.1003729
+[^ch04-x23]: Villar, A., Callegaro, M., & Yang, Y. (2013). Where Am I? A Meta-Analysis of Experiments on the Effects of Progress Indicators for Web Surveys. Social Science Computer Review, 31(6), 744–762. https://doi.org/10.1177/0894439313497468
+[^ch04-x24]: Linos, E., Reddy, V., & Rothstein, J. (2024). Demystifying college costs: how nudges can and can't help. Behavioural Public Policy, 8(3), 497–518. https://doi.org/10.1017/bpp.2022.1
+[^ch04-x25]: Inman, J. J., Winer, R. S., & Ferraro, R. (2009). The Interplay among Category Characteristics, Customer Characteristics, and Customer Activities on in-Store Decision Making. Journal of Marketing, 73(5), 19–29. https://doi.org/10.1509/jmkg.73.5.19
+[^ch04-x26]: Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006
+[^ch04-x27]: Deshpande, M., & Li, Y. (2019). Who Is Screened Out? Application Costs and the Targeting of Disability Programs. American Economic Journal: Economic Policy, 11(4), 213–248. https://doi.org/10.1257/pol.20180076
+[^ch04-x28]: Luo, Y., Li, A., Soman, D., & Zhao, J. (2023). A meta-analytic cognitive framework of nudge and sludge. Royal Society Open Science, 10(11), 230053. https://doi.org/10.1098/rsos.230053
+[^ch04-x29]: Regulation (EU) 2016/679 (General Data Protection Regulation), Art. 4(11), OJ L 119, 4.5.2016, p. 1, https://eur-lex.europa.eu/eli/reg/2016/679/oj; Directive 2002/58/EC, Art. 5(3), as replaced by Directive 2009/136/EC
+[^ch04-x30]: Bertrand, M., Karlan, D., Mullainathan, S., Shafir, E., & Zinman, J. (2010). What's Advertising Content Worth? Evidence from a Consumer Credit Marketing Field Experiment<sup>*</sup>. Quarterly Journal of Economics, 125(1), 263–305. https://doi.org/10.1162/qjec.2010.125.1.263
+[^ch04-x31]: Boatwright, P., & Nunes, J. C. (2001). Reducing Assortment: An Attribute-Based Approach. Journal of Marketing, 65(3), 50–63. https://doi.org/10.1509/jmkg.65.3.50.18330
+[^ch04-x32]: Borle, S., Boatwright, P., Kadane, J. B., Nunes, J. C., & Shmueli, G. (2005). The Effect of Product Assortment Changes on Customer Retention. Marketing Science, 24(4), 616–622. https://doi.org/10.1287/mksc.1050.0121
+[^ch04-x33]: Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425. https://doi.org/10.1086/651235
+[^ch04-x34]: Sheil, A., Acar, G., Schraffenberger, H., Gellert, R., & Malone, D. (2024). Staying at the Roach Motel: Cross-Country Analysis of Manipulative Subscription and Cancellation Flows. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–24. https://doi.org/10.1145/3613904.3642881
+[^ch04-x35]: Federal Trade Commission, Rule Concerning Recurring Subscriptions and Other Negative Option Programs, 16 CFR Part 425, 89 FR 90476 (2024), vacated by the U.S. Court of Appeals for the Eighth Circuit on 8 July 2025; Rule Concerning the Use of Prenotification Negative Option Plans, 91 FR 12318 (2026), https://www.federalregister.gov/documents/2026/03/13/2026-04952/rule-concerning-the-use-of-prenotification-negative-option-plans
+[^ch04-x36]: Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & Narayanan, A. (2019). Dark Patterns at Scale. Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), 1–32. https://doi.org/10.1145/3359183
+[^ch04-x37]: Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., & Toombs, A. L. (2018). The Dark (Patterns) Side of UX Design. Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems, 1–14. https://doi.org/10.1145/3173574.3174108
+[^ch04-x38]: Gray, C. M., Santos, C. T., Bielova, N., & Mildner, T. (2024). An Ontology of Dark Patterns Knowledge: Foundations, Definitions, and a Pathway for Shared Knowledge-Building. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–22. https://doi.org/10.1145/3613904.3642436
+[^ch04-x39]: OECD. (2022). Dark commercial patterns (OECD Digital Economy Papers). OECD Publishing. https://doi.org/10.1787/44f5e846-en
+[^ch04-x40]: Gefen, D., Karahanna, E., & Straub, D. W. (2003). Trust and TAM in Online Shopping: An Integrated Model1. MIS Quarterly, 27(1), 51–90. https://doi.org/10.2307/30036519
+[^ch04-x41]: Özpolat, K., Gao, G. (., Jank, W., & Viswanathan, S. (2013). Research Note—The Value of Third-Party Assurance Seals in Online Retailing: An Empirical Investigation. Information Systems Research, 24(4), 1100–1111. https://doi.org/10.1287/isre.2013.0489
+[^ch04-x42]: Frey, K. P., & Eagly, A. H. (1993). Vividness can undermine the persuasiveness of messages. Journal of Personality and Social Psychology, 65(1), 32–44. https://doi.org/10.1037/0022-3514.65.1.32
+[^ch04-x43]: Guadagno, R. E., Rhoads, K. v. L., & Sagarin, B. J. (2011). Figural Vividness and Persuasion: Capturing the “Elusive” Vividness Effect. Personality and Social Psychology Bulletin, 37(5), 626–638. https://doi.org/10.1177/0146167211399585
+[^ch04-x44]: Boswell, R. G., & Kober, H. (2016). Food cue reactivity and craving predict eating and weight gain: a meta‐analytic review. Obesity Reviews, 17(2), 159–177. https://doi.org/10.1111/obr.12354
+[^ch04-x45]: Blondé, J., & Girandola, F. (2016). Revealing the elusive effects of vividness: a meta-analysis of empirical evidences assessing the effect of vividness on persuasion. Social Influence, 11(2), 111–129. https://doi.org/10.1080/15534510.2016.1157096
+[^ch04-x46]: Noar, S. M., Benac, C. N., & Harris, M. S. (2007). Does tailoring matter? Meta-analytic review of tailored print health behavior change interventions. Psychological Bulletin, 133(4), 673–693. https://doi.org/10.1037/0033-2909.133.4.673
+[^ch04-x47]: Matz, S. C., Kosinski, M., Nave, G., & Stillwell, D. J. (2017). Psychological targeting as an effective approach to digital mass persuasion. Proceedings of the National Academy of Sciences, 114(48), 12714–12719. https://doi.org/10.1073/pnas.1710966114
+[^ch04-x48]: Eckles, D., Gordon, B. R., & Johnson, G. A. (2018). Field studies of psychologically targeted ads face threats to internal validity. Proceedings of the National Academy of Sciences, 115(23). https://doi.org/10.1073/pnas.1805363115
+[^ch04-x49]: Peck, J., Barger, V. A., & Webb, A. (2013). In search of a surrogate for touch: The effect of haptic imagery on perceived ownership. Journal of Consumer Psychology, 23(2), 189–196. https://doi.org/10.1016/j.jcps.2012.09.001
+[^ch04-x50]: van Kerckhove, A., & Pandelaere, M. (2018). Why Are You Swiping Right? The Impact of Product Orientation on Swiping Responses. Journal of Consumer Research. https://doi.org/10.1093/jcr/ucy013
+[^ch04-x51]: Xie, G.-X., & Kronrod, A. (2012). Is the Devil in the Details?. Journal of Advertising, 41(4), 103–117. https://doi.org/10.1080/00913367.2012.10672460
+[^ch04-x52]: Olsen, A. L. (2018). Precise performance: Do citizens rely on numerical precision as a cue of confidence?. Journal of Behavioral Public Administration, 1(1). https://doi.org/10.30636/jbpa.11.19
+[^ch04-x53]: Strohmetz, D. B., Rind, B., Fisher, R., & Lynn, M. (2002). Sweetening the Till: The Use of Candy to Increase Restaurant Tipping. Journal of Applied Social Psychology, 32(2), 300–309. https://doi.org/10.1111/j.1559-1816.2002.tb00216.x
+[^ch04-x54]: Finn, A. (2012). Customer Delight. Journal of Service Research, 15(1), 99–110. https://doi.org/10.1177/1094670511425698
+[^ch04-x55]: de Matos, C. A., Henrique, J. L., & Alberto Vargas Rossi, C. (2007). Service Recovery Paradox: A Meta-Analysis. Journal of Service Research, 10(1), 60–77. https://doi.org/10.1177/1094670507303012
+[^ch04-x56]: Einav, L., Klopack, B., & Mahoney, N. (2025). Selling Subscriptions. American Economic Review, 115(5), 1650–1671. https://doi.org/10.1257/aer.20231612
