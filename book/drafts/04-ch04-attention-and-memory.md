@@ -465,7 +465,7 @@ These are practical habits, not tested remedies:
 
 Deliberate overload is part of what researchers call sludge: friction and confusion that steer people. Both companies and governments produce it.
 
-- **Dark patterns that exploit tired minds.** In two large online experiments, mild dark patterns made people more than twice as likely to sign up for a dubious service, and aggressive ones almost four times as likely. Less educated participants were significantly more susceptible to the mild ones.[^ch04-x26]
+- **Dark patterns.** Not all of these work through mental load, but they prey on the same limited attention. In two large online experiments, mild dark patterns made people more than twice as likely to sign up for a dubious service, and aggressive ones almost four times as likely. Less educated participants were significantly more susceptible to the mild ones.[^ch04-x26]
 - **Paperwork as a barrier.** When disability-benefit offices closed, the number of disability recipients nearby fell by a persistent 16 percent, as neighboring offices became congested.[^ch04-x27] Making something harder to do screens people out, whether anyone intends it or not.
 - **Nudge and sludge, side by side.** A meta-analysis of 184 field experiments with over two million participants found that sludge interventions, which add effort, and nudges, which remove it, had similar effect sizes.[^ch04-x28] See "Sludge" in Chapter 8.
 - **The pushback.** In the EU, consent to cookies and data use must be "freely given, specific, informed and unambiguous," given by "clear affirmative action."[^ch04-x29] These are the consent rules behind cookie requests; how they apply to particular banner designs is for regulators and courts to decide.
