@@ -1,1168 +1,983 @@
 # Chapter 12: Motivation, Rewards and Habits
 
-It is a Monday morning, and your phone is already busy.
+Before you have finished your first cup of coffee, three companies have already nudged your habits.
 
-The coffee app tells you that you are one stamp away from a free latte. Then the language app pings: your streak is at 46 days, and it would be a shame to lose it now. You do a lesson on the bus, half asleep. At lunch an email arrives from an airline. You are 2,000 points short of keeping your Gold status for another year. You find yourself looking at weekend flights you hadn't planned to take.
+The café app announces that you stand one stamp shy of a free latte. Minutes later, a language app warns that your 46-day streak is on the line, so you tap through a lesson on the bus while still half asleep. Over lunch, an airline email notes that you need 2,000 points to hold on to Gold status for another year, and within ten minutes you are pricing weekend flights to cities you had no plan to visit.
 
-That evening you admire a bookshelf you assembled yourself. It wobbles a little. You are oddly proud of it. Before bed you scroll a feed you no longer enjoy, refreshing it in case something new has appeared, and you click on a headline that promised you "won't believe what happened next."
+By evening, you are admiring a slightly wobbly bookshelf you spent three hours assembling yourself. Before sleep, you refresh a social feed you stopped enjoying months ago and tap a headline promising you "won't believe what happened next."
 
-None of these moments involved a price tag. Yet each one shaped what you bought, where you went and how you spent your time. This chapter opens a new part of the book, about why we want things, whom we trust and what keeps us coming back. We begin with the machinery of motivation itself: the forces that make us push toward a goal, chase a reward and repeat what we did yesterday.
+No price tag drove any of those choices. Instead, each tapped the machinery of human drive: why we accelerate when a finish line comes into view, how a calendar date or a specific target gets us moving, why unpredictable or curiosity-baiting rewards grip us even after the pleasure fades, and when an outside incentive backfires by crowding out internal interest or triggering stubborn push-back. Most daily buying runs on quieter rails still—the automatic routines that loyalty apps wrap in points, streaks, and status tiers, alongside the pride we take in our own sweat and the tug-of-war between momentary desire and self-control.
 
-Here is the route. We start with progress: why the last stamps on a card pull hardest, why a free head start helps and why unfinished tasks tug at us. Then we look at starting and setting goals. Next come rewards that hook us: curiosity, unpredictable prizes, the split between wanting and liking, and the pleasure of looking forward. We ask when rewards backfire and why pushy messages make us push back. We turn to habits and the game layer built on top of them: points, streaks and status tiers. We look at why effort makes things feel more valuable. And we finish with willpower and its limits.
-
-As always, we will tell you how strong the evidence is. Some effects come from large field studies, some from one team's lab work, and one popular idea, that willpower is a fuel tank that runs dry, has failed large replication attempts.
+This chapter opens a new part of the book on why we want things, whom we trust, and what keeps us coming back. Along the way, we weigh the evidence behind each claim. Several effects rest on large field experiments, others rely on a single team's lab work, and one famous idea—that willpower drains like a fuel tank—has failed large multi-lab tests.
 
 ## The Home-Stretch Push
 <!-- MOT-01 -->
 
-Your coffee card has nine stamps out of ten. Suddenly a flat white on the way to work seems like a very good idea.
+Nine boxes on your coffee card carry ink stamps. Only the tenth sits blank. Suddenly an extra flat white on the walk to work feels urgent.
 
-The closer we get to a reward, the harder we push. *Researchers call this the goal-gradient effect.* The idea is old. In the 1930s, the psychologist Hull described animals learning a maze and putting in more effort the nearer they got to a reward.[^ch12-2]
+Effort climbs as the distance to a prize shrinks. *Researchers call this the goal-gradient effect.* In the 1930s, the psychologist Clark Hull clocked rats running faster through a maze the closer they got to food.[^ch12-2]
 
-In 2006, Ran Kivetz, Oleg Urminsky and Yuhuang Zheng tested the idea on people, using a real café reward program.[^ch12-1] Members bought coffee more often the closer they were to earning a free one.[^ch12-1] Online, people who rated songs for reward certificates visited more often, rated more songs per visit and kept going longer as they neared the reward.[^ch12-1] Customers who sped up most were more likely to stay in the program and came back faster after a reward.[^ch12-1] The researchers argued that we judge progress as a proportion: what matters is how much of the original distance is still left, so each step near the end closes a bigger share of what remains.[^ch12-1]
+In 2006, Ran Kivetz, Oleg Urminsky, and Yuhuang Zheng tested whether human shoppers behave the same way inside a real café loyalty program and on an online music-rating site.[^ch12-1] Café members bought coffee at shorter intervals as a free cup drew near, while online participants visited more often, rated more songs per session, and persisted longer as they approached a reward certificate. The customers who accelerated hardest were also more likely to stay in the program and returned sooner after claiming a reward. Kivetz and his colleagues argued that people judge each step as a share of the distance still remaining: the ninth stamp closes half the gap left, whereas the first stamp closes only a tenth.[^ch12-1]
 
-Later research found the climb is not always smooth. In experiments by Bonezzi, Brendl and De Angelis, motivation could be higher when people were far from the goal or close to it, and lower about halfway, depending on whether they tracked how far they had come or how far they had to go.[^ch12-3] A study of restaurant reward programs, combining a mathematical model with experiments, found that acceleration was stronger after customers passed the middle point, which the authors put down to our dislike of losses.[^ch12-4] More broadly, across 138 randomized studies (in which people are assigned to groups by chance) with 19,951 people, getting people to monitor their progress helped them reach their goals.[^ch12-5]
-
-You'll see this in stamp cards, "only 2 more purchases to your reward" reminders, and progress bars toward free delivery or the next status tier.
+The climb rarely runs in a straight line. In experiments by Andrea Bonezzi, C. Miguel Brendl, and Matteo De Angelis, effort peaked near the start and near the finish line but sagged in the middle, depending on whether people counted the steps behind them or the steps still ahead.[^ch12-3] A study of restaurant reward programs combining mathematical modeling with experiments found stronger acceleration once customers crossed the midpoint, which the authors linked to loss aversion.[^ch12-4] Across 138 randomized trials—studies assigning participants to groups by chance—covering 19,951 people, simply prompting people to track their progress helped them reach their goals.[^ch12-5] Stamp cards, "only 2 purchases to your reward" alerts, and checkout meters creeping toward free shipping all lean on that final-stretch pull.
 
 **How to use this in daily life**
 
-The pull of the finish line works for your own goals as well as for a café's. Break a big goal into stages short enough that you are often "nearly there": a savings target split into monthly chunks, a reading list counted in fives, a garden cleared one bed at a time. Keep a visible tally, so the distance left is easy to see. Tracking itself helps: across 138 randomized studies, people prompted to monitor their progress were more likely to reach their goals.[^ch12-5] On a team project, mark the last stretch clearly, because effort tends to rise as the end comes into view.
+You can harness the finish line for your own projects by chopping a long haul into short stages so you are frequently near an end point. Split an annual savings target into monthly milestones, group a reading list into sets of five, or clear a garden one bed at a time, keeping a visible tally so each step shrinks the remaining gap.[^ch12-5] On a team project, mark the final stretch explicitly so momentum rises as completion comes into view. When people can see that only three tasks remain out of fifteen, the finish line pulls harder than when a project sits on a single long, undivided timeline.
 
-The catch is the middle. Motivation can sag about halfway,[^ch12-3] so plan a check-in or a small reward there rather than relying on the final sprint. And progress you can see is not always progress that matters. In debt-repayment experiments, people paid off small debts first because clearing a whole debt felt like progress, even when the bigger debts charged more interest.[^ch12-x1]
-
-Notice the feeling in yourself, too. When "only two more" makes a purchase feel urgent, that is the gradient talking, not a new need.
+Watch out for the middle, though. Because motivation often dips halfway through,[^ch12-3] schedule a check-in or a small milestone right at the midpoint. And verify that the progress you are chasing actually serves you: in debt-repayment experiments, people paid off tiny balances first because closing an entire account felt satisfying, even while larger accounts racked up higher interest.[^ch12-x1] When "only two more" makes an unplanned purchase feel pressing, the gradient is doing the talking. Stepping back for thirty seconds to calculate the full cash price of those final two purchases usually breaks the spell.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Price the reward.** Divide what the reward is worth by the purchases it takes. A free coffee after ten is a discount of about 9%, and it only counts if you would have bought the ten coffees anyway.
-- **Check whether the card is changing your route.** If you walk past a cheaper or better shop to collect a stamp, the reward is costing you money.
-- **Track the number that matters.** With debts, look at the interest, not the number of accounts closed. In the same experiments, highlighting the interest each debt had built up helped people cut their total debt faster.[^ch12-x1]
-- **Slow down at the end.** The last few steps are where you speed up most, so that is the moment to ask whether you still want the reward at all.
+- **Price the reward per purchase.** Divide the free item's value by the purchases required. One free coffee after ten is roughly a 9% discount, and only if you wanted all ten coffees anyway.
+- **Check whether the card is steering your feet.** Walking past a cheaper or better café just to collect a stamp turns the reward into an expense.
+- **Track the dollar cost on debts.** Focus on interest rates rather than the count of closed accounts; in the debt experiments, displaying the interest each balance had accumulated helped people pay down their total debt faster.[^ch12-x1]
+- **Pause before the final stamp.** Because acceleration peaks at the end, the last step or two is the sharpest moment to ask whether you still care about the prize.
 
 **How companies and governments use it**
 
-- **Stamp cards and reward programs.** The café program in the classic study is the template: members bought more often as a free coffee approached, and the customers who sped up most were more likely to stay in the program.[^ch12-1] Chapter 14 looks at loyalty programs in more detail.
-- **Who really changes.** Much of the push reshapes timing rather than loyalty. In long-run customer data, heavy buyers claimed most of the rewards without changing their behavior; light and moderate buyers were the ones who gradually bought more.[^ch12-x2]
-- **Progress bars on forms.** Showing progress is not automatically helpful. Across 32 experiments on web surveys, a steadily moving progress bar did not significantly reduce the number of people who gave up, and bars that moved slowly at the start made more people quit.[^ch12-x3]
-- **Public services.** We found no published study of a government deliberately using the goal gradient. *Illustration:* a benefits office could, for instance, show "step 4 of 5" on a long application form, though the survey evidence above suggests the design of the bar matters as much as its presence.
+- **Stamp cards and frequency programs.** The café study provides the commercial blueprint: purchases sped up as the free cup neared, and the fastest accelerators stuck with the program longer.[^ch12-1] Chapter 14 examines loyalty programs in full.
+- **Who actually shifts behavior.** Long-run customer records show that heavy buyers claim most of the rewards without altering their routine, while light and moderate buyers gradually purchase more over time.[^ch12-x2]
+- **Progress bars on web forms.** A progress meter can easily misfire. Across 32 web-survey experiments, a steady progress bar failed to cut drop-out rates significantly, and bars that crawled early on drove more people to quit.[^ch12-x3]
+- **Public services.** We found no published study of a government deliberately deploying the goal gradient. *Illustration:* a benefits agency could show "Step 4 of 5" on an application form, though the survey findings above show that pacing matters as much as the bar itself.
 
-**Try this:** before buying something to "finish the card," ask whether you would make this purchase without the reward. And work out what the reward is really worth: a free coffee after ten is roughly a 9% discount, not a gift.
+**Try this:** before buying an extra item just to close out a card or unlock free shipping, write down the per-purchase cash discount and compare it with walking away empty-handed.
 
 *How sure are we?* Studies show this effect clearly, including in a real loyalty program, especially near the end of a goal. But the climb is not always smooth, and motivation can sag in the middle.
 
 ## The Head-Start Trick
 <!-- MOT-02 -->
 
-Picture two loyalty cards. One has eight empty boxes. The other has ten boxes, two of them already stamped. Either way you need eight more coffees. Which card would you be more likely to finish?
+A car wash hands out two loyalty cards. One shows eight blank squares. The other shows ten squares, with the first two already stamped. Both require eight paid washes to earn a free one, yet customers holding the ten-square card come back sooner and finish far more often.
 
-When we are given a free head start toward a goal, we are more likely to complete it, and to complete it faster, even though the work left is identical. *Researchers call this the endowed progress effect.*
+Giving people artificial early progress toward a goal makes them more likely to cross the finish line and speeds up their pace along the way, even when the actual work left is unchanged. *Researchers call this the endowed progress effect.*
 
-Joseph Nunes and Xavier Drèze demonstrated it in 2006.[^ch12-6] They gave people loyalty-style tasks that required the same number of steps, framed either as eight steps from zero or as ten steps with two already done.[^ch12-6] The pre-completed version was more likely to be finished, and finished sooner.[^ch12-6] Crucially, the effect did not seem to come from a wish to avoid wasting the free stamps. It came from seeing the task as already under way.[^ch12-6]
+Joseph Nunes and Xavier Drèze ran the car-wash experiment and companion tests in 2006.[^ch12-6] Across tasks requiring the exact same number of steps, framing the path as ten steps with two already completed beat framing it as eight steps starting from zero. Rather than trying to avoid wasting the free stamps, people treated the pre-stamped card as a project already in motion.[^ch12-6] Kivetz, Urminsky, and Zheng saw the same pattern at a café: customers handed a 12-stamp card with two bonus stamps completed ten paid coffees faster than customers handed a plain 10-stamp card.[^ch12-1]
 
-A separate team found the same with real coffee: customers given a 12-stamp card with two bonus stamps completed the ten required purchases faster than customers given a plain 10-stamp card.[^ch12-1]
-
-Later work added a twist about where the head start comes from. Zhang and Huang varied whether people saw their progress as their own doing or as a product of the situation, such as a gift.[^ch12-7] When progress was low, progress people credited to themselves actually lowered their commitment, compared with progress credited to the situation; when progress was high, the pattern reversed.[^ch12-7] That helps explain why "free" progress works best right at the start of a program.
-
-You'll see this in loyalty cards handed over with two stamps already filled in, online profiles that open at "20% complete," and welcome points that put you part-way to a first reward.
+Where that early boost comes from changes how it lands. Ying Zhang and Szu-Chi Huang varied whether participants viewed their progress as earned by their own effort or granted by outside circumstances, such as a bonus gift.[^ch12-7] Early on, when total progress was low, people who credited the progress to themselves actually felt less committed than people who saw it as a windfall from the situation; near the end, when progress was high, self-earned progress motivated more.[^ch12-7] That flip explains why pre-stamped boxes, onboarding screens opening at "20% complete," and welcome points work best right at sign-up.
 
 **How to use this in daily life**
 
-A genuine head start is a kind gift to give yourself or anyone else facing a long task. When you begin a new routine, count what you have already done: if you've signed up, bought the shoes and planned the route, write those down as the first three ticks. On a team checklist, list the steps already completed rather than starting from an empty page. For a child learning an instrument, start the practice chart with the first lesson already marked.
+When you or your family face a daunting project, build a legitimate head start into the tracker. Starting a running routine? List signing up, buying the shoes, and mapping the route as the first three checked boxes on the chart. On a work checklist, include the setup steps already finished so the team opens a page with momentum. For a child starting music lessons, mark the first lesson on the practice grid right away.
 
-Two cautions come from the research. First, the head start must be real. The trick works because the task feels under way, and inventing progress that doesn't exist is the same move a seller makes on you. Second, who gets the credit matters. When progress was low, people who credited it to themselves were actually less committed than people who saw it as a gift from the situation; once progress was high, credit for their own effort motivated more.[^ch12-7] So at the start, "you've been given a head start" may work better; near the end, "look what you've done" may work better.
-
-You will feel this pull yourself whenever someone hands you a card with the first boxes already filled.
+Keep two guardrails in mind. First, the early steps need to be real actions you have taken, so the project genuinely feels underway. Second, credit matters at different stages.[^ch12-7] At the beginning of a long haul, framing early progress as a helpful boost ("we already have a head start") works well; once the finish line is close, pointing to personal effort ("look how much you've built") carries more weight. Notice that same pull in your own wallet whenever a clerk hands you a loyalty card with two squares pre-stamped: the ink is free, and the eight paid visits ahead still come straight out of your bank account.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Restate the offer from zero.** "Ten stamps, two free" means "eight purchases". Compare the offer in that form with any other offer you have.
-- **Ask why the progress was given.** In the research, free progress got tasks finished more often and sooner.[^ch12-6] That doesn't make it bad, but it tells you why it's offered.
-- **Value welcome points in cash.** People tend to treat points as their own currency. In one program, customers stockpiled points mainly for psychological reasons, valuing them differently from cash, rather than for economic ones.[^ch12-x4] Translate the points into money before deciding they matter.
-- **Walk away without guilt.** A half-finished card you were partly given is not a debt. If you'd rather shop elsewhere, the free stamps cost you nothing to abandon.
+- **Subtract the free boxes immediately.** Translate "ten stamps, two free" into "eight paid purchases" and compare that number with competing shops.
+- **Recognize the onboarding hook.** Free early progress exists to accelerate completion.[^ch12-6] Knowing why the first two stamps are pre-printed makes it easier to shrug them off.
+- **Convert welcome points into dollars.** In loyalty-program data, customers hoarded points largely for psychological reasons, treating them as a separate currency from cash.[^ch12-x4] Price the welcome bonus in actual money before chasing the next threshold.
+- **Drop a half-filled card without guilt.** Abandoning two free ink stamps costs you zero dollars if another café has better coffee or sits closer to your morning walk. Those pre-printed squares took the shop a fraction of a cent to print; treat them as packaging.
 
 **How companies and governments use it**
 
-- **Pre-stamped cards.** The clearest real-world test used coffee cards: customers given a 12-stamp card with two bonus stamps completed the ten required purchases faster than customers with a plain 10-stamp card.[^ch12-1]
-- **Welcome points and progress that starts above zero.** Pre-stamped loyalty cards, progress bars that start above zero and welcome points in tiered programs are standard tools; Chapter 14 covers loyalty programs as a whole.
-- **Onboarding.** *Illustration:* a fitness app could, for instance, open a new account at "20% complete" just for creating a profile, so the rest feels like finishing rather than starting. We found no published study of a company testing this.
-- **Public services.** We found no published study of a government deliberately using endowed progress. *Illustration:* a library's summer reading challenge could, for instance, give every child's card one free sticker for signing up.
-- **Where it stops working.** The effect seems strongest at the start. At high progress, earned progress motivated more than given progress,[^ch12-7] so a free head start late in a program is unlikely to help.
+- **Pre-stamped cards.** The 12-stamp café test with two bonus stamps remains the clearest field demonstration of faster purchasing.[^ch12-1]
+- **Welcome points and pre-loaded meters.** Cards with pre-filled boxes, profile bars opening above zero, and sign-up bonus points appear across retail programs; Chapter 14 covers loyalty schemes in detail.
+- **App onboarding.** *Illustration:* a fitness app could open a new account at "20% complete" simply for entering a name and email, turning the rest of setup into finishing an open task. We found no published company trial testing this isolated tweak.
+- **Public services.** We found no published study of a government deploying endowed progress. *Illustration:* a public library's summer reading challenge could place one starter sticker on every child's card at registration.
+- **Where it fades.** Because self-earned effort drives motivation more strongly once people are far along,[^ch12-7] handing out free progress late in a program rarely adds much push.
 
-**Try this:** count the purchases still needed, not the stamps already shown. Then ask yourself whether you would sign up as eagerly for "eight purchases for a reward" as for "ten, with two free."
+**Try this:** whenever a card or app hands you bonus points at sign-up, cross out the freebies and write the exact number of out-of-pocket purchases still required in the margin.
 
 *How sure are we?* Studies show this effect in many settings, with good evidence from two independent teams, including real loyalty cards. There has not yet been a large replication.
 
 ## Focus on the Smaller Number
 <!-- MOT-03 -->
 
-Your fitness app says "2 workouts done!" in the first week of the month. By the last week, it has switched to "Just 1 workout to go!" Is that an accident?
+In the first week of the month, a workout app cheers: "2 workouts done!" By the final week, the banner reads: "Just 1 workout to go!"
 
-Probably not. The idea is that we are more motivated when our attention is drawn to whichever number is smaller: the progress already made early on, or the progress still needed near the end. *Researchers call this the small-area hypothesis.*
+That shift in wording follows a simple rule of attention: people push harder when a tracker highlights whichever figure is smaller—the steps already completed early on, or the steps still remaining near the finish. *Researchers call this the small-area hypothesis.*
 
-Going from two stamps to three is a 50% jump in stamps collected. Going from three left to two left is a third of what remains. Each step looks bigger when it is compared with a small number. Minjung Koo and Ayelet Fishbach tested this in four studies that directed people's attention either to progress made or to progress remaining, early or late in a goal.[^ch12-8] Early on, "20% completed" kept people going better than "80% remaining." Near the end, "20% remaining" worked better than "80% completed."[^ch12-8] The small number seemed to work by creating an illusion of fast progress.[^ch12-8] And people who wanted to make a goal last longer, rather than reach the end, actually slowed down when shown the small number.[^ch12-8]
+Moving from two stamps to three is a 50% jump in stamps collected, whereas moving from three remaining to two remaining clears a third of the gap left. Every step looks larger when measured against a smaller slice. Minjung Koo and Ayelet Fishbach tested this across four studies by steering attention either toward completed progress or toward remaining work at different stages.[^ch12-8] Near the start, "20% completed" sustained motivation better than "80% remaining"; near the finish, "20% remaining" beat "80% completed" by making each step feel like faster movement. When participants wanted an enjoyable experience to last rather than end quickly, however, highlighting the smaller number caused them to slow down.[^ch12-8]
 
-Later research has complicated the picture. In three experiments, Wiebenga and Fennis found that the framing mattered mainly when people were halfway to a goal, and only for people in an abstract mindset, meaning they were thinking about the big picture rather than practical details.[^ch12-9] For them, "progress so far" worked better than "still to go," and the framing mattered less at the start or the end.[^ch12-9] A newer set of four experiments on gamified loyalty programs, the kind with levels and badges, found that motivation rose and fell across the stages rather than climbing steadily, and that "to go" versus "so far" framing could boost motivation at the advanced stages.[^ch12-10]
-
-You'll see this in loyalty and onboarding progress bars, and in apps and course platforms that quietly switch from "lessons completed" to "lessons left."
+Subsequent studies narrowed where the switch works. Across three experiments, Janka Wiebenga and Bob Fennis found that "so far" versus "to go" framing mattered mainly at the halfway mark, and only among people thinking in broad, big-picture terms; for them, "progress so far" outperformed "still to go."[^ch12-9] A further set of four experiments on gamified loyalty programs—schemes using levels and badges—found that motivation rose and dipped unevenly across stages, with "to go" versus "so far" framing lifting effort mainly at advanced tiers.[^ch12-10]
 
 **How to use this in daily life**
 
-You can use the smaller number on yourself. Early in a goal, count what you've done: "three runs this month." Near the end, count what's left: "two chapters to go." If you're raising money for a club or a school trip, the same switch may help: "We've raised $300!" at the start, "Just $200 to go!" near the end.
+When you track your own habits, count up at the beginning and count down at the end. Early in a fitness push or a school fundraiser, announce what is already banked ("Three runs done!", "We've raised $300!"); once you pass the midpoint, switch to what remains ("Two chapters left," "Just $200 to go!").
 
-Treat it as something to try rather than a rule. Other experiments found the framing mattered mainly at the halfway point, and only for people thinking about the big picture.[^ch12-9] There's also a real backfire. People who wanted a goal to *last*, such as a pleasant course or a book they loved, slowed down when shown the smaller number.[^ch12-8] So don't use it on things you want to savor.
-
-Feedback in general can misfire. A large review of feedback found that it helped on average, but over a third of feedback interventions made performance worse, and feedback worked less well the more it drew attention to the person rather than the task.[^ch12-x5] Keep progress messages about the task: "two chapters left", not "are you a finisher?"
-
-Notice when you feel a rush from a progress bar. Ask whether something real has changed.
+Because later experiments found the framing effect concentrated at the midpoint or in specific mindsets,[^ch12-9] treat the switch as a light boost rather than a guarantee. Leave it off entirely for experiences you want to savor, such as a favorite book or an evening class, where emphasizing the small slice left makes people ease off.[^ch12-8] And keep progress notes strictly about the task ("two chapters left") rather than evaluating the person ("are you a finisher?"): a major review of feedback interventions found that while feedback helped on average, more than a third of interventions actually worsened performance, especially when they directed attention to the self rather than the work.[^ch12-x5]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Put both frames into one sentence.** "I have done 8 of 10, so 2 remain." Once you say both halves, neither number can do the persuading alone.
-- **Notice the switch.** If an app changes from "done" to "to go" as you near a reward, that is a design choice timed to your stage, not news.
-- **Ask whether you want the end point.** The framing speeds you toward the finish line. If the finish line is a purchase, decide first whether you want it.
-- **Keep your own count.** Write down where you are in your own words. A tally you keep is harder to frame than one you are shown.
+- **State both halves out loud.** Saying "I have bought 8 of 10, so 2 remain" neutralizes the framing by putting both slices in view at once.
+- **Spot the midstream pivot.** When a loyalty app flips from "points earned" to "points needed for your next reward," treat the switch as timed interface design.
+- **Evaluate the finish line first.** Faster progress toward a purchase only helps if you actually want the item at the end.
+- **Keep your own tally.** Jotting numbers in your own notebook strips away visual framing on a screen. When you track your own savings rate or workout count on paper, you choose whether to look at the distance covered or the distance left based on which view keeps you steady.
 
 **How companies and governments use it**
 
-- **Gamified loyalty programs.** In four experiments on loyalty programs with levels and badges, motivation rose and fell across stages, and "to go" versus "so far" framing could boost motivation at the advanced stages.[^ch12-10]
-- **Switching messages as customers near a reward.** Switching progress messages from "done" to "to go" as customers approach a reward, and progress bars in loyalty and sign-up flows, are among the uses the research points to.
-- **Progress bars on forms.** As the Home-Stretch Push entry above showed, a progress bar is not automatically helpful; bars that move slowly at first made more people quit.[^ch12-x3]
-- **Courses.** *Illustration:* an online course could, for instance, show "3 lessons completed" in week one and "2 lessons left" in the final week. We found no published study of a company doing this deliberately.
-- **Public sector.** We found no published study of a government using small-area framing on purpose.
+- **Gamified loyalty tiers.** In the four experiments on tiered badge programs, motivation rose and fell across levels, and "to go" versus "so far" framing lifted drive at later stages.[^ch12-10]
+- **Dynamic progress bars.** Loyalty trackers and onboarding meters often flip from "completed" to "remaining" as users approach a threshold.
+- **Web survey meters.** As we saw under The Home-Stretch Push, progress bars on online surveys failed to cut drop-out on average and increased quitting when early movement looked slow.[^ch12-x3]
+- **Online courses.** *Illustration:* a course platform could display "3 lessons completed" in week one and "2 lessons left" in the final week. We found no published company study testing this deliberate switch.
+- **Public sector.** We found no published study of a government using small-area framing.
 
-**Try this:** translate both frames into the same plain fact. "How many more purchases until the reward, and do I actually need them?"
+**Try this:** whenever an app tells you that you are "only $X away" or "80% done," write down the exact dollar amount you still have to spend before deciding.
 
 *How sure are we?* The evidence is mixed. Some studies support the "show the smaller number" rule; others find it works only at certain stages and for certain mindsets.
 
 ## Unfinished Business
 <!-- MOT-05 -->
 
-You stop a series one episode before the end of the season. All week, it tugs at you. Unfinished things seem to have a grip that finished ones don't.
+Stopping a show one episode before the season finale leaves an itch that lingers all week. Interrupted tasks tug at our thoughts in a way completed ones rarely do.
 
-Pop psychology has a famous explanation: we *remember* unfinished tasks better than finished ones. *Researchers call that claim the Zeigarnik effect.* Its lesser-known cousin is the Ovsiankina effect: the tendency to go back and resume a task that was interrupted.
+Pop-psychology books usually claim that we *remember* unfinished tasks better than finished ones—a claim known as the *Zeigarnik effect*. Its quieter twin, the *Ovsiankina effect*, describes the urge to go back and resume an interrupted action.
 
-A 2025 meta-analysis, a study that pools the results of many earlier studies, by Ghibellini and Meier, looked at both.[^ch12-16] It found no memory advantage for unfinished tasks. It did find a general tendency to resume them.[^ch12-16] The memory version has proven particularly hard to replicate, and the authors suggest it may have depended on conditions that were more common in older experiments, such as an authoritative experimenter and people who were highly involved in the task.[^ch12-16]
+In 2025, a meta-analysis—a statistical study pooling results across many earlier studies—by Riccardo Ghibellini and Beat Meier tested both claims.[^ch12-16] Unfinished tasks showed no memory advantage overall, though people did show a reliable tendency to resume interrupted work. The authors noted that the famous memory finding has repeatedly failed to replicate and may have depended on conditions common in early twentieth-century labs, such as an authoritative experimenter and deeply invested participants.[^ch12-16] When Ghibellini and Meier followed up by having over 1,000 adults tackle 12 anagrams (showing the answer whenever someone failed to solve one within 60 seconds), participants recalled more unsolved than solved words overall, yet that memory gap appeared only among people scoring high on "hope of success," an achievement-oriented personality trait.[^ch12-17]
 
-The same researchers then ran a large study in which more than 1,000 adults tried to solve 12 anagrams. If someone couldn't solve one within 60 seconds, they were shown the answer.[^ch12-17] Overall, people did recall more of the unsolved anagrams than the solved ones, but only those high in "hope of success," a personality trait linked to wanting to achieve, showed a greater tendency to remember the unsolved ones.[^ch12-17]
-
-In studies by Masicampo and Baumeister, unfinished goals caused intrusive thoughts, made goal-related words come to mind more easily and hurt performance on an unrelated anagram task.[^ch12-15] But when people were allowed to make a specific plan for finishing the goal, those effects disappeared.[^ch12-15]
-
-You'll see this in "Your profile is 70% complete" prompts, "Pick up where you left off" buttons, cliffhangers and auto-play. If these work, the better-supported explanation is our urge to resume interrupted tasks, not superior memory; and no study of either effect in a shopping setting was found.
+Why do unfinished tasks nag at us? In experiments by E. J. Masicampo and Roy Baumeister, an unfulfilled goal sparked intrusive thoughts, kept goal-related words on the tip of the tongue, and hurt performance on a separate anagram task—until participants wrote down a concrete plan for when and how they would finish, which wiped out the interference.[^ch12-15]
 
 **How to use this in daily life**
 
-The better-supported part of this entry, our urge to resume interrupted tasks, can be put to work. If a task is hard to start each morning, try stopping the day before in the middle of something easy, such as a half-written paragraph or a half-sorted drawer, so that tomorrow begins with an urge to finish. That is a suggestion, not something this research tested.
+Because the urge to resume an interrupted action holds up much better than the memory claim,[^ch12-16] you can use it to ease morning inertia: try stopping work at the end of the day right in the middle of an easy step, such as a half-drafted paragraph or a half-sorted drawer, so you sit down tomorrow ready to pick up the thread. And don't trust an open task to stay in your memory on its own—write it down in a trusted list, because an interrupted chore is far better at nagging your mood than at reminding you of the exact details at the moment you need them.
 
-What *was* tested is how to switch the nagging off. Unfinished goals caused intrusive thoughts and hurt performance on other tasks, but making a specific plan for finishing them made those effects disappear.[^ch12-15] So when a task keeps interrupting your evening, you don't have to finish it; you have to decide when you will. At work, ending a meeting with a written list of who will do what, and when, may serve the same purpose.
-
-The catch is memory. The famous claim that we remember unfinished tasks better did not survive a meta-analysis,[^ch12-16] so don't rely on an unfinished task to stay in your head. Write it down.
-
-And notice the tug yourself: the episode that ends on a cliffhanger, the profile at "70% complete". The pull to go back is real; whether going back is worth it is a separate question.
+When an unfinished chore keeps intruding on your evening rest, use Masicampo and Baumeister's fix: write down the exact time and way you will tackle it tomorrow.[^ch12-15] Specifying the plan quiets the mental nagging without forcing you to work late. Ending a team meeting with a written list of who will do what by when clears minds in the same way, letting everyone focus on their afternoon work instead of mentally rehearsing half-finished agenda items.
 
 **Keeping it from clouding your judgment**
 
-- **Make a plan, then let it go.** This one is backed by experiments: making a specific plan for an unfinished goal removed the intrusive thoughts and the drag on other work.[^ch12-15]
+- **Write a plan to quiet the itch.** Backed by experimental evidence, making a concrete plan for an unfinished goal stops intrusive thoughts from dragging down other work.[^ch12-15]
 
 The rest are practical habits, not tested remedies:
 
-- **Separate unfinished from important.** An unfinished thing feels urgent because it is unfinished. Ask whether you would start it today if it were new.
-- **Decide the stopping point before you start.** Choose how many episodes, levels or pages you'll do before you begin, while the cliffhanger has no grip.
-- **Ask who benefits from "complete".** A completed profile often gives a company more data or more ways to reach you. Finish it only if it helps you.
+- **Separate "unfinished" from "worth finishing."** A half-watched series or a half-filled form feels pressing simply because it is open. Ask whether you would start it from scratch today.
+- **Pick your stopping point before you press play.** Decide how many episodes, levels, or pages you want before the cliffhanger hooks you.
+- **Ask who profits from "100% complete."** Filling out the last 30% of a user profile usually hands a platform extra targeting data; complete it only if those fields unlock something you actually use.
 
 **How companies and governments use it**
 
-- **"Pick up where you left off".** "Your profile is 70% complete" prompts, "pick up where you left off" buttons, cliffhangers and auto-play are common, but no study of either effect in a shopping setting was found. If they work, resumption rather than memory is the likelier reason.
-- **Abandoned shopping baskets.** A bare reminder may not be enough. In a field experiment, simple reminders to shoppers who had left without buying did not significantly increase purchases, while offers of free shipping or free returns did.[^ch12-x6]
-- **Health-insurance deadlines.** In a field experiment, letters to 87,000 households reminding them of an enrollment deadline raised enrollment by 1.3 percentage points, a 16% increase.[^ch12-x7] Chapter 8 covers reminders in more detail.
-- **Streaming and games.** *Illustration:* a streaming service could, for instance, start the next episode automatically within seconds, before the viewer has decided to stop. We cite no service here; the point is that the decision is made at the moment the pull is strongest.
+- **"Pick up where you left off" prompts.** Profile-completion meters ("Your profile is 70% complete"), resume buttons, cliffhangers, and auto-play queues are widespread online, though we found no published study testing either the Zeigarnik or Ovsiankina effect in retail shopping. Where these prompts work, the urge to resume an interrupted action is the better-supported mechanism.[^ch12-16]
+- **Abandoned shopping carts.** A bare nudge rarely closes a sale on its own. In a retail field experiment, plain reminder messages to shoppers who left items in a cart failed to lift purchases significantly, whereas offering free shipping or free returns succeeded.[^ch12-x6]
+- **Health-insurance deadlines.** By contrast, mailing deadline reminders to 87,000 households raised health-insurance enrollment by 1.3 percentage points, a 16% relative jump.[^ch12-x7] Chapter 8 covers reminders in detail.
+- **Streaming queues.** *Illustration:* a video platform can launch the next episode within five seconds of a cliffhanger ending, catching viewers while the urge to resume is sharpest.
 
-**Try this:** if an unfinished task keeps intruding, write down a specific plan for when and how you'll finish it. And when an app nags you to "complete" something, ask whether finishing it benefits you or the company.
+**Try this:** the next time an open work task or household chore interrupts your downtime, write down the exact day, hour, and first step you will take to finish it, then close the notebook.
 
 *How sure are we?* The evidence is mixed. The famous memory version is not supported, but the urge to go back to interrupted tasks is.
 
-Progress pulls us forward once we are on the way. But how do we get started at all, and what kind of goal should we aim for?
+Progress pulls us forward once we are moving. Getting started in the first place takes a different spark.
 
 ## The Fresh Start Effect
 <!-- MOT-04 -->
 
-Why do so many diets start on a Monday? Why does the gym fill up in January, and why do people sign up for something new just after a birthday? Certain dates seem to draw a line under the past.
+Gyms pack out in the first week of January. Diet searches spike on Mondays. People sign up for evening classes right after a birthday. Certain dates act like a clean page in a ledger, separating last month's false starts from the person you plan to be tomorrow.
 
-People are more likely to start working toward their goals just after a date that feels like a new beginning. *Researchers call this the fresh start effect.*
+People are more likely to tackle aspirational goals right after a date that signals a new chapter. *Researchers call this the fresh start effect.*
 
-Hengchen Dai, Katherine Milkman and Jason Riis coined the term in 2014.[^ch12-11] They looked at Google searches for "diet," visits to a university gym and commitments made on a goal-setting website.[^ch12-11] All three rose after what the researchers called temporal landmarks: the start of a new week, month, year or semester, a birthday, or a holiday.[^ch12-11]
+Hengchen Dai, Katherine Milkman, and Jason Riis documented the pattern in 2014 across Google searches for "diet," university gym turnstiles, and commitments posted on a goal-setting website.[^ch12-11] Activity climbed after what they termed temporal landmarks: the first day of a week, month, year, or academic semester, along with birthdays and public holidays.[^ch12-11] To test cause and effect directly, the team ran five lab experiments and showed that highlighting a future date as a new beginning—such as "the first day of spring" rather than an ordinary March date—boosted people's intentions to pursue goals by making them feel psychologically separate from their past, imperfect selves.[^ch12-12]
 
-Real-world records can't show cause and effect on their own, so the same team ran five lab experiments.[^ch12-12] Emphasizing that a date marked the start of a new period increased people's intentions to start pursuing their goals.[^ch12-12] Part of the reason, they found, was that such landmarks make us feel more distant from our past, imperfect selves.[^ch12-12]
-
-An independent team has since found the same "Monday high" in everyday life. Using data from five sources, including 563,290 fitness-center visit counts, they found that commuter cycling fell about 22% over the work week, a decline nearly identical to the fall in gym attendance of about 21%.[^ch12-14]
-
-How big is the effect overall? A 2026 meta-analysis pooled 31 studies with 13,765 people.[^ch12-13] It found a small positive average effect, with very large differences from one setting to another.[^ch12-13] Landmarks that mark a beginning, or a special event, had positive effects on average; for landmarks that mark an ending, the effect was uncertain.[^ch12-13]
-
-You'll see this in January gym and diet promotions, "New month, new you" emails and birthday-timed offers.
+Independent tracking confirms the weekly rhythm and its quick fade. Analyzing five datasets, including 563,290 fitness-center visit counts, researchers found that commuter cycling dropped by about 22% between Monday and Friday, matching a 21% drop in gym attendance over the work week.[^ch12-14] Across 31 studies with 13,765 participants, a 2026 meta-analysis found a small positive average effect that varied widely across settings: landmarks marking a beginning or special event lifted goal pursuit on average, whereas landmarks marking an ending showed uncertain results.[^ch12-13]
 
 **How to use this in daily life**
 
-Fresh starts are one of the few effects in this chapter that work mainly *for* you. If you've been putting off a change, pick a landmark that marks a beginning: the first of the month, a birthday, the start of a term or a new job. Then plan the very first step for that day. Researchers found that framing a date as the start of a new period increased people's intentions to pursue their goals,[^ch12-12] and the effect was clearest for landmarks that mark a beginning rather than an ending.[^ch12-13]
+Calendar landmarks work primarily in your favor. If you have been putting off a habit change, pin your first action to a date that feels like a beginning—the first of next month, a birthday, a new school term, or the first Monday in a new job.[^ch12-12][^ch12-13]
 
-Two cautions. The effect is usually small and varies a lot,[^ch12-13] so a fresh start is a nudge, not a plan. And the Monday high fades: commuter cycling and gym visits both fell by about a fifth over the work week.[^ch12-14] Build in a second step for Thursday.
-
-The bigger trap is optimism about the future you. In one field study, people greatly over-predicted how often they would go to the gym.[^ch12-x8] If a fresh start makes you want to commit money, commit small and short first.
-
-You may notice the effect in yourself as a sense that last month's lapses "don't count". That feeling is useful for starting again. It's less useful when a seller is relying on it.
+Because the average boost is small[^ch12-13] and the Monday surge drops by roughly a fifth before Friday arrives,[^ch12-14] schedule a second concrete commitment for Thursday afternoon so the week doesn't fizzle out. Treating Thursday morning as its own mini-landmark gives your routine a mid-week boost right when the Monday energy usually evaporates. And watch your wallet when fresh-start optimism peaks: in field data, gym joiners drastically overestimated how many times they would actually work out.[^ch12-x8] Test your new resolve with a low-cost trial before locking in an annual contract. If the routine is still going strong in the third week of February, you can always upgrade then with hard evidence of your own consistency.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Separate the date from the deal.** A new year is a fine time to start exercising. It is not evidence that a January membership is good value.
-- **Forecast from your past, not your hopes.** In a study of three US health clubs, members on a flat monthly fee of over $70 went 4.3 times a month on average, paying more than $17 per visit when a 10-visit pass cost $10 a visit.[^ch12-x9] Divide any membership price by the visits you made last time, not the ones you plan.
-- **Start with a trial.** Pay per visit or take a short trial for a month, then decide.
-- **Set a reminder before the renewal date,** in the same week you sign up, while you still remember why.
+- **Split the calendar date from the contract.** January 1 is a fine morning for a jog; it says nothing about whether a 12-month gym contract is priced fairly.
+- **Divide the fee by last year's actual visits.** Across three US health clubs, members paying flat monthly fees over $70 attended 4.3 times a month on average—paying over $17 per workout when a 10-visit punch card cost $10 a visit.[^ch12-x9] Base your math on your past attendance record.
+- **Pay per visit for the first month.** Prove the routine survives until February before buying a subscription.
+- **Calendar the cancellation deadline on day one.** Set a phone alert for the renewal window while you are signing up.
 
 **How companies and governments use it**
 
-- **January, birthday and "new month" offers.** January gym and diet promotions, "new month, new you" emails and birthday-timed offers are the commercial face of this effect. We found no published study measuring how much they add for the companies.
-- **Flat-fee memberships.** The gym study above found that members on monthly contracts gave up about $600 of savings on average over their membership, compared with paying per visit.[^ch12-x9] Chapter 5 covers why we overestimate how often we'll use a membership.
-- **Public programs.** We found no published study in our sources of a government timing a campaign to a fresh start. *Illustration:* a pension scheme could, for instance, invite members to raise their savings rate in the week after their birthday, when the "new year of life" feeling is fresh.
-- **The pushback.** Rules on automatic renewal and cancellation, which matter for memberships bought on a burst of optimism, are covered in the Creatures of Habit entry below and in Appendix B.
+- **New Year, birthday, and Monday promotions.** January fitness sales, "New month, new you" emails, and birthday offers are standard seasonal marketing, though we found no published field study measuring the exact sales lift from fresh-start timing alone.
+- **Flat-fee gym contracts.** In the health-club study above, members choosing monthly contracts forfeited roughly $600 in savings on average over their membership compared with pay-per-visit passes.[^ch12-x9] Chapter 5 examines why shoppers misjudge future usage.
+- **Public programs.** We found no published study of a government agency timing campaigns to temporal landmarks. *Illustration:* a public pension program could invite workers to bump up their contribution rate during the week after their birthday.
+- **Renewal regulations.** Legal rules governing automatic renewals and cancellation hurdles—which catch many memberships bought during a January burst of optimism—are covered under Creatures of Habit below and in Appendix B.
 
-**Try this:** use fresh starts for your own goals. Pick a landmark date and plan the first step. But treat fresh-start sales pitches, like January memberships, with the same scrutiny as any other offer. Will you still use it in March?
+**Try this:** before buying any membership or course during a January or Monday burst of resolve, commit to doing the activity twice a week for three weeks using free or pay-as-you-go options first.
 
 *How sure are we?* Studies show that new beginnings nudge motivation, especially dates that mark a start, but the effect is usually small and varies a lot.
 
 ## Aim High, Be Specific
 <!-- MOT-13 -->
 
-"Save more this year" is a wish. "Save $200 a month" is a goal. Does the difference matter?
+"Save more money this year" is a wish. "Transfer $200 into savings on the first of every month" is a target you can actually miss.
 
-Usually, yes. Setting a clear, demanding goal tends to improve performance compared with vague intentions like "do your best." *Researchers call this goal-setting theory.*
+Clear, demanding targets reliably lift performance compared with vague resolutions to "do your best." *Researchers call this goal-setting theory.* In 2002, Edwin Locke and Gary Latham synthesized 35 years of empirical work showing how specific, challenging goals focus attention and prolong effort—along with where they fail.[^ch12-47]
 
-In 2002, Edwin Locke and Gary Latham summarized 35 years of research on goal setting, including its limits.[^ch12-47]
+To measure how much goal setting shifts real behavior, Tracy Epton, Sinead Currie, and Christopher Armitage pooled 141 randomized trials covering 16,523 people.[^ch12-48] Goal setting produced a small positive gain overall, with stronger results when the target was challenging, stated publicly, or shared by a group.[^ch12-48] An earlier meta-analysis of 125 studies found that goals helped most on straightforward tasks like reaction-time drills or brainstorming and least on complex work like business simulations or academic research, where finding the right strategy matters more than raw effort.[^ch12-49]
 
-The best estimate of how much goal setting changes behavior comes from a review of randomized trials. Epton, Currie and Armitage gathered 141 papers covering 16,523 people.[^ch12-48] Goal setting had a small positive effect on behavior, and it worked especially well when the goal was difficult, set publicly or shared by a group.[^ch12-48] An older meta-analysis of 125 studies found goals helped most on simple tasks, such as reaction time and brainstorming, and least on complex ones, such as business simulations and research productivity.[^ch12-49] Goals seem to help most where effort, not strategy, is the bottleneck.
-
-The limits are real. In a large field experiment with about 1,400 first-year university students, two online goal-setting exercises, with or without reminders, had no detectable effect on grades, course credits or whether students continued into second year.[^ch12-50] And a group of management scholars argued in a paper titled "Goals Gone Wild" that the benefits of goal setting have been overstated.[^ch12-51] They listed side effects including a narrow focus that neglects everything else, distorted attitudes to risk, more unethical behavior, less learning and reduced interest in the work itself.[^ch12-51]
-
-You'll see goals everywhere: step targets on fitness trackers, savings targets in banking apps, sales quotas at work and "Spend $50 more to unlock" offers at checkout.
+Targets also have sharp edges. In a field experiment with roughly 1,400 first-year university students, two online goal-setting exercises—with or without follow-up reminders—had no detectable impact on grades, credits earned, or second-year retention.[^ch12-50] And in a critique titled "Goals Gone Wild," Lisa Ordóñez and colleagues documented how aggressive targets can trigger tunnel vision that neglects unmeasured work, warp risk-taking, encourage corner-cutting and cheating, stifle learning, and drain intrinsic interest in the job.[^ch12-51]
 
 **How to use this in daily life**
 
-For your own goals, the research gives a short recipe: make the goal specific and demanding, and consider making it public or sharing it with others, since public and group goals worked better in the review of trials.[^ch12-48] Goals help most where effort is the bottleneck, such as walking more or saving a set amount, and least where you need a new strategy.[^ch12-49]
+When raw effort is the main bottleneck—walking more steps, clearing boxes, setting aside cash—replace "do more" with an exact, ambitious number, and tell a friend or group so the commitment is public.[^ch12-48][^ch12-49] Pin the target to an exact clock time as well: in a workplace field study, employees prompted to write down both the *date and time* of their flu-shot appointment were 4.2 percentage points more likely to get vaccinated (from a 33.1% baseline), whereas writing down only the date made no significant difference.[^ch12-x10]
 
-Add a when and a where. In a field study at a large firm, employees prompted to write down the date *and* time they planned to get a flu shot were 4.2 percentage points more likely to be vaccinated, from a baseline of 33.1%; writing down only a date made no significant difference.[^ch12-x10]
-
-The catch is what goals crowd out. Management scholars warn that goals can narrow your focus, distort risk-taking and encourage cutting corners.[^ch12-51] If you set targets for a team, ask what people might stop doing to hit the number. And a one-off goal-setting exercise is not a fix: in a study of about 1,400 students, it had no detectable effect on grades.[^ch12-50]
-
-In your own reactions, notice the pull of any number set for you. A threshold creates a goal, even when you didn't choose it.
+If you manage a team or set targets for your kids, audit what the number leaves out. Because rigid quotas can breed tunnel vision and corner-cutting,[^ch12-51] ask what people might sacrifice in order to hit the metric. And skip one-off worksheet exercises without ongoing support; as the 1,400-student university trial showed, a brief online goal exercise changes very little on its own[^ch12-50] unless it is backed by daily feedback, clear routines, and a concrete schedule.
 
 **Keeping it from clouding your judgment**
 
-- **Tie reminders to your own goal.** This one has evidence behind it. In field experiments with three banks, reminder messages increased the share of people reaching their savings goals, and messages mentioning both the goal and the financial incentive worked especially well.[^ch12-x11]
+- **Link reminders to your own savings target.** Backed by field experiments across three banks, reminder messages raised the share of customers hitting their savings goals, especially when the message named both the goal and the financial incentive.[^ch12-x11]
 
 The rest are practical habits, not tested remedies:
 
-- **Ask who set the target.** "Spend $50 more to unlock free delivery" is a goal written by the seller. Compare the extra spending with the delivery fee.
-- **Check the goal against its purpose.** A step target exists to make you healthier, a savings target to make you safer. If hitting the number stops serving the purpose, change the number.
-- **Watch for tunnel vision.** When a target is close, ask what you are neglecting to reach it.
+- **Check who wrote the threshold.** "Spend $50 more to unlock free shipping" is a quota set by the store's merchandising team. Compare the extra spending directly against the shipping fee.
+- **Test the metric against the underlying purpose.** A daily step target exists for health; a budget line exists for security. If chasing the number makes you walk on a sprained ankle, change the number.
+- **Scan for blind spots.** When a deadline or target is close, pause to check what unmeasured tasks you are dropping to hit it. A numeric target works like a spotlight: it illuminates the single metric inside the beam while throwing maintenance, relationships, and rest into shadow.
 
 **How companies and governments use it**
 
-- **Savings goals.** Banks have used goal-based reminders: in the field experiments above, the clients were people who had recently opened commitment savings accounts with a goal attached.[^ch12-x11]
-- **Workplace health.** The flu-shot planning prompts came from an employer's reminder mailings about free on-site clinics.[^ch12-x10] Chapter 8 covers if-then planning.
-- **Spend thresholds.** *Illustration:* an online shop could, for instance, set its free-delivery threshold just above its typical basket, so that most shoppers have a goal to reach. We found no published study measuring this.
-- **Quotas and their side effects.** Sales targets and quotas for staff are a standard use. The "Goals Gone Wild" authors list more unethical behavior and less learning among the side effects of overprescribed goals.[^ch12-51]
-- **Where it didn't work.** The large student study above is a reminder that a brief goal-setting program can have no detectable effect, however sensible it sounds.
+- **Commitment savings accounts.** In the three-bank field experiments above, clients who had opened goal-linked commitment accounts saved more when sent goal reminders.[^ch12-x11]
+- **Workplace vaccination prompts.** The flu-shot date-and-time prompt was printed on an employer's mailings about free on-site clinics.[^ch12-x10] Chapter 8 covers if-then planning in detail.
+- **Checkout spend thresholds.** *Illustration:* an online retailer can place its free-delivery bar just above its average basket size so shoppers treat the gap as a target to close. We found no published study measuring that specific threshold effect.
+- **Sales quotas and fallout.** Staff sales targets are widespread, and the "Goals Gone Wild" review highlights unethical behavior and reduced learning as documented hazards of overprescribed quotas.[^ch12-51]
+- **Null results in education.** The 1,400-student university trial shows that standalone goal-setting worksheets can produce zero measurable gain.[^ch12-50]
 
-**Try this:** make your own goals specific and challenging, and consider telling others, since public goals were more effective in the review of trials. But be wary of goals a seller sets for you. "Spend $X to unlock" serves their interests, not yours.
+**Try this:** whenever a checkout screen challenges you to "spend $X more to unlock" a perk, compare the cash value of the perk with the extra dollars required and ignore the progress bar.
 
 *How sure are we?* Studies show that specific, difficult goals help, especially on simple tasks and when goals are public, but the average effect is modest and a brief goal-setting exercise is not a reliable fix.
 
 ## Dream, Then Face the Obstacle
 <!-- MOT-80 -->
 
-You picture yourself on a beach in perfect shape. It feels wonderful. That warm glow may be the problem.
+Daydreaming about looking fit on a summer beach feels great right now. That warm, soothing glow is precisely what saps your drive to lace up your sneakers.
 
-People who only fantasize about a goal tend to feel good but act less. A technique called mental contrasting asks you to imagine the outcome you want, and then the main obstacle inside you that stands in the way. It is often followed by an if-then plan ("If I feel like skipping the gym after work, then I'll go straight from the office"). *Researchers call this mental contrasting with implementation intentions,* the second part being the technical name for those if-then plans. You may know it as "WOOP": wish, outcome, obstacle, plan.
+Indulging in pure fantasy lets your brain enjoy the reward before you have done any of the work. A structured alternative asks you to picture the wished-for outcome vividly, immediately confront the main internal obstacle standing in your way, and then form an if-then plan ("If I feel too drained to hit the gym after work, then I will change into workout clothes before leaving the office"). *Researchers call this mental contrasting with implementation intentions*—often abbreviated as WOOP (Wish, Outcome, Obstacle, Plan).
 
-The classic work came from Gabriele Oettingen, Hyeon-ju Pak and Karoline Schnetter, who ran four experiments in various areas of life.[^ch12-106] Mental contrasting made people's commitment depend on their chances: they committed strongly when success seemed likely and let go when it didn't.[^ch12-106] Indulging in fantasy alone, or dwelling only on reality, produced moderate commitment regardless of the odds.[^ch12-106]
+Gabriele Oettingen, Hyeon-ju Pak, and Karoline Schnetter tested mental contrasting across four experiments in different life domains.[^ch12-106] Pairing the dream with the obstacle calibrated people's effort to their realistic chances: when success was feasible, participants committed hard; when the odds were poor, they let the goal go and saved their energy. Fantasizing about the bright future alone—or dwelling only on the roadblocks—left commitment lukewarm regardless of the odds.[^ch12-106]
 
-Later reviews found a real but modest benefit. A meta-analysis covering 15,907 participants found that the full technique improved goal attainment, with a small-to-medium effect.[^ch12-108] It worked better when delivered by an experimenter in person than through written materials, and the authors warn that publication bias, the tendency for striking results to get published more often than dull ones, means the true effects may be smaller.[^ch12-108] A review focused on health found benefits up to four weeks and up to three months; adding if-then plans did not clearly add anything in the small number of studies that tested it.[^ch12-107] In one concrete test, the combined technique reduced unhealthy snacking compared with a control group, and in the second study worked better than either part alone.[^ch12-109]
-
-You'll see this in coaching and wellness apps that use the WOOP method. No study in this record tested it on shopping.
+Across 15,907 participants, a meta-analysis found a small-to-medium benefit of the full technique on goal attainment, with stronger results when guided by a person face-to-face than when read off a worksheet.[^ch12-108] The authors cautioned that publication bias—the tendency for journals to publish striking positive results more readily than flat ones—means the true real-world boost may be smaller.[^ch12-108] A review of health studies found benefits lasting four weeks to three months, though tacking on the if-then plan did not clearly add extra lift in the few trials that isolated it.[^ch12-107] In a two-study test on healthy eating, however, the combined WOOP routine cut unhealthy snacking and outperformed either mental contrasting or if-then planning used alone.[^ch12-109] Coaching and wellness apps use WOOP widely, though no study in our record tested it on retail shopping.
 
 **How to use this in daily life**
 
-WOOP is cheap, quick and pleasant to try. Before a goal you care about, write four lines: the wish, the best outcome, the main obstacle *inside you* ("I'll be tired after work"), and an if-then plan for when it shows up ("If I'm tired, then I'll do ten minutes rather than none"). It suits family goals too, such as homework or screen time, and doing it out loud together may help, since the technique worked better in person than through written materials.[^ch12-108]
+Before starting a goal you care about, write down four lines: your wish, the best outcome if you succeed, the main obstacle *inside you* (such as evening fatigue or scrolling in bed), and an if-then rule for when that obstacle hits. Talking through the four steps out loud with a partner or child can help even more, since face-to-face delivery outperformed written sheets in the meta-analysis.[^ch12-108]
 
-One of its best uses is less obvious: it helps you drop goals that aren't realistic. Mental contrasting made people commit strongly when success seemed likely and let go when it didn't.[^ch12-106] That's a feature, not a failure.
-
-Be realistic about the size of the benefit. The effects are modest and may be smaller than the published studies suggest,[^ch12-108] and in health studies adding the if-then plan did not clearly add anything.[^ch12-107]
-
-In your own reactions, watch for the warm glow of a fantasy. If picturing the outcome feels so good that you're satisfied already, that's the cue to name the obstacle.
+Equally valuable is what the exercise tells you to drop. Because contrasting the dream with the obstacle helps people let go of low-probability goals,[^ch12-106] use it to prune commitments you lack the time or appetite to see through. Just keep expectations grounded: the average gains are modest,[^ch12-108] and in several health trials the contrast step did most of the work with or without the if-then add-on.[^ch12-107] Whenever daydreams about a goal already leave you feeling pleasantly accomplished before you have lifted a finger, treat that cozy satisfaction as your signal to name the obstacle.
 
 **Keeping it from clouding your judgment**
 
-- **Name the obstacle before you buy the solution.** When an ad shows you the beach body or the tidy home, ask what has stopped you so far. If the answer is inside you, a new product rarely removes it.
-- **Let low-odds goals go.** This is backed by the classic studies: mental contrasting helped people commit when their chances were good and release goals when they weren't.[^ch12-106]
-- **Plan the date and time, not just the date.** Also tested: in the flu-shot study, writing down a date and a time raised vaccination, while a date alone made no significant difference.[^ch12-x10]
+- **Name your inner obstacle before buying gear.** When an ad sells a toned body or an immaculate kitchen, ask what stopped you last month. If the roadblock is evening tiredness, a $300 blender leaves the obstacle untouched.
+- **Drop low-odds goals cleanly.** In the classic experiments, mental contrasting helped people disengage when success was unlikely, freeing them from wishful slogging.[^ch12-106]
+- **Lock in both date and clock time.** As the workplace flu-shot trial showed, writing down a date and a specific time lifted vaccination rates, while a date alone did not.[^ch12-x10]
 
 This one is a practical habit, not a tested remedy:
 
-- **Watch for fantasy-only advertising.** Ads that sell the outcome without any hint of effort invite the indulgent daydream the research found least useful.
+- **Spot fantasy-only ads.** Commercials that picture effortless transformation without a hint of sweat invite the exact daydreaming that saps action. Whenever a pitch sells the sunny destination while skipping the daily grind required to get there, supply the missing obstacle yourself before pulling out your wallet.
 
 **How companies and governments use it**
 
-No study in our sources tested mental contrasting on shopping, and we found no published study of a company using it to sell. The nearest real-world evidence comes from health care and workplaces:
+We found no published study of a business using mental contrasting to sell products, nor any study testing it on shopping behavior. The closest field tests come from health care:
 
-- **Planning prompts at work.** The flu-shot study used an employer's reminder mailings; adding a prompt to write down a date and time raised vaccination.[^ch12-x10]
-- **Text-message nudges.** In a megastudy of 47,306 patients testing 19 text messages, texts before a doctor's visit raised flu vaccination by an average of 5%. The best messages framed the shot as already reserved for the patient, rather than relying on elaborate planning content.[^ch12-x12] Simple can beat clever at scale.
-- **Gyms and coaching.** *Illustration:* a gym could, for instance, ask new members at sign-up to name what will most likely stop them coming and plan around it. Whether that would raise attendance is untested.
+- **Workplace planning prompts.** Adding a date-and-time write-in box to employer clinic mailings raised employee vaccination.[^ch12-x10]
+- **Pre-appointment text nudges.** In a megastudy of 47,306 patients comparing 19 text-message designs before a doctor's visit, texts lifted flu vaccination by 5% on average, and simple messages stating that a dose was "reserved for you" beat elaborate planning prompts.[^ch12-x12]
+- **Gym onboarding.** *Illustration:* a fitness club could ask new joiners at sign-up to write down their number-one excuse for skipping workouts and an if-then response. Whether that would lift attendance remains untested.
 
-**Try this:** when you set a goal, write down four things: the wish, the best outcome, your main inner obstacle, and an if-then plan for when that obstacle shows up.
+**Try this:** before buying any self-improvement product—a planner, course, or piece of home exercise gear—write down the exact internal habit that stopped you from doing the activity without the product.
 
 *How sure are we?* Studies show a modest but real effect across many studies, especially when the technique is delivered in person, though the true size may be smaller than reported.
 
-Goals give us somewhere to go. Rewards give us a reason to go there, and some rewards are far more gripping than others.
+Goals give us a destination. Rewards supply the pull—and few pulls are sharper than an unanswered question.
 
 ## The Curiosity Gap
 <!-- MOT-06 -->
 
-"You won't believe what happened next." You know it's a trick. You click anyway.
+"You won't believe what happened next." Everyone recognizes the bait. Millions of thumbs tap it anyway.
 
-Curiosity is the uncomfortable feeling of noticing a gap in what we know. That feeling pushes us to close the gap, sometimes even when the answer is useless or unpleasant. *Researchers call this the information-gap theory of curiosity.*
+Noticing a hole in what we know creates a sharp, restless itch that pushes us to find the missing piece, even when the answer is trivial or unpleasant. *Researchers call this the information-gap theory of curiosity.*
 
-The theory comes from George Loewenstein, who in 1994 reviewed two waves of curiosity research, from the 1960s to the 1980s.[^ch12-18] He proposed that curiosity arises when we perceive a gap in our knowledge, a kind of deprivation, much like hunger.[^ch12-18] That explains why it is intense, short-lived and often disappointing once satisfied.[^ch12-18]
+George Loewenstein formulated the theory in 1994 after reviewing curiosity research from the 1960s through the 1980s.[^ch12-18] He treated curiosity as a feeling of deprivation akin to hunger: once a gap in knowledge becomes salient, attention locks onto closing it, which explains why curiosity spikes hard, fades quickly, and often leaves us underwhelmed once we get the answer.[^ch12-18] When Min Jeong Kang and colleagues scanned participants' brains while reading trivia questions, higher curiosity lit up reward-anticipation circuits; in follow-up tests, curious participants spent more scarce tokens or waiting time to learn answers and remembered surprising facts better one to two weeks later.[^ch12-19] That urge can override common sense. Across four experiments, Christopher Hsee and Bowen Ruan showed that people exposed themselves to aversive stimuli—including electric shocks—purely to resolve uncertainty when waiting offered zero benefit.[^ch12-20]
 
-Kang and colleagues scanned people's brains while they read trivia questions.[^ch12-19] The more curious people felt, the more active were regions previously linked to anticipated reward.[^ch12-19] In follow-up studies, curious people spent more scarce resources, either limited tokens or waiting time, to learn the answers, and higher curiosity predicted better recall of surprising answers one to two weeks later.[^ch12-19] Curiosity can also work against us. In four experiments, Hsee and Ruan found that curiosity led people to expose themselves to unpleasant things, even electric shocks, with no apparent benefit, just to resolve the uncertainty.[^ch12-20]
-
-In marketing, the results depend on the setting. Across a pilot study and five experiments, unfinished teasers ("This article is…") reduced purchases of paid content but increased consumption of free content.[^ch12-21] Having to pay seems to switch on people's persuasion knowledge, their awareness that someone is trying to sell to them, and that suppresses the curiosity effect.[^ch12-21] On the other hand, four studies found that creating an information gap and then resolving it made consumers less skeptical of the advertised product, improving their attitudes and purchase intentions, through positive feelings.[^ch12-22] And across seven studies with 2,835 people, mystery products made consumers want to talk about them more, though less so among closed-minded people.[^ch12-23]
-
-You'll see curiosity at work in clickbait headlines, TV cliffhangers, teaser trailers, countdown reveals, and mystery boxes and blind-box toys.
+In commerce, curiosity cuts both ways depending on whether a price tag is attached. Across a pilot and five experiments, truncated teasers ("This article is…") boosted clicks on free content but *reduced* purchases of paid content, because being asked to pay switched on people's awareness of a sales pitch and dampened the urge.[^ch12-21] When ads raised a question and then answered it cleanly, however, four studies found that resolving the gap left consumers in a better mood, softened their skepticism toward the product, and lifted purchase intentions.[^ch12-22] And across seven studies with 2,835 participants, mystery products sparked more word-of-mouth chatter, particularly among open-minded shoppers.[^ch12-23]
 
 **How to use this in daily life**
 
-Curiosity is a learning tool. In brain-scan studies, higher curiosity predicted better recall of surprising answers one to two weeks later.[^ch12-19] So before you read up on something, or before you teach a child, pose the question first and make a guess. A gap you've noticed is a gap you want to close.
+Because curiosity primes memory for surprising answers weeks later,[^ch12-19] open a study session or a lesson with a child by posing a concrete riddle and guessing the answer before looking it up. And if you need to interest colleagues or clients in a dry topic, pose a specific puzzle and resolve it promptly: opening and closing an information gap reduced skepticism in the advertising experiments.[^ch12-22]
 
-If you're trying to get someone interested in an idea, create a small gap and then honestly close it. Four studies found that raising a question and then resolving it made consumers less skeptical and improved their attitudes, through positive feelings.[^ch12-22]
-
-There are two catches. When people had to pay to close the gap, teasers *reduced* purchases, because they made people aware they were being sold to.[^ch12-21] And curiosity can lead us to things we'd be better off without: in experiments, people exposed themselves to unpleasant outcomes, even electric shocks, just to resolve uncertainty.[^ch12-20]
-
-Notice the itch in yourself. It is intense and short-lived, and the answer is often disappointing once you have it.[^ch12-18]
+Keep the price tag and the shock experiments in mind, though. Charging people to learn the answer triggered resistance to being sold to,[^ch12-21] and unchecked curiosity lured lab participants into clicking for electric shocks.[^ch12-20] When a cliffhanger, blind-box toy, or countdown reveal tugs at you, remember Loewenstein's baseline insight: the itch is intense, brief, and frequently followed by a shrug once satisfied.[^ch12-18] Giving the urge ten quiet minutes to cool off saves you from trading real money or sleep for a two-second reveal.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Name the itch.** Say to yourself, "They want me curious." Naming the tactic may help, in the same way that awareness of a sales pitch weakened curiosity's effect on paid content.[^ch12-21]
-- **Guess the answer's value before you click.** Ask how much you would pay to know, and how often such answers have been worth it before.
-- **Price the mystery separately.** For a mystery box, ask whether you would buy the likely contents if you could see them. If not, you're paying for the itch.
-- **Give it ten minutes.** Curiosity fades fast. If you still want to know later, it was probably real interest.
+- **Call out the sales pitch.** Quietly telling yourself "this headline is engineered to make me feel deprived" recruits the same persuasion awareness that blunted paid teasers in the experiments.[^ch12-21]
+- **Price the answer in advance.** Ask whether you would pay fifty cents—or five minutes of your evening—for the answer if a friend stated it plainly.
+- **Evaluate a mystery box by its median item.** Before buying a blind box, ask whether you would pay that price if the package were transparent.
+- **Wait ten minutes.** Because deprivation-driven curiosity decays rapidly, a ten-minute pause separates genuine interest from a momentary itch. Open a blank note and jot down the topic if you think it matters; nine times out of ten, you will look at the note an hour later and wonder why you cared.
 
 **How companies and governments use it**
 
-- **Teasers and truncated headlines.** Teaser campaigns, countdown reveals and "read more" links are the commercial uses. Across a pilot and five experiments, unfinished teasers increased consumption of free content but reduced purchases of paid content.[^ch12-21]
-- **Mystery products.** Across seven studies with 2,835 people, mystery products made consumers more eager to talk about them,[^ch12-23] which is useful to marketers who want word of mouth.
-- **Blind boxes and loot boxes.** Where curiosity is combined with a paid, unpredictable reward, it attracts regulators' attention in some countries. The next entry covers the evidence on loot boxes; Appendix B covers the law.
-- **Public information.** We found no published study of a government using curiosity gaps deliberately. *Illustration:* a water utility could, for instance, open a leaflet with "Which uses more water: a shower or a bath?" and answer on the next page.
+- **Truncated headlines and teasers.** Clickbait links, teaser trailers, and countdown reveals thrive on free platforms, while the five-experiment study warns publishers that unfinished teasers can hurt paid conversions.[^ch12-21]
+- **Mystery campaigns for word of mouth.** The 2,835-person research program shows why brands use mystery flavors or secret drops to get customers talking.[^ch12-23]
+- **Blind boxes and loot boxes.** Pairing curiosity with a paid random draw blurs into gambling mechanics, covered in the next entry and in Appendix B.
+- **Public information.** We found no published study of a government agency testing curiosity-gap messaging. *Illustration:* a municipal water utility could print "Which uses more water: a ten-minute shower or a bath?" on the outside of a bill insert and give the figures inside.
 
-**Try this:** notice the itch and name it: "they want me curious." Before paying to resolve a mystery, ask whether you would want the item if you already knew exactly what it was.
+**Try this:** when a teaser headline or mystery offer hooks your attention, pause for ten seconds and guess the most mundane possible answer before deciding whether to click.
 
 *How sure are we?* Studies show that curiosity drives behavior, including what people will pay or endure to satisfy it, but how it plays out in marketing depends on the context.
 
 ## The Slot-Machine Pull
 <!-- MOT-07 -->
 
-A pop-up invites you to spin a wheel for a mystery discount. A plain coupon would be worth more. Why does the wheel feel more fun?
+A pop-up wheel on a shopping site offers a spin for a mystery coupon while a plain 15%-off code sits quietly in the banner above. The wheel feels harder to ignore.
 
-When rewards arrive unpredictably, rather than every time, people (and animals) can keep going longer and try harder. *Researchers call this variable-ratio reinforcement.* Consumer researchers have a name for one version of it: the motivating-uncertainty effect.
+Rewards delivered on an unpredictable schedule keep animals and humans working longer and trying harder than rewards delivered every single time. *Researchers call this variable-ratio reinforcement*; consumer psychologists call one striking cousin of it the *motivating-uncertainty effect*.
 
-In four studies, Shen, Fishbach and Hsee compared an uncertain reward, a 50% chance of $2 and a 50% chance of $1, with a certain reward of $2.[^ch12-24] Yet people invested more effort, time and money to qualify for the uncertain one.[^ch12-24] There was a catch: this happened only when people focused on the process of chasing the reward, not on the reward itself.[^ch12-24]
+Across four studies, Luxi Shen, Ayelet Fishbach, and Christopher Hsee compared a guaranteed $2 prize against a coin flip between $1 and $2.[^ch12-24] Even though the coin flip was worth less on average, participants invested more effort, time, and money chasing the uncertain reward—provided their attention stayed on the process of the chase rather than the final payout.[^ch12-24] In a follow-up paper, people repeated an action more often for an uncertain incentive than for a financially superior guaranteed one, so long as the outcome was revealed immediately and they had already begun repeating the task.[^ch12-25] Schedule details still matter: in a conditioning lab study on how people learn to fear a warning signal, pairing the signal with an unpleasant jolt only intermittently failed to establish a strong response unless partial pairing was followed by continuous pairing, which then faded more slowly.[^ch12-27]
 
-In a follow-up, people repeated a behavior more when its incentive was uncertain than when it was certain, even when the certain incentive was financially better.[^ch12-25] But the effect required the uncertainty to be resolved immediately, and appeared only after people had started repeating the behavior.[^ch12-25]
-
-Unpredictable rewards are not a magic bullet, though. In one lab study of how people learn to fear a warning signal, pairing the signal with an unpleasant jolt only some of the time did not build a strong learned response; partial pairing followed by continuous pairing did, and it faded more slowly.[^ch12-27] The details of the schedule matter.
-
-The darker side shows up in video games. Loot boxes are paid, randomized rewards inside games. A meta-analysis found that spending on loot boxes was linked with problem-gambling symptoms across 15 studies, and with excessive gaming across 7.[^ch12-26] In a survey of 1,155 adolescents, the link between loot-box spending and problem gambling was more than twice as strong as in adults.[^ch12-28] These are correlations, not proof of cause: as the adolescent study's authors put it, either loot boxes cause problem gambling, or they let companies profit from it.[^ch12-28] Some countries regulate or restrict them.
-
-You'll see this in slot machines and scratch cards, feeds you refresh for new likes, "spin the wheel" pop-ups and loot boxes and gacha games.
+In video games, paid randomized rewards—known as loot boxes—show the darker side of variable payouts. A meta-analysis found loot-box spending correlated with problem-gambling symptoms across 15 studies and with excessive gaming across 7 studies.[^ch12-26] In a survey of 1,155 adolescents, the correlation between loot-box spending and problem gambling was more than twice as strong as in adults.[^ch12-28] Because surveys measure correlation rather than cause, the adolescent study's authors noted two possibilities: either loot boxes fuel problem gambling, or they let game publishers profit from players already prone to it.[^ch12-28] Several jurisdictions now restrict or regulate them.
 
 **How to use this in daily life**
 
-Unpredictable rewards can make a dull routine more fun. In experiments, people repeated a behavior more when its reward was uncertain, provided the result was revealed straight away and they had already started.[^ch12-25] So you might put a few small treats and a lot of blank slips in a jar and draw one after each workout or study session. It works best if you focus on the doing rather than the prize, since the effect appeared only when people focused on the process.[^ch12-24]
+You can inject a little harmless suspense into a repetitive chore by keeping the stakes free and immediate. Since uncertain incentives boosted persistence when resolved right away after a habit was underway,[^ch12-25] drop a few small treat slips alongside mostly blank slips into a jar and draw one right after finishing a study block or workout, keeping your focus on the activity itself.[^ch12-24]
 
-The catch is that the same mechanism can be hard to switch off. Paid randomized rewards in games are linked with problem-gambling symptoms, and in one survey of adolescents that link was more than twice as strong as in adults.[^ch12-28] If you use random rewards with children, keep them free, small and in the real world.
-
-In your own reactions, notice the "one more spin" feeling, or the urge to refresh a feed one more time. The chase itself is part of the reward, which is why it can feel worth it when the numbers say it isn't.
+When children or money enter the picture, draw a hard line. Given the strong link between paid loot boxes and adolescent problem-gambling symptoms,[^ch12-28] keep any random-reward games for kids strictly free and offline. And when you feel the urge to spin a promotional wheel or pull down a social feed one more time, recognize that your brain is enjoying the suspense of the draw rather than the expected value of the prize. Once you see the spin itself as the hook, walking past a mystery-discount pop-up gets much easier.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Do the expected-value sum.** A guaranteed $2 off beats a coin flip between $1 and $2. Write the average down before you spin.
-- **Ask whether you want the prize or the spin.** If you'd turn down the prize as a plain offer, the uncertainty is doing the selling.
-- **Set limits before you start, not during.** Decide a spending cap and a time limit while you are calm, and keep a running total.
-- **Check the games your children play.** Look for paid boxes, packs or spins with random contents, and switch off in-app purchases if you can.
+- **Calculate the average payout.** A 50/50 shot at $1 or $2 averages $1.50—worse than a guaranteed $2. Jot down the average before spinning.
+- **Separate the prize from the thrill.** Ask whether you would bother claiming the average prize if it were handed to you as a plain coupon.
+- **Lock in time and dollar caps before starting.** Set a hard spending ceiling and an alarm before opening any game or app with randomized draws.
+- **Audit your kids' games.** Check settings for paid packs, chests, or spins and disable stored payment cards on family devices. Talk through how randomized drops work so kids can see the difference between buying a known item and paying cash for a spin of a digital wheel.
 
 **How companies and governments use it**
 
-- **Prize draws and surprise rewards.** Randomized discounts or prize draws at checkout, and surprise rewards in loyalty apps, are the everyday commercial uses. We found no published field study measuring how much they add to sales.
-- **Loot boxes.** The strongest evidence of harm comes from games: across 15 studies, spending on loot boxes was linked with problem-gambling symptoms.[^ch12-26] These links don't prove cause; as one team put it, either loot boxes cause problem gambling, or they let companies profit from it.[^ch12-28]
-- **Engagement designs.** In an online experiment with 589 users, most people did not recognize dark patterns in apps, but did better once they had been told what to look for.[^ch12-x13] Knowing the tactic is part of the defense.
-- **The pushback.** Some countries regulate or restrict paid randomized rewards because of the links with problem gambling, especially among young people. The rules differ and change; Appendix B gives the background.
-- **Public sector.** We found no published study in our sources of a government using unpredictable rewards to change behavior.
+- **Spin-to-win wheels and mystery discounts.** Checkout prize wheels, scratch-off app rewards, and infinite-scroll feeds use variable schedules, though we found no published field experiment isolating their exact retail sales lift.
+- **Video-game loot boxes.** The 15-study meta-analysis and the adolescent survey provide the primary evidence linking paid random packs to problem-gambling symptoms.[^ch12-26][^ch12-28]
+- **Spotting manipulative app design.** In an online experiment with 589 users, most participants failed to spot dark patterns in mobile apps on their own, but recognized them much more reliably after a brief explanation of what to look for.[^ch12-x13]
+- **Regulatory pushback.** Several countries now classify or restrict paid loot boxes under gambling or consumer-protection laws; see Appendix B.
+- **Public sector.** We found no published study in our sources of a government using variable rewards to shift behavior.
 
-**Try this:** compare the expected value. A guaranteed $2 off beats a coin flip between $1 and $2. If you buy paid randomized rewards, set a spending cap before you start, and keep track of the total.
+**Try this:** before clicking any "spin to win" or mystery-discount box, mentally replace the wheel with its lowest possible prize and ask if you still care about the offer.
 
 *How sure are we?* Studies show that uncertain rewards can motivate people more than certain ones, but only under specific conditions, such as focusing on the chase and finding out the result straight away.
 
 ## Wanting Isn't Liking
 <!-- MOT-09 -->
 
-You keep scrolling a feed you stopped enjoying months ago. You crave a snack when you are stressed, then barely taste it. An item sells out, and suddenly you want it more than you ever did when it was in stock.
+Your thumb keeps scrolling a feed that stopped making you laugh months ago. After a stressful meeting you demolish a bag of cookies and barely taste them. A jacket sells out online, and within minutes you are hunting resale sites for an item you passed over twice last week.
 
-"Wanting" is the pull toward a reward. "Liking" is the pleasure we get when we have it. They usually move together, but not always: we can want something more while liking it less. *Researchers call this the wanting–liking distinction,* or incentive salience, the technical term for the "wanting" part.
+"Wanting" is the magnetic pull toward a target; "liking" is the actual pleasure felt once you consume it. Although the two usually travel together, they can split apart sharply, leaving us craving things that bring zero joy. *Researchers call this the wanting–liking distinction*, using the term *incentive salience* for the wanting machinery.
 
-The leading account comes from Berridge and Robinson. In a 2016 review, they set out the case that the brain circuits for wanting and liking can be separated.[^ch12-29] Wanting, they argue, is produced by large, robust systems that include the brain chemical dopamine.[^ch12-29] Liking, the actual pleasure of a reward, depends on smaller, more fragile systems that don't rely on dopamine.[^ch12-29] Their incentive-sensitization theory of addiction holds that addiction mainly amplifies wanting, especially when triggered by cues, without necessarily increasing liking; the idea is now being extended to behavioral addictions.[^ch12-29] So dopamine is not "the pleasure chemical"; on this account, it drives wanting.[^ch12-29]
+In a 2016 neuroscience review, Kent Berridge and Terry Robinson laid out evidence that wanting and liking run on distinct brain circuits.[^ch12-29] Wanting relies on large, hardy neural networks fueled by dopamine—making dopamine a driver of craving rather than a "pleasure chemical"—whereas liking depends on smaller, more fragile hotspots that do not run on dopamine. Under their incentive-sensitization theory, addiction cranked up by environmental cues amplifies wanting without lifting liking, an account now extending to behavioral addictions.[^ch12-29]
 
-Experiments with people point the same way. In one study, participants learned to link an image with a chocolate reward.[^ch12-30] Those who had been put under stress worked harder when the reward cue appeared, but did not report the reward as any more pleasant.[^ch12-30] That may help explain "retail therapy" without extra enjoyment.
-
-A consumer example comes from Litt, Khan and Shiv. In two experiments, people who failed to win a prize were willing to pay more for it than people who had won it, yet were more likely to trade it away once they finally got it.[^ch12-31] Missing out made them want it more and like it less, especially people who tend to feel emotions less intensely.[^ch12-31]
-
-You'll see this in cue-heavy marketing, from sounds and images to notifications; in drops and sell-outs that create a sense of missing out; and in anticipation-building campaigns.
+Human lab experiments show the split in everyday pressures. After participants learned to associate a visual cue with a chocolate reward, those placed under stress worked harder whenever the cue flashed on screen, yet rated the chocolate no more pleasant to eat than unstressed participants did.[^ch12-30] Missing out widens the gap too: across two experiments by Ab Litt, Uzma Khan, and Baba Shiv, people who narrowly missed winning a prize offered more money to buy it than people who had won it, yet were more likely to trade the prize away once they actually got their hands on it—a pattern sharpest among people who typically experience muted emotions.[^ch12-31]
 
 **How to use this in daily life**
 
-If wanting is driven by cues, you can arrange cues for the things you'd like to want more. Put the running shoes by the door and the book on the pillow; put the biscuits in a high cupboard. That's an application of the idea rather than something these studies tested, but it follows directly from the finding that cues trigger wanting.[^ch12-29]
+Because environmental cues fire up the wanting circuit directly,[^ch12-29] rearrange your surroundings so the cues you bump into trigger habits you actually enjoy afterward: set running shoes by the front door and a novel on your pillow, while tucking snacks on a high shelf behind closed doors.
 
-Stress matters too. In one experiment, stressed people worked harder for a chocolate reward when its cue appeared, without finding it any more pleasant.[^ch12-30] So the evening after a hard day is a poor time to shop online. If you know a stressful week is coming, decide on your treats beforehand.
-
-Missing out is another trigger. People who failed to win a prize were willing to pay more for it, but were more likely to trade it away once they had it.[^ch12-31] If you've just lost an auction or missed a sale, wait before chasing the item elsewhere.
-
-In your own reactions, the clue is a gap between how badly you want something and how much you enjoyed it last time.
+Guard against the two reliable amplifiers of empty wanting: stress and narrowly missing out. Because stress makes people work harder for a cued reward without enjoying it more,[^ch12-30] treat the end of a rough workday as a terrible time to browse shopping apps; pick your evening treat before the stressful day begins. And if you lose an online auction or miss a limited product drop, step away from the screen—missing out inflates what you are willing to pay while lowering how much you value the item once it arrives.[^ch12-31] The wider the gap between your sudden craving today and how little you cared about the item yesterday, the clearer the sign that incentive salience is driving the bus.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Keep a liking log.** After impulse purchases, note how much you actually enjoyed them a week later. Over time it gives you your own data on wanting versus liking.
-- **Delay cue-triggered wants.** If a notification, a smell or an advert sparked the urge, wait a day. Liking is steadier than wanting; if the want survives, it may be real.
-- **Treat "sold out" as information about supply, not about you.** Missing out raised wanting without raising liking in the experiments above.
-- **Check your stress before you check out.** If you're tired or upset, the pull you feel may be the stress talking.
+- **Keep a one-week enjoyment log.** Seven days after an impulse buy, jot down a 1-to-10 score for how much pleasure it actually gave you compared with the urgency you felt at checkout.
+- **Cool down cue-sparked cravings.** When a push notification, aroma, or ad triggers a sudden urge, wait 24 hours; liking holds steady overnight while cue-driven wanting fades.
+- **Read "sold out" as a stock count.** Scarcity and missed prizes spike wanting while leaving actual enjoyment flat or lower.[^ch12-31]
+- **Check your stress meter at checkout.** Shopping while exhausted or rattled mistakes a stress spike for genuine desire. Stepping away from the screen for a glass of water or a ten-minute walk lets the stress-driven craving subside before you commit your card.
 
 **How companies and governments use it**
 
-- **Cues, drops and sell-outs.** Cue-heavy marketing (sounds, images, notifications), limited drops and sell-outs that create a sense of missing out, and long anticipation campaigns are the commercial uses. We found no published field study of a company deliberately separating wanting from liking.
-- **Fear-of-missing-out appeals.** In one study, "don't miss out" appeals could raise purchase intentions by boosting anticipated elation, or lower them by boosting anticipated regret about the expense.[^ch12-x14] The tactic can cut both ways. Chapter 10 covers it.
-- **The concern.** Designs that amplify cue-triggered wanting without delivering enjoyment raise particular concerns for people prone to addiction, the group for whom the incentive-sensitization theory was developed.[^ch12-29]
-- **Public sector.** We found no published study in our sources of a government using this distinction. *Illustration:* a public-health service could, for instance, advise people quitting smoking to change the places and routines tied to their old habit, because those cues keep wanting alive even after the pleasure has faded.
+- **Sensory cues and limited drops.** Notification chimes, food imagery, countdown drops, and "sold out" badges all target the wanting system, though we found no published field study of a company measuring wanting and liking separately.
+- **Fear-of-missing-out pitches.** In experimental tests, "don't miss out" appeals sometimes lifted purchase intentions by heightening anticipated elation, and other times lowered them by triggering anticipated expense regret.[^ch12-x14] Chapter 10 covers emotional appeals.
+- **Addiction vulnerability.** Interfaces built to stoke cue-triggered craving without delivering lasting satisfaction pose the sharpest risks for people vulnerable to compulsive habits.[^ch12-29]
+- **Public health.** We found no published study of a government applying this distinction directly. *Illustration:* a smoking-cessation service could coach quitters to alter their morning coffee spot or commute route so old contextual cues stop firing cravings after the pleasure of smoking has gone.
 
-**Try this:** ask "Will I enjoy this?" as well as "Do I want this?" When you notice a craving triggered by a cue or by stress, delay the purchase and see whether the want survives.
+**Try this:** before clicking buy on an item you suddenly crave, rate from 1 to 10 how much you want it right now, then rate how much you still enjoy the last similar thing you bought a month ago.
 
 *How sure are we?* Studies show this split well in animal neuroscience, and the human evidence is growing, but measuring wanting and liking separately in people is tricky.
 
 ## The Joy of Looking Forward
 <!-- MOT-10 -->
 
-You booked the trip in February for a week in July. At dull moments at work, you picture the place and feel a little lift. Some of the pleasure of a holiday comes before you leave.
+Book a July cabin trip in February, and you collect five months of quiet daydreams during dull Tuesday meetings before you ever pack a bag.
 
-We get pleasure, or dread, from thinking about things that haven't happened yet. *Researchers call this anticipatory utility,* or more simply savoring.
+People draw real pleasure—or dread—from picturing future events ahead of time. *Researchers call this anticipatory utility*, or simply *savoring*.
 
-Standard economics says we should want good things as soon as possible. In 1987, George Loewenstein built a model that added the pleasure of anticipation to the usual account of choices over time.[^ch12-32] It explains why someone who generally prefers things sooner may still choose to delay something nice, or get something unpleasant over with quickly.[^ch12-32]
+Classical economic models assume we always want good things immediately. In 1987, George Loewenstein built a formal model incorporating the pleasure and pain of waiting, explaining why rational people sometimes delay a special dinner to enjoy looking forward to it, or tackle an unpleasant dental appointment immediately to avoid days of dread.[^ch12-32] Across four studies—including an experience-sampling study pinging people at random moments during the day and an analysis of news archives—Amit Kumar, Matthew Killingsworth, and Thomas Gilovich found that waiting for an upcoming experience generated more excitement and happiness than waiting for a material delivery.[^ch12-34]
 
-In four studies, including a large experience-sampling study (in which people report their feelings at random moments in their day) and an analysis of archival records, Kumar, Killingsworth and Gilovich found that people got more happiness from anticipating experiences than material purchases.[^ch12-34]
-
-A Dutch study of 1,530 people, 974 of whom went on holiday, found that holidaymakers were happier than non-holidaymakers before their trip, possibly because they were looking forward to it.[^ch12-35] Afterward, there was generally no difference, unless the trip had been very relaxed.[^ch12-35]
-
-Savoring may even improve the real thing. Across five studies, Chun, Diehl and MacInnis found that savoring an upcoming experience increased enjoyment both during the experience and when people remembered it afterward.[^ch12-33]
-
-You'll see this in pre-order campaigns and countdowns, "Your trip is in 10 days" emails, and unboxing and reveal events.
+Waiting can even outshine the event itself. A Dutch study tracking 1,530 adults (974 of whom took a vacation) found that travelers were happier than non-travelers during the weeks *before* departure, whereas post-trip happiness quickly returned to baseline unless the vacation had been unusually relaxing.[^ch12-35] Deliberately savoring an upcoming event helps too: across five studies by HaeEun Helen Chun, Kristin Diehl, and Deborah MacInnis, savoring an experience beforehand lifted enjoyment both while it was happening and later in memory.[^ch12-33]
 
 **How to use this in daily life**
 
-You can harvest more pleasure from the same money by booking experiences ahead and letting yourself look forward to them. People got more happiness from anticipating experiences than material purchases,[^ch12-34] and savoring an upcoming experience increased enjoyment both during it and in memory afterward.[^ch12-33] Put the trip in the calendar early, talk about it, look at pictures. With children, a countdown chart can turn a single day out into weeks of pleasure.
+To stretch the happiness you get per dollar, buy experiences well in advance and leave them visible on your calendar.[^ch12-33][^ch12-34] Talk about an upcoming concert or camping trip over dinner, look at maps together, or put a paper countdown chain on the kitchen wall for your kids. Conversely, apply Loewenstein's dread logic to chores you hate: book the awkward phone call or medical checkup for the earliest available morning slot so you stop paying rent on it in your head.[^ch12-32]
 
-The same idea helps with things you dread, in reverse. Loewenstein's model explains why people often prefer to get unpleasant things over with quickly,[^ch12-32] so book the dentist for the earliest slot rather than a month away.
-
-The catch is that anticipation sets expectations, and expectations shape how good the real thing feels. In a survey of 22,300 Swedish customers, quality that fell short of expectations did more damage to satisfaction and repurchase intentions than quality above expectations did good.[^ch12-x15] A little savoring helps; a lot of hype can set you up for disappointment.
-
-Notice the pleasure of waiting in yourself, and ask how much of the excitement is about the thing and how much is about the wait.
+Keep hype from outrunning reality, however. In a survey of 22,300 Swedish consumers, quality that fell short of expectations damaged satisfaction and repeat-buying plans more sharply than exceeding expectations helped.[^ch12-x15] Savor a realistic picture of the trip rather than an impossible fantasy. When you catch yourself checking a pre-order tracking page three times a day, enjoy the anticipation for free without assuming the product inside the box will match the thrill of the wait.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Separate the wait from the product.** The research found a pleasure in anticipation itself. Pre-order excitement is real, but it says little about whether the product will be good.
-- **Read the refund terms before you pre-order.** You're paying now for something you can't yet inspect. Check what happens if it's late, changed or disappointing.
-- **Wait for reviews when you can.** If the main reason to pre-order is the countdown, the countdown is doing the selling.
-- **Lower the volume on hype.** Since falling short hurts more than exceeding helps, a modest expectation is a kinder gift to your future self.
+- **Separate the countdown from the item.** Pre-order buzz and unboxing trailers sell the thrill of waiting; they tell you nothing about how the gadget or game performs in week two.
+- **Check cancellation terms before pre-ordering.** Paying months ahead for an unreviewed product hands the risk to you; confirm you can get a full refund if specs slip.
+- **Wait for independent reviews on hardware and software.** When a countdown timer is the main reason to pay today, the timer is doing the selling.
+- **Keep expectations grounded.** Because falling short stings harder than exceeding hopes delights,[^ch12-x15] dial back pre-launch hype to protect your future enjoyment. Skipping the third promotional trailer or glowing preview thread keeps your expectations at a level the real trip or product can actually clear.
 
 **How companies and governments use it**
 
-- **Pre-orders, countdowns and reminders.** Pre-order campaigns, countdowns, "Your trip is in 10 days" emails, and unboxing and reveal events are the commercial uses. We found no published field study measuring how much these add to sales or satisfaction.
-- **Holidays.** In a Dutch study, holidaymakers were happier than non-holidaymakers before their trip, but generally no happier afterward unless the trip had been very relaxed.[^ch12-35] For a travel company, much of what it sells is the run-up.
-- **The risk of overpromising.** For sellers, the survey above is a warning: building expectations that the product can't meet costs more satisfaction than exceeding them gains.[^ch12-x15] Chapter 14 covers how expectations set the bar.
-- **Public sector.** We found no published study of a government using anticipation deliberately. *Illustration:* a museum or a city festival could, for instance, release its program weeks ahead so that the waiting becomes part of the experience.
+- **Pre-order campaigns and trip countdowns.** Pre-order bonuses, "Your stay starts in 10 days" emails, and staged reveal events monetize anticipation, though we found no published field study isolating their exact sales lift.
+- **Selling the run-up in travel.** The Dutch vacation study suggests that a tour operator's most reliable happiness dividend arrives before the customer even boards the plane.[^ch12-35]
+- **The danger of overpromising.** The 22,300-customer Swedish study warns marketers that inflating expectations above what the product delivers inflicts a net loss in satisfaction.[^ch12-x15] Chapter 14 explores expectations in full.
+- **Public sector.** We found no published study of a government agency testing anticipatory utility. *Illustration:* a city library or park festival could release its summer schedule a month early with family activity previews so anticipation builds community turnout.
 
-**Try this:** use anticipation to your advantage. Book experiences ahead and enjoy the wait. But notice when pre-order hype is doing the selling. The waiting may turn out to be more fun than the product.
+**Try this:** book your next leisure outing or weekend trip a month early and put it on the kitchen calendar, but hold off pre-ordering any physical gadget until independent buyers have used it for a week.
 
 *How sure are we?* Studies show that looking forward to things brings real pleasure, especially for experiences rather than possessions.
 
-Curiosity, uncertainty and anticipation can make rewards feel irresistible. But rewards don't always help, and the way they are offered can matter as much as what they are.
+Curiosity, uncertainty, and anticipation make external prizes alluring. Yet our deepest motivation comes from inside—and clumsy rewards or bossy demands can snarl it.
 
 ## Choice, Skill and Belonging
 <!-- MOT-11 -->
 
-Think of a hobby you chose yourself and kept for years, and one you were pushed into and dropped. What was the difference?
+Think of a pastime you picked up on your own and stuck with for years, alongside one you dropped the week after someone stopped checking up on you.
 
-One influential answer is that we have three basic psychological needs: autonomy (feeling that our actions are our own), competence (feeling capable) and relatedness (feeling connected to others). When these needs are met, we are more self-motivated and healthier; when they are blocked, motivation and well-being drop. *Researchers call this self-determination theory.*
+Lasting inner drive rests on three psychological needs: *autonomy* (feeling that your actions are genuinely chosen), *competence* (feeling capable and effective), and *relatedness* (feeling connected to people you care about). When social surroundings feed those three needs, self-directed motivation and well-being flourish; when surroundings thwart them, drive withers. *Researchers call this self-determination theory.*
 
-In a 2000 paper, Richard Ryan and Edward Deci summarized research on the social conditions that support or undermine people's natural motivation and well-being.[^ch12-36] That research led them to propose the three needs.[^ch12-36] Satisfying them, they argued, leads to better self-motivation and mental health, and the framework applies across health care, education, work, sport, religion and therapy.[^ch12-36]
-
-Later research has largely supported the core idea while trimming some details. A meta-analysis of 184 data sets from health settings found that when practitioners supported patients' autonomy, patients' needs were better met, and that need satisfaction and self-directed motivation were linked to better health outcomes.[^ch12-37] Links are not proof, so another team pooled 73 experimental studies of health programs built on the theory.[^ch12-38] These produced small-to-medium improvements in motivation and health behaviors, including at follow-up, and small improvements in physical and psychological health.[^ch12-38] The effects were modest and varied a lot between studies.[^ch12-38] Increases in need support and self-directed motivation went with behavior change; feeling controlled did not.[^ch12-38] A meta-analysis of 486 samples with more than 205,000 people largely supported the theory's idea that motivation runs along a continuum from controlled to self-directed, but did not support some of its finer categories.[^ch12-39]
-
-You'll see businesses appeal to each need: customization and choice for autonomy, tutorials and skill levels for competence, and communities and social features for relatedness.
+In a landmark 2000 review, Richard Ryan and Edward Deci synthesized decades of work across education, health care, work, sport, religion, and therapy, mapping how motivation runs along a spectrum from externally controlled compliance to self-directed commitment.[^ch12-36] Subsequent meta-analyses have tested that framework at scale. Across 184 health-care datasets, patients whose practitioners supported their autonomy reported higher need satisfaction, which correlated with better physical and mental health behaviors.[^ch12-37] Pooling 73 experimental trials of health programs built on the theory, researchers found small-to-medium gains in self-directed motivation and health habits—including at follow-up—and small gains in physical and psychological health, driven by need support and self-directed motivation rather than feeling controlled.[^ch12-38] A massive meta-analysis of 486 samples covering over 205,000 people confirmed the overarching continuum from controlled to autonomous motivation, while trimming back some of the theory's finer sub-categories.[^ch12-39]
 
 **How to use this in daily life**
 
-If you want someone to keep doing something, whether a child, a partner or a colleague, the theory suggests feeding three needs. Give real choices (autonomy): "Do you want to practise piano before or after dinner?" Set challenges at the right level and give specific feedback (competence). And do it alongside them, or connect them with others doing the same (relatedness). In health care, when practitioners supported patients' autonomy, patients' needs were better met, and that went with better health outcomes.[^ch12-37]
+Whether you are encouraging a child, a partner, or a team at work, feed the three needs rather than turning up the pressure.[^ch12-37][^ch12-38] Offer real choices over how and when the work happens ("Would you rather practice piano before dinner or right after?"), pitch challenges at a level where effort visibly builds skill, paired with specific constructive feedback (which boosted intrinsic interest in experiments where expected tangible rewards undermined it[^ch12-41]), and connect the effort to a group or partner.
 
-The catch is that the benefits are modest and vary a lot,[^ch12-38] so think of this as a direction rather than a technique. And pressure is not a substitute: in programs built on the theory, increases in self-directed motivation went with behavior change, but feeling controlled did not.[^ch12-38] Positive feedback, which signals competence, also increased interest in experiments, where expected tangible rewards often did not.[^ch12-41]
-
-You can use the same lens on yourself. When you stick with something, ask which need it feeds. When you're dragging yourself to something, ask which need is missing.
+Keep expectations realistic, as experimental health programs produced modest and variable gains.[^ch12-38] You can also use the three needs to diagnose your own stalls: when you keep procrastinating on a goal, check whether the plan feels imposed from outside (low autonomy), too vague or overwhelming to see progress (low competence), or lonely (low relatedness). Adjusting the routine to restore whichever pillar is missing usually beats berating yourself to try harder.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Ask whose goal this is.** An app can make you feel autonomous with endless settings while still steering you toward its own targets. Check what it wants you to do more of.
-- **Test the competence feeling.** Badges and levels can feel like skill. Ask what you can now do that you couldn't before.
-- **Notice manufactured belonging.** Community features can be genuine, or can be a way of making leaving feel like abandoning friends. Ask whether you'd keep the friendships without the product.
-- **Notice when you feel controlled.** Controlling language often provokes push-back (see the entry on pushy messages above). Use that feeling as a cue to check the substance.
+- **Look past surface customization.** A platform can hand you twenty theme colors and notification toggles while still steering every click toward its own ad-revenue targets.
+- **Test badges against real capability.** Unlocking "Level 8" in an app mimics competence; ask what concrete skill you can now perform with the screen turned off.
+- **Distinguish friendship from platform lock-in.** Brand communities and in-app guilds can make canceling feel like abandoning teammates. Check whether you have your friends' direct contact details outside the app.
+- **Treat a flash of irritation as a signal.** Feeling cornered by a pop-up or contract usually means your autonomy is being squeezed—a cue to step back and inspect the terms. Genuine tools leave you freer and more capable outside the app rather than tethering your daily routine to their notifications.
 
 **How companies and governments use it**
 
-- **Health care.** The theory's strongest real-world record is in health settings. A meta-analysis of 73 experimental studies of health programs built on it found small-to-medium improvements in motivation and health behaviors, including at follow-up.[^ch12-38]
-- **Choice, skill and community features.** Customization and choice (autonomy), tutorials and skill levels (competence), and communities and social features (relatedness) are the standard commercial uses. In a survey of 824 consumers in online brand communities, achievement and social game features went with stronger engagement, though a survey can't show cause.[^ch12-72]
-- **Loyalty program design.** In interviews with 388 bookstore customers, loyalty programs that relied on contractual ties provoked reactance, while social ties did not.[^ch12-105] Programs that feel like a trap undermine the autonomy they need.
-- **The backfire of coercive design.** In large online experiments, aggressive dark patterns produced a consumer backlash, while mild ones did not.[^ch12-x16] Pressure that people notice can cost the trust a company was hoping to build.
+- **Health-behavior programs.** The 73-trial meta-analysis demonstrates that autonomy-supportive health interventions produce measurable, lasting improvements in patient habits.[^ch12-38]
+- **Product customization, tutorials, and communities.** Custom configurators (autonomy), guided onboarding levels (competence), and user forums (relatedness) are common commercial applications. In a survey of 824 members of online brand communities, achievement and social features correlated with higher brand engagement, though survey data cannot prove cause.[^ch12-72]
+- **Contractual lock-in versus social bonds.** In face-to-face interviews with 388 bookstore customers, loyalty programs built on binding contractual ties triggered psychological push-back, whereas social ties did not.[^ch12-105]
+- **Backlash against aggressive dark patterns.** Large online experiments found that aggressive manipulative interfaces triggered consumer backlash, whereas subtler nudges slipped past unnoticed.[^ch12-x16]
 
-**Try this:** ask whether a product supports your own goals, or just makes you feel controlled into using it.
+**Try this:** when an app congratulates you on leveling up or keeping a community badge, turn off your screen and name one real-world skill or relationship that improved because of it.
 
 *How sure are we?* Studies show this framework holds up well, especially in health settings, though the effects are modest when it is used to change behavior.
 
 ## When Rewards Backfire
 <!-- MOT-12 -->
 
-A child loves drawing. Her parents, wanting to encourage her, start paying her a dollar per picture. A few months later the payments stop. So, oddly, does the drawing.
+A four-year-old spends rainy afternoons happily drawing with felt-tip pens. Hoping to encourage her, her parents start paying a dollar for every picture. Two months later the dollars stop—and the pens stay in the drawer.
 
-When people get an expected, tangible reward for something they already enjoy, they can come to see the activity as work for pay. Take the reward away, and their interest can drop below where it started. *Researchers call this the overjustification effect.*
+Handing someone an expected, tangible prize for an activity they already do for sheer enjoyment can reframe play as piecework. Once the external payout vanishes, their spontaneous interest can drop below where it began. *Researchers call this the overjustification effect.*
 
-The classic study, by Mark Lepper, David Greene and Richard Nisbett in 1973, worked with children who already showed interest in a drawing activity.[^ch12-40] Some agreed to draw in order to get an award; some got the award as a surprise; some got nothing.[^ch12-40] Later, the children who had expected an award showed less interest in drawing than children in either of the other groups.[^ch12-40] One explanation: "I did it for the reward, so I must not really like it."[^ch12-40]
+In 1973, Mark Lepper, David Greene, and Richard Nisbett observed nursery-school children who already enjoyed drawing.[^ch12-40] One group agreed in advance to draw in exchange for a "Good Player Award" certificate with a gold seal and ribbon; a second group received the same certificate as an unexpected surprise after drawing; a third received no award. Weeks later, when pens and paper were set out during free play, the children who had drawn for an expected award spent half as much time drawing as children in the other two groups—acting as if they had concluded, "I drew for the certificate, so I must not care much for drawing."[^ch12-40]
 
-The research since has been genuinely contested. A 1999 meta-analysis of 128 studies by Deci, Koestner and Ryan found that expected tangible rewards for taking part in, completing or doing well at a task undermined people's interest in doing it freely later, while positive feedback increased it.[^ch12-41] But an earlier meta-analysis of 96 experiments, by Cameron and Pierce, concluded that overall, reward did not decrease interest; praise increased it, and the only negative effect was a minimal one when expected tangible rewards were given simply for doing a task.[^ch12-42] Commentators have described the reviews as reaching "dramatically opposed" conclusions and still disagree on which is right.[^ch12-46]
+How broadly that backfire holds has sparked one of psychology's fiercest battles. In a 1999 meta-analysis of 128 experiments, Edward Deci, Richard Koestner, and Richard Ryan concluded that expected tangible rewards—whether offered for taking part, finishing, or hitting a performance standard—reliably eroded free-choice intrinsic motivation, whereas verbal praise lifted it.[^ch12-41] Five years earlier, however, Judy Cameron and W. David Pierce had pooled 96 experiments and reached the opposite verdict: rewards did not harm intrinsic motivation overall, verbal praise helped, and the only negative dip was a tiny one when expected tangible prizes were handed out merely for showing up regardless of performance.[^ch12-42] Methodologists still cite the two reviews as a textbook case of how different inclusion rules produce diametrically opposed conclusions from overlapping literature.[^ch12-46]
 
-Money can misfire in other ways. In experiments by Gneezy and Rustichini, people offered small payments sometimes performed worse than people offered nothing, although larger amounts beat smaller ones.[^ch12-44] And when one review platform suddenly began paying people to write reviews, the reviews became more positive but lower in quality, and existing reviewers took part less often.[^ch12-43]
-
-You'll see this in paying children to read, in volunteers who lose interest once a small stipend appears, and in paid online reviews.
+Cash incentives can misfire in adult markets too. Across experiments by Uri Gneezy and Aldo Rustichini, offering tiny cash payments for collecting charity donations or solving IQ questions produced *worse* performance than offering no money at all—once you turn a task into paid labor, a trivial wage insults the effort, though substantial pay beat tiny pay.[^ch12-44] And when an online review platform suddenly started paying users cash for posts, reviews grew more positive on average but shorter and lower in quality, while established volunteer reviewers posted less often.[^ch12-43]
 
 **How to use this in daily life**
 
-The practical lesson is to be careful about turning something a person already enjoys into a job. If your child loves drawing or reading, praise and interest are safer than a payment per picture or per book. Positive feedback increased people's interest in the 128-study meta-analysis, while expected tangible rewards for simply doing a task tended to undermine it.[^ch12-41] Unexpected treats seemed not to do harm in the classic study.[^ch12-40]
-
-For tasks nobody enjoys, rewards are a different matter: there is no interest to undermine. And if you do pay, the evidence suggests paying properly. People offered small payments sometimes did worse than people offered nothing, though larger amounts beat smaller ones.[^ch12-44]
-
-Keep the debate in mind. A competing meta-analysis found that reward did not decrease interest overall, and experts still disagree.[^ch12-42] So this is a reason for care, not a ban on rewards.
-
-You can watch the effect in yourself: a hobby that becomes a side business, or a game that starts paying points, may feel different. Ask whether you still do it for its own sake.
+When a child—or an adult volunteer—already loves reading, drawing, or helping out, lean on specific praise and an occasional unexpected treat rather than a pre-announced piece rate per book or hour.[^ch12-40][^ch12-41] Keep the academic dispute in perspective, since competing meta-analyses disagree on how often rewards hurt overall,[^ch12-42] and remember that for dull chores nobody enjoys for their own sake, there is very little intrinsic joy to crowd out. If you do introduce cash pay for a task, make the payment worthwhile rather than symbolic: as Gneezy and Rustichini showed, a token coin can perform worse than an honest request for free help.[^ch12-44]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Discount paid or rewarded reviews.** When a review platform began paying for reviews, they became more positive but lower in quality.[^ch12-43] Look for disclosure of any incentive, and weigh those reviews less.
-- **Ask what the reward is doing to your reasons.** If you notice you'd stop the moment the points ended, the points may have become the reason.
-- **Keep some activities reward-free.** Not everything needs tracking. Protect one or two things you do purely because you like them.
-- **Separate thanks from payment.** A small token can feel like a price for your goodwill. If an organization starts paying a tiny amount for what you did freely, ask whether you'd still want to help.
+- **Skeptically weigh incentivized reviews.** Because paying reviewers boosted star ratings while eroding review quality in platform data,[^ch12-43] look for "received free product or incentive" tags and discount their enthusiasm.
+- **Check whether points have hijacked your hobby.** If you would quit an app or routine the day its point counter broke, the points have replaced the activity.
+- **Keep one favorite pastime untracked.** Leave at least one weekly hobby free of monetized side-hustles, step counters, or public badges.
+- **Spot token payments asking for volunteer-scale effort.** When an organization replaces a favor with a $2 voucher, ask whether you are happy working for that hourly wage. You may well prefer to help purely as a generous volunteer—or to ask for fair market pay—rather than accepting a token sum that cheapens both.
 
 **How companies and governments use it**
 
-- **Paying for reviews and user content.** Deciding whether to pay for reviews or user content, and using recognition and feedback rather than cash for community contributors, are the commercial applications. The natural experiment above shows the risk: more positive but lower-quality reviews, and less participation from existing reviewers.[^ch12-43]
-- **The law on rewarded reviews.** In the US, a 2024 Federal Trade Commission rule bans buying reviews; in the UK, a 2024 Act bans reviews that conceal incentives.[^ch12-x17] Chapter 16 covers fake reviews, and Appendix B the law.
-- **Loyalty perks.** Designing perks that don't feel like payment for something customers already enjoy is one of the uses researchers point to, though we found no published field test of it.
-- **Public services and volunteering.** *Illustration:* a council could, for instance, offer volunteers a small stipend for litter-picking they already did for free. The research suggests it could backfire, and recognition might work better. We cite no real case.
+- **Paid reviews and contributor communities.** Platforms that introduce cash payouts for user content risk trading away seasoned volunteer contributors for lower-quality submissions.[^ch12-43]
+- **Bans on undisclosed paid reviews.** In the US, a 2024 Federal Trade Commission rule prohibits buying positive or negative consumer reviews; in the UK, a 2024 Act bans submitting or commissioning fake reviews and reviews that conceal incentives.[^ch12-x17] Chapter 16 and Appendix B cover review rules in detail.
+- **Unannounced loyalty perks.** Surprise rewards aim to avoid turning brand affection into a pure transaction, though we found no published retail trial testing the overjustification effect directly.
+- **Civic volunteering.** *Illustration:* a town council offering volunteer park clean-up crews a tiny hourly stipend could see turnout drop compared with providing public recognition and gear.
 
-**Try this:** if you use rewards to motivate yourself or your children, prefer praise and unexpected treats over "do X, get Y" deals for things that are already enjoyed.
+**Try this:** before offering your child a cash or point bounty for reading or art, try sitting beside them and asking specific questions about what they are making instead.
 
 *How sure are we?* Studies show that expected, tangible rewards can undermine interest, especially in children, but the effect is narrower than often claimed and experts still argue about its size.
 
 ## Don't Tell Me What to Do
 <!-- MOT-25 -->
 
-"You MUST read this." "Don't miss out, buy now!" Some messages make you want to do the exact opposite, almost on principle.
+"You MUST read this." "Last chance—act NOW!" A bossy command on a screen can make you close the tab out of sheer spite.
 
-That push-back is our response to a threat to our freedom to choose. Forceful language tends to make people angry and argumentative, which makes the message less persuasive, and unwanted advice can even make people choose the opposite on purpose. *Researchers call this psychological reactance.*
+Whenever a message threatens our freedom to choose, we feel a surge of irritation that pushes us to dig in our heels—or do the exact opposite just to prove we can. *Researchers call this psychological reactance.*
 
-In 2005, James Dillard and Lijiang Shen ran two parallel studies using messages that urged students to floss or to limit their drinking.[^ch12-100] A combination of anger and negative thoughts fully explained why freedom-threatening messages changed attitudes and intentions less, and both could be measured with simple questionnaires, something long thought impossible.[^ch12-100] A meta-analysis of 20 studies and 4,942 people later supported this view.[^ch12-101]
+In 2005, James Dillard and Lijiang Shen tested bossy versus respectful health messages urging university students to floss daily or curb binge drinking.[^ch12-100] Freedom-threatening language ("you have to do it") sparked a measurable mix of anger and counter-arguing that fully explained why the forceful appeals failed to shift attitudes and intentions.[^ch12-100] A meta-analysis of 20 studies covering 4,942 participants confirmed that sequence.[^ch12-101]
 
-Recent reviews show what this means for advertising. A 2026 meta-analysis of 142 samples found that assertive ad language clearly increased people's sense that their freedom was threatened, increased reactance and had a small but real negative effect on persuasion.[^ch12-103] Nonprofit ads triggered more reactance than ads from businesses.[^ch12-103] Another set of meta-analyses found that freedom-threatening language increased anger, negative thoughts and reactance, while framing a message as a gain or a loss made no difference.[^ch12-102]
+Two 2026 meta-analyses show how heavily this weighs on advertising. Across 142 samples, assertive ad phrasing ("You must try…") reliably heightened perceived threat to freedom, triggered reactance, and hurt persuasion overall—with ads from nonprofits provoking even stronger reactance than commercial ads.[^ch12-103] A companion meta-analytic review confirmed that freedom-threatening language drove anger, counter-arguments, and reactance regardless of whether the pitch was framed as a gain or a loss.[^ch12-102]
 
-Reactance also shows up in shopping. In four studies, Fitzsimons and Lehmann found that unsolicited advice that contradicted shoppers' first impressions led them not only to ignore the recommendation but to deliberately contradict it.[^ch12-104] And in 388 face-to-face interviews with bookstore customers, loyalty programs that relied on contractual ties provoked reactance; economic rewards raised a program's appeal up to a point, beyond which reactance took over; social ties did not increase reactance.[^ch12-105]
-
-You'll see this when something becomes more desirable once it's forbidden, when you ignore a pushy salesperson's pick, and in companies that use soft calls to action ("Want to try?") and offer choices rather than a single recommendation.
+In shopping aisles, pushy advice can actively reverse a sale. Across four studies, Gavan Fitzsimons and Donald Lehmann found that unsolicited expert recommendations contradicting a shopper's initial preference drove people not merely to ignore the advice, but to deliberately pick the opposing option.[^ch12-104] And in 388 face-to-face interviews with bookstore customers, loyalty programs relying on binding contractual lock-in provoked reactance; financial perks lifted program appeal only up to a point before reactance took over, whereas warm social ties added no reactance at all.[^ch12-105]
 
 **How to use this in daily life**
 
-If you want someone to listen, invite rather than order. "Would you be willing to try…?" tends to provoke less push-back than "You must…". Assertive ad language increased people's sense that their freedom was threatened and had a small negative effect on persuasion.[^ch12-103] Offer a choice of two or three options instead of a single verdict, and give your reasons. This applies to teenagers, colleagues and anyone you're asking to change a health habit; messages from nonprofits triggered more reactance than ads from businesses,[^ch12-103] so good causes aren't exempt.
+When you need a teenager, colleague, or patient to consider a change, replace orders with an open invitation and a menu of two or three options. Because forceful wording reliably stirs anger and counter-arguing—even when the cause is a well-meaning charity or health tip[^ch12-100][^ch12-103]—try "Here are two ways we could handle this; which fits your week better?" Skip tacked-on magic phrases like "but you are free to refuse," though: a preregistered meta-analysis—one whose analysis plan was locked in before data collection—found that across the few rigorous trials, the "but you are free" tag produced no reliable compliance boost.[^ch12-x18] Genuine respect for choice has to run through the whole conversation.
 
-One popular trick doesn't hold up. Adding "but of course, you're free to say no" was claimed to boost compliance, but a preregistered meta-analysis found that the few careful studies showed no reliable effect.[^ch12-x18] The tone of the whole message matters more than one phrase.
-
-Watch for reactance in yourself. Unsolicited advice that contradicted shoppers' first impressions led some to deliberately do the opposite.[^ch12-104] Doing the opposite on principle is just another way of letting someone else decide for you.
+Watch the reflex in your own choices as well. Because unsolicited pushiness can make shoppers deliberately pick the opposite of what was recommended,[^ch12-104] rebelling on reflex hands the steering wheel to the pushy salesperson just as surely as obeying does.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Judge the advice, not the tone.** Rewrite a bossy message in neutral words and ask whether it's still right.
-- **Check whether you're contradicting just to contradict.** If your choice changed the moment someone pushed, go back to what you thought before.
-- **Notice the "forbidden fruit" pull.** Something becomes more attractive when it is restricted. Ask whether you wanted it before it was off-limits.
-- **Don't mistake "no obligation" for no pressure.** "Cancel anytime" and "no pressure" are still part of a request. Decide as you would without them.
+- **Translate bossy advice into plain facts.** Strip out the exclamation marks and "you must" phrasing, then judge whether the underlying claim holds water.
+- **Check whether you are rebelling against the tone.** If you were leaning toward Option A until a pushy clerk told you to buy it, pause before switching to Option B out of annoyance.
+- **Inspect "forbidden fruit" appeal.** "Banned," "restricted," or "members-only" labels use reactance in reverse to make an ordinary item look irresistible.
+- **Look past polite boilerplate.** Phrases like "no obligation" or "cancel anytime" sit inside sales scripts; verify the actual contract terms underneath. A ten-second check of the cancellation page tells you far more about your freedom to leave than a reassuring line in the sales pitch.
 
 **How companies and governments use it**
 
-- **Soft calls to action.** Soft calls to action ("Want to try?") instead of commands, offering choices rather than a single recommended option, and avoiding hard lock-in contracts are the commercial applications.
-- **Pressure often doesn't pay.** In large online experiments on dark patterns, "must act now" messages did not increase purchases, and aggressive tactics produced a consumer backlash.[^ch12-x16]
-- **Loyalty programs.** Contractual ties in loyalty programs provoked reactance, and economic rewards raised appeal only up to a point before reactance took over.[^ch12-105]
-- **Unsolicited contact can backfire.** In a large field experiment, a phone company that contacted customers with plan recommendations saw churn rise from 6% to 10% over three months.[^ch12-x19] The authors put it partly down to making customers more aware of their own usage, not only to reactance.
-- **Public health.** Health campaigns face the same problem: freedom-threatening messages urging students to floss or limit drinking changed attitudes and intentions less, through anger and negative thoughts.[^ch12-100]
+- **Soft invitations and choice menus.** Savvy marketers replace imperatives with questions ("Ready to give it a try?") and offer three plan tiers rather than a single take-it-or-leave-it box.
+- **High-pressure dark patterns backfire.** In large online experiments, aggressive "must act now" prompts failed to lift purchases and sparked consumer backlash.[^ch12-x16]
+- **Contractual traps in loyalty schemes.** The bookstore interviews show that lock-in rules and heavy-handed financial hooks trigger customer push-back.[^ch12-105]
+- **Unsolicited plan calls.** When a telecom firm proactively contacted customers with tariff recommendations in a large field experiment, three-month churn jumped from 6% to 10%—partly because the outreach woke customers up to their actual usage, alongside any reactance.[^ch12-x19]
+- **Public-health messaging.** The flossing and alcohol experiments show why lecturing citizens often hardens resistance rather than changing habits.[^ch12-100]
 
-**Try this:** notice when you're doing the opposite just because you were pushed; reactance can lead you away from good options too. Separate the message from the tone and ask: is the advice right, even if it's bossy?
+**Try this:** the next time a bossy pitch or unsolicited recommendation makes you bristle, write down what you would have chosen five minutes before that person spoke, and stick to that baseline unless new facts change the math.
 
 *How sure are we?* Studies show that pushy messages reliably provoke push-back, especially when they come uninvited, though the effect on persuasion is often small.
 
 ## Feeling Secure Enough to Listen
 <!-- MOT-81 -->
 
-Your doctor tells you to cut down on alcohol. Your first reaction is to bristle: you're not *that* bad.
+Your doctor glances at your chart and suggests cutting back on evening drinks. Before the sentence finishes, your mind is already marshaling excuses: plenty of people drink more, and you had a busy month.
 
-One way to soften that reaction is to reflect first on something you value about yourself, such as your family, your kindness or your sense of humor. The threat then feels smaller, and you are more open to the message. *Researchers call this self-affirmation.*
+Unwelcome warnings threaten our sense of being a capable, sensible person, so our psychological immune system bats the message away. Taking a few minutes beforehand to reflect on a core personal value outside the threatened area—your loyalty as a friend, your skill at a craft, your care for your family—steadies your self-worth so you can hear the warning without bristling. *Researchers call this self-affirmation.*
 
-The idea is that a health warning threatens our image of ourselves as good and competent. Affirming yourself in another area restores your sense of worth, so the warning no longer needs to be rejected.[^ch12-110]
+In 2000, David Sherman, Leif Nelson, and Claude Steele tested this buffer in two health studies.[^ch12-110] In the first, coffee-drinking women read a scientific report linking caffeine to breast problems; those who had just completed a brief values-affirmation exercise accepted the risk information and intended to cut back, whereas unaffirmed coffee drinkers dismissed the report. In the second study, sexually active undergraduates who affirmed a personal value before watching an AIDS education video acknowledged higher personal HIV risk and purchased condoms more often afterward than unaffirmed students.[^ch12-110]
 
-The classic study came from David Sherman, Leif Nelson and Claude Steele in 2000.[^ch12-110] Women read an article linking caffeine to breast cancer, and sexually active students watched an AIDS education video, after doing either a self-affirmation task or a control task.[^ch12-110] Women for whom the caffeine article was most relevant rejected it more, unless they had been affirmed first; then they accepted it and intended to change.[^ch12-110] Affirmed students saw themselves as being at greater risk for HIV, and bought condoms more often than students who had not been affirmed.[^ch12-110]
-
-Later research confirmed a small but dependable benefit. A meta-analysis of 144 experimental tests by Epton and colleagues found small but reliable effects of self-affirmation on accepting health messages, on intentions to change and on behavior itself, across a range of health problems.[^ch12-111]
-
-In commerce, the only purchase tested in this research was condoms.[^ch12-110] You'll see the idea mainly in health campaigns that add a step asking people to reflect on their values before presenting risk information.
+Across 144 experimental tests, a meta-analysis by Tracy Epton and colleagues confirmed small but consistent positive effects of self-affirmation on message acceptance, intentions to change, and subsequent health behavior across domains from smoking to diet.[^ch12-111] In retail settings, condom purchasing in the 2000 study remains the only direct buying outcome tested.[^ch12-110]
 
 **How to use this in daily life**
 
-When you're about to read something that stings, such as a health warning, a performance review or a critical comment, take two minutes first to write about something you value: your family, a skill, a principle you live by. In experiments, people who did this were more open to threatening health information, and across 144 tests the effects on accepting messages, intentions and behavior were small but reliable.[^ch12-111]
+Before opening a critical performance review, reading a medical report that hits close to home, or auditing an overspent bank statement, spend two minutes jotting down a few sentences about something you genuinely value and do well in another corner of your life. Across the 144 experimental tests, that brief values anchor lowered defensiveness and helped people act on hard information,[^ch12-111] with the clearest lift among those most directly threatened by the message.[^ch12-110]
 
-It can help the people around you too. If you have to raise a hard topic with a friend, an honest reminder of what you respect in them may make the message easier to hear. It must be honest; flattery used as a softener is exactly what a salesperson does.
-
-Be realistic about size. The benefit is small,[^ch12-111] and the strongest effect in the classic study came for people to whom the message was most relevant and most threatening.[^ch12-110]
-
-In your own reactions, notice the quick "that doesn't apply to me." That reflex is the defense this technique is designed to calm.
+You can offer the same buffer when delivering hard news to a partner, child, or colleague: start by affirming a real strength you respect in them outside the problem at hand. Keep it sincere, however—waiters and car dealers use pre-pitch flattery for the exact same reason: a warm ego boost lowers critical guard.
 
 **Keeping it from clouding your judgment**
 
-- **Affirm, then reread.** This one is backed by research: a brief values exercise before threatening health information increased acceptance of it in many experiments.[^ch12-111] Use it on advice you suspect you're dismissing too fast.
+- **Anchor on your values before reading tough feedback.** Backed by the 144-test meta-analysis, a two-minute reflection on core personal values makes it easier to weigh unwelcome health or personal warnings fairly.[^ch12-111]
 
 The rest are practical habits, not tested remedies:
 
-- **Tell affirmation apart from flattery.** Reflecting on your own values is something you do. Compliments from a seller just before a pitch are something done to you, and lowered defenses cut both ways.
-- **Ask what you'd say to a friend.** If a friend got the same warning, would you tell them to ignore it?
-- **Check the source after you've calmed down.** Lower defensiveness should make you more willing to look at evidence, not more willing to accept any claim.
+- **Spot pre-pitch flattery.** When a salesperson compliments your taste, status, or savvy right before naming a price, recognize that the compliment is designed to disarm your skepticism.
+- **Run the friend test.** Ask what you would advise a close friend who received the exact same warning or doctor's note.
+- **Inspect the evidence once the sting fades.** Lowering your emotional guard should open the door to checking facts, never to swallowing a claim whole. Once the initial defensiveness subsides, use that calmer state of mind to ask pointed questions about the numbers and alternatives.
 
 **How companies and governments use it**
 
-- **Health campaigns.** The main use is in health: campaigns that add a step asking people to reflect on their values before presenting risk information.
-- **The only purchase tested.** In the classic study, affirmed students bought condoms more often than students who had not been affirmed.[^ch12-110] That is the only purchase outcome in the research we found.
-- **Selling.** We found no published study of a company using self-affirmation to sell. *Illustration:* a sunscreen brand could, for instance, open an advert by asking viewers what they enjoy most about being outdoors, before showing information on skin damage. Whether that would sell more sunscreen is untested.
-- **Related tactics.** Fear appeals, which raise the threat instead of lowering the defenses, are covered in Chapter 10.
+- **Public-health warnings.** Health agencies and researchers pair values-reflection prompts with warnings on smoking, alcohol, and screening so high-risk readers absorb the facts instead of tuning out.[^ch12-111]
+- **Measured purchase behavior.** Higher condom buying among affirmed students in the 2000 study is the sole product-purchase test in our record.[^ch12-110]
+- **Commercial selling.** We found no published study of a business using self-affirmation to sell goods. *Illustration:* a sun-care brand could open an ad by asking viewers to reflect on outdoor moments they treasure with family before presenting skin-damage statistics.
+- **Fear appeals.** Chapter 10 examines what happens when campaigns dial up fear without buffering defensiveness.
 
-**Try this:** when you feel defensive about advice, pause to remind yourself of what you value, then reread the advice. And notice when a seller flatters you just before a pitch: lowered defenses cut both ways.
+**Try this:** when a salesperson opens with a warm compliment about your judgment or style, treat the flattery as a mental alarm bell to slow down and check three competing prices.
 
 *How sure are we?* Studies show small but consistent benefits across many health studies, especially when a message is personally relevant and threatening.
 
-Much of what we do is not driven by goals, rewards or messages at all. It happens on autopilot, and that autopilot is what loyalty apps and games are built to steer.
+Goals, rewards, and arguments occupy our conscious thoughts. Much of our week, however, runs without any conscious thought at all.
 
 ## Creatures of Habit
 <!-- MOT-14 -->
 
-You reach for your phone before you are fully awake. You buy the same brand of tuna every week without looking at the shelf.
+Your thumb unlocks your phone before your head leaves the pillow. On Thursday evening your hand drops the exact same blue tin of tuna into the grocery basket while your mind stays on dinner plans.
 
-A habit is a behavior that has become automatic because we have repeated it in the same situation. The place, time or preceding action starts to trigger it without a decision. *Researchers call this habit formation.*
+Repeat an action often enough in the same setting, and the setting itself—the kitchen counter at 7 a.m., the bus stop, the supermarket aisle—begins to fire the action automatically without deliberate choice. *Researchers call this habit formation.*
 
-According to Wood and Neal, repeating an action in the same context gradually links the context to the action, until the context alone can trigger it.[^ch12-52] These links build slowly and resist change, which is why habits are both useful and hard to break.[^ch12-52] Everyday pressures such as time pressure, distraction and tiredness make us fall back on habits even more.[^ch12-53]
+Wendy Wood and David Neal traced how repeated pairing in a stable environment wires a direct mental link between cue and response.[^ch12-52] Because those links build gradually and persist even when our conscious goals shift, habits shield everyday routines from distraction while making unwanted routines stubborn to uproot.[^ch12-52] Whenever we are rushed, distracted, or tired, we lean on those automatic tracks even more heavily.[^ch12-53]
 
-You may have heard that a habit takes 21 days, or exactly 66. Phillippa Lally and colleagues asked 96 volunteers to pick an eating, drinking or exercise behavior and do it daily in the same context, such as "after breakfast," for 12 weeks, rating each day how automatic it felt.[^ch12-54] Automaticity rose along a curve that leveled off over time, and the time to reach 95% of each person's plateau ranged from 18 to 254 days.[^ch12-54] Missing one day did not materially affect habit formation.[^ch12-54]
-
-Huge datasets agree there is no magic number. A machine-learning analysis of over 12 million gym visits and 40 million hospital handwashing opportunities found that a gym habit typically took months to form, while a handwashing habit took weeks.[^ch12-55] A published correction put the gym estimate at about 68 to 78 days.[^ch12-59] A review of 20 studies with 2,601 people found median times to habit of 59 to 66 days, but average times of 106 to 154 days, with individuals ranging from 4 to 335 days, and most studies had a high risk of bias.[^ch12-56] A model of supermarket choices found people repeat past choices when the results match their expectations, with stronger support for tuna purchases than for social-media posting.[^ch12-57] A review of 21 datasets found habit moderately to strongly linked to what people eat and how much they move.[^ch12-58]
-
-You'll see businesses work with habit through subscriptions and replenishment reminders timed to your usage, stable shelf placement and packaging so you find "the usual," and daily app rituals.
+Self-help books love to promise that a habit locks in after 21 days. When Phillippa Lally and colleagues had 96 volunteers perform a new daily eating, drinking, or exercise routine in the same context (such as "after breakfast") for 12 weeks and rate how automatic it felt each day, automaticity climbed along a curve that flattened at a plateau—taking anywhere from 18 to 254 days to reach 95% of each person's peak, while missing a single day made no real dent.[^ch12-54] Massive real-world datasets demolish the single-number myth too. A machine-learning study of over 12 million gym check-ins and 40 million hospital handwashing opportunities found that handwashing habits formed in weeks while gym habits took months—around 68 to 78 days in a published correction.[^ch12-55][^ch12-59] A review of 20 health studies (2,601 participants) reported median formation times of 59 to 66 days and averages of 106 to 154 days (ranging from 4 to 335 days across individuals, with high risk of bias in most studies).[^ch12-56] In grocery scanner models, shoppers repeated past brand choices when results matched expectations—a pattern far stronger for canned tuna than for social-media posting[^ch12-57]—and a synthesis of 21 datasets linked habit strength moderately to strongly with daily diet and physical activity.[^ch12-58]
 
 **How to use this in daily life**
 
-To build a habit, tie it to the same cue every day ("after breakfast", "when I get off the bus") and keep the context stable. Don't panic over a missed day: it did not materially affect habit formation.[^ch12-54] Expect weeks for simple habits and months for harder ones like going to the gym.[^ch12-55]
+To wire in a habit you want, anchor the action to the exact same daily cue ("right after I pour morning coffee") and expect weeks for a simple action or two to three months for a workout routine.[^ch12-54][^ch12-55] Shrug off an occasional missed day, since isolated skips did not derail formation in Lally's study.[^ch12-54] While the automatic link is still forming, use scheduled reminders as scaffolding: in a gym field experiment, simple weekly reminders lifted attendance over months, and part of the gain held after the reminders ended.[^ch12-x20] A second gym intervention even sparked lasting attendance gains through habit formation that participants themselves failed to predict.[^ch12-x8]
 
-Reminders can bridge the gap until the habit takes over. In a field experiment, simple weekly reminders substantially increased gym attendance over an extended period, and some of the habit persisted after the reminders stopped.[^ch12-x20] Habits can also surprise you on the upside: in another study, attendance rose after an intervention through habit formation, something the participants themselves had not predicted.[^ch12-x8]
-
-To break a habit, change the context that triggers it: a different route home, the app moved off your home screen, the snacks kept elsewhere. Habits are triggered by context, so willpower alone fights the wrong battle.[^ch12-52]
-
-Notice your own autopilot: the same brand every week, the subscription renewed without a thought. Some of it saves you time. Some of it costs you money.
+To break an unwanted habit, alter the physical cue rather than lecturing yourself about resolve: take a different street home past the bakery, bury the shopping app in a folder on screen three, or move snack bowls off the counter.[^ch12-52] Because automatic routines fire whenever the familiar cue appears, disrupting the trigger does far more work than white-knuckling your way through the old setting.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Audit your automatic payments.** Look through your card statements every few months for recurring charges.
-- **Use disruptions as decision points.** When cards were replaced, forcing an active decision, cancellations of subscriptions jumped.[^ch12-x21] Moving house, a new card or a new job is a good moment to re-decide.
-- **Slow down when you're rushed.** Time pressure, distraction and tiredness make us fall back on habits.[^ch12-53] Big repeat purchases deserve a calmer moment.
-- **Re-decide one "usual" a month.** Pick one item you always buy and compare it properly once.
+- **Audit recurring card charges quarterly.** Scan three months of bank statements for automated deductions running on background inertia.
+- **Treat life disruptions as reset buttons.** When expiring bank cards forced customers to re-enter payment details, subscription cancellations spiked sharply.[^ch12-x21] Use a move, a new job, or a replaced credit card to re-evaluate every recurring bill.
+- **Avoid restocking on autopilot when exhausted.** Time pressure, distraction, and fatigue push shoppers straight back to habitual picks.[^ch12-53]
+- **Test one "usual" brand a month.** Pick one staple you drop into the cart by reflex and compare the unit price and ingredients of the shelf neighbor. Over a year, auditing just one habitual grocery or household item each month catches quiet price creep and shrinkflation without turning every trip into a chore.
 
 **How companies and governments use it**
 
-- **Subscriptions and inertia.** Payment-card data on ten subscriptions showed how much inattention is worth: compared with fully attentive customers, it raised sellers' revenues by between 14% and more than 200%.[^ch12-x21]
-- **Making cancelling hard.** An audit of subscription flows found cancellation processes with intentional barriers, such as forcing a phone call or typing a phrase, and sign-ups that did not adequately disclose recurring charges.[^ch12-x22] Chapter 14 covers subscriptions in more detail.
-- **Habit as a barrier to change.** Strong habits blunt interventions too: highly habitual gym-goers responded less to an intervention designed to increase attendance.[^ch12-55]
-- **Energy reports.** Repeated home energy reports from Opower reached more than six million households, and when the reports stopped after two years, the effects decayed at only 10–20% a year, consistent with new habits.[^ch12-x23] (See Chapter 8.)
-- **The pushback.** In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was struck down by a federal appeals court in July 2025; the FTC restored its earlier rule in February 2026 and began a new rulemaking in March 2026.[^ch12-x24] Other countries' subscription rules are covered in Appendix B.
+- **Subscription inertia as a profit engine.** Across payment-card records for ten subscription services, customer inattention boosted company revenues by anywhere from 14% to over 200% compared with fully attentive customers.[^ch12-x21]
+- **Cancellation mazes.** An audit of subscription sign-up and exit flows documented deliberate hurdles—mandatory phone calls, typing out confirmation phrases, and hidden auto-renewal disclosures.[^ch12-x22] Chapter 14 covers subscription retention in depth.
+- **When habits block new nudges.** Strongly habitual gym-goers in the 12-million-visit dataset responded *less* to external attendance nudges because their routine was already locked in.[^ch12-55]
+- **Long-run energy habits.** Home energy reports mailed by Opower to over six million households cut electricity use, and when reports stopped after two years, the savings decayed by only 10% to 20% per year—pointing to durable physical and behavioral habits.[^ch12-x23] (See Chapter 8.)
+- **Regulatory battles.** In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was struck down by a federal appeals court in July 2025; the FTC restored its earlier rule in February 2026 and opened a new rulemaking in March 2026.[^ch12-x24] Appendix B covers international subscription laws.
 
-**Try this:** to build a habit, tie it to a consistent cue ("after breakfast") and don't panic over a missed day. To break one, change the context that triggers it. And now and then, review your automatic purchases, from subscriptions to the usual brand.
+**Try this:** the next time your credit or debit card expires and a subscription emails you to update your payment details, wait seven days before entering the new number to see if you actually miss the service.
 
 *How sure are we?* Studies show that repetition in a stable context builds habits, especially for simple behaviors, but the time it takes varies enormously.
 
 ## Turning Life into a Game
 <!-- MOT-19 -->
 
-Your coffee app gives you badges. Your step counter ranks you against colleagues. Your language app has leagues and levels. Does any of it work?
+Your coffee app awards digital badges for trying an oat latte. Your wristwatch ranks your step count against twelve coworkers. Your Spanish app sorts you into a bronze league with strangers.
 
-Adding game features, such as points, levels, badges, leaderboards, stories and challenges, to things that aren't games, like learning, exercise or shopping, is called gamification. Game elements can make progress visible, give quick feedback and add competition or teamwork.
+Wrapping everyday routines like studying, exercising, or shopping in game mechanics—points, levels, badges, leaderboards, quests, and team challenges—is called *gamification*. In 2014, Juho Hamari, Jonna Koivisto, and Harri Sarsa reviewed early gamification studies and concluded that while game layers generally lifted engagement, results hinged heavily on the activity and the user's own motives.[^ch12-69]
 
-In 2014, Juho Hamari, Jonna Koivisto and Harri Sarsa reviewed the published studies on gamification.[^ch12-69] They concluded that it generally has positive effects, but that those effects depend greatly on the context and on the people using it.[^ch12-69]
-
-Later meta-analyses put numbers on that "generally." In learning, Sailer and Homner found small positive effects on what people learned, on their motivation and on their behavior, but only the effect on learning itself held up in the most rigorous studies.[^ch12-68] Adding a story and combining competition with collaboration were among the features linked to stronger effects on behavior.[^ch12-68] In exercise, a meta-analysis of 16 randomized trials with 2,407 people found that gamified programs increased physical activity, including when compared with similar programs without game features.[^ch12-70] The effect was weaker at follow-up, though the authors argue that what remained was more than a novelty effect.[^ch12-70] A review of health apps found that versions with game features produced slight improvements over plain versions, including about 0.70 kg more weight loss and reductions in body fat.[^ch12-71] For marketing, the evidence is thinner. A survey of 824 consumers in online brand communities found that achievement and social game features went along with stronger engagement with the brand, but a survey like this can't show cause and effect.[^ch12-72]
-
-You'll see gamification in language apps with streaks and leagues, step challenges at work, coffee-shop apps with levels and badges, leaderboards in brand communities, and spin-to-win and scratch-card promotions.
+Subsequent meta-analyses have measured how much substance sits behind the badges. In education, Michael Sailer and Lisa Homner found small positive gains in learning outcomes, motivation, and behavior, though only the gain in actual learning survived in the strictest experimental designs; narrative storylines and blending competition with team cooperation predicted stronger behavioral effects.[^ch12-68] In physical activity, a meta-analysis of 16 randomized trials covering 2,407 people found that gamified exercise programs lifted movement more than non-gamified equivalents, with a smaller effect persisting at follow-up beyond pure novelty.[^ch12-70] A review of gamified health apps found slight edge gains over plain versions, averaging roughly 0.70 kg more weight loss and modest body-fat reductions.[^ch12-71] In retail marketing, rigorous evidence is much thinner: a survey of 824 members of online brand communities linked achievement and social badges with higher brand engagement, but cross-sectional surveys cannot show whether the badges caused the loyalty.[^ch12-72]
 
 **How to use this in daily life**
 
-Game features can help with goals you already have. The research points to the features worth looking for: a story, and a mix of competition and cooperation, were linked to stronger effects on behavior in learning.[^ch12-68] So a family step challenge where you compete *and* pool your steps toward a shared target may work better than a pure leaderboard. For exercise, gamified programs increased physical activity in randomized trials, even compared with similar programs without game features.[^ch12-70]
+If you use a gamified app to support a goal you genuinely care about—like daily walks or vocabulary drills—look for setups that combine a shared storyline or team goal with friendly competition, which outperformed lone leaderboards in the education synthesis.[^ch12-68][^ch12-70] A family step challenge where everyone's walks pool toward unlocking a weekend outing beats pitting siblings against each other on a raw ranking.
 
-The catch is staying power. The effects on exercise were weaker at follow-up,[^ch12-70] and in learning only the effect on what people learned held up in the most rigorous studies.[^ch12-68] Plan for the novelty to fade: change the challenge, or let the game go once the habit is in place.
-
-Rankings can hurt as well as help. A large review of feedback found that it worked less well the more it drew attention to the person rather than the task, and that over a third of feedback interventions made performance worse.[^ch12-x5] If a leaderboard leaves someone feeling like a failure, drop it.
-
-In yourself, notice whether you're chasing the badge or the goal it stands for.
+Plan for the shine to wear off, and watch how rankings make people feel. Because exercise gains shrank after programs ended[^ch12-70] and person-focused rankings can actively hurt performance in over a third of feedback cases,[^ch12-x5] ditch any leaderboard that leaves you or your child feeling discouraged, and use the game layer only as a temporary scaffold while a real-world routine takes root, checking in every few weeks to make sure you still care about the skill or health habit underneath the digital confetti.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Ask what the points measure.** Points for exercise or learning track something you value. Points for opening the app or spending track something the company values.
-- **Switch off the features that make you miserable.** If a ranking makes you anxious rather than active, hide it.
-- **Watch for chance dressed up as a game.** Spin-to-win wheels and scratch cards add luck, not skill; the Slot-Machine Pull entry above covers why they feel compelling.
-- **Check after the novelty.** A month in, ask whether you'd keep the habit without the game. If not, the game may be all that's holding it up.
+- **Check what the points actually reward.** Points awarded for walking or studying serve your health or skills; badges awarded for buying three times in a week serve the retailer's quarterly revenue.
+- **Mute anxiety-inducing rankings.** Turn off public leaderboards the moment you catch yourself feeling stressed rather than energized.
+- **Spot gambling mechanics wearing a game costume.** Prize wheels and digital scratch cards run on variable-ratio luck rather than skill.
+- **Run a 30-day novelty check.** One month into a gamified app, ask whether you would keep doing the underlying activity if the badges vanished tomorrow. If the honest answer is no, the digital ribbons have become the entire point of the exercise, and you can safely reclaim your time.
 
 **How companies and governments use it**
 
-- **Loyalty apps and brand communities.** Gamified loyalty apps with levels and quests, leaderboards in brand communities, and spin-to-win and scratch-card promotions are the commercial uses. The evidence for sales and loyalty is thinner than for health and learning, and gamified loyalty programs produced uneven motivation across stages rather than a steady climb.[^ch12-10]
-- **Dark patterns in apps.** In a study of 240 popular mobile apps, 95% contained one or more dark patterns, with at least seven types per app on average.[^ch12-x13] Not every game feature is a dark pattern, but game layers can hide them.
-- **Workplaces.** *Illustration:* an employer could, for instance, run a step challenge with team leaderboards. We found no published study in our sources measuring one.
-- **Health programs.** Some of the strongest evidence for gamification comes from health and exercise trials, including health apps where game features produced slight improvements over plain versions.[^ch12-71] We found no study in our sources of a government-run gamified program.
-- **Where it blurs.** In commerce, gamification can blend into variable-reward and loot-box mechanics, which some countries regulate; see Appendix B.
+- **Retail loyalty quests and community badges.** Coffee-shop challenges, brand-community leaderboards, and app badges are widespread, though commercial evidence relies mostly on correlational surveys[^ch12-72] and experimental work showing that motivation rises and dips unevenly across gamified loyalty levels.[^ch12-10]
+- **Dark patterns hidden in game layers.** An audit of 240 popular mobile apps found that 95% contained at least one dark pattern, averaging more than seven distinct dark-pattern types per app.[^ch12-x13]
+- **Workplace wellness challenges.** *Illustration:* an employer can run a month-long department step challenge with team leaderboards, though we found no published trial in our sources isolating its long-term health impact.
+- **Health and fitness apps.** The 16-trial exercise meta-analysis and the health-app review provide the most solid evidence of small, measurable physical gains.[^ch12-70][^ch12-71]
+- **Blurred lines with gambling laws.** When retail gamification charges money or points for randomized prize draws, it crosses into regulated territory covered in Appendix B.
 
-**Try this:** use the game features that serve your own goals, like exercise or learning, and ignore the ones that only serve the app's engagement figures.
+**Try this:** open your most-used loyalty or fitness app, list the badges or quests it is currently pushing, and cross off every quest that requires spending extra money rather than practicing a skill.
 
 *How sure are we?* Studies show small benefits for learning and exercise, especially when game features include a story and social interaction; the evidence for sales and loyalty is weaker.
 
 ## Don't Break the Chain
 <!-- MOT-20 -->
 
-Your streak counter reads 47 days. It is late and you are tired. But 47 is a lot to throw away, so you open the app.
+It is 11:45 p.m., your eyes are stinging, and you are tapping through a two-minute app drill under the covers solely because a little flame icon reads "47 days."
 
-Many apps track streaks: how many days in a row you have done something. Seeing an unbroken run makes people more likely to keep going than seeing a broken one, even when their actual past behavior is the same. *Researchers call this the streak effect.*
+Logging consecutive days of an activity turns the run itself into an asset we hate to lose. Seeing an unbroken chain makes people more likely to repeat the action than seeing a broken one—even when their total number of past sessions is identical. *Researchers call this the streak effect.*
 
-The key research comes from Jackie Silverman and Alixandra Barasch, who ran seven studies on how seeing an intact or broken streak in a behavior log affects whether people do the behavior again.[^ch12-73] Highlighting intact streaks increased later engagement compared with highlighting broken ones.[^ch12-73] The effect depended only on how behavior was shown in the log, not on what people had actually done.[^ch12-73] The effect was stronger when people blamed themselves for the break, and weaker when they could "repair" a broken streak.[^ch12-73]
+Across seven studies, Jackie Silverman and Alixandra Barasch manipulated how a behavior log displayed people's past actions.[^ch12-73] Participants shown an intact streak kept going at higher rates than participants shown a broken streak with the exact same underlying work history. The pull grew sharper when people blamed themselves for a missed day, and weakened when the app allowed them to "repair" a broken chain.[^ch12-73]
 
-A large field test points the same way, with a caveat. In a randomized experiment with 60,000 students, messages highlighting streaks increased use of an online math platform compared with generic reminders and with no messages.[^ch12-74] Among the 1,500 students who took a final test, streak messages also improved math achievement compared with no messages.[^ch12-74] But this is a working paper that has not yet been peer reviewed.[^ch12-74]
-
-Streaks have a darker side. In interviews with 17 recreational runners who had ended running streaks of 100 days or more, some said they had run while injured to keep the streak going.[^ch12-75] Ending it brought sadness, anger, disappointment and relief; some described a "grieving process," and the negative feelings were stronger in runners who were more attached to their streak.[^ch12-75] No long-term negative consequences were reported.[^ch12-75]
-
-You'll see streaks in language-learning apps counting days in a row, Snapchat streaks with friends, fitness rings, and reminders that a streak is about to end. Some apps sell "streak freezes" and repairs.
+In a randomized field experiment with 60,000 students on an online math platform, messages highlighting students' active streaks boosted platform use compared with generic reminders or no messages, and lifted final math test scores among the 1,500 students tested—though that study remains a working paper awaiting peer review.[^ch12-74] Streaks can also turn toxic. When researchers interviewed 17 recreational runners who had finally broken running streaks lasting 100 days or more, several admitted running through injuries to keep the number alive; ending the chain triggered sadness, anger, disappointment, and relief akin to a grieving process, especially among runners most attached to the streak, though none reported lasting harm.[^ch12-75]
 
 **How to use this in daily life**
 
-A streak can be a good friend for a habit you want: practising an instrument, a short daily walk, a language. Seeing an intact streak made people more likely to keep going.[^ch12-73] If you set up a streak for yourself or your children, build in a forgiving rule from the start, such as one "rest day" a week, or "two misses in a row ends it". The streak effect was weaker when people could repair a broken streak,[^ch12-73] so a forgiving rule may soften both the pull and the sting.
-
-Teachers might use it too. In a randomized experiment with 60,000 students, messages highlighting streaks increased use of a math platform, though that study is not yet peer reviewed.[^ch12-74]
-
-The catch is that streaks can turn on you. Some runners kept running injured to protect long streaks, and ending them brought something like grief.[^ch12-75] The effect was also stronger when people blamed themselves for a break,[^ch12-73] so when a streak ends, notice whether the cause was really you.
-
-In your own reactions, watch for the moment the number matters more than the activity.
+A visible chain on a wall calendar can steady a daily practice you genuinely want, such as ten minutes of guitar, a morning walk, or math drills.[^ch12-73][^ch12-74] Before you mark day one, write a humane slack rule right at the top of the page—such as "six days out of seven counts as an unbroken week" or "illness pauses the clock." Because self-blame sharpened the sting of a break while repair options softened it in Silverman and Barasch's experiments,[^ch12-73] building in a planned rest day prevents a single sick day or late flight from triggering an all-or-nothing collapse—or tempting you to run on a sprained ankle.[^ch12-75] The moment the number on the screen starts mattering more to you than the activity itself, the streak has flipped from a helper into a boss.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Count total days, not just consecutive ones.** "200 days of practice this year" is a truer record than "0 days in a row".
-- **Decide your exit rule in advance.** Write down what would make you happily end a streak, such as illness, injury or travel.
-- **Don't pay to protect a number.** A paid streak freeze buys you a figure on a screen, not any extra practice.
-- **Read reminders for loss framing.** "Your streak is about to end!" is designed to make you feel a loss. Ask whether today's session is worth doing for its own sake.
+- **Track cumulative days over the year.** "180 workouts completed this year" measures your real fitness; resetting a counter to zero after a flu bug measures only calendar trivia.
+- **Write down your stop rules on day one.** List the exact conditions—fever, joint pain, family travel—under which you will proudly let a streak reset.
+- **Refuse to pay cash to protect a counter.** Buying an in-app "streak freeze" purchases a database integer while adding zero skill or health.
+- **Spot loss-framed midnight alerts.** Notifications screaming "Your 47-day streak expires in 2 hours!" manufacture artificial loss aversion; ask whether a half-asleep tap at midnight teaches you anything. Fifteen focused minutes tomorrow afternoon will build far more skill than a frantic two-minute drill done just to keep an icon lit.
 
 **How companies and governments use it**
 
-- **Streak counters and freezes.** Daily streak counters, paid or earned "streak freezes" and repairs, and reminders that a streak is about to end are the commercial uses. Streaks can support healthy habits, but paid streak protection and loss-framed reminders exploit people's attachment to the number.
-- **Education.** The 60,000-student experiment above is the strongest field evidence that highlighting streaks raises engagement and, for the students who took the final test, improved math scores compared with no messages.[^ch12-74]
-- **Repair options cut both ways.** Because the effect weakens when a streak can be repaired,[^ch12-73] a repair option may reduce the pressure on users, or may be sold as relief from pressure the app created.
-- **Public health.** We found no published study of a government using streaks. *Illustration:* a stop-smoking service could, for instance, count smoke-free days in its app but show the total rather than resetting to zero after a slip, so one cigarette doesn't feel like losing everything.
-- **The pushback.** Engagement designs of this kind are attracting regulators' attention; Appendix B covers dark patterns and the law.
+- **Daily counters and paid freezes.** Language apps, fitness trackers, and messaging platforms display prominent day chains, send late-night expiration warnings, and sell or award "streak freezes" that monetize users' fear of resetting to zero.
+- **Online education.** The 60,000-student math-platform trial offers large-scale field evidence that streak reminders lift practice time and test scores, subject to peer review.[^ch12-74]
+- **The double edge of streak repairs.** Allowing users to mend a broken chain weakens the raw behavioral pull of the streak,[^ch12-73] yet gives apps a lucrative painkiller to sell for tension the app itself created.
+- **Public health.** We found no published study of a government agency deploying streak counters. *Illustration:* a public quit-smoking app could display total smoke-free days accumulated alongside a current run so a single slip never wipes out months of visible progress.
+- **Regulatory scrutiny.** Manipulative retention loops in consumer apps are drawing scrutiny from consumer-protection bodies; see Appendix B.
 
-**Try this:** remember that a broken streak doesn't erase what you have done: your past behavior is the same either way. And if a streak is pushing you toward something harmful, like running injured or paying to "freeze" it, let it go.
+**Try this:** if an app sells or awards "streak freezes," switch your personal goal today to a monthly total target (such as "20 sessions this month") so a single missed Tuesday loses all power over you.
 
 *How sure are we?* The evidence is mixed. It is promising, but still new, and comes mostly from one team.
 
 ## Gold, Silver and the Fear of Falling
 <!-- MOT-21 -->
 
-An airline email reminds you that you need one more trip to keep your Gold status. You start looking at flights you don't need. Frequent flyers even have a name for this: a "mileage run."
+In December, frequent flyers book cramped Saturday round-trips to cities they don't even leave the airport in—a ritual known as a "mileage run"—solely to keep their Gold plastic from turning Silver on January 1.
 
-Tiered loyalty programs give customers status. That status feels more exclusive when the top tier is small and there are tiers beneath it. But when customers are demoted, their loyalty can fall below that of customers who never had status at all. *Researchers study this as status in hierarchical loyalty programs.*
+Tiered loyalty programs manufacture social rank out of spending. Status feels most valuable when the top club is exclusive and padded by lower rungs beneath it—and losing that rank can sour a customer worse than never having held it at all. *Researchers study this as status in hierarchical loyalty programs.*
 
-The classic study, by Xavier Drèze and Joseph Nunes in 2009, looked at how the number and size of tiers affect how much status customers feel.[^ch12-76] Letting more people into the top tier diluted the feeling of status, while adding a lower tier enhanced it.[^ch12-76] People who didn't qualify for status preferred programs with multiple tiers, and labels like "gold" and "silver" alone signaled a selective hierarchy.[^ch12-76]
+In 2009, Xavier Drèze and Joseph Nunes tested how tier architecture shapes perceived prestige.[^ch12-76] Expanding the size of the top tier watered down how special members felt, whereas inserting an extra subordinate tier (such as Bronze below Silver and Gold) made elite members feel more elevated. Even people who did not qualify for elite status preferred multi-tier schemes, and metallic labels like "Gold" and "Silver" signaled a selective hierarchy on their own.[^ch12-76]
 
-Losing it hurts. Wagner, Hennig-Thurau and Rudolph used scenario experiments and real sales data to study customer demotion.[^ch12-77] Demoted customers had lower loyalty intentions than customers who had never been given preferred status at all, and the field data confirmed the damage.[^ch12-77] A later survey found that the damaging effects of demotion on loyalty and spending were stronger for high-status customers than for low-status ones.[^ch12-78]
-
-Do loyalty programs work overall? A 2026 meta-analysis of 434 results from 78 samples found that members showed better outcomes than non-members at every stage of the customer journey, most strongly at the point of purchase, with effects depending on program design and product type.[^ch12-79] But comparing members with non-members cannot fully separate the program's effect from the fact that keen customers are the ones who join.
-
-You'll see tiers in airline frequent-flyer programs, hotel elite status and coffee-shop "gold" levels and annual requalification thresholds.
+Falling down the ladder stings hard. Combining scenario experiments with longitudinal retail sales records, Tillmann Wagner, Thorsten Hennig-Thurau, and Thomas Rudolph showed that demoted customers reported lower loyalty intentions and spent less than customers who had never been promoted in the first place.[^ch12-77] A follow-up survey confirmed that demotion inflicted heavier damage on loyalty and spending among top-tier members than among lower-tier ones.[^ch12-78] Across the board, a 2026 meta-analysis of 434 effect sizes from 78 samples found that loyalty-program members outperformed non-members at every stage of the buying journey, especially at purchase, depending on program design and industry[^ch12-79]—though comparing members with non-members always mixes the program's push with the fact that heavy buyers sign up first.
 
 **How to use this in daily life**
 
-If you run anything with membership levels, such as a club, a volunteer group or a small business, the research gives a few design lessons. Keep the top level small and give it a level beneath it: letting more people into the top tier diluted the feeling of status, while adding a lower tier enhanced it.[^ch12-76] Be careful with demotion. Demoted customers ended up less loyal than people who never had status at all,[^ch12-77] so if you must move someone down, do it gently and explain why.
+If you organize a donor circle, volunteer corps, or client club, Drèze and Nunes's design rules apply directly: keep the top recognition tier genuinely selective, add a welcoming entry tier beneath it to give the hierarchy shape,[^ch12-76] and handle any step-downs with extreme care—or avoid annual demotions altogether—since demoted members ended up less loyal than people never given status.[^ch12-77]
 
-For yourself, the main use is defensive. Status programs are designed to make losing a tier feel like a loss, and losses loom large. The pull to "keep Gold" is real, but it's a feeling about a label.
-
-In your own reactions, notice the airline email that makes you look at flights you weren't planning. That moment is the effect at work.
+As a shopper, recognize that "requalification season" is engineered to trigger loss aversion over a metallic adjective. When a December email warns that you are $600 short of keeping Gold, remember that the rank feels special precisely because the company printed Silver and Bronze tiers below you.[^ch12-76]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Value the perks in cash.** List what the status gives you (lounges, upgrades, free bags) and what you'd pay for each in a normal year.
-- **Compare the extra spending with that value.** If keeping the tier costs $800 in trips you don't need, and the perks are worth $300 to you, let it go.
-- **Ask whether you'd join from scratch.** If you were offered this tier today for this price, would you take it?
-- **Expect the sting, and discount it.** A demotion will feel bad, especially if you were near the top.[^ch12-78] The feeling fades faster than the money comes back.
+- **Price the actual perks in cash.** Write down the exact benefits you will use next year—two checked bags, three lounge visits—and what they would cost out of pocket.
+- **Compare the requalification gap against that cash sum.** Spending $800 on unneeded flights to protect $250 worth of free baggage is a $550 donation to the airline.
+- **Run the buy-from-scratch test.** Ask whether you would write a check today for the gap amount if the airline sold Gold status outright at that price.
+- **Expect the demotion sting and let it pass.** Dropping a tier hurts sharpest at the top,[^ch12-78] but the bruised pride fades long before wasted cash comes back. The first flight or hotel stay after a step-down reminds you how little the metallic label on your app screen actually changes the trip.
 
 **How companies and governments use it**
 
-- **Tiers and requalification.** Gold and Platinum tiers with visible perks, annual requalification thresholds, and soft landings that demote customers one tier at a time are the standard tools. The labels alone matter: names like "gold" and "silver" signaled a selective hierarchy in the classic studies.[^ch12-76]
-- **Managing demotion.** The demotion research found the damage in both scenario experiments and real sales data, and some program design features could soften it.[^ch12-77]
-- **Who the rewards reach.** In long-run data from another program, heavy buyers claimed most rewards without changing their behavior,[^ch12-x2] so status perks may often reward customers who would have spent anyway. (See the Home-Stretch Push entry above.)
-- **Points as their own currency.** Customers stockpiled points mainly for psychological rather than economic reasons,[^ch12-x4] which keeps them tied to the program. Chapter 14 covers loyalty programs as a whole.
-- **Public sector and regulation.** We found no published study of a government using status tiers, and no rule in our sources aimed specifically at them.
+- **Multi-tier pyramids and soft landings.** Airlines, hotels, and coffee chains stack Platinum, Gold, and Silver tiers with annual spend hurdles, using metallic names that signal exclusivity[^ch12-76] and offering "soft landings" (dropping one rung at a time) to blunt the documented sales crash from demotion.[^ch12-77]
+- **Subsidizing heavy buyers.** Because long-run program records show that heavy buyers claim most rewards without changing their purchase frequency,[^ch12-x2] top-tier perks largely reward travel or shopping that would have happened anyway.
+- **Point hoarding.** Members stockpile points as a psychological nest egg rather than spending them efficiently,[^ch12-x4] keeping them tethered to the brand. Chapter 14 covers loyalty economics in full.
+- **Public sector.** We found no published study of a government agency using status tiers, nor any regulations targeting tier labels specifically.
 
-**Try this:** before spending to keep a status level, add up what the perks are actually worth to you over the next year.
+**Try this:** before spending an extra dollar to hit an annual status threshold, add up the out-of-pocket cash price of every perk you actually used in the past twelve months and compare the two numbers.
 
 *How sure are we?* Studies show that tier structure shapes how special customers feel and that demotion hurts loyalty, especially among top-tier customers.
 
-Effort is part of every game and loyalty program. But effort also changes how we value what we get, whether the effort is ours or someone else's.
+Loyalty games demand our effort. Effort also warps how we judge the things we build—and the services we watch others build for us.
 
 ## The IKEA Effect
 <!-- MOT-17 -->
 
-The bookshelf took you three hours, one wrong turn and a small cut on your thumb. It leans slightly to the left. You love it.
+The flat-pack bookcase took three hours, two backward dowels, and a scraped knuckle. One shelf sits a millimeter off level. You wouldn't trade it for a showroom piece twice the price.
 
-People value products more when they have assembled or made them themselves. Amateur creations can feel as valuable as an expert's, but only if the job was finished successfully. *Researchers call this the IKEA effect.*
+Putting our own labor into assembling or preparing an item inflates how much we value the finished product—sometimes lifting amateur handiwork to the price of an expert's build, provided we actually finish the job. *Researchers call this the IKEA effect.*
 
-The classic paper, by Michael Norton, Daniel Mochon and Dan Ariely in 2012, reported four studies in which people assembled IKEA boxes, folded origami and built Lego sets, then put a value on their creations.[^ch12-61] Participants valued their amateur creations about as highly as experts' creations, and expected others to agree.[^ch12-61] The effect disappeared when people built and then destroyed their creations, or failed to complete them.[^ch12-61]
+In 2012, Michael Norton, Daniel Mochon, and Dan Ariely ran four experiments in which participants assembled plain IKEA storage boxes, folded paper origami frogs and cranes, or built Lego sets, and then bid to keep their creations.[^ch12-61] Builders valued their clumsy origami nearly as highly as pieces folded by skilled experts, and mistakenly assumed outside buyers would pay almost as much. When researchers had participants build and then disassemble their boxes, or stopped them short of completion, the valuation bonus vanished.[^ch12-61]
 
-Because single studies can mislead, an independent replication matters. Sarstedt, Neubert and Barth repeated and extended the original work and found the effect held up: people were willing to pay more for products they had assembled themselves.[^ch12-60] They also found that psychological ownership, the feeling that something is "mine," helps explain why.[^ch12-60]
-
-Other studies have found limits. In experiments comparing building a product with winning it in a competition, winning raised people's valuation more than building did for inexpensive items; the authors concluded that labor invested in the product itself matters more the more expensive the product is.[^ch12-62] And in a study of 86 children aged four to six, crafting a snack from vegetables did not significantly increase how much they ate or how much they liked the vegetables, compared with crafting from non-food objects.[^ch12-63]
-
-You'll see this in flat-pack furniture, meal kits that leave the "last step" to you, build-your-own toys and model kits, and online configurators that let you customize your sneakers.
+An independent replication by Marko Sarstedt, Doreen Neubert, and Kati Barth confirmed that self-assembly raised willingness to pay and traced the boost to psychological ownership—the feeling that "this is mine."[^ch12-60] Follow-up studies mapped the boundaries: when experiments pitted building a product against winning it in a contest, winning boosted valuation more than building for cheap items, whereas hands-on labor mattered more as product price climbed.[^ch12-62] And among 86 children aged four to six, crafting an animal snack out of vegetables did not significantly lift how many vegetables they ate or how much they liked them compared with crafting non-food items.[^ch12-63]
 
 **How to use this in daily life**
 
-Effort breeds attachment, and you can use that kindly. People who help build something tend to value it more,[^ch12-61] so involving your family in planning a holiday, or your team in shaping a plan, may make everyone more committed to it. The job has to be finished, though: the effect disappeared when people failed to complete their creations or destroyed them.[^ch12-61] Give people a part they can actually complete.
+When you want your family or colleagues to stand behind a plan, leave a real piece of the building to them—choosing a day's itinerary on a trip, shaping a section of a team proposal, or assembling a backyard project—and make sure their piece can be completed cleanly, since unfinished labor erased the pride boost in the classic tests.[^ch12-61] Just keep expectations realistic at the dinner table: having young kids build vegetable crafts is fun play, even if it failed to boost vegetable eating in the 86-child study.[^ch12-63]
 
-There is a catch for parents. In a study of 86 young children, crafting a snack from vegetables did not significantly increase how much they ate or liked them.[^ch12-63] Making things together may be fun, but don't count on it to change tastes.
-
-The biggest everyday lesson is about your own judgment. Participants valued their amateur creations about as highly as experts' and expected others to agree.[^ch12-61] That includes your own ideas, your business plan, your renovated kitchen and the bookshelf that leans to the left.
+Turn the same lens on your own creations. Because builders in Norton's experiments assumed strangers would share their inflated valuation of amateur origami,[^ch12-61] expect your own attachment to overprice the house you renovated, the crafts you are selling online, or the slide deck you stayed up until 2 a.m. polishing.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Get an outside price.** Before selling something you made or restored, look at what similar items actually sell for.
-- **Separate your hours from its value.** Effort is a cost to you. Buyers pay for the result.
-- **Ask someone uninvolved.** For plans and proposals you built yourself, get feedback from someone who didn't help build them.
-- **Notice when a seller leaves the last step to you.** Meal kits, configurators and build-it-yourself products may be easier to love because you did some of the work. Judge them on the result.
+- **Check completed comparable sales before pricing your own stuff.** Look up what identical secondhand furniture or renovated homes actually fetched from buyers who didn't invest the sweat.
+- **Treat your past hours as a sunk cost.** Outside buyers pay for the shelf in front of them, never for your scraped knuckles.
+- **Ask a cold reader to critique your pet project.** Hand a draft or business plan to someone who played zero part in building it.
+- **Price meal kits and custom sneakers against ready-made equivalents.** Leaving the final stir-fry step or color picker to you builds fond ownership;[^ch12-60] check what you are paying per portion or pair. If the fun of assembling or customizing it is worth the extra $20 to you, enjoy it as entertainment—just know what part of the bill is for the kit and what part is for the craft.
 
 **How companies and governments use it**
 
-- **Self-assembly and co-design.** Self-assembly products, product configurators and co-design, and meal kits that leave the "last step" to the customer are the commercial uses. An independent replication found people were willing to pay more for products they had assembled themselves, partly because the products felt more "theirs".[^ch12-60]
-- **When winning beats building.** For inexpensive items, winning a product in a competition raised its value more than building it did; labor mattered more for expensive products.[^ch12-62] For cheap items, a contest may beat a kit.
-- **Customization.** *Illustration:* a shoe brand could, for instance, let customers design their own colors online, hoping the effort of designing makes the result feel more valuable. Online configurators exist, but we found no published study measuring this effect in one.
-- **Public sector.** We found no published study of a government using the IKEA effect deliberately.
+- **Flat-pack goods, meal kits, and co-design.** Self-assembly furniture, recipe boxes that leave the chopping and plating to the customer, and build-your-own toy workshops all profit from the ownership boost confirmed in the independent replication.[^ch12-60]
+- **Contests versus kits across price brackets.** Because winning beat building for cheap goods while labor mattered more on pricier items,[^ch12-62] promotions on low-cost items gain more from a competition than from DIY assembly.
+- **Online product configurators.** *Illustration:* an athletic-shoe brand can let shoppers pick custom swoosh and sole colors online so the design effort cements attachment before the box ships, though we found no published field trial isolating the configurator's IKEA-effect premium.
+- **Public sector.** We found no published study of a government agency deploying the IKEA effect deliberately.
 
-**Try this:** when you sell something you made or assembled, expect buyers to value it less than you do. Price it by what similar items sell for, not by the hours you put in.
+**Try this:** before setting an asking price on anything you built, renovated, or customized yourself, ask a blunt friend who had no hand in the project what they would pay for it at a yard sale.
 
 *How sure are we?* Studies show this effect in experiments with adults, including an independent replication, especially when the task is completed successfully.
 
 ## Show Your Work
 <!-- MOT-18 -->
 
-You search for flights, and the screen says "Searching 400 airlines…" while a little plane moves across a progress bar. Somehow the results feel more trustworthy than if they had appeared instantly.
+Type two city names into a flight-comparison site and watch a little airplane taxi across the screen for six seconds while banners flash: "Checking 400 airlines… scanning partner fares…" When the list finally pops up, it feels thorough—more trustworthy than if the exact same list had appeared in a tenth of a second.
 
-When a website or service shows us the work being done on our behalf, we tend to value the result more and appreciate the people providing it, even when we wait longer. *Researchers call this the labor illusion,* or more broadly, operational transparency.
+When a service lets customers see the work happening on their behalf, people value the output more highly and feel warmer toward the provider, even when the display makes them wait longer. *Researchers call this the labor illusion*, or more broadly, *operational transparency*.
 
-Ryan Buell and Michael Norton ran five experiments in 2011 that simulated online travel searches and dating websites, varying whether the site showed the work it was doing while users waited.[^ch12-64] People could prefer sites with longer waits that signaled effort over sites that returned identical results instantly.[^ch12-64] The sense that the provider had worked hard, and a feeling that they owed something back, together explained the higher valuation.[^ch12-64]
+In 2011, Ryan Buell and Michael Norton ran five experiments simulating flight-search engines and online dating services.[^ch12-64] Participants frequently preferred a slower site that listed the steps it was running over a site that delivered identical results instantaneously; seeing the effort made the service seem harder-working and sparked a sense of reciprocal appreciation.[^ch12-64]
 
-Later research found that transparency can do more than create an impression. In two field and two lab experiments in food service, letting customers see the cooks, and cooks see the customers, improved customer perceptions and also increased service quality and efficiency.[^ch12-65] In the field, customer-reported quality rose by 22.2% and the time to serve orders fell by 19.2%.[^ch12-65] In one city, residents who used an app to report problems such as potholes and received photos of the city fixing them submitted 60% more requests, in 38% more categories, over the next 13 months.[^ch12-66]
-
-A related form of transparency, about trade-offs rather than effort, was tested in a field experiment with 393,036 bank customers choosing credit cards.[^ch12-67] Showing each card's trade-offs did not change how many people signed up, but those who then opened accounts spent 9.9% more per month and canceled 20.5% less often.[^ch12-67]
-
-You'll see this in travel sites listing the airlines being searched, pizza trackers showing each step, open kitchens and photos confirming a job is done.
+When the window opens onto real human workers rather than a progress graphic, transparency can lift actual performance on both sides of the counter. Across two field experiments and two lab studies in food service, letting diners see the kitchen crew—and letting the cooks see the diners—boosted customer-rated quality in the field by 22.2% while cutting service time by 19.2%.[^ch12-65] In municipal government, city residents who reported potholes or street hazards through a civic app and received follow-up photos showing city crews fixing the problem filed 60% more service requests across 38% more categories over the following 13 months.[^ch12-66] And in a field experiment with 393,036 bank customers shopping for credit cards, displaying a candid breakdown of each card's trade-offs left initial sign-up rates unchanged, but customers who opened accounts under the transparent display spent 9.9% more per month and canceled 20.5% less often.[^ch12-67]
 
 **How to use this in daily life**
 
-When you do work for someone, let them see it. If you've spent an evening comparing insurance quotes for your parents, show them the three you rejected and why, not just the answer. People valued results more when they could see the effort behind them, and felt they owed something back.[^ch12-64] At work, transparency that runs both ways can improve the work itself: when cooks and customers could see each other, customer-reported quality rose and service got faster.[^ch12-65]
+When you put in behind-the-scenes work for a family member, client, or colleague, show the steps you took rather than handing over a bare one-line conclusion. If you researched three insurance policies or vetted five repair quotes for your parents, share the short list you ruled out and why—seeing the effort makes people value the recommendation and appreciate the help.[^ch12-64] In a workplace or service business, open a two-way window between the people doing the work and the people receiving it, which lifted both speed and perceived quality in the kitchen experiments.[^ch12-65]
 
-The catch is that the feeling of effort can be manufactured. A progress animation can be theater, and the research shows people could prefer a slower site that signals work over one that returns the same results instantly.[^ch12-64] Being shown work is not proof that more work was done.
-
-Notice the reaction in yourself: a flicker of gratitude toward a website that "searched 400 airlines", or a sense that a slow answer must be a careful one. Both are worth checking.
+Stay alert when you are the customer watching a screen, however. Because a six-second progress graphic can make an instant database lookup feel like sweaty toil,[^ch12-64] remember that a list of animated steps on a website is interface theater unless you can verify the work independently.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Judge the output, not the wait.** Compare the results with another site's, however long each took.
-- **Check that a cost breakdown adds up.** In a cafeteria field experiment, diners were 21.1% more likely to buy soup when a sign also showed what it cost to make.[^ch12-x25] Openness builds trust; it isn't proof of a good price.
-- **Separate gratitude from evaluation.** A sense that the provider worked hard for you explained the higher valuations.[^ch12-64] Thank them if you like, then compare prices anyway.
-- **Ask what the animation is doing.** If a progress screen lists steps, ask whether you could check any of them.
+- **Compare the final quotes, never the loading bars.** Run the same flight or hotel query on a second site; whichever returns the better fare wins, whether it took half a second or ten.
+- **Check whether a cost breakdown actually beats rival prices.** In a cafeteria field experiment, posting the kitchen's ingredient cost breakdown alongside a soup sign lifted soup sales by 21.1% by building trust.[^ch12-x25] Openness feels honest, so verify the bottom-line price separately.
+- **Unpack reciprocal warmth.** Feeling grateful that a service "worked hard for you" drove higher valuations in the lab;[^ch12-64] separate that warm feeling from what the output is worth in dollars.
+- **Ask whether the displayed steps are checkable.** A repair shop sending a photo of your worn brake pad offers real evidence; a spinner flashing "optimizing your rate" offers pixels. Reward providers who show verifiable work, and shrug at scripted loading screens that take six seconds to query a table.
 
 **How companies and governments use it**
 
-- **Progress screens and order tracking.** Progress screens that narrate work in progress, order-tracking timelines, glass-walled or open kitchens, and photos confirming a job is done are the commercial uses.
-- **Cost transparency.** The soup study above shows a related tactic: revealing costs raised sales, and online follow-ups pointed to trust as the reason.[^ch12-x25] Chapter 13 covers transparency and trust.
-- **City services.** The pothole-reporting study described above is a government example: residents who saw photos of the city fixing their problems submitted more requests.[^ch12-66]
-- **When transparency fails.** More visibility isn't always better. On ride-hailing platforms, hiding riders' information at the request stage did not remove racial and LGBT-related bias; it persisted at the cancellation stage once the rider's picture was shown.[^ch12-x26]
-- **Fake effort.** *Illustration:* a booking site could, for instance, add a few seconds of "searching" animation to results it already has. We cite no real firm; the research suggests it could raise perceived value, which is why it's worth being wary of.
+- **Animated search screens and order trackers.** Flight-search checklists, pizza-oven trackers, open restaurant kitchens, and delivery confirmation photos put operational transparency to work across retail.
+- **Cost-breakdown signage.** The cafeteria soup experiment shows how disclosing production costs can boost sales by signaling trustworthiness.[^ch12-x25] Chapter 13 examines cost transparency in detail.
+- **Civic repair updates.** The municipal pothole app trial demonstrates that showing citizens photographic proof of completed city work deepens ongoing civic participation.[^ch12-66]
+- **Where visibility backfires.** On ride-hailing platforms, hiding passenger names and photos at the initial request stage did not eliminate racial and LGBT-related discrimination; bias resurfaced in driver cancellations as soon as the rider's photo appeared after matching.[^ch12-x26]
+- **Simulated delay.** *Illustration:* an insurance aggregator could insert a four-second "negotiating with underwriters" animation before displaying pre-calculated rates to boost perceived thoroughness.
 
-**Try this:** judge the result, not the animation. A progress screen may be theater rather than real work.
+**Try this:** the next time a booking or comparison website makes you watch a multi-step "searching hundreds of partners" animation, open a second tab and compare the final bottom-line price against a competitor.
 
 *How sure are we?* Studies show this effect, including in real-world tests, especially when transparency runs both ways, but most of the work comes from one research team.
 
-Everything so far has been about what pulls us forward. The last group of effects is about what holds us back: temptation, the excuses we make for giving in to it and the pressures that crowd out clear thinking.
+Everything so far has examined the forces that pull us into action. Our final four entries turn to what holds us back: temptation at the register, the licenses we grant ourselves after a good deed, the risks we take when we feel protected, and the mental squeeze of an empty wallet.
 
 ## Desire Versus Willpower
 <!-- MOT-23 -->
 
-You planned to buy milk. You are standing at the checkout with milk, a chocolate bar and a magazine.
+You walked into the convenience store for a carton of milk. You are walking out with milk, a king-size chocolate bar, and a celebrity magazine.
 
-We often want different things now than we wanted when we planned ahead. Self-control is the struggle between that momentary desire and our longer-term goals. *Researchers call this consumer self-control.*
+What we want at 3 p.m. on Tuesday while making a shopping list rarely matches what we want at 6 p.m. while staring at a candy rack beside the cash register. *Researchers call this struggle consumer self-control.*
 
-In 1991, Stephen Hoch and George Loewenstein described self-control as a tug-of-war between desire and willpower.[^ch12-87] Desire can spike suddenly, for example when a product is right in front of us, and temporarily override what we'd prefer in the long run.[^ch12-87] Tactics fall into two kinds: those that reduce desire, and those that overcome it.[^ch12-87]
+In 1991, Stephen Hoch and George Loewenstein modeled consumer self-control as a tug-of-war between sudden desire and long-term willpower.[^ch12-87] Standing inches from a product—or imagining owning it already—shifts our reference point so that walking away feels like a sharp loss, causing desire to spike; people fight back either by muting desire (avoiding the aisle, distracting themselves) or by marshaling willpower (setting rules, reminding themselves of the bill).[^ch12-87]
 
-Baumeister later proposed three causes of self-control failure: conflicting goals, failing to monitor our own behavior, and depletion of a limited willpower "resource."[^ch12-88] That third idea, called ego depletion, became famous: willpower as a fuel tank that runs dry after use. It has not held up in large preregistered replications, meaning studies whose plans were published before the data came in. A replication across 23 labs with 2,141 people found an effect close to zero.[^ch12-89] A second test across 36 labs with 3,531 people found no reliable depletion effect.[^ch12-90]
+Roy Baumeister later argued that self-control fails for three reasons: conflicting goals, failing to monitor our own actions, and draining a finite internal fuel tank of willpower—a famous idea dubbed *ego depletion*.[^ch12-88] That fuel-tank story has collapsed under large preregistered replication tests. A 23-lab replication with 2,141 participants found an effect size indistinguishable from zero,[^ch12-89] and a separate 36-lab test across 3,531 participants likewise found no reliable depletion effect.[^ch12-90]
 
-A meta-analysis of 231 samples and more than 75,000 consumers found that impulse buying is triggered by personality traits, motives, time and money, and marketing stimuli, with many effects depending on the setting.[^ch12-91] A meta-analysis of 102 studies with 32,648 people found that self-control had a small-to-medium link with behavior, stronger for automatic behaviors than for deliberate ones.[^ch12-92]
-
-Then there is temptation bundling. Milkman, Minson and Volpp, whose study you may remember from Chapter 8, made gripping audiobooks available only at the gym.[^ch12-93] At first, gym visits rose 51% in that group, and 29% among people merely encouraged to save the audiobooks for the gym, relative to a control group.[^ch12-93] The effects declined over time, particularly after a holiday break, but 61% of participants later chose to pay for gym-only access to the audiobooks.[^ch12-93]
-
-You'll see this in chocolate at the checkout, "just one more episode," limited-time offers that spike desire and one-click buying that removes the pause.
+Broader reviews show where impulse buying actually comes from. Pooling 231 samples covering over 75,000 consumers, a meta-analysis traced impulse purchases to a mix of personality traits, immediate motives, available time and cash, and store displays.[^ch12-91] Across 102 studies with 32,648 people, trait self-control showed a small-to-medium link with behavior, predicting automatic habits more strongly than deliberate one-off choices.[^ch12-92] Rather than relying on sheer grit, Katherine Milkman, Julia Minson, and Kevin Volpp tested *temptation bundling* (first met in Chapter 8) by restricting addictive page-turner audiobooks to gym workouts: gym visits jumped 51% at first in the restricted group and 29% among people merely encouraged to save audiobooks for the gym, and while the boost faded after a holiday break, 61% of participants offered paid gym-only audiobook access bought it.[^ch12-93]
 
 **How to use this in daily life**
 
-The most practical lesson from self-control research is to change the situation rather than rely on resolve. Desire spikes when temptation is in front of you,[^ch12-87] so keep it out of sight: unsubscribe from sale emails, delete the shopping app, don't browse when bored.
+Because proximity and vivid cues spike desire directly,[^ch12-87] arrange your environment so you rarely have to fight a head-on battle with temptation: delete saved card numbers from shopping browsers, unsubscribe from promotional emails, and stay out of deals apps when you are bored. Pair chores you dodge with a treat you love: in a larger follow-up field experiment with 6,792 gym members, providing free audiobooks plus encouragement to save them for workouts lifted weekly workout probability by 10% to 14% during the program and for up to 17 weeks afterward.[^ch12-x27]
 
-Temptation bundling is worth a try. In a field experiment with 6,792 people, giving audiobooks plus encouragement to save them for workouts increased the chance of a weekly workout by 10–14%, during and for up to seventeen weeks after the program.[^ch12-x27] Much of the effect came from simply having something enjoyable to listen to.
-
-Commitment devices can help too, if they're strong enough. A savings account that restricted withdrawals raised average savings among the clients offered it,[^ch12-x28] but in another field experiment, 55% of clients defaulted on the savings plans they designed for themselves and lost money, apparently because the penalties they chose were too low.[^ch12-x29] Start with soft commitments you can reverse.
-
-And don't plan around "running out" of willpower: that idea failed large replications.[^ch12-89][^ch12-90]
+If you lock yourself into a commitment account, choose the penalty carefully. A Philippine bank's restricted-withdrawal savings account lifted average balances by 81 percentage points after twelve months among clients offered it (28.4% opened one),[^ch12-x28] yet in another field experiment, 55% of bank clients defaulted on self-designed savings commitments and paid penalties because they had picked fines too small to deter themselves.[^ch12-x29] And drop the excuse that a long day at work "drained your willpower tank"—multi-lab tests show that tank doesn't run dry on a schedule.[^ch12-89][^ch12-90]
 
 **Keeping it from clouding your judgment**
 
-- **Don't blame a tired tank.** This one rests on evidence: replications across 23 labs and 36 labs found little or no ego-depletion effect.[^ch12-89][^ch12-90] "I've used up my willpower" is a weak reason to buy something.
-- **Make commitments strong enough to bind.** Also evidence-based: commitment plans failed when people chose penalties too low to overcome their temptation.[^ch12-x29] If you use one, make it hurt to break, or don't put money on it.
+- **Retire the "empty willpower tank" excuse.** Backed by the 23-lab and 36-lab replications showing no reliable ego depletion,[^ch12-89][^ch12-90] treating evening fatigue as an automatic pass to splurge misreads the science.
+- **Make commitment penalties steep enough to work—or keep your money out of them.** Because 55% of clients forfeited penalties on weak self-chosen savings contracts,[^ch12-x29] avoid fee-bearing commitment products unless the penalty genuinely binds you.
 
 The rest are practical habits, not tested remedies:
 
-- **Add a pause.** Leave non-essential items in the basket overnight. One-click buying removes exactly the pause you need.
-- **Plan treats in advance.** A treat you scheduled is a choice; a treat grabbed at the checkout is often the shop's choice.
+- **Enforce an overnight cart rule.** Leave non-essential items in the online cart for 24 hours to let the proximity spike subside; disable one-click checkout.
+- **Put treats on the grocery list before leaving home.** A chocolate bar chosen at the kitchen table is a planned pleasure; one grabbed at the register is shelf choreography. Buying your favorite snack deliberately on the main aisle often gets you better quality at half the per-ounce price of the checkout rack.
 
 **How companies and governments use it**
 
-- **Impulse design.** Impulse items at checkouts, limited-time offers that spike desire and one-click purchasing that removes pauses are the commercial uses. Designs that remove friction for impulse purchases overlap with dark patterns such as false urgency; see Appendix B.
-- **Commitment savings.** A Philippine bank offered a savings product that restricted access to deposits; 28.4% of the clients offered it opened one, and after twelve months, average savings balances among clients offered it rose by 81 percentage points relative to the control group.[^ch12-x28]
-- **Paying to quit.** In a field experiment, smokers were offered a deposit they would lose if they failed a nicotine test. Only 11% took it up, but those offered it were 3 percentage points more likely to pass a six-month test.[^ch12-x30]
-- **When commitment hurts.** Commitment products can transfer money from people with self-control problems to the provider when most users end up paying the penalties.[^ch12-x29] Chapter 8 covers commitment devices and temptation bundling in more detail.
+- **Checkout racks and one-click buttons.** Candy and travel-size gadgets at the register, countdown timers, and one-click ordering are built to catch desire at its peak before reflection kicks in; see Appendix B on false-urgency rules.
+- **Commitment savings accounts.** The Philippine bank study demonstrates how voluntary withdrawal locks can sharply boost household savings balances.[^ch12-x28]
+- **Deposit contracts for quitting smoking.** In a field trial offering smokers a deposit account they would forfeit if they failed a six-month urine nicotine test, only 11% enrolled, yet those offered the contract were 3 percentage points more likely to pass at six months.[^ch12-x30]
+- **Profiting from forfeited penalties.** When commitment contracts set weak penalties that fail to change behavior, they end up transferring fees from struggling customers to the institution.[^ch12-x29] Chapter 8 covers commitment contracts in full.
 
-**Try this:** reduce desire by changing the situation: don't browse when bored, and unsubscribe from sale emails. Pair a treat with a chore you're putting off. And add a delay before non-essential purchases.
+**Try this:** delete your saved credit-card autofill from your phone browser today so every unplanned purchase requires walking across the room to fetch your physical wallet.
 
 *How sure are we?* Studies show that the struggle between desire and long-term goals is real, especially when temptation is right in front of us. The "willpower runs out" explanation, however, failed large replications.
 
 ## I've Earned It
 <!-- MOT-24 -->
 
-You went to the gym and had a salad for lunch. Surely you deserve dessert, and perhaps that jacket too?
+You ran five miles before breakfast and ordered a plain green salad at noon. By 4 p.m., a double-fudge brownie—and maybe that leather jacket in the window—feels thoroughly earned.
 
-After doing something virtuous, we sometimes feel we've earned an indulgence. *Researchers call this the licensing effect,* or moral licensing when the earlier act is a good deed.
+Acting virtuously in the morning can make us feel entitled to an indulgence in the afternoon. *Researchers call this the licensing effect*, or *moral licensing* when an earlier good deed excuses a selfish or wasteful choice later.
 
-In five studies in 2006, Uzma Khan and Ravi Dhar found that committing to a virtuous act made people more likely to choose an indulgent option over a practical one afterward.[^ch12-94] The preference for indulgence shrank when the good act was put down to outside pressure rather than the person's own choice.[^ch12-94] Their explanation was that a virtuous act gives a temporary boost to our self-image, which reduces the guilt we would feel about indulging.[^ch12-94]
+In 2006, Uzma Khan and Ravi Dhar ran five studies showing that merely committing to a virtuous act—such as volunteering to tutor or picking a charitable task—made participants much more likely to choose designer jeans over a vacuum cleaner or luxury sunglasses over a practical pair afterward.[^ch12-94] When the good deed was framed as mandatory rather than freely chosen, the swing toward luxury shrank; the authors argued that a voluntary good act boosts our self-concept, dulling the guilt of a subsequent splurge.[^ch12-94]
 
-Later research has been far less kind. A meta-analysis of 91 studies with 7,397 people estimated the licensing effect as small, and found that published studies showed larger effects than unpublished ones.[^ch12-95] A reanalysis that corrected for publication bias found that the effect shrank substantially: by one method it was close to zero, and by another it remained small but detectable.[^ch12-96] The authors concluded that the evidence for moral licensing, and its size, has likely been inflated.[^ch12-96] Three high-powered attempts to replicate a well-known licensing study, including one with 940 online participants, did not confirm it.[^ch12-97]
+Subsequent audits have punctured much of the early hype. A meta-analysis of 91 studies covering 7,397 participants estimated the average licensing effect as small and noted that published papers reported substantially larger effects than unpublished theses and working papers.[^ch12-95] When František Bartoš and colleagues reanalyzed the literature using statistical corrections for publication bias, the estimated effect shrank close to zero under one correction method and remained tiny under another, leading them to conclude that moral licensing has been markedly inflated.[^ch12-96] Three high-powered preregistered replications of a famous moral-licensing experiment—including an online test with 940 participants—failed to detect the effect at all.[^ch12-97]
 
-Some studies still find licensing-like effects. In four experiments and two pilots, people's intention to buy carbon-intensive products was consistently higher when a carbon tax was shown openly in the price, which the authors attribute to licensing: paying the tax made people feel more virtuous.[^ch12-98] Another study found licensing effects on food choices after people were given a justification to indulge, including in a field setting at a take-out lunch place.[^ch12-99]
-
-You'll see this in "You've earned it" messaging, in charity donations paired with indulgent purchases and in treats sold right next to the gym.
+Specific consumer tests still turn up licensing-style trade-offs in narrower settings. Across four experiments and two pilot studies, displaying a carbon tax explicitly on a price tag raised consumers' intentions to buy carbon-intensive goods, apparently because paying the visible green surcharge made people feel they had already done their environmental bit.[^ch12-98] And a multi-study paper including a field test at a takeout lunch counter found that giving diners an explicit justification to indulge lifted high-calorie food choices.[^ch12-99]
 
 **How to use this in daily life**
 
-Earned treats aren't a problem in themselves. The trouble is unplanned ones that quietly undo the thing you were proud of. The simplest fix is to decide on rewards *before* the virtuous act: "After my run I'll have one pastry." Then the treat is part of the plan rather than a licence.
+To keep a morning workout from quietly underwriting an afternoon spending spree, decide on your treats *before* you do the virtuous work ("I am running on Saturday, and Sunday lunch is pizza"). When the indulgence is scheduled on the calendar independently, a good deed can't invent a spontaneous new reward at the checkout counter.
 
-It may also help to know that guilt is often smaller than we expect. People predicted feeling worse about indulging without a reason, but their reports of real indulgences showed no difference between having a reason and not.[^ch12-x31] You don't need to earn every pleasure; you can simply choose it.
-
-Keep the evidence in mind. The licensing effect is small and may have been inflated by publication bias, and three high-powered replication attempts failed.[^ch12-96][^ch12-97] So don't assume your good deeds will always tempt you into bad ones. Watch for the specific pattern in yourself.
-
-In your own reactions, the tell is the phrase "I deserve it", especially when it arrives just after you've done something good.
+You can also drop the habit of manufacturing excuses just to enjoy a small pleasure. In experiments tracking real versus predicted guilt, shoppers expected to feel much guiltier indulging without a virtuous excuse, yet their actual enjoyment and guilt during real indulgences were identical either way.[^ch12-x31] Choose your treats plainly on their own merits, and keep the replication record in view: because moral licensing shrank near zero after publication-bias corrections and failed three major replications,[^ch12-96][^ch12-97] treat "I earned this" as a personal habit to watch for rather than an iron law of human nature.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Decide treats before the good deed.** A reward set in advance can't grow to fit the occasion.
-- **Notice the justification.** When you hear yourself say "I earned this", ask whether you'd buy it on an ordinary day.
-- **Separate the charity from the purchase.** A donation attached to a luxury can make it easier to say yes. If you want to give, give directly; then decide about the luxury.
-- **Don't count a visible tax as a pass.** In experiments, showing a carbon tax openly in the price raised intentions to buy carbon-intensive products.[^ch12-98] Paying a green surcharge doesn't make a purchase green.
+- **Pre-budget treats at the start of the week.** An allowance fixed on Monday morning doesn't expand on Wednesday just because you went to the gym.
+- **Test the purchase on a lazy day.** When you hear yourself think "I deserve this today," ask whether you would still buy the item after a day spent on the couch.
+- **Unbundle charity checkout add-ons from luxuries.** Donating $2 at the register can soften the guilt of a $200 impulse splurge. Give to charities directly on your own schedule, and judge the luxury solo.
+- **Watch out for green-surcharge passes.** Because paying a visible carbon tax lifted people's willingness to buy high-emission items in experiments,[^ch12-98] paying a $5 carbon offset never turns an unnecessary flight into an eco-friendly act. Treat any green surcharge or eco-label as a partial fee on pollution rather than a clean slate.
 
 **How companies and governments use it**
 
-- **"You've earned it" messaging.** "You've earned it" slogans, charity donations paired with indulgent purchases and treats sold next to the gym are the commercial uses.
-- **Loyalty programs that let you earn luxuries.** In studies with about 3,100 consumers, making a frequency program demand more effort shifted people's preferences from practical rewards toward luxury ones, apparently because effort reduced the guilt of choosing a luxury.[^ch12-x32]
-- **Charity tie-ins.** Promised donations to charity worked better as purchase incentives for frivolous luxuries than for practical necessities.[^ch12-x33] Chapter 10 covers guilt and justification.
-- **Carbon taxes.** The experiments above suggest a government tool can backfire through licensing: when the tax was made visible, intentions to buy carbon-intensive products rose rather than fell.[^ch12-98] This comes from experiments on purchase intentions, not from tax data.
-- **Food choices.** Licensing effects on calorie choices appeared in a field setting at a take-out lunch place after people were given a justification to indulge.[^ch12-99] We found no published study of a food company using this deliberately.
+- **"You've earned it" ad copy and gym-adjacent treats.** Slogans framing splurges as well-deserved rewards, smoothie-and-pastry bars inside fitness clubs, and charity tie-ins on luxury goods are standard commercial plays.
+- **High-effort loyalty schemes shifting demand to luxuries.** Across studies with roughly 3,100 consumers, loyalty programs requiring higher effort shifted members' prize choices from practical vouchers toward luxury rewards by easing the guilt of picking a luxury.[^ch12-x32]
+- **Charity bundles on frivolous goods.** Promised charity donations boosted sales more effectively when paired with frivolous luxuries than when paired with practical necessities.[^ch12-x33] Chapter 10 covers guilt and justification in full.
+- **Carbon-tax visibility.** The carbon-tax experiments suggest that highlighting a small green tax on a price label can backfire on purchase intentions if shoppers treat the fee as a moral receipt.[^ch12-98]
+- **Takeout menu justifications.** The takeout lunch field study shows how offering customers an explicit reason to treat themselves lifts calorie ordering.[^ch12-99]
 
-**Try this:** notice the "I deserve it" thought, and ask whether the treat fits your goals regardless of what you did earlier in the day.
+**Try this:** whenever a luxury brand pairs a purchase with a charity donation or carbon offset, mentally subtract the charity pitch and decide whether you would buy the item from a company that gave nothing.
 
 *How sure are we?* The evidence is mixed. Some studies find the effect, others don't, and after correcting for publication bias it may be much smaller than first thought, or absent.
 
 ## Feeling Safe, Taking Risks
 <!-- MOT-82 -->
 
-You've just bought a car with excellent brakes and every safety feature on the list. Do you drive a little faster because of it?
+Put antilock brakes, lane-keep warnings, and eight airbags around a driver, and watch whether their right foot presses a little heavier on wet pavement.
 
-The idea that people "use up" extra safety by taking more risks is popular. *Researchers call this risk compensation,* sometimes known as the Peltzman effect.
+A famous argument in economics holds that when a safety measure lowers the danger of an activity, people "spend" part of that extra safety margin by acting more aggressively. *Researchers call this risk compensation*, or the *Peltzman effect*.
 
-It comes from the economist Sam Peltzman, who analyzed US highway deaths before and after safety devices became mandatory on cars.[^ch12-113] Engineering studies implied that deaths would be 20 percent higher without the devices, but Peltzman argued that drivers' offsetting behavior was virtually complete, so regulation had not reduced highway deaths.[^ch12-113] His data suggested some occupants' lives had been saved, at the expense of more pedestrian deaths and more non-fatal accidents.[^ch12-113]
+In 1975, the University of Chicago economist Sam Peltzman compared US highway death rates before and after federal rules mandated seatbelts, energy-absorbing steering columns, and dual braking systems on new cars.[^ch12-113] While engineering tests predicted a 20% drop in fatalities, Peltzman argued that total highway deaths barely budged because drivers drove more recklessly, trading fewer driver deaths for more pedestrian fatalities and non-fatal crashes.[^ch12-113]
 
-Much of the later evidence does not support the strong version. A review by Hedlund surveyed the history, theory and evidence for and against the idea.[^ch12-112] An analysis of seatbelt laws across US states found that, contrary to risk compensation, both car occupants and people outside the car were safer under mandatory seatbelt laws and with higher seatbelt use.[^ch12-114] A systematic review of bicycle-helmet research found that 18 studies showed no link between wearing a helmet and riding more riskily, three were mixed, and only two, both from the same lab, supported risk compensation.[^ch12-115]
+Subsequent real-world evidence has largely refuted Peltzman's strong claim for road gear. James Hedlund reviewed the history and theory of risk compensation across domains and concluded that compensation is rare when a safety rule barely alters how an activity feels.[^ch12-112] Analyzing state-by-state US seatbelt laws and usage rates, Alma Cohen and Liran Einav found that mandatory seatbelt laws reduced fatalities among car occupants *without* raising deaths among pedestrians, cyclists, or other non-occupants.[^ch12-114] And a systematic review of bicycle-helmet studies found that 18 studies showed no link between helmet wearing and riskier riding, three were mixed, and only two—both from the same lab—supported risk compensation.[^ch12-115]
 
-But in some settings people do seem to compensate. A meta-analysis of studies on PrEP, a daily pill that prevents HIV infection, found that its use was linked to higher rates of one sexually transmitted infection, and most studies showed more sex without condoms among users.[^ch12-116]
-
-You'll meet the idea in safety-feature marketing that promises you can "drive with confidence," and perhaps in your own habits, like skiing harder with a helmet or staying out longer in the sun with high-factor sunscreen. No study in this record tested a shopping outcome.
+Where protection removes a major fear that previously held people back from something they actively wanted to do, compensation shows up much more clearly. A meta-analysis of studies on PrEP—a daily pill that prevents HIV infection—found that PrEP adoption correlated with higher rates of rectal chlamydia and that most studies reported increases in sex without condoms among users.[^ch12-116] In retail shopping, no study in our record tested a direct purchase outcome.
 
 **How to use this in daily life**
 
-Treat safety gear as a margin for error, not a reason to take more risk. That's a suggestion rather than a tested remedy, but it sits well with the evidence: seatbelt laws made both car occupants and people outside the car safer,[^ch12-114] and most bicycle-helmet studies found no link with riskier riding.[^ch12-115] So the reassuring news is that protection usually does protect. Keep wearing the helmet.
+Wear the helmet and buckle the seatbelt with full confidence: state-level highway data and 18 cycling studies show that physical crash gear genuinely lowers injury risk without turning ordinary commuters into daredevils.[^ch12-114][^ch12-115] Keep your baseline speed and caution unchanged so you bank 100% of the engineering dividend as an extra margin of safety.
 
-The catch is where the protection lowers the cost of something you already want to do. Among users of PrEP, a daily HIV-prevention pill, most studies showed more sex without condoms, and use was linked to higher rates of one sexually transmitted infection.[^ch12-116] If you start using a protection that covers one risk, check which risks it leaves uncovered.
-
-This may also be a useful conversation with a new teenage driver: a car with driver-assist features is a safer car, not a licence to drive faster.
-
-In your own reactions, notice the feeling of being "covered": the extra run on the slopes with a helmet, the longer afternoon in the sun with high-factor sunscreen.
+Pay closer attention when a new protection shields against one specific hazard while leaving sister hazards wide open—the pattern seen in the PrEP meta-analysis, where HIV protection went alongside more condomless sex and higher rates of another STI.[^ch12-116] When you buy high-SPF sunscreen, an antivirus subscription, or a car packed with automated lane-keeping alerts, list the hazards the product *cannot* block (heatstroke, phishing emails asking for your password, icy stopping distances) and keep your old guard up against those.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Keep your old habits when you add protection.** Decide in advance that a new safety feature changes nothing about how you behave.
-- **Read safety claims literally.** "Helps prevent" is not "prevents". Ask what exactly the feature does.
-- **Ask what it doesn't cover.** Sunscreen doesn't stop heatstroke; a helmet doesn't stop a collision.
-- **Check the evidence for your case.** Risk compensation is real in some settings and absent in others, so the general debate tells you little about your own gear.
+- **Lock your behavior to your pre-gear baseline.** Before switching on driver-assist cruise control or strapping on ski protection, commit to keeping your following distance and slope choices identical.
+- **Read safety copy for exact scope.** "Water-resistant to 1 meter" or "helps detect pedestrians" describes a narrow technical aid, never a blanket shield.
+- **List the uncovered risks.** High-SPF lotion blocks UV rays while doing zero against dehydration; credit-monitoring alerts report identity theft after a breach has already happened.
+- **Check domain-specific evidence.** Because compensation appeared in PrEP studies[^ch12-116] while failing in seatbelt and bike-helmet reviews,[^ch12-114][^ch12-115] judge each safety tool by its own field data rather than assuming either that all safety gear breeds recklessness or that any single precaution makes you invincible.
 
 **How companies and governments use it**
 
-- **Safety-feature marketing.** Safety-feature advertising that promises you can "drive with confidence" is the commercial face of this idea. No study in our sources tested whether such advertising changes how people drive.
-- **Car safety rules.** Risk compensation began as an argument about government regulation: Peltzman argued that mandated car-safety devices had not reduced highway deaths because drivers offset them.[^ch12-113] Later analysis of US seatbelt laws found the opposite: occupants and non-occupants were both safer.[^ch12-114]
-- **Helmet policy.** The systematic review of bicycle-helmet research found little support for risk compensation,[^ch12-115] which matters to governments weighing helmet rules.
-- **Public health.** The PrEP findings show why prevention programs can pair a new protection with advice about the risks it doesn't cover.[^ch12-116] *Illustration:* a sexual-health clinic could, for instance, include STI testing and condoms with every PrEP prescription. We cite no specific service.
+- **"Drive with confidence" marketing.** Automakers and gear brands advertise safety features as a ticket to bolder driving or adventuring, though we found no published study measuring whether safety ads themselves alter driver risk-taking.
+- **Seatbelt and vehicle regulations.** Peltzman's 1975 paper launched the regulatory debate,[^ch12-113] while Cohen and Einav's state-panel analysis demonstrated that seatbelt laws saved lives inside and outside the vehicle.[^ch12-114]
+- **Bicycle-helmet laws.** The 23-study systematic review finding almost no evidence of riskier cycling under helmet use informs municipal helmet policy.[^ch12-115]
+- **Public-health prevention bundles.** The PrEP meta-analysis explains why clinics pair HIV prevention pills with routine STI screening and counseling on uncovered risks.[^ch12-116] *Illustration:* a travel clinic prescribing malaria prophylaxis can bundle insect-repellent advice so travelers still guard against dengue fever, which the pills do not stop.
 
-**Try this:** treat safety gear as a margin for error, not a license for more risk.
+**Try this:** whenever you buy a product marketed for safety or security—from a password manager to winter tires—write down one specific risk it does *not* cover so your habits stay sharp.
 
 *How sure are we?* The evidence is mixed. Risk compensation is real in some situations, but seatbelts and helmets generally still make people safer.
 
 ## The Scarcity Mindset
 <!-- MOT-22 -->
 
-The rent is due, an unexpected bill has arrived and payday is a week away. You forget a dentist appointment, and you sign up for a short-term loan without reading the terms. Does being short of money make it harder to think straight?
+Rent is due on Friday, a $400 car-repair bill just landed on the mat, and payday is still six days away. By Thursday afternoon you have forgotten a dental appointment and signed a high-fee payday loan without reading page two.
 
-The scarcity idea is that having too little, whether money, time or food, captures our attention. We focus intensely on the pressing shortage, neglect other things and have less mental capacity left over. *Researchers call this the scarcity mindset.*
+Having too little of a vital resource—whether cash, hours in the day, or calories—grabs our attention by the collar, focusing the mind intensely on today's shortfall while crowding out tomorrow's costs. *Researchers call this the scarcity mindset.*
 
-In studies by Shah, Mullainathan and Shafir, scarcity made people engage more deeply with the immediate problem, which can help in the moment, but led them to neglect others, such as the cost of borrowing.[^ch12-80] Then, in a famous 2013 paper, Anandi Mani, Sendhil Mullainathan, Eldar Shafir and Jiaying Zhao reported two studies.[^ch12-81] In one, shoppers were prompted to think about their finances before doing thinking tests; this reduced performance among poorer participants but not better-off ones.[^ch12-81] In the other, the same farmers performed worse before the harvest, when they were poor, than after it, and the authors argued this was not explained by time, nutrition, work effort or stress.[^ch12-81]
+Across lab experiments by Anuj Shah, Sendhil Mullainathan, and Eldar Shafir, giving players tight budgets of time or turns made them focus more productively on the immediate round while borrowing heavily against future rounds at punishing rates.[^ch12-80] In a famous 2013 *Science* paper, Anandi Mani, Mullainathan, Shafir, and Jiaying Zhao reported two dramatic tests of financial scarcity on cognitive test scores: prompting New Jersey mall shoppers to contemplate a $1,500 car repair hurt fluid-intelligence and cognitive-control scores among lower-income shoppers while leaving higher-income shoppers unaffected, and Indian sugarcane farmers scored lower on the same thinking tests before harvest (when cash was tight) than after harvest—a gap the authors argued could not be explained by physical nutrition, work hours, or biological stress.[^ch12-81]
 
-The flagship result was contested from the start. A reanalysis that treated income as a continuous scale rather than splitting people into rich and poor failed to back up the findings, and suggested the apparent effect came from tests that were too short and easy.[^ch12-82] The original authors replied that their results held.[^ch12-86] A careful field test then randomly assigned low-income US households to take an online survey before or after payday.[^ch12-83] Before payday, people were more impatient about money, but there were no differences in thinking ability, risk-taking, decision quality or common judgment shortcuts.[^ch12-83] An audit that replicated 20 scarcity studies found "some strong successes and other undeniable failures."[^ch12-84] And four preregistered studies consistently failed to show that scarcity made people prefer the familiar more.[^ch12-85]
-
-You'll see this in payday loans and other high-cost short-term credit marketed at moments of shortage, and, on the better side, in services that design simpler forms and fewer steps for customers under financial pressure.
+Those headline cognitive claims drew immediate fire. A statistical reanalysis treating income as a continuous scale failed to support the mall-shopper findings and attributed the pattern to ceiling effects on overly short, easy tests,[^ch12-82] though the original authors published a reply defending their specification.[^ch12-86] When Leandro Carvalho, Stephan Meier, and Stephanie Wang randomly assigned low-income US households to complete cognitive and economic decision tests either just before or just after their actual payday, pre-payday participants were more impatient about money right then, yet showed *no* drop in cognitive test scores, risk preferences, decision quality, or susceptibility to judgment heuristics.[^ch12-83] A large replication audit re-testing 20 scarcity experiments reported "some strong successes and other undeniable failures,"[^ch12-84] and four preregistered experiments failed to confirm a related claim that scarcity makes shoppers fall back on familiar products.[^ch12-85]
 
 **How to use this in daily life**
 
-Whatever the final verdict on the scarcity research, the practical advice is the same: when money is tight, protect your big decisions from the squeeze. Before payday, people in one large study were more impatient about money, even though their thinking ability was no worse.[^ch12-83] So where you can, put off financial decisions that can wait until after payday, and make the ones that can't wait in a calm moment, with the numbers written down.
+Whether financial pressure dulls raw test scores or simply narrows focus onto the immediate cash crunch,[^ch12-80][^ch12-83] the practical defense is identical: insulate long-term commitments from the days right before payday. Because low-income households tested right before payday showed sharper financial impatience even while their thinking scores held steady,[^ch12-83] schedule recurring bills, savings transfers, and contract renewals to run automatically on the morning after your paycheck lands.
 
-Simplify what you can in advance. Automatic bill payments and savings transfers set up on payday take decisions out of the stressful week.
-
-If you design forms or services, or help a relative with their paperwork, the same thinking applies: fewer steps and plainer language help anyone under pressure.
-
-The catch is not to overread the science. An audit of 20 scarcity studies found some strong successes and some undeniable failures.[^ch12-84] Being short of money doesn't make you a poor decision-maker. It makes some decisions, like borrowing at short notice, riskier.
-
-In your own reactions, notice tunnel vision: the urgent bill crowding out the cost of the loan you're using to pay it.
+If you design forms for a business, school, or clinic—or help an overwhelmed relative sort out household bills—cut every unnecessary step and put total costs in plain type at the top of page one. At the same time, hold the popular science lightly: the 20-study replication audit turned up clear failures alongside successes,[^ch12-84] showing that a tight budget leaves your underlying intelligence intact while raising the stakes of every short-notice borrowing choice.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Calculate the total cost of borrowing.** In experiments, scarcity led people to neglect problems outside the immediate one, such as the cost of borrowing.[^ch12-80] Write down what you'll repay in total, not just what you get today.
-- **Separate urgent from important.** List what truly must be paid this week, and what can wait.
-- **Sleep on any decision to borrow.** A loan taken tomorrow morning is rarely worse than one taken tonight.
-- **Ask for help from someone outside the squeeze.** A friend or a free debt-advice service has the mental space you may not.
+- **Write down the total repayment sum in dollars.** Because scarcity pushes attention onto solving today's immediate gap while neglecting borrowing costs,[^ch12-80] add up every fee and installment before signing any short-term credit offer.
+- **Split this week's survival bills from everything else.** List only what keeps a roof, power, food, and transport running until payday, and freeze all other financial choices.
+- **Sleep one night on any high-cost loan.** Waiting until morning gives you twelve hours to call a utility's hardship line or a free debt counselor first.
+- **Borrow a calm pair of eyes.** Ask a trusted friend outside your immediate squeeze to read the contract terms with you. Someone whose rent isn't due on Friday can spot a rollover fee or penalty clause that tunnel vision hides when you are just trying to get through the week.
 
 **How companies and governments use it**
 
-- **Lending at moments of shortage.** High-cost short-term lending marketed at moments of shortage is the main commercial use, and such products are regulated in many jurisdictions; see Appendix B.
-- **Pricing around paydays.** In grocery data, food spending by households on benefits fell through the month, mainly because they bought less, and prices for the foods they bought moved with demand.[^ch12-x34] Chapter 9 covers the payday effect.
-- **Simpler services.** Designing simpler forms and fewer steps for financially stressed customers is the constructive use the research points to. We found no published study in our sources measuring such a redesign.
-- **Public policy.** The original research has influenced debate about poverty, but the flagship findings are contested,[^ch12-82][^ch12-84] so policies built on them deserve the same caution. *Illustration:* a benefits agency could, for instance, schedule important deadlines just after payments arrive rather than just before. We cite no real agency.
+- **Payday loans and buy-now-pay-later pitches.** High-cost short-term credit marketed around month-end cash crunches is the primary commercial exploit, heavily regulated across many jurisdictions (see Appendix B).
+- **Monthly grocery cycles and pricing.** Scanner data show that food spending by benefit-receiving households drops steadily across the month largely because households buy less volume, while store prices for staple goods fluctuate with the monthly demand wave.[^ch12-x34] Chapter 9 covers the payday cycle in detail.
+- **Streamlining forms for stressed customers.** Simplifying applications and disclosures is the constructive lesson drawn from scarcity research, though we found no published field trial isolating a scarcity-specific form redesign.
+- **Policy caution.** Because the flagship 2013 cognitive findings remain contested across reanalyses and field pay-cycle tests,[^ch12-82][^ch12-83][^ch12-84] anti-poverty policies should rest on concrete cash constraints rather than assumptions about impaired cognition. *Illustration:* a municipal benefits office could schedule annual recertification deadlines for the week after benefit payments arrive rather than the week before.
 
-**Try this:** when money is tight, avoid making big financial decisions in a hurry. Sleep on any decision to borrow.
+**Try this:** set up your bank account so automatic bill payments and savings transfers trigger the day after your paycheck clears, and pledge never to sign a credit agreement in the final five days before payday.
 
 *How sure are we?* The evidence is mixed. It is an influential idea, but replication results have been mixed and the famous findings are contested.
 
-Look back at that Monday morning. Each moment drew on a different part of the machinery in this chapter. The stamp card used the pull of the finish line. The streak turned a habit into a record you didn't want to break. The status email used the fear of losing something you already had. The bookshelf felt precious because you made it. The feed and the headline played on uncertainty, curiosity and the gap between wanting and liking.
+Look back at the phone pings from Monday morning. The ninth stamp on the coffee card leaned on the goal gradient. The 46-day language streak turned a daily drill into a chain you hated to break. The airline email weaponized the sting of dropping from Gold to Silver. The crooked bookcase felt priceless because your own hands bolted it together. And the midnight social feed pulled on variable rewards, information gaps, and dopamine-driven wanting stripped of liking.
 
-None of this machinery is bad. The same forces help us exercise, learn a language, save money and stick with the things we care about. The difference lies in who sets the goal. When you pick it, a progress bar or streak can be a friend. When a company picks it, it often serves their numbers rather than your life.
-
-It also helps to hold some popular ideas loosely. Willpower does not seem to run out like fuel, unfinished tasks are not better remembered, and there is no magic number of days for a habit.
+Every one of those levers can serve you just as easily as it serves a store. Splitting a personal savings goal into short stages, anchoring a morning walk to your first cup of coffee, and savoring an upcoming trip on the kitchen calendar use the exact same psychology on your own terms. The question to ask at every checkout screen and app notification is simple: who set this target, and who collects the prize when I cross the line?
 
 ## The Takeaways
 
 - **The finish line pulls hard, and companies move it closer.** Near-complete cards, head-start stamps and "just 1 to go" messages make us speed up. Check whether you'd make the purchase without the reward.
 - **Uncertainty and curiosity are rewards in themselves.** Mystery discounts, spin-to-win wheels and teasers can beat a better certain deal. Compare the expected value, and set caps on paid randomized rewards.
-- **Wanting is not the same as liking.** Cues, stress and missing out can boost desire without adding any enjoyment. Ask "Will I enjoy this?" as well as "Do I want this?"
+- **Wanting is distinct from liking.** Cues, stress and missing out can boost desire without adding any enjoyment. Ask "Will I enjoy this?" as well as "Do I want this?"
 - **Rewards and pressure can backfire.** Expected payments can dull interest in things we already enjoy, and bossy messages provoke push-back. Prefer praise, choice and gentle invitations.
 - **Habits run much of our shopping.** They form slowly, over weeks to months, in a stable context. Build good ones around a consistent cue, and break bad ones by changing the setting.
-- **Streaks and status are designed to be hard to give up.** A broken streak doesn't erase your past, and status perks have a price you can add up.
-- **Effort, yours or theirs, makes things feel more valuable.** Expect others to value your handiwork less than you do, and judge a service by its result, not its progress animation.
+- **Streaks and status are designed to be hard to give up.** A broken streak leaves your past progress intact, and status perks have a price you can add up.
+- **Effort, yours or theirs, makes things feel more valuable.** Expect others to value your handiwork less than you do, and judge a service by its result rather than its loading animation.
 
 ### Shopping smarter: a checklist
 

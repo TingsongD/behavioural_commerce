@@ -1,7 +1,7 @@
 {
  "_note": "Edit these, then run: python3 scripts/build_ebook.py. Set edition to \"final\" only after every entry used in the book has cleared the fact-check list (book/ebook/CHECKS.md).",
- "title": "The Price in Your Head",
- "subtitle": "The Science of Why We Buy, and How to Shop Smarter",
+ "title": "You Thought It Was Your Idea",
+ "subtitle": "Real-Life Inception and the 316 Tested Mind Hacks Behind Every Purchase",
  "author": "Tingsong Dai",
  "publisher": "Tingsong Dai",
  "year": 2026,
@@ -9,5 +9,5 @@
  "edition": "review",
  "isbn": "",
  "cover_image": "book/ebook/cover.jpg",
- "output_basename": "the-price-in-your-head"
+ "output_basename": "you-thought-it-was-your-idea"
 }

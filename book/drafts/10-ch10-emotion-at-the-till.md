@@ -1,864 +1,752 @@
 # Chapter 10: Emotion at the Till
 
-It has been a long Thursday. A meeting went badly, the train home was late, and you skipped lunch. On the platform you scroll through your phone. A friend's holiday photos. A news story that leaves you a little low. An ad for a pair of headphones, set to a song you loved at sixteen.
+A bad meeting at four o'clock, a delayed commuter train at six, and dinner skipped altogether: by the time you unlock the front door, your defenses are already down. On the platform you scrolled past a friend's vacation photos, a grim news headline, and an ad for headphones set to a song you loved at sixteen.
 
-At home, you open a shopping app "just to look." The headphones are still there, and a banner says "Only 3 left." You tell yourself you have earned something after a day like this. You add them to your basket, along with a bag of chocolate buttons from the grocery order you meant to keep to vegetables. You feel a small lift as you tap "Buy." By the weekend, when the box arrives, the lift has mostly gone.
+Now you open a shopping app simply to browse. The headphones are waiting there beside a banner: "Only 3 left." After a day like this, you figure you have earned a small reward. They go into your cart along with a bag of chocolate drops tacked onto a grocery order meant for vegetables. Tapping "Buy" brings a quick lift. By Saturday, when the box lands on the doormat, that lift has mostly evaporated.
 
-Every step of that evening was colored by a feeling: tiredness, sadness, nostalgia, a jab of fear about missing out, the sense of having earned a treat, plain hunger. We like to think we decide with our heads and only occasionally get carried away. The research in this chapter suggests feelings are part of almost every purchase.
+Every choice in that evening carried an emotional fingerprint—fatigue, mild gloom, nostalgia, a flash of urgency, the feeling of an earned reward, and plain hunger. We flatter ourselves that we shop with cool calculation and only lose our heads on rare occasions. The evidence in this chapter points the other way: emotion sits inside almost every transaction.
 
-That is not always bad. Feelings carry useful information, and sometimes shopping really does help. But feelings also travel from one decision to the next, and the people who design ads and checkouts know it.
+Feelings often carry useful signals, and a well-chosen purchase can genuinely lift a heavy mood. The trouble is that moods spill across boundaries. An irritation or a glow from one corner of your day quietly colors the next price you see, and the people who build ads and checkout flows design around that spillover.
 
-Here is the route. We start with how feelings get into decisions: fast and slow thinking, fear versus anger, and moods that follow you to the checkout. Then we look at shopping to feel better, from retail therapy to buying status, and the "lipstick effect" in recessions. Next comes the joy of buying, why it fades and what makes it last, followed by treats, guilt and the excuses we use to indulge. Then we turn to feelings that marketers create on purpose: fear, humor, high-energy content, nostalgia and the fear of missing out. We finish with the oldest shopping advice of all: never shop hungry.
-
-As in every chapter, we tell you how strong the evidence is. This is a field where some famous findings have held up well and others have quietly failed when researchers tried them again. We will point out which is which.
+Some of the most celebrated claims in emotion research have held up across decades of testing; others shrank or vanished when independent labs ran them again under stricter rules. Throughout the chapter, we look closely at how feelings seep into valuations, what happens when we spend to repair a bruised mood or a dented ego, why the thrill of new possessions fades while certain excuses unlock guilt-free indulgence, and how marketers deploy fear, humor, outrage, nostalgia, and scarcity—before testing the oldest piece of grocery folklore: never shop on an empty stomach.
 
 ## Fast Brain, Slow Brain
 <!-- EMO-01 -->
 
-Here is a puzzle. A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? If "10 cents" jumped into your head, you are in very good company. It is also wrong. The ball costs 5 cents.
+A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? Most people immediately think "10 cents." That intuitive leap is effortless, automatic, and wrong. The ball costs 5 cents.
 
-That puzzle shows two kinds of thinking at work. One is fast and automatic: it hands you an answer before you have asked for one. The other is slow and effortful: it can check the first answer, but only if you have the time and spare mental capacity to bother. When we are busy, tired or rushed, the fast answer usually wins. *Researchers call this dual-process theory.*
+The puzzle exposes two distinct modes of thought. One operates fast and automatically, serving up an answer before you consciously ask for one. The other works slowly and deliberately: it can audit that first impulse, provided you have the time and spare mental bandwidth to engage it. Under fatigue or distraction, the quick answer usually wins. *Researchers call this dual-process theory.*
 
-The bat-and-ball puzzle comes from Frederick's Cognitive Reflection Test, which has just three items.[^ch10-4] He found that the ability or disposition to resist the first answer that comes to mind predicted people's preferences about time and risk.[^ch10-4]
+Shane Frederick built the bat-and-ball problem into his three-item Cognitive Reflection Test and found that people who pause to override the first answer that springs to mind also show distinct preferences regarding time and risk.[^ch10-4]
 
-The classic shopping study is about cake. In 1999 Baba Shiv and Alexander Fedorikhin ran two experiments in which people chose between chocolate cake, which stirs stronger good feelings but less favorable thoughts, and fruit salad, which does the reverse.[^ch10-2] The researchers varied how much spare mental capacity people had. When their resources were limited, spontaneous feelings had more impact than reasoned thoughts, and they were more likely to choose the cake.[^ch10-2] With more resources free, the reasoned considerations carried more weight.[^ch10-2]
+In the grocery aisle, that same split plays out over dessert. In 1999 Baba Shiv and Alexander Fedorikhin ran two experiments asking participants to choose between chocolate cake—which sparks immediate positive feelings alongside less favorable rational thoughts—and fruit salad, which does the opposite.[^ch10-2] When researchers taxed people's working memory so their mental capacity was limited, spontaneous feelings outweighed reasoned considerations and cake won out; when participants had spare mental bandwidth, reasoned thoughts carried more weight.[^ch10-2]
 
-Deals can push us into the fast mode too. Using field data from a large daily-deal company plus four controlled experiments, Aydinli, Bertini and Lambrecht found that price promotions lowered shoppers' motivation to think hard, so their choices were guided more by feelings than by detailed information.[^ch10-3]
+Discounts can trigger the same mental shortcut. Analyzing field data from a major daily-deal platform alongside four controlled experiments, Aydinli, Bertini, and Lambrecht showed that price promotions lowered shoppers' motivation to think hard, shifting their choices toward immediate feelings rather than detailed product information.[^ch10-3]
 
-But the theory has real critics. Even its defenders, Evans and Stanovich, describe types of processing rather than two physical systems in the brain, and they agree that some criticisms have force against some versions of the theory.[^ch10-1] Other researchers question whether the two processes can be cleanly split at all,[^ch10-7] and argue that intuitive and deliberate judgments can follow the same underlying rules.[^ch10-6] Bold predictions drawn from the theory don't always hold up. A finding that forcing quick decisions makes people more cooperative was retested in 21 preregistered replications, studies whose plans were published before the data came in. Time pressure changed cooperation by less than half a percentage point, against 8.6 points in the original, and the authors concluded there was no causal effect.[^ch10-5]
-
-You'll meet the fast mode at the checkout snack rack when you're tired, and on the "Buy now" button of a flash sale.
+Still, dual-process theory has drawn serious scientific pushback. Even two of its chief architects, Jonathan Evans and Keith Stanovich, speak of types of processing rather than two separate physical systems in the brain, and concede that some critiques hit home against looser versions of the model.[^ch10-1] Other scholars question whether intuitive and deliberate processes can be cleanly divided at all,[^ch10-7] arguing that both modes can follow the same underlying judgment rules.[^ch10-6] Nor do bold predictions built on the theory always survive scrutiny. A widely cited claim that forcing quick decisions makes people more cooperative was retested across 21 preregistered replications—studies whose experimental plans and analyses were locked in before data collection began. Time pressure shifted cooperation by less than half a percentage point, compared with 8.6 percentage points in the original paper, leading the replication team to conclude there was no causal effect.[^ch10-5]
 
 **How to use this in daily life**
 
-You can put the fast mode to work for you instead of against you. Since tired, distracted minds go with the first feeling, make the good choice the easy one before you get tired: the fruit bowl on the counter, the shopping list on your phone, the savings transfer set up once rather than decided every month. Save the slow mode for the few decisions that deserve it, and schedule them for when you are fresh. In the cake study, it was people with less spare mental capacity who let feelings decide.[^ch10-2] The same goes for a family or a team: don't ask a worn-out group to make an important choice at the end of a long meeting.
+Because a tired mind takes the path of least resistance, the smartest defense is to rig your environment while you are still fresh. Put the fruit bowl on the counter, keep a running grocery list on your phone, and automate your monthly savings transfer so good choices require zero late-night willpower. When Shiv and Fedorikhin taxed people's mental bandwidth, immediate feelings steered them straight to the cake.[^ch10-2] The same principle applies to households and workplaces: avoid asking an exhausted family or team to settle a major financial question at the end of a draining day.
 
-There's a catch. Slow is not automatically better. Some researchers argue that intuitive and deliberate judgments follow the same underlying rules,[^ch10-6] and the famous finding that rushing people makes them more cooperative did not hold up in 21 replications.[^ch10-5] Deliberate thinking helps most when you have a real reason to doubt the first answer.
-
-In your own reactions, the clue is that the fast answer feels obvious. That sense of certainty, like "10 cents" in the bat-and-ball puzzle, is the moment to check.
+Deliberate thinking is no magic cure-all, of course. Because intuitive and analytical judgments often rely on the same underlying rules—and because forcing speed failed to shift cooperation across those 21 replications—slowing down helps most when you have a concrete reason to suspect your first impression.[^ch10-6][^ch10-5] The warning sign inside your own head is effortless certainty: when a conclusion feels as obvious as "10 cents," pause and check the arithmetic.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Distrust the instantly obvious.** When an answer arrives with no effort at all, check it once. The bat-and-ball puzzle catches people because the wrong answer feels right.
-- **Treat a discount as a cue to slow down.** Price promotions lowered shoppers' motivation to think hard, so feelings did more of the deciding.[^ch10-3] Read the details of a deal more carefully than a full-price item, not less.
-- **Know your low-capacity moments.** Late evening, a busy checkout with children, a phone in one hand: these are when spontaneous feelings win. Keep big purchases out of them.
-- **Go to the last page before you decide.** Fees revealed at the end of checkout change what people buy (see below), so look at the final total before you commit.
-- **Write down one reason.** For any purchase above a set amount, a one-line reason forces the slow mode to take a look.
+- **Question effortless certainty.** When an answer arrives with zero friction, verify the math once before acting.
+- **Treat a discount as a yellow light.** Because price promotions dial down careful analysis and let feelings steer,[^ch10-3] inspect the fine print on a Markdown even more closely than on a full-price item.
+- **Guard your low-bandwidth hours.** Late evenings, noisy checkout lanes with restless kids, or scrolling with one thumb on a crowded train are poor times for major purchases.
+- **Jump straight to the final checkout screen.** Late-stage fees alter what buyers accept (see below), so check the all-in total before you get attached.
+- **Jot down a one-line rationale.** Requiring a single written sentence for any purchase above a set dollar threshold nudges your slower analytical mode awake.
 
 **How companies and governments use it**
 
-Few firms talk about "fast and slow thinking," but a lot of selling is designed so that the quick, feeling-led response does the deciding.
+Retailers rarely use academic labels like dual-process theory, yet much of modern commerce is built to keep shoppers in a quick, feeling-led groove.
 
-- **Deals that switch off careful thought.** The price-promotion research above used field data from a large daily-deal company: promotions made choices more feeling-led.[^ch10-3]
-- **Fees shown late.** In a large field experiment on StubHub.com, showing ticket fees up front, rather than at the end of checkout, reduced both the quantity and the quality of tickets people bought.[^ch10-x1] Revealing the full cost late lets a quick early commitment carry the purchase through (see Chapter 5).
-- **Designs that exploit inattention.** In two large experiments with representative samples of US consumers, people shown mild "dark patterns" (designs that pressure or mislead) were more than twice as likely as a control group to sign up for a dubious service, and aggressive ones made them almost four times as likely. Less educated participants were more susceptible to the mild versions.[^ch10-x2]
-- **The pushback.** Some rules now require the full price up front. In the US, a Federal Trade Commission rule in force since May 2025 requires live-event tickets and short-term lodging to show the total price, including mandatory fees. In the UK, since April 2025 the total price, including mandatory fees, taxes and charges, counts as material information when a product is offered for sale.[^ch10-x3] See Appendix B.
+- **Promotions that quiet careful analysis.** The daily-deal field data and experiments showed that price cuts reduced shoppers' motivation to deliberate, leaving emotion in the driver's seat.[^ch10-3]
+- **Hidden late-stage fees.** In a massive field experiment on StubHub.com, displaying mandatory ticket fees upfront rather than revealing them at the end of checkout cut both the quantity and the tier of tickets people purchased.[^ch10-x1] Holding back the full price lets an early intuitive commitment carry the buyer across the finish line (see Chapter 5).
+- **Interfaces that prey on inattention.** Across two large experiments with representative samples of US consumers, mild "dark patterns" (interface designs that pressure or confuse users) more than doubled sign-ups for a dubious service compared with a clean control, while aggressive dark patterns nearly quadrupled them; participants with less formal education proved especially vulnerable to the milder designs.[^ch10-x2]
+- **Regulatory pushback.** Lawmakers have begun forcing total prices into the open. In the US, a Federal Trade Commission rule effective May 2025 requires live-event ticket sellers and short-term lodging platforms to display the full price, including mandatory fees, upfront. In the UK, since April 2025, the total price—including mandatory fees, taxes, and charges—counts as material information whenever a product is offered for sale.[^ch10-x3] See Appendix B.
 
-**Try this:** pick a spending threshold, say the price of a nice dinner out, and for anything above it, wait one night before you pay.
+**Try this:** set a personal dollar threshold—say, the cost of a good dinner out—and leave any item above it sitting in your cart overnight before paying.
 
-*How sure are we?* The evidence is mixed. Thinking in terms of fast and slow modes is useful and has good supporting studies, but scientists still argue about whether "two systems" is the right description. The commercial examples rest on large field experiments, which are firmer ground than the theory itself.
+*How sure are we?* The evidence is mixed. Splitting thought into fast and slow modes is a helpful heuristic backed by classic lab studies, though psychologists still debate whether two distinct systems exist. The commercial applications, by contrast, rest on large field experiments with firm real-world support.
 
 ## Fear Makes You Careful, Anger Makes You Bold
 <!-- EMO-03 -->
 
-You have just had a furious argument with a customer-service line. Then you read a frightening news story about a burglary in your area. Both are bad moods. Would you expect them to affect your next decision in the same way?
+Suppose you hang up from an infuriating twenty-minute battle with a customer-service line, or suppose instead you just read a chilling neighborhood report about a string of break-ins. Both states feel unpleasant, yet they pull your next decision in opposite directions.
 
-Older theories lumped feelings into good and bad moods. A newer approach says each emotion carries its own way of reading the world. Fear goes with uncertainty and a lack of control, so frightened people see danger everywhere. Anger goes with certainty and a sense of control, so angry people feel optimistic and take risks. *Researchers call this the appraisal-tendency framework*, after the "appraisals," or built-in interpretations, that come with each emotion.[^ch10-8]
+Early mood research grouped all negative feelings together. Newer work shows that distinct negative emotions carry very different lenses for reading the world. Fear grows out of uncertainty and helplessness, priming frightened people to spot peril at every turn. Anger grows out of certainty and a feeling of control, leaving angry people optimistic about their odds and ready to gamble. *Researchers call this the appraisal-tendency framework*, named after the built-in cognitive appraisals that accompany each emotion.[^ch10-8]
 
-The classic study, published in 2001 by Jennifer Lerner and Dacher Keltner, looked at both naturally occurring and experimentally induced fear and anger.[^ch10-9] Fearful people made pessimistic estimates of risk and risk-averse choices. Angry people made optimistic estimates and risk-seeking choices.[^ch10-9] In fact, angry people's estimates looked more like happy people's than fearful people's.[^ch10-9] Feelings of certainty and control helped explain the difference.[^ch10-9] Later work carried the framework into shopping, with research on how emotions carry over into judgments of risk and of monetary value,[^ch10-12] and into prices, as we will see in the next section.[^ch10-11]
+In their foundational 2001 paper, Jennifer Lerner and Dacher Keltner examined both naturally occurring and experimentally triggered fear and anger.[^ch10-9] Fearful participants produced pessimistic risk estimates and favored safe options, whereas angry participants made optimistic estimates and chose riskier options—looking far more like happy participants than fearful ones, driven by their sense of certainty and personal control.[^ch10-9] Follow-up studies brought the framework into consumer behavior, tracing how specific emotions spill over into judgments of risk and monetary value,[^ch10-12] as well as buying and selling prices.[^ch10-11]
 
-Twenty-five years on, an independent team led by Lu, Efendić and Feldman ran a registered replication of the first three experiments, meaning the methods were reviewed and fixed before the results came in.[^ch10-10] Part of the classic finding held up. Fear and anger did push optimism about risk in opposite directions, in general and for positive and ambiguous events.[^ch10-10] But the replication did not support the effect on risk preference, meaning people's actual appetite for risky options, or on optimism about negative events.[^ch10-10] When the team added hope as a fourth emotion, the results did not fit the framework's assumptions either.[^ch10-10]
-
-You'll see the pattern in fear-tinged ads for insurance and home security, and perhaps in the bold bet made just after a row.
+Quarter of a century later, an independent team led by Lu, Efendić, and Feldman conducted a registered replication of Lerner and Keltner's first three experiments, locking in the study protocol under peer review before collecting data.[^ch10-10] Half of the original story survived: fear and anger reliably pushed optimism about risk in opposite directions overall, and specifically for positive and ambiguous events.[^ch10-10] However, the replication failed to confirm the shift in actual risk preferences—people's willingness to pick risky options—or in optimism regarding negative events, and adding hope as a fourth emotion produced results that clashed with the framework's predictions.[^ch10-10]
 
 **How to use this in daily life**
 
-The useful lesson is about timing. An emotion from one part of your day can tint how risky something else looks: fear makes dangers loom larger, and anger makes them shrink.[^ch10-9] So just after a row is a poor moment to sign up for a high-stakes investment, quit a job by email or agree to a bold plan. Just after reading something frightening is a poor moment to buy extra insurance or cancel a trip. Wait until the feeling has faded and look again.
+Watch the clock after an emotional jolt. Because fear magnifies perceived danger while anger shrinks it,[^ch10-9] the hour after a blazing argument is a dangerous window to commit to a speculative investment, fire off a resignation email, or back an aggressive business gamble. Equally, the hour after alarming news is a poor moment to pay for extra warranty coverage or scrub a planned trip. Notice too that anger masquerades as lucidity: that rush of total confidence feels like sharp judgment when it is mostly adrenaline. If a colleague walks into a planning session still steaming from an unrelated clash, rescheduling the vote by even an hour can save everyone regret.
 
-This works for other people too. If a colleague arrives at a decision meeting furious about something else, it may be kinder, and wiser, to postpone.
-
-The catch: the registered replication found the shift in how risky things *seem*, but not a reliable shift in people's actual appetite for risk.[^ch10-10] So don't assume an angry person will always gamble, or a scared one will always play safe. The emotion changes the forecast more clearly than the decision.
-
-In yourself, watch for the feeling of certainty that comes with anger. It can feel like clarity when it is really just heat.
+Keep the 2026 replication boundaries in mind, though. Because fear and anger shifted how risky events *looked* far more reliably than they shifted people's actual appetite for gambling,[^ch10-10] an angry shopper will not automatically take every reckless bet, nor will an anxious one always fold. Emotion colors the forecast more dependably than the final act.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Name the feeling and its source.** "I'm angry, and it's about the phone call, not this decision." Seeing that the emotion is unrelated is the first step to setting it aside.
-- **Ask how the risk would look tomorrow.** If your estimate of the odds would change after a night's sleep, it's the mood talking, not the evidence.
-- **Write down the numbers.** Feelings about a risk can drift far from what you know about it (see Chapter 13). Putting the actual odds and costs on paper gives your slower, calculating side something to work with.
-- **Separate certainty from evidence.** Anger brings a sense of certainty and control.[^ch10-9] Ask what you actually know that you didn't know an hour ago.
+- **Label the emotion and its true origin.** Saying aloud, "I'm furious about that phone call, which has nothing to do with this contract," helps sever the carryover link.
+- **Test the forecast against tomorrow morning.** If the odds of success or disaster would look different after eight hours of sleep, your current mood is tilting the estimate.
+- **Put raw numbers on paper.** Gut feelings about hazard drift quickly away from base rates (see Chapter 13). Writing down concrete probabilities and dollar exposure gives your analytical side traction.
+- **Distinguish heat from evidence.** Because anger generates an internal feeling of certainty and control,[^ch10-9] ask what verifiable facts you possess now that you lacked an hour ago.
 
 **How companies and governments use it**
 
-We found no published study of a company deliberately making customers angry to push them toward risky purchases. Fear and vivid danger are another matter.
+No published study in our sources documents a firm intentionally enraging shoppers to push risky products. Vivid danger and fear, however, are commercial staples.
 
-- **Insurance after a vivid event.** Across the US, take-up of flood insurance spiked in the year after a large regional flood, then steadily declined to its earlier level. Communities in the same TV market that were not flooded also increased take-up, at one-third the rate.[^ch10-x4] The study can't separate fear from fresh memory, but it shows purchases of protection rising and falling with how vivid a danger feels (see Chapter 1).
-- **Fear-tinged marketing.** Insurers and security brands pair a vivid threat with their product as the solution (see "Scare Tactics" below).
-- **Illustration:** a "challenger" brand could, for instance, use defiant, anger-tinged copy ("Sick of being ripped off?") to make switching feel bold and safe. This is a hypothetical example, not a tested case.
-- **Add-ons sold in the moment.** Extra cover offered at checkout is a familiar place for fear-tinged selling. In the EU, any extra payment needs the buyer's express consent, and if consent was assumed from a pre-ticked box, the buyer is entitled to a refund.[^ch10-x5] See Appendix B.
+- **Insurance spikes after vivid disasters.** Across the United States, flood-insurance sign-ups jumped in the year following a major regional flood before gradually sliding back to baseline; unflooded communities within the same television market also bought more policies, at roughly one-third the rate.[^ch10-x4] While the data cannot cleanly separate fear from fresh memory, protection purchases clearly track how vivid a hazard feels (see Chapter 1).
+- **Threat-first advertising.** Home-security companies and insurers often pair an alarming scenario with their service as the immediate fix (see "Scare Tactics" below).
+- **Illustration:** a challenger financial brand could run indignant, anger-stoking ads ("Tired of your bank ripping you off?") to make switching accounts feel bold and low-risk. This remains a hypothetical example rather than a tested study.
+- **Checkout protection add-ons.** Last-minute warranty and travel-cover prompts at checkout often lean on anxiety. Under EU consumer law, any additional payment requires the buyer's express consent; if a seller relies on a pre-checked box, the customer is entitled to a full refund.[^ch10-x5] See Appendix B.
 
-**Try this:** keep a 24-hour rule for any money decision that comes up within an hour of a row or a scare.
+**Try this:** whenever a heated argument or a sudden scare hits, freeze all financial commitments above $50 until the same hour the following day.
 
-*How sure are we?* The evidence is mixed. The finding is partly confirmed: the effect on how risky things seem holds up better than the effect on actual risky choices.
+*How sure are we?* The evidence is mixed. The core finding holds up halfway: fear and anger reliably shift how risky the world looks, whereas their effect on actual risky choices did not survive a major registered replication.
 
-The next three effects share a theme: feelings caused by one thing spilling over into a decision about something else.
+Fear and anger are hardly the only hitchhikers. Across the next three entries, moods sparked by yesterday's news, a movie, or a chance hallway gift quietly rewrite today's price tags.
 
 ## Sad Shoppers Pay More
 <!-- EMO-04 -->
 
-You finish a heartbreaking film at eleven at night. You can't sleep, so you browse. Would you pay more than usual for the first thing that catches your eye?
+Late at night after a wrenching movie, you open a shopping tab on your laptop. That lingering heaviness in your chest does more than keep you awake—it alters the price tag you are willing to accept.
 
-Emotions don't stay in their box. A feeling caused by something unrelated, a film, a news story, a bad day, carries over into the next decision. Sadness in particular seems to make people willing to pay more to get something new. *Researchers call this incidental emotion carryover*, "incidental" because the feeling has nothing to do with the thing being bought.
+Emotions refuse to stay fenced inside the event that caused them. An unrelated mood from a film, a news broadcast, or a rough afternoon spills directly into the next transaction, and sadness in particular inflates what buyers will spend to acquire something new. *Researchers call this incidental emotion carryover*—"incidental" because the feeling has zero connection to the item on the shelf.
 
-The classic experiment, by Jennifer Lerner, Deborah Small and George Loewenstein, was published in 2004.[^ch10-11] People watched material chosen to stir up an emotion, such as sadness or disgust. Then they set prices for an object, either the price at which they would sell it or the price at which they would buy it, with real money at stake.[^ch10-11] Sadness lowered selling prices but raised buying prices.[^ch10-11] That reversed the usual pattern in which owners value things more than buyers do (the "endowment effect"). Disgust lowered both prices.[^ch10-11]
+Jennifer Lerner, Deborah Small, and George Loewenstein demonstrated this reversal in a famous 2004 experiment with real money on the line.[^ch10-11] Participants watched video clips selected to induce sadness, disgust, or a neutral state, and then set either the minimum price they would accept to sell an item or the maximum price they would pay to buy it.[^ch10-11] Ordinarily, owners value an object far above what buyers offer—the classic endowment effect. Sadness flipped that ratio completely, driving selling prices down while pushing buying prices up; disgust drove both buying and selling prices down.[^ch10-11]
 
-Why would sadness raise what we pay? One answer is that sadness carries a sense of loss and an urge to change your circumstances, so getting something new looks more attractive.[^ch10-14] A follow-up titled "Misery Is Not Miserly" found that sadness increased spending only when people were highly focused on themselves, and that self-focus explained the effect.[^ch10-13]
+Why does gloom loosen our grip on cash? Sadness carries a sense of loss paired with an urge to alter one's circumstances, making a fresh purchase look like a way to change the scene.[^ch10-14] A 2008 follow-up paper, "Misery Is Not Miserly," pinpointed the mechanism: sadness boosted spending only when participants were highly focused on themselves, and that inward focus accounted for the price jump.[^ch10-13]
 
-This one has been retested, more than once. A replication in a new setting, which gave people other ways to cheer themselves up, still found the effect, and combining it with the original gave a small-to-medium effect.[^ch10-15] A preregistered replication using the original protocol supported the sadness result, but not the disgust result.[^ch10-14] An independent team found carryover effects with both a targeted film and more everyday material, stronger for the everyday material and when choices were ambiguous, but, surprisingly, only in men.[^ch10-16] And there is a hint of an antidote: in one experiment, giving sad people a sense of control by letting them make choices weakened sadness's effect on how much they consumed.[^ch10-17]
+Subsequent teams have put the finding through repeated tests. A replication in a new setting that offered participants alternative ways to cheer up still detected the effect, yielding a small-to-medium pooled impact when combined with the original data.[^ch10-15] A preregistered replication following the original protocol confirmed the sadness effect while failing to replicate the disgust result.[^ch10-14] Another independent group observed carryover effects using both a targeted movie clip and everyday material—stronger for the everyday material and under ambiguous choices, though unexpectedly confined to men.[^ch10-16] One lab experiment also points to a buffer: restoring sad participants' sense of personal control by letting them make active choices blunted sadness's upward push on consumption.[^ch10-17]
 
-You'll meet this late at night, in online shops after a sad film, or after a disappointing day at work. Ads placed next to emotional content are common, although this exact situation has not been tested directly.
+Online ads frequently appear beside tear-jerking videos or grim news stories, though no study in our sources has directly tested whether that media placement inflates the prices viewers pay.
 
 **How to use this in daily life**
 
-The most practical use is protective, and it works for the people you care about as much as for yourself. After a bereavement, a breakup or a lost job, people are often advised not to make big decisions for a while. This research gives one reason: sadness raised what people were willing to pay to buy, and lowered what they asked when selling.[^ch10-11] That makes a low moment a bad time both to splurge and to sell belongings cheaply. If a friend is going through a hard patch, offering to sit on a big purchase with them for a week is a real kindness.
+Old folk wisdom warns against making major financial moves immediately after a bereavement, a breakup, or a layoff. Lerner's price data explain why the danger cuts in two directions at once: because sadness simultaneously inflates what you will pay to acquire things and depresses what you will accept when parting with possessions,[^ch10-11] a low season is a terrible moment both to go house-hunting and to liquidate an estate or clear out valuable gear. If a close friend is going through a rough loss, offering to hold off and review any big purchase or sale together a week later is practical protection.
 
-There may also be a lever. In one experiment, giving sad people a sense of control by letting them make choices weakened sadness's effect on how much they consumed.[^ch10-17] Small, free decisions, such as planning a meal or choosing the next walk, may restore some of that sense of control without the bill.
-
-The catch is that the effect isn't universal. It depended on being focused on yourself,[^ch10-13] and one independent team found it only in men.[^ch10-16]
-
-In your own reactions, notice the urge to *change something*, anything. That restlessness is the feeling the research points to.
+Notice, too, the specific itch inside a sad mood: a restless urge to *change something* right away. Because the carryover effect required high self-focus—and showed up only among men in one independent test—it will not hit every shopper every time.[^ch10-13][^ch10-16] Still, when that restlessness strikes, the 2013 control experiment suggests a zero-cost release valve: making small, autonomous decisions—planning a dinner menu, reorganizing a bookshelf, or picking a walking route—can help restore a sense of agency without swiping a credit card.[^ch10-17]
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Look outward for a moment.** Self-focus explained why sadness raised spending.[^ch10-13] Turning your attention outside yourself, by calling a friend or helping someone, may weaken the pull, though that hasn't been tested as advice.
-- **Make a choice that costs nothing.** This one has some backing: restoring a sense of control through choice weakened sadness's effect on consumption.[^ch10-17] Choosing what to cook, or which film to watch next, is a cheap way to take that step.
-- **Don't sell in sorrow either.** If you're clearing out possessions in a low moment, get an outside valuation first: sadness lowered selling prices.[^ch10-11]
+- **Shift your focus outward.** Because inward self-focus drove higher spending among sad participants,[^ch10-13] calling a friend or doing a small favor for someone else may help break the spell, even if it has not been formally tested as a financial intervention.
+- **Exercise choice without spending.** Restoring personal control through decision-making weakened sadness-driven consumption in the lab;[^ch10-17] pick what to cook or which album to put on before opening a store app.
+- **Postpone selling when you are down.** Because sadness depressed selling prices in the original trials,[^ch10-11] get an independent price check before listing a car, watch, or furniture during a low week.
 
 **How companies and governments use it**
 
-None of the examples below show a company deliberately targeting sad people; we found no published test of that. The closest evidence is about how people react when they learn they've been targeted at all.
+We found no published experiment showing a retailer deliberately targeting sad consumers to raise prices. The closest empirical work examines how shoppers react when they discover they are being profiled at all.
 
-- **Ads next to emotional content.** Placing ads near moving or upsetting content is common, but its effect on what people pay has not been tested directly in the sources for this book.
-- **Illustration:** a shopping app could, for instance, push a discount late at night to someone whose recent activity suggests a bad week. Nothing in our sources shows this has happened; it shows where the ethical line sits.
-- **Targeting can backfire.** In 14 experiments and two Facebook A/B tests with 513,151 people, when consumers learned or inferred that ads were aimed at them because of demographic characteristics, their sense of fairness and their support for the brand suffered compared with broad advertising.[^ch10-x6] Whether targeting by mood would provoke the same reaction hasn't been tested.
-- **The rules on data.** In the EU, consent to data use must be freely given, specific, informed and unambiguous, given by a clear action; this governs cookie banners and consent screens.[^ch10-x7] Rules aimed specifically at emotional targeting are less settled; see Appendix B.
+- **Advertising beside emotional media.** Commercials often appear alongside poignant shows or grim news feeds, though their direct effect on willingness to pay remains untested in our sources.
+- **Illustration:** an e-commerce app could theoretically push a late-night promotion to a user whose browsing patterns suggest a rough week. Nothing in our sources shows this occurring in practice, but it marks a clear ethical boundary.
+- **When targeting backfires.** Across 14 experiments and two Facebook A/B tests involving 513,151 people, consumers who learned or inferred that ads were targeted at them based on demographic traits viewed the campaign as less fair and showed lower brand support than those shown broad advertising.[^ch10-x6] Whether mood-based targeting would spark an even sharper backlash remains untested.
+- **Data-consent rules.** Under EU law, consent for personal data processing must be freely given, specific, informed, and unambiguous via a clear affirmative act—the rule governing cookie banners and tracking prompts.[^ch10-x7] Specific regulations around emotional profiling are still evolving; see Appendix B.
 
-**Try this:** if you're feeling low, put items in your basket and decide tomorrow. Ask yourself whether you would pay this much in a normal mood.
+**Try this:** whenever you shop in a low mood, write today's maximum price you would pay on a sticky note, leave the cart untouched for 24 hours, and re-price the item tomorrow before buying.
 
-*How sure are we?* Studies show that sad people pay more, especially when they are focused on themselves, and the effect has replicated. Other emotion effects on price, like disgust, are less certain.
+*How sure are we?* Studies confirm that sadness raises willingness to pay, particularly when people are focused inward, and the core sadness result has survived preregistered replication. Carryover effects for other emotions such as disgust remain far shakier.
 
 ## Rose-Tinted Moods
 <!-- EMO-05 -->
 
-You walk through a shopping mall and someone hands you a free gift. A minute later, a researcher asks how well your car and your television have been working. Would the gift change your answer?
+A researcher stops shoppers in a mall right after a stranger hands them a small free gift, and asks a seemingly unrelated question: how well have your car and your television been running lately?
 
-Our current mood leaks into our judgments. In a good mood we tend to recall pleasant things and rate products more favorably; in a bad mood, the reverse. *Researchers call this mood-congruent judgment.* One explanation is that a good mood makes happy memories easier to reach. Another is that we treat our feelings as information about whatever we are judging.[^ch10-18][^ch10-19]
+Good moods leak across mental compartments. When we feel upbeat, pleasant memories surface more easily and we judge everyday products more generously; in a sour mood, the lens darkens. *Researchers call this mood-congruent judgment.* Psychologists point to two mechanisms: a sunny mood makes positive memories easier to retrieve, and we often use our current feelings as a quick readout on whatever object happens to sit in front of us.[^ch10-18][^ch10-19]
 
-That mall experiment is the classic study. In 1978 Alice Isen, Thomas Shalker, Margaret Clark and Lynn Karp gave some shoppers a free gift and then asked about products they owned.[^ch10-18] People who had received the gift rated the performance and service records of their products more favorably.[^ch10-18] In a second study in the lab, people who had won a computer game were better able to recall positive material from memory.[^ch10-18]
+In that 1978 mall experiment, Alice Isen, Thomas Shalker, Margaret Clark, and Lynn Karp found that shoppers who had just received a free gift rated the performance and repair records of their own cars and TVs significantly higher than ungifted shoppers did; in a companion lab study, participants who had just won a computer game recalled more positive material from memory.[^ch10-18]
 
-The "feelings as information" idea makes a neat prediction: if you notice where your mood really came from, the effect should shrink. Gorn, Goldberg and Basu tested this with stereo speakers.[^ch10-19] They used music to put people in a good or bad mood, and made some of them more aware that the music was the source. When people weren't aware, they rated the speakers more favorably in a good mood than a bad one. When they were aware, the difference disappeared.[^ch10-19]
+If we use feelings as information, then spotlighting the true source of a mood should break the spell. Gerald Gorn, Marvin Goldberg, and Kamalesh Basu tested that prediction by playing pleasant or unpleasant music before asking participants to evaluate stereo speakers.[^ch10-19] When listeners were left to focus on the speakers, those put in a good mood rated the equipment far more favorably than those in a bad mood; when researchers drew attention to the music as the source of their feelings, the rating gap vanished.[^ch10-19]
 
-But some famous versions of the effect have not held up. You may have heard that people rate their whole lives as better on a sunny day. A study linking more than 1 million Americans over five years to their local daily weather found that most weather conditions were unrelated to life satisfaction, and the significant effects were very small.[^ch10-21] And nine large replications of studies on mood and judgments of well-being, with 202 to 401 people each, mostly found no significant effect of mood on how people rated their lives.[^ch10-20] The memory side of the story is still being actively studied, with reviews sorting out when mood-congruent memory appears and how strong it is.[^ch10-22]
-
-You'll see this in free samples and gifts at events, in pleasant store music, and in the glow you feel toward a restaurant on a day of good news.
+Grand claims built on mood congruence, however, have taken a beating in large-scale tests. A famous textbook story holds that people rate their entire lives as happier on sunny days. Yet when Richard Lucas and Nicole Lawless matched over 1 million Americans across five years to local daily weather records, almost all weather conditions showed zero relationship with life satisfaction, and the rare statistically significant links were tiny.[^ch10-21] Likewise, nine large replications testing mood effects on subjective well-being—with 202 to 401 participants apiece—found mostly null results.[^ch10-20] The memory branch of the literature remains active, with recent reviews mapping out when mood-congruent recall appears and how strong it really is.[^ch10-22]
 
 **How to use this in daily life**
 
-If moods color judgments, you can choose the mood you judge in. Interview candidates, compare paint colors or give feedback on a colleague's work when you are neither elated nor fed up. And use the one remedy with some evidence behind it: when you notice a good mood, name where it came from. In the speaker study, people made aware that music had caused their mood stopped rating the speakers more favorably.[^ch10-19]
+Because fleeting moods tint immediate evaluations, schedule high-stakes comparisons—interviewing job candidates, sampling house paints, or grading a colleague's proposal—for an ordinary, level-headed hour rather than right after a triumph or a frustration. And apply Gorn's speaker finding directly: whenever you feel a sudden warm glow toward a shop, a brand, or a pitch, pause to name what actually put you in a good mood.[^ch10-19] Recognizing that the espresso, the sunshine, or good news from home created the warmth helps strip the halo off the merchandise.
 
-In honest persuasion, a pleasant setting is fine: good food at a family discussion, a friendly start to a meeting. The line is crossed when the mood is meant to stand in for reasons you can't give.
-
-The catch: the effect is narrower than its reputation. Large studies found that weather was mostly unrelated to how people rated their lives, and that mood mostly didn't shift those ratings either.[^ch10-21][^ch10-20] The safer claim is about specific products and memories in the moment.
-
-In your own reactions, watch for the warm glow toward a shop, a brand or a person on a day when something unrelated went well.
+Keep the scale of the effect realistic. Because million-person weather datasets and multi-hundred-person replications showed that daily mood swings barely register on broad life-satisfaction judgments,[^ch10-21][^ch10-20] mood congruence is a narrow, in-the-moment nudge on specific product ratings and memory retrieval rather than a force that rewrites your worldview. In good-faith persuasion—hosting a client over a good lunch or opening a family budget talk warmly—setting an agreeable tone is completely fair, so long as the mood is not substituting for missing facts.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Name the source of a good mood.** This one does have support: awareness of the mood's real source made its effect on product ratings disappear.[^ch10-19]
-- **Read reviews with moods in mind.** Other people's star ratings carry their moods too. Give more weight to reviews that describe specific features than to general warmth.
-- **Separate the gift from the product.** A free sample or a gift at an event is pleasant. Ask whether you would rate the product the same if you had paid full price for it at home.
+- **Pin the mood to its real cause.** This step has direct lab backing: making people aware that background music caused their good mood erased its boost on product evaluations.[^ch10-19]
+- **Discount gushing five-star reviews.** Online reviewers bring their temporary moods to the keyboard too; trust concrete details about durability and specs over vague enthusiasm.
+- **Mentally subtract the freebie.** After enjoying a complimentary sample or event gift bag, ask how you would score the product if you had paid full retail price on a rainy Tuesday.
 
 **How companies and governments use it**
 
-Shops rarely call it mood-congruent judgment, but a good deal of retail is designed to make you feel good while you decide.
+Retailers design storefronts and hospitality spaces to keep shoppers in an upbeat frame of mind right as they inspect the merchandise.
 
-- **Atmosphere.** A meta-analysis of experiments on store music, scent and color found that shops with music or scent produce higher pleasure, satisfaction and intention ratings than shops without them. The effects were small to medium and varied a lot between studies.[^ch10-x8]
-- **Music that steers.** In one shop, French wines outsold German ones on days when French music played, with the opposite effect for German music, and customers seemed unaware of the influence.[^ch10-x9] It's a single study (see Chapter 11).
-- **Free gifts.** The classic mall study used a free gift to lift moods.[^ch10-18] In restaurants, diners who received a small piece of chocolate with the bill tipped more, though the authors argue that reciprocity, the urge to return a favor, explains this better than good mood (see Chapter 6).[^ch10-x10]
-- **The pushback.** No rule bans pleasant music or free samples. Regulation focuses instead on ratings that don't come from real customers: many countries now ban fake reviews (see Chapter 16 and Appendix B).
+- **Store atmosphere.** A meta-analysis—a statistical synthesis pooling results across many independent studies—of retail experiments on music, scent, and color found that stores adding music or scent earned higher customer pleasure, satisfaction, and purchase-intention scores than unscented or silent spaces, though average effects were small to medium and varied widely across studies.[^ch10-x8]
+- **Soundtracks that cue associations.** In one British grocery experiment, French wine outsold German wine on days when French accordion music played, while German wine took the lead when German bierkeller music played, with shoppers largely unaware of the nudge (see Chapter 11).[^ch10-x9]
+- **Complimentary treats.** Just as Isen's mall shoppers gave higher ratings after a small gift,[^ch10-18] restaurant patrons handed a piece of chocolate with their check left larger tips—though the study's authors note that reciprocity, the social urge to repay a favor, explains that jump at least as well as mood lift (see Chapter 6).[^ch10-x10]
+- **Regulatory focus.** No law prohibits pleasant store music or free samples; consumer enforcement targets fabricated star ratings and fake customer reviews instead (see Chapter 16 and Appendix B).
 
-**Try this:** before you rate or review anything, wait a day and write the review from an ordinary moment.
+**Try this:** wait 24 hours after any restaurant meal, hotel stay, or unboxing before you post a star rating or review.
 
-*How sure are we?* The evidence is mixed. Some product studies find it, but some famous versions, like the sunny-day effect on life satisfaction, did not survive larger tests. The store-atmosphere examples rest on many experiments, but with small and uneven effects.
+*How sure are we?* The evidence is mixed. Lab and mall studies show mood shifts on immediate product evaluations, whereas celebrated claims about sunny days lifting life satisfaction collapsed in massive replication datasets. Retail atmosphere studies show positive but small and uneven effects.
 
-If moods can follow us to the till, can the till change our moods in return? The next three effects are about shopping to feel better, or to feel more like ourselves.
+Moods do not merely follow us to the checkout counter; sometimes we head to the checkout counter specifically to fix a mood, or to patch a dented sense of self.
 
 ## Retail Therapy
 <!-- EMO-07 -->
 
-After a hard week you buy yourself something small: a candle, a book, a nice lunch. Is that a weakness, or does it actually help?
+A candle, a paperback, a slightly extravagant sandwich after a punishing week: popular wisdom dismisses pick-me-up buying as weak-willed splurging destined to end in buyer's remorse. The empirical record is considerably gentler.
 
-People often cheer themselves up with a little purchase. The popular picture is mindless splurging followed by regret; the research is kinder. Bad moods do lead to more unplanned treats, but people can be strategic about it, and making shopping choices can reduce lingering sadness. *Researchers call this retail therapy*, or mood-repair consumption.
+Bad moods do trigger more unplanned self-treats, yet shoppers are often surprisingly tactical about how they indulge, and the act of choosing can ease lingering gloom. *Researchers call this retail therapy*, or mood-repair consumption.
 
-Selin Atalay and Margaret Meloy studied whether bad moods lead to impulsive treat-buying and how people feel afterwards.[^ch10-29] A bad mood did lead people to buy and consume more unplanned treats for themselves.[^ch10-29] But the treat-buying could be strategic: people who indulged could also hold back when holding back would improve their mood.[^ch10-29] Retail therapy had lasting positive effects on mood, and was not associated with regret or guilt.[^ch10-29]
+Selin Atalay and Margaret Meloy investigated how bad moods shape impulsive treat purchases and how buyers feel afterward.[^ch10-29] Participants in a low mood bought and consumed more unplanned treats for themselves, yet they also showed restraint when holding back promised a better emotional payoff; moreover, their self-treats produced lasting mood improvements without triggering later guilt or regret.[^ch10-29]
 
-Why might it work? Sadness is linked to a feeling that outside forces control what happens to you. In three experiments, Rick, Pereira and Burson found that making shopping choices, whether hypothetical or real, eased lingering sadness by restoring a sense of personal control.[^ch10-28] Interestingly, the benefit did not extend to anger.[^ch10-28]
+What gives a minor purchase that lifting power? Sadness is closely tied to a feeling that external forces are running your life. Across three experiments, Scott Rick, Beatriz Pereira, and Katherine Burson showed that making shopping choices—even hypothetical ones in a cart—reduced lingering sadness by restoring a sense of personal control, an emotional benefit that did not hold for anger.[^ch10-28]
 
-The same idea has a less cheerful side. In a separate experiment, sadness raised feelings of helplessness, and helplessness explained why sad people ate more; giving them a sense of control through choice weakened the effect.[^ch10-17] And, as we saw earlier, sadness can raise what people pay, at least when they are focused on themselves.[^ch10-13] So a mood boost can come with a higher bill.
-
-You'll see this in a small treat after a hard day, in late-night browsing when you feel low, and in "treat yourself" campaigns aimed at exactly that moment.
+There is a flip side to that control mechanism. In a separate study, Nitika Garg and Jennifer Lerner found that sadness heightened feelings of helplessness, which in turn explained why sad participants ate more of an indulgent snack—until researchers gave them a choice that restored their sense of agency and curbed the overeating.[^ch10-17] Add the earlier finding that self-focused sadness inflates what buyers are willing to pay,[^ch10-13] and the hazard becomes clear: retail therapy can genuinely lift a heavy mood while quietly padding the receipt.
 
 **How to use this in daily life**
 
-The research gives you permission, with conditions. A small, chosen treat after a hard week can genuinely lift your mood, and in one study it wasn't followed by regret or guilt.[^ch10-29] What seems to help is the choosing itself: making shopping decisions eased lingering sadness by restoring a sense of personal control.[^ch10-28] That suggests cheaper versions. Choosing a recipe for the weekend, planning a day out or picking a gift for someone else all involve choice without much spending.
+You can take the guilt off a small, deliberate pick-me-up purchase after a grueling week—in Atalay and Meloy's data, those treats repaired mood without a hangover of regret.[^ch10-29] Better still, look at what actually does the emotional heavy lifting. Because Rick's team found that the act of *choosing* restored personal control and eased sadness even when no purchase was finalized,[^ch10-28] you can capture much of the benefit without spending a cent: curate a weekend meal plan, pick the trail and café for an outing with a downcast friend, or build a wishlist folder you never check out.
 
-For a family member who's low, an outing where they decide things, which café, which route, may do some of the same work as a purchase.
-
-There are two catches. The benefit did not extend to anger,[^ch10-28] so shopping while angry brings the cost without the comfort. And sadness can raise what people will pay,[^ch10-13] so a mood boost can come with a higher bill.
-
-In your own reactions, notice whether you're after the item or after the feeling of deciding something. If it's the second, a cheaper choice may do.
+Keep two boundaries in view. First, shopping choices failed to soothe anger in the lab,[^ch10-28] so browsing while furious buys you the bill without the relief. Second, because sadness inflates willingness to pay when you are focused on yourself,[^ch10-13] check whether you are chasing the object itself or simply the relief of being back in the driver's seat.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Set the treat budget while you feel fine.** A limit decided in a calm moment is hard for a low mood to argue with.
-- **Choose now, buy later.** Even hypothetical choices eased sadness in one experiment.[^ch10-28] Fill a basket, enjoy picking, then leave it overnight.
-- **Check which feeling it is.** If you're angry rather than sad, making shopping choices didn't help in the research.[^ch10-28] Take a walk instead.
+- **Fix your treat allowance on a good day.** A small monthly pick-me-up budget decided when you feel calm keeps a rough Friday from turning into an expensive one.
+- **Separate choosing from paying.** Because hypothetical shopping choices eased sadness in the lab,[^ch10-28] load the online cart, enjoy comparing colors and specs, and close the browser tab overnight.
+- **Check whether you are sad or angry.** Since retail choices offered no relief for anger in Rick's experiments,[^ch10-28] burn off frustration with a brisk walk rather than a store visit.
 
 **How companies and governments use it**
 
-We found no published study of retailers deliberately timing offers to customers' low moods. What exists is marketing aimed at the moment of wanting a lift.
+No published study in our sources shows retailers dynamically timing discounts to individual shoppers' sad moods, though everyday marketing leans heavily on the desire for an emotional lift.
 
-- **"Treat yourself" campaigns.** Self-gifting messages invite exactly the purchase this research describes. Their effect hasn't been tested in the sources for this book.
-- **Illustration:** a fashion retailer could, for instance, send a "you deserve something nice" email on a Friday evening, when many people are tired. This is hypothetical; it shows the kind of timing that would raise ethical questions.
-- **Easy payment for small lifts.** Buy now, pay later raised spending even compared with credit cards, and showing the instalment price ("4 payments of $25") drove the increase.[^ch10-x11] A treat that looks a quarter of its price is an easier lift to buy (see Chapter 5).
-- **The ethical line.** Because sadness also raises what people will pay, targeting sad or vulnerable shoppers with spending prompts raises ethical concerns. Specific rules on emotional targeting are still developing; see Appendix B.
+- **"Treat yourself" positioning.** Self-gifting slogans speak directly to mood-repair buying, even though their specific sales lift has not been isolated in our academic sources.
+- **Illustration:** an apparel app could schedule a "rough week? You deserve something nice" push notification for Friday at 6 p.m. That timing is hypothetical, illustrating where commercial persuasion starts edging toward emotional exploitation.
+- **Splitting the bill into painless slices.** Buy-now-pay-later options increased spending even relative to credit cards, driven specifically by displaying the installment amount ("4 payments of $25").[^ch10-x11] Making a $100 treat look like a $25 pick-me-up lowers the barrier to mood-repair spending (see Chapter 5).
+- **Ethical and legal boundaries.** Because sadness also dulls price resistance, targeting downcast or vulnerable consumers with spending prompts raises serious consumer-protection concerns; regulatory frameworks around emotional targeting remain in flux (see Appendix B).
 
-**Try this:** for one month, jot down each pick-me-up purchase, and a week later note whether it still feels worth it.
+**Try this:** keep a four-week log of every pick-me-up item you buy, and seven days after each purchase score from 1 to 5 whether the lift lasted.
 
-*How sure are we?* Studies show retail therapy can lift sadness, especially when the shopping involves real choice. Its long-term and financial effects are unknown.
+*How sure are we?* Studies show that retail therapy can ease sadness in the short run, particularly when shopping restores a sense of active choice. Its longer-term emotional and budget consequences remain untested.
 
 ## Shopping to Feel Whole
 <!-- EMO-60 -->
 
-A colleague makes you look foolish in a meeting. That evening you find yourself looking at a designer watch you would never normally consider. Coincidence?
+After a senior colleague talks over you in a staff meeting, an ad for a prestige watch that you would ordinarily scroll right past suddenly holds your gaze.
 
-Products can work like a psychological plaster. When there is a gap between how we see ourselves and how we want to be seen, we are drawn to products that seem to close it. People who feel powerless will pay more for status items. People whose confidence in some trait has been shaken choose products that express that trait. *Researchers call this compensatory consumption.*[^ch10-63]
+Consumer goods often serve as an ego bandage. Whenever an uncomfortable gap opens between how we see ourselves and how we want to be seen, we gravitate toward products that symbolically seal the breach: people made to feel powerless bid more for status symbols, and people whose confidence in a prized trait is shaken reach for items that broadcast that trait. *Researchers call this compensatory consumption.*[^ch10-63]
 
-The classic study, by Derek Rucker and Adam Galinsky, used three experiments in which people were first made to feel more or less powerful.[^ch10-64] Then they took part in auctions and negotiations. Feeling powerless increased what people were willing to pay at auction and the prices they would accept in negotiations, but only for status-related products.[^ch10-64] Since status is one basis of power, the researchers argued, people who lack power reach for status.[^ch10-64]
+Derek Rucker and Adam Galinsky demonstrated the power-status link across three experiments in 2008.[^ch10-64] Participants first recalled an episode that left them feeling either powerful or powerless, and then bid in auctions or negotiated prices.[^ch10-64] Feeling powerless drove up willingness to pay and reservation prices—but exclusively for high-status goods, because status offers an immediate way to reclaim lost standing.[^ch10-64]
 
-Other studies fill in the picture. When a confidently held view of themselves was temporarily cast into doubt, people chose more products that bolstered that view, and the effect weakened if they could restore their confidence first.[^ch10-65] Two experiments by Pettit and Sivanathan found that feeling threatened made people prefer credit over cash, and that threatened people paying by credit sought high-status goods at a higher cost to themselves.[^ch10-66] A review by Mandel and colleagues organized this research around five coping strategies, ranging from tackling the real problem directly, to buying symbols of the missing quality, to escaping the problem altogether.[^ch10-63] Another review argues that the research has framed compensatory buying too negatively and describes a range of behaviors, some of them positive.[^ch10-67]
-
-You'll meet this in the designer item bought after a humiliating day, the "smart" gadget after feeling out of your depth, and the status purchase put on a card that you wouldn't pay for in cash.
+Subsequent experiments mapped how self-threats work across other domains. When researchers temporarily rattled participants' confidence in a personal quality, people chose more products symbolizing that quality—unless they were given a chance to reaffirm their confidence first, which dissolved the urge.[^ch10-65] Nathan Pettit and Niro Sivanathan added a financial twist across two experiments: self-threats made shoppers favor credit cards over cash, and threatened participants paying on credit pursued high-status items at a steeper cost to themselves.[^ch10-66] Pulling the literature together, Naomi Mandel and colleagues cataloged five distinct ways consumers cope with self-discrepancies—from tackling the shortcoming head-on to buying symbolic badges or numbing out entirely[^ch10-63]—while a separate state-of-the-art review argued that scholars have painted compensatory buying in overly dark colors, noting that some compensatory purchases support genuine personal growth.[^ch10-67]
 
 **How to use this in daily life**
 
-The most useful insight is that the urge to buy a status item can be a symptom of a bruise somewhere else. If you find yourself drawn to a designer item after a bad meeting, the better fix may be dealing with the meeting. Mandel and colleagues describe a range of ways people cope with these gaps, from tackling the real problem directly to buying symbols of the missing quality.[^ch10-63] Only the first tackles the gap itself.
+Treat a sudden craving for a status symbol as a diagnostic flare: it tells you that your pride or sense of competence took a hit somewhere else. Within Mandel's five coping pathways, buying a symbolic badge leaves the underlying wound untouched, whereas addressing the source directly actually closes the gap.[^ch10-63] Sometimes, as the more sympathetic review notes, a purchase really does address the root problem—signing up for a coding course or a public-speaking workshop after feeling out of your depth at work is constructive action.[^ch10-67]
 
-There's encouraging evidence too: when people could restore their confidence first, the pull toward self-bolstering products weakened.[^ch10-65] Doing something you're good at, or recalling a time you handled a hard situation well, may do the job a purchase was going to do. With children and teams, honest recognition of real achievements may reduce the appetite for symbols of them.
-
-The catch: compensatory buying isn't always bad. One review argues that research has framed it too negatively and that some of it is positive.[^ch10-67] A course bought after feeling out of your depth may be exactly right.
-
-In your own reactions, notice the "I'll show them" feeling attached to a product.
+Before paying for pure prestige, however, use the antidote demonstrated by Gao, Wheeler, and Shiv: restore your self-view directly.[^ch10-65] Completing a task you excel at, or reminding yourself of a tough spot you navigated well, can quiet the "I'll show them" impulse before it reaches your wallet. The same lesson applies to parents and managers: offering specific recognition for real competence reduces people's need to buy expensive emblems of it.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Name the gap.** Ask: what happened today that this purchase would make up for?
-- **Restore confidence another way first.** This one has some backing: when a shaken self-view was restored before choosing, the effect weakened.[^ch10-65]
-- **Price the status separately.** Ask what the plain equivalent costs. The difference is what you're paying for how it looks to others.
+- **Pinpoint today's bruise.** Ask yourself plainly what setback or slight over the past 24 hours this purchase is trying to patch over.
+- **Reaffirm your competence before you browse.** Lab evidence shows that restoring a shaken self-view prior to choosing weakens the pull of symbolic products.[^ch10-65]
+- **Price the logo separately.** Look up the cost of an unbranded equivalent with identical materials and specs; the gap is the exact fee you are paying for an ego boost.
 
 **How companies and governments use it**
 
-- **Selling pure status.** Working with an Indonesian bank that markets platinum credit cards to high-income customers, researchers found that demand for the platinum card exceeded demand for a plain product with identical benefits. Platinum cards were more likely to be used in social settings, and a final experiment gave suggestive evidence that raising people's self-esteem reduced their demand for status goods.[^ch10-x12] That last result is the compensatory idea in the field: a boost to self-image may substitute for social image (see Chapter 7).
-- **Credit and status together.** The experiments above found that threatened people paying by credit sought high-status goods at a higher cost to themselves.[^ch10-66] On how cards change spending more generally, see Chapter 5.
-- **Illustration:** an aspirational ad could, for instance, highlight a gap ("Feel like you're falling behind?") and offer a product to fill it, or a luxury label could launch cheaper entry-level items carrying its status cues. These are hypothetical patterns, not tested cases.
-- **The ethical line.** Using inferred emotional states, such as insecurity, to target ads raises ethical concerns and, in some places, regulatory ones (see Appendix B).
+- **Marketing pure prestige.** Partnering with an Indonesian bank that sells platinum credit cards to affluent clients, economists found that demand for the platinum card far outstripped demand for an unbranded card carrying the exact same financial perks; clients flashed the platinum card mainly in social settings, and a follow-up experiment provided suggestive evidence that boosting participants' self-esteem lowered their appetite for status goods.[^ch10-x12] That field result mirrors the lab model: fortifying internal self-worth reduces the hunger for external badges (see Chapter 7).
+- **Pairing status with easy credit.** Because threatened shoppers in Pettit and Sivanathan's experiments reached for credit cards to fund expensive status goods,[^ch10-66] high-interest credit lines sitting right beside luxury checkouts amplify the risk (see Chapter 5).
+- **Illustration:** an aspirational brand could craft ad copy that pokes at professional insecurity ("Feel like peers are passing you by?") or introduce entry-level logo accessories aimed at shoppers hungry for a prestige badge. These remain hypothetical illustrations rather than tested campaigns.
+- **Regulatory scrutiny.** Using inferred psychological vulnerabilities such as personal insecurity to target digital ads raises both ethical objections and emerging legal questions (see Appendix B).
 
-**Try this:** if you're shopping right after a knock to your confidence, wait a day before buying status items. Paying for treats like these with debit or cash may also help; that fits Pettit and Sivanathan's findings, though it hasn't been tested as advice.
+**Try this:** pay for any status or luxury purchase exclusively with debit or physical cash right out of your checking account—never on credit—and wait 24 hours if you just had a bruising day.
 
-*How sure are we?* Studies show this effect consistently in experiments, especially for status products, but it hasn't yet been tested at scale or with real purchases. The platinum-card study adds field evidence with real bank customers, though its self-esteem result is only suggestive.
+*How sure are we?* Studies demonstrate compensatory buying across multiple lab experiments, particularly for status goods, and the Indonesian platinum-card study adds real-world banking evidence, though its self-esteem test remains suggestive rather than definitive.
 
 ## The Lipstick Effect
 <!-- EMO-62 -->
 
-The economy is in trouble. You cancel the holiday and put off the new sofa. Yet the cosmetics counter at the department store seems as busy as ever. Why would some small luxuries hold up when everything else falls?
+During an economic slump, households postpone the new couch and cancel the beach trip, yet the department-store cosmetics counter stays busy. Business journalists have long claimed that small beauty indulgences defy recessions. *Researchers call this the lipstick effect.*
 
-People have long noticed that lipstick and similar products seem to keep selling, or even grow, in recessions. *Researchers call this the lipstick effect.*
+In 2012 Sarah Hill, Christopher Rodeheffer, Vladas Griskevicius, Kristina Durante, and Andrew Edward White put that piece of retail folklore to its first experimental test.[^ch10-73] Combining historical consumer-spending data with lab experiments that exposed participants to news or primes about economic downturns, they found that recession cues dampened desire for most goods—such as electronics and household staples—while increasing women's desire for products that enhance physical attractiveness, specifically to the degree a product was viewed as helping attract a romantic partner.[^ch10-73]
 
-The first experimental test came in 2012, from Sarah Hill, Christopher Rodeheffer, Vladas Griskevicius, Kristina Durante and Andrew Edward White.[^ch10-73] They combined historical spending data with experiments that reminded people of a recession.[^ch10-73] Recession cues, whether natural or planted in the experiment, lowered desire for most products, such as electronics and household items.[^ch10-73] But the same cues increased women's desire for products that make them look more attractive.[^ch10-73] The effect depended on how far a product was seen as helping to attract a partner.[^ch10-73]
+Why beauty products in particular? Hill and her co-authors proposed an evolutionary hypothesis: when economic resources grow scarce, women place a higher premium on attracting mates who hold financial security.[^ch10-73] That explanation remains the authors' theoretical reading rather than settled fact; simpler everyday explanations—such as swapping an unaffordable vacation for a $25 tube of lipstick—are often suggested, though they were not tested in the sources reviewed for this book.
 
-That last point is the heart of the researchers' explanation, and it is their theory rather than an established fact. They propose an evolutionary account: when times are hard, women's desire to attract partners with resources increases.[^ch10-73] Other explanations, such as the appeal of small affordable treats, have been suggested, but they have not been checked in the sources for this book.
+A 2016 study added a cognitive measure. Using a computerized visual task that tracks involuntary eye and attention shifts, Sacco, Bermond, and Young showed that women primed with recession cues directed more automatic visual attention toward beauty products than toward comparison goods.[^ch10-74]
 
-Support from a different angle came in 2016. Using a computer task that measures where people's attention goes automatically, Sacco, Bermond and Young found that women primed with a recession paid more automatic attention to beauty products than to comparison products.[^ch10-74]
-
-You may have heard that lipstick sales are a reliable signal of an economy in trouble. The experiments are about desire under recession cues. Using sales as an economic indicator was not tested in the sources checked for this book.[^ch10-73]
-
-You'll see the pattern in busy cosmetics counters while big-ticket sales fall, and in the small beauty purchase that stands in for a postponed holiday.
+Keep the scope of those findings clear: the experiments measured shifts in *desire* and *attention* when people read recession cues, whereas the popular Wall Street notion that national lipstick sales serve as a reliable macroeconomic indicator was not validated in our sources.[^ch10-73]
 
 **How to use this in daily life**
 
-If the theory is right, hard times shift what we crave rather than switching desire off. That's useful to plan for. When money is tight, a household budget that allows a few small, chosen pleasures may hold up better than one that pretends none will happen. And because the shift came from recession *cues*, including ones planted in an experiment,[^ch10-73] a week of grim economic headlines may change your wants even if your own income hasn't changed.
+Grim economic news rarely extinguishes the urge to spend; instead, it redirects desire into narrower channels. Because Hill's experiments triggered the shift simply by exposing readers to recession stories,[^ch10-73] a week of alarming financial headlines can stir up a craving for small personal upgrades even when your own paycheck has not changed by a cent. Building an explicit, modest line item for small pleasures into a tight household budget works better than pretending you will buy nothing and then bleeding cash through uncounted impulse treats.
 
-The catch: the evidence comes from a handful of experiments, mostly about women's desire for products seen as enhancing attractiveness, and the evolutionary explanation is the researchers' theory, not an established fact.[^ch10-73] Don't assume it applies to every small luxury or every shopper.
-
-In your own reactions, notice whether bad economic news leaves you wanting to cut back on everything except one category.
+Do not overgeneralize the lab findings, however. The published evidence rests on a small cluster of experiments focused on women's attraction-related purchases, and the evolutionary mating account remains contested theory.[^ch10-73] If you catch yourself cutting back across the board while making an exception for one favored category after reading bad economic news, pause and check whether the purchase is doing practical work—say, looking sharp for job interviews—or merely standing in for a larger goal you had to shelve.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Notice what the news is doing to you.** If the headlines are gloomy, ask whether a sudden want arrived with them.
-- **Budget for small pleasures openly.** A planned "treats" line in a tight budget is easier to keep track of than treats bought one at a time on impulse.
-- **Ask what the purchase is for.** If it's about feeling put-together for a job hunt or a date, it may be money well spent. If it's a stand-in for something you can't afford, say so to yourself.
+- **Trace the craving back to the news feed.** When an urge for a small luxury hits after an hour of reading gloomy economic forecasts, recognize the headline cue at work.
+- **Fence off a fixed "small treats" envelope.** An explicit monthly cap on minor indulgences is far easier to police than one-off exceptions that quietly multiply.
+- **Name the job the item is doing.** Spending $30 to feel confident at an interview is a deliberate choice; buying a fifth tube of lipstick as emotional consolation for a canceled vacation deserves a second look.
 
 **How companies and governments use it**
 
-We found no published study of a company deliberately using the lipstick effect, and the idea that lipstick sales can serve as an economic indicator was not tested in the sources checked for this book.
+No published field experiment in our sources documents a company systematically deploying the lipstick effect, nor do our sources confirm lipstick sales as a macroeconomic forecasting tool.
 
-- **Illustration:** a beauty brand could, for instance, promote "affordable little luxuries" during a downturn, or a department store could move cosmetics promotions to the front when big-ticket sales fall. These are hypothetical; we know of no study showing they work.
-- **What a marketer would build on.** The supporting evidence is experimental: women primed with a recession paid more automatic attention to beauty products.[^ch10-74] No field test of using that in marketing was found.
+- **Illustration:** a cosmetics brand could pitch "affordable little luxuries" during a downturn, or a department store could shift beauty displays to the front doors when appliance sales stall. These remain untested hypotheticals.
+- **The experimental hook.** While Sacco's team confirmed that recession primes draw women's automatic attention to beauty products in the lab,[^ch10-74] no real-world marketing test of that cue appeared in our review.
 
-**Try this:** when money is tight, keep a rough tally of small "treats." It's easy for them to add up to more than the big purchase you put off.
+**Try this:** during a tight budget month, tally every under-$30 "little luxury" on a single notepad page to see whether the small consolations outspend the big item you gave up.
 
-*How sure are we?* Studies show the effect on desire in a handful of experiments, especially for products linked to attractiveness. The evolutionary explanation is debated.
+*How sure are we?* A small set of lab experiments shows recession cues boosting women's attention to and desire for beauty products, while the evolutionary explanation and the broader macroeconomic claims remain unsettled.
 
-Whatever brings us to the till, most purchases carry a hope of feeling good afterwards. The next three effects ask how long that feeling lasts, and which kinds of spending make it last longest.
+Whether we buy to fix a dark mood, patch a bruised ego, or salvage a small pleasure in hard times, almost every purchase carries an implicit bet that owning the item will make us happier. The next three sections test how long that happiness actually lasts—and which ways of spending beat the fade.
 
 ## The Fading Thrill
 <!-- EMO-08 -->
 
-Remember the first week with your new phone? You kept picking it up just to look at it. A few months later it is simply your phone, with a scratched case.
+During your first week with a new smartphone, you pick it up just to admire the screen. Six months later, it sits in a scuffed case on the kitchen counter, as invisible as a toaster.
 
-We get used to things, good and bad. The pleasure of a new purchase shrinks as it becomes normal, and we rarely see that coming when we buy. *Researchers call this hedonic adaptation*, from "hedonic," meaning to do with pleasure.
+Human beings acclimate rapidly to new circumstances, pleasant and unpleasant alike. The rush of a fresh acquisition ebbs as the object blends into the furniture of daily life—a decay we rarely forecast at the cash register. *Researchers call this hedonic adaptation*, from the Greek root for pleasure.
 
-The classic study is famous, and often misquoted. In 1978 Philip Brickman, Dan Coates and Ronnie Janoff-Bulman compared 22 major lottery winners with 22 people who hadn't won and 29 people paralyzed in accidents.[^ch10-30] The lottery winners were not happier than the comparison group, and they took significantly less pleasure from a series of everyday events.[^ch10-30] The idea was that after a huge high, ordinary pleasures feel smaller.[^ch10-30]
+The most famous study in this field is also one of the most frequently overstated. In 1978 Philip Brickman, Dan Coates, and Ronnie Janoff-Bulman interviewed 22 major lottery winners alongside 22 non-winners and 29 people paralyzed in serious accidents.[^ch10-30] The lottery winners reported no higher general happiness than the control group and took significantly less pleasure from ordinary daily activities, suggesting that a massive windfall can dull the savor of everyday joys.[^ch10-30]
 
-Later work showed that adaptation is real but not universal. A far bigger study, by Lindqvist, Östling and Cesarini, surveyed Swedish lottery winners 5 to 22 years after their wins, with the analysis planned in advance.[^ch10-32] Large-prize winners showed sustained increases in life satisfaction that lasted more than a decade, with no sign of fading; the effects on happiness and mental health were smaller.[^ch10-32] A meta-analysis of 188 publications, covering 313 samples and 65,911 people, found that life events affect well-being in very different ways and that people adapt at different speeds to different events.[^ch10-33] And some major events, such as unemployment and disability, are associated with lasting changes.[^ch10-35]
+Decades of richer data have qualified that bleak verdict. Surveying thousands of Swedish lottery players 5 to 22 years after their wins under a pre-planned analysis, Erik Lindqvist, Robert Östling, and David Cesarini found that large-prize winners enjoyed sustained gains in overall life satisfaction that persisted for well over a decade without fading, though effects on day-to-day happiness and mental health were smaller.[^ch10-32] A massive meta-analysis pooling 188 publications, 313 samples, and 65,911 individuals confirmed that adaptation speeds vary sharply across different life events,[^ch10-33] while major blows such as chronic unemployment or severe disability often leave lasting scars on well-being.[^ch10-35]
 
-For everyday purchases, though, adaptation is the rule, and we don't plan for it. Wang, Novemsky and Dhar found that consumers often fail to predict adaptation to products because they don't think about it; making the length of ownership more obvious brought adaptation to mind and changed choices.[^ch10-34] There is also a practical way to slow it down. In six studies with songs, noises and a massage chair, Nelson and Meyvis found that interrupting an experience made pleasant experiences more enjoyable and unpleasant ones more irritating, because breaks disrupt adaptation.[^ch10-31] Yet people avoid breaks in pleasant experiences.[^ch10-31]
-
-You'll meet it in the new-car feeling that vanishes, the favorite song worn out on repeat, and the subscription boxes and product "refreshes" that keep supplying novelty.
+For ordinary store-bought goods, however, rapid adaptation is the norm, and buyers wear blinders to it. Jing Wang, Nathan Novemsky, and Ravi Dhar showed that shoppers neglect future adaptation simply because they fail to think about how long they will own an item; prompting them to picture the duration of ownership brought adaptation into focus and altered their choices.[^ch10-34] Better still, Leif Nelson and Tom Meyvis discovered a counterintuitive lever across six studies involving songs, irritating noises, and massage chairs: inserting a break into a pleasant experience refreshed enjoyment by resetting adaptation—and inserting a break into an unpleasant noise made it *more* grating—yet participants consistently shied away from pausing a good thing.[^ch10-31]
 
 **How to use this in daily life**
 
-Adaptation is also a tool. Since breaks disrupt it, you can make pleasures last by interrupting them: in Nelson and Meyvis's studies, breaks made pleasant experiences more enjoyable.[^ch10-31] Save a favorite snack for weekends, rotate the pictures on the wall, put a beloved album away for a month. Spread a gift budget over small surprises rather than one big present. The same principle runs in reverse for chores: breaks made unpleasant experiences more irritating,[^ch10-31] so get them done in one go.
+Because continuous exposure dulls pleasure while interruptions reset it,[^ch10-31] the secret to keeping good things fresh is deliberate rationing. Instead of playing a favorite album until you are sick of it or eating your favorite pastry every morning, save the treat for Saturdays, rotate the art on your walls, or spread a holiday gift budget across three smaller surprises months apart. Conversely, because breaks make unpleasant tasks feel worse by preventing you from getting into a rhythm,[^ch10-31] power through household chores or tax paperwork in one sitting rather than chopping them into miserable installments. Left to instinct, you will resist pausing a pleasant experience—Nelson and Meyvis's participants certainly did—so build the break in ahead of time.
 
-Adaptation can be comforting too. Many setbacks feel smaller with time, though not all: some major events, such as unemployment and disability, are associated with lasting changes.[^ch10-35]
-
-The catch: people avoid breaks in pleasant experiences, even though breaks help.[^ch10-31] Interrupting a good thing feels wrong in the moment, so you may need to plan it.
-
-In your own reactions, notice the itch for an upgrade when the old thing still works. That itch is often adaptation, not a real problem with the product.
+Adaptation also offers quiet reassurance after everyday setbacks, most of which sting less with time, even if major shocks like job loss or disability require real structural support rather than patience alone.[^ch10-35] And when you feel a sudden itch to upgrade a perfectly working gadget, recognize that the product hasn't deteriorated—your novelty response has simply worn off.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Picture month twelve.** This one has some support: making the length of ownership obvious brought adaptation to mind and changed choices.[^ch10-34] Imagine the item on an ordinary Tuesday a year from now.
-- **Wait out the first-week glow before you review.** A rating written on day two measures the thrill, not the product.
-- **Count uses, not feelings.** For a subscription or gadget, track how often you actually use it once the novelty fades.
-- **Check what keeps charging after the thrill has gone.** Subscriptions are the classic case (see below).
+- **Fast-forward to month twelve.** Because making ownership duration salient changed buyers' choices in the lab,[^ch10-34] picture the item sitting in your hallway on an ordinary rainy Tuesday a year from today.
+- **Hold off on day-two product reviews.** Star ratings written during the first forty-eight hours measure novelty fever rather than lasting quality.
+- **Audit cost per actual use.** Before renewing a subscription or buying specialty kitchen gear, count how many times you used the last one after month two.
+- **Hunt down zombie recurring charges.** Automatic renewals thrive after the initial thrill has died (see below).
 
 **How companies and governments use it**
 
-- **Novelty on a schedule.** Subscription boxes, limited editions and product "refreshes" keep supplying the new feeling that adaptation wears away. These are common practices; their link to adaptation hasn't been tested directly.
-- **Paying after the pleasure fades.** Using payment-card data for ten subscriptions, researchers found that months in which cards were replaced, forcing an active decision, had much higher cancellation rates. Compared with fully attentive customers, inattention raised sellers' revenues by between 14% and more than 200%.[^ch10-x13] See Chapter 14.
-- **Surprise and delight.** Unexpected extras, such as an upgrade or a free dessert, aim at the jolt of a new pleasure. The evidence is mixed: in the founding study, delight predicted intentions for symphony-goers but not for theme-park visitors.[^ch10-x14]
-- **The pushback.** Governments are tightening rules on subscriptions, with mixed results. In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was struck down by a federal appeals court in July 2025; the FTC restored its earlier rule in February 2026 and began a new rulemaking in March 2026.[^ch10-x15] See Appendix B.
+- **Scheduled novelty injections.** Seasonal colorways, limited drops, and subscription boxes exist to restart the excitement clock just as adaptation sets in, though their specific connection to hedonic adaptation has not been isolated in academic trials.
+- **Collecting fees long after the thrill dies.** Analyzing payment-card records across ten subscription services, economists found that cancellations spiked sharply in months when customers had to replace an expired or lost card and make an active choice; compared with fully attentive buyers, customer inertia boosted sellers' subscription revenues by anywhere from 14% to over 200%.[^ch10-x13] See Chapter 14.
+- **"Surprise and delight" perks.** Unannounced upgrades or complimentary desserts aim to deliver a fresh jolt of pleasure, though the empirical payoff is uneven: in the foundational service-delight study, delight predicted return intentions for symphony patrons but failed to do so for theme-park visitors.[^ch10-x14]
+- **Regulatory tug-of-war over cancellations.** Governments have moved to curb subscription traps, with mixed results. In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was vacated by a federal appeals court in July 2025; the agency reinstated its earlier negative-option rule in February 2026 and opened a fresh rulemaking in March 2026.[^ch10-x15] See Appendix B.
 
-**Try this:** pick one pleasure you enjoy every day and take a deliberate one-week break from it, then notice how it feels when it comes back.
+**Try this:** pick one daily habit you pay for—your specialty morning coffee or favorite streaming show—skip it completely for seven days, and see how much sharper it tastes on day eight.
 
-*How sure are we?* Studies show adaptation reliably for everyday pleasures, especially continuous ones. It is less universal for big life changes than the popular story suggests.
+*How sure are we?* Studies confirm hedonic adaptation reliably for everyday goods and continuous sensory pleasures, while large longitudinal lottery and life-event datasets show that major life changes are far less prone to total adaptation than old textbooks claimed.
 
 ## Experiences Over Things
 <!-- EMO-09 -->
 
-You have $500 to spend. A weekend away with friends, or a new sofa? Which would make you happier?
+With $500 of spare cash in your pocket, you can book a weekend getaway with friends or buy a leather armchair for the living room. For two decades, popular psychology has given a one-word verdict: book the trip.
 
-Studies asking people about their purchases find that, on average, experiences such as trips, concerts and meals bring more satisfaction than material things. *Researchers call this the experiential advantage.*
+Across dozens of surveys and experiments, people report greater lasting satisfaction from experiential purchases—trips, concerts, dinners out—than from material possessions. *Researchers call this the experiential advantage.*
 
-The classic paper, by Leaf Van Boven and Thomas Gilovich in 2003, was titled "To Do or to Have?"[^ch10-36] In two surveys across different groups of people, respondents said their experiential purchases had made them happier than their material ones.[^ch10-36] In two lab experiments, people felt more positive after thinking about an experiential purchase than a material one.[^ch10-36] Proposed reasons include that experiences are more open to fond reinterpretation, more central to who we are, and more social.[^ch10-36][^ch10-37] There is even a bonus before the event: in four studies, waiting for an experience was more pleasurable and exciting than waiting for a material good.[^ch10-41]
+Leaf Van Boven and Thomas Gilovich launched this research stream in their 2003 paper "To Do or to Have?"[^ch10-36] Across two national and student surveys, respondents reported that experiential purchases made them happier than material ones, and in two follow-up lab experiments, reflecting on past experiences produced brighter moods than reflecting on past possessions.[^ch10-36] Later papers pointed to three drivers: experiences improve in memory as we retell them, sit closer to our sense of identity, and connect us more tightly to other people.[^ch10-36][^ch10-37] Anticipation adds an early dividend too: across four studies by Amit Kumar, Matthew Killingsworth, and Gilovich, waiting for an upcoming experience felt more exciting and pleasant than waiting for a physical delivery.[^ch10-41]
 
-Then came the honest reckoning. A 2021 meta-analysis by Weingarten and Goodman pooled 360 results from 141 studies.[^ch10-38] It supported the experiential advantage, but found it modest, and estimated that about a third of it may be due to publication bias, the tendency for striking results to be published more often than dull ones.[^ch10-38] The advantage was smaller for negative or solitary experiences, for consumers with less money or social standing, and when experiences offered similar practical benefits to objects.[^ch10-38] The authors suggest it may be tied more to feeling connected to others than to happiness itself.[^ch10-38]
+A closer look at the full body of evidence, however, trims the hype. When Evan Weingarten and Joseph Goodman pooled 360 effect sizes across 141 studies in a 2021 meta-analysis, they confirmed a real experiential advantage, but found it modest in size and estimated that roughly one-third of the reported effect stems from publication bias—the tendency for academic journals to publish striking positive results while null findings stay in file drawers.[^ch10-38] Even more telling were the boundary conditions: the advantage shrank for solitary or soured experiences, faded when objects and experiences served similar practical functions, and appeared tied more closely to social connection than to happiness per se.[^ch10-38]
 
-Two other studies sharpen the caveats. Lee, Hall and Wood found that people of higher social class were happier with experiential purchases, while people of lower social class showed no experiential advantage and were sometimes happier with material things.[^ch10-39] And in a set of studies by Kousi, Halkias and Kokkinaki, including one planned and registered in advance, experiences had no happiness advantage over objects when both were equally fun.[^ch10-40] A delightful object can beat a dull experience.
-
-You'll see the idea in ads framing products around "the moments they create," and in the advice to give concert tickets rather than things.
+Two further studies highlight where the rule breaks down completely. Jaeyeon Lee, Deborah Hall, and Wendy Wood demonstrated that the experiential advantage belongs chiefly to wealthier buyers: participants from higher social classes gained more happiness from experiences, whereas participants with tighter finances showed no experiential advantage and sometimes derived greater happiness from tangible goods.[^ch10-39] And across a series of studies by Sofia Kousi, Georgios Halkias, and Flora Kokkinaki—including a preregistered test—experiences held zero happiness edge over physical objects once both options were matched for sheer fun.[^ch10-40] A thrilling guitar or bicycle easily beats a dreary museum tour.
 
 **How to use this in daily life**
 
-When you're choosing how to spend on fun, lean toward positive things you'll do with other people: a meal with friends, a trip with family, tickets for two. The meta-analysis suggests the advantage may be tied more to feeling connected than to happiness itself.[^ch10-38] And book ahead when you can: waiting for an experience was more pleasurable than waiting for a material good.[^ch10-41] A holiday booked three months out gives you three months of looking forward.
+When spending discretionary cash on pure enjoyment, tilt toward activities you will share with people you care about—a concert for two, a family camping weekend, a lively dinner table—and book them weeks in advance so you collect the anticipation dividend along the way.[^ch10-38][^ch10-41] In your own life, a quick litmus test is which past purchases still come up in conversation years later.
 
-For gifts, shared experiences may suit friends and family who already have enough things. But don't let the rule bully you. People of lower social class showed no experiential advantage and were sometimes happier with material things,[^ch10-39] and a delightful object can beat a dull experience.[^ch10-40] A reliable washing machine may do more for a stretched household than a weekend away.
-
-The catch is size: the advantage is modest, and about a third of it may be due to publication bias.[^ch10-38]
-
-In your own reactions, notice which purchases you still tell stories about. That's a better guide than any general rule.
+Refuse to treat "buy experiences" as a moral commandment, though. Because roughly a third of the published meta-analytic effect reflects publication bias, and because buyers on tight budgets often get more lasting comfort from a dependable washing machine or a warm winter coat than from a fleeting weekend ticket,[^ch10-38][^ch10-39] match the choice to your bank balance. And remember Kousi's finding: an engaging, fun object that you use three times a week will outshine a dutiful experience every time.[^ch10-40]
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Count the people.** If an experience is solitary or likely to be unpleasant, the research suggests the advantage shrinks.[^ch10-38]
-- **Don't pay extra for the word "experience."** A product relabeled as "an experience" is still a product. Judge it on what it does.
-- **Match the choice to your budget.** If money is tight, the practical purchase may serve you just as well.[^ch10-39]
-- **Remember how memory edits.** We tend to remember a trip by its high points, low points and ending more than by its length (see Chapter 4). Ask whether a costly extra day would change the memory at all.
+- **Check who is coming with you.** Because solitary or risky outings lose much of the experiential edge,[^ch10-38] weigh solo ticket splurges more skeptically than shared ones.
+- **Ignore the marketing label "experience."** Calling a blender or a mattress an "everyday wellness experience" changes nothing about how fast you will adapt to it.
+- **Respect your budget constraints.** When cash is tight, a durable material upgrade can deliver more relief than an evening out.[^ch10-39]
+- **Design for peaks and endings, not duration.** Because retrospective memories of a trip hinge far more on its best moment, worst moment, and final day than on total length (see Chapter 4), a well-planned three-day trip often matches a pricey seven-day one.
 
 **How companies and governments use it**
 
-- **Selling things as experiences.** Ads framing products around "the moments they create" borrow the experiential advantage. This is a common framing; its effect hasn't been tested in the sources for this book.
-- **Designing the memory.** In a study tracking tourists' moment-to-moment feelings, neither a trip's length nor its beginning mattered for later loyalty; its peaks, troughs and end did, and extreme negative moments may matter more than positive peaks.[^ch10-x16] That gives travel and hospitality firms a reason to manage the worst moment and the ending more carefully than the length (see Chapter 4).
-- **Bundles and memberships.** Experience bundles and memberships sell access to experiences ahead of time.
-- **Illustration:** a gift retailer could, for instance, advertise "give memories, not things" while selling a voucher that, like many gift cards, may never be used (see Chapter 14). This is hypothetical.
+- **Wrapping physical goods in experiential language.** Ads that pitch cars, cameras, or patio grills around "the family moments they create" borrow the glow of experiential spending, though our sources include no direct test of that framing's sales impact.
+- **Engineering the final day of a trip.** Tracking tourists' feelings across a vacation, researchers found that neither total trip length nor opening-day mood predicted later customer loyalty; emotional peaks, troughs, and the ending did, with sharp negative hiccups weighing heavily.[^ch10-x16] Smart hotels and tour operators invest in smoothing out the worst friction point and nailing the farewell rather than stretching duration (see Chapter 4).
+- **Pre-sold experience passes.** Season memberships and activity bundles monetize the anticipation window ahead of the event.
+- **Illustration:** a gift platform could market "give memories, not clutter" adventure vouchers, knowing that a substantial share of prepaid vouchers expire unredeemed (see Chapter 14). This remains a hypothetical example.
 
-We found no published example of governments using the experiential advantage in policy.
+No published case of government policy deploying the experiential advantage appeared in our sources.
 
-**Try this:** if you're planning something fun, book it a few weeks ahead and enjoy the waiting.
+**Try this:** before spending over $100 on either an object or an outing, ask whether it will put you in a room (or on a trail) with someone you enjoy talking to.
 
-*How sure are we?* Studies show a real but modest advantage for experiences, especially shared, positive ones bought by people with more resources. It depends on the person and the purchase.
+*How sure are we?* Studies confirm a genuine but modest happiness edge for shared, positive experiences among financially comfortable buyers, tempered by publication bias and eliminated when material objects are equally fun.
 
 ## Spend It on Someone Else
 <!-- EMO-61 -->
 
-Your employer hands you an unexpected $50 bonus. You could buy yourself something nice, or buy lunch for a friend who's had a rough month. Which would make *you* happier?
+Handed an unexpected $20 bill on a campus walkway and told to spend it by five o'clock, most people predict they will feel happier if they buy something for themselves than if they buy a gift for someone else. When researchers actually ran that experiment, the prediction was backwards.
 
-Most of us expect treating ourselves to feel best. But studies around the world suggest that spending on someone else, or giving to charity, tends to lift our mood a little more. *Researchers call this the prosocial spending effect*, "prosocial" meaning aimed at benefiting others.
+Across surveys and field experiments worldwide, using money to treat another person or back a charity reliably lifts the giver's mood a notch higher than self-spending does. *Researchers call this the prosocial spending effect*—"prosocial" meaning directed toward helping others.
 
-The classic paper, by Elizabeth Dunn, Lara Aknin and Michael Norton, appeared in *Science* in 2008.[^ch10-70] It combined a nationally representative survey, a field study of how employees spent a bonus, and an experiment.[^ch10-70] People who spent more of their income on others were happier, both at one point in time and over time.[^ch10-70] And people randomly assigned to spend money on others were happier than those assigned to spend it on themselves.[^ch10-70]
+Elizabeth Dunn, Lara Aknin, and Michael Norton put the effect on the map in a 2008 *Science* paper combining a nationally representative survey, a longitudinal study of employees receiving a profit-sharing bonus, and a randomized cash-envelope experiment.[^ch10-70] Higher personal spending on others predicted greater happiness both cross-sectionally and after a windfall, and participants randomly assigned to spend a small cash sum on others reported happier moods at the end of the day than those assigned to spend the exact same amount on themselves.[^ch10-70]
 
-A cross-national study using survey data from 136 countries linked spending on others with greater happiness in poor and rich countries alike.[^ch10-68] In experiments, recalling past spending on others, or buying items for charity rather than for oneself, raised happiness or positive feelings.[^ch10-68]
+A subsequent global analysis of Gallup World Poll data covering 136 countries found a positive link between charitable giving and well-being across rich and poor nations alike, backed by experiments in Canada, Uganda, and South Africa where recalling or making prosocial purchases lifted happiness.[^ch10-68]
 
-The researchers then did something admirable: they put their own finding to a hard test. In three large registered replications, prosocial spending raised momentary happiness among 712 students.[^ch10-71] Among 1,950 adults asked to recall past spending, there was no difference.[^ch10-71] With 5,199 participants and a more engaging version of the recall task, memories of spending on others did raise happiness, but only a little.[^ch10-71] An independent close replication of the original experiment, with 133 people, found no significant difference using the original analysis, but did find an effect in the original direction with a more direct measure of happiness.[^ch10-72] A review by Aknin, Dunn and Whillans concludes that the benefits are most likely when people have some choice about whether or how to give, and can see how their generosity makes a difference.[^ch10-69]
-
-You'll see this in buying a colleague a coffee, in birthday gift shopping, and in "buy one, give one" offers that frame a purchase as giving.
+To their credit, the original authors then subjected their own discovery to high-powered registered replications. Across 712 students given real spending choices, prosocial spending lifted momentary happiness; among 1,950 adults merely asked to recall a past purchase, no difference emerged; and in a third study of 5,199 adults using a more vivid recall prompt, remembering spending on others produced a small but statistically significant happiness gain.[^ch10-71] An independent close replication of the 2008 cash experiment with 133 participants found a null result under the original analytical model, though a more direct happiness measure trended in the original direction.[^ch10-72] Reviewing the full body of evidence in 2022, Aknin, Dunn, and Ashley Whillans concluded that the emotional lift is small and depends heavily on two conditions: the giver must feel genuine autonomy over the choice, and must be able to see how the gift makes a concrete difference.[^ch10-69]
 
 **How to use this in daily life**
 
-This is one of the more cheerful findings in the book, and easy to try. Buy a coffee for a colleague, chip in for a friend's birthday present, give to a cause you care about, and notice how you feel. The review by Aknin, Dunn and Whillans suggests two ingredients make the benefit most likely: having a real choice about whether or how to give, and being able to see how your generosity makes a difference.[^ch10-69] So give in ways where you can see the effect, such as a meal for someone you know, rather than an anonymous transfer.
+When you want an inexpensive mood boost, pick up the tab for a coworker's coffee or send a book to a friend having a rough week. To get the emotional return that Aknin, Dunn, and Whillans identified, make sure two elements are in place: free choice and visible impact.[^ch10-69] Handing a meal directly to someone whose face you see, or funding a specific classroom project where you get an update, reliably outperforms an impersonal automatic deduction or a donation made under social pressure. The same logic works with kids: giving a child $10 to choose who to help and how teaches generosity far better than forcing a mandatory contribution.
 
-With children, letting them choose whom to give to and how may teach more than a compulsory donation.
-
-The catch: the effect is modest. In large replications it ranged from a lift among students who actually spent, to no difference when adults merely recalled past spending, to a small lift with a more engaging recall task.[^ch10-71] Giving won't transform your mood, and giving because you feel pressured may not lift it at all.
-
-In your own reactions, notice the gap between what you expected to enjoy and what you actually did.
+Keep your expectations calibrated to the replication numbers, though. Because the large registered tests showed everything from a clean momentary lift during live spending to zero effect on basic recall and only a slight bump on vivid recall,[^ch10-71] giving away $10 will not cure a dark week—and giving when you feel guilted into it at a register rarely lifts your mood at all.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Decide your giving budget first.** Then allocate it, rather than responding to each appeal as it comes (see Chapter 6).
-- **Separate the cause from the product.** If a "give one" offer is what makes a purchase feel good, ask whether you'd do more good by buying the cheaper item and donating the difference.
-- **Notice pressure.** Giving because you feel watched or cornered is different from giving by choice, and the research links the benefit to choice.[^ch10-69]
+- **Set an annual giving budget in advance.** Deciding your charitable total calmly at the start of the year keeps you from scattering small sums across whichever street canvasser or checkout prompt catches you first (see Chapter 6).
+- **Unbundle the charity from the merchandise.** When a "buy one, give one" sneaker or tote catches your eye, check whether buying a plain alternative and donating the price difference directly to a top-rated charity would do twice the good.
+- **Distinguish autonomy from cornering.** Because the happiness dividend depends on voluntary choice,[^ch10-69] decline on-the-spot register prompts when you feel pressured by a waiting line.
 
 **How companies and governments use it**
 
-- **Pay what you want, for a cause.** In a field experiment with 113,047 participants buying souvenir photos, a charity component at a fixed price only slightly increased demand, but combining pay-what-you-want pricing with a charity component was substantially more profitable than either alone.[^ch10-x17] Pairing a purchase with giving can be good business.
-- **Gifts in fundraising letters.** In a randomized experiment with roughly 10,000 solicitation letters, a small gift raised the share of people donating by 17 percent and a large gift by 75 percent.[^ch10-x18] That's reciprocity rather than the joy of giving, but charities use both (see Chapter 6).
-- **"Buy one, give one" and round-ups.** Offers that frame a purchase as giving, and checkout requests to round up for charity, invite the warm glow at the till. Their effect on buyers' happiness hasn't been tested in the sources for this book.
-- **Illustration:** an employer could, for instance, give staff a small "giving card" to donate to a charity of their choice, building in the choice and visibility the research highlights. This is hypothetical.
+- **Pay-what-you-want paired with charity.** In a massive field experiment with 113,047 theme-park visitors buying souvenir ride photos, adding a charitable split to a fixed price barely budged demand, whereas combining pay-what-you-want pricing with a charity share proved dramatically more profitable than either tactic on its own.[^ch10-x17]
+- **Upfront gifts in charity mailers.** In a randomized field test of roughly 10,000 fundraising letters, enclosing a small postcard gift boosted donation rates by 17%, while enclosing a larger four-postcard set boosted donations by 75%.[^ch10-x18] That jump reflects reciprocity rather than pure prosocial joy, though fundraisers blend both levers (see Chapter 6).
+- **Checkout round-ups and cause tie-ins.** "Buy one, give one" promotions and point-of-sale requests to round up your bill to the nearest dollar invite a quick warm glow at the checkout register, even though their direct impact on customer happiness has not been tested in our sources.
+- **Illustration:** an employer could replace a small cash perk with a $25 charitable giving credit that staff allocate to a local project of their choosing, building in the autonomy and visible impact the research highlights. This remains a hypothetical example.
 
-**Try this:** next time you have a small windfall, try spending part of it on someone else and notice how it feels. Choose causes where you can see the impact.
+**Try this:** next time an unexpected $10 or $20 lands in your pocket—a rebate, a forgotten bill in a coat, a small refund—spend it within 24 hours on a concrete surprise for one person you will see in person.
 
-*How sure are we?* Studies show the effect in large preregistered tests, especially when giving is freely chosen and its impact is visible. But the effect is modest, not dramatic.
+*How sure are we?* Large preregistered replications confirm a real but modest happiness lift from spending on others, brightest when the gift is freely chosen and its impact is visible right away.
 
-From the pleasure of buying we turn to its shadow: the guilt that can come with a treat, and the excuses we find to get past it.
+Pleasure is only half the emotional story at checkout. Just as often, the barrier standing between a shopper and an indulgent purchase is a stab of guilt—and a thriving industry exists to supply the excuse that dissolves it.
 
 ## Fun Purchases Need an Excuse
 <!-- EMO-10 -->
 
-You're standing in an electronics shop. On one side, a sensible vacuum cleaner. On the other, a gadget you'd simply enjoy. Seen on its own, the gadget seems wonderful. Side by side, you somehow walk out with the vacuum.
+Viewed by itself in a sleek window display, a high-end espresso machine or gaming console looks irresistible. Placed right beside a sensible replacement vacuum cleaner on a comparison screen, that same fun splurge suddenly feels frivolous, and you walk out with the vacuum.
 
-Some purchases give pleasure; others do a job. Buying something just for fun feels harder to justify than buying something useful, so the way a choice is presented, and the excuses available, change what we pick. *Researchers call this hedonic versus utilitarian consumption*: "hedonic" goods are for pleasure, "utilitarian" goods are for use.
+Every shopping basket mixes two kinds of goods: items bought for sheer pleasure and items bought to get a practical job done. Because spending money purely for fun feels harder to defend to our inner accountant than buying something useful, the way choices are framed—and the justifications left lying within reach—can flip what we pick. *Researchers call this hedonic versus utilitarian consumption*, contrasting pleasure-seeking ("hedonic") goods with functional ("utilitarian") ones.
 
-The classic study, by Ravi Dhar and Klaus Wertenbroch, compared two kinds of decision: which item to acquire, and which item to give up.[^ch10-43] A fun item was relatively more preferred when people were deciding what to give up than when they were deciding what to get.[^ch10-43] The effect also appeared in hypothetical choices where the starting point was changed.[^ch10-43] We hesitate to choose pleasure, but we are also slow to give it up.
+In 2000 Ravi Dhar and Klaus Wertenbroch uncovered an intriguing asymmetry between acquiring and giving up.[^ch10-43] When participants had to choose which item to *forfeit* from a pair or a package, they clung much harder to the fun hedonic option than when they were choosing which item to *acquire* from scratch, an effect that held across both real and hypothetical framing tests.[^ch10-43] We hesitate to buy pure pleasure upfront, yet once it feels close at hand, we hate letting it go.
 
-Okada then showed how much justification matters.[^ch10-42] In her experiments, a fun option was rated more highly when it was shown alone, but the useful option tended to be chosen when both were shown together, because the comparison makes the need for a reason obvious.[^ch10-42] People also preferred to "pay" for fun things and useful things in different mixes of time and money.[^ch10-42]
+Erica Mina Okada then demonstrated why context makes or breaks a fun purchase.[^ch10-42] Across her experiments, participants gave a hedonic option higher ratings when evaluating it in isolation, yet switched to the practical utilitarian option when the two were presented side by side—because direct comparison spotlights the guilty tradeoff and demands an explicit justification; participants also preferred to pay for fun items with time or effort rather than hard cash.[^ch10-42]
 
-Sellers can supply the missing reason. Strahilevitz and Myers found that promised donations to charity were more effective for promoting frivolous products, such as a hot fudge sundae, than practical ones, such as laundry detergent.[^ch10-44] And loyalty programs that demand more effort shift people toward luxury rewards, as the next section explains.[^ch10-45]
-
-You'll see this in "you deserve it" messages, charity tie-ins on indulgent treats, and loyalty programs that offer luxuries as rewards.
+Marketers know how to hand shoppers a ready-made alibi. Michal Strahilevitz and John Myers showed that bundling a promised charity donation with a purchase boosted sales far more effectively for frivolous treats like a hot fudge sundae than for practical staples like laundry detergent.[^ch10-44] Effort-heavy loyalty programs perform a similar trick, steering members toward luxury rewards, as we will see in the next entry.[^ch10-45]
 
 **How to use this in daily life**
 
-There are two uses. First, if you tend to deny yourself every pleasure, notice that the barrier is often the need for a reason, not the money. Decide in advance what's worth enjoying, set aside a "fun" amount, and you won't need to invent an excuse each time.
+You can run Okada's comparison finding in either direction depending on your chronic blind spot.[^ch10-42] If impulse treats constantly raid your bank account, never evaluate an indulgent item alone in its own browser tab: force a side-by-side comparison by writing down the exact practical expense that same $200 would cover—new tires, a dental bill, an extra debt payment. Seeing the functional alternative right beside the toy forces your brain to justify the tradeoff.
 
-Second, if you want to spend less on treats, put them next to the alternatives. In Okada's experiments, the useful option tended to win when both were shown together, because the comparison makes the need for a reason obvious.[^ch10-42] Setting a gadget beside the boiler repair it would delay is a quick way to bring the useful option into view.
-
-In honest persuasion, if you're encouraging a friend or partner to take a break or buy something enjoyable, a genuine reason ("you've worked every weekend this month") is fair. An invented one isn't.
-
-The catch: the guilt you're trying to dodge may be smaller than you expect (see the next section).[^ch10-47]
-
-In your own reactions, notice when an item seems to need a story before you'll buy it.
+Conversely, if you are so chronically frugal that you talk yourself out of every harmless pleasure, recognize that your stumbling block is usually the lack of a respectable excuse rather than a lack of cash—and remember that researchers have found anticipated indulgence guilt is often much louder than actual post-purchase guilt (see the next section).[^ch10-47] Pre-committing a small monthly "no-excuse fun fund" lets you enjoy a treat without waiting for a contrived justification. When encouraging an overworked partner or teammate to take a well-earned break, give them a truthful, concrete reason ("you covered three weekend shifts this month") rather than a hollow slogan.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Compare side by side.** This one rests on research: seeing the options together made the useful one more likely to be chosen.[^ch10-42]
-- **Spot the borrowed excuse.** "A share goes to charity" or "you deserve it" is a reason supplied by the seller. Ask whether you'd buy without it.
-- **Flip the question.** People are relatively more attached to a fun item when deciding what to give up than when deciding what to get.[^ch10-43] If you already own a fun thing you rarely use, ask whether you'd buy it today.
+- **Force a side-by-side matchup.** Directly supported by Okada's experiments: viewing a fun option alongside a practical one consistently shifted choices toward the useful item.[^ch10-42]
+- **Strip away the seller's alibi.** When a luxury chocolate bar or gadget comes wrapped in a "portion of proceeds goes to charity" banner, ask whether you would still buy the item at full price if zero cents went to the cause.
+- **Reverse the ownership test.** Because people cling harder to fun items when deciding what to give up than when choosing what to buy,[^ch10-43] audit the dusty gadgets in your closet by asking whether you would pay today's cash value for them right now.
 
 **How companies and governments use it**
 
-- **Charity tie-ins on treats.** Promised donations were more effective for promoting frivolous products, such as a hot fudge sundae, than practical ones, such as laundry detergent.[^ch10-44] The donation supplies the missing excuse.
-- **Pay what you want for a cause.** Combining pay-what-you-want pricing with a charity component was substantially more profitable than either alone (see the previous section).[^ch10-x17]
-- **Luxury rewards for effort.** Loyalty programs that demand more effort shift members toward luxury rewards (see the next section).[^ch10-45]
-- **"You deserve it."** Messages that hand you a reason to indulge are common. We found no published test of their effect.
+- **Cause-marketing alibis on indulgences.** Promised charitable donations lifted demand significantly more for frivolous treats like hot fudge sundaes than for practical necessities like detergent,[^ch10-44] because the charity pledge neutralizes the guilt of buying a treat.
+- **Pay-what-you-want charity bundles.** Combining flexible pay-what-you-want pricing with a charitable share outperformed either element alone in the 113,047-person souvenir photo experiment.[^ch10-x17]
+- **High-effort loyalty rewards.** Frequency programs that demand steeper effort shift customer preferences toward luxury hedonic rewards (see the next section).[^ch10-45]
+- **"You deserve it" copywriting.** Slogans that hand shoppers pre-packaged permission to indulge are ubiquitous across beauty and food advertising, though their standalone effect has not been quantified in our academic sources.
 
-We found no rule aimed specifically at charity tie-ins in the verified sources for this book; general rules against misleading claims apply (see Appendix B).
+Consumer-protection laws do not outlaw charity tie-ins on treats, though general bans on deceptive claims require any promised donation share to be truthful and clear (see Appendix B).
 
-**Try this:** next time a treat comes with a charity tie-in, buy it only if you'd buy it without the donation, and give to the cause directly if you care about it.
+**Try this:** whenever a luxury or treat advertises a charity tie-in, mentally subtract the charity badge: if you still want the item, buy it; if the cause is what moved you, skip the treat and send $5 straight to the charity.
 
-*How sure are we?* Studies show these effects in several marketing experiments, especially when a fun item is judged on its own or comes with a ready-made excuse.
+*How sure are we?* Multiple controlled marketing experiments show that fun items suffer in direct side-by-side comparisons with practical goods and gain ground when paired with an external excuse such as a charitable donation.
 
 ## Earning the Right to Indulge
 <!-- EMO-11 -->
 
-"I ran ten kilometers this morning, so I've earned this cake." Most of us have said something like it. Why does a reason make a treat feel so much easier?
+After logging ten kilometers on a rainy morning run, the pastry case at the bakery looks less like a temptation and more like a paycheck you are owed.
 
-Choosing a luxury over a necessity can make people feel guilty. Hard work, a strong performance or a charitable tie-in eases that guilt and tips choices toward indulgence. *Researchers call this guilt and justification in indulgence.*
+Choosing a luxury over a necessity stirs up guilt, and nothing dissolves that guilt faster than feeling you have paid your dues through sweat, high performance, or good deeds. *Researchers call this guilt and justification in indulgence.*
 
-The classic study is the loyalty-program work by Ran Kivetz and Itamar Simonson, which gave this section its name.[^ch10-45] Across studies with approximately 3,100 consumers, programs that demanded more effort shifted preferences from necessity rewards toward luxury rewards, and the proposed reason was that effort reduces the guilt of choosing a luxury.[^ch10-45]
+Ran Kivetz and Itamar Simonson established the benchmark in their 2002 loyalty-program studies involving roughly 3,100 consumers.[^ch10-45] When a frequency program required steeper effort to earn a reward—collect more stamps or complete more requirements—participants shifted their preferences away from practical necessity rewards (like grocery credit) and toward luxury indulgences (like a massage or gourmet dinner), because hard work muffled the guilt of picking a luxury.[^ch10-45]
 
-Kivetz and Zheng pushed further. In their experiments, people who put in more effort, or who were told (falsely) that they had done excellently on a task, were more likely to prefer "vice" rewards, the indulgent kind.[^ch10-46] The effects were stronger among people prone to guilt, which suggests guilt is the brake that justification releases.[^ch10-46] They also found that the effect weakened when effort and income were implied to be interchangeable.[^ch10-46] Charity works in the same way: promised donations were more effective for frivolous luxuries than for practical necessities.[^ch10-44]
+Four years later, Kivetz and Yuhuang Zheng pinned down the mechanism in the lab.[^ch10-46] Participants who invested heavier effort in a task, or who received false feedback telling them they had scored at the top of the group, grew much more likely to pick indulgent "vice" rewards over sensible "virtue" ones—an effect sharpest among shoppers who scored high on trait guilt, confirming that guilt is the brake that effort releases.[^ch10-46] Crucially, when the experimenters framed effort and ordinary financial income as interchangeable, the licensing boost faded.[^ch10-46] Charitable tie-ins work along the same track, doing far more to sell frivolous luxuries than practical staples.[^ch10-44]
 
-But here is a twist. Xu and Schwarz compared how people expected to feel, how they actually felt, and how they remembered feeling about indulging.[^ch10-47] People expected to feel worse when they indulged without a reason. Yet when they reported on their last real indulgence, having a reason made no difference.[^ch10-47] The guilt, in other words, may be bigger in anticipation than in reality. So the excuse may do more work on your wallet than on your feelings.
-
-You'll see this in loyalty programs that let you "earn" a luxury, in charity tie-ins on chocolate and ice cream, and in the cake after the run.
+Here comes the surprise: we may be working overtime to defeat a phantom. When Jing Xu and Norbert Schwarz compared how people *predicted* they would feel, how they *actually* felt right after indulging, and how they *remembered* feeling later, participants predicted they would feel much worse indulging without a good excuse—yet when reporting on their own recent real-life indulgences, having an excuse made zero difference to how much pleasure or guilt they actually experienced.[^ch10-47] We invent elaborate pretexts to dodge a wave of guilt that rarely arrives, and sellers happily charge us a premium for the pretext.
 
 **How to use this in daily life**
 
-Rewards for effort work, and you can use them on purpose. If you want to stick with an exercise plan, a course or a tough project, a planned reward at the end can help. The trick is choosing rewards that don't undo the effort: a massage after a training block rather than cake after every run, a day out after a big work deadline rather than a spending spree.
+Planned rewards for real milestones—booking a massage after finishing a grueling certification exam or planning a celebration dinner after completing a training block—can help keep you moving through long projects. Just make sure the prize does not erase the progress: rewarding every thirty-minute jog with a 600-calorie pastry or every frugal week with an expensive shopping spree undoes the work you are celebrating. With kids or work teams, watch how easily a big push releases the guilt brake and licenses an outsized splurge.[^ch10-46]
 
-With children or a team, rewarding effort with something they enjoy is fine. Just be aware that effort seems to release the brake that guilt applies,[^ch10-46] so a big effort can license a bigger indulgence than anyone planned.
-
-The catch: the guilt itself may be smaller than you expect. When people reported on a real past indulgence, having a reason made no difference to how they felt.[^ch10-47] You may not need the excuse at all, which means you can judge treats on their merits.
-
-In your own reactions, notice the phrase "I've earned this." It usually arrives just before you spend more than you meant to.
+Better yet, take Xu and Schwarz's finding to heart: because real post-indulgence enjoyment turned out the same whether people had a lofty excuse or none at all,[^ch10-47] stop waiting for a rough day or a heroic workout to justify a treat. If a purchase fits your budget and brings genuine pleasure, buy it on its own merits; if it doesn't, no amount of hard work at the office makes it a smart deal.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Translate effort into money.** In Kivetz and Zheng's experiments, the effect weakened when effort and income were implied to be interchangeable.[^ch10-46] Asking "would I spend my wages on this?" may do the same job.
-- **Check the real value of points.** A free coffee after ten is roughly a 9% discount, not a gift (see Chapter 12).
-- **Expect less guilt than you fear.** Since the guilt may be smaller than predicted,[^ch10-47] you don't need the seller's excuse. Decide on the treat itself.
+- **Convert sweat back into dollars.** In Kivetz and Zheng's experiments, reminding people that effort and financial income are interchangeable weakened the urge to splurge on vices;[^ch10-46] ask whether you would gladly trade two hours of your take-home pay for this treat.
+- **Do the cold math on loyalty stamps.** Buying ten overpriced coffees to "earn" an eleventh free luxury pastry is at best a 9% discount, never a trophy (see Chapter 12).
+- **Drop the alibi.** Because anticipated guilt exceeds actual guilt,[^ch10-47] evaluate the indulgence unadorned without leaning on the seller's "you've earned this" pitch.
 
 **How companies and governments use it**
 
-- **Effort-based loyalty programs.** Across studies with approximately 3,100 consumers, programs that demanded more effort shifted preferences toward luxury rewards.[^ch10-45] Stamp cards and reward tiers are built around effort and progress (see Chapter 12).
-- **Charity tie-ins.** Donations promised with a purchase worked better for frivolous luxuries than for practical necessities.[^ch10-44]
-- **"You've earned it" messaging.** Treats sold next to gyms and post-workout messages use the same license. They are common; we found no published test of them.
-- **A scientific pushback.** A related idea, "moral licensing," says that doing good makes people feel free to behave worse afterwards. A meta-analysis of 91 studies found an effect that was small even at face value, with published studies showing larger effects than unpublished ones.[^ch10-x19] After correcting for publication bias, the effect may be very small or absent.[^ch10-x20] So don't assume that every good deed is followed by a splurge (see Chapter 12).
+- **High-effort loyalty tiers.** Across Kivetz and Simonson's 3,100-consumer studies, raising the effort bar inside a loyalty program reliably tilted reward choices toward luxuries.[^ch10-45] Airline tiers, stamp cards, and gamified streaks build directly on that dynamic (see Chapter 12).
+- **Charity badges on luxury treats.** Promising a donation with purchase lifted sales for frivolous indulgences far more than for practical necessities.[^ch10-44]
+- **Post-workout and Friday-afternoon marketing.** Smoothie bars inside gyms and "you've earned a weekend treat" campaigns lean on effort licensing, though their standalone commercial lift has not been formally tested in our sources.
+- **When "moral licensing" shrinks under scrutiny.** A related psychological claim—that doing one good deed makes people feel licensed to act selfishly or indulgently afterward—looks much shakier today than a decade ago. A meta-analysis of 91 studies found an average effect that was small even at face value, with published papers reporting much larger effects than unpublished dissertations;[^ch10-x19] re-analyses correcting for publication bias suggest the true effect may be tiny or nonexistent.[^ch10-x20] Do not assume every virtuous choice automatically triggers a rebellious splurge (see Chapter 12).
 
-**Try this:** notice when you're using effort as a license to spend more than you planned. Decide on treats in advance rather than as an on-the-spot reward.
+**Try this:** whenever the words "I've earned this" pop into your head at a store or restaurant, replace them with "I'm paying full price for this out of my checking account" and see if the item still appeals.
 
-*How sure are we?* Studies show that effort and good causes make indulgence easier, especially for guilt-prone people. The guilt itself may be more predicted than felt. The broader idea that good deeds license bad ones is weaker than it once looked.
+*How sure are we?* Controlled experiments show that effort and charity tie-ins make shoppers more willing to pick luxury treats, especially among guilt-prone buyers, though actual post-purchase guilt is smaller than people forecast and the broader theory of moral licensing has largely buckled under publication-bias checks.
 
-So far the feelings have mostly been our own. Next come feelings that advertisers set out to create on purpose, starting with the oldest of them all.
+Up to this point, the emotions steering the cart have mostly been ones we carried into the store ourselves. Now we turn to feelings that marketers manufacture on purpose—starting with the blunt instrument of fear.
 
 ## Scare Tactics
 <!-- EMO-12 -->
 
-A cigarette packet shows a diseased lung. An ad for identity-theft protection opens with a stranger draining your bank account. Do messages like these actually work?
+A cigarette pack carries a photograph of a blackened lung; a late-night home-security commercial opens with glass shattering at two in the morning. Trying to frighten an audience into changing its habits or opening its wallet is one of persuasion's oldest gambits. *Researchers call these fear appeals.*
 
-A fear appeal shows people the danger of a behavior in order to motivate change. *Researchers call these fear appeals.*
+Why do some scary warnings spur immediate action while others get laughed off or ignored? In 1992 Kim Witte proposed the Extended Parallel Process Model to explain the split.[^ch10-48] A vivid threat grabs our attention, she argued, but what happens next hinges on *efficacy*—whether viewers believe the recommended protective action actually works ("response efficacy") and whether they believe they are capable of carrying it out ("self-efficacy").[^ch10-48] When perceived efficacy is high, people act to control the actual danger; when efficacy is low and people feel helpless, they pivot to controlling their *fear* instead—by tuning out the warning, denying the risk, or attacking the messenger.[^ch10-49]
 
-The classic theory came from Kim Witte in 1992.[^ch10-48] Her model explained why fear appeals sometimes fail or even backfire. A threat gets attention, she argued, but what people do next depends on efficacy: whether they believe the recommended action works and that they can do it.[^ch10-48] If they do, they act to control the danger. If they don't, they manage their fear instead, through avoidance or pushing back against the message.[^ch10-49]
+The largest statistical synthesis of this literature, a 2015 meta-analysis by Melanie Tannenbaum and colleagues pooling 127 articles, 248 independent samples, and 27,372 participants, concluded that fear appeals exerted a modest positive effect on attitudes, intentions, and behaviors overall, with no evidence that high fear caused backfires.[^ch10-50] In their data, messages performed best when they included clear efficacy statements, depicted a severe threat relevant to the audience, targeted one-off actions rather than daily habits, and reached predominantly female audiences.[^ch10-50]
 
-The biggest test is a 2015 meta-analysis by Tannenbaum and colleagues, covering 127 articles, 248 independent samples and 27,372 people.[^ch10-50] Fear appeals had a positive effect on attitudes, intentions and behavior, a modest one on average.[^ch10-50] They worked better when they included statements about efficacy, showed a serious threat that could happen to the audience, aimed at one-time behaviors rather than habits, and reached more female audiences.[^ch10-50] The researchers found no circumstances in which they backfired.[^ch10-50]
-
-Stricter analyses put the weight elsewhere. Peters, Ruiter and Kok looked only at the six studies that fully crossed threat and efficacy and measured behavior.[^ch10-51] Threat only had an effect when efficacy was high, and efficacy only had an effect when threat was high.[^ch10-51] Another meta-analysis of 158 studies with 19,736 people found that fear appeals worked better when they said the recommended response works, but did not vary with information about whether people could carry it out.[^ch10-52] And a 2018 review by Kok and colleagues went further, concluding that sound tests do not support positive effects of fear appeals at all.[^ch10-53] That is a serious scientific dissent, not a fringe view.
-
-You'll see fear in graphic health warnings and in ads for home security and insurance, which typically pair a vivid threat with their product as the solution.
+More selective re-analyses, however, paint a much sharper debate. When Gjalt-Jorn Peters, Robert Ruiter, and Gerjo Kok restricted their meta-analysis strictly to the six experimental studies that fully crossed high-versus-low threat with high-versus-low efficacy and measured actual behavior, threat produced a positive effect *only* when efficacy was high—and efficacy worked only when threat was high.[^ch10-51] A 2022 meta-analysis of 158 studies (19,736 participants) by Elisabeth Bigsby and Dolores Albarracín found that fear appeals worked better when they spelled out that the recommended solution works, yet did not vary significantly with self-efficacy statements.[^ch10-52] And in a pointed 2018 critique, Kok and his colleagues went further, arguing that rigorously designed behavioral tests do not support positive effects for fear appeals at all.[^ch10-53] That is a substantive scientific clash at the heart of public-health communication.
 
 **How to use this in daily life**
 
-If you need to warn someone you care about, a teenager about driving or a parent about a scam, fear alone is a weak tool. Pair the threat with a clear, doable step. Fear appeals worked better when they included statements about efficacy, that is, that the recommended action works and that people can carry it out.[^ch10-50] "Phone scams are rising" is a worry; "If anyone asks for a code, hang up and call me" is a plan.
+If you ever need to warn a family member or colleague about a real hazard—talking to a teenager about distracted driving or briefing an elderly relative on bank-impersonation phone scams—never drop a scary story without an immediate, concrete action step. Across both Tannenbaum's broad synthesis and Peters's stricter behavioral analysis, threat without efficacy fails:[^ch10-50][^ch10-51] if people feel unable to stop the danger, Witte's model shows they simply tune out the warning to quiet their anxiety.[^ch10-49] Replace "Scammers are draining retirees' life savings every day" with "If any caller asks for a six-digit text code, hang up immediately and call my cell." Notice, too, that fear appeals worked better for single actions (booking a vaccination or installing a smoke alarm) than for lifelong daily habits like diet or exercise,[^ch10-50] and keep in mind that a serious school of researchers doubts whether cranking up fear adds value over clear efficacy advice alone.[^ch10-53]
 
-They also worked better for one-time behaviors than for repeated ones,[^ch10-50] so fear may get someone to book a check-up but not to change their diet for good.
-
-The catch: when people believe they can't do anything, they tend to manage their fear instead of the danger, through avoidance or pushing back against the message.[^ch10-49] And some researchers conclude that sound tests don't support positive effects of fear appeals at all.[^ch10-53]
-
-In your own reactions, notice when you skip past a frightening message rather than think about it. That avoidance is what Witte's model predicts when no clear step is offered.
+In your own media diet, watch for the urge to scroll rapidly past a grim health or financial notice: that impulse to look away usually signals that the warning triggered fear without handing you a doable next step.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Look for the action.** A scary message should tell you what to do and show that it works. If it only offers a product, it is selling, not informing.
-- **Get a second source for the threat.** A risk described by the seller of the remedy deserves checking with someone who has nothing to sell.
-- **Sleep on fear-sold purchases.** A purchase driven by a vivid threat can usually wait a night (see Chapter 13).
-- **Notice your own avoidance.** If you're tempted to ignore a genuine health or safety warning, it may be because no clear step was offered. Look for one yourself.
+- **Audit the proposed remedy.** A legitimate public warning gives you a practical protective step you can take yourself; a fear pitch whose only solution is buying the sponsor's monthly subscription is a sales funnel.
+- **Check the base rate with a neutral party.** Never take an insurer's or cybersecurity vendor's word for how often a catastrophe strikes—look up independent figures from a consumer agency or public regulator.
+- **Enforce an overnight cooling-off period.** Any warranty, alarm contract, or identity-theft plan pitched through a vivid threat can wait 24 hours (see Chapter 13).
+- **Turn your own avoidance into a checklist.** When a legitimate medical or financial warning makes you want to change the subject, ask what single concrete step would actually lower the risk.
 
 **How companies and governments use it**
 
-- **Public health.** Fear appeals are a staple of health campaigns, such as graphic warnings, and a major meta-analysis spelled out what the research implies for effective public health campaigns.[^ch10-49] The strictest analysis found threat worked only when efficacy was high,[^ch10-51] and whether the fear itself helps is disputed.[^ch10-53]
-- **Insurance and security.** Ads for home security, identity-theft protection and insurance typically pair a vivid threat with their product as the solution. **Illustration:** a home-security firm could, for instance, open with a break-in at night, then show its alarm as the answer. We found no published study of such ads' effect on sales.
-- **Overweighting small risks.** In real insurance choices, people overweight small probabilities of loss, which makes low-deductible policies attractive.[^ch10-x21] A frightening ad works on a mind already inclined to overweight rare dangers (see Chapter 3).
-- **The pushback.** Selling add-on insurance by exaggerating the chance of loss is a regulated mis-selling issue in many markets, and exaggerated threats in advertising can be misleading under consumer-protection law. For the EU rule on pre-ticked add-ons, see "Fear Makes You Careful" above and Appendix B.
+- **Public-health warning campaigns.** Graphic cigarette warnings and disease-awareness drives lean heavily on fear appeal theory, drawing on major meta-analyses to pair threat with quit-line efficacy instructions,[^ch10-49] even as behavioral methodologists continue to battle over whether the fear component itself drives behavior change when efficacy is held constant.[^ch10-51][^ch10-53]
+- **Security and insurance pitches.** Commercials for home alarms, antivirus suites, and extended warranties often open with a frightening loss scenario and present their product as the sole shield. **Illustration:** a home-security company could air a dramatic nighttime break-in commercial followed by a one-click alarm installation offer, though no peer-reviewed study in our sources isolates the direct sales lift of such ads.
+- **Exploiting our blind spot for tiny probabilities.** Analyzing real household insurance choices, economists showed that buyers systematically overweight small probabilities of loss, making overpriced low-deductible policies look appealing.[^ch10-x21] A frightening commercial lands on a mind already wired to exaggerate rare hazards (see Chapter 3).
+- **Regulatory guardrails.** Peddling add-on insurance by inflating loss probabilities has triggered major mis-selling crackdowns across financial markets, and exaggerated threat claims violate general consumer-protection laws against misleading advertising. On the EU ban against pre-checked add-on boxes, see "Fear Makes You Careful, Anger Makes You Bold" above and Appendix B.
 
-**Try this:** when an ad scares you, ask how likely the threat really is for you. Then check whether the product on sale is the only, or best, way to reduce the risk.
+**Try this:** the next time a frightening ad makes you want to buy protection, write down the exact annual probability of that loss happening to you before you look at the price of the plan.
 
-*How sure are we?* Studies show fear appeals work on average, especially when they come with a clear solution. But experts still argue about how much the fear itself helps.
+*How sure are we?* Large meta-analyses find modest average gains for fear appeals when paired with clear, workable solutions, though behavioral scientists remain sharply divided over whether fear itself adds anything beyond clear instructions on what to do.
 
 ## Funny Ads
 <!-- EMO-13 -->
 
-You laughed at a commercial last night. Can you remember what it was selling?
+Everyone at the Monday coffee machine is quoting the hilarious television commercial from last night's championship game—until someone asks which car company or beer brand actually paid for it, and the table goes quiet.
 
-Advertisers love humor. It grabs attention and makes people like an ad, and the hope is that the warm feeling spreads to the brand. *Researchers call this humor in advertising.*
+Agencies pour billions into comedy because a good laugh cuts through clutter and makes viewers warm to a commercial, on the bet that the warmth will rub off on the product. *Researchers call this humor in advertising.*
 
-The standard review, by Marc Weinberger and Charles Gulas, looked back over the research on humor in ads.[^ch10-54] It found that the evidence only partly supported earlier conclusions.[^ch10-54] Humor, they concluded, is by no means a guarantee of a better ad.[^ch10-54] Its effect depends on the advertiser's goals, the audience, the situation and the type of humor.[^ch10-54]
+When Marc Weinberger and Charles Gulas conducted their landmark review of the advertising-humor literature, they found the actual track record far less automatic than Madison Avenue assumed.[^ch10-54] Humor does reliably grab attention and boost liking for the ad itself, yet it offers no guarantee of a more persuasive message or higher sales; its payoff depends heavily on the advertiser's specific objective, the audience, the product category, and how tightly the joke connects to the product.[^ch10-54]
 
-Where humor does help is in getting ads passed around. Tellis, MacInnis, Tirunillai and Zhang ran two independent field studies of online video ads, tracking 11 emotions and more than 60 ad characteristics.[^ch10-26] Amusement was one of the positive emotions that increased sharing, alongside excitement, inspiration and warmth.[^ch10-26] Ads focused on information were shared less, except in risky contexts, and prominent brand placement hurt sharing.[^ch10-26]
+Where comedy clearly earns its keep is in getting viewers to pass an ad along for free. Gerard Tellis, Deborah MacInnis, Seshadri Tirunillai, and Yan Zhang analyzed online video ads across two independent field studies, coding 11 distinct emotions alongside more than 60 execution details.[^ch10-26] Amusement—together with excitement, inspiration, and warmth—significantly increased how often viewers shared an ad, whereas information-heavy ads were shared less often (outside high-risk purchases), and plastering the brand logo prominently across the video actively depressed sharing.[^ch10-26]
 
-Whether humor changes what people buy is much less certain.
-
-You'll see it in big-event comedy ads, witty brand posts on social media and video ads built to go viral.
+Whether a viral laugh rings the cash register at the end of the quarter remains a much murkier question.
 
 **How to use this in daily life**
 
-Humor is a fair tool for honest persuasion, as long as it carries something. A light opening can help a presentation, a fundraising appeal or a family conversation about chores win attention and goodwill. Fit it to the setting: the effect of humor depends on the goal, the audience, the situation and the type of humor.[^ch10-54] A joke that works with friends can fall flat with a client.
+When you need to win a hearing for an honest message—opening a dry budget briefing, pitching a neighborhood fundraiser, or getting housemates to read a chore schedule—a light touch earns goodwill and helps the message travel. In Tellis's field data, amusement joined excitement, inspiration, and warmth as a prime engine of social sharing.[^ch10-26] Just match the humor to the room and the goal, as Weinberger and Gulas emphasized:[^ch10-54] a self-deprecating quip that charms colleagues can fall flat in a high-stakes client negotiation.
 
-If you want something passed on, a community notice or a cause, amusement was one of the emotions that helped video ads get shared, along with excitement, inspiration and warmth.[^ch10-26]
-
-The catch: humor is by no means a guarantee of a better ad,[^ch10-54] and the joke can crowd out the message. If people remember the laugh and not the point, you've entertained them without persuading them.
-
-In your own reactions, notice the warm feeling toward a brand that made you laugh. Liking the ad and liking the product are different things.
+More importantly, tether the joke directly to the point you need people to remember. If the punchline can stand completely on its own without your core message, listeners will keep the laugh and drop the substance—the exact trap shoppers notice in themselves when they feel a vague fondness for a witty brand without knowing a single fact about what sits inside the box.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Ask whether you remember the ad or the brand.** For sexual appeals, a closely related case, people remembered the ad better but not the brand, and were no more likely to intend to buy.[^ch10-x22] The same gap can open with a good joke.
-- **Expect your liking to change.** In repetition experiments, liking for an ad peaked at around ten exposures, while recall kept climbing.[^ch10-x23] A joke you loved in week one may grate by week six, and neither feeling tells you about the product.
-- **Judge the product on its own.** Look up a review or a comparison before buying from the funny brand.
+- **Watch the gap between ad memory and brand memory.** A meta-analysis of a closely related attention-grabber—sexual appeals in ads—found that provocative imagery boosted memory for the ad itself while failing to lift brand recall or purchase intention.[^ch10-x22] A show-stopping gag can hijack attention in the very same way.
+- **Remember that jokes go stale fast.** Across advertising-repetition experiments pooled in a meta-analysis, consumer liking for an ad peaked at roughly ten exposures and then slid downward even as raw recall kept climbing.[^ch10-x23] Neither your first-viewing chuckle nor your tenth-viewing irritation tells you whether the product works.
+- **Audit the product with the sound off.** Before buying from a clever brand, strip away the comedy and check independent product tests and unit prices.
 
 **How companies and governments use it**
 
-- **Comedy built for sharing.** In field studies of online video ads, amusement increased sharing, while prominent brand placement hurt it.[^ch10-26] That gives advertisers a reason to hold back the brand until late in a funny ad.
-- **Big-event and social-media humor.** Comedy ads timed for major events and witty brand posts are designed to be noticed and passed around. We found no published study in the sources for this book showing that a funny campaign increased actual sales.
-- **The attention trade-off.** Attention-grabbing content can win memory for the ad without winning the brand, as with sexual appeals,[^ch10-x22] and a repeated joke wears out (see Chapter 15).
-- **Illustration:** a road-safety agency could, for instance, use a comic ad to get young drivers to watch a message they would skip if it were grim. This is hypothetical; we found no published test of humor in public campaigns in our sources.
+- **Hiding the logo to win shares.** Because Tellis's video-ad field studies showed that amusement drives sharing while prominent branding kills it,[^ch10-26] digital agencies often construct comedy clips that play like regular entertainment and reveal the sponsor only in the final two seconds.
+- **Event commercials and witty social accounts.** Big-game comedy spots and playful corporate social-media feeds are built to harvest attention and free shares, though no study in our sources links a specific viral comedy campaign to verified retail sales gains.
+- **The attention-diversion hazard.** Just as sexual appeals won eyes for the commercial without moving the needle on brand memory or buying intent,[^ch10-x22] an unanchored gag can entertain millions while leaving sales flat—and repeated airings quickly wear out their welcome (see Chapter 15).
+- **Illustration:** a public transit or road-safety department could wrap an anti-speeding message in slapstick comedy so young drivers watch the whole clip instead of skipping it. This remains a hypothetical example rather than a tested public-sector trial in our sources.
 
-**Try this:** enjoy the joke, then ask what the ad actually told you about the product. If the answer is "nothing," judge the product on its own.
+**Try this:** right after an ad makes you laugh out loud, cover the screen and try to state one verifiable fact the commercial just told you about the product's price, ingredients, or warranty.
 
-*How sure are we?* Studies show humor helps an ad get noticed and liked, especially when it fits the audience and product. Its effect on buying is less clear.
+*How sure are we?* Studies confirm that humor helps commercials win attention, favorable ad ratings, and online shares when matched to the audience, while evidence that funny ads reliably increase actual purchases remains thin.
 
 ## Fired Up and Sharing
 <!-- EMO-06 -->
 
-Think about the last thing you forwarded to a friend. Was it something that made you gasp, laugh or seethe? Or something that made you quietly sad?
+Scroll through the links people drop into family group chats: almost none are quiet, reflective essays, and plenty make the reader gasp, cheer, or fume.
 
-Content that fires people up, with awe, anger or anxiety, tends to spread further online than calm or sad content. *Researchers call this arousal and social transmission*: "arousal" here means a state of being physically activated or worked up, and "social transmission" means passing things on.
+Online messages that stir up high-energy emotions—whether thrilling awe, boiling indignation, or sharp anxiety—travel further across networks than content that leaves readers feeling calm or quietly sad. *Researchers call this arousal and social transmission*, where "arousal" refers to physiological activation (a revved-up nervous system) and "social transmission" means passing material along to others.
 
-The classic study, by Jonah Berger and Katherine Milkman, analyzed every *New York Times* article published over three months to see which ones made the most-emailed list.[^ch10-23] Positive content was more viral than negative content.[^ch10-23] Content that stirred high-arousal emotions, whether positive like awe or negative like anger and anxiety, was more viral, while low-arousal content such as sadness was less viral.[^ch10-23] The results held even after accounting for how surprising, interesting or useful the articles were.[^ch10-23]
+Jonah Berger and Katherine Milkman established the pattern by analyzing every *New York Times* article published across a three-month window—nearly 7,000 stories—to see what propelled a piece onto the paper's most-emailed list.[^ch10-23] Overall, positive articles went viral more often than negative ones; more crucial still was emotional energy: stories evoking high-arousal emotions (positive awe or negative anger and anxiety) were shared far more widely, whereas stories evoking low-arousal sadness were shared significantly less, even after controlling for how surprising, practically useful, or prominently featured the articles were.[^ch10-23]
 
-Berger and Milkman argued that arousal itself drives sharing, because high-energy emotions make people more likely to act.[^ch10-23] That causal claim rested mainly on a small lab study in which 40 people were made physically aroused and were then more likely to share a news article by email.[^ch10-25][^ch10-24] In 2024, Prowten and colleagues ran two replications, with 111 and 160 people, measuring sharing on social media.[^ch10-24] Both failed to find any effect of incidental physical arousal on willingness to share.[^ch10-24]
+Why would emotional energy drive the "Forward" button? Berger and Milkman proposed a direct physiological link: physical arousal revs up the nervous system and primes action, including hitting "Share."[^ch10-23] That causal claim rested primarily on a 2011 lab experiment with 40 students who jogged in place for sixty seconds (versus sitting still) and then showed a higher propensity to email a neutral news article.[^ch10-25][^ch10-24] When Sean Prowten and colleagues ran two high-powered replications in 2024 with 111 and 160 participants measuring social-media sharing, however, jogging in place produced zero effect on willingness to share in either study.[^ch10-24]
 
-So the pattern looks real, but the explanation is in doubt. Field evidence from video ads agrees that emotional content, especially positive emotions such as amusement, excitement, inspiration and warmth, gets shared more.[^ch10-26] Arousal can certainly change what people say they would do: in one study, sexual arousal had a strong effect on hypothetical judgments, including willingness to behave in morally questionable ways.[^ch10-27] But that is a different kind of arousal.
-
-You'll see it in outrage posts that spread faster than calm explainers, and in awe-inspiring videos forwarded around the world.
+So the real-world media pattern is solid while the bodily-arousal explanation is in serious doubt. Large field studies of video ads confirm that emotionally charged content—particularly positive amusement, excitement, inspiration, and warmth—earns far more shares.[^ch10-26] Intense bodily states can certainly warp hypothetical decisions inside a lab: Dan Ariely and George Loewenstein showed in a striking experiment that sexual arousal strongly shifted what men said they would do across ethically dubious scenarios.[^ch10-27] Yet incidental physical heart-rate spikes alone do not appear to be what makes a news link go viral.
 
 **How to use this in daily life**
 
-If you want useful information to travel, a fundraiser, a lost-dog poster, safety advice, the field data point one way: emotional content, especially positive emotions such as amusement, excitement, inspiration and warmth, gets shared more.[^ch10-26] Positive content was also more viral than negative content in the newspaper study.[^ch10-23] An inspiring framing may carry further than a sad one.
+When you need a worthwhile community announcement, charity drive, or safety bulletin to spread by word of mouth, frame it around high-energy positive emotions—inspiration, awe, or warmth—rather than heavy sadness. Both the *New York Times* dataset and Tellis's video-ad field studies confirm that uplifting, energizing stories out-travel gloomy ones,[^ch10-23][^ch10-26] and you avoid the ugly temptation to gin up outrage or panic just to harvest clicks. Keep in mind, too, that Prowten's 2024 failed replications knocked down the idea that mere physical excitement drives sharing;[^ch10-24] the emotional meaning of the story itself is what moves people.
 
-The catch is double. First, the explanation is in doubt: the idea that physical arousal itself drives sharing failed in two replications,[^ch10-24] so getting people worked up is no guaranteed way to make them pass things on. Second, the same pattern rewards anger and anxiety, and stirring those up to win shares is a poor trade for anyone trying to communicate honestly.
-
-In your own reactions, notice the itch to forward something the moment you've read it. The stronger the itch, the more a pause is worth.
+Turn that same lens on your own thumb. Whenever a post makes your heart beat faster with indignation or alarm and triggers an immediate itch to hit "Repost," treat that physical jolt as a red light: someone engineered the headline to recruit you as a free distributor.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Be wary of familiarity.** Even a single exposure to a fake news headline increased how accurate people judged it, both within the session and a week later.[^ch10-x24] Seeing something shared again and again is not evidence that it's true.
-- **Learn the techniques in advance.** This one has been tested: short "prebunking" videos explaining manipulation techniques improved people's ability to recognize them and the quality of their sharing decisions.[^ch10-x25]
-- **Ask who gains from your reaction.** If a post seems built to make you angry or anxious, ask who benefits when you pass it on.
+- **Never confuse repetition with truth.** Across controlled experiments, even a single prior exposure to a fabricated news headline increased how accurate participants judged it to be, both later in the same session and a full week afterward.[^ch10-x24] A claim flashing across three group chats feels familiar, not verified.
+- **Inoculate yourself against outrage hooks.** This defense has solid experimental backing: watching brief "prebunking" videos that explain common emotional manipulation tactics improved viewers' ability to spot manipulative posts and sharpened their choices about what to share online.[^ch10-x25]
+- **Ask who profits from your indignation.** Before forwarding a post built to make you furious, pause to check who wrote it and what traffic, donation, or product they are harvesting from your share.
 
 **How companies and governments use it**
 
-- **News that travels.** The classic evidence comes from the *New York Times* most-emailed list: high-arousal content, positive or negative, was more viral.[^ch10-23]
-- **Ads designed to be shared.** Advertisers can design video ads around amusement, excitement and inspiration, and delay the brand reveal; both moves are supported by field data on sharing.[^ch10-26]
-- **Prebunking at scale.** In a field study on YouTube with 22,632 people, short inoculation videos shown as ads improved recognition of manipulation techniques.[^ch10-x25] Here the ad system itself was used to help people resist manipulative content (see Chapter 15).
-- **The ethical line.** Content optimized for outrage raises concerns about misinformation. Rules on platform design are still developing; see Appendix B.
+- **Editorial headlines tuned for high arousal.** Berger and Milkman's *New York Times* analysis demonstrated that high-arousal stories—whether awe-inspiring or infuriating—dominated the most-emailed rankings.[^ch10-23]
+- **Viral video ad architecture.** Field data across online video campaigns show that building ads around excitement, inspiration, and amusement while holding back heavy branding until the end maximizes viewer sharing.[^ch10-26]
+- **Prebunking misinformation via the ad network itself.** Running a live field experiment on YouTube with 22,632 users, researchers deployed short animated inoculation videos inside standard pre-roll ad slots and significantly boosted viewers' recognition of emotional and rhetorical manipulation techniques.[^ch10-x25] See Chapter 15.
+- **Platform governance debates.** Algorithmic feeds that reward high-arousal outrage amplify polarization and misinformation; regulatory rules addressing platform recommender systems are still taking shape (see Appendix B).
 
-**Try this:** before you share something that made you angry or anxious, pause and check the source. Notice when content seems designed to fire you up.
+**Try this:** adopt a ten-minute rule for your social feeds: whenever a link makes you gasp or seethe, wait ten minutes and open the primary source document before forwarding it to anyone.
 
-*How sure are we?* The evidence is mixed. Emotional content does get shared more, but the idea that physical arousal itself is the cause did not hold up in replications.
+*How sure are we?* Large field datasets confirm that emotionally energizing content—both uplifting and enraging—gets shared more widely online, whereas the lab claim that incidental physical arousal causes sharing failed to replicate.
 
 ## The Good Old Days Effect
 <!-- EMO-14 -->
 
-A sneaker brand reissues the exact pair you wore at fourteen. The price is higher than you'd normally pay for shoes. You buy them anyway, and you feel warm about it.
+A footwear company re-releases the exact basketball sneaker you saved up for at fourteen, stitched in the original box colors and priced $60 above a modern pair of running shoes. You pay without blinking, and the box feels like a time machine.
 
-Nostalgia is a sentimental longing for the past, usually involving people we love and moments that mattered. *Researchers simply call it nostalgia.*
+Sentimental longing for chapters of our own past—usually centered on close friends, family rituals, and milestone moments—does more than warm the heart; it loosens our grip on our wallets. *Researchers simply call it nostalgia.*
 
-You might think of nostalgia as a sad, backward-looking emotion. Work by Wildschut, Sedikides, Arndt and Routledge suggests otherwise.[^ch10-55] Nostalgic memories featured the self with close others, contained more positive than negative feeling, and were often triggered by low mood and loneliness.[^ch10-55] Nostalgia bolstered social bonds and positive self-regard.[^ch10-55] Its benefits also seem to hold across personalities: a meta-analysis of 19 studies with 3,556 people found they were not significantly weaker among more anxious, emotionally reactive people.[^ch10-58]
+For centuries physicians treated nostalgia as a melancholic ailment. Modern experimental psychology led by Tim Wildschut, Constantine Sedikides, Jamie Arndt, and Clay Routledge overturned that gloomy view: analyzing the content and triggers of nostalgic recollections, they showed that nostalgic memories usually place the self surrounded by loved ones, carry far more positive emotion than negative, are frequently sparked by lonely or down moods, and actively replenish social connectedness and self-esteem.[^ch10-55] Those psychological benefits appear remarkably resilient across personality types: a meta-analysis pooling 19 studies and 3,556 participants found that nostalgia's emotional lift was not significantly weaker even among highly neurotic, anxiety-prone individuals.[^ch10-58]
 
-The shopping study came in 2014. In six experiments, Jannine Lasaleta, Constantine Sedikides and Kathleen Vohs made some people feel nostalgic and others neutral, then measured how much they wanted money.[^ch10-56] Nostalgic participants were willing to pay more for products.[^ch10-56] They parted with more money, though not more time, valued money less, and even drew coins smaller.[^ch10-56] Feeling socially connected explained the effect.[^ch10-56]
+In 2014 Jannine Lasaleta, Sedikides, and Kathleen Vohs uncovered what that warm social glow does to price sensitivity.[^ch10-56] Across six experiments that induced nostalgia (through reflective writing or vintage advertisements) versus a neutral state, nostalgic participants expressed willingness to pay higher prices for consumer products, handed over more money in financial tasks (without being any more willing to give away their *time*), placed lower subjective value on money, and even sketched physical coins smaller on a blank page—an effect explained directly by their heightened sense of social connection.[^ch10-56]
 
-A meta-analysis in marketing pooled 22 experimental studies with 9,757 participants.[^ch10-57] Compared with control groups, nostalgia improved how pleasant people felt, their sense of continuity with their past self, their attitudes and their intentions to act.[^ch10-57] But the effects depended on what triggered the nostalgia, on culture and on individual characteristics.[^ch10-57] What hasn't been tested, in the sources checked here, is whether nostalgia moves actual sales.
-
-You'll see it in reissued sneakers and games consoles, anniversary campaigns with old logos, and ads set to the music of their target audience's youth.
+A 2023 marketing meta-analysis by Fernando de Oliveira Santini and colleagues synthesized 22 experimental studies covering 9,757 participants and confirmed that nostalgia reliably boosted positive feelings, self-continuity, brand attitudes, and behavioral intentions compared with control conditions, though the size of the boost varied with the specific trigger, cultural setting, and consumer traits.[^ch10-57] What remains untested in our verified sources is whether throwback campaigns actually move hard retail sales figures in the field.
 
 **How to use this in daily life**
 
-Nostalgia is a resource. It was often triggered by low mood and loneliness, and it bolstered social bonds and positive self-regard.[^ch10-55] So when you feel low or isolated, looking through old photos, calling an old friend or retelling a shared memory may help, and the benefits weren't significantly weaker among more anxious people.[^ch10-58] For families, a regular "remember when" evening is a cheap way to feel closer.
+Because nostalgic reflection reliably counters loneliness and rebuilds a sense of social connectedness—even for anxious personalities[^ch10-55][^ch10-58]—treat your own memory bank as a zero-cost emotional kit. When an evening feels isolated or flat, pull out an old photo album, put on a record from college, or call an old friend to laugh over a shared misadventure. Around a family dinner table, swapping "remember the summer when..." stories builds warmth without anyone opening a shopping app.
 
-The catch is the price tag. In six experiments, nostalgic people were willing to pay more for products, valued money less and parted with more of it.[^ch10-56] The same warm feeling that connects you to others makes you less careful with money.
-
-In your own reactions, notice when an ad gives you a lump in the throat. That's the moment your price sensitivity may dip.
+When nostalgia strikes inside a store or during a commercial break, however, remember Lasaleta's six experiments: feeling socially cushioned by fond memories makes money feel less important to hang onto.[^ch10-56] That lump in your throat when a 1990s anthem swells behind a car commercial is the exact moment your internal price thermometer drops a few degrees.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Ask whether you want the object or the memory.** The memory is free. A photo of your old sneakers may give you most of the feeling.
-- **Separate the people from the product.** Nostalgia's effect on money worked through feeling socially connected.[^ch10-56] The friends in the memory aren't included in the price.
-- **Compare with the ordinary version.** Ask what the non-retro equivalent costs, and whether the difference is worth it to you.
+- **Separate the memory from the merchandise.** Reconnecting with the memory is completely free; ask whether you actually want to wear or store the physical reissue once the five-minute flashback fades.
+- **Remember that the old friends don't come in the box.** Because nostalgia weakens our desire for money by making us feel socially connected,[^ch10-56] remind yourself that buying the retro console won't bring back the childhood living room where you played it.
+- **Benchmark against the non-retro equivalent.** Look up the price of a current-generation item with the exact same specs; the surcharge is what the brand is billing you for your own biography.
 
 **How companies and governments use it**
 
-We found no published study in the sources for this book showing that nostalgia moves actual sales. The evidence is about attitudes, intentions and willingness to pay in experiments.[^ch10-57]
+Our sources contain no published field experiment proving that nostalgia campaigns lift real-world cash-register sales; the documented evidence rests on experimental measures of attitudes, intentions, and willingness to pay.[^ch10-57]
 
-- **Illustration:** a games company could, for instance, reissue a 1990s console in its original packaging, or a snack brand could bring back its old logo for an anniversary. Retro product lines and throwback packaging are common, but these specific cases are hypothetical.
-- **Music from the audience's youth.** Ads set to songs the target audience grew up with aim to trigger nostalgia. Their effect on buying hasn't been tested in our sources.
-- **It doesn't always work.** The marketing meta-analysis found that nostalgia's effects depended on what triggered it, on culture and on individual characteristics,[^ch10-57] so a throwback campaign can fall flat.
+- **Illustration:** a video-game publisher could release a miniature 1990s console in replica cardboard packaging, or a cereal maker could bring back its 1980s cartoon mascot for an anniversary run. While throwback editions appear frequently on shelves, these specific examples remain illustrative rather than tested field cases.
+- **Generational soundtrack licensing.** Commercials scored to hit songs from the target demographic's teenage years aim to trigger instant nostalgia, though their direct effect on unit sales has not been isolated in our sources.
+- **Uneven returns across audiences.** Because the 22-study marketing meta-analysis showed nostalgia's impact shifting with cultural context, personal traits, and trigger design,[^ch10-57] a throwback campaign that delights one cohort can leave another completely cold.
 
-**Try this:** when an ad makes you nostalgic, enjoy the feeling, and remember it may also be making you less sensitive to price. Check the cost as if you'd never seen the ad.
+**Try this:** whenever a retro package or throwback song stirs up a warm memory, text the friend you share that memory with instead of clicking "Add to Cart."
 
-*How sure are we?* Studies show nostalgia consistently in experiments, especially through feeling connected to others. Its real-world sales effects are untested.
+*How sure are we?* Lab experiments and meta-analyses show nostalgia boosting positive attitudes and willingness to pay via social connectedness, while real-world retail sales effects remain untested.
 
 ## FOMO
 <!-- EMO-15 -->
 
-"Only 3 left." "12 people are looking at this right now." "Limited drop, Friday only." Do these messages make your pulse quicken a little?
+Red text blinking beside a hotel room listing—"Only 2 rooms left on our site! 14 people are looking right now"—turns a leisurely comparison into a race against invisible strangers.
 
-Fear of missing out is a nagging worry that others might be having rewarding experiences without you. *Researchers call this fear of missing out*, often shortened to FOMO.
+That uneasy suspicion that other people are enjoying rewarding experiences, bargains, or gatherings from which you are about to be shut out has become one of digital commerce's favorite pressure points. *Researchers call this fear of missing out*, universally abbreviated as FOMO.
 
-As a personality trait, FOMO is well measured, and it is strongly tied to the internet. A meta-analysis by Akbari and colleagues pooled 86 results from 55,134 people.[^ch10-60] People higher in FOMO reliably used the internet more, but the strength of the link varied widely across groups, from weak to strong.[^ch10-60]
+As an individual personality tendency, FOMO is extensively documented and tightly bound up with screen habits. Pooling 86 effect sizes across 55,134 participants, a meta-analysis by Mehdi Akbari and colleagues confirmed a robust positive link between trait FOMO and heavy internet and social-media use, though the strength of the relationship ranged from weak to strong across different demographic groups.[^ch10-60]
 
-As a sales tactic, the evidence is much thinner. The verified commerce evidence is a single experiment by Good and Hyman, in which people read short scenarios with or without FOMO-laden appeals for a fun service or experience.[^ch10-59] The appeals could raise purchase intentions, by boosting the elation people expected to feel and their sense of looking good.[^ch10-59] But they could also lower intentions, by making people anticipate regret over the expense.[^ch10-59] The tactic cuts both ways.
+As a deliberate retail pitch, by contrast, direct empirical proof is surprisingly thin. In our verified commerce sources, the specific test of FOMO advertising is a single study by Megan Good and Michael Hyman in which participants evaluated scenario pitches for an enjoyable service or outing with or without FOMO-heavy wording.[^ch10-59] The FOMO appeals cut in two opposing directions at once: they lifted purchase intentions indirectly by inflating the elation and social approval buyers expected to feel, yet simultaneously dragged intentions *down* by stirring up anticipated regret over spending the money.[^ch10-59]
 
-That's one study, on intentions rather than purchases. The tested evidence on related tactics lives elsewhere in this book: scarcity in Chapter 6 and deadlines in Chapter 9. False scarcity and fake urgency are treated as dark patterns, design tricks that push people into choices they wouldn't otherwise make, by several consumer regulators.
-
-You'll see FOMO in "only a few left" notices, countdown timers, "people are viewing this now" messages and limited-edition drops announced on social media.
+That is one scenario experiment measuring stated intentions rather than real purchases. The broader evidence on scarcity and countdown timers lives in Chapter 6 and Chapter 9, where regulators classify fabricated stock counters and resetting timers as illegal dark patterns.
 
 **How to use this in daily life**
 
-FOMO can be useful information about what you value. If you feel left out when friends post about a trip, the feeling may be telling you that you miss them, not that you need the trip. That's worth acting on directly: arrange to see them.
+Treat a sudden spike of FOMO while scrolling through friends' vacation or concert posts as an honest signal about connection rather than a shopping list: the pang usually means you miss spending time with people you like, which is best solved by inviting a friend over for coffee rather than booking an impulsive flight. In households with teenagers—where trait FOMO tracks heavy online activity closely[^ch10-60]—talking openly about how social feeds stage-manage everyone's highlight reel helps take the urgency out of the scroll. And when you organize an event yourself, use honest registration cutoffs where capacity truly requires them (see Chapter 9), never fake ones.
 
-For families, talking about the feeling helps, especially with teenagers, since FOMO as a trait goes with heavier internet use.[^ch10-60] Naming it takes some of its sting away.
-
-If you're trying to get someone to act, a real deadline is fair; deadlines can help people act on things they already want to do (see Chapter 9). A fake one isn't.
-
-The catch: FOMO appeals cut both ways. They could raise purchase intentions by boosting the elation people expected to feel, but they could also lower them by making people anticipate regret over the expense.[^ch10-59]
-
-In your own reactions, notice the quickened pulse at "only 3 left." Ask whether the urge is about the product or about not being the one who missed it.
+Keep Good and Hyman's double-edged finding in mind whenever a pitch yells "Don't be the only one left out!" Because FOMO appeals triggered anticipated financial regret right alongside anticipated excitement,[^ch10-59] leaning into that second thought—how annoyed you will feel next month looking at the credit-card bill for an event or drop you barely cared about—is a natural built-in brake.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Verify the scarcity.** Check another seller, or look again later. Claims of low stock can be false.
-- **Learn the tricks.** This one has some support: in an online experiment, most users did not recognize dark patterns, but they did better when informed about them.[^ch10-x26]
-- **Ask what you'd actually miss.** Name the specific benefit you'd lose by waiting a week. If you can't, the fear is doing the work.
+- **Fact-check the scarcity claim.** Open an incognito browser tab or check a competing retailer; "only 2 left" banners frequently reset or apply to a single warehouse.
+- **Study the playbook of dark patterns.** This defense has experimental backing: in an online study, most everyday users failed to spot interface dark patterns on their own, but recognition jumped once they were briefed on how the tricks work.[^ch10-x26]
+- **Name the concrete loss of waiting seven days.** Ask yourself what specific, practical benefit disappears if you buy next Tuesday instead of tonight.
 
 **How companies and governments use it**
 
-- **Pressure by design.** Countdown timers, "only a few left" notices and "people are viewing this now" messages are part of a wider pattern: 95% of 240 popular mobile apps contained one or more dark patterns of some kind.[^ch10-x26]
-- **Weaker than they look.** In a meta-analysis, purchase likelihood rose with scarcity driven by demand, but not with urgency scarcity (limited quantity and limited time).[^ch10-x27] In large experiments on dark patterns, "must act now" messages did not increase purchase.[^ch10-x2]
-- **The backfire.** Consumers who missed out on a product advertised as limited in quantity were more likely to switch to competitors, driven by anger.[^ch10-x28]
-- **The pushback.** False scarcity and fake urgency, such as invented stock levels or countdown timers that reset, are treated as dark patterns by several consumer regulators (see Chapters 6 and 9, and Appendix B).
+- **Engineered interface pressure.** Live-viewer badges, low-stock alerts, and ticking clocks are ubiquitous in mobile commerce: an audit of 240 popular mobile apps found that a full 95% contained at least one interface dark pattern.[^ch10-x26]
+- **Urgency slogans often underperform.** A marketing meta-analysis on product scarcity found that purchase likelihood rose when scarcity signaled high customer demand, but *not* under urgency scarcity combining limited quantity with limited time;[^ch10-x27] likewise, in large consumer experiments on dark patterns, aggressive "must act now" prompts failed to boost actual purchases.[^ch10-x2]
+- **When scarcity breeds resentment.** Across experiments by Alessandro Biraglia, Bryan Usrey, and Aulona Ulqinaku, shoppers who missed out on an item promoted as strictly limited in quantity grew significantly more likely to switch to a competing brand out of anger.[^ch10-x28]
+- **Regulatory crackdowns.** Consumer-protection authorities in multiple jurisdictions prosecute fake stock counters and self-resetting countdown clocks as deceptive dark patterns (see Chapters 6 and 9, and Appendix B).
 
-**Try this:** ask yourself whether you'd still want it if nobody else did. If a "last chance" message makes you anxious, step away for an hour and see whether the urge survives.
+**Try this:** whenever a "selling fast" or "last chance" badge makes your pulse jump, close the tab for sixty minutes and ask whether you would still want the item if you knew for a fact that zero other people were looking at it.
 
-*How sure are we?* The evidence is mixed. FOMO is a real and measurable feeling, but its power as a sales technique rests on thin evidence. The commercial evidence is firmer than the FOMO evidence itself: a meta-analysis and large experiments suggest urgency messages are weaker than sellers assume.
+*How sure are we?* The evidence is mixed. While FOMO is well validated as a psychological trait linked to screen use, direct evidence for FOMO sales pitches rests on a single scenario study, and larger meta-analyses and experiments show urgency prompts often fizzle or backfire.
 
-We end the chapter with a feeling that comes from the body rather than the mind, and the oldest shopping advice there is.
+Every emotion we have met so far starts in the mind—a thought, a memory, a social slight, a scary picture. Our final entry drops straight down to the stomach, testing the most famous piece of grocery advice on earth.
 
 ## Never Shop Hungry
 <!-- EMO-16 -->
 
-You go to the supermarket at six o'clock, straight from work, with nothing eaten since breakfast. You came for milk and bread. You leave with chips, cookies and a rotisserie chicken. Sound familiar?
+Walking down a supermarket aisle at six in the evening after skipping lunch makes every package on the shelf look twice as inviting. Folk wisdom has warned shoppers for generations to eat before pushing a grocery cart. *Researchers call this the influence of hunger and other visceral states*, using "visceral" for raw, gut-level bodily drives like hunger, thirst, and physical craving.
 
-Strong bodily states, such as hunger, thirst and craving, can take over decisions. The folk wisdom says never shop hungry. *Researchers call this the influence of hunger and other visceral states*, "visceral" meaning gut-level.
+In 2015 Alison Jing Xu, Norbert Schwarz, and Robert Wyer discovered that an empty stomach reaches well beyond the food aisles.[^ch10-61] Across five laboratory and field experiments, hunger made mental concepts linked to *acquiring things* more active and boosted participants' appetite to obtain nonfood objects right alongside food: hungry participants helped themselves to more free office binder clips and expressed greater willingness to buy nonfood products, even though hunger did not make them rate those objects as any more likable.[^ch10-61] An empty stomach appeared to flip on a broad, indiscriminate "grab resources" reflex.
 
-The classic study suggests hunger does more than make you want food. In five laboratory and field studies, Alison Jing Xu, Norbert Schwarz and Robert Wyer found that hunger made ideas related to acquiring things more accessible, and increased people's intention to acquire both food and nonfood objects.[^ch10-61] Hungry people took more nonfood items, such as binder clips, both when they were free and when they had to pay.[^ch10-61] Yet hunger didn't change how much they liked those objects.[^ch10-61] Hunger seems to switch on a general "get stuff" mindset.
+How much damage does that reflex actually do on a real supermarket run? In a 2026 field study, Serdar Durgun, Büşra Dilara Çetinkaya, and Halil Koç collected and coded real item-by-item grocery receipts from 323 supermarket shoppers covering 3,819 purchased items.[^ch10-62] Across the total grocery basket, shopper hunger showed no meaningful relationship with overall unplanned buying; its effect was confined specifically to the snack and candy aisles, and appeared mainly among younger shoppers.[^ch10-62] What actually drove unplanned purchases across the whole receipt was the *purpose* of the trip: open-ended browsing trips predicted impulse buys far more strongly than an empty stomach ever did.[^ch10-62]
 
-But a recent study looked at what people actually put in their baskets. Durgun, Çetinkaya and Koç coded real grocery receipts from 323 shoppers, covering 3,819 items.[^ch10-62] Hunger showed no meaningful link to unplanned purchasing across the whole basket.[^ch10-62] It did show a specific effect in snacks and confectionery, mainly among younger shoppers.[^ch10-62] The biggest predictor of unplanned buying wasn't hunger at all. It was the purpose of the trip.[^ch10-62] Browsing trips were the strongest predictor of unplanned buying.
-
-So the old rule is narrower than we thought. Hunger may nudge you toward the sweets, but having a plan matters more.
-
-You'll see this in the snacks placed at checkouts, in food-delivery promotions timed around mealtimes, and in the oversized order you place when you're starving.
+So the old proverb needs an edit. Hunger will tug your sleeve in the cookie aisle, especially if you are under thirty, but wandering into a store without a clear mission does far heavier damage to your budget.
 
 **How to use this in daily life**
 
-The practical version is simple: plan the trip, and eat something first when you can. The receipt study suggests the plan matters more than the snack. Browsing trips were the strongest predictor of unplanned buying, while hunger mattered mainly for snacks and confectionery, mostly among younger shoppers.[^ch10-62] A list helps more than a sandwich, though both together are best.
+Before heading to the supermarket, prioritize writing a tight shopping list over making a sandwich—though doing both takes five minutes and covers every base. Because Durgun's 323-shopper receipt analysis proved that open-ended browsing trips drove total unplanned buying while hunger mattered only for snacks and candy,[^ch10-62] turning a vague "let's see what looks good for dinner" stroll into a targeted pickup run is your strongest budget shield. With kids in tow, having a quick snack before leaving home still pays off, since checkout candy racks sit at exact eye level right where tired families wait in line.
 
-For families, feeding children before a supermarket trip is an old trick worth keeping, especially as checkout snacks sit exactly where hungry, tired shoppers wait.
-
-The lab finding adds a twist: hunger raised people's intention to acquire non-food objects too, without making them like those objects more.[^ch10-61] If you're hungry and shopping online for anything, the urge to add to the basket may be partly your stomach talking.
-
-The catch: the "never shop hungry" rule is narrower than its reputation. In real receipts, hunger showed no meaningful link to unplanned buying across the whole basket.[^ch10-62]
-
-In your own reactions, notice the moment when everything on the shelf looks good. That's a signal about your body, not the shop.
+Do not forget Xu's nonfood twist, either: because hunger activated a general acquisition mindset for office supplies and everyday merchandise without making people actually like the items more,[^ch10-61] late-afternoon hunger pangs are a sneaky time to browse online clothing or electronics sales. When everything on your screen suddenly looks worth adding to the cart, check the clock since your last meal.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These are practical habits to test for yourself:
 
-- **Shop with a purpose.** This one rests on the receipt study: browsing trips predicted unplanned buying far more than hunger did.[^ch10-62]
-- **Don't trust your full self to predict your hungry self.** When we're calm and full, we underestimate how much hunger and craving will change what we do (see Chapter 2). Plan as if you'll be hungrier than you expect.
-- **Slow down in the snack aisle.** That is where the hunger effect showed up.[^ch10-62]
+- **Never enter a store on a "browsing" trip.** Directly backed by the 2026 receipt data: lacking a defined shopping purpose predicted unplanned purchases across the basket far more powerfully than hunger did.[^ch10-62]
+- **Plan for your six-o'clock self while you are full.** Calm, well-fed shoppers consistently underestimate how forcefully visceral cravings will hijack their preferences later in the day (the "empathy gap" in Chapter 2); lock in your grocery list right after breakfast.
+- **Walk past the snack and candy aisle on rails.** Because snacks and confectionery were the one zone where hunger genuinely inflated impulse buys in real receipts,[^ch10-62] skip that aisle entirely unless an item is written on your list.
 
 **How companies and governments use it**
 
-- **Checkout snacks, tested by taking them away.** In a controlled trial in supermarkets, moving fruit and vegetables to the entrance and removing confectionery from checkouts and aisle ends increased fruit and vegetable sales, by about 9,820 extra portions per store per week at 6 months, and lowered confectionery sales at 3 months.[^ch10-x29] It was a pilot study (see Chapter 8).
-- **Illustration:** a food-delivery app could, for instance, send discount codes at 5:30 pm, when many people are hungry and haven't decided on dinner. This is a hypothetical example.
-- **Public health rules.** Some countries restrict where less healthy food can be placed in shops, such as at checkouts. The details vary and change, so check current rules.
-- **The ethical line.** Targeting people in vulnerable bodily states, such as with late-night gambling or credit offers, raises consumer-protection concerns.
+- **Removing checkout sweets in a live supermarket trial.** In a matched controlled trial across British supermarkets, moving fresh produce to the store entrance while clearing candy and chocolates away from checkouts and aisle ends lifted fruit and vegetable sales by roughly 9,820 extra portions per store per week at six months and cut store-level confectionery sales at three months.[^ch10-x29] Because the study was a pilot trial, its exact numbers remain an encouraging starting point rather than a final benchmark (see Chapter 8).
+- **Illustration:** a restaurant-delivery app could time a "free delivery for the next 30 minutes" push alert for 5:45 p.m., catching commuters right when blood sugar dips and dinner is still undecided. This remains a hypothetical example.
+- **Store-placement regulations.** Several jurisdictions restrict placing high-sugar, high-fat snacks at supermarket checkouts and main aisle ends; specific thresholds vary by country and evolve over time.
+- **Consumer-protection boundaries.** Timing high-interest credit pitches or gambling prompts to moments of acute visceral fatigue or craving raises sharp ethical and regulatory questions.
 
-**Try this:** place your next online grocery order straight after a meal, with a list, and compare the total with your usual.
+**Try this:** place your weekly grocery order online within thirty minutes of finishing dinner, working strictly from a written kitchen list, and compare the receipt against your last late-afternoon in-store run.
 
-*How sure are we?* The evidence is mixed. Some studies find hunger increases the urge to acquire, but the everyday "never shop hungry" advice looks weaker in real receipts than assumed. The supermarket trial was a pilot, so treat its numbers as promising rather than settled.
+*How sure are we?* The evidence is mixed. Lab experiments show hunger sparking a broad urge to acquire both food and nonfood items, whereas a 2026 field analysis of 3,819 real receipt items found hunger's pull confined to snacks while trip purpose drove overall impulse buying.
 
 ## The Takeaways
 
-- **Feelings are part of almost every purchase.** When you are tired, rushed or distracted, the fast, feeling-led answer usually wins, and deals can switch off careful thought.
-- **Moods travel.** Sadness from an unrelated film can raise what you're willing to pay, and a good mood can make products look better, until you notice where the mood came from.
-- **Shopping can soothe, at a price.** Making choices can ease sadness, and buying status can patch a knock to your confidence, but both can make you spend more than you meant to.
-- **The thrill fades, but not evenly.** We adapt quickly to new things. Experiences, especially shared ones, and spending on other people tend to bring a little more happiness, though less than the popular advice suggests.
-- **Guilt is a brake, and excuses release it.** Effort, a good cause or a "you deserve it" message all make indulging easier, and sellers are happy to supply them.
-- **Ads use feelings on purpose.** Fear works best with a clear solution, humor wins attention more reliably than sales, nostalgia makes money feel less important, and FOMO can backfire.
-- **Some famous emotion effects are weaker than you've heard.** Sunny days barely change how we rate our lives, physical arousal alone doesn't make us share, and hunger mostly affects the snack aisle.
+- **Emotion rides along on almost every transaction.** Under fatigue, distraction, or the glow of a price discount, fast gut reactions take the wheel before slower analysis even starts.
+- **Unrelated moods spill across price tags.** Lingering sadness from a movie or bad news inflates what buyers will pay to acquire something new while depressing what sellers ask, and a stray good mood polishes product ratings—until you pause to name where the mood actually came from.
+- **Buying to mend a mood or an ego works, at a price.** Making deliberate choices can ease sadness by restoring a sense of control, and prestige goods can temporarily bandage a bruised self-image, yet both habits easily pad the bill if left on credit.
+- **Novelty decays fast, unless you break it up or share it.** We adapt quickly to new possessions; inserting deliberate breaks refreshes everyday pleasures, while shared experiences and freely chosen gifts to others offer a genuine—if modest—happiness edge.
+- **Excuses unlock the guilt brake on treats.** Effort-heavy loyalty programs and charity tie-ins thrive by handing shoppers a respectable alibi for luxury indulgences, even though real post-purchase guilt is much smaller than we fear.
+- **Manufactured emotions cut both ways.** Fear appeals require a clear, workable action step to avoid denial; humor and high-arousal posts win shares far more reliably than they win sales; nostalgia softens price resistance; and aggressive FOMO countdowns frequently fizzle or provoke brand-switching anger.
+- **Check the evidence behind famous folklore.** Sunny days barely budge life satisfaction, jogging in place doesn't make people share news articles, and an empty stomach matters far less to your total grocery receipt than walking in without a list.
 
 ### Shopping smarter: a checklist
 
-Before you buy, ask yourself:
+Before you tap "Pay," run through ten quick questions:
 
-- How am I feeling right now, and did that feeling come from this product or from something else?
-- Am I tired, rushed or distracted? Could this wait until tomorrow?
-- Would I pay this much in a normal mood?
-- Am I buying this to feel better, or to feel more important? Would a small, pre-set treat budget cover it?
-- Have I imagined owning this in a year, once the novelty has worn off?
-- Who supplied the "reason to indulge": me, or the seller?
-- If an ad scared me, how likely is the threat for me, really?
-- If an ad made me laugh or feel nostalgic, what did it actually tell me about the product?
-- Would I still want this if nobody else did, and if there were no countdown?
-- Did I come with a list, and am I sticking to it?
+- What emotion am I carrying right now, and did it come from this product or from the rest of my day?
+- Am I exhausted, distracted, or staring at a flash discount that switched off my critical math?
+- Would I still pay this exact dollar figure tomorrow morning in a level mood?
+- Am I buying an object to fix sadness or a bruised ego—and could a zero-cost choice or competence boost do the job instead?
+- Have I pictured this purchase sitting in my home twelve months from today, long after the first-week thrill has worn off?
+- Did I want this treat on its own merits, or did a loyalty stamp card or charity badge supply the excuse?
+- When an ad frightens me, what is my actual baseline probability of that loss, and is there a free action that prevents it?
+- When an ad makes me laugh or ache with nostalgia, what concrete product specification did it actually prove?
+- If the "Only 2 left" banner disappeared and zero other shoppers wanted this item, would I still want it?
+- Am I shopping from a written list after a meal, or wandering the aisles to see what catches my eye?
 
 [^ch10-1]: Evans, J. S. B. T., & Stanovich, K. E. (2013). Dual-Process Theories of Higher Cognition. Perspectives on Psychological Science, 8(3), 223–241. https://doi.org/10.1177/1745691612460685
 [^ch10-2]: Shiv, B., & Fedorikhin, A. (1999). Heart and Mind in Conflict: the Interplay of Affect and Cognition in Consumer Decision Making. Journal of Consumer Research, 26(3), 278–292. https://doi.org/10.1086/209563

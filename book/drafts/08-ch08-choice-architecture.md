@@ -1,839 +1,749 @@
 # Chapter 8: Choice Architecture
 
-You are booking a weekend away online. The site greets you with three room types, and the middle one, "Most popular," is already highlighted. You click through. The next page offers breakfast, and the box for "Breakfast for two" is ticked. You leave it. Then come travel insurance, a late checkout and a newsletter, each with its own little box. Some are ticked, some aren't, and you don't stop to wonder why.
+You are booking a weekend away online. The site greets you with three room types, and the middle one, "Most popular," is already highlighted. You click through. The next page offers breakfast, and the box for "Breakfast for two" is pre-checked. You leave it alone. Then come travel insurance, a late checkout, and a newsletter, each with its own little checkbox. Some are checked, some are blank, and you never pause to ask why.
 
-The price on the first page was $189 a night. On the last page, after a "resort fee" and taxes, it is noticeably more. By then you have spent fifteen minutes on this, and starting again somewhere else feels like a chore. You pay.
+The price on the opening screen was $189 a night. On the final screen, after a "resort fee" and taxes appear, the total is noticeably higher. By then you have spent fifteen minutes comparing photos and typing dates, and starting over on another site feels like a chore. You pay.
 
-Nobody forced you to do anything. Every choice was yours. But someone decided which box was ticked, which room was listed first, when the fees appeared, how hard it would be to leave and when you would be reminded. That someone was designing the setting in which you chose. *Researchers call this choice architecture,* and the small design changes that steer people one way or another are often called nudges.
+Every click along that path was legally yours. Yet an unseen designer decided which box started checked, which room sat at the top of the screen, when the fees came out of hiding, how many clicks it would take to back out, and when a reminder email would land. *Researchers call this choice architecture*, and the small design changes that steer people one way or another are known as nudges.
 
-This chapter opens a part of the book about choices that have been shaped before you make them. We start with the most powerful tool of all: what happens if you do nothing. Then we look at effort, the hassles that stop us and the plain design that helps us through. Next comes what catches the eye: hidden costs, the top of the list, the end of the menu, the snack by the till. After that we turn to the tools people use to help their future selves, like reminders, plans and promises. We finish with mirrors: feedback on your own behavior, and comparisons with the neighbors.
-
-One warning before we begin. Choice architecture is a field with a big reputation, and some of its most famous numbers come from small or selective studies. When two economists compared nudges published in academic journals with nudges actually run at scale by specialist "nudge units," the average effect was 8.7 percentage points in the journals but only 1.4 percentage points in the real-world trials.[^ch08-7] They found that selective publication, the habit of printing exciting results and shelving dull ones, explained about 70 percent of that gap.[^ch08-7] We will point out, section by section, where the evidence is strong and where the real-world effect is smaller than the headlines.
+Every choice we make happens inside a physical or digital layout that either works for us or works on us. Before we inspect the blueprint, one hard statistical reality deserves attention. Choice architecture carries a huge reputation built partly on small, selective academic studies. When economists Stefano DellaVigna and Elizabeth Linos compared nudges published in scholarly journals against trials actually run at scale by two government "nudge units," the average effect was 8.7 percentage points in the journals—and just 1.4 percentage points in the real-world rollouts.[^ch08-7] Selective publication—what researchers call publication bias, printing exciting positive results while dull ones stay in file drawers—explained about 70 percent of that gap.[^ch08-7] Knowing which structural tools pack real weight and which ones barely move the needle lets you spot the traps built into a checkout page—and build better defaults into your own week.
 
 ## The Power of the Pre-Ticked Box
 <!-- CHO-01 -->
 
-Think about the last time you installed an app, joined a mailing list or started a pension. Did you change the settings you were given? Most of us don't.
+Install a new app, join a mailing list, or enroll in a workplace retirement plan, and a dozen settings have already been chosen on your behalf. Most of us never open the menu to change them.
 
-A default is the option you get if you do nothing. Whatever is already ticked tends to stay ticked, and the pre-selected option wins far more often than it would if people had to pick it themselves. *Researchers call this the default effect.* There seem to be three overlapping reasons. Changing a default takes effort. A default can look like advice from whoever set it. And it feels like the way things already are, so leaving it feels like giving something up.[^ch08-1][^ch08-2][^ch08-3]
+A default is the option you get if you do nothing. Whatever starts checked tends to stay checked, winning far more often than if people had to pick it themselves. *Researchers call this the default effect*. Three overlapping forces give it its grip: switching takes effort, a pre-selected setting looks like advice from whoever designed the form, and the default quickly feels like the status quo, so leaving it feels like giving something up.[^ch08-1][^ch08-2][^ch08-3]
 
-The classic study came from a large US company that changed its retirement savings plan. Before the switch, new employees had to sign up. After it, they were enrolled automatically and could opt out. Nothing else about the plan changed. Brigitte Madrian and Dennis Shea compared the two groups of workers and found that participation was significantly higher under automatic enrollment.[^ch08-3] Many of the automatically enrolled employees also kept both the default contribution rate and the default fund, even though very few earlier employees had chosen that combination.[^ch08-3] The authors put this down to inertia and to employees treating the default as the company's advice.[^ch08-3]
+Brigitte Madrian and Dennis Shea captured the effect at a large US corporation that changed one rule in its 401(k) retirement plan.[^ch08-3] Previously, new hires had to opt in; after the switch, they were enrolled automatically and could opt out. Nothing else about the plan changed. Comparing workers hired before and after, Madrian and Shea found participation was significantly higher under automatic enrollment—and many automatically enrolled workers stayed at both the default contribution rate and the default fund, a combination very few earlier hires had picked on their own.[^ch08-3] Inertia and reading the default as the company's advice kept employees right where the form placed them.[^ch08-3]
 
-A meta-analysis, which pools the results of many studies, combined 58 studies with 73,675 people in total and found that defaults have a considerable effect on average.[^ch08-2] But they varied a lot. Most studies found a positive effect, several found none, and two found that the default pushed people the other way.[^ch08-2] Defaults worked better for consumer choices than for environmental ones, and better when they could be read as a recommendation or as the status quo.[^ch08-2]
+Pooling 58 studies with 73,675 participants, a meta-analysis (a study that combines the results of many earlier studies) confirmed that defaults have a substantial average effect.[^ch08-2] Across that pool, however, results varied widely: most trials found a positive effect, several found none, and two pushed people the opposite way, with defaults working better for consumer choices than environmental ones and strongest when read as a recommendation or the status quo.[^ch08-2]
 
-Defaults also don't always deliver what the designer wants. In a large field experiment on donations, default amounts strongly shaped what individuals gave, yet total donations did not change.[^ch08-4] Low default amounts can raise the number of people who give while lowering the average gift, so the effects cancel out.[^ch08-8] In one online shopping study, organic defaults did not spill over to later, similar choices that people made for themselves.[^ch08-9] And the most famous example, organ donation, is shakier than popular accounts suggest. Johnson and Goldstein found large default effects on the decision to become a donor.[^ch08-10] But a 2025 panel study found that switching countries to opt-out produced a non-significant 7% rise in donors who had died and a significant 29% drop in living donors.[^ch08-6]
+Defaults can also shift individual clicks while leaving the bottom line flat. In a large field experiment on charitable giving, default amounts strongly shaped what individuals donated, yet total donations did not change.[^ch08-4] Low default amounts can draw in more donors while shrinking the average gift so the two cancel out.[^ch08-8] In an online shopping study, eco-friendly organic defaults changed that specific pick without spilling over into later, similar choices people made for themselves.[^ch08-9] And the poster child of nudge books—organ donation—is shakier than popular accounts suggest. While Eric Johnson and Daniel Goldstein found large default effects on donor consent rates,[^ch08-10] a 2025 cross-country panel study found that switching countries to opt-out produced a non-significant 7% rise in deceased donors alongside a significant 29% drop in living donors.[^ch08-6]
 
-In commerce, defaults clearly can sell. In two field experiments with travelers, couples were more likely to book a better room and extra meals when the higher grade was the default, though people traveling alone were not affected.[^ch08-5]
-
-You'll meet defaults in pre-ticked newsletter boxes, standard shipping chosen for you, workplace pensions and tip screens with one percentage already lit up.
+In retail checkouts, defaults clearly move upgrades. Across two field experiments with travelers, pre-selecting a higher-grade room and meal plan led couples to book pricier rooms and extra meals, though solo travelers were unaffected.[^ch08-5] Pre-checked newsletter boxes, standard shipping speeds, auto-enrolled pensions, and payment screens with one tip percentage already lit up all run on the same inertia.
 
 **How to use this in daily life**
 
-Because doing nothing is so powerful, the kindest use of a default is to set one for your future self. If you want to save, arrange for a transfer to leave your account automatically on payday, so that saving is what happens when you forget. If you want the family to drink more water, make a jug on the table the thing that's already there. In a team, make the good option the standard one: the shared calendar with the weekly review already booked, the template with the checklist built in.
+Put inertia on your payroll by setting defaults for your own future self. Arrange an automatic payday transfer into savings so building a reserve happens even when you forget. At work, build your team's checklist directly into the starter template. Just keep the 401(k) trap in mind:[^ch08-3] because people cling to the default *level* as tightly as the default option, a timid default transfer locks in a timid savings rate. And if you set defaults for others, remember the donation trial where default buttons moved individual gifts without changing total giving;[^ch08-4] pick a level you can defend on its merits and keep opting out effortless.
 
-The pension study shows both the power and the catch. Many automatically enrolled employees kept the default contribution rate *and* the default fund.[^ch08-3] People stick with the default level as well as the default choice, so a timid default can lock in a timid result. Defaults also don't always move the total you care about: in the donations experiment, people followed the default amounts but overall giving didn't change.[^ch08-4] If you set a default for someone else, set it at a level you would happily defend, and make leaving it easy.
-
-And it's worth noticing how often your own "decision" was really a box someone else ticked.
+Next time you finish an online order, count how many of your "decisions" were boxes somebody else checked before you arrived.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+These practical habits—and any tested findings noted below—help keep the architecture working for you:
 
-- **Ask who set the default and why.** One reason defaults work is that they look like advice from whoever set them.[^ch08-1] Sometimes they are good advice. A pension plan's default fund and a retailer's pre-ticked insurance are not the same kind of suggestion.
-- **Imagine a blank form.** Before you accept a setting, ask what you would pick if nothing were selected. If the answer is different, change it.
-- **Check the level, not just the yes or no.** A default contribution rate, tip percentage or donation amount works like a starting point for your thinking. Decide your own number before you look at theirs.
-- **Review "set and forget" choices once a year.** Pension contributions, insurance cover and subscription tiers are defaults you accepted at one moment in your life, and they may no longer fit.
+- **Ask who set the default and why.** Because defaults look like advice from the form's author,[^ch08-1] separate a pension default from a retailer's pre-checked travel insurance.
+- **Run the blank-form test.** Before clicking on, ask what you would choose if every box on the screen started empty.
+- **Check the pre-set number, not just the yes-or-no.** Default contribution rates, tip buttons, and donation tiers anchor what looks normal. Pick your own figure before looking at theirs.
+- **Audit your "set and forget" contracts once a year.** Pension contributions, insurance coverage, and subscription tiers accepted years ago may no longer fit.
 
 **How companies and governments use it**
 
-Defaults are used both by governments and by businesses.
+- **Automatic retirement enrollment.** The US corporate switch to automatic enrollment raised retirement participation without changing any financial terms,[^ch08-3] a model now common across workplace pensions.
+- **Travel upselling.** Making the higher-grade room and board the default in two field experiments led couples to book better rooms and extra meals, while solo travelers brushed it off.[^ch08-5]
+- **Implied defaults in wording.** In a large field experiment, phrasing that implied a feature was already switched on raised mobile-app adoption without a physical checkbox at all.[^ch08-x1] Lines like "Your plan includes…" do the work of a check mark.
+- **Organ donation as a policy caution.** Countries that switched to opt-out did not reliably gain deceased donors and saw a 29% drop in living donors.[^ch08-6] A default that shines in a survey can disappoint as national policy.
+- **Legal bans on pre-checked charges.** In the EU, a merchant needs the consumer's express consent for any extra payment; if consent came from a default option such as a pre-ticked box, the buyer is entitled to a refund.[^ch08-x2]
 
-- **Automatic enrollment.** The classic case is the US employer whose switch to automatic enrollment raised participation in its retirement plan without changing anything else about it.[^ch08-3] Workplace pensions with automatic enrollment are now a familiar sight.
-- **Upselling.** In two field experiments with travelers, making the higher-grade room and board the default led couples to book better rooms and extra meals. People traveling alone were not affected.[^ch08-5]
-- **Defaults without a box.** In a large field experiment, wording that implied a feature was already switched on raised the number of people who adopted an app, with no box ticked at all.[^ch08-x1] Phrases like "your plan includes…" can do the work of a tick.
-- **Organ donation, the cautionary tale.** As we saw above, countries that switched to opt-out did not reliably gain deceased donors and saw fewer living donors.[^ch08-6] A default that works in a survey can disappoint as national policy.
-- **The pushback.** In the EU, a trader needs the consumer's express consent for any extra payment. If consent was inferred from a default option, such as a pre-ticked box, the consumer is entitled to a refund.[^ch08-x2]
-
-**Try this:** before you click "continue," scan for anything already ticked and ask whether you would have chosen it yourself. Treat a default as the seller's suggestion, not neutral advice.
+**Try this:** before clicking "Continue" on any booking or checkout page, pause for five seconds to scan from top to bottom for pre-checked boxes.
 
 *How sure are we?* Large real-world studies find that defaults change individual choices. The outcomes designers really care about, like totals or long-term behavior, don't always follow. The commercial examples rest on fewer studies than the pension evidence.
 
 ## Make Me Choose
 <!-- CHO-03 -->
 
-A form asks: "Would you like to receive our offers? Yes / No." You can't go on until you pick one. It's mildly annoying. It may also be good for you.
+A prompt blocks the screen: "Would you like to receive our promotional offers? [Yes] [No]." Neither button is pre-selected, and you cannot proceed until you pick one. It feels mildly annoying—and in the right setting, it works for you.
 
-Instead of pre-selecting an answer, some forms make you decide before you can move on. Putting things off is no longer an option, so more people end up doing what they already meant to do. *Researchers call this active choice.*
+Rather than pre-selecting an answer, some forms stop the flow and require an explicit choice before you move on. Putting things off disappears as an option, so people who privately meant to act finally do. *Researchers call this active choice*.
 
-The key study looked at a company that required new hires to make an explicit decision about joining the retirement plan within their first month. Carroll and colleagues compared this with the usual setup, where doing nothing meant not joining.[^ch08-12] Requiring a decision raised initial enrollment by 28 percentage points.[^ch08-12] Three months after starting, the employees' savings looked the way they would otherwise have looked only after 30 months.[^ch08-12] The authors' model suggests a useful rule: active choice is best when people procrastinate a lot and want different things, while a default is better when people lack the knowledge to choose well, as with financial illiteracy.[^ch08-12]
+Gabriel Carroll and his colleagues studied a company that required new hires to make an explicit decision about joining its retirement plan within thirty days, comparing it with the usual opt-in setup where doing nothing meant staying out.[^ch08-12] Requiring a decision raised initial enrollment by 28 percentage points, giving employees at three months the savings rates they would otherwise have reached only after 30 months.[^ch08-12] Their model offers a clear rule of thumb: active choice works best when people procrastinate heavily and have genuinely different needs, while a sensible default does better when people lack the knowledge to choose well, as with financial novices.[^ch08-12]
 
-The idea has worked outside pensions too. In a large field experiment on blood donation, asking people to actively say yes or no substantially increased actual donations among those who hadn't already made up their minds.[^ch08-13] Another research team introduced "enhanced active choice," which requires a decision while pointing out what you lose by picking the option the designer doesn't prefer.[^ch08-14] They proposed it as a middle path for situations where automatic enrollment is impractical or unethical.[^ch08-14]
-
-You'll see active choice in sign-up forms that demand a yes or no, in organ-donor questions at license renewal, and in cookie banners with equally prominent "accept" and "reject" buttons.
+Health and civic choices show the same lift. In a large field experiment on blood donation, requiring people to actively check yes or no substantially increased actual donations among those who hadn't previously made up their minds.[^ch08-13] Punam Anand Keller and colleagues introduced "enhanced active choice," which requires a decision while highlighting what you lose by picking the option the designer doesn't prefer, proposing it for settings where automatic enrollment is impractical or heavy-handed.[^ch08-14] Mandatory yes/no prompts now appear on license-renewal donor screens, sign-up forms, and cookie banners with equal "Accept" and "Reject" buttons.
 
 **How to use this in daily life**
 
-When you keep putting something off, the fix may be a deadline for the decision itself, not for the task. "By Friday I'll decide, yes or no, whether to raise my pension contribution" is easier to keep than "I should look at my pension." In a family or a team, swap "Does anyone want to…?" for asking each person for a yes or a no. The studies suggest why this works: requiring new hires to decide raised retirement-plan enrollment by 28 percentage points,[^ch08-12] and asking people for an active yes or no raised blood donations among those who hadn't yet made up their minds.[^ch08-13]
+When you keep putting a decision off, set a deadline for the *verdict* itself: "By Friday at 5 p.m. I will decide, yes or no, whether to raise my retirement contribution." In a household or team meeting, trade "Does anyone want to…?" for asking each person directly for a yes or a no—the same move that lifted retirement enrollment by 28 percentage points and mobilized undecided blood donors.[^ch08-12][^ch08-13]
 
-The catch is in the same study's model. Forcing a choice is best when people tend to procrastinate and want different things. When people lack the knowledge to choose well, a sensible default does better.[^ch08-12] So don't hand a relative a complicated fund menu and demand an answer by Friday; set them up with a good default and offer to talk it through.
-
-If a forced choice makes you mildly irritated, that may be a sign it has caught something you'd been avoiding.
+Match the approach to the person's expertise, as Carroll's model warns.[^ch08-12] Handing a relative twenty complicated fund choices and demanding an answer by Friday only creates stress; set them up with a sensible recommendation and talk it through. And when a mandatory yes/no prompt irritates you, recognize that annoyance as the friction of being knocked off autopilot.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where a study is cited:
+Use these practical habits (with one tested card-replacement finding below) to stay in control:
 
-- **Separate "decide now" from "decide this."** A forced choice demands *an* answer, not a particular answer. If you don't know yet, "no for now" is an honest one.
-- **Rewrite loaded options.** "Enhanced active choice" deliberately spells out what you lose by picking the option the designer doesn't prefer.[^ch08-14] That's fair when the loss is real. Restate both options in plain, neutral words before you click.
-- **Check that the two buttons are equal.** A genuine active choice makes "yes" and "no" equally easy. If "no" is grey, small or hidden behind "more options," it's a default in disguise.
-- **Use forced moments to review.** In payment-card data, months in which cards were replaced had much higher subscription cancellation rates.[^ch08-x4] A moment that makes you choose again is a good time to ask whether you still want what you're paying for.
+- **Separate "decide now" from "say yes."** A mandatory prompt demands *an* answer. When you aren't sure you want an add-on, "No" is the cleanest choice.
+- **Translate loaded button wording.** Because "enhanced active choice" spells out what you lose by declining the designer's preferred option,[^ch08-14] restate both buttons in plain, neutral English before clicking.
+- **Verify that both buttons carry equal weight.** A genuine active choice makes "Yes" and "No" equally easy to click. When "No" is pale gray or buried behind "More options," it is a default in disguise.
+- **Use forced interruptions to clean house.** In payment-card data, months when expiring or lost cards had to be replaced saw sharp spikes in subscription cancellations.[^ch08-x4] Whenever a card swap makes you choose again, ask whether you still want what you are paying for.
 
 **How companies and governments use it**
 
-Active choice steers less than a default: it only insists that you decide.
+Active choice steers with a noticeably lighter hand than a default: rather than picking an outcome for you, it simply insists that you get off the fence and decide.
 
-- **Retirement plans and blood donation.** The two studies above are the best evidence, from an employer's pension plan and a field experiment on blood donation.[^ch08-12][^ch08-13] Organ-donor questions at license renewal follow the same logic.
-- **Why sellers often avoid it.** For subscriptions, not asking you to decide again is valuable. Compared with fully attentive customers, inattention raises sellers' subscription revenues by between 14% and more than 200%.[^ch08-x4] See "The Subscription You Forgot" in Chapter 14.
-- **Insisting on a real choice.** Where pre-ticked boxes for paid extras aren't allowed, some businesses ask for a mandatory yes or no instead. In the EU, any extra payment needs the consumer's express consent.[^ch08-x2]
-- **Consent online.** EU law says consent to the use of your data must be "freely given, specific, informed and unambiguous," given by "clear affirmative action."[^ch08-x3] That is close to an active-choice rule, and it sits behind many cookie banners. How it applies to any particular banner design is for regulators and courts to decide.
+- **Retirement plans and blood drives.** The corporate pension study and the blood-donation field trial provide the best real-world evidence.[^ch08-12][^ch08-13] Organ-donor prompts at driver's-license renewal apply the same logic.
+- **Why subscription sellers avoid it.** Once you are paying monthly, sellers hate asking you to decide again: compared with attentive customers, customer inattention raises sellers' subscription revenues by between 14% and over 200%.[^ch08-x4] See "The Subscription You Forgot" in Chapter 14.
+- **Replacing banned pre-ticked boxes.** Where pre-checked boxes for paid extras are illegal—as in the EU, where any extra payment requires express consent[^ch08-x2]—airlines and booking sites often switch to a mandatory yes-or-no insurance prompt.
+- **Online privacy consent.** EU law requires consent to data tracking to be "freely given, specific, informed and unambiguous" via "clear affirmative action."[^ch08-x3] That standard sits behind cookie banners, while regulators and courts police designs that make rejecting harder than accepting.
 
-**Try this:** when a form forces a quick decision, it's fine to pick "no" and come back later. If one option is framed as a loss, rewrite both in neutral words in your head before you choose.
+**Try this:** whenever a pop-up forces a choice with guilt-laden text ("No thanks, I'll risk traveling unprotected"), translate the button in your head as "Keep my $30" before you click.
 
 *How sure are we?* Studies show this works well, especially for savings and health decisions where people tend to procrastinate. It has not been tested much in everyday shopping.
 
-From the question of who chooses, we move to something even more ordinary: how much effort a choice takes.
+From who makes the choice, we move to something even more ordinary: how much effort the choice takes.
 
 ## The Hassle Factor
 <!-- CHO-04 -->
 
-You have a rebate form on the kitchen counter. It's worth $40. It needs a receipt, a barcode cut from the box and a stamp. Three weeks later, it's still on the counter.
+A $40 rebate form sits on your kitchen counter. Claiming the money requires a printed receipt, a cardboard barcode sliced off the box, an envelope, and a stamp. Three weeks later, the form is still on the counter.
 
-Friction is the effort, time and confusion it takes to get something done. Even when the reward is big, a little extra hassle makes many people give up or put it off. Remove the hassle and many more follow through. *Researchers call this friction,* or hassle costs.
+Friction is the time, physical effort, and paperwork required to get something done. Even when the reward is large, a small dose of administrative hassle makes people stall or quit; remove the hassle and follow-through jumps. *Researchers call this friction*, or hassle costs.
 
-The study that made the case was run with low-income families getting help with their taxes at H&R Block. Bettinger and colleagues randomly offered some of them immediate help filling in the US federal student-aid form, along with estimates of the aid they might get. Others got only the information.[^ch08-15] Help with the form substantially increased aid applications and, in time, college attendance.[^ch08-15] High-school seniors whose parents got the help were 8 percentage points more likely to complete two years of college, up from 28% to 36%.[^ch08-15] The families who got only information saw no improvement.[^ch08-15] The barrier was the form, not a lack of knowledge.
+Eric Bettinger and his colleagues made the case with low-income families getting tax help at H&R Block.[^ch08-15] Researchers randomly offered some families immediate hands-on help completing the federal student-aid form (FAFSA) using their tax data alongside estimated aid figures, while another group received only the aid information.[^ch08-15] Hands-on form help substantially boosted aid applications and actual college attendance: high-school seniors whose parents got the form help were 8 percentage points more likely to complete two years of college, rising from 28% to 36%.[^ch08-15] Families given information alone saw no gain at all.[^ch08-15] The barrier was the form, not a lack of motivation.
 
-Later research found the same pattern. In a field experiment with 30,000 people who were eligible for food aid, 6% of those who were not contacted enrolled within nine months, compared with 11% of those who got information and 18% of those who also got help applying.[^ch08-16] Friction also changes *who* gets help. When local benefits offices closed, the number of people receiving disability benefits nearby fell by a persistent 16 percent, and the drop hit people with moderately severe conditions and less education hardest.[^ch08-17]
+Subsequent trials confirmed the pattern. In a field experiment with 30,000 people eligible for food aid (SNAP), 6% of an uncontacted group enrolled within nine months, compared with 11% of those sent information and 18% of those also offered hands-on application help.[^ch08-16] Friction also changes *who* gets through. When local Social Security offices closed, disability benefit receipt nearby fell by a persistent 16 percent—mainly through congestion at neighboring offices—hitting applicants with moderately severe conditions and less education hardest.[^ch08-17]
 
-Friction works in both directions. In two large online experiments, so-called dark patterns, designs that trick or pressure people, more than doubled sign-ups for a dubious service in their mild form and nearly quadrupled them in their aggressive form; making "no" harder to click was among the most effective tactics.[^ch08-18] A meta-analysis found that interventions which change how much effort something takes worked better than those aimed at people's inner motivation, though the authors cautioned that publication bias may have inflated the numbers.[^ch08-19]
-
-You'll meet friction in one-click reordering, in guest checkouts, in gyms you can only quit in person, and in store cards that need a separate form to unlock the discount.
+In online retail, friction is dialed down on the way in and dialed up on the way out. Across two large experiments, Jamie Luguri and Lior Strahilevitz showed that "dark patterns"—interface designs that confuse or pressure users—more than doubled sign-ups for a dubious paid service in their mild form and nearly quadrupled them in their aggressive form, with making "No" harder to click ranking among the most effective tactics.[^ch08-18] A broad meta-analysis likewise found that interventions altering how much effort an action takes worked better than those targeting internal motivation, though the authors noted that publication bias may have inflated the numbers.[^ch08-19] One-click ordering and guest checkouts grease the slide in; mail-in rebates and in-person gym cancellations block the exit.
 
 **How to use this in daily life**
 
-Friction is the easiest lever you control, because you can change it without changing anyone's mind. Make good habits easier and bad ones harder: lay out your running shoes the night before, delete the saved card from the shopping app you overuse, keep the fruit washed and the biscuits in a tin on a high shelf. If someone you care about is stuck on a form, the studies point to the most useful thing you can do: sit down and fill it in with them. Help with the student-aid form raised college attendance, while information alone did nothing.[^ch08-15]
+Because friction works without daily willpower, re-engineer the small hassles at home. Add twenty seconds of friction to habits you want to curb—delete the saved card from the shopping app you overuse and put cookies in a tin on a high cupboard shelf—and strip friction off the habits you want to keep by laying out your running shoes the night before. When someone you care about is stuck on an important form, take the student-aid study literally:[^ch08-15] sit down at the table and fill it out with them.
 
-There are two catches. Removing friction removes it for everything, including the purchases you'll regret, so one-click buying is a mixed blessing. And friction filters people out unevenly. When benefits offices closed, the drop hit people with moderately severe conditions and less education hardest.[^ch08-17] If you add a hurdle to keep out the people you don't want, you'll probably lose some of the people you do.
-
-And the "later" pile on your own kitchen counter is friction at work.
+Keep two warnings in mind. First, one-click ease speeds up impulse regrets just as fast as useful purchases. Second, if you run a program or business, remember how the benefits-office closures screened out qualified people with less education and real health needs:[^ch08-17] adding hurdles to deter the wrong people usually costs you the right ones too.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where a study is cited:
+Keep these practical habits in mind (including one tested finding on application help):
 
-- **Ask what's really stopping you.** When you haven't done something you meant to, ask whether it's the decision or the paperwork. Often it's the paperwork, and that's easier to fix than your motivation.
-- **Get help, not just information.** This one is tested. In the food-aid experiment, sign-ups rose from 11% with information alone to 18% when people also got help applying.[^ch08-16] A tax preparer, advice service or patient friend is worth more than another leaflet.
-- **Notice when ease is hurrying you.** A smooth checkout is welcome for things you meant to buy. For things you didn't, put some friction back: remove saved card details, or wait a day.
-- **Compare the way in with the way out.** If joining takes one click and leaving takes a phone call, the difference is a design choice. See "Sludge," next.
+- **Separate a hard choice from an annoying form.** When a task sits untouched on your counter, ask whether you are truly undecided or just avoiding twenty minutes of paperwork.
+- **Get hands-on help instead of another brochure.** In the food-aid trial, enrollment climbed from 11% with information alone to 18% when people got application help.[^ch08-16] A tax preparer, navigator, or patient friend beats another leaflet.
+- **Put friction back into fast checkouts.** Delete saved card numbers from stores where you browse when bored. Walking across the room for your wallet gives you thirty seconds to reconsider.
+- **Measure the way in against the way out.** When joining takes one tap and leaving takes a phone call, that gap is a deliberate design choice—explored next in "Sludge."
 
 **How companies and governments use it**
 
-Businesses can remove friction on the way in and add it on the way out; public services can add it without meaning to.
+- **Frictionless buying.** Saved cards, stored addresses, guest checkout, and one-click reordering cut every pause between wanting and paying.
+- **Friction at the exit.** Making "No" tedious to click was one of the strongest dark-pattern tactics in consumer experiments.[^ch08-18]
+- **Public-sector barriers and fixes.** Closing local disability offices cut benefit receipt by 16% through congestion at neighboring offices,[^ch08-17] whereas giving people hands-on application help lifted student-aid and food-aid uptake.[^ch08-15][^ch08-16]
+- **Pre-filled tax returns.** Tax agencies that pre-populate returns with information they already hold remove paperwork directly.
+- **Real barrier removal versus light nudges.** Across the trials run by two government nudge units, light wording nudges moved behavior by just 1.4 percentage points on average;[^ch08-7] removing a real paperwork hurdle delivers far larger gains.
 
-- **Smoother buying.** Saved payment details and addresses, guest checkout instead of forced account creation, and one-click reordering all cut the steps between wanting and buying.
-- **Friction on the way out.** Making it harder to say no is one of the most effective dark-pattern tactics in experiments.[^ch08-18] See the next entry.
-- **Public services as friction.** The benefits-office closures above are a public-sector example: whatever the intent, congestion at neighboring offices was the main channel, and it screened out people who qualified.[^ch08-17] The most successful public interventions in this entry, for student aid and food aid, worked by giving people hands-on help.[^ch08-15][^ch08-16]
-- **Pre-filled forms.** Pre-filled tax returns apply the same idea: the authority fills in what it already knows, so there is less to do.
-- **Keeping expectations modest.** Across the trials run by two government nudge units, the average nudge moved behavior by 1.4 percentage points.[^ch08-7] Removing a real barrier, as in the studies above, can do much more than a cleverly worded message.
-
-**Try this:** before you sign up for anything, find out how to cancel. And when a form stands between you and money you're owed, look for someone to help you fill it in. In the studies, hands-on help, not information, is what moved people.
+**Try this:** delete your saved credit card from your two favorite online stores today so every unplanned purchase requires fetching your wallet.
 
 *How sure are we?* Research consistently shows, in large real-world studies, that small hassles have large effects.
 
 ## Sludge
 <!-- CHO-05 -->
 
-You joined the streaming service in thirty seconds. Leaving requires a phone call, during business hours, to a number you can't find.
+You joined the streaming service in thirty seconds on your phone. Leaving requires a phone call during weekday business hours to a number buried three menus deep.
 
-Sludge is friction that is excessive or unjustified: forms, waits, jargon and confusing websites that make it harder to get what you're entitled to, or to leave something you no longer want. Some sludge is accidental, like an outdated website. Some is deliberate, like a cancellation process built to wear you down. Researchers have linked it to the economic idea of transaction costs, the costs of doing business beyond the price itself.[^ch08-20]
+Sludge is excessive or unjustified friction: labyrinthine forms, hold queues, dense jargon, and confusing websites that make it harder to claim what you are owed or cancel what you no longer want. Some sludge is accidental, like a neglected municipal site with outdated instructions; in commerce, it is often built to wear you down. Economists Sina Shahab and Leonhard Lades link it directly to transaction costs—the hassle and time costs of an exchange beyond its price.[^ch08-20]
 
-The clearest evidence comes from the dark-patterns experiments we just met. Jamie Luguri and Lior Strahilevitz showed representative samples of American consumers an offer for a dubious paid service.[^ch08-18] Some saw mild dark patterns, some aggressive ones, including obstruction, which simply makes it harder to decline.[^ch08-18] Mild dark patterns more than doubled sign-ups, and aggressive ones made signing up almost four times as likely.[^ch08-18] Obstruction, hidden information and trick questions were among the most effective tactics.[^ch08-18] Less educated participants were more susceptible to the mild versions.[^ch08-18] And where dark patterns were used, the price of the service made little difference to whether people signed up.[^ch08-18] There was one hopeful sign: the aggressive tactics generated a powerful backlash from consumers, whereas the mild ones did not.[^ch08-18]
+Luguri and Strahilevitz's dark-pattern experiments show how commercial sludge operates.[^ch08-18] Representative samples of American consumers were shown an offer for a dubious paid service using either a clean screen, mild dark patterns, or aggressive ones—including obstruction, which makes declining harder. Mild dark patterns more than doubled sign-ups, and aggressive ones nearly quadrupled them; obstruction, hidden information, and trick questions were among the strongest tactics, with less-educated participants more vulnerable to the mild versions.[^ch08-18] Once dark patterns were used, the actual price of the service barely affected sign-ups—though aggressive tactics sparked a sharp consumer backlash that mild ones avoided.[^ch08-18]
 
-A meta-analysis of 184 field experiments with more than two million participants found that sludge, which adds friction, and nudges, which remove it, had similar effect sizes; again, possible publication bias means some caution.[^ch08-19] The disability-office closures are a real-world case of sludge screening out people who qualified, with congestion at neighboring offices the main reason.[^ch08-17] And in a survey on who feels most vulnerable to sludge, people pointed to outdated websites with broken links, unfriendly staff, jargon-filled documents and hard-to-navigate sites; people with poor mental health reported more vulnerability.[^ch08-21] Sludge hits hardest those with the least time and energy to spare.
-
-You'll see it in subscriptions you can join online but must cancel by phone, in rebates that require mailing a receipt, and in forms that ask for the same information three times. Luguri and Strahilevitz argue that many such designs may break US laws against unfair and deceptive practices.[^ch08-18]
+Pooling 184 field experiments with over two million participants, a meta-analysis found that sludge (adding friction) and nudges (removing it) had similar effect sizes, with the authors again noting possible publication bias.[^ch08-19] The disability-office closures illustrate public-sector sludge screening out eligible applicants through congestion at neighboring offices.[^ch08-17] And in a survey on who feels most vulnerable to sludge, respondents pointed to outdated websites with broken links, unfriendly staff, jargon-heavy documents, and confusing navigation, with people experiencing poor mental health reporting significantly higher vulnerability.[^ch08-21] Sludge hits hardest those with the least time and energy to spare. Luguri and Strahilevitz argue that many such commercial designs already breach US laws against unfair and deceptive practices.[^ch08-18]
 
 **How to use this in daily life**
 
-Try a sludge audit of your own life. List your subscriptions, memberships and auto-renewals, and for each one find the way out now, while you're calm, rather than on the day you're annoyed. If you run anything others depend on, such as a club, a small business or a team process, walk through your own sign-up, refund and cancellation steps as if you were a customer. Is leaving as easy as joining? (This is a common recommendation; whether audits like this work hasn't been tested.)
+Run a quarterly sludge audit on your own recurring bills: list your subscriptions, memberships, and auto-renewals, and find the cancellation path today while you are calm. If you run a club, small business, or team process, walk through your own sign-up, refund, and cancellation steps on a phone. Keep in mind that protective friction—like a confirmation screen before a large bank transfer or a cooling-off period on a contract—serves the user. Sludge is unjustified friction, and as the consumer backlash against aggressive dark patterns showed,[^ch08-18] trapping customers on the way out damages trust.
 
-Not all friction is sludge. A confirmation step before a large bank transfer or a cooling-off period on a big contract protects people. Sludge is friction that is excessive or unjustified. There's a hopeful finding here for honest businesses: in the dark-patterns experiments, the aggressive tactics generated a powerful backlash from consumers.[^ch08-18] Sludge may win the sale and lose the customer.
-
-The weariness you feel on the third page of a cancellation form is not a personal failing. It's the design doing what it was built to do.
+That weariness you feel on page three of a cancellation flow is the design doing exactly what it was built to do.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where a study is cited:
+Use these practical safeguards (starting with a tested finding on dark-pattern awareness):
 
-- **Learn the names of the tricks.** This one has some support. Most of the 589 people in one online experiment did not recognize dark patterns in apps, but they did better once they had been told about them.[^ch08-x8] Obstruction, hidden information and trick questions are the ones that worked best in the experiments.[^ch08-18]
-- **Read every question twice.** Double negatives and pre-checked "don't" boxes are designed for a quick reader. Slow down at exactly the screen that wants you to hurry.
-- **Ask whether you'd pay this price if saying no were easy.** Where dark patterns were used, the price of the service made little difference to whether people signed up.[^ch08-18] Pressure crowds out the question that matters most.
-- **Book a time to leave.** Set a specific half-hour to cancel, rather than waiting for a good moment that never comes.
+- **Learn the names of the main traps.** In an online experiment with 589 people inspecting mobile apps, most failed to spot dark patterns on their own, yet did significantly better once briefed on how they work.[^ch08-x8] Watch specifically for obstruction, hidden fees, and trick questions.[^ch08-18]
+- **Read every opt-out line twice.** Double negatives ("Uncheck to not decline") are built to trip fast readers. Slow down on the exact screen that wants you to rush.
+- **Evaluate the price as if saying no took one click.** Because dark patterns made shoppers largely insensitive to price in the experiments,[^ch08-18] ask whether you would pay that fee on a clean page.
+- **Put a 30-minute "cancel block" on your calendar.** Schedule a specific half-hour to make the cancellation call so you aren't fighting a retention script between errands.
 
 **How companies and governments use it**
 
-Sludge is now measured at scale, and regulators are paying attention.
+- **Turnkey dark-pattern widgets.** A crawl of roughly 53,000 product pages across 11,000 shopping websites found 1,818 dark-pattern instances and 22 third-party vendors selling dark patterns as a ready-made service.[^ch08-x5] An audit of 240 popular mobile apps found that 95% contained at least one.[^ch08-x8]
+- **Cancellation mazes.** A cross-country audit of subscription flows documented deliberate exit barriers—forcing phone calls or typing out statements—alongside sign-ups that obscured recurring charges.[^ch08-x6] See "The Subscription You Forgot" in Chapter 14.
+- **Public-sector sludge.** Government services generate sludge through office closures and congestion[^ch08-17] alongside broken links, dense jargon, and unhelpful staff that hit people with poor mental health hardest.[^ch08-21]
+- **Regulatory battles.** In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was struck down by a federal appeals court in July 2025 before most provisions took effect; the FTC restored its older rule and opened a new rulemaking in March 2026.[^ch08-x7] Legal scholars argue many dark patterns already violate existing laws against unfair and deceptive acts.[^ch08-18]
 
-- **Ready-made tricks.** A crawl of about 53,000 product pages on about 11,000 shopping websites found 1,818 dark-pattern instances, and 22 third-party companies offering dark patterns as a ready-made service.[^ch08-x5] In an audit of 240 popular mobile apps, 95% contained at least one.[^ch08-x8]
-- **Cancellation mazes.** A cross-country audit of subscription and cancellation processes found cancellation flows with deliberate barriers, such as forcing a phone call or typing a phrase, and sign-up flows that didn't properly disclose recurring charges.[^ch08-x6] See "The Subscription You Forgot" in Chapter 14.
-- **Government sludge.** Public services produce sludge too. The benefits-office closures are one example,[^ch08-17] and people say they feel most vulnerable to outdated websites with broken links, jargon-filled documents and unfriendly staff.[^ch08-21]
-- **The pushback.** In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was struck down by a federal appeals court in July 2025, before most of it was due to take effect. The FTC restored its older rule and opened a new rulemaking in March 2026.[^ch08-x7] Luguri and Strahilevitz argue that many dark patterns may already break US laws against unfair and deceptive practices.[^ch08-18]
-
-**Try this:** search "[company] cancel" before you subscribe. Put a calendar reminder on every free-trial end date. If cancelling is a maze, consider paying with a card you can freeze, and report obstruction to a consumer-protection agency.
+**Try this:** before starting any subscription or free trial, search the company's name plus "cancel" in a browser tab to see how hard leaving will be.
 
 *How sure are we?* Studies show clearly that adding hassle reduces follow-through, especially when the hassle sits on the way out. Field data from everyday commerce are still thin.
 
 ## Keep It Simple
 <!-- CHO-10 -->
 
-A letter arrives about money you might be owed. It runs to four pages, opens with a reference number and mentions "eligibility criteria" twice before saying how much. You put it in the "later" pile.
+An official letter arrives about money you might be owed. It runs four dense pages, opens with a twelve-digit reference code, and mentions "eligibility criteria" twice before ever naming the dollar amount. You set it on the counter for the weekend—and never open it again.
 
-Simplification means making information and forms easier to understand: shorter, plainer, with the key point up front. It's the friendly opposite of sludge. *Researchers call this simplification.*
+Simplification means making forms and notices effortless to grasp: shorter, plainer, with the dollar amount and action step in the first two lines. It is the friendly opposite of sludge. *Researchers call this simplification*.
 
-The classic test came from the US tax agency. Saurabh Bhargava and Dayanand Manoli worked with the IRS to send experimental mailings to 35,050 tax filers who had not claimed a benefit called the Earned Income Tax Credit despite an earlier notice.[^ch08-37] Getting any mailing, getting a simplified one, and getting one that made the benefit stand out all led to substantial additional claiming.[^ch08-37] But letters that tried to reduce stigma, the cost of applying or fear of an audit did not.[^ch08-37] The study pointed to low awareness and confusing information, not shame, as the reasons people missed out.[^ch08-37]
+Saurabh Bhargava and Dayanand Manoli ran the classic test with the US Internal Revenue Service, sending experimental follow-up notices to 35,050 tax filers who had left money on the table by failing to claim the Earned Income Tax Credit despite an earlier notice.[^ch08-37] Receiving a follow-up mailing, receiving a simplified one that stripped out dense worksheet clutter, and receiving one that displayed the dollar benefit prominently at the top each drove substantial new claiming.[^ch08-37] By contrast, letters trying to reduce social stigma, downplay application costs, or calm audit fears failed to help.[^ch08-37] Confusion and low awareness, not shame, were keeping people from their money.[^ch08-37]
 
-Later research added important limits. In two large field experiments with 265,570 California students, simpler communication raised scholarship registrations by 9%, and messages about belonging raised them by 11%, but neither changed whether students actually received a scholarship.[^ch08-38] A simplified letter that also made cost comparisons easy to see raised enrollment in the lowest-cost option by 10.4%.[^ch08-38] And in six large experiments, planned and registered in advance, that reached 1 million households, varying the content, design, messenger and delivery of letters produced no evidence of any effect on whether people who don't normally file taxes claimed the credit.[^ch08-39] A clearer letter can't reach people who are outside the system entirely. A systematic review of take-up studies found that most reported positive effects, with providing and framing information, and offering hands-on help, standing out.[^ch08-40]
-
-You'll see it in one-page insurance summaries, plain-language terms and conditions, and pre-filled tax returns.
+Larger rollouts, however, expose clear limits. Across two field experiments with 265,570 California students, Elizabeth Linos and colleagues found that simpler letters raised initial scholarship registrations by 9% (and belonging messages raised them by 11%), yet neither changed whether students actually received a scholarship; in a companion test, a simplified letter that placed net college cost comparisons side by side raised enrollment at the lowest-cost campus by 10.4%.[^ch08-38] And across six large preregistered experiments (trials whose analysis plans were registered in advance) reaching one million low-income households, varying the wording, visual design, messenger, and delivery of letters produced no detectable effect on whether households outside the normal tax-filing system claimed the credit.[^ch08-39] A clearer letter cannot reach families blocked from filing taxes in the first place. A systematic review of benefit take-up studies confirmed that most report positive effects, with clear information framing and hands-on help standing out.[^ch08-40] One-page insurance summaries and plain-English terms build on this logic.
 
 **How to use this in daily life**
 
-Whenever you write something that asks people to act, such as a note to your child's school, an email to your team or a letter to your landlord, put the request, the amount and the deadline in the first two lines. Keep it to a page. The IRS letters worked when they were simpler and made the benefit stand out; they didn't work when they tried to tackle shame or fear of an audit.[^ch08-37] Clarity beat reassurance.
+Whenever you write a note or email asking people to act—to your child's school, your landlord, or your team—put the request, the dollar amount, and the deadline in the very first two lines, and keep it to one screen. Just as the IRS letters worked by cutting clutter and headlining the benefit while stigma reassurances fell flat,[^ch08-37] clarity beats pep talks.
 
-The catch is that simplicity only helps people who read it. Six large experiments that varied the design of letters found no effect on whether people outside the tax system claimed the credit.[^ch08-39] If the person you're trying to help doesn't open the post, a better letter won't reach them; a phone call, a visit or an offer to help with the form might (see "The Hassle Factor"). Simpler messages also tend to move the first step more than the final result.[^ch08-38]
-
-The pile of unopened letters you keep meaning to deal with is often a complexity problem, not a willpower problem.
+Keep the California boundary in view, though. Because simplified letters moved initial registrations without changing final scholarship awards[^ch08-38] and failed across a million non-filing households,[^ch08-39] a clearer letter won't rescue someone who never opens the mail or is stuck on the underlying tax form—offer them the hands-on help from "The Hassle Factor" instead. And when you look at your own pile of unopened mail, recognize that stalling is usually a response to murky writing rather than poor character.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where a study is cited:
+Apply these practical checks (including one tested finding on cost tables):
 
-- **Find the three facts.** In any complicated letter or offer, hunt for the amount, the deadline and the action required. Write them on the envelope.
-- **Ask what the summary left out.** A one-page summary from a seller helps only if the catch is on it. Simplification can be honest, or it can quietly drop the fees and the exclusions.
-- **Treat confusion as information.** If you can't understand an offer after a careful read, that's a reason to slow down and ask, not a reason to trust the person who wrote it.
-- **Get the comparison done for you.** A simplified letter that also made cost comparisons easy to see raised enrollment in the lowest-cost option by 10.4%.[^ch08-38] Ask a provider or an independent service to show the costs side by side.
+- **Circle the three essentials first.** On any dense letter or contract, find the dollar amount, the deadline, and the required action, and write all three across the top of the envelope.
+- **Check what the one-page summary left out.** A seller's simple overview helps only if the exclusions, fees, and penalties sit on that page too.
+- **Treat murky writing as a warning sign.** If an offer still makes no sense after two careful reads, pause and ask for a one-sentence explanation before signing.
+- **Ask for a side-by-side cost table.** Because putting clear cost comparisons on the page lifted enrollment in the lowest-cost college option by 10.4%,[^ch08-38] line up competing providers in a single total-cost column before choosing.
 
 **How companies and governments use it**
 
-Plain letters about tax and benefits are the bread and butter of government nudge units, and the honest story is that their effects are usually small.
+Plain-English tax and benefit letters are the staple of government nudge teams, and the evidence shows real gains alongside modest scale-up limits.
 
-- **Tax credits.** The IRS experiment is the success story: simpler, clearer mailings to people who had missed a credit led to substantial additional claiming.[^ch08-37]
-- **Scholarships.** In California, simpler communication raised scholarship registrations, but not the number of students who actually received one.[^ch08-38]
-- **The null result.** Six pre-registered experiments reaching 1 million households found no effect of behaviorally designed letters on claiming among people who don't normally file taxes.[^ch08-39]
-- **The bigger picture.** The average nudge in academic journals was 8.7 percentage points, against 1.4 in trials actually run by nudge units.[^ch08-7] A re-analysis of a major nudge meta-analysis, adjusting for unpublished results, reported no evidence for nudging overall.[^ch08-x10] Simplification still helps in particular cases, as above, but it's no cure-all.
-- **In commerce.** We found no published study of a business testing simplification. **Illustration:** An insurer could, for instance, put the price, the excess and the biggest exclusion in the first three lines of every policy summary. Whether that would change what people buy hasn't been studied here.
+- **Tax-credit notices.** The IRS experiment is the clear win: simpler mailings headlining the benefit amount drove substantial new claiming among eligible filers.[^ch08-37]
+- **First steps versus final awards.** In California, simpler notices lifted scholarship registrations by 9% without changing final awards, while side-by-side cost tables steered 10.4% more students to the cheapest campus.[^ch08-38]
+- **The million-household null result.** Six preregistered trials reaching one million households found no effect of redesigned letters on tax-credit claiming among non-filers.[^ch08-39]
+- **The wider nudge reality check.** Academic journal nudges averaged 8.7 percentage points against 1.4 in government nudge-unit trials,[^ch08-7] and a re-analysis of a major nudge meta-analysis adjusting for publication bias reported no reliable evidence for an overall pooled nudge effect.[^ch08-x10] Simplification helps in targeted settings without being a cure-all.
+- **In retail.** We found no published trial of a business testing simplification against sales. **Illustration:** An insurer could, for instance, print the annual price, the deductible, and the biggest exclusion in bold across the top three lines of every policy summary. Whether that would shift what shoppers buy remains untested here.
 
-**Try this:** if a document confuses you, ask for a plain summary. Confusion is a signal, not your fault. For benefits and rebates, look for a help service rather than relying on the letter alone.
+**Try this:** on the next multi-page contract or benefit notice you receive, take a highlighter and mark only the price, the deadline, and the exit fee before reading another word.
 
 *How sure are we?* Studies show that simpler messages reliably get people to take a first step, especially people already in the system. The effect on final outcomes is weaker. The government trials above show how much smaller effects become at scale.
 
 ## Bite-Sized Steps
 <!-- CHO-11 -->
 
-Try to remember this number: 4915552037. Now try 491-555-2037. Same digits, much easier.
+Glance at this ten-digit string for two seconds: `4915552037`. Now glance at `491-555-2037`. The second sticks immediately because your eyes read three blocks instead of ten loose digits.
 
-Short-term memory holds only a few items at a time. We get around that by grouping items into larger, meaningful units, or chunks, like reading a phone number as three groups rather than ten digits. *Researchers call this chunking.*
+Short-term working memory holds only a few separate items at once. We bypass that limit by grouping details into meaningful blocks, or chunks, like reading a phone number in three parts. *Researchers call this chunking*.
 
-The idea comes from a famous 1956 paper by the psychologist George Miller, which reviewed experiments on how much people can judge and remember at once.[^ch08-41] He concluded that our span of immediate memory imposes severe limits, and that people stretch this bottleneck by recoding information into chunks.[^ch08-41]
+Psychologist George Miller put the concept on the map in 1956, reviewing experiments on how many distinct items people can judge and recall in immediate memory.[^ch08-41] While raw immediate memory hits a severe bottleneck, Miller showed, people stretch that capacity by recoding loose details into familiar chunks.[^ch08-41]
 
-His famous figure, "the magical number seven, plus or minus two," turned out to be too generous. In a major 2001 review, Nelson Cowan argued that a wide range of evidence points to a central limit of about four chunks, and that Miller's seven was a rough estimate and partly a figure of speech.[^ch08-42] That smaller limit shows up when people can't rehearse or lean on what they already know to build bigger chunks.[^ch08-42]
+His famous title phrase—"the magical number seven, plus or minus two"—turned out to be too generous. In a major 2001 review, Nelson Cowan showed that when people cannot rehearse or lean on prior associations to group items on the fly, working memory holds a central limit of roughly *four* chunks, noting that Miller's seven was partly a figure of speech.[^ch08-42]
 
-What does this mean for shopping? Less than you might think, so far. Designers often split checkouts and sign-ups into short numbered steps, but that hasn't been tested in commerce. The closest evidence comes from online surveys. A meta-analysis of 32 randomized experiments found that a steady progress bar did not significantly reduce the number of people who quit partway.[^ch08-43] Bars that moved fast at the start and slowly later reduced drop-offs, bars that started slowly increased them, and with small rewards for finishing, a steady bar actually increased drop-offs.[^ch08-43]
-
-You'll see chunking in card numbers printed in groups of four, recipes split into stages, and product pages that boil a long feature list down to three headline benefits.
+What does that mean for online shopping? Less than designers often claim. Splitting checkouts into short numbered screens is common, yet untested in our commercial sources. The closest experimental evidence comes from web surveys: a meta-analysis of 32 randomized trials found that a steady progress bar did *not* significantly reduce how many people quit partway.[^ch08-43] Bars that advanced fast at the start and slowed later reduced drop-offs, bars that started slowly increased them, and when incentives were small, a steady progress bar actually increased quitting.[^ch08-43] Card numbers printed in four blocks of four, recipes split into stages, and product pages trimmed to three headline benefits all lean on that four-chunk ceiling.
 
 **How to use this in daily life**
 
-Chunking is something you can do for yourself and for anyone you're explaining things to. Break a dreaded task into a few concrete pieces: "do my taxes" becomes "find last year's return," "collect this year's statements," "book an hour on Saturday." When you give instructions to a child or a colleague, group them into three or four steps, since the evidence points to a working limit of about four chunks, not seven.[^ch08-42] Read a long number back in groups, as you would a phone number.
+Because working memory maxes out around four chunks,[^ch08-42] break any dreaded Saturday chore into three or four concrete packets: "do my taxes" becomes "pull last year's return," "download this year's bank statements," and "fill in the income screen at 2 p.m." When giving instructions to a child or colleague, cap the list at three or four steps.
 
-The catch comes from the progress-bar research. Breaking a task into visible steps doesn't automatically keep people going. A steady progress bar didn't reduce quitting, and bars that moved slowly at the start made more people give up.[^ch08-43] If you split a job into stages for someone, make the first stages quick wins, and don't pretend there are fewer steps than there are.
-
-That sinking feeling halfway down a long form is your memory limit talking. It's a cue to write things down, not to push on.
+Keep the progress-bar catch in mind when designing tasks for others:[^ch08-43] chopping a long form into screens doesn't automatically curb quitting, and a slow early bar drives people away. Put the quickest wins on screen one, and never disguise a twenty-minute form as "three quick steps." When your own head swims halfway down a long comparison page, take that fog as your four-chunk limit telling you to grab a pen.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Use these practical safeguards (none of them tested as standalone remedies) when information gets dense:
 
-- **Put it on paper.** Comparing phone plans or mortgages can mean juggling a dozen numbers, far more than the roughly four chunks we can hold at once. A written table doesn't forget.
-- **Ask which "three key benefits" were left out.** A product page that boils a long feature list down to three headline benefits has chosen which three. Look for the full specifications before you decide.
-- **Be wary of a progress bar that races.** In surveys, bars that moved fast at the start and slowly later reduced the number of people quitting.[^ch08-43] A bar that leaps ahead early may be designed to keep you going. Ask whether you'd still continue if you knew how much was left.
-- **Compare in small rounds.** Compare two or three options, then compare the winners, rather than weighing ten at once.
+- **Move comparisons onto paper.** Weighing three phone plans or mortgages across four features means juggling twelve numbers—three times Cowan's four-chunk limit.[^ch08-42] Draw a quick table on a notepad.
+- **Ask what got cut to make the "Top 3 Benefits."** When a product page boils forty specs down to three icons, the seller picked the three most flattering chunks. Click the full spec sheet before deciding.
+- **Distrust progress bars that leap ahead on page one.** Because fast-starting progress bars reduced quitting in the survey meta-analysis even on long forms,[^ch08-43] judge a sign-up flow by how much real work remains.
+- **Compare in small brackets.** Pit three options against each other, pick the winner, and compare it with the next two rather than keeping ten tabs open.
 
 **How companies and governments use it**
 
-Most uses of chunking in business are design conventions rather than tested strategies, and we found no published study of it being used deliberately in commerce.
+In business, chunking is a design convention rather than a tested sales lever, and we found no published studies in our sources testing checkout chunking directly.
 
-- **Conventions everywhere.** Card numbers printed in groups of four, checkouts split into numbered stages and feature lists cut to three headline benefits all rely on chunking. None of these has been tested in commerce in the research for this book.
-- **What the evidence says about steps.** The closest evidence comes from online surveys, where the effect of a progress indicator depended on how it moved, and a steady one didn't help.[^ch08-43] Splitting a form into steps can help or backfire.
-- **Illustration:** A government benefits website could, for instance, split a long application into short pages, each asking for one kind of document, with the quickest questions first. Whether that would raise completion hasn't been tested in the studies here.
-- **Related research.** The memory limit itself, and what it means for comparison tables, is covered in "The Magical Number Four" in Chapter 4.
+- **Everyday interface conventions.** Card numbers in groups of four, checkouts split into numbered steps, and feature lists trimmed to three bullets all respect the four-chunk memory limit,[^ch08-42] though none has been tested in commerce in our sources.
+- **What survey progress bars show.** Across 32 online survey experiments, a steady progress indicator failed to help; whether a bar reduced quitting depended on whether it moved fast at the start.[^ch08-43]
+- **Illustration:** A government benefits portal could, for instance, split a long application into four short pages, each asking for one document type, with the easiest questions first. Whether that would raise completion has not been tested in the studies here.
+- **Link to comparison tables.** The four-chunk memory limit and what it means for product grids are covered in "The Magical Number Four" in Chapter 4.
 
-**Try this:** when you're comparing complex offers, write the key numbers down rather than juggling them in your head, and compare no more than three or four options at a time.
+**Try this:** whenever you compare more than three quotes or plans, draw a three-column grid on paper and write down only the annual cost, contract length, and cancellation fee.
 
 *How sure are we?* Studies show this solidly in memory research. Claims about how it should shape checkout design are untested.
 
-Effort decides whether we act at all. What catches our eye decides what we act on, and that is where we turn next.
+Effort decides whether we finish a choice; what catches our eye decides which option we reach for.
 
 ## Out of Sight, Out of Budget
 <!-- CHO-06 -->
 
-In much of the United States, the price on the shelf isn't the price you pay. Sales tax gets added at the register. Do you add it in your head before you decide? Be honest.
+In most US stores, the price on the shelf tag isn't the price you pay at the door: sales tax gets added only at the register. Everybody knows the tax exists, yet almost nobody does the percentage math while reaching for the shelf.
 
-Salience is how much something stands out. Shoppers give more weight to costs and features that are visible at the moment of choice, and less to those that are hidden, added at the till or spread out. *Researchers call this salience,* and when it is about prices in particular, price salience. One theory adds that a feature grabs attention when it stands out compared with the other options on offer, and people then give it too much weight.[^ch08-23]
+Salience is how sharply a cost or feature stands out at the moment of choice. Shoppers place heavy weight on costs visible right on the tag and underweigh costs that are hidden, tacked on at the register, or deducted silently in the background. *Researchers call this salience*, or price salience. In the economic theory of Pedro Bordalo, Nicola Gennaioli, and Andrei Shleifer, an attribute grabs attention when it stands out sharply against the competing options on offer, leading shoppers to overweight that feature and neglect the quiet ones.[^ch08-23]
 
-The classic experiment was run in a grocery store. Raj Chetty, Adam Looney and Kory Kroft changed the price tags on some products to show the price including sales tax.[^ch08-22] Nothing else changed: the tax was the same, only now it was on the tag. Demand for those products fell by 8 percent.[^ch08-22] The researchers also found that increases in alcohol taxes that were built into shelf prices reduced drinking more than increases in taxes added at the register.[^ch08-22]
+Raj Chetty, Adam Looney, and Kory Kroft ran the classic field experiment inside a grocery store, adding tags to 750 products showing the price *including* sales tax alongside the regular pretax price.[^ch08-22] The tax itself didn't change by a cent, yet making it visible on the shelf cut demand for those products by roughly 8 percent.[^ch08-22] Analyzing decades of state alcohol sales, they also showed that excise-tax hikes built directly into shelf prices reduced drinking significantly more than equal sales-tax hikes added at the register.[^ch08-22]
 
-Later studies have backed this up. In an experiment with 2,998 online shoppers, people reacted to hidden sales taxes as if the taxes were only 25% of their real size, with large differences between individuals.[^ch08-25] Tripling the tax rate nearly doubled the attention people paid to it, so big costs do get noticed more.[^ch08-25] On the ticket site StubHub, a large field experiment found that showing fees upfront reduced both the number of tickets people bought and how expensive they were.[^ch08-24] When fees appear only at the end, a practice known as drip pricing, people buy more and pricier tickets. And when road tolls switched to electronic payment and drivers became less aware of them, tolls ended up 20 to 40 percent higher than they would otherwise have been, and driving became less sensitive to them.[^ch08-26] Costs nobody notices can creep up without resistance.
-
-You'll see this in sales tax at the till, hotel "resort fees" revealed on the last screen, and toll tags and tap-to-pay cards that make each charge invisible. Several places now restrict drip pricing.
+Online and on the road, hidden fees distort choices just as strongly. In an experiment with 2,998 online shoppers, Dmitry Taubinsky and Alex Rees-Jones found that people reacted to hidden sales taxes as if they were only 25% of their true size, with wide individual variation—and tripling the tax rate nearly doubled the attention shoppers paid to it, showing that big costs wake us up while small ones slip past.[^ch08-25] On the ticket site StubHub, a large field experiment found that showing mandatory fees upfront on the search page reduced both how many tickets people bought and how expensive they were, whereas hiding fees until the end (drip pricing) made people spend more.[^ch08-24] And when US highways switched from cash tollbooths to electronic transponders, drivers became less aware of toll prices and tolls ended up 20 to 40 percent higher than they would otherwise have been.[^ch08-26] Register taxes, last-screen hotel "resort fees," and automatic toll tags all rely on low salience.
 
 **How to use this in daily life**
 
-You can use salience for yourself by making the costs you want to control impossible to miss. Add up your subscriptions and write the yearly total somewhere you'll see it. Put the price of the takeaway habit in annual terms. For a family, show what the streaming bills cost per year rather than per month. The research suggests visible costs really do change behavior: taxes built into shelf prices reduced drinking more than taxes added at the register.[^ch08-22]
+Make the costs you want to curb impossible to miss. Because taxes built into shelf prices cut buying where register taxes were ignored,[^ch08-22] add up your monthly subscriptions or takeout runs and write the single *yearly* total where you will see it on payday. And because Taubinsky and Rees-Jones found that tripling a tax rate nearly doubled attention while small percentages were discounted by three-quarters,[^ch08-25] combining twelve small monthly charges into one annual figure wakes up your internal budget filter.
 
-The catch is that people differ a lot. In the online experiment, shoppers reacted to hidden taxes as if they were only a quarter of their real size, with large differences between individuals, and tripling the tax rate nearly doubled attention to it.[^ch08-25] Big costs get noticed; small ones slip through. So the costs most worth making visible are the small, frequent ones.
-
-In your own reactions, a price that feels surprisingly low is a cue to ask what isn't on the tag.
+Whenever a headline ticket or hotel price looks thrillingly low, treat that number as a cue to ask what was left off the tag.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Keep these practical habits in mind when prices are split across screens:
 
-- **Do the all-in sum.** Before comparing, add taxes, delivery and any booking fee. Go to the final checkout page on each site before deciding where to buy.
-- **Multiply the small charges.** A small monthly fee is easy to ignore. Times twelve, it starts to look like what it is.
-- **Ask what's in the spotlight.** One theory holds that whatever stands out compared with the alternatives gets too much weight.[^ch08-23] If a seller highlights one feature, check how the product compares on the ones it doesn't mention.
-- **Audit the invisible payments.** Read toll, subscription and card statements now and then. Charges you never see are the ones that can creep up.
+- **Click to the final payment screen before comparing.** Take two competing sites all the way to the final checkout page so taxes, shipping, and booking fees are visible side by side.
+- **Multiply monthly fees by twelve.** A $9.99 monthly charge looks trivial; $120 a year looks like real money.
+- **Check the quiet rows when one spec is in lights.** Because salience theory shows that one dramatic feature pulls focus away from everything else,[^ch08-23] compare products on the unadvertised dimensions too.
+- **Audit your silent auto-pays once a quarter.** Because electronic tolls climbed 20 to 40 percent faster once drivers stopped handing over cash,[^ch08-26] inspect your toll, transit, and subscription statements every three months.
 
 **How companies and governments use it**
 
-Hiding costs is a business tactic, but governments also gain from costs nobody notices.
+- **Drip pricing.** On StubHub, showing fees upfront cut both ticket volume and price tiers purchased;[^ch08-24] holding fees until the last screen sells more. See "Drip Pricing" and "Hidden Add-On Prices" in Chapter 5.
+- **Spotlighting the winning feature.** Salience theory explains why sellers trumpet the one attribute where their product beats rivals while leaving secondary costs in fine print.[^ch08-23]
+- **Electronic highway tolls.** Switching from cash booths to automated transponders dulled driver sensitivity and allowed tolls to rise 20 to 40 percent higher.[^ch08-26]
+- **Visible public-health taxes.** The alcohol finding runs the other way: when a tax is meant to curb consumption, building it into the posted shelf price works far better than adding it at the register.[^ch08-22]
+- **Regulatory crackdowns.** In the US, a Federal Trade Commission rule in force since May 12, 2025 requires live-event ticket and short-term lodging sellers to display the total price, including mandatory fees, upfront. In the UK, the Digital Markets, Competition and Consumers Act 2024 makes the total price, including mandatory fees, taxes, and charges, required upfront material information whenever a business invites a purchase.[^ch08-x9]
 
-- **Drip pricing.** On StubHub, showing fees upfront reduced how many tickets people bought and how expensive they were.[^ch08-24] Revealing fees only at the end sells more. See "Drip Pricing" and "Hidden Add-On Prices" in Chapter 5.
-- **Highlighting the winning feature.** Salience theory suggests a seller does well to draw attention to the attribute on which its product beats the alternatives.[^ch08-23]
-- **Invisible tolls.** The electronic-toll study is a public-sector case: once drivers paid without noticing, tolls ended up 20 to 40 percent higher than they would otherwise have been.[^ch08-26] Less visible charges can rise with less resistance.
-- **Visible taxes as policy.** The alcohol finding cuts the other way: when a tax is meant to change behavior, building it into the shelf price is the version that works better.[^ch08-22]
-- **The pushback.** In the US, a Federal Trade Commission rule in force since May 12, 2025 requires the total price, including mandatory fees, to be shown upfront for live-event tickets and short-term lodging. In the UK, the Digital Markets, Competition and Consumers Act 2024 treats the total price, including mandatory fees, taxes and charges, as material information when a business invites you to buy.[^ch08-x9]
-
-**Try this:** compare total, all-in prices. Go all the way to the final checkout page on each site before you decide where to buy. And check your toll and subscription statements now and then, since invisible payments are the ones you stop noticing.
+**Try this:** before booking any ticket or hotel online, click all the way to the final credit-card screen on two competing sites and compare only the bottom-line total next to "Pay."
 
 *How sure are we?* Large real-world studies consistently find that costs hidden from the posted price get too little weight.
 
 ## First on the List
 <!-- CHO-07 -->
 
-You search for a hotel and get 300 results. How many do you actually look at? If you're like most people, the first handful, and maybe the first screen.
+Search for a hotel in a major city and the booking site returns 300 listings. Most travelers inspect only the first four or five boxes near the top of page one and never scroll to the bottom.
 
-When options come in a list, the ones at the start, and sometimes at the end, get chosen more often. Looking takes effort, so we look at the top first and often stop there. *Researchers call these position effects,* or ranking effects.
+When options arrive in a vertical list, the ones at the start—and sometimes at the very end—get chosen far more often. Scanning down a list takes effort, so we inspect the top first and stop as soon as we find a plausible fit. *Researchers call these position effects*, or ranking effects.
 
-The classic demonstration was on a menu. Eran Dayan and Maya Bar-Hillel moved the same dishes and drinks to different spots within their menu sections, in the lab and then in a real restaurant.[^ch08-29] Items at the beginning or end of their section were up to twice as popular as when they sat in the middle.[^ch08-29]
+Eran Dayan and Maya Bar-Hillel demonstrated the pattern on restaurant menus, first in the lab and then inside a real Tel Aviv café.[^ch08-29] Moving the exact same dishes and drinks to the top or bottom slots of their menu category made them up to twice as popular as when those identical items sat buried in the middle of the section.[^ch08-29]
 
-Online, the picture is more nuanced. Raluca Ursu studied Expedia using a field experiment in which hotel rankings were randomized, which allowed a clean test.[^ch08-27] Rankings changed which hotels people clicked on and examined. But once someone had looked at a hotel, its rank didn't affect whether they booked it.[^ch08-27] The average value of a higher position was $1.92, lower than earlier estimates from studies that couldn't separate cause from coincidence.[^ch08-27] Top placement buys attention, not automatic sales.
+Online, a field experiment separated *looking* from *booking*. Analyzing Expedia searches where hotel rankings were experimentally randomized, Raluca Ursu showed that rankings strongly determined which hotels shoppers clicked on to inspect.[^ch08-27] Once a shopper had opened and examined a hotel, however, its rank on the search page had no direct effect on whether they booked it.[^ch08-27] The average search-friction value of a higher position was $1.92—lower than earlier observational estimates that couldn't separate a hotel's underlying appeal from its rank.[^ch08-27] Top placement buys attention, not automatic sales.
 
-The effect is strongest when people know least. On California ballots, the candidate listed first got a small but consistent boost, larger for lower-profile offices, in high-turnout years and in races that weren't close.[^ch08-28] Ordering can also help. In studies of health-insurance shopping, listing plans from best to worst for the customer, combined with grouping them, improved people's choices; when the best plans weren't at the top, grouping discouraged people from searching further.[^ch08-30] A systematic review found that changing the order or proximity of food can influence food choice, though higher-quality studies are needed.[^ch08-31]
-
-You'll meet position effects in "sponsored" top results, in streaming-service rows and on menus where the first item in a section carries a high margin.
+Position effects bite hardest when people know the least. On California election ballots, where candidate order rotates across districts, the first-listed candidate received a small, consistent vote boost that grew larger in low-profile races, high-turnout years, and wide-margin contests.[^ch08-28] Smart ordering can also help consumers: in health-insurance marketplace experiments, listing plans from best to worst fit for the customer alongside clear category groupings improved plan choices—whereas grouping plans when the best options were *not* at the top discouraged further searching and hurt choices.[^ch08-30] A systematic review of food-placement studies similarly found that changing food order or proximity shifts choices, while calling for higher-quality studies on actual consumption.[^ch08-31] Paid "Sponsored" top results, lead tiles on streaming rows, and high-margin dishes parked at the top of a menu box all cash in on position one.
 
 **How to use this in daily life**
 
-If you control the order, put the option you'd like people to choose first. Put the vegetables at the top of the family menu, the item that really matters at the start of the meeting agenda, and the cheaper restaurant first when you suggest places to a friend on a budget. Ordering can genuinely help people: in studies of health-insurance shopping, listing plans from best to worst for the customer, and grouping them, improved people's choices.[^ch08-30]
+Whenever you control the order of a list, put the best option in slot one: place vegetables at the top of the dinner menu, put the most important decision at the top of the meeting agenda, and list the most affordable venue first when emailing options to a friend on a budget. As the health-insurance experiments showed, ranking options from best to worst fit genuinely helps people choose well—provided your ranking is right, because putting poor matches at the top of a grouped list made people stop searching too soon.[^ch08-30] Remember California's ballot results, too:[^ch08-28] list order steers people most heavily when they are unfamiliar with the options.
 
-The catch is that it only helps if your ranking is right. When the best plans weren't at the top, grouping discouraged people from searching further.[^ch08-30] If you rank things for someone else, rank them by what that person needs, not by what you'd prefer them to choose. Order also matters most when people know least: on California ballots, the first-listed candidate's advantage was larger in low-profile races.[^ch08-28]
-
-In your own browsing, notice the moment you stop scrolling. It is usually earlier than you think.
+In your own online browsing, notice how early your thumb stops scrolling.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Use these practical habits to keep list order from choosing for you:
 
-- **Re-sort by what you care about.** Price, rating, distance or delivery date, rather than "recommended" or "featured."
-- **Ask why it's first.** Is it there because it suits you, because someone paid for the slot, or because it earns the seller the most?
-- **Look further before you look closer.** On Expedia, rank changed which hotels people examined, but once they had examined a hotel, its rank didn't affect whether they booked it.[^ch08-27] The position effect mostly works by deciding what you look at, so make sure you look at more than the top few.
-- **Do your homework where you know least.** If you're choosing in an unfamiliar area, such as a low-profile election or a product you rarely buy, read up beforehand so the order of the list has less to work with.
+- **Re-sort the list by your own priority immediately.** Switch the dropdown from "Featured" or "Recommended" to price, customer rating, or distance before inspecting the first tile.
+- **Check why item one sits at the top.** Look for the "Sponsored" label indicating the merchant bought the slot.
+- **Open three options from the middle of the page.** Because Ursu's Expedia study showed rank works by deciding which listings you *examine* rather than which examined listing you book,[^ch08-27] deliberately click a few mid-page contenders.
+- **Read up ahead of time in unfamiliar territory.** Because ballot-order effects peak in low-profile races where names are unfamiliar,[^ch08-28] five minutes of homework blunts the pull of slot one.
 
 **How companies and governments use it**
 
-- **Selling the top slot.** Search results and shopping sites sell top-of-page placements. The randomized Expedia rankings put the average value of a higher position at $1.92, lower than earlier estimates.[^ch08-27] Top placement buys attention more than it buys sales.
-- **Menus.** In a real restaurant, dishes at the beginning or end of a menu section were up to twice as popular as in the middle.[^ch08-29] Restaurants can put high-margin dishes in those spots.
-- **Ballots.** The order of names on a ballot is itself a piece of choice architecture. On California ballots, the first-listed candidate got a small but consistent boost.[^ch08-28]
-- **Helpful ordering.** On health-insurance comparison tools, ordering plans by how well they suit the customer is a use of position that helps people choose better, provided the ranking is good.[^ch08-30]
-- **The pushback.** Paid placement that looks like a neutral ranking can mislead, which is why paid results are usually expected to be labeled as "sponsored." The exact rules vary from country to country.
+- **Selling the top search slot.** Search engines and retail portals auction top-of-page placements; the randomized Expedia study valued a higher position at $1.92 in attention value rather than a guaranteed sale.[^ch08-27]
+- **Restaurant menus.** In a real restaurant, dishes at the very top or bottom of a menu box were up to twice as popular as when parked in the middle.[^ch08-29]
+- **Election ballots.** Because first position on California ballots gave candidates a reliable boost—especially in down-ballot offices[^ch08-28]—many jurisdictions rotate candidate order across precincts.
+- **Consumer-friendly insurance portals.** Ordering health-insurance plans by expected customer fit improved choices when the ranking algorithm put the truly best plans on top.[^ch08-30]
+- **Sponsored-ranking disclosures.** Consumer rules across major markets require paid top placements to carry clear "Sponsored" or "Ad" labels so shoppers don't mistake bought rank for neutral advice.
 
-**Try this:** re-sort search results by what you care about, such as price or rating, and scroll past the first screen before deciding. On a menu, read the whole section before you order.
+**Try this:** the instant any shopping or travel search page loads, click the "Sort by" dropdown and switch it from "Featured" to price or rating before looking at result number one.
 
 *How sure are we?* Large real-world studies find that position shifts attention and choice. Once you've actually looked at an option, its rank may matter little.
 
 ## First and Last Impressions
 <!-- CHO-08 -->
 
-At a wine tasting, the server pours five glasses, one after another. By the end, which do you remember best? Probably the first, and maybe the last. The three in the middle blur together.
+At a wine tasting, the host pours five glasses one after another. When the fifth glass is empty, which ones stand out in your head? Almost always the first glass—and often the final one still on your palate. The three in the middle blur together.
 
-When things come in sequence, we remember, and often prefer, the first ones and the last ones. The middle gets lost. *Researchers call this the serial position effect:* the advantage for the start is primacy, and the advantage for the end is recency.
+When we experience options sequentially over time, we remember—and often prefer—the opening item and the closing item, while the middle gets lost. *Researchers call this the serial position effect*: the advantage for the start is *primacy*, and the advantage for the end is *recency*.
 
-The pattern was mapped precisely in 1962 by the psychologist Bennet Murdock. He asked people to recall lists of words and plotted how well each word was remembered according to where it came in the list.[^ch08-32] Recall rose steeply for the first 3 or 4 words, and a recency effect stretched over the last 8.[^ch08-32] Words in between were remembered at a flat, lower level.[^ch08-32]
+Psychologist Bennet Murdock mapped the curve precisely in 1962 by reading word lists to participants and plotting recall probability by list position.[^ch08-32] Memory was strong for the first 3 or 4 words, dropped to a low flat plateau across the middle, and rose steeply over the final 8 words.[^ch08-32]
 
-Does this carry over from memory to preference? A large experiment by Mantonakis and colleagues suggests it can. Participants tasted a series of wines and then picked a favorite. The first wine tasted had a large advantage in the final choice.[^ch08-33] But people who knew a lot about wine showed a recency effect when the sequence was longer, favoring the later glasses instead.[^ch08-33] Which end wins depends on the task and on the people.
-
-In shopping, tests are few. Advice to put the key benefit at the start and end of an ad or a product carousel is common, but it hasn't been tested.
-
-You'll see this in pitch competitions and product demos, where the slot you get matters, in specials read aloud by a waiter, and in the way you remember the first and last items on your shopping list but forget the middle.
+Antonia Mantonakis and her colleagues showed that this memory curve carries over into consumer preference.[^ch08-33] Participants tasted sequences of wine glasses (secretly poured from the exact same bottle!) and picked a favorite: overall, the very first glass tasted enjoyed a large primacy advantage.[^ch08-33] Among participants with high wine knowledge tasting longer flights, however, the pattern flipped into a recency effect, favoring the final glasses instead.[^ch08-33] Which end wins depends on sequence length and the judge's expertise. In retail marketing, advice to put the key benefit at the start and end of an ad or product carousel is widespread, though untested in our commercial sources.
 
 **How to use this in daily life**
 
-If you're judging things in a sequence, such as job candidates, quotes from builders or flats you're viewing, write a short score for each one straight after you see it, before the next one arrives. If you can, change the order the second time around. When you're presenting something honestly, a common piece of advice is to put your key point at the start and repeat it at the end, since those positions are remembered best. That advice is sensible, but it hasn't been tested in selling.
+Whenever you judge options in sequence—interviewing job candidates, touring apartments, or reviewing contractor bids—write a quick 1-to-10 score immediately after each one, before the next contender arrives. Because Murdock's recall curve shows how easily the middle gets erased[^ch08-32] and Mantonakis's wine trial shows that sequence length and expertise can flip the advantage from first to last,[^ch08-33] there is no single "best slot" you can correct for mentally. Real-time notes make the order matter less.
 
-The catch is that which end wins depends on the people and the task. Most wine tasters favored the first glass, but people who knew a lot about wine favored the later glasses when the sequence was longer.[^ch08-33] There's no reliable "best slot," so the safest move is to make the order matter less.
-
-If you feel sure the first option was the best, ask yourself whether it was simply the first.
+When presenting an honest pitch yourself, putting your main takeaway at the opening and echoing it at the close matches how memory works, even if untested in retail sales. And when you feel certain the first house or candidate you saw was the best, ask whether it was simply first.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Try these practical habits whenever you evaluate options one after another:
 
-- **Score as you go.** A word or a number for each option, written at the time, beats a memory blurred by everything that came after.
-- **Go back to the middle.** The options in the middle are the ones most likely to be forgotten.[^ch08-32] Look at them again before you decide.
-- **Shuffle when you can.** Taste, view or listen again in a different order. If your favorite changes, order was doing some of the choosing.
-- **Get the last pitch in writing.** The final thing a salesperson says is fresh when you decide. Ask for the details on paper and compare them with what you heard earlier.
+- **Score each option before seeing the next.** A number and five words written on the spot beat a memory blurred by everything that followed.
+- **Re-inspect the middle contenders.** Because middle slots sit in the flat trough of Murdock's recall curve,[^ch08-32] review options two and three deliberately before deciding.
+- **Re-test finalists in reverse order.** Taste or view your top two picks in the opposite sequence; if your favorite flips, order was doing the choosing.
+- **Put the closing pitch in writing.** Because recency makes a salesperson's final offer ring loudest, write its numbers down beside the earlier options.
 
 **How companies and governments use it**
 
-We found no published study of a company deliberately using the serial position effect to sell. The evidence is about memory and preference, not about marketing practice.
+Our sources contain no published field study of a business systematically manipulating serial position to lift sales; the empirical record comes from memory laboratories and controlled tasting trials.
 
-- **Copy and carousels.** Advice to put the key benefit at the start and end of an ad or a product carousel is common, but untested.
-- **Choosing a slot.** In pitch competitions, product demos and tastings, the slot you're given can matter. The wine experiment shows the stakes: the first wine tasted had a large advantage in the final choice.[^ch08-33]
-- **Illustration:** A wine bar could, for instance, pour its highest-margin wine first in a tasting flight, hoping that being first helps it become the favorite. We know of no study showing that a business does this.
-- **In public life.** Order effects on ballots are covered in "First on the List," above. **Illustration:** A council consultation that reads options aloud at a public meeting could, for instance, rotate their order between meetings so that no option always goes first or last.
+- **Ad copy and carousels.** Copywriting advice to place key benefits at the start and end of an ad or swipe carousel is common, though untested in our sources.
+- **Tasting and demo slots.** In pitch competitions, demos, and tastings, slot order matters: in the wine experiment, identical wine poured first had a large advantage in final choice.[^ch08-33]
+- **Illustration:** A wine bar could, for instance, pour its highest-margin wine first in a tasting flight so primacy helps it become the bottle customers buy. We know of no study testing whether businesses do this.
+- **Public consultations.** Ballot order on printed lists is covered in "First on the List." **Illustration:** A municipal council reading options aloud at public hearings could, for instance, rotate their order across meetings so no option always goes first or last.
 
-**Try this:** when you sample things in sequence, go back to the middle options before deciding. Jot down a word or a score for each one as you go, so your memory doesn't decide for you.
+**Try this:** whenever you view apartments, interview candidates, or sample options in sequence, jot a 1-to-10 score and three words on your phone within sixty seconds of finishing each one.
 
 *How sure are we?* Studies show this very clearly in memory research, especially for lists. In shopping, the evidence is much thinner.
 
 ## Divide and Steer
 <!-- CHO-09 -->
 
-A bakery offers a "build your own box" of six pastries, with the counter divided into croissants, muffins and tarts. You come away with two of each. Would you have done that if all the pastries had been on one big tray?
+A bakery offers a "build your own box of six" across a counter divided into croissants, muffins, and tarts. You walk out with two of each. Had the counter been split into two bins of croissants (plain and almond) and one combined bin of "muffins & tarts," you would very likely have walked out with four croissants.
 
-People like to spread their choices evenly across whatever categories are put in front of them. So the same options, grouped differently, lead to different choices, even when the grouping is arbitrary. *Researchers call this partition dependence.*
+People feel a strong pull to spread their choices evenly across whatever categories sit in front of them—so regrouping the exact same options changes what people pick, even when the grouping is arbitrary. *Researchers call this partition dependence*.
 
-Craig Fox, Rebecca Ratner and Daniel Lieb ran six studies in which people divided money between beneficiaries, planned enjoyable experiences over future time periods, or picked items from a menu, while the researchers changed how the options were grouped.[^ch08-34] In all three kinds of decision, the choices shifted with the grouping.[^ch08-34] The effect was weaker among people with more relevant experience and among those with stronger preferences of their own.[^ch08-34] The authors suggest we have a general urge to diversify, and the simplest way to do that is to give each category a share.[^ch08-34]
+Craig Fox, Rebecca Ratner, and Daniel Lieb demonstrated this across six studies in which people divided donations among charities, scheduled enjoyable activities across future periods, or picked items from a menu while researchers redrew the category groupings.[^ch08-34] Across all three decisions, choices shifted toward an even split across the visible headings, with the bias weaker among people who had stronger prior preferences or deeper experience.[^ch08-34] The authors trace it to naive diversification: our simplest rule of thumb for variety is handing every bucket a share.[^ch08-34]
 
-The most consequential example is in retirement savings. Benartzi and Thaler found that some investors divide their contributions evenly across whatever funds the plan offers.[^ch08-35] As a result, the share they put into stocks depends strongly on the share of stock funds on the plan's menu.[^ch08-35] The menu, not the investor, ends up setting the mix.
+In retirement plans, that shortcut can reshape a portfolio. Shlomo Benartzi and Richard Thaler showed that many savers divide contributions roughly evenly across the funds on their plan's menu—so the share they put into stocks depends heavily on how many stock versus bond funds the employer lists.[^ch08-35] The menu silently steers the risk mix.[^ch08-35]
 
-Later work found the effect hard to shake. Two experiments on distributing financial aid replicated the original finding and showed clear partition dependence even when participants saw both possible groupings side by side.[^ch08-36] Telling people the grouping was arbitrary didn't make it go away. Grouping can help too, though: in the health-insurance studies we met earlier, grouping plans helped people focus on the best ones, but only when the best options were listed first; otherwise it discouraged search and led to worse choices.[^ch08-30]
-
-You'll see this in pick-and-mix offers, pension fund menus and budgeting apps with preset spending categories.
+Warning people that the brackets are arbitrary doesn't erase the effect. Across two experiments on dividing university financial aid among income brackets, partition dependence persisted even when participants saw both possible groupings side by side on the same screen.[^ch08-36] Thoughtful grouping can help, too: in the health-insurance marketplace studies, grouping plans into tiers helped people focus on the best options when the best plans sat at the top—though grouping discouraged further searching and hurt choices when the best plans sat lower down.[^ch08-30] Pick-and-mix displays, pension menus, and budgeting apps with preset categories all steer choices by where they draw the lines.
 
 **How to use this in daily life**
 
-You can turn partition dependence to your advantage by drawing the lines yourself. If you want the family to eat more vegetables, split them into several dishes on the table and leave dessert as one. In a budget, give savings its own named categories, such as "emergency," "holiday" and "car," so that each gets a share rather than competing with spending. People spread their choices across whatever categories they're given,[^ch08-34] so the more categories you give a goal, the more it tends to get.
+Draw the category lines in your own household to favor your real priorities. Because people spread choices across the visible headings,[^ch08-34] set three separate vegetable dishes on the dinner table alongside one dessert. In your monthly budget, split savings into three named lines—"Emergency Fund," "Summer Trip," and "Next Car"—while lumping splurges into a single "Fun Money" line so each savings bucket claims a share.
 
-There are two catches. The effect is weaker for people with experience or strong preferences of their own,[^ch08-34] so it nudges the undecided more than the committed. And simply pointing out that a grouping is arbitrary doesn't make it go away: in two experiments on dividing financial aid, partition dependence remained even when people saw both possible groupings side by side.[^ch08-36]
-
-In your own choices, notice the urge to have "one of each." It's often the shelf talking.
+Keep two limits in mind: the pull is weaker for people with strong prior preferences or experience,[^ch08-34] and as the side-by-side financial-aid trials proved,[^ch08-36] simply knowing a grouping is arbitrary won't stop it—you have to physically redraw the buckets yourself. Next time you grab "one from each section," notice the dividers doing the choosing.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Use these practical habits to keep category lines from steering your budget:
 
-- **Set your split first.** Decide roughly how much you want in stocks, or how many pastries of each kind, before you look at the menu.
-- **Ask who drew the lines.** Are the categories meaningful, or just someone's way of dividing the shelf or the fund list?
-- **Regroup the options yourself.** In a pension menu, count how many funds are stocks and how many are bonds. A menu with eight stock funds and two bond funds isn't telling you to hold 80% in stocks.
-- **Rearrange rather than just remind yourself.** Because knowing a grouping is arbitrary didn't help in the experiments,[^ch08-36] it's better to rewrite the options in your own categories than to tell yourself to ignore theirs.
+- **Fix your overall split before looking at the menu.** Decide what percentage you want in stocks—or how many dark chocolates you want in the box—before inspecting the seller's brackets.
+- **Count how many buckets each side gets.** A pension menu listing eight stock funds and two bond funds is a shelf layout, not advice to hold 80% in stocks.
+- **Rewrite the options under your own headings.** Because seeing both groupings side by side didn't stop partition dependence in the aid experiments,[^ch08-36] jot the raw options onto paper under two or three categories of your own.
+- **Look inside lower category boxes.** Remember the insurance study warning: category groupings can lull you into picking from the top box without checking better options below.[^ch08-30]
 
 **How companies and governments use it**
 
-- **Pension menus.** The menu can shape what savers hold.[^ch08-35] A much larger study qualified this: people spread money evenly across the funds they used, but used only three or four funds whatever the menu's size, and their stock share was not very sensitive to the share of stock funds offered.[^ch08-x12] See "The Variety Trap" in Chapter 1.
-- **Insurance comparisons.** Comparison sites group plans by tier. Grouping helped shoppers focus on the best plans when those were listed first, and hurt when they weren't.[^ch08-30]
-- **Public budgets.** The financial-aid experiments involved dividing money between income categories,[^ch08-36] the kind of decision public bodies and charities make. How a budget is split into headings can steer how the money is shared.
-- **Illustration:** A sweet shop could, for instance, split its pick-and-mix into six bins of cheap jellies and two of expensive chocolates, so that people filling a bag "evenly" end up with mostly jellies. We know of no study showing that a shop does this.
+- **Retirement-plan menus.** While Benartzi and Thaler showed plan menus can shape savers' stock allocation,[^ch08-35] a larger study of over half a million 401(k) savers by Gur Huberman and Wei Jiang qualified the picture: people spread money evenly across the funds they *use*, yet typically pick only three or four funds regardless of menu size, leaving their overall stock share much less sensitive to large menus.[^ch08-x12] See "The Variety Trap" in Chapter 1.
+- **Insurance comparison sites.** Grouping plans by tier helped shoppers focus on the best plans when those were listed first, and hurt when they weren't.[^ch08-30]
+- **Public and charity budgets.** The financial-aid experiments involved dividing money across income brackets,[^ch08-36] showing how splitting a program into multiple budget headings can win it a larger share of funds.
+- **Illustration:** A candy shop could, for instance, divide its pick-and-mix counter into six bins of cheap gummies and two bins of expensive chocolates so shoppers filling a bag "evenly" take mostly gummies. We know of no study testing whether shops do this.
 
-**Try this:** decide your own split, such as how much to put in stocks, before you look at the menu. And ask whether the categories in front of you are meaningful or just someone's way of dividing the shelf.
+**Try this:** before allocating money across a retirement menu or budget tool, write your target percentage split on a blank slip of paper first and pick funds to match your percentages.
 
 *How sure are we?* Studies consistently find this in experiments, especially among people without strong preferences. Real-world evidence comes mostly from retirement plans and insurance menus.
 
 ## Within Arm's Reach
 <!-- CHO-18 -->
 
-You're waiting in line at the supermarket checkout. To your left, at exactly the height of a child's eyes, are chocolate bars. You didn't come in for chocolate.
+You are waiting in the supermarket checkout lane. Six inches from your elbow, racked at the exact height of your hand and a child's eyes, sit rows of chocolate bars. You didn't walk into the store for chocolate.
 
-People choose more of what is easy to reach and more of what is plentiful. Reaching further or walking to another aisle is a small cost, and whatever is right in front of us also catches the eye. *Researchers call these availability and proximity effects.*
+People take noticeably more of what sits within easy reach and in plentiful supply. Stretching ten inches further or walking one aisle over imposes a tiny physical cost, while whatever sits right in front of us grabs our eye first. *Researchers call these availability and proximity effects*.
 
-Paul Rozin and colleagues tested the idea in an adult cafeteria with a pay-by-weight salad bar.[^ch08-64] They made individual foods slightly harder to reach, about 10 inches further away, or swapped the serving spoon for tongs.[^ch08-64] These tiny changes modestly but reliably reduced how much people took, by 8–16%.[^ch08-64]
+Paul Rozin and his colleagues tested how sensitive we are to ten inches of reach at an adult cafeteria with a pay-by-weight salad bar.[^ch08-64] Making individual foods slightly harder to reach—moving them about 10 inches further back—or swapping the serving spoon for tongs modestly and reliably cut how much people took, by 8% to 16%.[^ch08-64]
 
-A bigger test came from supermarkets. In a pilot trial, stores moved fruit and vegetables to the entrance and removed sweets from checkouts and the ends of aisles.[^ch08-65] Fruit and vegetable sales rose, by about 9,820 extra portions per store per week at six months, and confectionery sales fell at three months.[^ch08-65] But here is the catch: in the households the researchers tracked, confectionery buying did not change, even though store sales fell.[^ch08-65] A systematic review reached a similar note of caution: changing the position or proximity of food can influence choice, but high-quality studies that measure what people actually eat are lacking.[^ch08-31] Studies rarely check whether people make up for it later.
-
-You'll see this in impulse buys at the till and at aisle ends, in fruit bowls by the cafeteria register, in snacks at eye level in vending machines and in "frequently bought together" items placed right beside the buy button online.
+A larger test reshaped whole supermarkets. In a matched pilot trial, stores moved fruit and vegetables to the front entrance and removed candy and chocolates from checkouts and aisle ends.[^ch08-65] Store fruit and vegetable sales climbed by roughly 9,820 extra portions per store per week at six months, and store confectionery sales fell at three months.[^ch08-65] Tracking regular customers' full household shopping, however, exposed an important catch: while the remodeled stores sold less confectionery, tracked households' total confectionery buying did not significantly drop.[^ch08-65] A systematic review reached a similar caution: changing food position or proximity influences immediate picks, yet high-quality trials measuring what people actually eat overall—and whether they make up for it later—are still lacking.[^ch08-31] Checkout candy racks, end-cap displays, cafeteria fruit bowls by the register, and "Frequently Bought Together" items parked right beside the online buy button all work on arm's-reach proximity.
 
 **How to use this in daily life**
 
-This is one of the easiest effects to use at home. Put the fruit in a bowl on the counter and the biscuits in a tin at the back of a high cupboard. Keep a jug of water on the table. At work, put the shared snacks a short walk away rather than on your desk. The cafeteria study suggests even tiny distances matter: moving a food about 10 inches further away, or swapping a spoon for tongs, reduced how much people took by 8–16%.[^ch08-64]
+Re-arrange your kitchen counter tonight. Because moving food 10 inches back or swapping a spoon for tongs cut intake by 8% to 16% at Rozin's salad bar,[^ch08-64] put a bowl of washed fruit at the front of the counter and store cookies in an opaque tin at the back of a high cupboard. Keep a water pitcher on the table and move desk snacks to another room.
 
-The catch is that people may make up for it elsewhere. In the supermarket trial, store sales of confectionery fell, but the tracked households didn't buy any less of it.[^ch08-65] If you move the treats out of reach at home but buy just as many, you may simply eat them later. Placement works best alongside deciding what comes into the house at all.
-
-If you leave a shop with something you "didn't come in for," that's usually the layout at work.
+Remember the supermarket trial's household finding, though:[^ch08-65] store checkout candy sales fell, yet tracked households bought just as much candy overall. Putting treats on a high shelf at home works best when you also bring fewer of them through the front door. And whenever you leave a shop holding something you didn't come in for, recognize the floor layout at work.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Keep these practical habits in play whenever you walk through a store layout:
 
-- **Shop with a list,** and treat anything not on it as something to put back unless you'd have planned to buy it anyway.
-- **Look up and down.** Eye level and arm's reach are where your attention goes first, not necessarily where the best value is.
-- **Know the hot spots.** Checkouts, aisle ends and the space next to an online "buy" button are where impulse items are placed. Slow down there.
-- **Judge by the week, not the trip.** Fewer sweets bought in one shop doesn't mean fewer eaten. If you're trying to change a habit, look at your total over a week.
+- **Shop with a written list.** Treat any unplanned end-cap or checkout item as something to put back unless you would have walked across the store to find it.
+- **Look above and below eye level.** Arm's reach and eye height are where high-margin items sit, not necessarily where the best value lives.
+- **Slow down in the three impulse zones.** Checkout lanes, aisle ends, and the space right beside an online "Buy" button are engineered for impulse clicks.
+- **Measure by the full week, not the single trip.** Skipping checkout candy in one store means little if you grab extra snacks later;[^ch08-65] check your weekly total.
 
 **How companies and governments use it**
 
-- **Checkouts and aisle ends.** Retailers place impulse items at the till and at aisle ends, and online shops put "frequently bought together" items right beside the buy button.
-- **A healthier layout.** In the pilot trial above, moving fruit and vegetables to the entrance and sweets away from checkouts raised fruit and vegetable sales.[^ch08-65] See also "Shelf Position" in Chapter 4.
-- **What's on offer matters more than where.** In a lab and field study of snacks at a checkout counter, including a hospital canteen, raising the share of healthy snacks to 75% increased healthy choices, but changing their shelf height made no significant difference.[^ch08-x13]
-- **The limit for policy.** Restricting where less healthy food can go in shops has become a public-health policy idea. The evidence here suggests measuring what households buy and eat, not just store sales, because a review found that high-quality studies measuring actual eating are lacking.[^ch08-31]
+- **Checkout lanes and aisle ends.** Grocers pack impulse snacks at registers and aisle ends, while online retailers place "Frequently Bought Together" add-ons right beside the buy button.
+- **Healthier store layouts.** Moving produce to the entrance and clearing candy off checkouts lifted store fruit and vegetable sales by nearly 9,820 portions per store per week.[^ch08-65] See also "Shelf Position" in Chapter 4.
+- **Assortment share beats shelf height.** In a combined lab and hospital-canteen checkout study, raising the share of healthy snacks on the counter to 75% significantly increased healthy picks, whereas changing which shelf height they sat on made no significant difference.[^ch08-x13]
+- **Public-health placement rules.** Policies restricting sugary foods at checkouts and aisle ends are growing; the review evidence stresses tracking what households actually buy and eat overall rather than single-store register sales.[^ch08-31]
 
-**Try this:** shop with a list and treat the checkout lane as an advertising zone. At home, use the effect on yourself: put the foods you want to eat more of in front, at eye level, and the treats at the back of a high shelf.
+**Try this:** tonight, move one snack you want to eat less of into an opaque container on your highest cupboard shelf, and put washed fruit in a bowl at the center of the counter.
 
 *How sure are we?* Studies show that placement shifts what people take, especially in cafeterias and shops. How big the effect is on what people actually eat overall is uncertain.
 
 ## Fewer Products, Same Choice
 <!-- CHO-60 -->
 
-Your supermarket used to stock fourteen kinds of jam. Now it stocks nine. Did you notice? Probably not, as long as your apricot was still there.
+Your supermarket used to stock fourteen kinds of jam. Last week it trimmed the shelf to nine, spreading the remaining jars across the same three feet of wood. As long as your apricot jam survived, you almost certainly never noticed.
 
-We don't count the products on a shelf. We check whether our favorite is there and whether the section looks full. So a shop can remove slow-selling items without customers feeling they have less choice. *Researchers call this assortment perception,* and the practice of trimming the range is known as SKU reduction (an SKU, or stock-keeping unit, is one distinct product on a store's list).
+Shoppers don't count the items on a shelf; we check whether our personal favorite is there and whether the section looks full. *Researchers call this assortment perception*, and pruning slow-moving items is known as SKU reduction (a stock-keeping unit, or SKU, is one distinct product and size on a store's list).
 
-In two studies, Susan Broniarczyk, Wayne Hoyer and Leigh McAlister looked at how shoppers judge a grocery category when items are removed.[^ch08-66] Retailers could make substantial cuts without hurting shoppers' sense of variety or their choice of store, as long as only less popular items went and the category kept the same shelf space.[^ch08-66] Two quick cues mattered: whether a favorite product was still available and how much shelf space the category had.[^ch08-66]
+Across two studies, Susan Broniarczyk, Wayne Hoyer, and Leigh McAlister tested how shoppers judge a grocery category when items are removed.[^ch08-66] Retailers could make substantial cuts without hurting shoppers' sense of variety or store choice, provided only less-popular items were dropped and the category kept its original shelf space.[^ch08-66] Two quick cues drove perception: whether a favorite item remained available and how much shelf space the category held.[^ch08-66]
 
-An online grocer later made large cuts in 94% of its categories, which gave researchers a natural experiment. Across the 42 categories examined, sales rose by an average of 11%, increasing in more than two-thirds of them, and 75% of households increased their overall spending.[^ch08-67] Shoppers welcomed the removal of near-identical items but reacted differently when sizes were cut.[^ch08-67]
+When an online grocer later cut items across 94% of its categories, Peter Boatwright and Joseph Nunes analyzed the natural experiment.[^ch08-67] Across 42 categories examined, sales rose by an average of 11%, climbing in more than two-thirds of them, and 75% of tracked households increased their overall spending.[^ch08-67] Shoppers welcomed the removal of near-identical duplicates, while reacting differently when package sizes were cut.[^ch08-67]
 
-But another analysis of a large assortment cut reached the opposite verdict. It found that the reduction lowered overall store sales, with customers shopping less often and buying less each time.[^ch08-68] Cuts that look harmless category by category can still cost a store its customers. So whether trimming the range helps depends on what is cut and how you measure.
-
-You'll see this in discounters with small ranges that still feel well stocked, in a supermarket quietly carrying fewer flavors and in streaming services that drop titles you never watched.
+A second statistical analysis of that same online grocer's assortment cut by Sharad Borle and colleagues, however, reached the opposite verdict across the whole customer base: the reduction lowered overall store sales, as some customers shopped less often and bought less per trip.[^ch08-68] Cuts that look painless inside a single aisle can still cost a store loyal customers whose favorites disappeared. Discount grocers with compact ranges, supermarkets pruning slow flavors, and streaming platforms trimming back-catalog titles all walk that line.
 
 **How to use this in daily life**
 
-You can use the same shortcut to make your own choices easier without feeling deprived. Keep a short rotation of weekly meals, with everyone's favorite included. Offer a child two or three options rather than the whole cupboard, making sure the one they like is among them. If you run a small shop, café or club, the research suggests you can trim the range as long as you keep the favorites and don't leave gaps: shoppers judged variety by whether their favorite was still there and how much space the category took up.[^ch08-66]
+Use Broniarczyk's two variety shortcuts to simplify choices at home without feeling deprived.[^ch08-66] Keep a tight rotation of weeknight meals or pantry staples that includes everyone's favorite, and give a child three clear options rather than the whole cupboard. If you run a small shop, café, or club menu, you can trim slow-moving duplicates safely as long as you keep the favorites and maintain the display space.[^ch08-66]
 
-The catch is that what's harmless in one category can add up. One analysis of a large range cut found that customers shopped less often and bought less each time.[^ch08-68] Shoppers also welcomed losing near-identical items, but reacted differently when sizes were cut.[^ch08-67] Trim the duplicates, not the things people actually choose between.
-
-If a shelf feels well stocked, notice that the feeling comes from your favorite and the shelf space, not from counting.
+Weigh both halves of the online-grocer studies before cutting too deep, though: dropping redundant flavor clones lifted sales in the 42 focal aisles,[^ch08-67] yet cutting sizes or pruning so broadly that households lost a staple drove overall shopping frequency and total store revenue down.[^ch08-68] Trim the clones, never the options people genuinely choose between.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Use these practical checks when a store quietly trims its shelves:
 
-- **Check for the exact item.** A full-looking shelf can still be missing the flavor, size or brand you came for.
-- **Check the size and the unit price.** If your usual pack has gone and a different size has taken its place, compare the price per unit.
-- **Watch the prices after a cut.** Fewer alternatives on the shelf can mean less competition there. Compare with another shop now and then.
-- **Ask whether you really want more choice.** Sometimes a smaller range genuinely helps. The question is whether the options that went were ones you would have chosen.
+- **Verify your exact item is still on the rack.** A wide, full-looking shelf can still be missing the specific low-sodium or unscented version you came for.
+- **Check the unit price when sizes change.** Because shoppers reacted sensitively to size cuts in the online-grocer study,[^ch08-67] check the price per ounce if your usual economy pack disappears.
+- **Watch shelf prices after a range cut.** Fewer rival brands on the shelf can mean softer price competition; compare with another store periodically.
+- **Welcome a tighter range when it serves you.** Fewer near-duplicates genuinely saves time, as long as your favorite survived and the price stayed fair.
 
 **How companies and governments use it**
 
-- **Trimming the range.** Retailers run programs to remove slow-selling items while keeping the category's shelf space, the situation in which shoppers didn't notice the loss.[^ch08-66]
-- **When it pays.** The online grocer described above cut items in 94% of its categories, and sales rose on average.[^ch08-67] Discount supermarkets with small ranges that still feel well stocked show the same shortcut at work.
-- **When it doesn't.** The analysis of another large cut found lower overall sales, because customers came less often and bought less.[^ch08-68] Category-by-category results can hide a store-wide loss.
-- **Public bodies.** We found no published study of a government deliberately using assortment cuts. The nearest example is the hospital canteen in the previous entry, where changing the mix of snacks on offer shifted choices.[^ch08-x13]
-- **Illustration:** A supermarket could, for instance, drop three near-identical jams while keeping the jam shelf just as wide, so that few shoppers notice. Whether that helps or hurts the shop depends on what else shoppers decide to do.
+- **Keeping shelf width constant during SKU cuts.** Retailers drop slow sellers while spreading top sellers across the same shelf width—the exact setup where shoppers didn't notice the cut.[^ch08-66]
+- **When pruning lifts aisle sales.** At the online grocer, cutting redundant items across 42 analyzed categories coincided with an 11% average sales rise.[^ch08-67] Discount supermarkets with compact ranges rely on the same perception shortcut.
+- **When pruning hurts customer retention.** Borle's store-wide analysis of that same cut found lower overall sales because some households shopped less often and spent less per order.[^ch08-68]
+- **Public food counters.** While governments don't run retail SKU-reduction programs, the hospital-canteen study from the previous entry showed that shifting the snack mix toward 75% healthy items shifted what people bought.[^ch08-x13]
+- **Illustration:** A supermarket could, for instance, drop three near-identical strawberry jams while keeping the jam display just as wide so few shoppers notice. Whether that helps or hurts the store depends on whether buyers of the dropped jars switch brands or switch stores.
 
-**Try this:** if you suspect a shop's range has shrunk, check the prices too, since fewer alternatives can mean less competition on the shelf. And notice whether a full-looking shelf actually has the specific option you want.
+**Try this:** next time a store aisle looks freshly reorganized, check the price per ounce on your staple item to see whether a cheaper size or value brand was quietly dropped.
 
 *How sure are we?* The evidence is mixed. Shoppers clearly use shortcuts to judge variety, but some studies find that cutting products helps sales and others find it hurts.
 
-So far, other people have been designing the setting. But we can also design it for ourselves, and the next set of tools is about helping your future self follow through.
+So far, an outside designer has been arranging the setting around you. The next four tools turn choice architecture inward so you can help your own future self follow through.
 
 ## Just a Reminder
 <!-- CHO-12 -->
 
-You meant to move money into savings this month. You meant to book the dentist. You meant to renew your insurance before the price jumped. You didn't forget because you don't care. You forgot because life got in the way.
+You meant to move $100 into savings on the first of the month, book the dentist, and cancel your trial subscription before it billed. You didn't skip them because you stopped caring; you skipped them because Tuesday's emails pushed them out of working memory.
 
-A reminder is a message that arrives near the moment of action and points to something you already intend to do. *Researchers call these reminders,* or prompts. They work because attention is limited, and future plans lose out to today's demands.[^ch08-44]
+A reminder is a prompt arriving near the moment of action that pulls an existing intention back to the top of your attention. *Researchers call these reminders*, or prompts. They work because attention is limited and today's demands crowd out future plans.[^ch08-44]
 
-The classic study was run with three banks. Karlan and colleagues sent reminder messages to clients who had recently opened savings accounts with a goal attached.[^ch08-44] Reminders increased the share of clients who reached their savings goals.[^ch08-44] Messages that mentioned both the goal and the financial reward were especially effective.[^ch08-44] Framing the message as a gain or a loss made no significant difference, and adding extra late reminders added nothing.[^ch08-44]
+Dean Karlan and colleagues ran the classic test across three banks, sending monthly reminder messages to clients who had recently opened goal-based savings accounts.[^ch08-44] Reminders raised total savings and increased the share of clients who reached their savings goals.[^ch08-44] Messages mentioning *both* the client's specific goal and a financial reward were especially effective, whereas gain-versus-loss framing made no significant difference and extra late reminders added nothing.[^ch08-44]
 
-Reminders work at scale, but their effects are usually modest. In a "megastudy" of 47,306 patients testing 19 different text messages, texts sent before a doctor's appointment raised flu vaccination by an average of 5%.[^ch08-45] The best message reminded patients twice that a flu shot had been reserved for them, while surprising, casual or interactive messages did worse.[^ch08-45] Letters to 87,000 households reminding them of a health-insurance deadline raised enrollment by 1.3 percentage points, or 16 percent.[^ch08-46] Small in absolute terms, but meaningful across a large population. A review of text reminders for childhood vaccinations found no sign that publication bias was inflating the results.[^ch08-48]
+At population scale, reminders deliver real, modest gains. In a "megastudy" of 47,306 patients testing 19 different text reminders sent before a primary-care appointment, texts raised flu vaccination by an average of 5%.[^ch08-45] The top message reminded patients twice that a flu shot had been *reserved for them*, outperforming casual, interactive, or surprising texts.[^ch08-45] Similarly, mailing deadline reminder letters to 87,000 households raised health-insurance enrollment by 1.3 percentage points (a 16% relative increase).[^ch08-46] A systematic review of text reminders for routine childhood vaccinations likewise found consistent positive effects with no sign that publication bias was inflating the results.[^ch08-48]
 
-Shopping is a different story. In a field experiment with online shoppers who had abandoned their carts, simple reminders about the product did not significantly increase purchases.[^ch08-47] What did work was following up with an offer of free shipping or free returns.[^ch08-47]
-
-You'll see reminders in appointment texts, bill-due alerts, renewal emails and "back in stock" notices.
+Online shopping tells a different story. In a field experiment with shoppers who had abandoned items in their online carts, plain reminders about the product did not significantly increase purchases; what worked was following up with free shipping or free returns.[^ch08-47] Appointment texts, bill alerts, and "back in stock" pings all vie for the top of your screen.
 
 **How to use this in daily life**
 
-Reminders are most useful when you set them for yourself, at the moment of action. Put the savings transfer in your calendar for payday morning, not "sometime this month." Set an alert two days before every free trial ends. The bank study found that reminders mentioning both the goal and the reward were especially effective,[^ch08-44] so write "Move $50: holiday fund, 3 weeks to go" rather than "savings." For a parent or a friend, a short text the morning of an appointment can help. The best-performing flu-shot message told patients, twice, that a shot had been reserved for them.[^ch08-45]
+Set your own reminders for the exact minute you can act—8:00 a.m. on payday morning, never "sometime this week." Because the bank savers responded best when the prompt named both the goal and the payoff,[^ch08-44] write "Move $50 -> vacation fund, 3 weeks left" in the calendar alert rather than "Savings." When reminding a relative about a checkup, borrow the winning megastudy line[^ch08-45] and note that their appointment slot is reserved for them.
 
-The catch is that more isn't better. Extra late reminders added nothing to savings,[^ch08-44] and surprising, casual or interactive texts did worse than plain ones.[^ch08-45] One clear, well-timed message beats a stream of nagging, for your family as much as for a bank.
-
-When a reminder arrives, notice whose goal it serves: yours, or the sender's.
+Skip the extra nagging: in the bank study, extra late reminders added zero savings,[^ch08-44] and in the flu-shot megastudy, plain direct texts beat cute or surprising ones.[^ch08-45] One well-timed prompt beats a stream of noise.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where a study is cited:
+Use these practical filters (including two tested findings below) when notifications arrive:
 
-- **Ask whose reminder this is.** An appointment text serves a goal you chose. A "you left something in your basket" email serves the seller's.
-- **Separate the deadline from the tone.** A renewal date is real; "act now" language around it may not be. In the dark-patterns experiments, "must act now" messages did not make people more likely to buy.[^ch08-18]
-- **Judge the product, not the follow-up offer.** For abandoned carts, the reminder alone didn't increase purchases, but adding free shipping or free returns did.[^ch08-47] If a reminder arrives with a sweetener, ask whether you'd want the item without it.
-- **Batch your own reminders.** Turn off shopping notifications and keep the reminders you set yourself, so the important ones aren't lost in the noise.
+- **Ask whose goal the reminder serves.** A calendar alert you set for a renewal serves you; a "Your cart misses you!" ping serves the store.
+- **Ignore manufactured urgency.** In the dark-pattern experiments, adding "Must act now!" pressure did not make people more likely to buy.[^ch08-18]
+- **Separate the product from the sweetener.** Because abandoned-cart reminders failed to lift sales without free shipping or free returns attached,[^ch08-47] ask whether you want the item or just the shipping perk.
+- **Mute retail app notifications.** Turn off shopping pings so the few reminders you set for yourself don't drown in noise.
 
 **How companies and governments use it**
 
-Reminders are cheap, which makes them a favorite of health services and public bodies. The honest picture is that effects are real but usually modest.
+- **Healthcare appointment texts.** Across 47,306 patients, pre-appointment texts raised flu vaccination by 5% on average, and by 11% for the top "reserved for you" script.[^ch08-45]
+- **Public insurance deadlines.** Reminder letters to 87,000 households lifted health-insurance sign-ups by 1.3 percentage points (16%), bringing in healthier enrollees across the pool.[^ch08-46]
+- **Retail cart retargeting.** In the abandoned-cart field trial, the economic offer (free shipping or returns) rather than the reminder itself drove purchases.[^ch08-47]
+- **Modest scale-up size.** A 1 to 2 percentage-point lift matches the 1.4 percentage-point average across government nudge-unit trials:[^ch08-7] reminders are cheap and worthwhile at scale, never a miracle cure.
+- **Pre-charge renewal warnings.** Rules on whether free trials must warn you before billing are covered in "The Subscription You Forgot" in Chapter 14.
 
-- **Health care.** Across 47,306 patients, texts sent before a doctor's appointment raised flu vaccination by an average of 5%.[^ch08-45]
-- **Public insurance deadlines.** Letters to 87,000 households about a health-insurance enrollment deadline raised enrollment by 1.3 percentage points.[^ch08-46] That's small for any one household, but meaningful across a large population.
-- **Retail.** Back-in-stock alerts, replenishment reminders and cart-abandonment emails are standard. The field evidence suggests the offer, not the reminder, does the work.[^ch08-47]
-- **The scale-up problem.** Across trials actually run by government nudge units, the average nudge moved behavior by 1.4 percentage points, far less than in academic journals.[^ch08-7] A reminder that looks impressive in one trial may be ordinary at scale.
-- **Reminders before you're charged.** Whether a free trial warns you before it turns into a paid plan is covered in "The Subscription You Forgot" in Chapter 14.
-
-**Try this:** use reminders for your own goals: calendar alerts for savings transfers, renewals and trial end dates. Treat shopping reminders as advertising, not as information you need.
+**Try this:** open your phone settings today, turn off notifications for every shopping app, and set one recurring payday-morning alarm labeled with a specific savings goal.
 
 *How sure are we?* Large real-world studies find that reminders help with savings and health, but the effects are modest, and plain shopping reminders may not work.
 
 ## If-Then Planning
 <!-- CHO-13 -->
 
-"I'll get a flu shot this fall" often fails. "I'll get it Tuesday at 9, on my way to work" much more often succeeds. What's the difference?
+"I'll get a flu shot this fall" regularly fails. "I'll get it Tuesday at 9:00 a.m. on my walk past the clinic" much more often happens.
 
-A specific plan that links a situation to an action, "When X happens, I will do Y," makes follow-through more likely than a general goal. The situation itself becomes the trigger, so you don't have to remember or decide again later. *Researchers call these implementation intentions,* or more simply, if-then plans.
+A specific plan linking a situational cue to an action—"When situation X happens, I will do Y"—makes follow-through far likelier than a general intention. The situation itself becomes the trigger on the day, so you don't have to remember or deliberate from scratch. *Researchers call these implementation intentions*, or if-then plans.
 
-The best-known field test was at a large firm offering free on-site flu shots. Milkman and colleagues sent all employees a reminder mailing, but some mailings also asked people to write down the date, or the date and time, they planned to get vaccinated.[^ch08-50] In the group without the prompt, 33.1% got the shot.[^ch08-50] Writing down just a date raised that by 1.5 percentage points, which was not statistically significant, meaning it could easily have been chance.[^ch08-50] Writing down a date and a time raised it by 4.2 percentage points, a significant effect.[^ch08-50] The details mattered.
+Katherine Milkman and colleagues ran the classic field test at a large firm offering free on-site flu-shot clinics.[^ch08-50] All employees received a reminder mailing listing clinic times; randomly assigned mailings also invited employees to write down either the *date* they planned to get vaccinated, or both the *date and the exact time*. In the control group without a planning prompt, 33.1% got the shot. Writing down just a date raised vaccination by 1.5 percentage points, which was not statistically significant (meaning it could easily have been chance); writing down both a date and a time raised it by a significant 4.2 percentage points.[^ch08-50] Pinning down the hour mattered.
 
-The broader evidence is large. A 2025 meta-analysis of 642 tests found that if-then plans were effective across many kinds of outcomes.[^ch08-49] Effects were larger when plans took a true "if-then" form, when people were motivated, and when they rehearsed the plan.[^ch08-49] At scale, though, the gains can be modest, and planning isn't always the star. In the text-message megastudy we met in the last section, the best-performing messages framed the vaccine as already reserved for the patient, rather than relying on elaborate planning content.[^ch08-45]
-
-You'll see if-then planning in delivery slots you choose in advance, "book your first class" buttons, and gym times written into a calendar.
+The wider evidence base is massive. A 2025 meta-analysis of 642 tests by Paschal Sheeran, Olivia Listrom, and Peter Gollwitzer confirmed that if-then plans work across many domains, with larger effects when plans took a strict "if-then" form, when people were genuinely motivated, and when they rehearsed the plan.[^ch08-49] At scale, though, simple ownership framing can sometimes rival a planning box: in the 47,306-patient text megastudy from the previous section, the top-performing texts told patients twice that a vaccine dose was "reserved for you," outperforming more elaborate planning prompts.[^ch08-45] Delivery slots picked at checkout, "Book your first class" buttons, and gym hours written onto a calendar all put if-then planning to work.
 
 **How to use this in daily life**
 
-The trick is to name the moment, not just the goal. "When my paycheck lands, I'll move $50 to savings." "After dinner on Sunday, we pack the week's lunches." In a team, end each meeting with who will do what, and when. The evidence suggests three things make plans work better: a true "if-then" form, real motivation, and rehearsing the plan.[^ch08-49] So say it out loud, or write it where you'll see it.
+Pin your next goal to an exact moment and rehearse the sentence out loud once, since the 642-test meta-analysis showed that a true "if-then" structure, motivation, and rehearsal each strengthen the effect:[^ch08-49] "When my paycheck lands on Friday morning, I will move $50 to savings." And remember the flu-shot gap between writing down a date alone (a non-significant 1.5 points) and writing down both the date *and the hour* (4.2 points):[^ch08-50] "sometime Tuesday" is too loose to fire automatically.
 
-The catch is that a vague plan is barely better than none. In the flu-shot study, writing down just a date made no significant difference, while writing down a date *and* a time did.[^ch08-50] And planning works for any goal, good or bad, so it helps you follow through on whatever you've already decided. It doesn't help you decide well.
-
-If you catch yourself saying "soon" or "sometime next week," that's the signal that the plan is missing its "when."
+Keep in mind that an if-then plan simply amplifies follow-through on whatever goal you aim it at, without judging whether the goal itself is wise.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies, except where a study is cited:
+Try these practical habits (including one tested finding on rehearsal) to keep your plans your own:
 
-- **Make if-then rules for temptation.** "If a site says 'only 2 left,' then I close the tab and come back tomorrow." A rule decided in advance does the thinking for you at the moment you're least likely to think.
-- **Rehearse the rule.** Rehearsed plans had larger effects in the big meta-analysis.[^ch08-49] Run through your rule once before a sale or a shopping trip.
-- **Notice when a seller is planning for you.** "Book your first session now" uses the same mechanism to raise follow-through on the seller's offer. Make sure it's an offer you'd have chosen anyway.
-- **Check the goal before the plan.** Because a plan amplifies follow-through, spend a minute asking whether the thing you're planning is worth doing.
+- **Build defensive if-then rules against impulse triggers.** Decide your rule before opening a sale: "If a site says 'Only 2 left,' then I close the tab until tomorrow morning."
+- **Rehearse your rule once before shopping.** Because rehearsed plans produced stronger effects in the 642-test meta-analysis,[^ch08-49] repeat your spending rule once before walking into the store.
+- **Spot sellers planning on your behalf.** "Let's put Thursday at 2 p.m. in your calendar for your second session" uses implementation intentions to lock in the seller's pitch. Make sure you want the offer before picking a slot.
+- **Audit the goal before locking in the plan.** Spend a minute verifying that the subscription or routine is actually worth your money before building a schedule around it.
 
 **How companies and governments use it**
 
-- **Workplace health.** The flu-shot study was run with a large firm's free on-site vaccination clinics, using prompts printed on its reminder mailing.[^ch08-50]
-- **Planning versus plain reminders.** In the text-message megastudy, the best messages framed the shot as already reserved for the patient, rather than relying on elaborate planning content.[^ch08-45] At scale, simple messages can do as well.
-- **In commerce.** We found no published study of a company deliberately using planning prompts. Booking a delivery slot or a first class in advance has the right shape, but hasn't been tested as a planning prompt. **Illustration:** A gym could, for instance, ask new members to pick the day and time of their first three visits at sign-up and put them straight into their calendar.
-- **In government.** **Illustration:** A tax authority could, for instance, ask people to write down the date and time they plan to file, on the letter itself. The flu-shot result suggests the time would matter, but we know of no published test of this.
+- **Workplace vaccination clinics.** Adding a "write down your date and time" prompt to a firm's free clinic mailing raised employee flu shots by 4.2 percentage points.[^ch08-50]
+- **Planning prompts versus "reserved for you" texts.** In the 47,306-patient hospital megastudy, simple messages framing the shot as already reserved for the patient beat more elaborate planning scripts.[^ch08-45]
+- **In retail.** We found no published study of a business testing implementation-intention prompts to lift sales. **Illustration:** A gym could, for instance, ask new members at sign-up to pick the exact days and hours of their first three workouts and add them straight to their phone calendar.
+- **In public administration.** **Illustration:** A tax agency could, for instance, print a box on the envelope inviting residents to write down the exact date and hour they plan to file; the flu-shot study suggests the hour would be the crucial detail.[^ch08-50]
 
-**Try this:** turn goals into when-then plans with a specific moment: "When my paycheck lands, I'll move $50 to savings." And be a little wary when a seller asks you to book a "free" session on the spot: the same technique raises follow-through on their offer.
+**Try this:** pick one chore you have put off all week and write a single sentence on a sticky note: "When I finish my morning coffee at [exact hour] tomorrow, I will [exact first step]."
 
 *How sure are we?* Studies show this across many experiments, especially for plans that name a specific time and place. Real-world effects are real but modest.
 
 ## Tying Yourself to the Mast
 <!-- CHO-14 -->
 
-In the old story, Odysseus wanted to hear the Sirens sing without steering his ship onto the rocks. So he had his crew tie him to the mast.
+In Homer's story, Odysseus wanted to hear the Sirens sing without steering his ship onto the rocks—so while his head was clear, he had his crew tie him to the mast.
 
-A commitment device is something you choose now that makes it harder or costlier for your future self to give in to temptation, such as a savings account you can't touch until you reach a goal. *Researchers call these commitment devices.*
+A commitment device is an arrangement you choose today that makes it harder or costlier for your future self to cave in to temptation, such as a savings account locked until you hit a target. *Researchers call these commitment devices*.
 
-The classic study borrowed the myth for its title. Ashraf, Karlan and Yin designed a savings account for a bank in the Philippines that restricted access to the money.[^ch08-51] They offered it to a randomly chosen 710 of the 1,777 clients they had surveyed.[^ch08-51] Of those, 202, or 28.4 percent, opened one.[^ch08-51] After twelve months, average savings balances in the group offered the account had risen by 81 percentage points compared with the control group.[^ch08-51] Women whose survey answers suggested they knew they favored the present were more likely to sign up.[^ch08-51]
+Nava Ashraf, Dean Karlan, and Wesley Yin borrowed Odysseus for the title of their classic field experiment with a Philippine bank.[^ch08-51] They designed a savings account that restricted withdrawals until the client reached a self-chosen target date or target balance, and offered it to a randomly selected 710 of 1,777 surveyed clients; 202 (28.4 percent) opened one.[^ch08-51] After twelve months, average savings balances across the group offered the account had climbed by 81 percentage points compared with the control group, and women whose survey answers showed they struggled with short-term temptation were more likely to sign up.[^ch08-51]
 
-Commitment can also help with health. In a field experiment, smokers were offered a deposit contract they would lose if they failed a nicotine test.[^ch08-53] Only 11 percent took it up, but those offered it were 3 percentage points more likely to pass the six-month test, and the effects held in surprise tests at 12 months.[^ch08-53]
+Hard stakes can help with health habits, too. In a field experiment, smokers were offered a zero-interest deposit contract whose balance they would forfeit if they failed a six-month nicotine test.[^ch08-53] Only 11 percent signed up, yet those offered the contract were 3 percentage points more likely to pass the six-month test, and the quit advantage held in surprise nicotine tests at 12 months.[^ch08-53]
 
-Here is the sobering side. In another field experiment, clients designed their own savings commitments. Average savings rose a lot, but 55% of clients failed to keep to their own plan and lost money, apparently because they set penalties too low to overcome their self-control problems.[^ch08-52] People who only partly understand their own weaknesses may choose commitments that are too weak to work.[^ch08-52] And a famous classroom study of self-imposed deadlines, by Ariely and Wertenbroch, has been retracted.[^ch08-55] A 2026 replication of one of its studies found that changing deadlines had a negligible effect on performance.[^ch08-54] It should no longer be cited as evidence that self-imposed deadlines beat procrastination.
-
-You'll see commitment devices in holiday savings clubs, locked goals in banking apps, prepaid courses of classes and annual memberships sold as "motivation."
+Now look at the sobering side. In another field experiment where bank clients designed their own installment savings commitments and picked their own forfeiture penalty, average savings rose substantially—yet 55% of clients defaulted on their own schedule and lost money, apparently because partially naive savers picked penalties too mild to overcome temptation in the moment.[^ch08-52] People who underestimate their self-control struggles choose commitments weak enough to break and costly enough to hurt.[^ch08-52] Furthermore, a famous 2002 classroom study of self-imposed deadlines by Dan Ariely and Klaus Wertenbroch has been formally retracted,[^ch08-55] and a 2026 replication found that altering deadline structures had a negligible effect on performance.[^ch08-54] Drop the self-imposed-deadline claim from your toolkit. Holiday savings clubs, locked banking pots, prepaid class packs, and annual gym contracts sold as "motivation" all use commitment mechanics.
 
 **How to use this in daily life**
 
-Start soft. An automatic transfer into a separate savings account is a commitment you can undo, but it makes spending the money take an extra step. Tell a friend your goal and let them check in. If you want something stronger, a deposit you lose if you fail can work: smokers offered such a contract were more likely to pass a six-month test, and the effect held in surprise tests a year on.[^ch08-53] A family can use the same idea gently: the holiday fund goes in a jar nobody opens until June.
-
-The catch is real. When clients designed their own savings commitments, 55% failed to keep to them and lost money, apparently because they set penalties too low.[^ch08-52] People who only partly understand their own weaknesses choose commitments that are too weak to work. And most people turn commitment devices down: only 11 percent of smokers took up the contract.[^ch08-53]
-
-If a commitment feels painless to sign, it may be too weak to hold you when it counts.
+Start with soft commitments that add friction without confiscating your cash if life goes sideways: set an automatic payday transfer into a separate bank account with no debit card in your wallet, or ask a friend to check your progress every Sunday. If you put real money on the line—as in the smoking deposit contract that kept quitters smoke-free at a year[^ch08-53]—take the 55% savings-default study seriously:[^ch08-52] a mild penalty fails to stop you and simply costs you money. Remember, too, that 89% of smokers declined the hard contract;[^ch08-53] if a commitment feels painless to sign, its penalty is probably too weak to hold you when temptation hits.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Apply these practical checks before locking your money or time into a commitment contract:
 
-- **Ask who profits if you fail.** If the provider keeps your penalty or your unused membership fees, its interests aren't the same as yours.
-- **Be honest about your record.** Look at what happened last time you set yourself a goal, and set the penalty for that person, not for the person you hope to be.
-- **Test with small stakes first.** Try a cheap, reversible commitment for a month before locking away serious money.
-- **Don't pay for motivation.** An annual membership doesn't make you go. See "Paying Not to Go to the Gym" in Chapter 5.
+- **Ask who pockets the penalty if you slip.** In the Philippine goal account, your savings stayed yours;[^ch08-51] on an annual gym contract or prepaid class pack, the seller profits every time you stay home.
+- **Set the stakes for your real track record.** Because 55% of savers defaulted on penalties they chose for themselves,[^ch08-52] judge any contract by what you actually did last month rather than your January ambitions.
+- **Test the routine with small, reversible stakes first.** Prove you will attend twice a week for a month before locking away a year's fees.
+- **Never pay a seller for willpower.** An annual contract locks in your payments, not your attendance; see "Paying Not to Go to the Gym" in Chapter 5.
 
 **How companies and governments use it**
 
-- **Restricted savings accounts.** The Philippine study was run with a bank that offered an account restricting access to the money.[^ch08-51] Holiday savings clubs and locked goals in banking apps work the same way.
-- **Health contracts.** The smoking study shows a commitment contract can work when someone chooses it, but only a small share of people opt in.[^ch08-53]
-- **Commitments that mainly lock in payments.** Prepaid courses of classes and annual memberships are often sold as motivation. When most users end up paying the penalty, as in the self-designed savings plans above,[^ch08-52] money moves from people with self-control problems to the provider.
-- **In government.** We found no published study, in the sources for this book, of a government offering a commitment device directly. The tested examples come from banks and researchers.
-- **A claim to drop.** The famous classroom study of self-imposed deadlines has been retracted, and a replication found negligible effects.[^ch08-55][^ch08-54] Any pitch that cites it as proof that deadlines beat procrastination is out of date.
+- **Locked goal savings accounts.** The Philippine bank experiment proved that voluntary withdrawal restrictions lifted group savings balances by 81 percentage points at twelve months,[^ch08-51] the model behind locked savings pots in modern banking apps.
+- **Smoking-cessation contracts.** Voluntary forfeiture contracts produced lasting 12-month quitting gains among the small minority (11%) who opted in.[^ch08-53]
+- **Commercial contracts that profit from failure.** Prepaid class bundles and non-refundable annual memberships are marketed as motivation; when most buyers default on their plan, as in the self-designed savings trial,[^ch08-52] cash transfers straight from struggling consumers to the provider.
+- **Public-sector absence.** We found no published study in our sources of a government offering hard forfeiture devices directly to citizens.
+- **Retracted deadline claims.** Because the 2002 self-imposed-deadline paper has been retracted[^ch08-55] and a 2026 replication found negligible effects,[^ch08-54] disregard productivity products citing it as proof that self-penalizing deadlines cure procrastination.
 
-**Try this:** start with soft commitments, like automatic transfers you can reverse, until you know your own pattern. If you put money at stake, make the penalty big enough that you'll actually stick to it. And be skeptical of products sold as motivation that mainly lock in your payments.
+**Try this:** to build a no-forfeiture savings lockbox, open a free savings account at a separate online bank, set an automatic payday transfer, and delete the app from your phone so withdrawals require a desktop login.
 
 *How sure are we?* Studies show commitment devices can work, especially for people who know they struggle with temptation. But most people decline them, and some lose money on the ones they choose.
 
 ## Audiobooks Only at the Gym
 <!-- CHO-15 -->
 
-There's a series you're dying to finish. There's also a treadmill you've been avoiding for a month. What if you were only allowed one while doing the other?
+A cliffhanger thriller sits paused at chapter four on your headphones. Across town sits a gym treadmill you have avoided all month. What happens if you only allow yourself to press play on that thriller while your feet are moving on the treadmill?
 
-Temptation bundling means only letting yourself enjoy something you crave, a "want," while doing something you should do but keep putting off, a "should." The treat makes the chore more appealing right now, and it may ease the guilt about the treat. *Researchers call this temptation bundling.*
+Temptation bundling means letting yourself enjoy an instant indulgence you crave (a "want") only while doing a worthwhile chore you keep putting off (a "should"). The treat makes the chore appealing right now while taking the guilt off the indulgence. *Researchers call this temptation bundling*.
 
-Katherine Milkman, Julia Minson and Kevin Volpp tested the idea with gym-goers.[^ch08-56] One group could listen to tempting audiobooks only at the gym. A second group was simply encouraged to save their audiobooks for the gym. A third was the comparison group.[^ch08-56] At first, the full-treatment group visited the gym 51% more often than the comparison group, and the encouragement group 29% more often.[^ch08-56] The effects declined over time, especially after the Thanksgiving holiday.[^ch08-56] Still, when the study ended, 61% of participants chose to pay for gym-only access to tempting audiobooks.[^ch08-56]
+Katherine Milkman, Julia Minson, and Kevin Volpp tested the idea with gym-goers.[^ch08-56] One group could listen to page-turner audiobooks only on iPods locked at the gym; a second group was encouraged to save their audiobooks for the gym on their own devices; a third served as the comparison group.[^ch08-56] Initially, the gym-locked group visited the gym 51% more often than the comparison group, and the self-encouraged group 29% more often.[^ch08-56] The boost faded over the semester, especially after the gym closed for Thanksgiving, yet when the study ended, 61% of participants chose to pay for gym-only audiobook access.[^ch08-56]
 
-A much larger follow-up, with 6,792 people, tried teaching the idea at scale.[^ch08-57] Giving people audiobooks plus encouragement to bundle them with exercise raised the chance of a weekly workout by 10–14%, both during the program and for up to seventeen weeks afterward.[^ch08-57] But the encouragement added only a modest effect beyond simply giving people an audiobook.[^ch08-57] Much of the benefit, it seems, comes from having something enjoyable to listen to.
-
-You'll see it in people who only watch a favorite show while ironing, in apps that pair workouts with entertainment, and in the fancy coffee saved for the walk to an early meeting.
+A much larger follow-up with 6,792 gym members tried teaching the strategy at scale.[^ch08-57] Giving participants a free audiobook plus instructions to bundle it with workouts raised the chance of a weekly gym visit by 10% to 14%, both during the four-week program and across seventeen weeks afterward.[^ch08-57] Comparing that full package against simply giving people a free audiobook without bundling instructions, however, revealed that the encouragement added only a modest bump beyond the free audiobook itself.[^ch08-57] Much of the lift came simply from having something enjoyable to listen to while exercising. Saving a favorite show strictly for the ironing board or a great podcast for the Sunday cleanup applies the same pairing.
 
 **How to use this in daily life**
 
-Pick one treat you really look forward to and one chore you keep avoiding, and only allow the treat during the chore: the podcast only on the walk, the series only while ironing, the good coffee only at the Monday planning session. In a family, a favorite playlist that plays only during the tidy-up does the same job. The strict version worked best in the original study: gym-goers whose audiobooks were available only at the gym visited more often than those who were simply encouraged to save them for the gym.[^ch08-56]
+Pair one treat you genuinely crave with one chore you dread—the drama series only while folding laundry, the thriller audiobook only on your brisk walk—and keep the rule strict, since the gym-locked version (51% initial lift) beat soft encouragement (29%).[^ch08-56] Around the house, save a favorite family playlist strictly for the fifteen-minute evening tidy-up.
 
-The catch is that the boost fades, especially after a disruption such as a holiday.[^ch08-56] And in the larger follow-up, much of the benefit came simply from having something enjoyable to listen to; encouragement to bundle added only a modest effect beyond that.[^ch08-57] So refresh the treat when it stops working, and don't expect a habit to run on its own.
-
-If you notice that a treat makes a chore feel shorter, that's the effect working for you.
+Plan for two real limits: the boost fades over time and breaks easily over holidays like Thanksgiving,[^ch08-56] and in the 6,792-person trial, most of the gain came simply from having an engaging audiobook to enjoy.[^ch08-57] Line up your next show or book before the current one ends so the chore stays pleasant.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Keep these practical safeguards in mind when pairing treats with chores:
 
-- **Judge the chore and the treat separately.** A bundle can make you sign up for a "should" you don't actually need. Ask whether you'd still want the class, gym or program without the perk.
-- **Watch for "I've earned it."** A treat tied to a virtuous activity can start to feel like a reward you're owed. See "I've Earned It" in Chapter 12.
-- **Check after the novelty.** Because the effects fade, review after a month whether the bundle is still doing anything.
-- **Keep the rule yours.** A bundle you designed is a self-control tool. A bundle someone sells you is a product, and deserves the same scrutiny as any other.
+- **Price the chore and the treat separately.** When an expensive gym or program markets itself around entertainment perks or café vouchers, ask whether you would buy the membership if you paid for your own streaming at home.
+- **Watch out for "I've earned a splurge" afterward.** Pairing a podcast with a workout helps *during* the walk; using the walk to justify an expensive purchase afterward is moral licensing, covered in Chapter 12's "I've Earned It."
+- **Reset the bundle right after any holiday.** Because Thanksgiving collapsed the original gym boost,[^ch08-56] pick a fresh show or audiobook the Monday you return from a trip.
+- **Keep the bundle homemade.** You already have access to podcasts, library audiobooks, and shows; you never need to buy a commercial product to pair them with a chore.
 
 **How companies and governments use it**
 
-We found no published study of a company or government deliberately using temptation bundling. The tested versions were run by researchers.
+Our sources contain no published study of a company or government agency deploying temptation bundling on its own; the controlled trials in the literature were designed and run by academic researchers.
 
-- **The research programs.** The original gym study and the larger follow-up, with 6,792 people, were field experiments in which the audiobooks and the encouragement were part of the study.[^ch08-56][^ch08-57] Those studies are the evidence; there is no published commercial test.
-- **What it might look like in business.** Gyms and fitness apps that pair workouts with entertainment have the right shape. **Illustration:** A gym could, for instance, offer a streaming service only on its treadmills, so members can watch their favorite show only while they exercise.
-- **What it might look like in public health.** **Illustration:** A health program could, for instance, give participants an audiobook to enjoy on their walks, which the follow-up study suggests is most of the benefit anyway.[^ch08-57]
-- **The limit.** Because the effects fade and depend on the treat, anyone selling temptation bundling as a lasting habit-builder is promising more than the research shows.
+- **Research field trials.** The original campus gym experiment and the 6,792-person fitness-chain study make up the tested evidence base.[^ch08-56][^ch08-57]
+- **In business.** Fitness bikes with entertainment screens follow the same pairing shape. **Illustration:** A gym chain could, for instance, stream a hit show only on its treadmill screens so members have to show up to watch the next episode.
+- **In public health.** **Illustration:** A community walking program could, for instance, give participants a free audiobook credit for their walks—which the 6,792-person follow-up suggests captures most of the benefit anyway.[^ch08-57]
+- **Realistic durability.** Because effects fade and depend on the novelty of the treat,[^ch08-56] be skeptical of any commercial program selling temptation bundling as a permanent habit fix.
 
-**Try this:** pick one treat and one chore, and keep the rule strict, since the full version beat mere encouragement. When the novelty wears off, refresh the treat.
+**Try this:** pick one show or podcast you are hooked on right now and make a rule tonight that you can only press play while walking, stretching, or doing household chores.
 
 *How sure are we?* Studies show a real but modest boost, especially when the treat is truly restricted. It is mostly tested on exercise, and the effects fade.
 
-The last two tools in the chapter hold up a mirror: one shows you your own behavior, and the other shows you how it compares with everyone else's.
+The final two tools in this chapter hold up a mirror: one shows you your own past behavior, and the other compares your numbers with your neighbors'.
 
 ## Seeing Your Own Numbers
 <!-- CHO-16 -->
 
-Your banking app now shows a pie chart of last month's spending, and "eating out" is a much bigger slice than you expected. Does seeing it change what you do next month?
+Your banking app flashes a pie chart of last month's spending, and "Restaurants & Takeout" is twice the slice you expected. Does seeing your own numbers change what you spend next month?
 
-Feedback is information about your own past behavior: your energy use broken down, your step count, your spending by category. It makes invisible behavior visible. On average it helps, but the effect varies widely and can backfire. *Researchers call these feedback interventions.*
+Feedback is structured information reflecting your own past behavior back to you: your energy use, your daily steps, your spending by category. It makes invisible habits visible. On average it helps—and surprisingly often, it backfires. *Researchers call these feedback interventions*.
 
-The landmark study is a review. Avraham Kluger and Angelo DeNisi pooled 607 results, covering 23,663 observations, on feedback and performance.[^ch08-58] Feedback improved performance on average.[^ch08-58] But more than a third of feedback interventions made performance worse.[^ch08-58] Feedback was less effective the more it drew attention to the self, as in "how good am I?", rather than to the task and how to do it.[^ch08-58]
+In a landmark historical review and meta-analysis, Avraham Kluger and Angelo DeNisi pooled 607 results covering 23,663 observations on feedback and task performance.[^ch08-58] While feedback improved performance on average, more than a third of all feedback interventions actually made performance *worse*.[^ch08-58] Feedback lost power—or backfired—the more it directed attention toward the self and ego ("How smart or disciplined am I?") rather than toward the concrete mechanics of the task ("What specific step do I adjust?").[^ch08-58]
 
-Energy use is where feedback has been tested most. A meta-analysis found that feedback reduced energy use overall, but by a small amount on average and with very wide variation; how often, through what medium and for how long it was given all mattered, as did whether it came with goals or rewards.[^ch08-59] The biggest real-world case is the home energy reports sent by the company Opower, which reached more than six million households.[^ch08-60] People cut back after each report and then slipped, in cycles that faded over time.[^ch08-60] But when reports stopped after two years, the effects decayed by only 10–20 percent per year, and people kept responding to repeated reports.[^ch08-60]
+Household energy use is where feedback has been tested most heavily. A meta-analysis by Beth Karlin and colleagues found that feedback cut energy consumption overall, though by a small average percentage with wide variation across frequency, medium, duration, and whether goals or incentives were included.[^ch08-59] The largest real-world test comes from Opower's Home Energy Reports, studied by Hunt Allcott and Todd Rogers across more than six million households.[^ch08-60] Households cut back right after each report arrived and then drifted back up between mailings, yet after two years of reports, durable habits and equipment changes took hold: when reports were halted for a randomized group, the savings persisted and decayed by only 10% to 20% per year.[^ch08-60]
 
-There is also a lesson about trusting early results. When Hunt Allcott compared Opower's first 10 sites with the next 101, he found that predictions from the early sites substantially overstated how well the program worked later, because the early adopters were more responsive.[^ch08-61]
-
-You'll see feedback on smart-meter displays, fitness trackers and spending summaries in banking apps. Companies also send "you've saved $X this year" messages, which can be helpful or can be a sales pitch.
+Opower also taught researchers a sharp lesson about trusting early pilot trials. Comparing Opower's first 10 utility sites against the next 101 sites nationwide, Hunt Allcott showed that predictions based on the early pilots substantially overstated later savings, because the utilities and communities that volunteered first had more responsive, environmentally minded residents.[^ch08-61] Smart-meter displays, fitness rings, and banking app summaries all put feedback on your screen.
 
 **How to use this in daily life**
 
-Choose one number that matters to you and look at it regularly: monthly spending on eating out, weekly steps, the electricity meter. Feedback helps most when it points to the task, what to change and how, rather than to you, how good or bad you are.[^ch08-58] "Eating out cost $220 this month; let's swap one meal for cooking at home" works better than "I'm hopeless with money." The same goes for feedback you give children or colleagues.
+Pick one concrete number that matters to you—monthly takeout spend, weekly steps, electric kilowatt-hours—and review it on a fixed schedule using Kluger and DeNisi's task rule:[^ch08-58] translate the score immediately into one physical action ("Takeout hit $220; let's cook pasta on Thursdays") rather than an ego judgment ("I'm hopeless with money"). Use the same task focus when giving feedback to a child or colleague.
 
-The catch is that feedback often misfires. In the big review, more than a third of feedback interventions made performance worse.[^ch08-58] And its effect comes in waves: with the energy reports, people cut back after each report and then slipped back, though repeated reports kept working.[^ch08-60] So build in a regular rhythm, such as a monthly review, rather than relying on one shock.
-
-If a number stings, use the sting to ask "what would I change?" rather than "what does this say about me?"
+Because over a third of feedback interventions backfired in the big review[^ch08-58] and Opower households slid back between early mailings before repeated reports locked in habits,[^ch08-60] rely on a calm monthly check-in rhythm rather than a single shock.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Use these practical filters when an app or bill hands you a personal scorecard:
 
-- **Ask what to change, not how you rank.** Feedback that only tells you your score gives you a feeling, not a plan.
-- **Check the baseline.** "You saved $87 this year" compared with what? A company's choice of comparison can make any number look good.
-- **Expect the slide.** Because effects fade between reports, put the next check in your calendar before the first one wears off.
-- **Be skeptical of pilot results.** Early Opower sites made the program look better than it turned out to be at later sites, because the early adopters were more responsive.[^ch08-61] The same applies to any "our trial showed…" claim about an app or program.
+- **Look for what to change, not a vanity grade.** A dashboard that hands you a score without showing which specific line item to adjust gives you a feeling, not a plan.
+- **Check the comparison baseline.** When an app boasts "You saved $87 this year!", ask compared with what—a seller's chosen baseline can flatter any subscription.
+- **Schedule the next check before the slide starts.** Because effects decay between reports,[^ch08-60] put a recurring first-of-the-month review on your calendar.
+- **Discount glowing pilot claims.** Just as Opower's first 10 volunteer sites looked rosier than the next 101,[^ch08-61] any app advertising "Our pilot users saved 25%!" was tested on its keenest early fans.
 
 **How companies and governments use it**
 
-- **Energy reports.** Utilities sent Opower's home energy reports to more than six million households, one of the largest feedback programs ever studied.[^ch08-60] See also "Keeping Up with the Neighbors," next, and Chapter 16.
-- **Small average effects.** Across energy studies, feedback reduced use by a small amount on average, with very wide variation.[^ch08-59] How often, by what medium and for how long it was given all mattered.
-- **The scale-up lesson.** The Opower comparison between the first 10 sites and the next 101 is a warning for any public program: the places that volunteer first tend to be the most responsive.[^ch08-61]
-- **Spending summaries.** Banking apps and "you've saved $X" messages are common, but we found no published test of their effects. **Illustration:** A bank could, for instance, show spending categories only where it has a product to sell, such as highlighting "travel" next to a travel-insurance offer. That would be feedback serving the seller.
+- **Home energy reports.** Opower's reports reached over six million households and produced savings that decayed by just 10% to 20% a year after mailings stopped.[^ch08-60] See "Keeping Up with the Neighbors" next and Chapter 16.
+- **Modest average savings.** Across energy studies, feedback reduced consumption by a small average amount with wide variation across frequency, medium, and duration.[^ch08-59]
+- **The pilot-to-scale drop.** Comparing Opower's first 10 sites with the next 101 proved that early volunteer sites systematically overstate what a program will achieve across the wider population.[^ch08-61]
+- **Banking spending summaries.** Monthly category charts and "You've saved $X" alerts are widespread, though we found no published trials in our sources testing their effect. **Illustration:** A bank could, for instance, highlight a customer's high travel spending right next to an offer for its travel-insurance or premium credit card, turning feedback into an upsell.
 
-**Try this:** look for feedback that tells you what to change, not just how you rank. And notice whether a company's feedback is really leading up to an upsell.
+**Try this:** next time you check your monthly bank or utility statement, write down one physical change you will make next week (like packing Thursday lunch) instead of just staring at the total.
 
 *How sure are we?* Large real-world studies find that feedback changes behavior, but the average effects are small and backfires are common.
 
 ## Keeping Up with the Neighbors
 <!-- CHO-17 -->
 
-Your energy bill has a new chart. It shows your usage, your neighbors' average, and the "efficient neighbors" at the bottom. You're above average. You feel a little sheepish and turn down the heating. But what if you'd been below average?
+Your energy bill arrives with a bar chart comparing your electricity use against "All Neighbors" and "Efficient Neighbors." You are 25% above average, feel a pinch of sheepishness, and turn down the thermostat. What if the chart had shown you were 25% *below* your neighbors' average?
 
-Social comparison feedback tells you how your behavior compares with that of people like you. It can push high users down. But it can also pull low users up, and comparisons with people far ahead can discourage. *Researchers call this social comparison feedback,* and the unwanted pull toward the average is known as the boomerang effect.
+Social comparison feedback shows how your behavior stacks up against peers like you. It nudges heavy users down—yet left alone, it can pull thrifty low users *up* toward the middle, and comparisons against peers who are miles ahead can demoralize people into quitting. *Researchers call this social comparison feedback*, and the upward drift among people already doing better than average is known as the *boomerang effect*.
 
-In the classic study, Schultz and colleagues gave households feedback on their energy use compared with their neighborhood's average.[^ch08-62] Households that used more than average cut back. But households that used less than average started using more, drifting up toward the norm.[^ch08-62] When the researchers added a simple sign of approval or disapproval, such as a smiley face for low users, the boomerang disappeared.[^ch08-62]
+In the classic field experiment, P. Wesley Schultz and colleagues placed door hangers on California homes showing each household's weekly electricity use alongside their neighborhood's average.[^ch08-62] High-using households cut back. Low-using households, however, did the opposite—they started using *more* electricity, drifting up toward the neighborhood average! When the researchers added a simple injunctive cue beside the numbers—a smiley face for low users and a frowning face for high users—that boomerang completely disappeared.[^ch08-62]
 
-This idea became the basis of Opower's reports, which reached more than six million households and produced effects that lasted after the reports stopped, decaying by 10–20 percent per year.[^ch08-60] But as we just saw, the early sites made the program look better than it was on average, partly because early adopters were more environmentally minded and more responsive.[^ch08-61]
+Pairing neighbor comparisons with an approval signal became the foundation of Opower's reports across more than six million households, generating savings that lasted after mailings stopped and decayed by just 10% to 20% per year[^ch08-60]—though as we just saw, the environmentally minded early utility sites looked stronger than the broader rollout across later sites.[^ch08-61]
 
-Comparisons can also backfire badly. In a field experiment on retirement savings, Beshears and colleagues told low-saving employees how many similar co-workers were saving.[^ch08-63] Among some employees who weren't yet saving, the information decreased savings, and showing higher peer savings rates also decreased savings.[^ch08-63] Discouragement seemed to be the reason: when you learn you are far behind, giving up can feel easier than catching up.[^ch08-63]
-
-You'll see social comparison on energy bills, in fitness-app leaderboards and in badges like "top 10% of runners."
+Peer comparisons can also backfire through discouragement. In a field experiment on retirement savings, John Beshears and colleagues sent low-saving employees a quick-enrollment form that told a randomly chosen subset how many of their same-age co-workers were already saving in the plan.[^ch08-63] Among employees who weren't yet enrolled, seeing peer savings information actually *decreased* savings, and showing higher peer savings rates drove enrollment down further.[^ch08-63] Learning that your peers are already far ahead can make giving up feel easier than catching up.[^ch08-63] Utility bill charts, fitness-app leaderboards, and "Top 10% of runners" badges all pull on peer comparisons.
 
 **How to use this in daily life**
 
-Comparisons can motivate, provided they come with a clear signal of what's good. In the classic study, households that used less energy than average drifted up toward the norm, until a simple smiley face of approval stopped the backfire.[^ch08-62] So if you share how a household, class or team compares, pair it with praise for whoever is doing well, not just the average. Comparing yourself with people similar to you, such as a neighbor with the same size house, is more useful than comparing with everyone.
+Whenever you share how a household, class, or team compares against an average, pair the numbers with explicit praise for those already doing well—the exact smiley-face fix that stopped low-energy households from drifting upward in Schultz's trial.[^ch08-62]
 
-The catch is discouragement. When low-saving employees learned how many similar co-workers were saving, some who weren't yet saving saved less, and showing higher peer savings rates also reduced savings.[^ch08-63] A comparison that makes someone feel hopelessly behind can make them give up. Chapter 7's "The Backfire of 'Average'" covers this side in more detail.
-
-The small jolt of sheepishness when you see you're above average is the effect at work. The relief when you're below it can work against you.
+Watch out for the discouragement trap at the bottom of the ladder. Because showing non-savers high co-worker savings rates reduced their retirement sign-ups in Beshears's trial,[^ch08-63] never hit a beginner with a leaderboard full of veterans (Chapter 7's "The Backfire of 'Average'" explores norm backfires further). When you are starting from behind, compare yourself strictly against *your own number from last month*.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Keep these practical habits in mind whenever a bill or app compares you with the crowd:
 
-- **Check whether the comparison group is really like you.** A bigger household, a different climate or a different income makes the comparison meaningless.
-- **Don't take "below average" as permission.** If you're already doing well, the average is not a target to drift up to.
-- **Set your own target when you're far behind.** If a comparison makes you want to give up, ignore it and aim for a step you can manage.
-- **Ask who chose the comparison.** A company or app picks the group you're compared with. Different groups can make the same behavior look good or bad.
+- **Check whether the peer group actually matches your life.** A neighbor comparison means little if four people work from home in your house while the neighbors sit in offices all day.
+- **Never treat "below average" as a reason to coast.** If you are already doing better than the norm, hold your own standard rather than drifting up to the middle.[^ch08-62]
+- **Switch off leaderboards when they discourage you.** If a peer benchmark makes catching up look hopeless, hide the peer chart and aim for one small personal step.[^ch08-63]
+- **Ask who selected the peer group.** An app or seller chooses which comparison bucket to show you, and a different bucket can make the exact same behavior look thrifty or stingy.
 
 **How companies and governments use it**
 
-Comparison reports are one of the most studied behavioral programs, and one of the clearest examples of a real but small effect.
+- **Utility reports at scale.** Across two large field experiments, peer-comparison energy reports cut household energy use by 1.2% to 2.1%,[^ch08-x11] and Opower's six-million-household program produced savings decaying by only 10% to 20% a year after reports ended.[^ch08-60] A 1% to 2% cut across millions of homes adds up to substantial energy savings.
+- **Early-site overstatement.** Opower's first 10 volunteer sites overstated how well the reports performed across the next 101 sites because early adopters were greener and more responsive.[^ch08-61]
+- **Workplace pension backfires.** Beshears's retirement trial warns employers that mailing high peer-saving rates to non-savers can actively reduce their enrollment.[^ch08-63]
+- **App leaderboards and badges.** Fitness leaderboards and "Top 10%" badges use the same mechanism, though we found no published trials in our sources testing their commercial effect.
+- **Connections across the book.** How social norms work in reviews and "most popular" tags is covered in Chapter 7 and in "The Brain's 'You're Out of Step' Signal" in Chapter 16.
 
-- **Energy reports at scale.** In two large field experiments, peer-comparison energy reports cut household energy use by 1.2% to 2.1%.[^ch08-x11] Opower's reports reached more than six million households, and the effects decayed by only 10–20 percent a year after the reports stopped.[^ch08-60] A small percentage across millions of homes can still matter.
-- **Smaller than the first results suggested.** The early Opower sites overstated how well the program worked later, partly because early adopters were more environmentally minded and more responsive.[^ch08-61]
-- **Workplace pensions.** The savings study above is a warning for employers: peer information about retirement saving reduced savings for some of the people it was meant to help.[^ch08-63]
-- **Apps and badges.** Fitness leaderboards and "top 10%" badges use the same comparison, but we found no published test of their effects in commerce.
-- **Related.** How the same social pull shows up in reviews and "most popular" labels is covered in Chapter 7 and in "The Brain's 'You're Out of Step' Signal" in Chapter 16.
-
-**Try this:** ask whether the comparison group is really like you. If a comparison makes you feel hopelessly behind, ignore it and set your own target instead.
+**Try this:** next time a bill or app compares you with "people like you," cover the neighbor bar with your thumb and check only whether your own usage improved over your own number from last month.
 
 *How sure are we?* Large real-world studies find that peer comparison changes behavior on average, but with real risks of backfiring for some people. The energy-report evidence comes from very large field experiments.
 
 ## The Takeaways
 
-- **Doing nothing is a choice someone else made.** Defaults are among the most powerful tools in this book. Check every pre-ticked box, and treat the default as the seller's suggestion.
-- **Effort is a lever, and it can be pulled against you.** Small hassles stop people claiming what they're owed, and deliberate sludge keeps them paying for what they no longer want. Find the exit before you walk in.
-- **What you see is what you weigh.** Hidden fees, the top of the list, the end of the menu and the chocolate by the till all get more or less attention than they deserve. Compare all-in prices and scroll past the first screen.
-- **Grouping and ordering are never neutral.** How options are sorted and split shapes what you pick. Decide what you want before you look at the menu.
-- **You can design for yourself.** Reminders, specific if-then plans and soft commitments help good intentions survive a busy week, though the effects are usually modest.
-- **Mirrors can mislead.** Feedback and comparisons help on average, but they can backfire, especially when they make you feel hopelessly behind.
-- **Real-world nudges are smaller than the headlines.** Published nudge results are often much larger than what happens when the same ideas are rolled out at scale. Be skeptical of any design trick sold as a miracle.
+- **Doing nothing is a choice somebody else pre-selected.** Defaults are among the strongest structural levers in this book; scan every screen for pre-checked boxes and treat a default as the seller's suggestion.
+- **Effort is a lever that can be pulled for you or against you.** Small form hassles block families from claiming college and food aid, while deliberate commercial sludge traps subscribers on the way out. Check the exit before you walk in.
+- **What stands on the front tag gets overweighed.** Hidden checkout fees, the top slot on a search page, the first glass in a tasting, and the chocolate bar at arm's reach by the register all grab more or less weight than they deserve. Click through to the all-in price and re-sort every list by what you care about.
+- **Grouping and ordering are never neutral.** How options are sorted and divided shapes what you pick; decide your own split before looking at the menu.
+- **You can design the setting for your own future self.** Well-timed reminders naming a concrete reward, specific when-then plans with an exact hour, soft commitments, and strict temptation bundles help good intentions survive a busy week.
+- **Mirrors and neighbor charts can backfire.** Feedback and peer comparisons help on average when they point to a specific task adjustment, yet over a third of feedback interventions backfire when they sting your ego or make you feel hopelessly behind.
+- **Real-world nudges at scale are much smaller than the headlines.** Published journal results average 8.7 percentage points against 1.4 percentage points in government nudge-unit rollouts. Fix real prices and paperwork hurdles rather than counting on a clever phrase.
 
 ### Shopping smarter: a checklist
 
-Before you click "buy" or "sign up," run through these questions:
+Before you click "Buy" or "Sign Up," run through these questions:
 
-- Is anything already ticked? Would I have chosen it myself?
-- Do I know how to cancel, and is it as easy as joining?
-- Have I gone to the final checkout page to see the full price, taxes and fees included?
-- Did I look past the first few results, or re-sort them by what I care about?
-- Am I splitting my choices evenly just because of how the options are grouped?
-- Is this "reminder" email information I need, or an ad?
-- If I'm committing money to a goal, is the penalty one I'll actually respect?
-- Is this comparison with "people like me" fair, and is it helping or just making me feel bad?
-- Have I set a calendar reminder for the trial end or renewal date?
+- Did any box, tier, or add-on start pre-checked—and would I have picked it on a blank form?
+- Do I know how to cancel, and does leaving take as few clicks as joining?
+- Have I clicked all the way to the final checkout page to see the full price with taxes and mandatory fees included?
+- Did I re-sort the results by my own criteria and look past the top few listings?
+- Am I dividing my money or picks evenly just because of how the seller grouped the categories?
+- Did I set this reminder for myself, or is a store notification pulling me back to buy?
+- If I am locking money into a commitment contract or annual membership, who keeps the cash if my willpower slips?
+- Is this comparison with "neighbors like you" fair—and is it pointing to a concrete fix or just discouraging me?
+- Have I set a calendar alarm with an exact date and hour two days before the trial or renewal expires?
 
 [^ch08-1]: Smith, N. C., Goldstein, D. G., & Johnson, E. J. (2013). Choice without Awareness: Ethical and Policy Implications of Defaults. Journal of Public Policy & Marketing, 32(2), 159–172. https://doi.org/10.1509/jppm.10.114
 [^ch08-2]: Jachimowicz, J. M., Duncan, S., Weber, E. U., & Johnson, E. J. (2019). When and why defaults influence decisions: a meta-analysis of default effects. Behavioural Public Policy, 3(02), 159–186. https://doi.org/10.1017/bpp.2018.43

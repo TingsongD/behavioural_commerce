@@ -14,7 +14,7 @@ Everything needed to turn the verified catalog into a consumer book.
 | [`READINESS.md`](READINESS.md) | Each entry's status (fact-check or thin) and how many items are open | No. It's generated |
 | [`metadata.yaml`](metadata.yaml) | Title, subtitle and author used by the exports | Yes |
 
-## The ebook: *The Price in Your Head*
+## The ebook: *You Thought It Was Your Idea*
 
 The publishable ebook is assembled from the chapter drafts by `python3 scripts/build_ebook.py`, into `book/ebook/build/`:
 - the EPUB 3 file for Kindle, Apple Books, Google Play, Kobo and aggregators
@@ -47,7 +47,7 @@ To work in Word or Google Docs instead, open `build/manuscript.docx`, or import 
 
 ## Current state (2026-11-12)
 
-**The ebook *The Price in Your Head* by Tingsong Dai is fully drafted (review edition).**
+**The ebook *You Thought It Was Your Idea* by Tingsong Dai is fully drafted (review edition).**
 
 - **Contents:** an introduction, 17 chapters in 9 parts, a conclusion, and three appendices: how the evidence was checked; persuasion, ethics and the law; glossary.
 - **Size:** about 297,000 words of prose covering all 316 effects. The EPUB is 1.0 MB.

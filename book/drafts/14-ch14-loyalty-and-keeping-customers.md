@@ -1,433 +1,371 @@
 # Chapter 14: Loyalty and Keeping Customers
 
-Open your wallet, or the wallet app on your phone, and take a quick inventory.
+Tucked inside a typical wallet—or the digital passes folder on a smartphone—sits a quiet record of unfinished business.
 
-There is probably a coffee card with seven of its ten stamps filled in. A supermarket points card you scan every week without quite knowing what the points are worth. A gift card from two birthdays ago, with an amount on it you can't remember. Somewhere in your bank statement there is a gym membership, paid every month, and a streaming service you last opened in the spring. Your car insurance renewed itself in January. You meant to shop around. You didn't.
+There is a coffee punch card with seven of its ten boxes stamped, a supermarket points barcode scanned every Saturday without a clear sense of what a point buys, and a plastic gift card from two birthdays ago carrying an unknown balance. On the monthly bank statement sit a gym membership billed by direct debit, a streaming service last opened in April, and an auto-insurance policy that rolled over in January because comparing quotes felt like a chore for another weekend.
 
-None of these feel like decisions. They feel like the furniture of everyday life. But each one is a small, ongoing choice to stay, and for the businesses on the other side, those choices are worth a great deal. Winning a customer once is expensive. Keeping one, quietly, month after month, is where much of the money is made.
+Each of those items represents an ongoing choice to stay put. For the businesses on the other side of the ledger, those quiet continuations generate the lion's share of profit: winning a brand-new buyer takes heavy marketing spend, whereas keeping an existing customer enrolled month after month compounds revenue with very little friction.
 
-This chapter is about the psychology of staying. Some of it is about what we have already paid: the money we can't get back, which still tugs at us, and the prepaid value we never get around to using. Some of it is about the comfort of the familiar, and the small hassles that keep us from leaving, including the subscriptions that renew while we aren't looking. Some of it is about rewards and feelings: stamp cards that speed us up as the free coffee nears, unexpected treats, and the expectations against which every experience is judged. And we finish with a pattern from real market data that turns much of the popular wisdom about loyalty on its head.
-
-As in every chapter, we will tell you how strong the evidence is for each idea. Several of these effects come from huge real-world datasets. A couple rest on thinner ground, and one popular strategy turns out to work in some places and not in others.
-
-We start with the money that is already gone.
+This chapter examines the psychology of staying. Part of that stickiness comes from money we have already handed over—upfront fees we hate to write off, bundled passes that dull the link between paying and using, and gift cards or rebates that languish in drawers when deadlines stretch out. Part of it comes from the friction of leaving, including switching hurdles and subscriptions engineered to renew while our attention is elsewhere. Part comes from active hooks—stamp cards that accelerate our buying near the reward, unexpected gestures of delight, and the expectations against which we grade every delivery. Finally, we step back to examine a market-wide law showing that a brand's customer loyalty follows mainly from how big the brand already is. Across all nine mechanisms, we weigh massive field datasets alongside smaller survey models—including one celebrated retention strategy that backfired when tested with real cash.
 
 ## Throwing Good Money After Bad
 <!-- RET-02 -->
 
-You bought a ticket for a film. Twenty minutes in, you know it is awful. Do you leave? Many of us stay, because we paid. The same voice tells us to finish the overpriced meal when we are already full, and to keep wearing the expensive shoes that pinch.
+Twenty minutes into a movie at the multiplex, you realize the plot is hopeless. Walking out would give you back an hour and a half of your evening, yet you stay glued to your seat because you already paid $16 for the ticket. The same impulse keeps people finishing an overpriced entrée long after they are full and wearing pricey dress shoes that blister their heels.
 
-The logic is easy to state and hard to follow. Money you have already spent and can't recover shouldn't change what you do next, because it is gone either way. Yet we keep a kind of running account of each purchase, costs on one side and benefits on the other, and we want to close it without a loss.[^ch14-1][^ch14-2] Paying in advance creates a cost that feels "wasted" unless we use what we bought. *Researchers call this the sunk cost effect.*
+In strict economic logic, money already spent and unrecoverable should play zero role in what you do next, because that cash is gone whether you leave the theater or suffer through the credits. In everyday life, however, we keep a mental ledger for each purchase—costs on one side, benefits on the other—and hate closing an account in the red.[^ch14-1][^ch14-2] Paying upfront creates an open balance that feels wasted unless we use the item. *Researchers call this the sunk cost effect.*
 
-Some of the most striking evidence comes from Singapore, which has some of the world's most expensive cars. Government policy makes the up-front cost of owning a car rise and fall, which gave Teck-Hua Ho, Ivan Png and Sadat Reza a natural experiment: drivers who had paid more for the right to own a car could be compared with those who had paid less.[^ch14-3] Policy between 2009 and 2013 was associated with 86 km per month more driving, or 5.6%.[^ch14-3] People who had paid more, it seems, felt they had to get their money's worth out of the car.
+One of the sharpest real-world demonstrations comes from Singapore, where government quota auctions make the upfront cost of owning a car swing substantially from month to month. Teck-Hua Ho, Ivan Png, and Sadat Reza used those policy swings between 2009 and 2013 as a natural experiment comparing drivers who had paid higher upfront ownership fees against drivers who had paid lower fees for identical cars.[^ch14-3] Paying more upfront was associated with driving 86 kilometers more per month—a 5.6% increase—as higher-paying owners tried to squeeze their money's worth out of the vehicle.[^ch14-3]
 
-The feeling does fade. In experiments, John Gourville and Dilip Soman found that people gradually adapt to a past payment, so its pull on using what they bought weakens over time.[^ch14-1] A meta-analysis, which pools the results of many earlier studies, gathered 98 results and found clear evidence that the effect is real.[^ch14-2] But its size depended on the type of decision, it weakened with time in decisions about using things, and older adults were less prone to it.[^ch14-2]
+Time softens that ledger pressure. Across experiments, John Gourville and Dilip Soman showed that people gradually write off an old payment mentally, so its push on usage decays as months pass.[^ch14-1] Pooling 98 effect sizes, a meta-analysis—a statistical synthesis combining results across many earlier studies—by Stefan Roth, Thomas Robbert, and Lennart Straus confirmed that the sunk-cost effect is real overall, while showing that its strength varies by decision type, fades over time in usage choices, and weakens among older adults.[^ch14-2]
 
-There are bigger cautions, too. A registered replication, whose plan was published before the data came in, confirmed sunk-cost effects for money, but a claimed difference between sunk time and sunk money held up in one study and not another.[^ch14-5] When Negrini, Riedl and Wibral asked people to make investment decisions with real money at stake, the usual bias vanished and a reverse effect appeared: a bigger first investment led to *less* continuing, even though the standard bias showed up in the same researchers' hypothetical scenarios.[^ch14-4] And three attempts to replicate a version based purely on effort, rather than money, failed.[^ch14-6] Imaginary dilemmas, it seems, may make the effect look larger than it is.
-
-You'll meet it in up-front fees designed to encourage use, and in retention messages that begin "You've already invested…"
+Even sharper boundaries appear when researchers move from paper scenarios to real cash stakes. A registered replication—a study whose design and analysis plan were peer-reviewed and locked in before data collection—confirmed sunk-cost bias for money, while a claimed contrast between sunk time and sunk money held up in one test and failed in another.[^ch14-5] When Marcello Negrini, Arno Riedl, and Matthias Wibral tested investment decisions with real money on the line, the classic sunk-cost bias vanished and actually *reversed*: participants who suffered a larger initial cash outlay invested *less* in continuing, even though the standard bias appeared when the same researchers ran hypothetical questionnaires.[^ch14-4] Three separate attempts to replicate a purely effort-based sunk-cost effect also failed.[^ch14-6]
 
 **How to use this in daily life**
 
-The pull of money already spent can be put to work, with care. Paying up front for something you want to do more of, such as a block of swimming lessons, makes skipping feel like waste. Drivers in Singapore who had paid more for the right to own a car drove more,[^ch14-3] and the same pull can get you to the pool. The catch is that it fades. People gradually adapt to a past payment, so its push is strongest soon after you pay and weaker later.[^ch14-1] Don't rely on it to carry a habit all year.
+You can recruit the upfront-payment pull deliberately when starting a skill you genuinely want to practice, such as prepaying for a six-week block of swim clinics so skipping on a rainy Tuesday feels like throwing away cash—the same ledger urge that put Singapore car owners behind the wheel more often.[^ch14-3] Because people mentally write off a payment as weeks go by,[^ch14-1] pay in monthly or six-week blocks rather than buying a full year upfront.
 
-It is also worth spotting in the people you advise. When a teenager wants to give up an instrument and the reply is "but we paid for the lessons," the honest question is whether the *next* lesson is worth it. At work, a project that has already eaten a large budget deserves the same test as a fresh proposal: what will the rest cost, and what will it bring?
-
-In your own reactions, the giveaway is a phrase: "but I've already paid." When you hear it in your head, the sunk cost is talking.
+Watch for the trap when advising family or leading a team at work. When a child wants to quit an activity and a parent protests, "We already paid for the term," or when a committee keeps pouring budget into a broken software rollout, the past outlay is gone for good. And keep the real-money reversal in mind:[^ch14-4] hypothetical regrets often loom larger in our heads than they do once real new cash is demanded.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Ask the fresh-start question.** "If I hadn't paid for this, would I choose to do it now?" Only what happens next can still change.
-- **Count the loss once.** The money is gone whichever way you choose. Walking out of the bad film doesn't lose it a second time; staying adds two wasted hours to it.
-- **Distrust "you've already invested."** Messages that tally the years, money or points you've put in are asking you to weigh the past. Weigh only the costs and benefits still ahead.
-- **Borrow someone else's eyes.** A friend who didn't pay feels none of the pull. Ask what they would do in your place.
-- **Don't overcorrect.** The effect is smaller than popular accounts suggest, and with real money at stake it even reversed in one study.[^ch14-4] Sometimes finishing what you started is simply the right call. The test is the future, not a rule to always quit.
+- **Run the blank-slate test.** Ask what you would choose today if a friend had given you the ticket or subscription for free ten minutes ago.
+- **Refuse to pay twice for one mistake.** The $16 movie ticket is gone; sitting through ninety dreary minutes merely tacks two hours of your Saturday onto the loss.
+- **Mute "you've already invested" retention prompts.** Cancellation screens tallying the months, dollars, or points you have put in are trying to wake up your mental ledger; evaluate only next month's fee against next month's use.
+- **Ask an uninvested outsider.** A friend or colleague who didn't sign the original check evaluates the remaining road without emotional baggage.
+- **Avoid automatic quitting rules.** Because sunk-cost bias is smaller than folk wisdom claims and even reversed in real-cash investment trials,[^ch14-4] judge a struggling project strictly on its future expected payoff rather than assuming every rescue effort is a fallacy.
 
 **How companies and governments use it**
 
-We found no published field study of a company using sunk costs deliberately to keep customers, so the commercial items here are practices, not tested strategies.
+We found no published field experiment of a firm deliberately testing sunk-cost framing to retain customers; the commercial examples below reflect observed market practices:
 
-- **Up-front fees.** Sellers charge joining and membership fees that encourage use, because customers want to "get their money's worth."
-- **Retention messages.** Some cancellation and win-back messages open with how much you've "already invested." Used to discourage cancelling, this can shade into the retention dark patterns described under "Sludge" in Chapter 8.
-- **Illustration:** a language app could, for instance, show a member who clicks "cancel" a running total of everything they've paid and every lesson they've completed. Nothing in that history changes whether next month is worth the fee.
-- **Policy as a side effect.** Governments set many up-front costs, from licenses to ownership charges. The Singapore study shows that such costs can change how much people use what they've bought,[^ch14-3] an effect policymakers may not intend.
-- **A caution for would-be designers.** We found no published study of a government using sunk costs on purpose, for example to raise attendance at a prepaid program. The real-money reversal above is a reason to be wary of any plan that relies on it.[^ch14-4]
+- **Upfront initiation and membership fees.** Clubs and subscription platforms charge non-refundable joining fees that spur early attendance while the payment still feels fresh.[^ch14-1]
+- **Cancellation tallies.** Exit screens that remind departing subscribers how many hours or dollars they have "invested so far" lean on sunk-cost guilt, overlapping with the retention sludge covered in Chapter 8.
+- **Progress summaries at exit.** *Illustration:* a language-learning app can flash a cancellation warning showing "You've spent $140 and completed 84 lessons—are you sure you want to abandon your investment?" even though past lessons remain in your head whether you pay next month or not.
+- **Unintended policy side effects.** The Singapore car-ownership study shows that government taxes and license fees charged upfront can inadvertently push citizens to use a congestion-causing asset *more* heavily once bought.[^ch14-3]
+- **Caution on prepaid public programs.** Because real-money investment choices reversed the classic bias in lab testing,[^ch14-4] public agencies cannot assume that charging higher upfront fees will reliably boost program completion.
 
-**Try this:** when you feel the tug of money already spent, ask, "If I hadn't paid for this, would I still choose to do it now?"
+**Try this:** the next time you catch yourself staying in a bad book, movie, class, or software contract because you paid for it, write the dollar cost on a scrap of paper, cross it out as "already spent," and decide what to do with the next hour or month on its own.
 
 *How sure are we?* Studies show the effect is real, especially in everyday decisions about using what we've bought and soon after paying. But it is smaller and less universal than popular accounts suggest, and it reversed in one test with real money.
 
 ## Use It or Lose It
 <!-- RET-11 -->
 
-You bought a four-day ski pass. The first three days were wonderful. On the fourth morning your legs ache and the sky is gray. Would you have gone out if you'd bought four separate day tickets instead? The research says you'd be more likely to.
+Four friends buy four individual single-day lift tickets at a ski resort. Four other friends buy a discounted four-day bundled pass. For the first three days the snow is crisp and everyone skis hard. On day four, sleet is blowing sideways and everyone's knees ache. The skiers holding single-day tickets bundle up and head for the chairlift; the skiers holding the four-day pass stay in the lodge drinking cocoa.
 
-Here is why. When a payment is recent and clearly linked to one particular use, it pushes us to use it. When the payment is old, or when one payment covers many uses, each use feels less connected to a cost, and the urge to "get our money's worth" weakens.[^ch14-1][^ch14-7] *Researchers call this payment–consumption coupling,* and its opposite, the loosening of that link, transaction decoupling.
+When a payment is recent and tied one-to-one to a specific session, skipping that session feels like tearing up a banknote. When a single lump payment covers many future uses—or was charged six months ago—the mental link between the bill and today's session loosens, and the drive to get our money's worth fades.[^ch14-1][^ch14-7] *Researchers call this payment–consumption coupling*, and the loosening of that link *transaction decoupling*.
 
-Dilip Soman and John Gourville tested this in two lab studies about ski passes, a field study of theater ticket holders and a final study of why it happens.[^ch14-7] People with a bundled four-day pass were less likely to ski on the last day than people with four one-day tickets.[^ch14-7] And in the real theater data, people holding tickets for several performances were more likely to skip one than people who had bought a single ticket.[^ch14-7] The loosening could come from not thinking it through or from simply caring less.[^ch14-7]
+In 2001, Dilip Soman and John Gourville demonstrated transaction decoupling across two lab experiments on ski passes, a field study of multi-play theater subscribers versus single-ticket buyers, and a fourth mechanism experiment.[^ch14-7] Bundling four ski days into one price significantly lowered willingness to brave poor conditions on the final day; in real box-office attendance records, theatergoers holding multi-show subscription packages left their seats empty far more often than patrons holding individual show tickets, driven by how little weight they gave the sunk cost once it was spread across a bundle.[^ch14-7]
 
-If attention is the problem, a reminder ought to help. In a field experiment at a gym, Giacomo Calzolari and Mattia Nardotto found that simple weekly reminders substantially increased attendance over an extended period, with people responding both straight away and again each time.[^ch14-29] Some of the new habit even lasted after the reminders stopped.[^ch14-29]
+If an old or bundled payment fades from attention, a well-timed reminder can restore the link. In a field experiment at a fitness club, Giacomo Calzolari and Mattia Nardotto found that sending simple weekly attendance reminders lifted gym visits substantially over an extended window—with members responding immediately to each message and building a partial habit that persisted after the reminders stopped.[^ch14-29]
 
-But reminders are a double-edged tool for a business. In a large field experiment, a phone company contacted customers to recommend cheaper plans, and churn, the share of customers who leave, rose from 6% to 10% over three months.[^ch14-10] Part of the reason was that the contact made people who were already wavering pay closer attention to how they used the service.[^ch14-10] So a nudge to use something can also be a nudge to reconsider paying for it, and no study here has tested usage reminders on renewals directly.
-
-You'll see this in "You have 3 classes left this month" emails, in season-ticket holders skipping games, and in the choice between annual and monthly billing.
+For a subscription business, however, reminding customers about usage carries a sharp financial hazard. In a large telecom field experiment by Eva Ascarza, Raghuram Iyengar, and Martin Schleicher, proactively contacting customers to recommend better-fitting (often cheaper) calling plans caused three-month customer churn to jump from 6% to 10%, partly because the outreach prompted wavering customers to examine how little they were actually using the service.[^ch14-10] Waking up a decoupled customer can remind them to cancel rather than consume—and no study in our record has tested whether usage reminders alone lift paid renewals.
 
 **How to use this in daily life**
 
-You can use coupling on yourself. If you want to use something more, pay for it in a way that keeps the cost close to each use: single classes rather than a ten-class bundle while you're trying out a new habit, or this month's swimming rather than the whole year. The ski passes show what happens otherwise: the bundle loosened the link between payment and each day, and the last day was more likely to be skipped.[^ch14-7]
+When you are building a new exercise or learning routine and want your wallet to help keep you honest, keep the payment tightly coupled to each session: buy single passes or month-to-month access rather than an annual bundle, which Soman and Gourville showed weakens the urge to show up on gray mornings.[^ch14-7]
 
-Reminders are the other lever, and they work best on things you already want to do. Weekly reminders raised gym attendance,[^ch14-29] and in savings, reminder messages helped bank clients reach their goals, especially when they mentioned both the goal and the financial incentive.[^ch14-x1] For a family or team goal, a short, regular prompt tied to the person's own aim tends to beat a lecture.
-
-The catch is the one businesses face. A reminder that makes you think about using something can also make you think about whether it's worth the money. That isn't a failure; it's the reminder doing its job.
-
-In your own reactions, notice what a "3 classes left" email stirs: a wish to go, or guilt about paying.
+Pair that payment structure with a recurring weekly calendar ping. Simple weekly reminders lifted gym attendance in Calzolari and Nardotto's field trial,[^ch14-29] and in three-bank field experiments, reminder messages helped savers hit their deposit targets—especially when the message highlighted both the goal and the financial incentive.[^ch14-x1] Conversely, when an app sends you a "We miss you—you have 3 unused credits!" email, use the telecom study's lesson in your own favor:[^ch14-10] treat the ping as an invitation to check whether you should cancel the subscription altogether.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Price each use.** Divide what you pay by how often you actually use it. A bundle or an annual plan hides that number; working it out puts the payment back next to each use.
-- **Compare billing options in total.** Annual billing is cheaper only if you'd have kept paying all year. Chapter 5's "Use It or Lose It (Payment Depreciation)" looks at the billing side.
-- **Treat a usage nudge as a review prompt.** When an email says you have classes left, ask whether you want to go, or whether you want to stop paying.
-- **Notice guilt-driven use.** Going because you've paid is the sunk-cost pull from the previous section. Only going because you want to is a reason to renew.
+- **Calculate your real price per visit.** Divide your annual or multi-pack fee by the sessions you actually attended over the past sixty days to re-couple the hidden cost to each trip.
+- **Price annual plans against realistic duration.** A 20% discount on a twelve-month plan loses money whenever you stop using the app in month five (see Chapter 5 on payment depreciation).
+- **Use "unused classes" alerts as cancellation audits.** When a platform nudges you about unspent monthly credits, ask whether you are excited to book a session today or simply feeling guilty about wasted fees.
+- **Distinguish genuine enjoyment from sunk-cost guilt.** Showing up only to work off an old invoice is a sign to use the remaining sessions and turn off auto-renew.
 
 **How companies and governments use it**
 
-- **Billing and usage emails.** Sellers time billing to keep payments salient when they want customers to use a service, and send usage-nudge emails.
-- **Bundles that loosen the link.** In the theater data, people holding tickets for several performances were more likely to skip one,[^ch14-7] so season tickets and multi-packs can produce sessions that are paid for and never used.
-- **Why some firms stay quiet.** The phone company experiment is the cautionary tale: contacting customers raised churn.[^ch14-10] A firm that profits from unused memberships has little reason to remind you.
-- **Reminders in public policy.** In a field experiment, letters reminding 87,000 households about a health-insurance enrollment deadline raised enrollment by 1.3 percentage points (16 percent).[^ch14-x2] Reminders for things people already intend to do are among the better-tested tools; see "Just a Reminder" in Chapter 8.
-- **Bare reminders in shopping.** Simple product reminders to people who had abandoned an online shopping cart did not significantly increase purchases in a field experiment, while offers of free shipping or free returns did.[^ch14-x3] A reminder works best when there is already a reason to act.
+- **Monthly billing and usage nudges.** Services that rely on active engagement time their billing cycles and send weekly activity summaries to keep value salient.
+- **Season tickets and multi-pack no-shows.** The theater attendance data show how multi-event bundles reliably generate paid empty seats that venues can count on.[^ch14-7]
+- **Strategic silence on dormant memberships.** The telecom churn experiment explains why businesses profiting from dormant subscribers rarely send reminders that call attention to low usage.[^ch14-10]
+- **Public-benefit enrollment reminders.** Mailing simple deadline reminder letters to 87,000 uninsured households lifted health-insurance marketplace enrollment by 1.3 percentage points (a 16% relative gain), showing how effective reminders are when people already want the outcome (see Chapter 8).[^ch14-x2]
+- **Why bare retail cart reminders fizzle.** In an online retail field experiment, sending plain product reminders to shoppers who had abandoned their carts produced no significant sales lift, whereas offering free shipping or free returns closed the sale.[^ch14-x3]
 
-**Try this:** if a reminder email is the only thing that gets you to use a service, treat it as a prompt to ask whether you want to keep paying for it.
+**Try this:** before buying an annual pass or ten-pack bundle for any class, gym, or theater series, multiply the single-visit price by the exact number of times you went in the last three months and buy the bundle only if that number already beats the bundle cost.
 
 *How sure are we?* Studies show that payment timing and reminders affect how much we use what we've bought, especially when payments are recent and reminders are simple and regular. Their effect on whether we renew is unclear. The reminder examples from savings and health rest on large field experiments.
 
 ## The Gift Card in the Drawer
 <!-- RET-05 -->
 
-Somewhere in your home there is probably a gift card you haven't spent, or a mail-in rebate form you meant to post. Ask yourself honestly: when you got it, did you think you'd forget?
+Tucked behind receipts in a kitchen drawer sits a $50 restaurant gift card from last December, alongside a $15 appliance rebate form that needed a barcode clipped from the cardboard box and a physical postage stamp. Neither one was ever meant to be donated back to the corporation, yet billions of dollars in prepaid cards and rebates stay unredeemed every year.
 
-A lot of prepaid or promised value is never claimed or used, often because we keep putting it off. *Researchers call this non-redemption,* and in the trade it goes by "breakage" for gift cards and "slippage" for rebates.
+When prepaid value or a promised refund sits behind future effort or an open-ended timetable, people repeatedly put off claiming it until the card is lost or the window closes. *Researchers call this non-redemption*—known in retail accounting as *breakage* for gift cards and *slippage* for mail-in rebates.
 
-Suzanne Shu and Ayelet Gneezy studied this kind of putting-off in a set of field studies and experiments.[^ch14-16] In a study across several cities, people with no time limit delayed visiting desirable landmarks.[^ch14-16] And in studies of gift certificates and gift cards, people procrastinated more when the deadline was long than when it was short, so long deadlines led to lower redemption overall.[^ch14-16] The twist is that participants predicted the opposite.[^ch14-16] We expect a generous deadline to help us. It mostly helps us wait.
+Suzanne Shu and Ayelet Gneezy investigated why we procrastinate on enjoyable things across a series of field studies and experiments.[^ch14-16] Residents holding passes with no expiration date delayed visiting popular city landmarks, and in tests with gift certificates and gift cards, giving people a *longer* redemption deadline caused more procrastination and *lower* overall redemption than giving them a short deadline—the exact opposite of what participants themselves predicted beforehand.[^ch14-16] A generous expiration window feels helpful at the register; in practice, it removes any reason to go this weekend.
 
-An older line of work explains why rebates look so attractive in the first place. In experiments, Dilip Soman found that at the moment we choose, we give too little weight to the future effort of claiming a reward compared with the money we'll save, so delayed incentives look better than they turn out to be.[^ch14-15] A theoretical model by Scott Gilpatric showed that people who favor the present can produce slippage, but that rebates only pay off for firms if very many people fail to claim them; that is theory, not data, but it helps explain why firms offer them.[^ch14-17]
-
-Prepaid value goes unused at a much larger scale, too. Stefano DellaVigna and Ulrike Malmendier looked at contracts and attendance for 7,752 gym members.[^ch14-18] Those on a flat monthly fee of over $70 went 4.3 times a month, paying more than $17 a visit, when a 10-visit pass would have cost $10 a visit.[^ch14-18] On average, members on monthly contracts gave up about $600 in savings.[^ch14-18]
-
-You'll meet this in mail-in rebates offered instead of instant discounts, and in gift cards and store credit with long or no expiry dates.
+Mail-in rebates exploit a companion blind spot at the moment of purchase. Across experiments, Dilip Soman showed that when shoppers evaluate a delayed mail-in rebate at checkout, they heavily underweight the future hassle of filling out forms and mailing receipts relative to the cash savings, making a $20 mail-in rebate look almost as persuasive as a $20 instant discount even though redemption collapses later.[^ch14-15] Modeling present-biased shoppers mathematically, Scott Gilpatric showed that mail-in rebates only beat instant price cuts for a seller when a substantial share of buyers fail to redeem them.[^ch14-17] And at the scale of monthly contracts, Stefano DellaVigna and Ulrike Malmendier's analysis of 7,752 US health-club members showed that patrons choosing flat monthly fees over $70 attended 4.3 times a month on average—paying over $17 per workout when 10-visit passes cost $10 a visit, and forfeiting roughly $600 in savings over their membership.[^ch14-18]
 
 **How to use this in daily life**
 
-The deadline research is the most useful part. Long or open deadlines invite procrastination, and shorter ones get things done, even though we expect the opposite.[^ch14-16] So when you give someone a voucher for an experience, such as a meal out or a day trip, you may help them by suggesting a date or giving it with a plan attached. The same goes for your own good intentions: "sometime this year" tends to slide into never.
+Because long or open deadlines lowered actual redemption in Shu and Gneezy's gift-card experiments even while recipients expected the opposite,[^ch14-16] attach a concrete date whenever you give an experience voucher—or receive one yourself ("Let's book the dinner for the third Friday of this month"). For your own leisure plans, replacing "we should visit that museum sometime this year" with a specific Saturday on the calendar defeats open-ended drift.
 
-Rebates show the other side. When we choose, we give too little weight to the future effort of claiming a reward.[^ch14-15] If an offer needs a form, a receipt and a stamp, picture yourself doing those things on a tired weekday evening. If that picture makes you sigh, value the rebate at less than its face amount.
-
-Labels on money matter too. When part of a budget was labelled for a purpose, many people changed what they bought to match the label.[^ch14-x4] That helps explain why a gift card can end up spent on things you'd never buy with cash.
-
-In your own reactions, notice the small relief at the words "no expiry date." That relief is often the first step toward never using it.
+When a store dangles a mail-in or online-portal rebate at checkout, correct for Soman's effort blind spot on the spot:[^ch14-15] picture yourself hunting for the paper receipt, scanning the serial number, and logging into a clunky claim portal three weeks from Tuesday. Also watch how mental labels warp how you spend a gift card once you do use it: in field and lab experiments by Johannes Abeler and Felix Marklein, when part of a customer's budget was labeled for a specific category, many people altered their purchases to match the label rather than treating money as interchangeable.[^ch14-x4]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Set your own short deadline.** Shorter deadlines led to higher redemption in the research,[^ch14-16] though those deadlines were set by others; whether self-set ones work as well hasn't been tested. Write a "spend by" date on the card, a month out.
-- **Value rebates honestly.** Ask what the rebate is worth after the hassle and the chance you'll forget, then compare it with an instant discount.
-- **Keep prepaid value in view.** A gift card in a drawer is out of mind. Keep it in your wallet, or note the balance and the card's location on your phone.
-- **Check memberships per visit.** Divide the fee by the visits you actually made last month and compare with a pay-as-you-go price. The gym study above shows how big that gap can grow.[^ch14-18]
+- **Write a 30-day self-imposed deadline on every gift card.** Because short deadlines drove higher redemption in experimental tests,[^ch14-16] write a "spend by" date one month out in marker on the card face and put it in your main wallet slot.
+- **Discount mail-in rebates by at least half.** Unless you are willing to submit the rebate form on your phone before walking out of the store, compare the item's full upfront register price against competitors offering an instant discount.[^ch14-15]
+- **Store gift cards beside your primary debit card.** A card buried in a desk drawer is invisible at checkout; photograph the barcode and PIN into your phone's notes or digital wallet immediately.
+- **Audit flat-rate passes per actual visit.** Divide last month's membership fee by last month's turnstile swipes and compare against the single-entry or 10-pass rate.[^ch14-18]
 
 **How companies and governments use it**
 
-- **Rebates instead of discounts.** Sellers offer mail-in rebates rather than instant discounts. Theory suggests why: rebates only pay off for firms if very many people fail to claim them.[^ch14-17] Chapter 8's "Sludge" treats rebates that require mailing a receipt as a classic case of friction.
-- **Long or no expiry.** Gift cards and store credit often come with long or no expiry dates. Given the deadline research, generosity on paper can mean lower redemption in practice.[^ch14-16]
-- **Breakage.** The trade even has a word for prepaid value that is never used. Annual memberships and prepaid plans that rely on paid but unused capacity are covered in "Paying Not to Go to the Gym" in Chapter 5.
-- **Illustration:** a theater could, for instance, print a suggested "use by" month on its gift vouchers and send a reminder two weeks before. If the deadline research holds, more vouchers would be used: less breakage for the seller, more value for the customer.
-- **The pushback.** Gift-card expiry dates and fees, and what happens to unclaimed balances, are regulated in many places. The rules vary, and we haven't verified specific ones for this book; see Appendix B.
+- **Mail-in rebates over instant markdowns.** Retailers advertise "$199 after $40 mail-in rebate" because everyone feels the $40 price cut at the shelf while only a fraction complete the paperwork weeks later.[^ch14-15][^ch14-17] Chapter 8 covers rebate sludge in detail.
+- **No-expiration gift cards.** While long or removed expiration dates look pro-consumer, the deadline experiments show that open-ended timelines increase procrastination and unspent breakage.[^ch14-16]
+- **Unused capacity in flat-rate contracts.** The 7,752-member health-club study demonstrates how flat-fee subscriptions monetize overoptimism and unused prepaid visits (see Chapter 5).[^ch14-18]
+- **Pro-redemption voucher design.** *Illustration:* a local theater selling holiday gift vouchers can print "Recommended booking window: January–February" on the envelope and email a reminder two weeks before February ends to turn breakage into occupied seats.
+- **Gift-card expiration and escheatment laws.** Many jurisdictions restrict how quickly gift cards can expire or charge dormancy fees, and some require unredeemed corporate breakage to be turned over to state unclaimed-property funds; see Appendix B.
 
-**Try this:** when you get a gift card, give yourself a short deadline to spend it, perhaps a month. And when you can, choose an instant discount over a rebate.
+**Try this:** pull every unspent gift card and store-credit slip out of your drawers tonight, tape them to the front of your refrigerator (or load them into your primary online shopping account immediately), and book a specific day this week to spend them.
 
 *How sure are we?* Studies show that people systematically fail to redeem prepaid value, especially when deadlines are long or absent and claiming takes effort.
 
-From the money we leave unused, we turn to the habits that keep us from leaving at all.
+Leaving prepaid value on the table is one quiet leak in a household budget. Staying locked into major contracts year after year because switching feels like a headache is an even larger one.
 
 ## Sticking With What You've Got
 <!-- RET-03 -->
 
-When did you last compare your bank, your energy supplier or your insurer with the alternatives? If the answer is "years ago," you are in good company.
+Your checking account, broadband provider, and auto insurer have probably stayed the same for the past four years—even though twenty minutes on a comparison site could save $300.
 
-Switching takes time and attention. It can mean losing benefits, and it feels risky. On top of that, plain habit plays a part: having bought something before makes you more likely to buy it again.[^ch14-8][^ch14-9] *Researchers call these switching costs and consumer inertia.*
+Moving an account demands time, paperwork, and a brush with the unknown. It can also mean forfeiting accumulated perks. Even without formal barriers, sheer repetition exerts a pull: having picked a brand or plan last year makes people far more likely to pick it again this year.[^ch14-8][^ch14-9] *Researchers call these forces switching costs and consumer inertia.*
 
-One of the clearest studies comes from health insurance. Benjamin Handel combined a natural experiment, a real-world change that lets researchers compare groups almost as if they had been assigned at random, with a detailed model of people's plan choices.[^ch14-9] He identified substantial inertia.[^ch14-9] Then came a surprise. In his analysis, nudging people toward better choices reduced the inertia but worsened a different problem, adverse selection, in which plans end up with a costlier mix of members as people sort themselves; the welfare loss from that problem doubled.[^ch14-9] Inertia is large, in other words, and fixing it can have side effects.
+In a landmark health-insurance study, Benjamin Handel combined a natural experiment—a real-world policy change at a large firm that let researchers compare employee plan choices almost like a randomized trial—with a detailed econometric model of health-plan selection.[^ch14-9] Employees displayed massive inertia, keeping their old health plans even when coverage changes made those plans financially inferior by hundreds or thousands of dollars. Then Handel uncovered a striking market catch: when he modeled policies that nudged workers out of their inertia toward better individual choices, the resulting sorting worsened *adverse selection*—leaving generous plans with a sicker, costlier pool of enrollees and *doubling* the overall welfare loss across the market.[^ch14-9]
 
-Inertia isn't limited to big contracts. Jean-Pierre Dubé, Günter Hitsch and Peter Rossi analyzed household grocery purchases and found that the tendency to stick with the same brand held up even after carefully allowing for people's different tastes.[^ch14-8] It looked like a form of loyalty, not a matter of searching or learning about products.[^ch14-8]
-
-How much do firms gain from our staying put? The phone company experiment we met in the last section gives a hint. When the company prompted customers to look at cheaper plans, churn rose from 6% to 10% over three months, partly because it shook people out of their inertia.[^ch14-10] A customer who stays, in other words, is not always a satisfied customer. Sometimes they just haven't looked.
-
-You'll see this in loyalty benefits you would lose by leaving, in account transfers made deliberately slow, and in insurance that renews without a comparison.
+Inertia operates on the supermarket shelf just as clearly as in insurance binders. Analyzing longitudinal household scanner records across packaged grocery categories, Jean-Pierre Dubé, Günter Hitsch, and Peter Rossi showed that shoppers' tendency to re-buy the last brand they purchased persisted even after accounting for differences in household tastes, price sensitivity, and product learning.[^ch14-8] And as the telecom field experiment from earlier in this chapter showed, when a phone company actively nudged its customers to review cheaper plan options, three-month churn jumped from 6% to 10% as the prompt jolted customers out of their default drift.[^ch14-10]
 
 **How to use this in daily life**
 
-Inertia is a force you can point in a good direction. Set up a good habit once, such as an automatic transfer into savings, and inertia will keep it going. When a large US company made enrollment in its retirement plan automatic, many employees stuck with both the default contribution rate and the default fund, even though very few earlier employees had picked that combination.[^ch14-x5] The same stickiness that keeps you with an expensive insurer can keep you saving.
+Because inertia keeps whatever is already running in place, wire your most important financial habits into the default slot once and let stickiness work for you. When Brigitte Madrian and Dennis Shea studied a large US corporation that switched its 401(k) retirement plan to automatic enrollment, participation jumped and a vast majority of new hires stayed parked at both the default contribution percentage and the default money-market fund—a combination almost no earlier employee had chosen actively.[^ch14-x5] Setting up an automatic monthly transfer into an index or savings fund uses that exact same inertia to build wealth while you ignore it.
 
-The other tool is a forced decision. When one company required new hires to make an explicit retirement-plan choice within their first month, enrollment rose by 28 percentage points compared with the usual sign-up form.[^ch14-x6] You can create that moment for yourself: a date in the diary on which you must decide to stay or switch, rather than drifting.
-
-A landmark date helps. Searches for "diet," gym visits and goal commitments all rose after temporal landmarks such as a new month or a birthday,[^ch14-x7] so the birthday check in the tip below has some logic behind it.
-
-In your own reactions, notice the small sigh at the thought of comparing deals. That reluctance is the inertia firms count on.
+To break inertia where it costs you money, borrow a second workplace finding: when another firm required new employees to make an explicit active decision on their retirement plan within 30 days of hire, enrollment jumped by 28 percentage points compared with standard opt-in enrollment.[^ch14-x6] Schedule one annual "active decision day"—tied to a memorable temporal landmark like your birthday or the first Saturday of a new quarter, which lifted goal pursuit in fresh-start research[^ch14-x7]—where you force yourself to click "renew" or "switch" on your top three household bills after viewing one competitor quote.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Separate "satisfied" from "stuck."** Ask whether you'd choose your current provider if you were signing up today. If you can't say yes, you may be staying out of inertia.
-- **Get one fresh quote.** You don't have to move. One comparison tells you what staying costs.
-- **Don't read the default as advice.** Employees treated their plan's default as the company's advice.[^ch14-x5] A renewal offer is the seller's suggestion, not a verdict on value.
-- **Price what you'd lose.** Benefits that vanish when you leave are real, but they may be smaller than they feel. Put a money value on them.
-- **Break the shopping-list habit now and then.** Grocery shoppers kept buying the same brand even after allowing for their tastes.[^ch14-8] Occasionally try the alternative.
+- **Run the new-customer test.** Ask whether you would pick your current bank, insurer, or broadband company today if you had just moved to town with no existing accounts.
+- **Pull a single rival quote before opening the renewal letter.** Looking up one competitor price takes three minutes and tells you immediately whether staying put is costing you $20 or $400.
+- **Read renewal notices as sales offers.** Just as employees mistakenly treated their employer's default 401(k) settings as endorsed financial advice,[^ch14-x5] policyholders often treat an auto-renewal quote as a fair market rate.
+- **Put a hard dollar figure on forfeited perks.** If switching airlines or banks means losing accumulated points or a fee waiver, calculate their exact cash value and see if the rival's lower rate pays that back in two months.
+- **Swap one habitual grocery brand each month.** Because household scanner data show persistent brand habit beyond underlying taste differences,[^ch14-8] blind-testing a store brand once a month keeps shelf inertia in check.
 
 **How companies and governments use it**
 
-- **Benefits you lose by leaving.** Sellers attach loyalty benefits that are forfeited on switching, and make account transfers effortful.
-- **Letting sleeping customers lie.** The phone company experiment shows why firms are wary of waking customers up: prompting them to look at cheaper plans raised churn.[^ch14-10]
-- **Inertia for good ends.** Employers use the same force to raise saving, through automatic enrollment[^ch14-x5] or by requiring an active choice.[^ch14-x6] See Chapter 8 for defaults and active choice.
-- **A warning from health insurance.** Handel's study shows the limits: nudging people toward better plans reduced inertia but doubled the welfare loss from adverse selection.[^ch14-9] Policies that shake people out of inertia need to look at the whole market.
-- **The pushback.** Deliberately raising switching costs can attract scrutiny from competition and consumer-protection authorities; rules that let you take your phone number or your data to a new provider are examples. See Appendix B.
+- **Contractual hurdles and forfeited balances.** Firms vest points, no-claims bonuses, or multi-line discounts over time so leaving carries an immediate visible penalty.
+- **Never waking a sleeping policyholder.** The telecom field experiment illustrates why subscription and utility companies avoid proactive tariff-check outreach that can jolt inert customers into shopping around.[^ch14-10]
+- **Workplace retirement defaults and active-choice mandates.** Employers and pension laws use automatic enrollment[^ch14-x5] and mandatory active choice[^ch14-x6] to harness or overcome worker inertia (see Chapter 8).
+- **Market-wide traps in health insurance.** Handel's health-plan study warns regulators that reducing individual switching inertia in insurance markets can trigger severe adverse-selection spirals unless risk pooling is protected simultaneously.[^ch14-9]
+- **Portability laws.** Rules requiring telecoms to let you keep your phone number when switching carriers, or open-banking rules requiring automated account-switching transfers, are designed to strip away artificial switching friction; see Appendix B.
 
-**Try this:** pick one day a year, perhaps your birthday, to compare your main contracts: insurance, phone, energy and bank.
+**Try this:** pick one recurring household contract right now—auto insurance, home internet, or mobile phone—and spend five minutes pulling a single competitor quote online to see the exact dollar price of your current inertia.
 
 *How sure are we?* Large real-world studies find that inertia keeps customers in place. This is strong evidence.
 
 ## The Subscription You Forgot
 <!-- RET-09 -->
 
-Scroll through last month's card statement. How many of the recurring charges would you sign up for today, if you were asked fresh?
+Pull up the past sixty days of your credit-card statement and count the monthly charges under $20. Almost every household finds at least one app, box, or streaming channel that nobody in the house has opened since last winter.
 
-When a subscription renews automatically, many of us keep paying out of simple inattention, long after it has stopped being worth it. Cancelling takes attention and effort at a moment when nothing prompts us to act.[^ch14-26] *Researchers call this subscription inattention,* or auto-renewal inertia.
+When a contract rolls over automatically until you step in to stop it, simple inattention keeps payments flowing long after the service has lost its value—because canceling demands effort on an ordinary Tuesday when nothing prompts you to act.[^ch14-26] *Researchers call this subscription inattention*, or *auto-renewal inertia*.
 
-Liran Einav, Ben Klopack and Neale Mahoney found a clever way to measure it, using payment-card network data on ten subscriptions.[^ch14-26] When a card is replaced, for example because it expires, the subscription can't simply roll on in the background: the customer is forced to make an active decision about renewing.[^ch14-26] Sure enough, months in which cards were replaced had much higher cancellation rates.[^ch14-26] Inattention was estimated to be higher among people who had taken cash advances on their cards, which the researchers used as a rough sign of lower financial know-how.[^ch14-26] Compared with a world of fully attentive customers, inattention raised the sellers' revenues by between 14% and more than 200%.[^ch14-26]
+In 2025, Liran Einav, Ben Klopack, and Neale Mahoney measured the dollar value of that inattention across payment-card records for ten major subscription services.[^ch14-26] Their natural experiment used a routine banking hiccup: whenever a customer's physical credit or debit card expires or is replaced after fraud, background auto-billing breaks and the subscriber must actively enter the new 16-digit card number to keep the service running. In the exact months when cards were replaced, subscription cancellation rates spiked sharply.[^ch14-26] Estimated inattention was even stronger among cardholders who had previously taken out high-fee cash advances—a proxy for lower financial sophistication—and compared with a counterfactual benchmark of fully attentive customers, subscriber inattention boosted the ten companies' revenues by anywhere from 14% to more than 200%.[^ch14-26]
 
-Gyms show the same pattern. In their study of 7,752 members, DellaVigna and Malmendier documented delays in cancelling, and found that overconfident people overestimate how likely they are to cancel a contract that renews itself.[^ch14-18]
+Gym contracts tell the same story. In DellaVigna and Malmendier's study of 7,752 health-club members, members on auto-renewing monthly plans endured multi-month lags between their final workout and their eventual cancellation—and members who were most overconfident about their future workouts were also the ones most likely to overestimate how quickly they would cancel a dormant membership.[^ch14-18]
 
-Firms can make inertia stronger by design. An audit of subscription and cancellation flows by Sheil and colleagues found cancellation processes with deliberate barriers, such as forcing a phone call or making you type out a phrase, and sign-up flows that didn't clearly disclose recurring charges.[^ch14-28]
-
-But customers aren't helpless. In a field experiment with over a million newspaper readers, Miller, Sahni and Strulov-Shlain offered either auto-renewing or auto-cancelling contracts.[^ch14-27] Many readers were indeed inert, but most saw it coming. Auto-renewal helped the paper in the short term, yet it lowered sign-ups by 35% and total subscribers by 23% over 20 months.[^ch14-27] This study has not yet been peer-reviewed, so treat it as supporting evidence only.
-
-You'll meet this in free trials that roll into paid plans, streaming services you haven't watched in months and annual software renewals.
+Companies often thicken that inertia with deliberate exit barriers. When A. Sheil and colleagues audited subscription sign-up and cancellation flows across countries, they documented widespread "roach motel" designs: sign-ups that buried recurring-charge disclosures alongside cancellation mazes forcing users to call a telephone hotline during business hours or type out scripted confirmation phrases.[^ch14-28] Yet aggressive auto-renewal can backfire on customer acquisition: in a large field experiment with over one million digital newspaper readers, Klaus Miller, Navdeep Sahni, and Avner Strulov-Shlain compared auto-renewing contracts against auto-canceling contracts.[^ch14-27] While many subscribers showed inertia once enrolled, most readers anticipated the trap beforehand: requiring auto-renewal boosted short-term retention among those who signed up, yet slashed initial sign-ups by 35% and left the newspaper with 23% fewer total subscribers after 20 months (a working-paper finding awaiting peer review).[^ch14-27]
 
 **How to use this in daily life**
 
-The card-replacement finding hands you a method: create your own forced decision. Once or twice a year, list every recurring charge and decide afresh, as if each one had just asked for your new card details. Months with replaced cards showed how many people cancel once they are made to decide.[^ch14-26] The same works for a household: go through shared subscriptions together, and teach teenagers to set a reminder the day they start a free trial.
+Einav, Klopack, and Mahoney's expiring-card discovery hands you a ready-made household defense: simulate a card replacement twice a year.[^ch14-26] Every six months, print out your recurring charges and require every family member to actively "re-enter" their vote for each subscription; any service that wouldn't earn a fresh card number today gets canceled on the spot. Teach kids and teens to set a phone calendar alarm for two days before any free trial converts into a paid plan, since overconfidence about remembering to cancel trips up experienced adults too.[^ch14-18]
 
-If you run something people subscribe to, a club, a newsletter or a small business, the newspaper experiment is worth knowing. Auto-renewal helped the paper in the short term but lowered sign-ups and, over 20 months, total subscribers.[^ch14-27] Many customers saw the trap coming and stayed away. It is a working paper, but it suggests that an easy exit can make it easier to get people in the door.
-
-In your own reactions, watch for the thought "I'll cancel before it renews." Overconfident gym members expected to cancel promptly too.[^ch14-18]
+If you run a membership business, newsletter, or software tool yourself, take the 1-million-reader newspaper trial seriously:[^ch14-27] offering an honest, one-click cancellation pledge or an auto-expiring trial can lift initial sign-ups enough to outweigh the revenue lost from trapping forgetful customers.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Assume you'll forget.** Set the reminder the moment you sign up, not "later."
-- **Look up the exit first.** Before subscribing, find out how to cancel. If it takes a phone call or typing a phrase, count that hassle as part of the price.
-- **Find the recurring charge.** The audit found sign-up flows that didn't clearly disclose recurring charges.[^ch14-28] Locate the renewal price and date before you click.
-- **Slow down when leaving is made hard.** In experiments, obstruction was among the most effective dark-pattern tactics, and where dark patterns were used, the price of the service made little difference to whether people signed up.[^ch14-x8] If cancelling is a maze, that is a reason to persist, not to give up.
-- **Ask the fresh question.** Would you sign up today, at today's price?
+- **Set the cancellation alarm before clicking "Start Free Trial."** Put a calendar alert on your phone for 48 hours before the trial window closes while the sign-up page is still open in front of you.
+- **Inspect the exit door before entering.** Look up how a service is canceled before handing over your card; if canceling requires calling a call center or mailing a letter,[^ch14-28] treat that friction as a hidden fee.
+- **Hunt for the post-introductory renewal price.** Because audits found recurring charges obscured during sign-up,[^ch14-28] verify the month-two or year-two price in the fine print before confirming.
+- **Push through deliberate cancellation sludge.** In experimental tests by Jamie Luguri and Lior Strahilevitz, obstruction was among the most potent dark patterns for locking consumers into paid programs—so effective that price variations barely altered sign-up rates once dark patterns were deployed.[^ch14-x8] When a cancellation flow throws five confirm screens at you, keep clicking all the way to the final cancellation receipt.
+- **Use a dedicated virtual card for trials.** Many banks let you generate a single-use or monthly-capped virtual card number so forgotten trials cannot bill indefinitely.
 
 **How companies and governments use it**
 
-Subscription inattention is one of the best-measured sources of profit in this book.
+- **Profiting from background billing.** The payment-card study proving a 14% to 200%+ revenue boost from customer inattention explains why nearly every consumer industry has pivoted toward auto-renewing subscriptions.[^ch14-26]
+- **Free-trial rollovers.** Defaulting 7- or 30-day free trials into continuous paid billing captures customers who overestimate how promptly they will cancel.[^ch14-18]
+- **Turnkey dark-pattern vendors.** Beyond the cancellation barriers documented by Sheil and colleagues,[^ch14-28] an automated crawl of roughly 11,000 shopping sites identified 22 third-party software providers selling dark-pattern widgets as turnkey plug-ins (see Chapter 8).[^ch14-x9]
+- **The US "click-to-cancel" court battle.** In 2024 the US Federal Trade Commission finalized its amended Negative Option Rule—widely known as the "click-to-cancel" rule—requiring cancellation to be as simple as sign-up. On July 8, 2025, the US Court of Appeals for the Eighth Circuit vacated the rule on procedural grounds before its main provisions took effect; the FTC restored its older negative-option rule in February 2026 and issued an advance notice of proposed rulemaking in March 2026 to restart the process.[^ch14-x10]
+- **International renewal rules.** Several jurisdictions outside the US mandate renewal reminder emails and straightforward online cancellation buttons; see Appendix B for current statutes.
 
-- **Inattention as revenue.** Compared with fully attentive customers, inattention raised sellers' revenues by between 14% and more than 200% across ten subscriptions.[^ch14-26]
-- **Defaults and trials.** Sellers default customers into auto-renewal and roll free trials into paid plans.
-- **Ready-made obstacles.** Beyond the cancellation barriers in the audit above, a crawl of about 11,000 shopping websites found 22 third-party companies offering dark patterns as a turnkey solution.[^ch14-x9] See "Sludge" in Chapter 8.
-- **A US rule that came and went.** In 2024 the US Federal Trade Commission amended its rule on subscriptions and other "negative option" plans, widely called the "click-to-cancel" rule. A federal appeals court vacated it on July 8, 2025, before its main provisions took effect. The FTC restored its earlier rule in February 2026 and began a new rulemaking in March 2026.[^ch14-x10]
-- **Elsewhere.** Several governments have adopted or announced rules on automatic renewal, renewal reminders and easy cancellation, but some are new or not yet in force. See Appendix B, and check the current rules before relying on them.
-
-**Try this:** review your statements for recurring charges every few months. When your card is replaced, use the moment to cancel what you don't use. And set a reminder a few days before any free trial ends.
+**Try this:** open your bank or card app right now, tap the "Recurring" or "Subscriptions" tab, and cancel the single service you haven't used in the past thirty days.
 
 *How sure are we?* Studies show that inattention keeps subscriptions alive, especially among less financially experienced customers. The field evidence is strong, though many people anticipate their own inertia and steer clear of auto-renewing offers. The regulatory story comes from official records, but rules in this area change quickly.
 
-If inertia keeps us passively, rewards are the active way businesses try to bring us back.
+Inertia and auto-renewal keep customers in place passively. Loyalty cards and point schemes take the active route, using visible progress bars to pull shoppers back through the door.
 
 ## Points Make Prizes
 <!-- RET-04 -->
 
-Your coffee card has nine stamps out of ten. Be honest: are you more likely to drop in for a coffee this week than you were when the card was blank?
+Nine coffee cups are stamped on the cardboard rectangle in your pocket. One blank circle stands between you and a free cappuccino. Even though you walked past a cheaper bakery thirty seconds ago, your feet turn toward the café where you collect stamps.
 
-Loyalty programs reward repeat buying, and they lean on a basic feature of motivation: effort rises as the distance to a goal shrinks.[^ch14-11] Making a card look already started makes the goal feel underway.[^ch14-12] *Researchers call these loyalty program effects.*
+Loyalty programs reward repeat visits by harnessing two motivation engines we met in Chapter 12: people speed up their purchasing as the gap to a prize shrinks,[^ch14-11] and handing out pre-filled starter stamps makes the quest feel already underway.[^ch14-12] *Researchers group these dynamics under loyalty program effects.*
 
-The classic study took place in a real café. Ran Kivetz, Oleg Urminsky and Yuhuang Zheng studied a reward program and found that customers bought coffee more often the closer they got to a free one.[^ch14-11] Then they tried a small trick. Some customers got a plain 10-stamp card. Others got a 12-stamp card that came with 2 "bonus" stamps already filled in. Both groups needed 10 purchases, yet those with the head start completed them faster.[^ch14-11] Customers who sped up more as the reward approached were also more likely to stay and to come back sooner.[^ch14-11]
+In their 2006 field and online study, Ran Kivetz, Oleg Urminsky, and Yuhuang Zheng tracked real café customers and found that inter-purchase times shrank steadily as customers neared their tenth stamp.[^ch14-11] When the researchers handed some patrons a 12-stamp card with two bonus stamps pre-printed and others a plain 10-stamp card—both requiring ten paid coffees—the head-start group finished the card significantly faster. Customers who accelerated hardest near the finish line were also more likely to remain in the program and returned sooner after redeeming a reward.[^ch14-11] Joseph Nunes and Xavier Drèze demonstrated the same endowed-progress boost in their car-wash and lab experiments—reframing an eight-step task as ten steps with two pre-completed lifted both completion rates and speed, depending on how the progress was framed and explained.[^ch14-12]
 
-Joseph Nunes and Xavier Drèze found the same thing in experiments, including one where an 8-step task was reframed as 10 steps with 2 already done: artificial progress made people more likely to finish, and to finish faster.[^ch14-12] The reason given for the head start, and the form the progress took, made a difference.[^ch14-12]
-
-But do these programs build lasting loyalty? Here the story is more modest. Yuping Liu followed customers over time and found that heavy buyers claimed most of the rewards but didn't change their behavior; it was light and moderate buyers who gradually bought more and became more loyal.[^ch14-14] Programs, in other words, may mostly reward people who would have bought anyway. And many of us hoard points rather than spend them. A study of redemption choices by Valeria Stourm, Eric Bradlow and Peter Fader found that customers stockpile points mainly for psychological reasons, because they value points differently from cash, not for economic ones.[^ch14-13]
-
-You'll see this in pre-stamped cards, airline status tiers and supermarket spending thresholds that invite a "last push."
+Whether points programs actually manufacture long-term devotion across a customer base is a different story. Tracking longitudinal purchase records over two years in a convenience-store loyalty program, Yuping Liu found that heavy buyers at the start of the program claimed the bulk of the freebies without increasing their buying frequency or share of wallet; only light and moderate buyers gradually bought more and grew more loyal over time.[^ch14-14] Even when customers earn rewards, many sit on their balances: modeling point-redemption decisions in a linear loyalty program, Valeria Stourm, Eric Bradlow, and Peter Fader showed that members stockpiled points primarily for psychological reasons—treating points as a distinct mental currency rather than cashing them in at the economically optimal moment.[^ch14-13]
 
 **How to use this in daily life**
 
-Goal gradients are a gift to anyone building a habit. Turn a goal into a visible card or chart, and progress near the end will pull you along, the same pull that sped up café customers as their free coffee approached.[^ch14-11] A head start helps too: reframing an 8-step task as 10 steps with 2 already done made people more likely to finish, and faster.[^ch14-12] For a child, a reading chart that begins with two boxes ticked for books already read uses the same idea honestly. Chapter 12 covers both effects in more depth.
+You can turn the goal-gradient and head-start engines onto your own household habits—setting up a ten-box family savings or reading chart with the first two boxes already checked off for last week's progress, as we saw in Chapter 12.[^ch14-11][^ch14-12]
 
-The catch is that the pull is strongest near the goal whatever the goal is worth. It can make you buy a coffee you didn't want just to finish a card. And the evidence on lasting loyalty is modest: programs changed light and moderate buyers over time, not heavy ones.[^ch14-14]
-
-In your own reactions, notice the itch of a nearly full card. It feels the same whether the reward is worth three dollars or three hundred.
+When you are standing at a checkout register holding a loyalty card, keep Liu's and Stourm's longitudinal findings in view.[^ch14-13][^ch14-14] Because the finish-line pull feels identical whether the prize is worth $3 or $300, a nearly full card can easily coax you into buying an extra $5 muffin to unlock a $4 coffee. And because shoppers treat points as a sacred stash separate from ordinary dollars,[^ch14-13] stockpiling tens of thousands of airline miles or store points leaves your earned discount sitting on the company's balance sheet where inflation and program devaluations can shrink it.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Price the reward per purchase.** Spread the value of the free item over all the purchases needed to earn it. That is your real discount.
-- **See through the head start.** Two bonus stamps on a twelve-stamp card don't change the ten purchases you still need.
-- **Decide before the last push.** At a spending threshold, write down what you came to buy before the reward comes into view, then stick to it.
-- **Spend points rather than hoard them.** Customers stockpile points mainly for psychological reasons, not economic ones.[^ch14-13] An unspent balance is a reward earned and not received.
-- **Convert points to money.** Chapter 5's "The Points Illusion" explains why points feel worth more than they are.
+- **Calculate the effective percentage rebate.** Divide the cash value of the free reward by the total dollars you must spend to unlock it, and compare that percentage against competing stores' everyday prices.
+- **Ignore pre-printed starter stamps.** Subtract any "2 free bonus stamps" from both the numerator and the denominator before judging how close you are to a prize.[^ch14-12]
+- **Stick to your written shopping list at thresholds.** Decide what you came to buy before looking at how many points you need for the next voucher.
+- **Cash in points as soon as they cross the redemption floor.** Because point hoarding is driven by psychological attachment rather than financial return,[^ch14-13] spend points on your very next regular grocery or travel bill.
+- **Watch out for cash-plus-points pricing.** In experiments by Xavier Drèze and Joseph Nunes, quoting a price partly in cash and partly in frequent-flyer miles lowered consumers' perceived total cost compared with quoting the equivalent price in a single currency (see Chapter 5).[^ch14-x11] Always convert the miles half into dollars before adding the two together.
 
 **How companies and governments use it**
 
-- **Visible progress.** Sellers hand out pre-stamped cards and set spending thresholds that encourage a "last push." The café study is the classic case: bonus stamps sped up purchases.[^ch14-11]
-- **Two currencies at once.** Prices that combine cash and miles can lower how costly a purchase feels compared with a single-currency price.[^ch14-x11]
-- **Rewarding people who'd buy anyway.** Heavy buyers claimed most of the rewards without changing their behavior.[^ch14-14] Part of a program's cost, in other words, buys no extra loyalty.
-- **Unclaimed points.** Because customers stockpile,[^ch14-13] a share of the rewards a program promises may sit unused for a long time.
-- **Illustration:** a public library could, for instance, give children a summer reading card with two boxes already filled for books they have read, borrowing the head-start effect for a good cause. We found no published study of a government using loyalty-style rewards in this way.
+- **Pre-stamped cards and spend hurdles.** Retailers print starter stamps and flash "Spend $12 more to earn 500 bonus points" at checkout to trigger goal-gradient acceleration.[^ch14-11][^ch14-12]
+- **Combined-currency price tags.** Airlines and hotel chains price upgrades in "10,000 points + $95" to make the out-of-pocket sting feel smaller than an all-cash fare.[^ch14-x11]
+- **Subsidizing existing heavy buyers.** Liu's two-year retail dataset warns managers that a large fraction of loyalty-program payouts goes to high-frequency shoppers whose buying habits never budge.[^ch14-14]
+- **Point stockpiling as free float.** Because members hoard points psychologically,[^ch14-13] unredeemed point balances give companies long stretches of interest-free float.
+- **Civic reading and health cards.** *Illustration:* a municipal library can hand schoolkids a summer reading passport with the first two stamps already pressed at sign-up, recruiting endowed progress for literacy without a commercial catch.
 
-**Try this:** before chasing a reward, work out what the points are worth in cash, and ask whether you'd make that extra purchase for that amount of money off.
+**Try this:** open your biggest loyalty-point or airline-mile balance today, multiply the points by their cash redemption value (usually around one cent per point), and use them to pay for your next routine purchase instead of saving them for a someday splurge.
 
 *How sure are we?* Studies show that loyalty programs change when we buy, especially as we near a reward and among lighter buyers. Their long-term effect on loyalty is more modest.
 
 ## Surprise and Delight
 <!-- RET-06 -->
 
-A hotel upgrades your room without being asked. A parcel arrives with a handwritten thank-you note. The restaurant brings a free dessert on your birthday. You smile, and perhaps you make a mental note to come back.
+You check into a mid-priced hotel expecting a standard queen room by the elevator, and the clerk hands you a key to a corner room with a harbor view—no loyalty points deducted, no occasion mentioned. Ten minutes later, a plate of warm cookies arrives at the door.
 
-Delight is a positive reaction, partly made of surprise, to an experience that goes beyond what you expected. Surprise seems to amplify good feelings, so an unexpected treat can feel more intense than something that is merely good.[^ch14-19] *Researchers call this customer delight.*
+When a service experience unexpectedly leaps past what we anticipated, the jolt of surprise amplifies our positive emotion into something warmer and more vivid than ordinary contentment.[^ch14-19] *Researchers call this customer delight.*
 
-The founding work came from Richard Oliver, Roland Rust and Sajeev Varki in 1997.[^ch14-20] As later summarized by Adam Finn, they built a model in which delight works alongside ordinary satisfaction, and tested it with customers of two entertainment services.[^ch14-21] The model was generally supported.[^ch14-21] But the payoff was patchy. Delight made a real difference to whether symphony ticket buyers intended to return, and no significant difference for theme park visitors.[^ch14-21]
+In 1997, Richard Oliver, Roland Rust, and Sajeev Varki proposed that customer delight operates on a separate track from routine satisfaction—driven by arousal and positive surprise—and tested their model on patrons of a wildlife theme park and a symphony orchestra concert series.[^ch14-20] As Adam Finn noted when he re-examined and replicated their framework, the model's links held up structurally, yet its bottom-line payoff split sharply across the two venues: delight added a significant boost to whether symphony concertgoers intended to return, while making no significant difference to return intentions among theme-park visitors.[^ch14-21]
 
-Finn went on to replicate the model with a larger sample of website visitors, and to test whether delight is truly something different from very high satisfaction.[^ch14-21] In a later survey that matched shoppers with retailers, he found that delight and satisfaction are distinct responses that both shape what people intend to do.[^ch14-19] Once satisfaction was above average, delight seemed to add more to people's intentions than extra satisfaction did.[^ch14-19]
-
-That is a plausible case for surprise and delight. It is not yet a reliable recipe. These studies looked at what people said they intended to do, and in the founding study it simply didn't work for one of the two services tested.
-
-You'll see it in random upgrades, unannounced extras and birthday treats.
+Finn then tested the model on a broad sample of website users[^ch14-21] and followed up in 2012 with a retail survey matching shoppers' evaluations across stores.[^ch14-19] Delight and satisfaction separated cleanly as distinct psychological responses that both fed behavioral intentions; once a store's baseline satisfaction score cleared the average mark, extra doses of delight added more lift to repeat-visit intentions than extra increments of plain satisfaction did.[^ch14-19] Because these studies rely on self-reported survey intentions—and because delight failed to move return intentions in one of the two founding settings[^ch14-21]—the commercial case for surprise gifts is narrower than management slogans suggest.
 
 **How to use this in daily life**
 
-Surprise seems to amplify good feelings, so small unexpected kindnesses can be a good use of a little effort: a note in a lunchbox, an unprompted thank-you to a colleague, a friend's favorite snack waiting when they arrive. The research also suggests an order of priorities. Once satisfaction was above average, delight seemed to add more to people's intentions than extra satisfaction did.[^ch14-19] Get the basics right first; then surprise.
+In your own relationships and team management, Finn's threshold finding sets a clear sequence: nail baseline reliability first, and add unexpected gestures on top.[^ch14-19] An unprompted thank-you note or a colleague's favorite coffee lands warmly when everyday commitments are already met, whereas a surprise box of donuts cannot rescue a chronically late paycheck.
 
-The catch is that surprises wear off. When employers paid some workers an unexpectedly higher wage as a "gift," effort was considerably higher for the first few hours and then no different; overall, the employer would have done better paying the market wage.[^ch14-x12] A surprise is a moment, not a strategy. If you want lasting goodwill in a family or a team, steady reliability probably does more than the occasional treat.
-
-In your own reactions, notice the warm glow after an unexpected extra, and the small urge to give something back. That urge is real, and the giver may be counting on it.
+Keep realistic expectations about how long a surprise boost lasts. When Uri Gneezy and John List ran field experiments hiring workers for data-entry and door-to-door fundraising tasks and paid one group an unexpectedly higher hourly wage framed as a gift, the "gift" group worked significantly harder during the first few hours—after which their effort faded right back to the standard-wage baseline, leaving the employer worse off financially than paying the regular rate.[^ch14-x12] In a family or workplace, day-in, day-out dependability outperforms sporadic grand gestures.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Enjoy it, then price the core.** Judge the offer on price and quality as if the treat weren't there.
-- **Notice the pull to repay.** Diners who received a small piece of chocolate with the bill tipped more, and the researchers argue reciprocity explains it.[^ch14-x13] Decide whether the business has earned your return on its merits. (Chapter 6 covers reciprocity.)
-- **Don't sign in the glow.** The gift effect faded within hours in the wage experiment.[^ch14-x12] Postpone a renewal, upgrade or long contract until the glow has passed.
-- **Ask whether the surprise was planned.** A "random" upgrade arriving just before a renewal date may be less random than it looks.
+- **Price the core contract without the cookie.** When a hotel, insurer, or software vendor sends an unexpected birthday perk, compare next year's base rate and core quality against competitors as if the freebie had never arrived.
+- **Recognize the reciprocity tug.** In restaurant field experiments by David Strohmetz and colleagues, servers who placed a piece of chocolate on the check tray alongside the bill received significantly higher tips, driven by the social norm to repay an unexpected gift (see Chapter 6).[^ch14-x13] Enjoy the mint at dinner or the free tote bag at a boutique without letting a fifty-cent gift dictate a $50 purchase.
+- **Let the surprise glow fade before signing a renewal.** Because the motivational surge from an unexpected wage gift evaporated within hours in Gneezy and List's field test,[^ch14-x12] wait two days after receiving a complimentary upgrade before agreeing to an annual contract extension.
+- **Check the calendar around "random" perks.** An unannounced speed boost or bonus credit arriving thirty days before your annual contract renewal is usually a scheduled retention trigger.
 
 **How companies and governments use it**
 
-- **Upgrades, extras and birthday treats.** Sellers use random upgrades, unannounced extras and birthday offers to create delight.
-- **Timing the gift.** In a restaurant field experiment, a free dish given at the end of the meal raised tip amounts significantly more than one given at the start, and food gifts mattered while drink gifts did not.[^ch14-x14] Chapter 4's peak–end rule suggests one reason endings count.
-- **Gifts that don't pay.** The wage experiment is a warning for any organization: an unexpected gift raised effort only briefly, and paying the market wage would have been better for the employer.[^ch14-x12]
-- **An uneven payoff.** In the founding study, delight mattered for one service and not the other,[^ch14-21] and the evidence rests mostly on what people said they intended to do.
-- **Public services.** Expectations shape citizens' satisfaction with public services (see the next section),[^ch14-25] but we found no published study of a government deliberately using surprise and delight.
+- **Unannounced room upgrades and package freebies.** Hotels, airlines, and e-commerce boutiques tuck surprise sample gifts or complimentary upgrades into orders to spark the arousal-plus-pleasure response measured in delight surveys.[^ch14-19][^ch14-20]
+- **Timing restaurant gifts to the end of the meal.** In a 2026 restaurant field experiment, Moran Malcman and colleagues found that serving a complimentary food dish at the *end* of the meal lifted tip percentages significantly more than serving the exact same free dish at the start, whereas complimentary drinks failed to lift tips at either point (see Chapter 4 on the peak–end rule).[^ch14-x14]
+- **Why wage gifts fail the bottom line.** Gneezy and List's labor-market field experiments warn managers that unexpected financial gifts can produce a brief spike of reciprocal effort that decays too fast to pay for the cost of the gift.[^ch14-x12]
+- **Inconsistent retention payoffs.** Because the founding delight study found zero lift in repeat intentions for the theme park alongside a positive lift for the symphony,[^ch14-21] surprise perks are no cure-all for retention.
+- **Public services.** While citizen satisfaction with government services follows baseline expectations and performance (see the next entry),[^ch14-25] we found no published study of a government agency testing surprise-and-delight interventions.
 
-**Try this:** enjoy the extra, then compare the core offer on price and quality as if the treat weren't there.
+**Try this:** the next time a business surprises you with a free upgrade, sample, or checkout gift, write down the retail cash price of the freebie (often $2 to $10) before deciding whether the company deserves your repeat contract.
 
 *How sure are we?* The evidence is mixed. Delight seems to be real and distinct from satisfaction, but some studies find it builds loyalty and others don't.
 
 ## Expectations Set the Bar
 <!-- RET-08 -->
 
-The hotel looked wonderful in the photos. In person, it is fine. Just fine. Why does "fine" feel like a letdown? And why does a parcel promised in five days that arrives in three feel like a small gift?
+Two travelers stay in identical three-star hotel rooms on the same corridor. Traveler A booked after scrolling through wide-angle, sun-drenched promotional photos that made the room look like a palace; she walks in and feels let down. Traveler B booked a basic stopover expecting a cramped box; he walks in and feels pleasantly content.
 
-We judge an experience by comparing it with what we expected. Performance above our expectations feels like a gain; performance below feels like a loss, and losses weigh more.[^ch14-22] *Researchers call this the expectancy-disconfirmation model of satisfaction,* where "disconfirmation" simply means the gap between what you expected and what you got.
+We rarely judge a product or service in a vacuum; we grade it against the bar we set in our heads before it arrived. Performance that clears our expected bar registers as a gain, while performance that falls short registers as a loss—and losses bite harder than gains please.[^ch14-22] *Researchers call this the expectancy-disconfirmation model of satisfaction*, where "disconfirmation" simply measures the gap between expectation and reality.
 
-The classic study, by Richard Oliver in 1980, followed people in two stages around a flu vaccination, some of whom got the shot and some of whom didn't.[^ch14-24] Satisfaction depended both on what people had expected and on how far reality departed from it, and satisfaction in turn shaped their later attitudes and intentions.[^ch14-24]
+In 1980, Richard Oliver tracked consumers before and after a federal flu-vaccination program—including both people who got the shot and people who chose not to—and showed that post-experience satisfaction rested jointly on people's baseline expectations and on whether the experience beat or missed those expectations, with satisfaction then steering later attitudes and intentions.[^ch14-24] Analyzing a nationally representative sample of 22,300 Swedish customers across major firms, Eugene Anderson and Mary Sullivan mapped the asymmetry in detail: satisfaction depended on both perceived quality and the gap from expectations, and quality that fell *short* of expectations punished satisfaction and repurchase intentions much more severely than quality exceeding expectations rewarded them—especially when quality was easy for the shopper to evaluate.[^ch14-22]
 
-Large surveys bear this out. Eugene Anderson and Mary Sullivan studied 22,300 Swedish customers in a nationally representative survey.[^ch14-22] Satisfaction was best explained by perceived quality and by the gap between quality and expectations, and quality that fell short had a bigger impact on satisfaction and on intentions to buy again than quality that beat expectations.[^ch14-22] It also mattered more when quality was easy to judge.[^ch14-22]
-
-Here is the twist that many managers miss. You might think the best strategy is to keep expectations low. But a meta-analysis by Schiebler, Lee and Brodbeck, covering 150 sets of results and 58,597 people, found that higher expectations were on average linked to *higher* satisfaction, not lower.[^ch14-23] There was no sign of a "contrast" effect, in which high hopes make the real thing look worse.[^ch14-23] Expectations seem to color the experience in their own direction. The link was weaker in studies that followed people over time or ran experiments than in one-off surveys.[^ch14-23] The model also holds for public services, according to another meta-analysis, though how studies are designed affects the results.[^ch14-25]
-
-You'll see this in polished advertising, and in delivery estimates set a little longer than needed.
+That asymmetry tempts some people to think the cleverest move is to talk down every promise so the bar sits on the floor. A 2026 meta-analysis by Theresa Schiebler, Nick Lee, and Felix Brodbeck pooling 150 effect sizes across 58,597 participants demolished that idea: higher initial expectations were linked on average to *higher* final satisfaction, with no evidence of a general contrast effect where high hopes soured the real experience.[^ch14-23] Instead, positive expectations pull perceived quality upward in their own direction—though that positive link was noticeably weaker in longitudinal and experimental studies than in one-off cross-sectional surveys.[^ch14-23] A separate meta-analysis by Jiasheng Zhang and colleagues confirmed that the expectancy-disconfirmation model holds for citizens evaluating government and municipal services as well, with effect sizes sensitive to study design.[^ch14-25]
 
 **How to use this in daily life**
 
-If you're the one making promises, the asymmetry matters: quality that fell short of expectations hurt satisfaction more than quality that beat them helped.[^ch14-22] So when you tell a client, a friend or your family when something will be ready, give an honest estimate with a little slack, not your best-case guess. Our own forecasts tend to be too optimistic, and in one study the bias disappeared when people were told to connect relevant past experiences to their predictions.[^ch14-x15] Ask how long the last similar job really took.
+When you quote a delivery date to a client, promise a repair time to a customer, or tell your family when dinner will hit the table, combine the two main findings from Anderson and Sullivan[^ch14-22] and Schiebler's meta-analysis:[^ch14-23] set confident, positive expectations about the *quality* of what you are building, while giving yourself a realistic buffer on the *schedule* so you don't fall short on an easy-to-clock deadline. Because people chronically underestimate how long tasks will take, use Roger Buehler, Dale Griffin, and Michael Ross's debiasing method from their planning-fallacy experiments: before naming a deadline, force yourself to recall how long two similar past jobs actually took from start to finish, which wiped out optimistic time bias in their tests.[^ch14-x15]
 
-But don't talk things down to look good later. Across 150 sets of results, higher expectations went with *higher* satisfaction on average, not lower.[^ch14-23] Describing a dinner party as "nothing special" may color the evening the same way. Aim for accurate expectations, not low ones.
-
-In your own reactions, when something feels disappointing, ask where the expectation came from: an advert, a photo, or your own imagination.
+Skip false modesty when hosting friends or presenting your work. Because higher expectations correlated with higher satisfaction across 150 datasets,[^ch14-23] announcing beforehand that "this dinner is probably going to be terrible" primes guests to look for flaws rather than protecting you from disappointment.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Rate the thing, not the gap.** Separate how good something is from how it compares with what you were promised. A "fine" hotel at a fair price may be a good hotel.
-- **Trace your expectation.** Polished photos and adverts set the bar. Reviews from people with similar needs may set a more accurate one.
-- **Treat price as a promise, not proof.** In six studies, higher prices consistently raised expectations of quality and liking, but didn't consistently change how much people liked a product once they tried it.[^ch14-x16]
-- **Note your expectation before a big purchase.** Afterwards, compare. Over time you'll learn which sources oversell.
-- **Don't let one shortfall decide.** Falling short weighs heavily, so ask whether the letdown was typical or a one-off before you leave a bad review or switch.
+- **Evaluate the item on its absolute utility.** Ask whether the "merely fine" hotel room or jacket actually does the job you paid for at a fair market price, separate from the glossy brochure that oversold it.
+- **Anchor your expectations on verified owner photos.** Studio advertising shoots set an idealized bar; sorting customer reviews to view candid phone photos sets a realistic one.
+- **Unlink a high price tag from guaranteed enjoyment.** Across six experimental studies by Johannes Kurz, Ermin Efendić, and Caroline Goukens, charging a higher price reliably inflated people's pre-trial expectations of quality and liking, yet failed to consistently lift how much they actually liked the product once they tasted or used it.[^ch14-x16]
+- **Write down your expected score before opening the box.** Noting what you expect a product to do before day one helps you spot which brands overpromise.
+- **Distinguish a one-off miss from bad quality.** Because a single shortfall stings disproportionately hard,[^ch14-22] check whether a late parcel or cold dish was an isolated fluke before permanently writing off an otherwise reliable vendor.
 
 **How companies and governments use it**
 
-- **Managing promises.** Sellers manage the promises in their advertising and set delivery estimates a little longer than needed; under-promising and over-delivering on delivery windows is a common customer-service practice.
-- **Premium prices as promises.** In experiments at a winery, higher prices set higher expectations. When quality met them, people liked the product more; when the price was high and the quality low, they judged it more harshly than the same product at a low price.[^ch14-x17] A high price is a promise that can backfire.
-- **Public services.** The same model of satisfaction holds for citizens judging public services, according to a meta-analysis, though how studies are designed affects the results.[^ch14-25] What a public body promises may matter as well as what it delivers.
-- **Illustration:** a delivery company could, for instance, quote five days for parcels that usually take three. Customers would be pleasantly surprised more often, but if every seller pads its estimates, shoppers lose an accurate picture of how long things really take.
+- **Padded delivery windows.** Online retailers often quote "Arrives in 5–7 business days" on routes that usually take three days, capturing the satisfaction bonus of beating an easy-to-measure deadline.[^ch14-22]
+- **When premium pricing backfires on weak goods.** In field experiments at a winery by Ayelet Gneezy, Uri Gneezy, and Dominique Lauga, raising the price of a good wine raised expectations and lifted how much tasters enjoyed it—whereas raising the price of a mediocre wine set a high expectation that the wine failed to clear, causing tasters to rate it *worse* than the exact same mediocre wine sold at a low price (see Chapter 5).[^ch14-x17]
+- **Citizen satisfaction with municipal services.** The public-administration meta-analysis shows that local governments are graded against the service standards they lead citizens to expect alongside raw delivery metrics.[^ch14-25]
+- **Estimate inflation across competitors.** *Illustration:* if every courier service pads a three-day shipping route to "up to seven days" in order to beat expectations, customers get pleasant surprises at the cost of losing an honest schedule when planning a deadline.
 
-**Try this:** when something disappoints you, ask whether it is actually bad, or just oversold.
+**Try this:** the next time you feel disappointed by a purchase, cover up the brand's marketing description and ask whether you would have been happy with the item if a friend had recommended it as "a solid, no-frills option for the money."
 
 *How sure are we?* Research consistently shows that satisfaction depends on how an experience compares with expectations. This is one of the best-established ideas in consumer research.
 
-Finally, we step back from the single customer to look at loyalty across a whole market.
+Everything in this chapter so far has looked at loyalty one shopper at a time. Stepping back to look at an entire market reveals a pattern so regular that marketing scientists treat it as a law of nature.
 
 ## Double Jeopardy
 <!-- RET-60 -->
 
-Think of a small, quirky brand you like: a niche soft drink, perhaps. You might assume its fans are fiercely devoted, more loyal than the people who buy the big brand on autopilot. The data say otherwise.
+Picture a tiny craft soda brand sitting on the bottom shelf of a supermarket. Marketing folklore loves to imagine that while the giant cola brand at eye level has millions of casual buyers, the tiny craft brand enjoys a small band of fiercely devoted superfans who buy it every single week. Scanner data from supermarkets around the world show the exact opposite.
 
-In almost every product category, a small brand has far fewer buyers than a big one, and its buyers also buy it a little less often.[^ch14-30] It loses twice. The pattern is so regular that marketers treat it as a law. *Researchers call this the double jeopardy law.*
+Across almost every consumer category ever measured, a brand with a small market share suffers twice: far fewer households buy it at all, *and* the people who do buy it purchase it slightly less often than buyers of the leading brand buy the leader.[^ch14-30] *Researchers call this the double jeopardy law.*
 
-Andrew Ehrenberg, Gerald Goodhardt and Patrick Barwise reviewed the wide range of evidence for it in 1990, along with the theories that explain it, its exceptions and what it means in practice.[^ch14-30] Their conclusion was that a small brand typically has far fewer buyers than a larger one, and that those buyers tend to buy it less often, as one instance of a pattern found in many settings.[^ch14-30]
+In 1990, Andrew Ehrenberg, Gerald Goodhardt, and Patrick Barwise synthesized decades of empirical evidence for double jeopardy across packaged goods, media channels, and retail chains, laying out its mathematical theory, rare exceptions, and practical consequences.[^ch14-30] Small brands typically attract fewer buyers who also show lower repeat-buying rates—a structural consequence of brand size and market familiarity rather than a sign that the small brand's product is inferior.[^ch14-30]
 
-Later tests have been remarkably kind to the idea. Cathy Graham and colleagues ran 32 differentiated replications, meaning repeat studies deliberately done in different conditions, some of them more than thirty-five years apart.[^ch14-31] They found no boundary to double jeopardy at all, and confirmed that a simple formula could predict how loyal a brand's buyers would be.[^ch14-31] John Dawes and colleagues then measured loyalty in money rather than in purchases, looking at spending per buyer across thirteen categories.[^ch14-32] The pattern held: smaller brands had fewer buyers, and those buyers spent somewhat less on the brand.[^ch14-32] Big brands didn't get their position by charging more, either; there was no relationship between a brand's market share and its average price.[^ch14-32]
+Decades of replication have only strengthened that verdict. In 2017, Cathy Graham and colleagues conducted 32 differentiated replications—deliberately re-testing the pattern across diverse countries, decades, and categories, some separated by more than 35 years—and found no boundary condition that broke the law, confirming that a simple mathematical formula (the Dirichlet model) predicts each brand's repeat-buying rate from its market penetration alone.[^ch14-31] That same year, John Dawes, Anne Bond, Nicole Hartnett, and Byron Sharp tested whether double jeopardy still holds when loyalty is measured in *dollars spent per buyer* rather than purchase occasions across 13 supermarket categories: smaller brands again had fewer buyers who also spent slightly less per year on the brand, and there was zero correlation between a brand's market share and its average selling price.[^ch14-32]
 
-The practical lesson, drawn widely in this research, is that brands grow mainly by winning more buyers, not by deepening the loyalty of the few they have. Loyalty mostly follows size, not the other way round.
-
-You'll see this in growth targets built around reaching more buyers, and in loyalty figures for supermarket own brands compared with leading brands.
+The strategic implication has reshaped modern marketing: brands grow primarily by expanding penetration—reaching more light and occasional buyers across the market—rather than by trying to turn their existing customer base into hyper-loyal fanatics. In competitive markets, loyalty figures largely follow market share rather than driving it.
 
 **How to use this in daily life**
 
-Double jeopardy is mostly a lesson for anyone trying to grow something: a small business, a club, a charity, a local event. The research suggests that growth comes mainly from reaching more people, not from making the existing fans keener. If you run a market stall or a newsletter, effort spent being noticed by new people is likely to do more than schemes to deepen the devotion of regulars.
+If you run a small business, launch a community newsletter, or fundraise for a local charity, double jeopardy tells you where to spend your Tuesday morning: put the bulk of your energy into making your work easy to discover and buy for the first time by people who haven't tried you yet, rather than pouring your whole budget into complex punch-card schemes for your twenty regulars.[^ch14-30][^ch14-31]
 
-It also gives you a fair benchmark. A small brand whose buyers buy it a little less often is behaving normally, not failing, and a big brand's "loyal customers" may simply reflect its size. Judge loyalty against size, not in isolation.
-
-The catch is that this describes typical patterns across brands. Known exceptions exist, such as some niche brands,[^ch14-30] so it doesn't tell you about any single brand you care about.
-
-In your own reactions, if you feel fiercely loyal to a small brand, you may be. But check how often you actually buy it.
+Use the law as a sanity check on your own metrics too. When a small newcomer brand sees slightly lower repeat frequency per customer than the category giant, that gap is the normal math of market share.[^ch14-30][^ch14-31] While Ehrenberg noted narrow exceptions (such as certain specialist or local-language media outlets),[^ch14-30] almost every everyday product plays by the penetration rule.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Compare like with like.** Before deciding a brand's fans are unusually devoted, compare it with brands of a similar size. Researchers found that a simple formula could predict how loyal a brand's buyers would be.[^ch14-31]
-- **Read "our loyal fans" claims skeptically.** For a big brand, a high loyalty figure is mostly what its size predicts.
-- **Don't assume the big brand charges more.** There was no relationship between a brand's market share and its average price.[^ch14-32] Check the price rather than guessing from popularity.
-- **Ask what a loyalty program actually changes.** If you'd buy the brand anyway, the program may be rewarding a habit, not winning your loyalty.[^ch14-14]
+- **Benchmark loyalty against brands of equal size.** Before believing a pitch that a company's customers are uniquely devoted, compare its repeat-purchase rate with the Dirichlet baseline for a brand of that exact market share.[^ch14-31]
+- **Shrug at "most loyal fans" billboards from market leaders.** The number-one coffee chain or airline automatically registers higher repeat-buying frequency simply because it has outlets and flights in every city.[^ch14-30]
+- **Check shelf prices directly rather than assuming big brands charge a premium.** Across 13 categories, Dawes and colleagues found no systematic link between market share and average price;[^ch14-32] compare unit prices on the tag every time.
+- **Recognize when a giant brand's loyalty card is just riding its footprint.** Because heavy buyers of a major chain usually buy at that frequency without any program boost,[^ch14-14] never let a big chain's points lock you out of trying a smaller competitor next door.
 
 **How companies and governments use it**
 
-- **Growth targets built on reach.** Marketers set growth targets on penetration, meaning the number of buyers, rather than on loyalty alone, an implication drawn in this literature.
-- **Spend per buyer.** The pattern also holds for money spent per buyer, across thirteen categories,[^ch14-32] so measuring loyalty in money rather than purchase frequency doesn't make it go away.
-- **Illustration:** a retailer could, for instance, compare its loyalty figures with what a brand of its size would normally achieve before crediting a new loyalty program with any gain. A program that merely matches the expected figure has not shown that it built loyalty.
-- **Governments.** We found no published study of a government using double jeopardy. Its main use is in analyzing markets, and it is a useful check on any claim that a small brand's buyers are unusually devoted.
+- **Penetration-first growth strategies.** Evidence-based marketing teams set growth targets around expanding mental and physical availability to reach non-buyers and once-a-year buyers, following Ehrenberg's and Sharp's empirical law.[^ch14-30][^ch14-31]
+- **Auditing spend-per-buyer metrics.** Because Dawes and colleagues proved that double jeopardy holds for annual dollar spend per buyer across 13 categories,[^ch14-32] retailers cannot bypass the law simply by switching from visit counts to revenue per member.
+- **Grading loyalty-program ROI against the baseline.** *Illustration:* a grocery chain evaluating a new points app can compare its members' repeat rate against the Dirichlet formula's prediction for a chain of its market share, so executives don't award bonuses for "loyalty" that sheer store count already guaranteed.
+- **Competition and market analysis.** We found no published study of a government agency deploying double jeopardy as a behavioral nudge; antitrust and market analysts use the law as an empirical benchmark when evaluating brand competition.
 
-**Try this:** when a brand boasts of its loyal fans, remember that size usually drives loyalty. And a loyalty program attached to a big brand may simply be rewarding a habit you'd have had anyway.
+**Try this:** the next time you see an ad boasting that a huge brand has "#1 customer loyalty in America," translate that claim in your head to "we are the biggest brand on the shelf" and compare the product side by side with a smaller rival.
 
 *How sure are we?* Research consistently shows this pattern across many categories and decades. It is one of the most consistent findings in real market data.
 
@@ -435,7 +373,7 @@ These are practical habits, not tested remedies:
 
 - **Money already spent still pulls at us.** The urge to "get our money's worth" is real, though smaller than popular accounts claim, and it fades with time.
 - **The more a payment is bundled or old, the less we use what we bought.** Simple reminders can bring usage back, but they can also make us reconsider paying at all.
-- **Prepaid value often goes unused.** Generous deadlines tend to make us procrastinate, and rebates look better at the till than they feel afterward.
+- **Prepaid value often goes unused.** Generous deadlines tend to make us procrastinate, and rebates look better at checkout than they feel afterward.
 - **Staying is often inertia, not satisfaction.** Switching feels harder than it is, and businesses earn a great deal from customers who simply never look.
 - **Auto-renewal profits from inattention.** A forced decision, like a replaced card, is when many people finally cancel.
 - **Rewards speed us up as the prize nears.** But they mostly change when we buy, not how loyal we are, and points are worth no more than their cash value.

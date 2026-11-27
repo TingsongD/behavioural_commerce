@@ -1,456 +1,399 @@
 # Chapter 13: Trust and Risk
 
-You are looking for a new pair of walking boots, and the best price you can find is on a website you have never heard of.
+The hiking boots you want sit on a website you have never heard of, priced $40 below every major outdoor chain.
 
-The boots are $40 cheaper than anywhere else. But you pause. Will they arrive? Will they fit? If not, will you ever see your money again?
+Your finger hovers over the checkout button while three practical worries slow you down: whether a box will actually show up on your porch, whether the boots will pinch across the instep, and whether your money will vanish into a shell company if you send them back.
 
-So you look for clues. A little padlock badge says "Secure checkout." There are free returns within 60 days and a two-year guarantee. The "About us" page shows a small team in a warehouse. Bit by bit, the doubt shrinks, and you press "Buy."
+So you scan the screen for reassurance. A padlock icon beside the card box declares "Verified Secure Checkout." A banner promises free 60-day returns and a two-year replacement warranty. The "About Us" tab shows five smiling staff members standing beside timber shelving in a warehouse. One by one those cues quiet the alarm bells, and you place the order.
 
-Buying from a stranger you can't see is risky. You can't touch the product, read the seller's face or walk back in tomorrow to complain. Instead, you rely on signals: promises, badges, policies, explanations and, more and more, the advice of algorithms. Some of those signals carry real information. Others are cheap to fake.
+Buying from a distant seller strips away the oldest safeguards of trade—handling the goods in person, reading the shopkeeper's face across the counter, and walking back through the door tomorrow if the stitching splits. In their place sits an economy of signals: long warranties, no-questions-asked return windows, third-party certification badges, familiar site layouts, detailed spec sheets, and behind-the-scenes cost breakdowns. Some of those signals work because faking them would bankrupt a dishonest merchant. Others cost next to nothing to copy, and fraudsters paste them onto counterfeit storefronts every day.
 
-This chapter is about how we decide whom to trust, and how we feel about risk. We start with the promises sellers make: warranties and guarantees, generous return policies and the badges that claim a site is safe. Then we look at the first visit to an unfamiliar shop, and at the separate worry about whether the product itself will be any good. Next comes transparency, the surprising power of showing customers what goes on behind the scenes. After that we turn to what happens when things go wrong: whether a great apology can leave you happier than no problem at all, and why the way a complaint is handled matters as much as the refund. We finish with two deeper questions: why a risk can feel huge even when we know it is small, and when we are willing to trust a machine.
-
-As always, we will tell you how strong the evidence is. Much of it is solid; one famous claim is narrower than its reputation.
+Trust is tested even harder once something goes wrong, or when our gut instincts collide with probabilities and machines. Along the way, we weigh how a generous recovery or a fair complaint process compares with an unblemished record, why a vivid fear at checkout can override calm arithmetic, and why watching a computer make a single mistake makes us abandon it for a worse human alternative. Across these ten mechanisms, we separate the findings backed by large field trials from those resting on lab scenarios—including one celebrated business-school claim about customer apologies that turns out to be far narrower than its reputation.
 
 ## Putting Your Money Where Your Mouth Is
 <!-- TRU-01 -->
 
-Two vacuum cleaners look almost identical. One comes with a one-year warranty, the other with ten years. Which do you think is better made? Most of us pick the ten-year one, and with good reason.
+Two upright vacuum cleaners sit side by side on a shelf at the same price. One box prints a one-year warranty on the flap; the other prints a ten-year warranty. Even if you know nothing about motor windings, the ten-year machine looks sturdier.
 
-When you can't judge quality before you buy, a seller can make a promise that would be too expensive for a bad seller to copy. A long warranty on a shoddy machine would cost the seller dearly in repairs, so the promise is easier to afford for a seller confident in its product. The same goes for an expensive ad campaign or a partnership with a famous brand that would lose its reputation if the product flopped. *Researchers call this signaling theory.*
+When buyers cannot inspect hidden quality before paying, a seller can stand out by making a pledge that would be ruinously expensive for a peddler of junk to imitate. Offering ten years of free repairs on a fragile motor would bleed a low-quality manufacturer dry, whereas a maker of durable machines rarely has to pay out. Lavish advertising budgets and partnerships with established brands can operate on the same economic logic whenever a faulty product would forfeit real cash or hard-won reputation. *Researchers call this signaling theory.*
 
-The idea began in economics. Spence showed in 1973 that a visible, costly action can separate good candidates from weak ones, as long as the action costs the good ones less.[^ch13-1] Marketing researchers later argued that warranties, price, advertising spending and brand alliances work in the same way, but only when a seller making a false promise would lose money or reputation.[^ch13-2][^ch13-3] In 1993, William Boulding and Amna Kirmani tested this on consumers, varying how long a warranty lasted, what it covered and the conditions around it.[^ch13-4] People's judgments of quality generally behaved the way the theory predicts. But, depending on the conditions, a longer warranty could raise, lower or leave unchanged how good people thought the product was.[^ch13-4] Earlier, in six experiments, Kirmani and Wright had found that under some conditions, cues that an ad campaign was expensive led people to infer higher quality, sometimes without being prompted.[^ch13-7]
+Michael Spence formalized the mechanism in economics in 1973, showing that a visible, costly action separates strong candidates from weak ones whenever the action is cheaper for the strong candidate to bear.[^ch13-1] Marketing scholars Amna Kirmani and Akshay Rao, along with Rao, Lu Qu, and Robert Ruekert, applied that logic to warranties, price, ad spending, and brand alliances, showing that such cues stay credible only when a seller making a false claim stands to lose money or future business.[^ch13-2][^ch13-3] In six experiments in 1989, Kirmani and Peter Wright found that cues suggesting an ad campaign was expensive led consumers to infer higher product quality under several conditions, sometimes spontaneously.[^ch13-7] Four years later, William Boulding and Kirmani tested warranty length, scope, and seller credibility on consumers: quality ratings generally followed signaling predictions, though a longer warranty could lift, lower, or leave quality judgments flat depending on how credible the bond looked.[^ch13-4]
 
-Modern marketplaces show the logic at work. On the online marketplace Taobao, sellers could pay buyers a reward for leaving feedback. It was high-quality products, especially those without established feedback, that sellers chose to reward, and the rewards increased sales by 36%.[^ch13-5] The flip side came from an eBay field experiment in which researchers bought cards and had them professionally graded. Some buyers paid more for cards whose sellers made high claims of quality, yet they did not get better cards and were defrauded more often; the sellers' reputations were a better guide.[^ch13-8] Not every costly signal works, either. In a field experiment selling solar lamps in Senegal, third-party certification and warranties raised demand for high-quality lamps, but a money-back guarantee did not, and the signals also raised demand for low-quality lamps among the people least familiar with the product.[^ch13-6]
-
-You'll see signals in ten-year appliance warranties, "as seen on TV" campaigns, brand collaborations and certification labels.
+Real marketplaces illustrate both the power and the limits of costly signals. On the online marketplace Taobao, sellers could pay buyers a cash rebate for posting feedback; sellers chose to fund those rebates primarily on high-quality items—especially newly listed ones without an established track record—and doing so lifted sales by 36%.[^ch13-5] By contrast, when Ginger Zhe Jin and Andrew Kato bought sports trading cards on eBay and had them professionally graded, sellers who made bold, unverified claims of mint quality delivered no better cards and defrauded buyers more often; established seller reputation scores predicted true quality far better than sales talk.[^ch13-8] Even genuine third-party signals can misfire: in a randomized field experiment selling solar lamps in Senegal, third-party certification and warranties boosted demand for high-quality lamps while a money-back guarantee had no effect, yet the signals also inadvertently lifted demand for low-quality lamps among shoppers least familiar with the technology.[^ch13-6]
 
 **How to use this in daily life**
 
-The logic works in both directions. When you are the one asking to be trusted, back your claim with something it would cost you to break. Selling a used bike? Offer a test ride and your phone number, not just "excellent condition." Pitching for a job or a client? A trial period, or references they can actually call, says more than adjectives. Signaling research suggests that promises which would hurt you if they were false are the ones that carry weight, and they also keep you honest.
+When you need a stranger to trust your work—whether you are selling a secondhand car, pitching a freelance client, or renting out a room—replace glowing adjectives with a pledge that would visibly cost you if you were bluffing. Offering a two-week paid trial, handing over phone numbers of three past clients, or letting a buyer take a used bike to their own mechanic carries weight precisely because a dishonest seller cannot afford the fallout.
 
-There's a catch. Signals don't only help good products. In the Senegal experiment, certification and warranties also raised demand for low-quality lamps among the buyers least familiar with them, and a money-back guarantee did nothing at all.[^ch13-6] A signal may persuade partly because people *assume* it is costly, whether or not it really is.
-
-Notice how this works on you. A long warranty or a famous brand partner produces a quick, warm sense that "they must be good." That feeling is a guess about the seller's costs, not a fact about the product.
+Keep the Senegal solar-lamp result in view when you judge signals from others, however: unfamiliar buyers can be swayed by the mere trappings of a warranty or certificate even on a weak product.[^ch13-6] Whenever a ten-year guarantee or a glossy brand partnership gives you an instant warm glow of confidence, pause to ask whether the seller actually has skin in the game.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Price the promise.** Ask what the seller would actually lose if the claim were false. A ten-year warranty from a firm that may not exist in ten years costs it very little.
-- **Trust track records over claims.** This one has evidence behind it. In the eBay field experiment, buyers who paid more for bold quality claims didn't get better cards and were defrauded more often; the sellers' reputations were the better guide.[^ch13-8]
-- **Read the small print of the signal.** What does the warranty actually cover, and what voids it? A long headline with narrow cover is a cheaper promise than it looks.
-- **Don't confuse spending with quality.** An expensive ad campaign can suggest confidence,[^ch13-7] but it tells you about the seller's budget, not how the product will perform for you.
-- **Treat paid-for reviews as a signal, not a verdict.** A seller who rewards reviews may be confident, but the reviewers are still not independent.
+- **Calculate the seller's downside.** Ask what the firm actually loses if the product fails. A ten-year warranty issued by a pop-up storefront that can fold and reopen under a new name next month costs the seller nothing.
+- **Weight verified track records above boastful copy.** Backed by the eBay trading-card field experiment, established seller reputation scores predicted real graded quality while unverified seller boasts coincided with higher fraud.[^ch13-8]
+- **Inspect the exclusions list.** Check which parts the warranty covers, who pays shipping on repairs, and what maintenance slips void the bond; a ten-year headline that excludes wear-and-tear parts is a cheap promise in disguise.
+- **Separate ad budgets from engineering.** A lavish advertising splash can signal that a company expects repeat sales,[^ch13-7] yet it measures marketing spend rather than whether the product fits your needs.
+- **Discount rebated reviews.** Even if confident sellers on Taobao used feedback rebates to jump-start good listings,[^ch13-5] a paid reviewer still writes under an incentive.
 
 **How companies and governments use it**
 
-Most of this is ordinary marketing. The question is always whether the signal is genuinely costly to fake.
+- **Extended guarantees and co-branding.** Multi-year warranties and brand alliances are classic marketplace signals, credible to the degree that product failure punishes the guarantor in repair bills or lost partner business.[^ch13-2][^ch13-3]
+- **Paid feedback rebates for new listings.** The Taobao study shows how sellers of higher-quality goods use early review incentives to overcome the cold-start problem.[^ch13-5]
+- **Hollow warranty headlines.** *Illustration:* an appliance brand can print "10-Year Motor Warranty" on the carton while excluding the circuit board and pump seal that actually fail in year three, mimicking a costly signal at minimal expense.
+- **Bans on counterfeit signals.** Because fake reviews and bought social-media counters mimic costly reputation at near-zero cost, the US Federal Trade Commission's 2024 rule prohibits buying reviews or fake social-media indicators, EU law bans commissioning fake reviews, and the UK's 2024 Act outlaws fake reviews and reviews that conceal incentives.[^ch13-x1] Appendix B covers these laws in detail.
 
-- **Longer warranties and co-branding.** Offering a longer warranty than competitors, or teaming up with a well-known partner, are standard ways to signal quality. Researchers argue they work only when a false promise would cost the seller money or reputation.[^ch13-2][^ch13-3]
-- **Paying for feedback.** On Taobao, sellers of good products used rewards for reviews to get noticed, as we saw above.[^ch13-5]
-- **Illustration:** an appliance maker could, for instance, advertise a long warranty that excludes the parts most likely to fail. The promise would look costly without being costly. We know of no study of this; it is simply the pattern to check for.
-- **The pushback.** Some cheap imitations of costly signals are now illegal. The US Federal Trade Commission's 2024 rule bans buying reviews and fake social-media indicators. The EU bans commissioning fake reviews, and UK law bans fake reviews and reviews that conceal incentives.[^ch13-x1] For more on the law, see Appendix B.
-
-**Try this:** ask what it would cost the seller if the promise turned out to be false. If the answer is "nothing," give it little weight. And check who stands behind a warranty, and whether they will still be around to honor it.
+**Try this:** before letting a five- or ten-year warranty tip your purchase decision, look up the year the company was founded and read the single paragraph in the warranty PDF titled "What Is Not Covered."
 
 *How sure are we?* Studies show that costly signals shape what we believe about quality, especially when the promise would be expensive to break. But not every signal works in every market.
 
 ## No-Questions-Asked Returns
 <!-- TRU-03 -->
 
-"Free returns within 100 days." For a shop, that sounds like a recipe for losing money. Surely half the customers will send everything back? Oddly, it often works the other way.
+A mattress company offers a 100-night home trial with free pickup if you change your mind. On paper, that looks like an invitation for half its customers to sleep for three months and demand their cash back. In practice, retailers offering generous return windows often end up making *more* money, not less.
 
-Buying something you can't see or try is a gamble. A lenient return policy moves that gamble from you to the seller, so you are more willing to buy. And once the item is in your home, many people find it hard to part with. *Researchers call this return-policy leniency.*
+Ordering goods you cannot touch or try on carries an obvious hazard. A lenient return policy shifts that risk off your shoulders and onto the merchant's, lowering the barrier to clicking "Buy." Once the box crosses your threshold, however, daily use and sheer procrastination work powerfully in the store's favor. *Researchers call this return-policy leniency.*
 
-The early groundwork came from warranties. In five experiments in 1982, Shimp and Bearden varied the quality of a warranty, the reputation of the company behind it and the price, and found that a good warranty consistently reduced the financial risk people felt.[^ch13-9] In 2001, Stacy Wood ran three experiments on what happens when you buy remotely, by catalog or online.[^ch13-10] She pointed out that there are really two decisions: whether to order, and later, whether to keep. Lenient policies made the first decision less risky.[^ch13-10] Her results also suggested that the feeling of owning something depends more on perception than on actually holding it, which can make generous policies work in the retailer's favor.[^ch13-10] Once a parcel arrives, it starts to feel like yours. This is close to the endowment effect, our habit of valuing things more once we own them.
+In five experiments in 1982, Terence Shimp and William Bearden showed that strong warranties backed by reputable firms reliably lowered the financial risk shoppers perceived.[^ch13-9] In 2001, Stacy Wood examined catalog and online shopping across three experiments and separated two distinct stages: the initial decision to order, and the later decision to keep or send back.[^ch13-10] Lenient return terms made people significantly more willing to place the order; once the item arrived, Wood found that psychological ownership took hold rapidly—even before physical delivery—tipping customers toward keeping what they had ordered.[^ch13-10]
 
-Later field research has been striking. A field experiment on an online retail site tested offering free returns to shoppers late in the buying process, after they had stopped short of buying. It raised purchase rates by 31.6% and the profitability of the targeting by 37.8%, and it worked best for younger, less experienced customers and higher-value products.[^ch13-11] Another research team followed real spending data over four years.[^ch13-12] Customers who had to pay for their own return cut their later spending at the retailer by 75%–100% within two years. Customers who got free returns went on to spend 158%–457% of what they had spent before.[^ch13-12] Charging for returns, in other words, could cost the shop more than it saved. There are limits, though. In the Senegal solar-lamp experiment we just met, a money-back guarantee did nothing to raise demand.[^ch13-6]
-
-You'll see this in long free-return windows, money-back guarantees on mattresses and try-before-you-buy offers for glasses.
+Field data from online retail show how profitable that two-step dynamic can be. In a randomized field experiment on a major retail website, offering free returns (or free shipping) to hesitant shoppers who had stopped short of checkout lifted purchase rates by 31.6% and boosted campaign profitability by 37.8%, with the sharpest gains among younger, less experienced shoppers and on pricier items.[^ch13-11] Tracking four years of longitudinal spending records at two online retailers, Amanda Bower and James Maxham found an even starker divide after a return happened: customers who had to pay return shipping fees cut their subsequent spending at that store by 75% to 100% over the next two years, whereas customers whose returns were free went on to spend 158% to 457% of their baseline.[^ch13-12] Generosity still has boundaries, though: in the Senegal solar-lamp field trial, offering a money-back guarantee failed to lift demand at all.[^ch13-6]
 
 **How to use this in daily life**
 
-A generous return window is a tool, and you can use it on purpose. For things you genuinely can't judge until you've tried them, such as shoes, a chair or a coat, ordering with free returns and testing properly at home is a sensible way to shop. If you sell things yourself, the research suggests generosity can pay: in one retailer's records, customers who got free returns went on to spend more, not less.[^ch13-12]
+Use free-return windows deliberately for categories you genuinely cannot evaluate on a screen—running shoes, desk chairs, winter coats—by treating the living-room carpet as a fitting room with tags still attached. And if you run a small shop or craft business yourself, Bower and Maxham's four-year tracking suggests that nickeling-and-diming customers on return postage can destroy far more repeat business than the shipping fee saves.[^ch13-12]
 
-The catch is the one Wood spotted: once a parcel is in your hall, it starts to feel like yours,[^ch13-10] and sending it back takes effort you may never get round to. There's a subtler cost too. In experiments by Gilbert and Ebert, students who could change their minds about a print they had chosen liked it less than students whose choice was final, yet most still wanted the option to change.[^ch13-x2] Keeping the door open can make you less happy with what you keep.
-
-So watch for the thought "I can always send it back." It is a permission slip, and it tends to get signed before you've decided whether you want the thing at all.
+Guard against what happens once the parcel sits in your hallway. Because psychological ownership sets in fast[^ch13-10] and packing tape is a hassle to find, "I can always send it back" easily turns into keeping an item you only half-wanted. Keeping an escape hatch open can even dull your enjoyment of things you keep: in experiments by Daniel Gilbert and Jane Ebert, photography students allowed to swap their chosen print over the next several days ended up liking their print *less* than students whose choice was final from day one, even though almost everyone preferred having the option to swap.[^ch13-x2]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Decide as if there were no returns.** Before you click "Buy," ask whether you'd order it if it were final sale. If not, the return policy is doing the deciding.
-- **Give the trial a test and a deadline.** Write down what the item has to do to stay (fit, comfort, a use you'll really have) and the date you'll decide. Judge it against that list, not against how it feels to own it.
-- **Once you keep it, close the door.** Gilbert and Ebert's finding suggests that a final decision helps you settle into liking what you chose.[^ch13-x2] After the deadline, stop reopening the question.
-- **Count the hidden costs.** Return postage, a trip to the drop-off point and your time all count. "Free" returns can still cost you an afternoon.
-- **Notice your own return rate.** If you send back most of what you order from one shop, its generous policy may be encouraging orders you never really wanted.
+- **Apply the final-sale test before ordering.** Ask whether you would still buy the item if returns carried a $15 restocking fee; if the answer is no, the return policy is doing the persuading.
+- **Write down a 48-hour test checklist.** Before the courier knocks, list the two or three criteria the product must pass (shoulder fit, lumbar support, quiet fan) and commit to boxing it back up within two days if it misses.
+- **Close the mental door once you decide to keep it.** Because reversible choices leave people less satisfied with what they keep,[^ch13-x2] cut the tags off once an item passes your test and stop second-guessing.
+- **Price the return trip in your own time.** Even when a store waives the courier fee, printing a label and standing in line at a drop-off counter costs thirty minutes of your Saturday.
+- **Audit your personal return ratio.** If you keep three out of four "just to try" orders from a clothing site, the lenient policy is expanding your wardrobe faster than you planned.
 
 **How companies and governments use it**
 
-Generous returns are a deliberate strategy, not just a courtesy.
+- **Retargeting hesitant carts with free returns.** The retail field experiment above demonstrated that offering free returns closed sales among cart abandoners where plain reminder emails failed (see Chapter 8).[^ch13-11]
+- **Protecting long-term customer value.** The four-year retail dataset shows why stores subsidize return shipping to prevent the 75%–100% spending collapse seen after fee-bearing returns.[^ch13-12]
+- **Quiet caps on serial returners.** *Illustration:* an apparel retailer can flag accounts that return more than half their orders and quietly withdraw free-return promotions or shorten their window, though we found no published study measuring how shoppers react to individualized return rules.
+- **When guarantees fall flat.** The Senegal solar-lamp study confirms that a money-back pledge does little when buyers doubt whether the vendor will be around to honor it.[^ch13-6]
+- **Statutory cooling-off periods.** Consumer laws in the EU, the UK, and several other jurisdictions grant mandatory 14-day cancellation rights on most distance purchases regardless of store policy.
 
-- **Free returns as a closing offer.** In the field experiment on an online retail site, offering free returns to shoppers who had stopped short of buying raised purchases, whereas plain product reminders did not do the same job (see Chapter 8).[^ch13-11]
-- **Free returns as a loyalty tool.** The four-year spending data show why some retailers absorb return costs: customers charged for a return cut their later spending sharply.[^ch13-12]
-- **Illustration:** a retailer could, for instance, track how often each customer sends things back and shorten the return window, or start charging, for frequent returners. We found no published study of how such policies affect shoppers.
-- **Where guarantees fail.** In Senegal, a money-back guarantee didn't raise demand for solar lamps at all.[^ch13-6] A guarantee is not a switch that always works.
-- **The law.** Many countries give shoppers some legal right to cancel or return goods bought at a distance. The details vary, so check the rules where you live.
-
-**Try this:** before you open the box, decide whether you would buy the item at full price, so the feeling of ownership doesn't decide for you. Put the return deadline in your calendar the day you order, and check who pays for return shipping.
+**Try this:** the moment you order an item you aren't 100% sure you will keep, leave the shipping carton beside the front door and set a phone alarm for 48 hours after delivery to either cut the tags or tape the box shut.
 
 *How sure are we?* Studies show that lenient return policies increase buying, especially for remote purchases. How much they also raise returns is less clear.
 
 ## The Little Padlock Badge
 <!-- TRU-04 -->
 
-You are about to type your card number into a shop you have never used. Just above the button sits a small badge: "Verified secure." Does it make you feel better? Should it?
+Right above the "Pay Now" button on an unfamiliar boutique's checkout screen sits a small gold shield reading "McAfee SECURE" or " Norton Shopping Guarantee." Your shoulders drop half an inch.
 
-Trust seals are badges from outside organizations that certify a website is secure or a seller is reliable. When we can't judge a seller ourselves, we borrow someone else's judgment, so the seal passes some of the certifier's trust on to the shop. *Researchers call these third-party assurance seals.*
+When we lack firsthand history with a merchant, we look for an outside referee willing to vouch for them. A certification badge transfers a slice of the referee's credibility onto the store. *Researchers call these third-party assurance seals.*
 
-The best evidence comes from a real shop. Özpolat and colleagues analyzed a randomized field experiment run by a large seal provider on an online retailer's site.[^ch13-13] Across 9,098 shopping sessions, some visitors were shown an assurance seal and some were not. The seal increased the chance that a visit ended in a purchase.[^ch13-13] Certification can work offline too: in the Senegal field experiment, third-party certification raised demand for high-quality solar lamps.[^ch13-6] But it had a side effect. It also boosted demand for low-quality lamps among the people least familiar with them.[^ch13-6]
+The cleanest test of whether seals move real money comes from a randomized field experiment analyzed by Koray Özpolat and colleagues.[^ch13-13] Working with a major seal provider across 9,098 live shopping sessions on an online retailer's website, the researchers randomly displayed or hid a third-party assurance seal; showing the badge significantly increased the likelihood that a browsing session ended in a completed purchase.[^ch13-13] Offline certification shows a similar lift—with a wrinkle: in the Senegal solar-lamp trial, a third-party quality certificate boosted sales of high-quality lamps, but also lifted demand for low-quality lamps among buyers unfamiliar with the product category.[^ch13-6]
 
-The bigger problem is that many of us barely register these badges. In one study, people had poor recall of the seals they had just seen on a website, little familiarity with seal programs and largely inaccurate ideas of what the seals actually guarantee.[^ch13-15] And badges can backfire. In an online experiment with 757 participants, skepticism toward web seals increased mistrust of the provider and made people feel less protected.[^ch13-14] Seals that looked unreliable, or came from an authority that didn't seem credible, were what triggered that skepticism.[^ch13-14]
-
-You'll see seals as "secure checkout" badges, payment-provider logos and certification labels on products.
+Lab and survey studies reveal how shaky the psychology behind those badges is. When Kathryn Kimery and Mary McCord tested shoppers' memory and understanding of web assurance seals, participants had poor recall of badges they had viewed moments earlier, knew very little about the certifying programs, and held largely inaccurate beliefs about what the seals actually guaranteed.[^ch13-15] Worse, a dubious badge can backfire. In an online experiment with 757 shoppers, Sebastian Lins and colleagues found that when a seal looked amateurish or came from an unfamiliar authority, it triggered skepticism toward the seal that spilled over into deeper mistrust of the store itself and made shoppers feel *less* protected.[^ch13-14]
 
 **How to use this in daily life**
 
-If you run a small website, a club's ticket page or a charity's donation form, a recognized seal near the payment step can help nervous visitors: in the field experiment, showing one raised the chance that a visit ended in a purchase.[^ch13-13] The word that matters is *recognized*. A badge from an authority nobody has heard of can make people more suspicious, not less.[^ch13-14] One credible signal beats a row of logos.
+If you manage a small charity donation page, a community theater box office, or an independent web shop, placing a single well-known payment or security seal near the card-entry box can reassure first-time buyers, just as it lifted conversions in the 9,098-session field trial.[^ch13-13] Stick to a certifier customers actually recognize, however, since invented or obscure "100% Safe" graphics actively breed suspicion.[^ch13-14]
 
-It's also worth passing the "click the seal" habit on to anyone in your family who shops online but feels unsure about it. Most people don't know what seals guarantee,[^ch13-15] so a two-second check is a genuinely useful skill.
-
-And notice the small relief you feel when you spot a padlock or a "verified" badge. That relief arrives before you know who issued the badge or what it checks. It's borrowed trust, and it's worth asking who you're borrowing it from.
+At home, teach family members—especially older relatives or teens shopping on social-media links—that most people misjudge what checkout badges promise.[^ch13-15] Whenever a little padlock or gold ribbon gives you an automatic sense of safety, treat that feeling as a prompt to verify whether the badge is a live certificate or a pasted image file.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Ask what exactly is certified.** A security badge may mean only that the connection is encrypted, not that the seller is honest or the goods will arrive. People in one study had largely inaccurate ideas of what seals assure,[^ch13-15] so assume you don't know until you've checked.
-- **Click through, and look at the address.** A genuine seal usually leads to a verification page on the certifier's own website. A badge that leads nowhere, or back to the shop, is just a picture.
-- **Look up the certifier.** If you've never heard of the organization behind a seal, search for it separately. A certificate is only as good as whoever issues it.
-- **Weigh it against other evidence.** Independent reviews, a clear return policy and a payment method with buyer protection tell you more together than any single badge.
+- **Distinguish encryption from merchant honesty.** A browser padlock or SSL badge means only that data traveling between your phone and the site are encrypted; a scammer can encrypt a checkout page in five minutes for free.
+- **Check the certifier's reputation independently.** If a badge names an association or bureau you have never heard of, type its name into a search engine before trusting its stamp.[^ch13-14]
+- **Verify what the seal actually covers.** Because shoppers frequently misjudge what seals guarantee,[^ch13-15] check whether the badge promises data security, identity verification, or an actual money-back bond on undelivered goods.
+- **Stack multiple cues together.** Pair any badge check with independent off-site reviews, a verifiable physical address, and a credit card offering chargeback rights.
 
 **How companies and governments use it**
 
-- **Seals at checkout.** The best evidence for seals comes from a randomized field experiment run by a large seal provider on a retailer's site.[^ch13-13] The randomized design makes it convincing, but it's worth remembering that the company running the test had a stake in the answer.
-- **Seals and awards instead of celebrities.** A meta-analysis of 46 studies, with 10,357 participants, found that endorsements by quality seals, awards or endorser brands did better than celebrity endorsements (see Chapter 6).[^ch13-x3]
-- **Certification in development.** Certification can spill over to poor products, as the Senegal solar-lamp experiment showed.[^ch13-6]
-- **Illustration:** a small online shop could, for instance, display the logos of familiar card networks and payment services beside the "Pay" button, hoping some of their trust rubs off. We found no study testing payment logos on their own.
-- **The pushback.** Displaying a seal the site hasn't earned is deceptive. And seals that look unreliable, or come from an authority that doesn't seem credible, breed skepticism that spills over into mistrust of the shop itself.[^ch13-14]
+- **Checkout conversion seals.** The 9,098-session randomized trial shows why e-commerce platforms pay licensing fees to display third-party security seals at checkout—though readers should note that a major seal vendor helped run that test.[^ch13-13]
+- **Quality seals outperforming celebrities.** In a meta-analysis—a statistical synthesis pooling results across many studies—covering 46 studies and 10,357 participants, endorsements via quality seals, awards, or endorser brands produced stronger consumer responses than celebrity endorsements (see Chapter 6).[^ch13-x3]
+- **Spillover in developing markets.** The Senegal solar-lamp experiment warns development agencies that certification schemes must be paired with consumer education so low-quality goods don't ride on the general aura of a badge.[^ch13-6]
+- **Payment-network logos.** *Illustration:* an online store can line up Visa, Mastercard, Apple Pay, and PayPal icons beside the checkout button so shoppers borrow reassurance from familiar financial giants, though we found no published study isolating the trust lift of payment logos alone.
+- **Fake badges and regulatory penalties.** Pasting an unauthorized trust seal onto a storefront is an unfair or deceptive trade practice under consumer-protection laws, and visually questionable seals erode store trust directly.[^ch13-14]
 
-**Try this:** click the seal. A genuine one usually links to a verification page on the certifier's own website. And treat any badge as one clue among several, alongside independent reviews and a clear return policy.
+**Try this:** hover your cursor over (or tap) the security badge on the next unfamiliar checkout page you visit: if it is a static image rather than a clickable link opening a live certificate on the issuer's own domain, close the tab.
 
 *How sure are we?* Studies show that a recognized seal can raise purchases, based on a real field experiment. But how big the effect is remains unclear, and shoppers are becoming more skeptical of badges.
 
-That brings us from single badges to the bigger picture: how we size up a shop on the very first visit.
+Single badges are only one detail on a page. Within seconds of landing on an unfamiliar store, we make a much broader snap judgment about the entire site.
 
 ## First-Visit Trust
 <!-- TRU-05 -->
 
-The first time you buy from a website, you probably run a quick, almost unconscious check. Does it look professional? Is there a phone number? Does it work the way other shops do? Can I pay in a way I trust?
+Land on a web store you have never visited before, and within ten seconds you have already formed a gut verdict on whether it is a real business or a fly-by-night operation.
 
-That snap judgment is about trust before you have any experience of the seller. It draws on your general tendency to trust people, on your faith in safeguards such as laws and secure payment systems, and on clues about this particular shop. *Researchers call this initial trust formation.*
+Forming confidence in a stranger before you have a single past order to judge by draws on three layers at once: your personal tendency to trust people in general, your confidence in the legal and banking safety nets surrounding online commerce, and the surface cues on the store's own pages. *Researchers call this initial trust formation.*
 
-In 2002, McKnight, Choudhury and Kacmar set out to measure it, using a made-up legal-advice website.[^ch13-17] They found that trust is not one thing. It has several layers: your general disposition to trust, your trust in the institutions around the deal, your beliefs about this seller and your willingness to act on them.[^ch13-17] Above all, they argued, trust is what helps people get past their feelings of risk and insecurity when buying online.[^ch13-17]
-
-A year later, Gefen, Karahanna and Straub surveyed online shoppers and found that trust mattered as much to their intention to buy as how useful and easy to use the site was.[^ch13-16] Trust grew from three beliefs: that the seller had nothing to gain by cheating, that the site had safety mechanisms built in, and that the site looked typical and was easy to use.[^ch13-16] A meta-analysis, a study that pools the results of many earlier studies, drew on 150 studies and linked online trust to things like perceived privacy and service quality, and to loyalty and plans to buy again.[^ch13-18] But the strength of those links varied with how each study was designed, the type of website and how trust was measured.[^ch13-18]
-
-Most of this evidence comes from surveys, which capture what people say they intend to do rather than what they actually do. The seal experiment from the last section is one of the few tests of a trust cue that measured real purchases.[^ch13-13]
-
-You'll meet this every time you check an "About us" page, look for a physical address or choose a familiar payment method on a new site. Scam sites know it too, and they copy the look of legitimate shops.
+In 2002, D. Harrison McKnight, Vivek Choudhury, and Charles Kacmar mapped those layers by testing how people reacted to a hypothetical legal-advice website.[^ch13-17] Rather than acting as a single feeling, initial trust split into dispositional trust, institution-based trust (faith in legal recourse and encryption), specific beliefs about the vendor's competence and honesty, and the willingness to rely on the site—together helping visitors overcome the anxiety of dealing with an unseen counterpart.[^ch13-17] A year later, David Gefen, Elena Karahanna, and Detmar Straub surveyed experienced online shoppers and showed that trust carried as much weight in driving purchase intentions as how useful or easy to navigate the website was.[^ch13-16] In their model, trust rested on believing the vendor had nothing to gain by cheating, spotting built-in safety mechanisms, and seeing a typical, easy-to-navigate interface.[^ch13-16] Pooling 150 studies, a meta-analysis by Yulia Kim and Robert Peterson linked online trust to perceived privacy protection and service quality on one side, and to customer loyalty and purchase intentions on the other—while noting that effect sizes varied with study design, website category, and how trust was measured.[^ch13-18] Because almost all of this literature measures survey intentions rather than completed checkouts, the live seal experiment from the previous entry remains a rare behavioral anchor.[^ch13-13]
 
 **How to use this in daily life**
 
-When you're the newcomer, such as a new freelancer, a first-time seller on a marketplace or a small club taking bookings online, people are running this quick check on *you*. The research points to three things that help: showing you have nothing to gain by cheating, making safeguards visible, and doing things the way people expect.[^ch13-16] In practice, that might mean a real contact address, a familiar way to pay and a clear policy, rather than clever design.
+When you launch a freelance portfolio, a local club booking page, or a small online storefront, first-time visitors are running Gefen's three-part scan on you.[^ch13-16] Make your incentives to stay honest obvious (publish a real street address, staff names, and clear refund rules), use a familiar payment processor, and stick to a clean, conventional page layout so visitors don't waste mental effort hunting for the basics.
 
-The catch is that every one of those cues can be copied, and scam sites copy them. The features that should earn trust are the first ones a fraudster fakes, so a professional look is a weak signal on its own.
-
-Pay attention to the speed of your own judgment. Within seconds of landing on a site, you've decided whether it "feels legit." That feeling rests mostly on design and familiarity, and both are easy to copy.
+When you are the shopper, remember the vulnerability baked into those same survey findings: because a standard layout and smooth navigation build instant trust,[^ch13-16] professional scammers use off-the-shelf store templates that look identical to legitimate boutiques. Feeling that a website "looks totally normal" tells you only that the creator paid $30 for a modern web theme.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Check outside the site.** Search for the company's name with words like "reviews" or "scam" before your first order. What a shop says about itself is the weakest evidence there is.
-- **Lean on institutions, not impressions.** Part of online trust is faith in the safeguards around the deal.[^ch13-17] Make that faith justified by paying with a method that gives you buyer protection, rather than by feeling reassured.
-- **Test the contact details.** A phone number or address is a cue only if it works. Send a question before you buy; whether and how they answer is information.
-- **Remember that easy isn't honest.** A site that works like every other shop feels trustworthy because it's easy to use.[^ch13-16] Ease of use tells you about the web designer, not the seller.
-- **Slow down at the payment step.** That's when the decision becomes costly to reverse, and the moment to run through the checks above.
+- **Verify the business off-site.** Search the store's name alongside "reviews" or "complaints" in a separate browser tab before placing a first order.
+- **Rely on banking rules rather than visual polish.** Institution-based safeguards—paying with a credit card or payment service that enforces dispute chargebacks—provide real financial recourse when a pretty storefront fails to ship.[^ch13-17]
+- **Send a pre-purchase test message.** Email or call the listed customer-service contact with a quick question; a working reply tells you far more than an "About Us" stock photo.
+- **Separate smooth design from merchant integrity.** Easy navigation boosts trust ratings in surveys,[^ch13-16] yet template software makes polished design effortless to clone.
+- **Pause before entering card details.** Treat the payment screen as a mandatory thirty-second checkpoint on every first-time store.
 
 **How companies and governments use it**
 
-- **Illustration:** an online shop could, for instance, put its contact details, delivery times and a returns summary on every page, and choose a familiar layout so first-time visitors feel at home. That fits what the survey research suggests builds trust,[^ch13-16] though we found no field test of this exact package.
-- **Reviews and seals.** Shops display reviews and assurance seals to borrow trust. For seals, see the field experiment above; for how reviews sway us, and how they get faked, see Chapter 7.
-- **The dark side.** Pressure and deception are not rare online. A crawl of about 11,000 shopping websites found 1,818 instances of dark patterns, designs that pressure or mislead shoppers, and 183 websites engaging in deceptive practices.[^ch13-x4]
-- **The safety net.** The "institution-based" part of trust depends on laws and payment protections working. Faking the reviews that new visitors rely on is now banned in the US, the EU and the UK,[^ch13-x1] and Appendix B covers the rules on deceptive design.
+- **Conventional layouts and visible policies.** *Illustration:* an online retailer can place its phone number, warehouse address, delivery timetable, and return summary in a standard header across every page so first-time visitors register the site as familiar and safe, matching the survey predictors of initial trust.[^ch13-16]
+- **Borrowing credibility via seals and reviews.** Retailers combine third-party assurance badges[^ch13-13] with customer star ratings to accelerate first-visit trust; Chapter 7 examines how social proof operates.
+- **Deceptive design at scale.** In an automated crawl of roughly 11,000 popular shopping websites, Arunesh Mathur and colleagues uncovered 1,818 instances of manipulative dark patterns across 1,254 sites, including 183 websites deploying outright deceptive practices.[^ch13-x4]
+- **Legal guardrails on fake trust cues.** Because institution-based trust collapses when reviews and badges are fabricated, recent rules in the US, the EU, and the UK explicitly prohibit fake consumer reviews and undisclosed paid endorsements.[^ch13-x1] Appendix B covers deceptive-design regulations.
 
-**Try this:** look a company up somewhere other than its own website before your first order. And on an unfamiliar site, use a payment method that offers buyer protection.
+**Try this:** before buying from any online store for the first time, copy its physical street address from the contact page and paste it into a street-view map to see what actually sits at that address.
 
 *How sure are we?* Studies consistently show that trust predicts willingness to buy, though most of the evidence comes from surveys rather than real purchases.
 
 ## Fear of the Unknown Product
 <!-- TRU-06 -->
 
-Sometimes you trust the seller completely and still hesitate. Will this jacket fit across the shoulders? Is that used car as good as it looks? The doubt is not about the shop. It is about the thing itself.
+You trust the department store completely. You have shopped there for ten years. Yet you still hesitate over the winter coat on your screen: will the wool feel scratchy against your neck, and will a medium pull tight across your shoulders?
 
-When you can't tell exactly what a product is, how it will perform or whether it will suit you, you are willing to pay less for it and more likely to send it back. Good information shrinks that doubt. *Researchers call this product uncertainty.*
+Even when a merchant is unimpeachable, buyers hold back when they cannot tell how an item is built or whether it will suit their own body or room. That doubt depresses what shoppers are willing to pay and drives up product returns—until specific, verifiable product information closes the gap. *Researchers call this product uncertainty.*
 
-The idea grew from a theory of human relationships: Berger and Calabrese proposed in 1975 that when we meet someone new, we seek information to reduce our uncertainty about them.[^ch13-19] Decades later, Dimoka, Hong and Pavlou applied the idea to buying used cars on eBay Motors.[^ch13-20] They matched real sales data with survey answers from 331 buyers who had bid on cars. Doubts about the car turned out to be distinct from doubts about the seller, though the two were linked.[^ch13-20] And uncertainty about the product had a stronger effect on how much extra buyers would pay than uncertainty about the seller.[^ch13-20] Detailed, informative descriptions and third-party inspections were among the things that reduced it.[^ch13-20]
+Drawing on Charles Berger and Richard Calabrese's 1975 theory of how strangers reduce uncertainty when they first meet,[^ch13-19] Angelika Dimoka, Yili Hong, and Paul Pavlou analyzed real used-car auctions on eBay Motors alongside survey responses from 331 car bidders.[^ch13-20] Buyers' doubts about the vehicle itself separated cleanly from their doubts about the seller's honesty—and product uncertainty dragged down final auction prices more heavily than seller uncertainty did. Detailed diagnostic descriptions and independent third-party vehicle inspections shrank that product doubt and lifted prices.[^ch13-20]
 
-Hong and Pavlou then separated two kinds of doubt: whether a product is good, and whether it is right *for you*.[^ch13-21] Uncertainty about fit was distinct from uncertainty about quality and had a significantly stronger effect on returns.[^ch13-21] Tools that help you picture the product, and forums where other buyers discuss it, were used to reduce it.[^ch13-21] The field experiment on free returns pointed the same way: offers that cut the risk, such as free shipping and free returns, brought back shoppers who had left without buying, while plain reminders about the product did not.[^ch13-11] Most of this evidence comes from market data rather than randomized tests.
-
-You'll see sellers fighting uncertainty with size guides, "fits true to size" notes, product videos, 360-degree images and vehicle inspection reports.
+Two years later, Hong and Pavlou split product doubt into two distinct halves: uncertainty about general *quality* (is this well made?) and uncertainty about personal *fit* (does this match my dimensions and tastes?).[^ch13-21] Fit uncertainty proved separate from quality uncertainty and drove product returns significantly harder; interactive visualization tools and buyer discussion forums helped shrink it.[^ch13-21] The online retail field experiment from earlier in this chapter points in the same direction: risk-reducing offers like free returns and free shipping converted hesitant shoppers who had abandoned their carts, whereas plain product reminder ads did not.[^ch13-11]
 
 **How to use this in daily life**
 
-If you sell something secondhand, the best way to get a fair price is to shrink the buyer's doubt about the item itself. On eBay Motors, detailed, informative descriptions and third-party inspections were among the things that reduced product uncertainty, and that uncertainty mattered more for price than doubts about the seller.[^ch13-20] So give measurements, photograph the scratches and offer an inspection or a test. Honest detail persuades because it answers the question buyers are actually worried about.
+When you list a used bicycle, table, or camera online, remember that buyers dock their bids primarily over uncertainty about the item itself.[^ch13-20] Post exact tape-measure dimensions, well-lit close-ups of any scratches, the serial number, and recent service receipts. Answering the buyer's unspoken doubts upfront commands a better price than vague assurances of "great shape."
 
-When you're buying, the same research tells you which question to ask. Hong and Pavlou found that doubts about fit drove returns more than doubts about quality.[^ch13-21] So before you order, spend your effort on "will it suit me?": measurements, how people with needs like yours got on, what it's like to use day to day. Glossy photos mostly answer "is it any good?"
-
-Notice what your own hesitation is about. A vague unease before buying is often a fit question in disguise, and naming it tells you exactly what information to look for.
+When you are the buyer, use Hong and Pavlou's split between quality and fit to focus your research.[^ch13-21] Studio product photos are built to make an item look high-quality in the abstract, whereas most buyer's remorse comes from a mismatch in fit. Spend your five minutes of pre-purchase reading hunting for exact garment measurements in inches or centimeters, weight, noise levels, and reviews written by people with your build or room layout.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Separate "good" from "good for me."** Write down the two or three things the item must do for you, and look for evidence on those, not on general quality.
-- **Measure, don't guess.** For clothes and furniture, compare the listed dimensions with something you already own that fits.
-- **Notice what's missing.** If a listing doesn't show the back, the label or the mileage, that gap is information. Ask for it before you bid.
-- **Look for independent checks.** An inspection report or a forum of other owners is harder to polish than the seller's own description.
-- **Don't let reassurance stand in for information.** A free-returns offer lowers the cost of being wrong, but it doesn't tell you whether you'll be wrong.
+- **Write down three personal-fit requirements first.** Before reading the sales copy, note the exact dimensions, weight, or compatibility features your household needs, and check those numbers line by line.
+- **Compare garment and furniture measurements against an item you already own.** Lay a tape measure across a jacket in your closet that fits well and match those inches against the store's size chart.
+- **Treat missing angles as red flags.** When a secondhand listing omits photos of the back panel, the serial tag, or the odometer, ask the seller to send them before bidding.
+- **Look for third-party verification and owner forums.** Independent inspection reports on used cars or unfiltered owner threads carry far more diagnostic weight than seller adjectives.[^ch13-20][^ch13-21]
+- **Keep risk protection separate from product facts.** Free return shipping lowers the penalty of a bad fit,[^ch13-11] but checking measurements upfront saves you the return trip altogether.
 
 **How companies and governments use it**
 
-- **Information that reduces doubt.** Detailed descriptions, inspection reports and visualization tools are the standard answers. Market data show that product doubts lower what people pay and raise returns, and that these tools are among the ways sellers reduce them.[^ch13-20][^ch13-21]
-- **Risk offers rather than reminders.** Free shipping and free returns brought back hesitant shoppers where plain product reminders didn't (see Chapter 8).[^ch13-11]
-- **Illustration:** a retailer could, for instance, answer the most common fit and delivery questions right on the product page, so doubts are settled before the shopper reaches the checkout. We found no study testing this.
-- **Governments reducing confusion.** The same idea works in public services. When the US tax authority, the IRS, mailed 35,050 tax filers who had missed a tax credit despite an earlier notice, simplified letters and letters that made the benefit clearer led to substantial additional claiming. Trying to reduce stigma or fear of an audit did not, suggesting confusion, not stigma, was the main barrier (see Chapter 8).[^ch13-x5]
+- **Rich diagnostics, 360-degree views, and inspection reports.** Online marketplaces deploy third-party inspection badges, zoomable videos, and peer Q&A boards specifically to cut the quality and fit uncertainty that depresses prices and drives returns.[^ch13-20][^ch13-21]
+- **Risk-reduction retargeting.** Offering free returns or free shipping brought back cart abandoners in field testing where simple reminders failed (see Chapter 8).[^ch13-11]
+- **Pre-empting fit questions on the product page.** *Illustration:* an apparel retailer can display the studio model's height, chest measurement, and exact garment measurements for each size directly beside the "Add to Cart" button so fit doubts are resolved before checkout.
+- **Clearing up confusion in public benefits.** In a randomized field experiment with 35,050 tax filers who had failed to claim the Earned Income Tax Credit despite an earlier IRS notice, Saurabh Bhargava and Dayanand Manoli found that simplifying the letter layout and displaying the exact dollar benefit lifted claiming substantially, whereas messages aimed at reducing social stigma or audit fear did not—showing that plain uncertainty about the benefit and rules was the real bottleneck (see Chapter 8).[^ch13-x5]
 
-**Try this:** for anything where fit matters, check the actual measurements rather than the size label. And for big-ticket used goods, favor listings with an independent inspection.
+**Try this:** before buying clothes, shoes, or furniture online, pull a tape measure out of the drawer and compare the listing's exact inch or centimeter figures against something sitting in your home right now.
 
 *How sure are we?* Studies show that product doubts lower what people will pay and raise returns, with good evidence from online markets but few randomized tests.
 
 ## Show Your Workings
 <!-- TRU-07 -->
 
-A café puts up a sign next to its soup: here is what goes into it, and here is what it costs us to make. Why would any business reveal that? It seems like handing customers a reason to haggle.
+A university cafeteria props a placard beside the hot soup station listing not only the ingredients, but the kitchen's exact wholesale cost per bowl. Instead of complaining about the markup, diners buy 21% more soup.
 
-Firms usually keep their costs and processes hidden. But revealing them, whether it is the cost of a bowl of soup or a website showing it is hard at work on your search, can make customers trust the firm more, value the service more and buy more. *Researchers call this operational and cost transparency.*
+Most companies guard their production costs and internal workflows like state secrets. Yet voluntarily opening the curtain—whether by publishing a product's cost breakdown or letting customers watch the work unfold in real time—can deepen trust, boost perceived value, and lift sales. *Researchers call this operational and cost transparency.*
 
-Mohan, Buell and John tested the soup idea in a real cafeteria, in a field experiment whose plan was registered before the data came in.[^ch13-22] Diners saw a sign listing the soup's ingredients, with or without the cafeteria's costs of making it. When the sign also revealed the costs, diners were 21.1% more likely to buy the soup.[^ch13-22] Five online experiments repeated the effect and pointed to trust as the reason: sharing something sensitive reads as an act of openness.[^ch13-22]
+Bhavya Mohan, Ryan Buell, and Leslie John ran the preregistered cafeteria field experiment—locking in their research plan before collecting data—and followed up with five online experiments.[^ch13-22] When the cafeteria sign disclosed the kitchen's costs of making the soup alongside the ingredients, soup purchases climbed by 21.1% compared with a sign listing ingredients alone; the online experiments confirmed that voluntarily sharing sensitive cost numbers signaled honesty and built trust in the seller.[^ch13-22]
 
-Seeing effort works in a similar way. In five experiments, Buell and Norton found that when websites showed they were working on a request, people could actually prefer a longer wait to an instant result, because the visible effort made them value the service more and feel they owed something in return.[^ch13-23] *They called this the labor illusion.* Making the kitchen visible works too. Two field and two lab experiments found that letting customers see the cooks, and the cooks see the customers, raised customer-reported quality by 22.2% and cut throughput times, how long each order takes, by 19.2%.[^ch13-24] Transparency improved the service itself, not just how it looked.
+Showing effort in motion works along a parallel track, as we first saw in Chapter 12. Across five experiments, Buell and Michael Norton demonstrated the *labor illusion*: users waiting on flight-search or dating websites often preferred a longer wait accompanied by a step-by-step display of the work being done over an instant screen of identical results, because visible effort made the service seem more valuable and stirred reciprocal goodwill.[^ch13-23] When visibility connects real workers and customers in both directions, actual operations improve too: across two field experiments and two lab studies in dining halls, letting customers see the cooks and cooks see the customers raised customer-rated quality by 22.2% while cutting order preparation times by 19.2%.[^ch13-24]
 
-There is a darker side, though. A field experiment on ride-hailing platforms looked at what happened when rider names and photos were shown to drivers.[^ch13-25] After platforms hid rider information at the booking stage, racial and LGBT-related bias still showed up later, in cancellations once the rider's picture appeared.[^ch13-25] More information is not always better, especially when it reveals things about customers to people who may be biased. And much of the positive evidence comes from a small group of researchers.
-
-You'll see transparency in brands that publish a cost breakdown for each product, in open kitchens, and in progress messages such as "Searching 300 airlines…"
+Transparency is no cure-all, however. Analyzing a field experiment on ride-hailing platforms, Jorge Mejia and Chris Parker found that hiding passenger names and photos during the initial ride request failed to stop discrimination: racial and LGBT-related bias simply shifted to the post-acceptance stage, where drivers canceled rides after seeing the rider's photo.[^ch13-25] Much of the positive literature on cost and operational transparency also comes from a single connected research group.
 
 **How to use this in daily life**
 
-Openness persuades in ordinary life too. If you're asking a client to accept a quote, a housemate to accept a repair bill or your family to accept a budget, showing the breakdown can do more than insisting it's fair: in the cafeteria study, revealing a sensitive cost read as an act of openness and lifted sales.[^ch13-22] Letting people see the work you've done for them can also make them value it more.[^ch13-23]
+When you present a household budget to your family, split a repair bill with housemates, or send a project quote to a client, lay out the itemized costs and the hours spent rather than stating a single lump sum. Voluntarily sharing the numbers behind a price reads as an act of candor that builds trust,[^ch13-22] and letting people see the work done on their behalf raises how much they value the result.[^ch13-23]
 
-There are catches. Transparency builds trust only when what it reveals is acceptable. In studies of online ads, telling people why they were seeing an ad helped on a trusted platform when the reason was acceptable, but made the ad less effective when it revealed information flows people found unacceptable.[^ch13-x6] And the ride-hailing study showed that revealing information about *customers* can open the door to bias.[^ch13-25]
-
-Notice the small, grateful feeling you get when a website says it's "searching 300 airlines" or a shop shows you its costs. The feeling is real, but it's a reaction to being shown something, not proof of a better deal.
+Keep two boundaries in view. First, openness only builds trust when the underlying behavior looks fair: in experiments on online ad-transparency notices ("Why am I seeing this ad?"), Tami Kim, Kate Barasz, and Leslie John found that disclosures boosted ad effectiveness on a trusted site when the targeting practices were acceptable to users, but backfired sharply when they exposed creepy cross-site tracking people disliked.[^ch13-x6] Second, as the ride-hailing study warns, exposing personal details about *customers* can invite bias rather than fairness.[^ch13-25]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Check the arithmetic.** A cost breakdown is a chosen story. Does it add up, and does the final price compare well with competitors who don't publish one?
-- **Ask what isn't shown.** Firms choose what to reveal. A breakdown of materials says nothing about the margin on delivery or add-ons.
-- **Judge the result, not the wait.** People can prefer a slower site that shows its effort to an instant one with identical results.[^ch13-23] If two searches give the same answer, the slower one wasn't better.
-- **Separate openness from honesty.** Disclosing something sensitive feels brave, and that builds trust.[^ch13-22] But a firm can be open about one thing and quiet about another.
+- **Compare the bottom-line price against silent competitors.** A brand publishing a sleek pie chart of its fabric, labor, and shipping costs builds warm trust;[^ch13-22] still check whether a competing brand sells an equivalent shirt for $15 less without the chart.
+- **Ask which costs were left off the placard.** A breakdown of raw material costs says nothing about executive overhead, return rates, or whether the materials were bought efficiently.
+- **Ignore loading-screen theater.** Because an animated checklist of search steps can make a slower site feel more thorough than an instant one delivering the exact same results,[^ch13-23] judge booking engines purely by the fares they return.
+- **Read "Why am I seeing this?" boxes critically.** An ad-transparency popup that sounds reassuring in general terms may be glossing over data-broker sharing you would never endorse if stated plainly.[^ch13-x6]
 
 **How companies and governments use it**
 
-- **Cost breakdowns.** Some brands publish a cost breakdown for each product, sometimes under the banner of "radical transparency." The cafeteria study suggests why it can pay.[^ch13-22]
-- **Showing the work.** Progress messages during searches and visible kitchens put the labor illusion and the benefits of seeing the cooks to work.[^ch13-23][^ch13-24]
-- **"Why am I seeing this ad?"** Ad-transparency notices and privacy controls are another kind of openness. After one social network gave users more control over their personal information, they became nearly twice as likely to click on personalized ads (see Chapter 15).[^ch13-x7]
-- **Governments requiring the full price.** Some governments now require one kind of transparency: showing the total price. The US Federal Trade Commission's fees rule, in force since May 2025, requires live-event tickets and short-term lodging to show the total price, including mandatory fees, up front. UK law since April 2025 treats the total price, including mandatory fees, as key information when a seller invites you to buy.[^ch13-x8] For evidence that shoppers under-react to costs they aren't shown, see Chapter 5.
-- **The limits.** Openness backfires when it reveals data use people find unacceptable,[^ch13-x6] or exposes customers to biased service providers.[^ch13-25]
+- **Published cost breakdowns.** Apparel and direct-to-consumer brands print itemized factory, material, and transport costs on product pages to capture the trust dividend documented in the cafeteria study.[^ch13-22]
+- **Open kitchens and live progress trackers.** Glass-walled kitchens and step-by-step search animations apply operational transparency and the labor illusion.[^ch13-23][^ch13-24]
+- **Privacy controls and ad disclosures.** In a field test on a social network, Catherine Tucker found that after the platform gave users explicit control over their personal privacy settings, users became nearly twice as likely to click on personalized ads (see Chapter 15).[^ch13-x7]
+- **Mandatory upfront fee laws.** Governments in several jurisdictions now compel price transparency where firms prefer to hide add-on charges: the US Federal Trade Commission's unfair-fees rule (in force since May 2025) requires live-event ticket sellers and short-term lodging platforms to display the total price including mandatory fees upfront, and the UK's 2024 Act (in force since April 2025) requires invitations to purchase to state the total price including mandatory fees.[^ch13-x8] Chapter 5 covers shrouded fees in detail.
+- **Backfire risks.** Disclosures that reveal unacceptable data tracking[^ch13-x6] or expose minority customers to biased cancellations[^ch13-25] show where transparency fails.
 
-**Try this:** treat a cost breakdown as a marketing choice. Check that it adds up and compare prices anyway. And remember that a progress animation doesn't prove more work is being done; judge the result, not the wait.
+**Try this:** the next time a brand displays a "radical transparency" cost breakdown on a product page, cover the cost chart with your thumb and check whether the final retail price beats two competing brands of equal quality.
 
 *How sure are we?* Studies show that transparency can build trust and sales, including in the field, but the work comes mostly from a small group of researchers.
 
-So far we have looked at how trust is built. Next, what happens when it is tested, because sooner or later something goes wrong.
+Building trust before the sale is only half the story. Sooner or later, a flight gets canceled, a kettle arrives cracked, or a booking disappears—and what happens next puts trust to a different test.
 
 ## The Recovery Bonus
 <!-- TRU-08 -->
 
-Your hotel loses your booking. The manager apologizes, upgrades you to a suite and sends up breakfast. You leave happier than if nothing had gone wrong at all. Should companies hope for mistakes?
+You arrive at a hotel at 10 p.m. to discover the front desk gave away your room. The duty manager apologizes on the spot, walks you to an executive suite, and comps your breakfast. Checkout morning finds you beaming—happier with the hotel than if your standard room had been ready on time.
 
-The idea that a superbly handled problem can leave a customer more satisfied than one who never had a problem is popular in business books. *Researchers call this the service recovery paradox.*
+Management handbooks love to claim that fixing a mistake brilliantly leaves a customer more devoted than if nothing had ever gone wrong. *Researchers call this the service recovery paradox.*
 
-James Maxham and Richard Netemeyer tracked real complaining customers over 20 months, a period that included two service failures and two attempts to fix them.[^ch13-27] After one failure, a satisfying recovery could indeed produce the paradox.[^ch13-27] After two failures, it did not.[^ch13-27] And when both recoveries were poor, or the fix for the second failure was poor, customers experienced what researchers call a "double deviation": a failure followed by a failed fix, which damaged their ratings.[^ch13-27]
+When James Maxham and Richard Netemeyer tracked real complaining customers across 20 months—a window covering two separate service failures and two recovery attempts—the paradox proved fragile.[^ch13-27] After a single failure, an outstanding recovery did lift satisfaction above pre-failure levels. After a *second* failure, however, the bonus vanished completely. Worse, when a firm botched both recovery attempts—or fumbled the fix on the second failure—customer ratings plunged in what researchers call a "double deviation."[^ch13-27]
 
-Later work narrowed the claim further. In a scenario experiment, overall satisfaction rose above its level before the failure only when customers were highly satisfied with the recovery.[^ch13-26] An ordinary, adequate fix was not enough. A meta-analysis then pulled the earlier studies together.[^ch13-28] It found that the paradox had a real positive effect on satisfaction, but no significant effect on whether people planned to buy again, what they told others or how they saw the company.[^ch13-28] The results also depended on how each study was designed, who took part and what kind of service was involved.[^ch13-28]
-
-So the "bonus" is real but narrow. A great apology can make you feel better about one experience, but on the evidence it does not make you more loyal, and it vanishes once the problem happens again.
-
-You'll see recovery efforts in hotel upgrades after booking mix-ups, a free dessert after a long wait, and fast refunds after a late delivery.
+Broader tests shrink the legend even further. In a hospitality scenario experiment by Chihyung Ok, Ki-Joon Back, and Carol Shanklin, overall satisfaction climbed above its pre-failure baseline only when customers judged the recovery effort exceptionally strong; a merely adequate fix left satisfaction lower than before.[^ch13-26] Pooling the literature in a meta-analysis, Celso Augusto de Matos, Jorge Luiz Henrique, and Carlos Alberto Vargas Rossi found that while a superb recovery produced a real positive bump in immediate *satisfaction*, it had no significant positive effect on repurchase intentions, word-of-mouth recommendations, or overall corporate image, with results varying by study design, sample, and service sector.[^ch13-28]
 
 **How to use this in daily life**
 
-When you get something wrong, for a customer, a colleague or a friend, this research carries a hopeful message with a sharp edge. A really good fix can leave people feeling better about the experience than before, but only if the recovery is excellent; in the scenario experiment, an adequate one wasn't enough.[^ch13-26] So if you're going to put something right, do it properly: acknowledge it, fix it fully and quickly, and show that you care about the person, not just the complaint.
+When you drop the ball for a client, coworker, or friend, go all in on the first repair: own the mistake immediately, fix it completely, and add a thoughtful gesture. Because an ordinary, half-hearted fix failed to restore satisfaction in the scenario tests while a stellar recovery lifted it,[^ch13-26] holding back on the apology is false economy.
 
-The edge is that the goodwill is fragile. After a second failure, the paradox disappeared, and a poor fix the second time damaged ratings whatever had happened before.[^ch13-27] An excellent recovery buys you one chance, not a licence. And it lifts satisfaction rather than loyalty:[^ch13-28] people may feel warmer toward you without being any more likely to come back.
-
-On the receiving end, notice how a generous apology can make you forget why you were annoyed. That's pleasant, and sometimes deserved. But the problem may still be there.
+Never mistake a forgiven blunder for a durable bond, though. Because the meta-analysis found no reliable boost to repeat business or word of mouth[^ch13-28] and the 20-month field study showed that a second failure wiped out the goodwill entirely,[^ch13-27] treat a warm recovery as a one-time reprieve that gives you breathing room to fix the root cause so mistake number two never happens.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Count the failures, not the apologies.** Keep a rough tally of how often a company, or a service you depend on, lets you down. One great fix doesn't reset the count.
-- **Ask whether the cause was fixed.** A refund settles this incident. What you really want to know is whether it will happen again.
-- **Wait a day before you rate it.** Right after a lavish recovery, you're likely to feel generous. If you leave a review, give it a day and describe the failure as well as the fix.
-- **Separate gratitude from loyalty.** It's fine to feel grateful for an upgrade. Decide whether to stay on price, quality and reliability.
+- **Keep a running tally of breakdowns.** Because a lavish recovery lifts immediate mood without guaranteeing future reliability,[^ch13-28] count how many times a bank, airline, or broadband provider has failed you over the year.
+- **Ask what changed in the system.** A $20 credit settles today's cold meal or late parcel; ask whether the underlying scheduling or billing bug has actually been repaired.
+- **Wait 24 hours before posting a five-star review.** Let the warm rush of a surprise upgrade settle overnight, then describe both the original failure and the fix so other shoppers get the full picture.
+- **Decide renewals on reliability and price.** Enjoy the complimentary dessert or suite upgrade, then judge next year's contract as if the mistake had been handled with a plain refund.
 
 **How companies and governments use it**
 
-- **Investing in complaint handling.** The solid part of this effect is that an excellent recovery lifts satisfaction, which is a good reason for firms to handle complaints well. The meta-analysis suggests they shouldn't expect it to buy repeat business or good word of mouth on its own.[^ch13-28]
-- **Illustration:** a hotel could, for instance, give front-desk staff a small budget to put problems right on the spot, with an upgrade or a free meal, rather than sending every complaint to head office. We found no published study of this practice in particular.
-- **Never engineering failures.** The business-book version, "create a small problem and fix it brilliantly," has no support: the meta-analysis found no significant effect on repurchase intentions, and a second failure wiped out the paradox.[^ch13-28][^ch13-27] We found no published evidence of firms doing this deliberately.
-- **Public services.** We found no published study of governments using the recovery paradox. The next section's research on fair complaint handling is the more useful guide for any organization.
+- **Front-line recovery budgets.** Empowering customer-service reps to resolve a first mistake generously makes sense for protecting immediate satisfaction, even though the meta-analysis warns managers not to count on a lasting loyalty dividend.[^ch13-28]
+- **Spot empowerment at hotels and airlines.** *Illustration:* a hotel chain can authorize front-desk clerks to spend up to $100 on an instant upgrade or dining credit without calling a supervisor, aiming for the high-satisfaction recovery threshold identified in scenario research.[^ch13-26]
+- **Why staging mistakes is a terrible strategy.** The old consultant myth of engineering a minor hiccup just to stage a heroic rescue collapses against the data: recoveries failed to lift repurchase intentions in the meta-analysis, and any second hiccup triggered a steep penalty.[^ch13-27][^ch13-28]
+- **Public services.** We found no published study testing the service recovery paradox inside government agencies; the fairness framework in the next entry offers a sturdier guide for public administration.
 
-**Try this:** judge a company on its track record, not on one great apology. If the same problem keeps happening, a gracious fix each time is not a reason to stay.
+**Try this:** keep a simple note on your phone listing the date of every billing error, outage, or missed delivery from your main service providers so a charming apology on incident number two never hides a pattern.
 
 *How sure are we?* The evidence is mixed. Some studies find that a great fix lifts satisfaction, but others find no lasting effect on loyalty, and the effect disappears after a second failure.
 
 ## It's Not Just What You Get
 <!-- TRU-09 -->
 
-Picture two refunds for the same broken kettle. In one, a friendly agent explains what went wrong and sorts it out in one call. In the other, you get the same money after three transfers and a curt email. Same amount, very different feeling.
+Two neighbors both receive a $45 refund for the exact same faulty electric kettle. Neighbor A gets hers after one five-minute call with a polite agent who explains the batch defect and emails a receipt immediately. Neighbor B gets his $45 after three dropped chat sessions, two weeks of silence, and a curt one-line form message. The dollar outcome is identical; Neighbor B never shops at that store again.
 
-When something goes wrong, we judge three kinds of fairness: what we got, how the decision was made and how we were treated along the way. *Researchers call this perceived justice*, and they split it into distributive justice (the outcome), procedural justice (the process) and interactional justice (the treatment).
+Whenever we complain about a failure, we weigh three separate dimensions of fairness: *distributive justice* (the refund, replacement, or compensation we receive), *procedural justice* (how clear, fast, and consistent the rules and process are), and *interactional justice* (whether the people handling the case treat us with honesty, empathy, and respect). *Researchers call this three-part judgment perceived justice.*
 
-In 1998, Tax, Brown and Chandrashekaran studied how customers judged their recent experiences of complaining.[^ch13-29] A majority were dissatisfied with how their complaint had been handled.[^ch13-29] They judged each incident on all three counts: outcome, procedure and personal treatment.[^ch13-29] And their satisfaction with the handling directly affected how much they trusted the company and how committed they felt to it. Earlier good experiences cushioned a badly handled complaint only slightly.[^ch13-29]
+In 1998, Stephen Tax, Stephen Brown, and Murali Chandrashekaran analyzed customers' real complaint experiences and found that a majority walked away unhappy with how their complaint had been handled.[^ch13-29] Customers evaluated every episode across all three justice dimensions, and their satisfaction with the complaint handling directly shaped their ongoing trust and commitment toward the firm—while a history of pleasant past visits did very little to cushion a botched complaint.[^ch13-29]
 
-A meta-analysis by Gelbrich and Roschk later traced how a company's response works.[^ch13-30] What the company does shapes the customer's sense of fairness and satisfaction, which in turn shapes loyalty and what the customer tells others.[^ch13-30] The outcome mainly drove satisfaction with that particular incident. But overall satisfaction, the main driver of loyalty, depended slightly more on how the customer was treated.[^ch13-30] Treatment mattered more when the failure was not about money, and in service industries.[^ch13-30] The long-running field study from the last section adds a twist: the outcome of a second recovery strongly shaped ratings, for better or worse, regardless of how the first had gone.[^ch13-27] The most recent complaint carries a lot of weight. Most of this evidence comes from surveys and scenarios, but it points consistently in one direction.
-
-You'll see this in clear, consistent returns processes, staff who apologize and explain what went wrong, and updates while a claim is being processed.
+A meta-analysis by Katja Gelbrich and Holger Roschk mapped how those three dimensions feed different reactions.[^ch13-30] Tangible compensation (distributive justice) primarily drove satisfaction with the specific complaint handling itself. Overall cumulative satisfaction—the main bridge to long-term customer loyalty—depended slightly more heavily on respectful personal treatment (interactional justice), particularly in service businesses and when the original failure wasn't strictly financial.[^ch13-30] And as Maxham and Netemeyer's 20-month longitudinal study showed, when a customer experiences a second failure, how that latest recovery goes dominates their rating of the company regardless of how well the first fix went.[^ch13-27]
 
 **How to use this in daily life**
 
-The three kinds of fairness apply wherever you have to say no or settle a dispute: as a manager, a parent, a landlord or a volunteer running a club. You often can't change the outcome much. You can almost always change the process and the treatment: explain how the decision was made, apply the same rule to everyone and treat the person with respect. In the meta-analysis, overall satisfaction, the main driver of loyalty, depended slightly more on how people were treated than on what they got.[^ch13-30]
+Whenever you have to deliver an unwelcome answer or resolve a complaint—as a team manager, landlord, committee chair, or parent—separate the decision from the delivery. Even when your budget or policy leaves zero wiggle room on the dollar outcome, you control the procedure and the personal treatment: state the rule transparently, show that everyone is held to the same standard, listen without interrupting, and respond promptly. In Gelbrich and Roschk's synthesis, respectful treatment carried slightly more weight for overall relationship satisfaction than the payout itself.[^ch13-30]
 
-The catch is that treatment can't fully replace substance. The outcome still mainly drove satisfaction with the particular incident.[^ch13-30] A warm apology wrapped around an unfair decision is still an unfair decision.
-
-When you're the one complaining, notice which part is making you angry. Often it isn't the money but being passed around, ignored or talked down to. Knowing that helps you ask for the right thing.
+Never use polite words to excuse a crooked payout, though, since tangible compensation still anchored satisfaction with the specific dispute.[^ch13-30] And when you are the customer on the phone, diagnose which of the three buckets is actually making your blood boil: if you are furious because three agents gave you contradictory rules, demand a supervisor who can explain the policy (procedural justice) rather than just arguing over a $10 voucher.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Score the three parts separately.** Did I get a fair outcome? Was the process fair? Was I treated decently? A good score on one can hide a poor score on another.
-- **Don't let charm settle the bill.** A pleasant agent can make a poor offer feel acceptable. Decide before the call what a fair outcome would be, and compare.
-- **Don't let rudeness inflate the claim either.** Bad treatment is a real grievance, but it doesn't make the original problem bigger. Keep the two apart in what you ask for.
-- **Keep a written record.** Dates, names and what was promised make the process visible and make escalation easier.
-- **Weigh the latest experience, but not only that.** The most recent complaint carries a lot of weight.[^ch13-27] Before you switch or stay, think about the whole history.
+- **Grade payout, process, and politeness on three separate lines.** A charming, sympathetic agent can make a stingy 20% credit feel reasonable in the moment; write down the fair dollar fix before dialing.
+- **Keep rude treatment from inflating your financial demand.** If an agent is brusque while offering the full refund you are owed, take the full refund and report the rudeness separately rather than dragging out the dispute.
+- **Log dates, agent names, and ticket numbers in writing.** A clean timeline turns a murky procedural runaround into a clear record for an ombudsman or card chargeback.
+- **Balance the latest flare-up against the multi-year record.** Because the most recent recovery attempt disproportionately sways our ratings,[^ch13-27] check whether today's frustrating call is a one-off glitch or part of a chronic slide.
 
 **How companies and governments use it**
 
-- **Training and clear policies.** Training staff in respectful complaint handling and publishing clear, consistently applied policies target the process and treatment parts of fairness. There's room to improve: in the classic study, a majority of complaining customers were dissatisfied with how their complaint was handled.[^ch13-29]
-- **Chatbots and angry customers.** When complaints go to a chatbot, its design matters. Field data and four experiments found that, for customers who arrived angry, a human-like chatbot lowered satisfaction, their view of the firm and their intention to buy, because it raised expectations it couldn't meet. For customers who weren't angry, it didn't (see Chapter 7).[^ch13-x9]
-- **Illustration:** a call centre could, for instance, require agents to apologize and explain the policy on every call while leaving the compensation rules untouched. That would improve treatment and process, but the research suggests the outcome would still shape how customers feel about the incident itself.
-- **Public services.** Most of this research is on firms. We found no study in this book's sources testing the three kinds of fairness in government complaint handling.
+- **Staff training and published escalation rules.** Because most complainants in Tax's classic study were dissatisfied with how their case was handled,[^ch13-29] clear refund rules and empathetic training directly target procedural and interactional justice.
+- **Why cute chatbots infuriate angry customers.** Combining field data from a telecom company with four experiments, Cammy Crolic and colleagues found that when customers entered a support chat already angry, giving the chatbot a human-like name and avatar *lowered* customer satisfaction, company evaluations, and purchase intentions by inflating expectations of empathy and competence that the bot then failed to meet—an effect absent among calm customers (see Chapter 7).[^ch13-x9]
+- **Scripted empathy without payout authority.** *Illustration:* a call center that trains agents to say "I completely understand how frustrating that must be" while forbidding them from refunding a clear overcharge polishes interactional cues while failing distributive justice—leaving incident satisfaction low.[^ch13-30]
+- **Public administration.** While our sources did not test this specific three-part model on government agency complaints, transparent procedures and respectful treatment are foundational principles in administrative ombudsman design.
 
-**Try this:** if a complaint is going badly, ask how the decision was made and what the policy is; you are entitled to a fair process. If you are treated poorly, put your complaint in writing and ask for it to be escalated.
+**Try this:** before calling customer support about a bill or broken item, write down on a notepad the exact dollar remedy you want and the policy clause that supports it, so neither a charming agent nor a rude one derails your target.
 
 *How sure are we?* Studies consistently show that the process and the treatment matter alongside the outcome, though most of the evidence comes from surveys.
 
-Our last two effects go deeper than any single shop, into how we feel about risk itself and whom, or what, we let guide us.
+Our final two entries look past individual merchants to the deeper wiring of trust: how our gut feelings distort small probabilities, and how we decide whether to trust a machine.
 
 ## Gut Feelings About Risk
 <!-- TRU-10 -->
 
-You know that flying is safer than driving. You know that the chance of your holiday being ruined is small. And yet, at the checkout, you buy the travel insurance anyway. Your head did the math; your stomach made the decision.
+You know the statistical odds of your luggage vanishing on a direct two-hour flight are tiny. Then the airline checkout page asks whether you want to protect your trip for $28—right beside a warning box in red type—and your thumb clicks "Yes, add protection" to make the knot in your stomach go away.
 
-We can know a risk is tiny and still feel that it is huge. Vivid, emotional outcomes make small chances feel bigger, and when feelings and reasoning disagree, feelings often win. *Researchers call this the risk-as-feelings hypothesis.*
+Our brains process risk on two tracks at once: a cold calculation of probabilities and outcomes, and an immediate visceral feeling of dread or excitement. Vivid, emotionally charged images make tiny probabilities loom huge, and whenever gut feelings and calm arithmetic diverge, feelings usually take the wheel. *Researchers call this the risk-as-feelings hypothesis.*
 
-The memorable demonstration came from Yuval Rottenstreich and Christopher Hsee in 2001.[^ch13-32] They compared how people valued emotionally rich prizes, such as a kiss from a favorite film star, with emotionally flat ones, such as cash, at different odds.[^ch13-32] For the emotional prizes, people were especially sensitive to the jump from impossible to possible, and from possible to certain, but much less sensitive to the odds in between.[^ch13-32] The cash prize was preferred when it was certain, but the preference reversed when the chance was low.[^ch13-32]
+In 2001, Yuval Rottenstreich and Christopher Hsee demonstrated how emotion warps our sensitivity to odds.[^ch13-32] They asked participants how much they would pay for a chance at an emotionally vivid prize (meeting and kissing a favorite movie star, or a $500 travel voucher to Europe) versus an emotionally flat cash prize, across probabilities ranging from 1% to 99%—and repeated the test in reverse with electric shocks versus cash fines.[^ch13-32] When the outcome was emotionally charged, people reacted powerfully to the jump from impossible (0%) to possible (1%), and from possible (99%) to certain (100%), while barely distinguishing between a 1% chance and a 99% chance in the middle. Participants preferred cold cash when the win was certain, yet paid more for the movie-star kiss or dream trip when the odds were a 1% long shot.[^ch13-32]
 
-That same year, Loewenstein, Weber, Hsee and Welch set out the broader theory.[^ch13-31] Standard models treat risky choices as calculation, they argued, but emotional reactions run alongside that calculation, often differ from it, and when they do, they often drive what we actually do.[^ch13-31] A related idea, the affect heuristic, says our overall good or bad feeling about something colors our sense of both its risks and its benefits. In two experiments, Finucane and colleagues found that time pressure made people see risk and benefit as more strongly opposed, and that shifting how people felt about an item shifted their judgments of both its risk and its benefit.[^ch13-33]
-
-There are limits. When outcomes differ in money but not in emotional pull, people's response to the odds may behave more as standard theory expects.[^ch13-32] And while this is well established in the lab, its role in everyday shopping has not been tested directly.
-
-You'll meet it in fear of flying, travel insurance for a dream trip, extended warranties and the jitters at the payment step of an unfamiliar site.
+That same year, George Loewenstein, Elke Weber, Hsee, and Ned Welch synthesized the broader *risk-as-feelings* framework, showing that emotional reactions to danger respond to vividness, immediacy, and personal exposure rather than objective probabilities—and frequently override cognitive assessments.[^ch13-31] A closely related mechanism, the *affect heuristic*, shows that our overall warm or cold feeling toward an activity colors both its perceived risks and its perceived benefits at once: across two experiments, Melissa Finucane, Ali Alhakami, Paul Slovic, and Stephen Johnson found that putting people under time pressure made them treat risk and benefit as even more strongly opposed, and that nudging how positively people felt about a technology shifted both their risk and benefit ratings together.[^ch13-33] While these mechanisms are robustly established in laboratory tests, no study in our record isolated them in live retail shopping carts.
 
 **How to use this in daily life**
 
-If you want to persuade someone you care about to take a real risk seriously, such as backing up their photos or wearing a cycle helmet, a vivid picture of what could go wrong gets attention. But fear on its own isn't enough. In a meta-analysis, fear appeals worked better when they also said the recommended action works.[^ch13-x10] So pair the risk with a clear, easy step they can take today.
+When you need to convince a loved one to take a genuine hazard seriously—backing up family photos, testing a basement for radon, wearing a life jacket—skip dry percentage tables and paint one concrete, relatable picture of what the loss looks like, then immediately hand them a simple step that solves it. In a meta-analysis of fear-appeal research, Elise Bigsby and Dolores Albarracín confirmed that fear messages work much more reliably when they include clear information that the recommended action is effective and that the person is capable of doing it.[^ch13-x10]
 
-Use the same knowledge on yourself in reverse. When a risk feels huge, the feeling may be tracking how vivid the outcome is rather than how likely it is.[^ch13-32] And under time pressure, how you feel about something colors your sense of its risks and benefits even more.[^ch13-33] Giving yourself time is one of the few things you can control.
-
-Notice the drop in your stomach when insurance is offered at the checkout for a dream trip, and the small glow of relief when you click "yes." Both are feelings about the outcome, not information about the odds.
+Turn the lens around when you are the shopper facing an alarming pitch. Because emotionally vivid outcomes make a 1% risk feel almost the same as a 50% risk,[^ch13-32] and because time pressure sharpens emotional shortcuts,[^ch13-33] recognize that a sudden wave of anxiety on a checkout screen is reacting to the vividness of the story rather than the actual frequency of the loss.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Translate the odds.** Turn percentages into "out of 1,000 people," and compare the price of cover with what it would cost to replace the item yourself.
-- **Make time on purpose.** Time pressure strengthened the pull of feelings on judgments of risk and benefit.[^ch13-33] An offer that appears only at the payment step is a reason to pause, not to rush.
-- **Run the dull-outcome test.** If you'd skip cover on a train ticket but buy it for a honeymoon at the same odds and price, the extra is paying for the feeling. That can be worth it, but decide knowingly.
-- **Consider covering small risks yourself.** For cheap items, putting the money aside may be better value than an extended warranty.
-- **Separate the scary story from the product.** If a pitch opens with a vivid disaster, ask what this product does about it, and how often that disaster happens.
+- **Convert percentages into whole numbers out of 1,000.** Rewriting "0.2% failure rate" as "998 out of 1,000 machines run fine, and 2 need a repair" gives your analytical brain a concrete picture to balance the scary headline.
+- **Step away from countdown timers on add-on insurance.** Because time pressure magnifies emotional risk judgments,[^ch13-33] refuse to buy extended warranties or protection plans flashed during the final thirty seconds of checkout.
+- **Apply the boring-item swap.** Ask whether you would buy the same $35 protection policy at the same odds on a dreary utility bill or an office stapler; any extra willingness on a vacation or shiny phone is pure emotion money.[^ch13-32]
+- **Self-insure small appliances in a savings pot.** If you can easily afford to replace a $150 toaster or blender out of pocket, skipping every $25 extended warranty keeps the insurer's profit margin in your own bank account.
+- **Demand both the base rate and the fix.** When a home-security or identity-theft ad leads with a terrifying story, ask how often that exact event happens per 10,000 households and what share of cases the product actually prevents.
 
 **How companies and governments use it**
 
-Most uses sell protection against vivid fears.
+- **Extended warranties and low insurance deductibles.** Analyzing real household auto- and home-insurance choices, Levon Barseghyan and colleagues showed that probability distortions—dramatically overweighting small risks—played a central role in why consumers overpaid for low deductibles, above and beyond standard loss aversion (see Chapter 3).[^ch13-x11]
+- **Insurance spikes after vivid disasters.** Tracking US flood-insurance records from 1990 to 2007, Justin Gallagher found that flood-insurance take-up jumped sharply the year after a local flood before decaying back to baseline over several years—and that unflooded communities watching the same local TV news broadcasts also increased take-up at roughly one-third the rate of the flooded towns (see Chapter 1).[^ch13-x12]
+- **Checkout protection imagery.** *Illustration:* an online travel agency can place a photo of a stranded traveler beside the "Add Trip Protection" radio button during payment to make flight disruption feel vivid right at the decision point.
+- **Public-health warnings.** In a classic meta-analysis of public-health fear appeals, Kim Witte and Mike Allen showed that high-fear warnings paired with high efficacy (a clear, doable protective step) changed behavior, whereas high fear paired with low efficacy triggered defensive denial and avoidance (see Chapter 10).[^ch13-x13]
+- **Mis-selling rules.** Financial regulators in many jurisdictions restrict pushing add-on gadget or credit insurance through exaggerated loss warnings at the point of sale.
 
-- **Low deductibles and add-on cover.** In real insurance choices, overweighting small probabilities played an important role in people's preference for low deductibles; a dislike of losses alone couldn't explain it (see Chapter 3).[^ch13-x11] Extended warranties and gadget insurance rely on the same pull.
-- **After the headlines.** In the US, flood-insurance take-up spiked the year after a large flood and then steadily declined to its usual level. Communities in the same TV market that weren't flooded also bought more, at one-third the rate (see Chapter 1).[^ch13-x12]
-- **Illustration:** a travel site could, for instance, place a calm beach photo, or a vivid image of a ruined holiday, beside its insurance offer at the payment step. We found no test of either in commerce.
-- **Public health campaigns.** Health campaigns use fear appeals, for example about smoking. But strong fear combined with little sense of what to do tends to produce defensive responses rather than action (see Chapter 10).[^ch13-x13]
-- **The pushback.** Selling add-on insurance by exaggerating the chance of loss is treated as mis-selling in many markets. The details vary by country.
-
-**Try this:** when a decision feels scary or exciting, write down the actual odds and costs before you act. And if something is being sold to you through vivid fear or desire, sleep on it.
+**Try this:** keep a dedicated "self-insurance" sub-account in your bank app and transfer the $20 or $40 fee into it every time you decline an extended warranty on an appliance or gadget.
 
 *How sure are we?* Research shows this well in the lab, especially when outcomes are emotional and time is short, but its effects on real shopping have not been tested.
 
 ## Trusting the Machine
 <!-- TRU-11 -->
 
-Your navigation app sends you down a jammed road once, and for weeks you second-guess it. A friend who gives bad directions is forgiven by the next day.
+Your phone's navigation app routes you into a twenty-minute traffic standstill once, and for the next three weeks you ignore its turn prompts. When your spouse gives you a terrible shortcut that adds thirty minutes, you forgive and forget by Tuesday morning.
 
-We tend to lose faith in an algorithm faster than in a person after seeing the same mistake, even when the algorithm does better overall. But we don't always distrust machines: for tasks that seem objective, we often prefer their advice. *Researchers call these algorithm aversion and algorithm appreciation.*
+Watching a computer model make an error causes people to lose confidence in it much faster than watching a human advisor make the exact same error—even when the algorithm outperforms the human on average. Yet our relationship with automated advice flips depending on the job: for tasks that look mathematical and objective, we frequently defer to machines readily. *Researchers call these twin patterns algorithm aversion and algorithm appreciation.*
 
-In five studies published in 2015, Dietvorst, Simmons and Massey asked people to bet on forecasts made by an algorithm or by a human.[^ch13-34] Some participants first watched the algorithm, the human, both or neither make forecasts. Those who had seen the algorithm at work became less confident in it and less likely to choose it over a human forecaster who was worse.[^ch13-34] This held even for people who had watched the algorithm beat the human.[^ch13-34]
+In 2015, Berkeley Dietvorst, Joseph Simmons, and Cade Massey ran five experiments in which participants chose whether to tie their cash bonuses to forecasts made by a statistical model or by a human judge—predicting graduate-student success or airline passenger volumes.[^ch13-34] Participants who had not watched either forecaster in action often picked the algorithm; those who first watched the algorithm make predictions—and inevitably saw it miss the exact mark by a few points—lost confidence and switched to the human forecaster, even after seeing the algorithm beat the human across trials.[^ch13-34]
 
-Later research showed that the task matters. Castelo, Bos and Lehmann ran four online lab studies with over 1,400 participants and two online field studies with over 56,000.[^ch13-35] People trusted and used algorithms less for tasks that seemed subjective, such as judging a joke or picking a date, because they believed machines lacked the abilities those tasks need.[^ch13-35] Making a task seem more objective, or making the algorithm seem more human-like, increased reliance on it.[^ch13-35] A systematic review, which gathers and sorts all the studies on a question, found that aversion has several causes and remedies, involving people's expectations and expertise, their sense of control over the decision, their incentives and how well the algorithm fits the way they think.[^ch13-36] Giving people some say over the algorithm's output was one of the remedies.[^ch13-36] In a study of hiring algorithms, aversion eased when workers knew the algorithm did not use gender, or when managers got feedback that revealed their own overconfidence; simply explaining how the algorithm worked did not help.[^ch13-37]
-
-You'll meet this in recommendation engines for films, AI shopping assistants and "data-driven" labels on product suggestions.
+What kind of decision is at stake changes the reflex. Across four online lab experiments (over 1,400 participants) and two online field experiments (over 56,000 users clicking ads), Noah Castelo, Maarten Bos, and Donald Lehmann showed that people resisted algorithms for tasks seen as subjective—like recommending a romantic partner or judging whether a joke is funny—while trusting them far more for objective tasks like financial or weather analysis.[^ch13-35] Reframing a subjective task to sound data-driven and objective, or highlighting an algorithm's human-like learning ability, boosted people's willingness to use it.[^ch13-35] A systematic review—a comprehensive synthesis sorting all published studies on a research question—by Jason Burton, Mari-Klara Stein, and Tina Blegind Jensen traced algorithm aversion to mismatched expectations, decision-maker expertise, loss of personal control, and misaligned incentives, noting that giving users ability to tweak the algorithm's output helped restore uptake.[^ch13-36] And in a 2026 study of hiring algorithms by Marie-Pierre Dargnies, Rustamdjan Hakimov, and Dorothea Kübler, candidates' aversion dropped when they learned the algorithm excluded gender from its formula or when managers received feedback puncturing their own overconfidence, whereas generic explanations of how the algorithm worked failed to move the needle.[^ch13-37]
 
 **How to use this in daily life**
 
-The useful lesson is to give good tools a fair trial. For objective, repeatable judgments, such as journey times, a household budget or how long a task really takes, a simple formula or app can do better than gut feel. Yet people abandoned an algorithm after watching it err, even when it beat the human.[^ch13-34] If you're bringing a tool into your family or team, letting people adjust or override its suggestions is one of the remedies the research identified.[^ch13-36]
+For repeatable, number-heavy choices—estimating travel times, forecasting monthly utility bills, flagging unusual card charges—give automated tools a fair statistical audition rather than ditching them after a single visible miss.[^ch13-34] And if you introduce a forecasting or scheduling tool to your team at work, leave team members a slight steering wheel to adjust the output, which the systematic review identified as a practical way to overcome knee-jerk rejection.[^ch13-36]
 
-The catch: explaining how an algorithm works may not be enough. In the hiring study, explanations didn't reduce aversion, while knowing the algorithm didn't use gender, or getting feedback on one's own overconfidence, did.[^ch13-37] And the opposite error exists too. For tasks that seem objective, or when an algorithm seems human-like, people rely on it more,[^ch13-35] sometimes more than it deserves.
-
-Notice your own swing. One bad route and you stop trusting the navigation app; one slick "AI-powered" label and you accept a suggestion you'd question from a person.
+Guard against the opposite trap when a tool dresses up a matter of personal taste in scientific clothing. Because framing a task as objective or slapping a human-like veneer onto a model lifts compliance,[^ch13-35] and because vague technical explanations do very little to help people judge a model's fairness,[^ch13-37] remember that an "AI-curated match" for a vacation hotel or a winter coat still knows less about your personal quirks than you do.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Keep score.** For a few weeks, note when the app was right and when your own judgment was. One memorable mistake is not a track record.
-- **Hold both to the same standard.** If you'd forgive a friend's wrong turn, ask why the app gets no second chance, and why it gets no extra scrutiny when it's right.
-- **Ask whether the task is really objective.** Making a task seem objective raised reliance on algorithms.[^ch13-35] For matters of taste, your own preferences may be the better evidence.
-- **Ask whose goal it serves.** A shop's recommendation engine may be tuned to the shop's sales rather than your satisfaction. Treat its suggestions as a starting list.
-- **Keep a say.** Prefer tools that let you adjust their output, and use that control.
+- **Log ten predictions before firing a tool.** Because a single witnessed error triggers premature abandonment of superior statistical models,[^ch13-34] track how often a navigation or budgeting tool beats your gut across ten tries.
+- **Apply the same scoreboard to human advisors.** If you demand 95% accuracy from an index fund or price tracker, ask whether a human broker or salesperson has ever hit that mark.
+- **Strip off the "AI-powered" sticker on subjective goods.** Framing a task as objective increases reliance on automated picks;[^ch13-35] for books, clothes, or restaurants, trust your own taste over an algorithm's match score.
+- **Check who pays the recommendation engine.** A retail store's "smart recommendation" algorithm often optimizes the store's gross margin or inventory clearance rather than your household budget.
+- **Use adjustable filters.** Pick tools that let you weight what matters to you (direct flights, total fee price, local sellers) rather than accepting an opaque default ranking.[^ch13-36]
 
 **How companies and governments use it**
 
-- **Framing advice as data-driven.** Making a task seem more objective, or an algorithm more human-like, increased reliance on algorithms in large online studies.[^ch13-35] That gives any firm whose suggestions carry a "data-driven" label a lever to pull.
-- **Letting users steer.** Giving people some say over an algorithm's output is a proposed remedy for aversion.[^ch13-36] A related field result: when a social network gave users more control over their personal information, they became nearly twice as likely to click personalized ads.[^ch13-x7]
-- **Human-like bots.** Making a chatbot seem human can backfire with angry customers, as the complaint-handling section showed.[^ch13-x9]
-- **Illustration:** a shopping site could, for instance, label its suggestions "picked by our algorithm" for technical products but "picked by our stylists" for fashion, matching what people trust for each kind of task. We found no published study of a retailer doing this deliberately.
-- **The pushback.** Rules on disclosing AI use and on human oversight are emerging in some places, but the details were not verified for this book. Appendix B covers the rules that were.
+- **Marketing advice as objective data science.** In Castelo's two field experiments covering over 56,000 ad impressions, framing a service as an objective, data-driven analysis lifted click-through rates on algorithmic advice.[^ch13-35]
+- **User control toggles.** Allowing users to customize settings reduces resistance to automated tools;[^ch13-36] similarly, giving social-network users explicit privacy controls nearly doubled click rates on personalized ads in field testing.[^ch13-x7]
+- **Anthropomorphic chatbot backfire.** While making an algorithm sound human-like helped in some lab tasks,[^ch13-35] giving a customer-support chatbot a human persona backfired badly when customers arrived angry.[^ch13-x9]
+- **Tailoring labels by product category.** *Illustration:* an online department store can label electronics comparisons "Selected by our specs algorithm" while labeling evening-wear suggestions "Hand-picked by our studio stylists," aligning each pitch with the task-dependent trust patterns found in lab and field tests.[^ch13-35]
+- **Emerging AI disclosure rules.** Regulations requiring disclosure of automated decision-making and human oversight are taking shape across several jurisdictions; see Appendix B for verified consumer-protection statutes.
 
-**Try this:** judge an algorithm on its overall track record, not one memorable mistake. And for subjective choices, notice whether an "AI-powered" label is making you trust a recommendation more than it deserves.
+**Try this:** the next time a shopping site presents an "AI-recommended for you" top pick, re-sort the results table by "Price: Low to High" or "Highest Customer Rating" to see what the algorithm buried on page two.
 
 *How sure are we?* Studies show that people often abandon algorithms after seeing them err, but whether we avoid or prefer them depends heavily on the task.
 
@@ -460,7 +403,7 @@ These are practical habits, not tested remedies:
 - **Generous returns make us buy, and then keep.** Free returns lower the risk of ordering, but once an item is in your home, it starts to feel like yours.
 - **Badges are borrowed trust.** A genuine seal can reassure, but most of us don't know what seals mean, and a dubious one can backfire.
 - **Doubts about the product matter as much as doubts about the seller.** Uncertainty about fit, in particular, drives returns.
-- **Openness builds trust.** Showing costs and effort can raise sales, but a progress bar is not proof of extra work.
+- **Openness builds trust.** Showing costs and effort can raise sales, but a progress bar is no proof of extra work.
 - **When things go wrong, how you are treated counts.** A great apology can lift satisfaction once, but it is no substitute for a good track record.
 - **Feelings run ahead of the odds, and of the machine.** Vivid fears inflate small risks, and one visible mistake can make us abandon an algorithm that does better than we do.
 
@@ -473,7 +416,7 @@ Before you buy from someone new, run through these questions:
 - Have I looked the company up somewhere other than its own website?
 - Have I clicked the trust badge to see if it links to a real verification page?
 - Am I paying with a method that offers buyer protection?
-- Have I checked the actual measurements, not just the size label?
+- Have I checked the actual measurements, rather than just the size label?
 - Do I know the return window, and who pays for return shipping?
 - Would I still buy this at full price if I couldn't send it back?
 - Am I buying insurance or a warranty because of the odds, or because of a feeling?

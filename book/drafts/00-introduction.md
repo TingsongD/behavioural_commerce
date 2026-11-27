@@ -2,117 +2,114 @@
 
 You only went in for milk.
 
-The store is bright and pleasantly cool. Somewhere above you a song you half remember is playing. By the door there is a stack of baskets and, just beyond it, a table of strawberries with a hand-lettered sign: "Picked this morning." You take a basket. You hadn't planned to.
+The store is bright and pleasantly cool. Overhead, a song you half remember plays at an easy tempo. Just inside the entrance sits a stack of baskets and, beyond it, a table of strawberries with a hand-lettered sign: "Picked this morning." You pick up a basket without thinking. You hadn't planned to carry one, since a carton of milk fits in one hand, yet the stack sits right at waist height and taking one feels automatic.
 
-The milk, of course, is at the very back. On the way you pass a pyramid of chips marked "2 for $5," a shelf-edge tag that says "Was $6.49, now $4.99," and a little red banner announcing "Only 3 left at this price." At eye level, the brand you've heard of. Down by your ankles, a cheaper one you have never really looked at. Near the dairy case, someone is handing out tiny cubes of cheese on toothpicks, and smiling at you. You take one. It would be rude not to. You buy the cheese.
+The milk waits at the very back. Along the way you pass a pyramid of potato chips marked "2 for $5," a yellow shelf tag reading "Was $6.49, now $4.99," and a red banner announcing "Only 3 left at this price." The brand you know from commercials sits at eye level; a cheaper store-brand equivalent rests down near your ankles. By the dairy case, someone is offering tiny cubes of aged cheddar on toothpicks with a warm smile. Refusing a friendly person holding out food feels slightly rude, so you take a cube, nod your thanks, and drop a block of the cheese into your basket.
 
-At the checkout, a rack of chocolate bars sits exactly at the height of a tired hand. The card reader asks whether you'd like to round up your total for charity. The receipt invites you to download the app for "exclusive member savings," and tells you how much you saved today. It is a satisfying number. You walk out with eleven items and a pleasant feeling of having done rather well.
+At the checkout register, a narrow rack of chocolate bars sits at the exact height of a tired hand waiting in line. The card terminal asks whether you would like to round up your bill for charity. Your receipt invites you to download the store app for "exclusive member savings" and prints, in bold type near the bottom, the total amount you saved today—a very satisfying figure. Eleven items later, you walk out to the parking lot with a full bag and a quiet sense of having managed your grocery run rather well.
 
-You did not, at any point, feel pushed. Every choice felt like yours. And in a sense it was. But almost every one of those moments was shaped by someone who had thought hard about how people like you make up their minds: where the eye falls, what a number feels like, how a free sample tugs at us, why a "was" price makes the "now" price look so reasonable, what happens to our judgment when we are tired and nearly done.
+Nobody blocked the aisle or twisted your arm. Every choice felt entirely like your own idea. In the legal sense, it was. Yet almost every step between the entrance doors and the receipt printer was arranged by someone who studies how human beings make up their minds: where the eye lands first on a shelf, how a number registers when you read fast, why a free sample tugs at our sense of obligation, how a crossed-out price flatters the figure beside it, and what happens to self-control at the tail end of a long errand.
 
-This book is about those moments, and about the science behind them.
+This book is about those arrangements, and about the experimental science behind them.
 
 ## What this book promises
 
-For decades, researchers in psychology, behavioral economics, marketing and neuroscience have been studying how people actually buy things. Not how a perfectly rational shopper with unlimited time and a calculator would buy things, but how real people do it: in a hurry, in a mood, with a child tugging at their sleeve, scrolling on a phone at midnight.
+For more than half a century, researchers in psychology, behavioral economics, marketing science, and neuroscience have studied how real people actually buy things. Classical economics often started from a convenient fiction: a shopper with boundless time, stable preferences, and a mental calculator who weighs every price from scratch. Behavioral researchers looked instead at how people shop in the wild—in a hurry between appointments, in a foul or celebratory mood, with a child tugging at a sleeve, or scrolling on a glowing phone screen at midnight.
 
-What they have found is a long list of mental shortcuts, blind spots and habits. Many of them are useful. Most of the time, glancing at a price, trusting a popular restaurant or sticking with a brand you know works perfectly well. That is why we have these shortcuts in the first place. A mind that weighed every decision from scratch would never get out of the cereal aisle.
+Their experiments uncovered a long catalog of mental shortcuts, blind spots, and automatic habits. Most of the time, those shortcuts earn their keep. Glancing at a price tag, picking a busy restaurant on an unfamiliar street, or sticking with a detergent you have bought before gets you through the day with your sanity intact. That efficiency is why our minds rely on shortcuts in the first place. A shopper who weighed every grocery item from first principles would still be standing in the cereal aisle at closing time.
 
-But the shortcuts are predictable, and anything predictable can be used. The people who design price tags, websites, store layouts, loyalty schemes and subscription sign-ups know about these patterns, sometimes in more detail than the researchers who discovered them. Some use that knowledge to make shopping easier and clearer. Some use it to make it harder for you to notice what you are really paying.
+Shortcuts, however, follow predictable tracks, and predictable habits can be steered. The people who design price tags, checkout screens, store floor plans, loyalty programs, and subscription trials study these patterns closely—sometimes in finer operational detail than the university researchers who first named them. Some businesses use that knowledge to strip away confusion and make good decisions easier. Others use it to obscure what you are actually paying until you are too invested to walk away.
 
-So this book makes you two promises.
+To help you tell the difference, this book makes two promises.
 
-The first is to tell you what the science really says: what each effect is, the study that made it famous, what happened when other researchers looked again, and where you are likely to meet it in your own life. It covers about 316 effects, gathered into 17 chapters, from the way the first digit of a price grabs our attention to the reasons we keep paying for gym memberships we don't use.
+First, it tells you what the science really shows: what each effect is, the classic study that put it on the map, what happened when independent researchers came back to test it again, and how it turns up in stores, apps, and contracts. Across 17 chapters, the book covers 316 tested effects, from the way the first digit of a price hijacks our quick arithmetic to the reasons we keep paying monthly fees for gym memberships we stopped using in February.
 
-The second is to help you protect yourself. Every effect ends with a practical suggestion for spotting it and, when you want to, sidestepping it. The goal is not to turn you into a suspicious, joyless shopper who interrogates every can of soup. It is to give you a few moments of clear sight at the points where clear sight matters most, so that when you buy something, you are buying it because you want it.
+Second, it gives you practical ways to steady your judgment when the stakes count. Every entry ends with concrete habits for putting the principle to work constructively, keeping it from clouding your judgment when someone turns it on you, and spotting how companies and governments deploy it. The aim is clear sight at the moments where clear sight saves real money and regret—so that when you buy something, you are buying it because you genuinely want it.
 
 ## Why this book is different
 
-There are already many books about the psychology of buying. Some of them are excellent. But this field has a problem that the popular books have not always faced squarely, and we think you deserve to hear about it.
+Bookshelves are already crowded with books about the psychology of persuasion and buying. Some are lively and perceptive. Yet the field they draw upon has spent the past fifteen years going through a reckoning that popular books rarely face head-on—and readers who spend their own money deserve the full story.
 
-In recent years, psychology and its neighboring sciences have gone through what is often called the *replication crisis*. To replicate a study means to run it again, as faithfully as possible, with new people, to see whether you get the same result. It is one of the most basic checks in science. A single striking result might be a real discovery, or it might be a fluke, a quirk of one particular group of volunteers, or the product of researchers trying many analyses and reporting the one that worked. Repeating the study is how you tell the difference.
+Within psychology and its neighboring disciplines, that reckoning is known as the *replication crisis*. To replicate an experiment means to run it again, following the original procedure as faithfully as possible with new participants, to see whether the original finding holds up. Replication is one of science's most basic quality checks. A single striking result might reflect a durable truth about human behavior—or it might be a statistical fluke, a quirk of forty undergraduates on a rainy Tuesday, or the byproduct of researchers trying a dozen ways of analyzing their data and publishing the one that crossed the threshold. Repeating the study with new people is how scientists tell a discovery from a fluke.
 
-When researchers began repeating famous studies systematically, often in many labs at once and with far more participants than the originals, a worrying number of headline findings shrank or vanished. Some effects that had appeared in textbooks, bestsellers and TED talks turned out to be much smaller than first reported. Some could not be found at all. A few rested on papers that were later retracted, which means formally withdrawn from the scientific record.
+When large international teams began repeating famous experiments—often across dozens of labs at once, with thousands of participants instead of dozens—a sobering number of headline findings shrank or vanished. Effects that had anchored textbooks, bestsellers, and corporate workshops turned out to be much smaller than first reported. Some could not be found at all. A few rested on papers that journals later formally retracted—withdrawing them from the scientific record after serious data errors or misconduct came to light.
 
-Part of the problem is what researchers call publication bias: striking, positive results are more likely to be published than dull or negative ones. If you only ever read the studies that "worked," you will come away with an exaggerated picture of how powerful a nudge or a trick really is. Many of the most quoted shopping effects were built on small studies of this kind.
+A major source of the problem is *publication bias*: journals and journalists gravitate toward surprising, positive results, while studies that find nothing stay in file drawers. If you only ever read the studies that "worked," you come away with an exaggerated picture of how easily shoppers can be steered by a subtle change of wording or color.
 
-None of this means the science of buying is bunk. Far from it. Many effects have held up beautifully, some of them in huge real-world studies involving millions of purchases. But it does mean that a book on this subject has a duty to sort the solid from the shaky. That is what we have tried to do.
+The science of buying is far from bunk; dozens of effects have survived fierce scrutiny, including field experiments covering millions of real purchases. Even so, an honest book on consumer psychology has a duty to sort the load-bearing findings from the shaky ones.
 
-Here is how.
+Here is how we did that sorting:
 
-**Everything was checked.** Every effect in this book had to meet three tests before it was included. It had to be described in a peer-reviewed journal or scholarly book. It had to have been tested in at least one peer-reviewed study. And it could not rest on retracted work. Every reference was checked against scholarly databases for its authors, journal, year and retraction status. Appendix A explains the process in more detail.
+**Every entry passed three tests.** Before any effect was admitted to this book, it had to be defined in a peer-reviewed journal or scholarly book, tested in at least one peer-reviewed study, and free of reliance on retracted work. Every reference—more than 1,400 unique sources—was checked against the Crossref and OpenAlex databases for its authors, journal, year, and retraction status. Appendix A explains that process in detail.
 
-**We went looking for bad news.** For each effect, we actively searched for failed replications and re-analyses, not just the studies that supported it. When later research complicated the story, you will find that in the main text, not tucked away in a footnote.
+**We went looking for bad news.** For every effect, we actively searched for failed replications, critical re-analyses, and boundary conditions. When later research complicated a tidy classic story, that complication sits right in the main text rather than hiding in a footnote.
 
-**We tell you when the evidence is weak.** Every effect ends with a plain-language verdict on how sure we can be. Some effects are rock solid. Some are real but depend heavily on the setting. Some are genuinely disputed. And some, despite their fame, simply didn't hold up.
+**Every entry carries a plain-language evidence verdict.** At the end of each section, *How sure are we?* tells you how much weight the published record can bear—from rock-solid effects backed by massive field data to contested ideas and famous claims that failed under re-testing.
 
-**We name what collapsed.** Rather than quietly leaving out the famous findings that failed, we gather many of them in a final part of the book, *Myths*. If you have heard that willpower is a battery that runs down, that striking a confident pose changes your hormones, or that too much choice reliably paralyzes shoppers, you will find out there what happened when those ideas were tested again. Knowing what *didn't* survive is just as useful as knowing what did, especially when someone is trying to sell you a course, a gadget or a marketing plan built on it.
+**We kept the casualties on the record.** Rather than quietly dropping famous findings that failed replication, we gathered them in Part IX (*Myths*, Chapter 17). If you have heard that willpower runs down like a battery unless you drink sugar water, that holding a confident "power pose" changes your hormones, or that twenty-four flavors of jam reliably paralyze supermarket shoppers, you will see there what happened when independent labs tested those ideas again. Knowing what collapsed is just as practical as knowing what survived—especially when someone is trying to sell you a workshop or a marketing plan built on it.
 
-We have also tried to keep our language honest. You will not find "scientists have proven" in these pages, or "always," or "everyone." When the evidence is strong, we say so plainly. When it is mixed, we say that too, and we try not to let a good story run ahead of the data.
+We have also kept our own wording honest. You will not find "scientists have proven" in these pages, or claims that a trick works on "everyone," "always." When the evidence comes from a small lab survey of hypothetical choices, we say so; when it comes from scanner data across twenty-five supermarket chains or twenty-one million ride-share trips, we say that too.
 
 ## How to read this book
 
-You can read this book from start to finish, and it is arranged so that ideas build on one another. But you don't have to. Each chapter stands on its own, and each effect within a chapter does too. If you are about to sign up for a subscription, jump to the chapters on choice design and loyalty. If you have just been talked into something by a charming salesperson, try the chapters on influence and persuasion. Dip in wherever your curiosity, or your bank statement, takes you.
+You can read this book from start to finish, and the chapters are arranged so that early ideas build naturally into later ones. Or you can treat it as a field guide and dip in wherever an upcoming purchase takes you. Each chapter stands on its own, and so does every effect within it. If you are comparing subscription plans tonight, jump straight to Chapters 5, 8, and 14. If a persuasive salesperson or an urgent countdown clock is pressing you to decide today, flip to Chapters 6, 9, or 15. Follow your curiosity—or your bank statement.
 
-Every chapter opens with a scene and a short roadmap, then works through its effects one by one. Each effect has its own heading, and each one follows a similar shape: an everyday moment or question, what the effect is in plain words, the key study told as a story, what later research found, and where you are likely to run into it.
+Every chapter opens with an everyday situation that brings its tensions to life, then works through its effects in thematic groups. Each effect has its own heading and moves through a clear arc: a concrete hook or experiment, what the effect is in plain words and its scientific name, the classic study told with its actual numbers, what later replications and reviews discovered about its limits, and where it shows up in everyday life.
 
-Each effect then ends with two short sections.
+Each standard entry then moves through three practical sections and a two-part close:
 
-**Try this** offers a practical suggestion: a question to ask, a habit to build, a way to rearrange a decision so the shortcut works for you rather than against you. These tips are advice, not findings. Most have not been tested in a lab themselves. They are our best judgment about how to put the research to work in everyday life, and you should feel free to adapt them.
+- **How to use this in daily life** shows how to put the finding to work constructively—for your own habits, your household, your team, or honest persuasion—while flagging any backfires the research uncovered.
+- **Keeping it from clouding your judgment** offers practical habits for slowing down and separating your own valuation from the framing. Because honesty applies to advice as well as science, we note explicitly that these habits are practical suggestions rather than lab-tested remedies, except where a cited study tested the countermeasure itself.
+- **How companies and governments use it** covers documented commercial and public-sector uses, field experiments, and regulatory pushback. Where no published study names a specific firm or agency using an effect, we say so plainly or label a hypothetical scenario with *Illustration:* so you always know what is documented fact and what is an illustration.
+- **Try this:** boils the entry down to one sharp action you can remember at a shelf edge or checkout screen.
+- ***How sure are we?*** gives our evidence verdict in one of four tiers:
+  - **Strong.** Research consistently supports this, including large real-world studies. You can treat it as a dependable feature of how people buy, even though effect sizes still vary across people and places.
+  - **Solid, with caveats.** Well supported, but how strong it is depends on the setting, the product, or the person, and the real-world effect may be more modest than its textbook reputation.
+  - **Mixed.** The evidence is mixed or contested. Some studies find it while others don't, or researchers disagree about what drives the result. Treat confident claims about it cautiously.
+  - **Didn't hold up.** A famous claim that failed large replications or rests on retracted work.
 
-*How sure are we?* gives our verdict on the evidence. There are four of them, and they mean the following.
+These verdicts measure scientific confidence, not how interesting an idea is. Some of the most thought-provoking entries in the book are graded "Mixed," while some of the most powerful are humble lessons about friction and defaults. The verdict is there so you can decide how much weight to put on an idea when your own money is on the counter.
 
-- **Strong.** Research consistently supports this, including large real-world studies. You can treat it as a reliable feature of how people buy, though even strong effects vary in size from person to person and place to place.
-- **Solid, with caveats.** Well supported, but how strong it is depends on the setting. The effect is real, but it may appear only for certain products, certain people or certain moments, and it may be smaller than its reputation.
-- **Mixed.** The evidence is mixed or contested. Some studies find it and others don't, or experts disagree about what the results mean. Treat claims about it cautiously.
-- **Didn't hold up.** A famous claim that failed large replications or rests on retracted work. If you hear it repeated as fact, you now know better.
-
-These verdicts are not a ranking of how interesting an effect is. Some of the most fascinating ideas in the book are only "mixed," and some of the most useful are humble and well established. The point of the verdict is to let you decide how much weight to put on each idea when you are standing in front of a shelf or a checkout button.
-
-Finally, the notes. Whenever we mention a study, a statistic or a researcher, you will find a numbered note pointing to the original source. The notes give full references, so that you, or anyone else, can go and check our work. We would be delighted if you did.
+Finally, the notes. Whenever we mention a study, a statistic, a law, or a researcher, a numbered footnote marker points to the full reference and DOI at the end of the chapter so you can check our work directly.
 
 ## A short tour
 
-The book is arranged in nine parts.
+The book is arranged in nine parts:
 
-**Part I: How We Judge** lays the foundations. It covers the mental shortcuts we use to size things up quickly, the blind spots we have about ourselves and our future selves, the way we weigh gains, losses and risk, and the narrow, easily steered spotlight of attention and memory. Much of what comes later builds on these four chapters.
+**Part I: How We Judge** lays the foundations: the mental shortcuts we use to estimate numbers and odds (Chapter 1), the blind spots we carry about ourselves and our future selves (Chapter 2), the way we weigh gains, losses, and risk (Chapter 3), and the narrow, easily steered spotlight of attention and memory (Chapter 4).
 
-**Part II: The Price Is the Message** is devoted to prices themselves: how we read the digits, why every price is judged against another one, what "free" does to us, how fees and installments change what we feel we are paying, and why fairness is part of every price tag.
+**Part II: The Price Is the Message** is devoted to prices themselves (Chapter 5): why we over-read the first digit, how every price leans on a comparison, what the word "free" does to our judgment, how split and dripped fees obscure the total bill, how we sort money into mental jars, and why fairness is baked into every price tag.
 
-**Part III: Other People** looks at the social side of buying. One chapter covers the classic levers of influence, such as gifts, commitments, authority and scarcity. The next turns to the crowd in your head: reviews, ratings, norms, status and the messengers we find most persuasive.
+**Part III: Other People** looks at the social side of buying. Chapter 6 covers the classic interpersonal levers of influence—reciprocity, commitments, authority, liking, and scarcity. Chapter 7 turns to the crowd in your head: star ratings, social norms, status signals, and the messengers we find hardest to resist.
 
-**Part IV: Choices Designed for You** examines how the layout of a decision shapes the decision itself, from pre-ticked boxes and default options to the role of time, deadlines and urgency in pushing us to act.
+**Part IV: Choices Designed for You** examines how the structure of a decision shapes what we pick, from pre-checked boxes, decoys, and administrative hassle (Chapter 8) to time discounting, deadlines, waiting, and urgency (Chapter 9).
 
-**Part V: Feelings and Senses** explores emotion at the till, from moods that spill over into spending to the ads that work on our fears and our nostalgia, and then the senses and the store: music, scent, touch, light, packaging and the route the store would like you to take.
+**Part V: Feelings and Senses** steps into emotion and the store: how moods spill over into spending and how ads pull on fear, guilt, nostalgia, and humor (Chapter 10), followed by music, scent, lighting, touch, packaging, and aisle layout (Chapter 11).
 
-**Part VI: Wanting, Trusting, Coming Back** covers the machinery of motivation, rewards and habits; the signals we use to decide whom to trust and how much risk to take; and the loyalty schemes, subscriptions and renewals designed to keep us returning.
+**Part VI: Wanting, Trusting, Coming Back** covers motivation, rewards, streaks, and habits (Chapter 12); the costly signals and guarantees we use to judge trust and risk (Chapter 13); and the loyalty schemes, sunk costs, and renewal frictions designed to keep us returning (Chapter 14).
 
-**Part VII: Persuasion** looks at how messages change minds: when arguments matter and when catchy jingles do the work, why knowing you are being sold to helps only partly, and how stories and personalized ads find their way past our defenses.
+**Part VII: Persuasion** explores how messages change minds (Chapter 15): when solid arguments matter versus surface cues, how stories lower our defenses, and why recognizing an ad only partly blunts its pull.
 
-**Part VIII: Inside the Shopping Brain** asks what brain scans can and can't tell us about buying, and why a glowing picture of the brain in an advertisement deserves a raised eyebrow.
+**Part VIII: Inside the Shopping Brain** asks what brain scans and physiological trackers can and can't tell us about buying (Chapter 16), separating tested science from commercial neuromarketing hype.
 
-**Part IX: Myths** gathers famous effects that didn't hold up when they were tested again, with a brief account of what went wrong and what, if anything, survives.
-
-After the chapters come the appendices, including Appendix A on how the evidence was checked.
+**Part IX: Myths** gathers famous effects that collapsed when tested again (Chapter 17), followed by the Conclusion and three appendices covering how the evidence was checked (Appendix A), persuasion, ethics, and the law (Appendix B), and a glossary of all 316 terms (Appendix C).
 
 ## A note on ethics
 
-A book like this raises an obvious question. Isn't it also a manual for persuading people?
+A book like this raises an obvious question: isn't it also a manual for persuading people?
 
-In a sense, yes. The same knowledge that helps you notice a fake "was" price could help a shop invent one. The research on defaults that tells you to check every pre-ticked box could also tell a company which box to tick. We can't publish one side of that knowledge without the other, and we don't think we should try. Hiding how persuasion works mostly protects the people who already know.
+In a practical sense, yes. Any honest map of human decision-making can be read from either side of the counter. The same study showing that a pre-checked box or a late-stage fee inflates spending can warn a shopper or guide a designer. Refusing to explain how persuasion works, however, only protects the organizations that already run their own A/B tests on millions of visitors.
 
-But knowledge is not neutral about how it is used, and neither is this book. We think there is a real difference between persuading people and manipulating them.
+This book draws a clear line between honest persuasion and manipulation.
 
-Honest persuasion helps people see what they actually want. It puts a clear total price on the screen. It makes the better option easier to find. It uses a reminder to help someone keep a promise they made to themselves. It tells the truth about a product and presents that truth well. Many businesses do exactly this, and the research in these pages can help them do it better. A well-designed store, a clear menu or a genuinely useful default can leave customers happier and better off.
+Honest persuasion works *with* a person's judgment. It puts a clear total price on the screen early enough to compare fairly. It sets defaults that match what informed customers actually want, and makes canceling as straightforward as joining. It uses vivid examples and timely reminders to help people keep promises they made to themselves. When a store or a public agency uses behavioral science that way, customers end up better informed and happier with their choices.
 
-Manipulation works the other way. It relies on people *not* noticing. It hides fees until the last screen, invents deadlines and scarcity, makes cancelling far harder than signing up, and exploits moments when we are tired, rushed or upset. It produces choices that people would not make if they could see clearly what was happening, and that they often regret afterward.
+Manipulation relies on people *not* noticing. It hides mandatory fees until the final checkout screen, invents countdown timers and low-stock warnings, makes canceling far harder than signing up, and targets moments when buyers are tired, hurried, or distracted. Designers call interfaces engineered to trick or corner users *dark patterns*. Where an effect in this book is used in dark patterns or has drawn enforcement and rulemaking in the US, the EU, or the UK, we flag it in the entry and summarize the legal landscape in Appendix B.
 
-Throughout the book, we try to draw that line. When an effect is commonly used to mislead, we say so. When a tactic has drawn the attention of regulators, we mention it in general terms (and Appendix B covers ethics and the law more fully, though it is not legal advice). And our tips are written for you, the shopper, so that whichever side of the counter the other person is on, you can meet them with open eyes.
-
-If you work in business, we hope you will read the book in that spirit too. The most durable kind of persuasion is the kind your customers would still be happy about if they understood exactly how it worked.
+If you work in business, we hope you read these pages with one test in mind: the only durable kind of persuasion is the kind your customers would still feel good about if they could see every piece of wiring behind the screen.
 
 ## Before we begin
 
-Go back, for a moment, to that store. The strawberries, the "was" price, the smiling stranger with the cheese, the chocolate by the till. None of those things is sinister. Some of them might have been just what you wanted. The point is not to resist all of them. It is to notice them, so that the choice becomes yours again.
+Go back for a moment to that trip for milk—the strawberries inside the door, the yellow "was/now" tag, the stranger with the cheese on a toothpick, the chocolate bar at the checkout register. There is nothing sinister about buying fresh berries or a block of cheddar if you want them. Sometimes the default really is helpful, the busy restaurant really does cook better food, and the discount tag marks a genuine bargain.
 
-That is what this book is for. Let's start with the shortcuts your mind takes before you've even noticed you're deciding.
+The point is never to resist every offer. It is to see the machinery while it runs, so that the choice is unmistakably yours. Let's start with the shortcuts your mind takes before you even notice you are deciding.

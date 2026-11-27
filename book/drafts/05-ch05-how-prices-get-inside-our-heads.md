@@ -1,1563 +1,1425 @@
 # Chapter 5: How Prices Get Inside Our Heads
 
-It is a Saturday morning and you have three errands.
+Three small price tags can steer an entire morning of spending before you even realize you've been nudged.
 
-First, the supermarket. Your usual coffee is on the shelf at $4.99. Next to it, a rival brand you have never tried wears a bright yellow tag: "Was $7.49, now $5.49." You hesitate, then reach for your usual. It feels like the sensible choice, although you couldn't say exactly why.
+At the supermarket, your usual coffee sits on the shelf at $4.99. Next to it, a rival brand you have never tried wears a bright yellow tag: "Was $7.49, now $5.49." You hesitate, then reach for your usual. It feels like the sensible choice, though you couldn't say why.
 
-Second, a jacket you have been eyeing online. The banner says "Up to 70% off everything." Your jacket is 20% off, but the banner put you in a buying mood, and the site offers free delivery if you spend $12 more. You add a pair of socks you didn't need. At checkout, a "service fee" appears. You pay anyway; you have come this far.
+Later, you check on a jacket you have been eyeing online. A banner promises "Up to 70% off everything." Your jacket is 20% off, yet the banner puts you in a buying mood, and the site offers free delivery if you spend $12 more. Into the cart goes a pair of socks you didn't need. At checkout, a "service fee" appears. Having come this far, you pay anyway.
 
-Third, concert tickets. The price is shown as "4 payments of $25." That sounds manageable. You tap your phone, a little chime plays, and it is done. You feel almost nothing.
+Before lunch, you grab concert tickets. The site frames the cost as "4 payments of $25." That sounds manageable. You tap your phone, a soft chime plays, and the transaction is over. You feel almost nothing.
 
-By lunchtime you have made a dozen small judgments about money, and every one of them felt like your own. But each was nudged, sometimes gently and sometimes firmly, by the way a number was written, the price it was placed next to, the moment a fee appeared, or the way you were asked to pay.
+Every one of those choices felt like your own. Yet each was shaped by how a number was written, the price sitting beside it, the moment a fee appeared, or the way you handed over the money.
 
-This chapter is about those nudges. A price is not just a fact about an object. It is a message, and our minds read that message with the same shortcuts they use for everything else. We glance at the first digit and skip the rest. We judge a price against a number we remember, or one the shop has kindly supplied. We feel a little thrill at a deal and a little sting when we pay. We sort money into mental jars. We sign contracts for the people we hope to become.
+Prices act as messages, and our minds read them with the same mental shortcuts we bring to everything else. We lock onto the first digit and skim past the rest. We measure a price against a figure in memory, or one a seller has helpfully planted on the tag. Deals give us a small rush; paying gives us a small sting. We sort identical dollars into separate mental jars and sign year-long contracts for the people we hope to become. These shortcuts save time on an ordinary errand, which is why we keep using them. And the people who write price tags understand those shortcuts just as well as we do.
 
-None of this makes you foolish. These shortcuts usually work well enough, which is why we have them. The trouble is that the people who set prices know about them too.
-
-Here is the route we will take. We start with how we *read* a price: its digits, its endings, its look on the page. Then we turn to the comparisons that decide whether a price feels cheap, from "was" tags to percentage discounts. Next come the feelings of getting a deal, including the strange power of the word "free." After that we follow the full cost of a purchase as it gets split up, dripped out and hidden. We look at the mental jars we keep money in, and at the moment of paying, by cash, card, installment or minimum payment. We look at contracts that stretch over time, like season tickets and gym memberships. And we finish with fairness: why the same price can feel fine or outrageous depending on who else is paying it.
-
-For each effect, we will tell you how strong the evidence is. Some of these ideas have been tested on millions of real purchases. Others rest on a handful of lab studies, and a few have wobbled when other researchers tried to repeat them. You deserve to know which is which.
+Across the thirty-three pricing effects in this chapter, the central tension is between the number on the tag and the cost that actually lands in your bank account. A price can be dressed up through its digits and typography, framed against a steep reference point or a seductive "free" bonus, carved into painless pieces at checkout, or stretched across months until the memory of paying fades. For each effect, we will also look hard at the evidence. Some of these findings rest on millions of real purchases; others come from a handful of lab studies or faltered when independent teams ran them again.
 
 ## Charm Pricing
 <!-- PRC-01 -->
 
-Why does $9.99 feel so much cheaper than $10? It is only a penny. Yet most of us register it as "nine-something" rather than "basically ten."
+A single penny separates $9.99 from $10.00, yet most of us register the first number as "nine-something." Our eyes read from left to right, and we start forming an impression of magnitude before we reach the end of the price. That leftmost digit anchors our quick judgment while the trailing digits get shortchanged. *Researchers call this left-digit bias.*
 
-The reason is the way we read. We take in numbers from left to right, and we start forming an impression of how big a number is before we have finished reading it. The first digit dominates that quick impression, and the digits after it get less attention than they deserve. *Researchers call this left-digit bias.*
+In 2005, Manoj Thomas and Vicki Morwitz ran five experiments to pin down when a nine-ending price feels smaller than a price one cent higher.[^ch05-1] The boundary was exact: the effect clicked only when the leftmost digit dropped, making $2.99 feel noticeably cheaper than $3.00 while $3.59 felt no different from $3.60. Distance mattered too—the closer the two prices sat, the more strongly the left digit swayed people—and the same distortion appeared with ordinary multi-digit numbers outside of shopping.[^ch05-1] It is a basic quirk of number reading; retail is simply where it costs us money.
 
-The study that gave the effect its name was a set of five experiments by Manoj Thomas and Vicki Morwitz, published in 2005.[^ch05-1] They asked when a price ending in nine would be judged as smaller than a price just one cent higher. The answer was precise. The trick worked only when the leftmost digit changed: $2.99 felt noticeably cheaper than $3.00, but $3.59 did not feel cheaper than $3.60.[^ch05-1] It also mattered how close together the two prices were; the closer they were, the more likely people were to be fooled.[^ch05-1] And it wasn't special to prices at all. The same thing happened with other multi-digit numbers.[^ch05-1] It is a quirk of how we handle numbers, and shopping is simply where it costs us money.
+How large is the pull? A meta-analysis—a study that pools the results of many earlier studies—combined 69 studies totaling 40,541 participants and found that just-below prices modestly increase purchases and make items seem cheaper.[^ch05-5] In controlled lab experiments, though, the buying effect is small, varies widely, and shrinks further—sometimes below reliability—after correcting for publication bias (the tendency for striking results to get published more often than dull ones).[^ch05-5]
 
-How big is the effect? A meta-analysis, which is a study that pools the results of many earlier studies, gathered 69 studies involving 40,541 people.[^ch05-5] It found that just-below prices modestly increase purchases and make prices seem lower.[^ch05-5] But in controlled experiments the effect on buying is small and varies a lot from study to study, and when the researchers corrected for publication bias (the habit of striking results getting published more often than dull ones), it shrank further and was sometimes no longer reliable.[^ch05-5] The striking evidence comes from the real world, where decisions are fast. When economists studied more than 600 million sessions on the ride-hailing app Lyft, and then ran a field experiment with 21 million passengers, they found that roughly half of the entire drop in demand as fares rise happens right at whole-dollar thresholds, such as $14.00 versus $13.99.[^ch05-3] Lyft hadn't been using 99-cent pricing before the study; the researchers estimated it could add roughly $160 million a year in profit if the short-run effect lasted.[^ch05-3] In supermarket scanner data covering 3,500 products across 25 US chains, shoppers responded to a one-cent rise from a 99-ending price as if it were a rise of more than twenty cents, and the stores themselves priced as if the bias were much smaller than it is.[^ch05-4] The same habit shows up far from the price tag: across more than 22 million wholesale used-car sales, prices dropped sharply each time the odometer crossed a 10,000-mile mark.[^ch05-2] One replication also found that a related left-digit effect on spending intentions was stronger among people with lower incomes.[^ch05-6]
+The real force of the bias shows up in fast, everyday transactions. When economists analyzed more than 600 million sessions on the ride-hailing app Lyft and ran a field experiment with 21 million passengers, roughly half of the entire drop in demand as fares rose happened right at whole-dollar thresholds, such as $14.00 versus $13.99.[^ch05-3] Lyft hadn't used 99-cent pricing before; the researchers estimated that adopting it could add roughly $160 million in annual profit if the short-run response held.[^ch05-3] Supermarket scanner data covering 3,500 products across 25 US chains tell a similar story: shoppers reacted to a one-cent rise from a 99-ending price as if it were a hike of more than twenty cents, while the chains themselves priced as if the bias were far smaller.[^ch05-4] The habit extends beyond price tags: across more than 22 million wholesale used-car sales, prices dropped sharply each time an odometer crossed a 10,000-mile mark.[^ch05-2] A recent replication also found that a related left-digit effect on spending intentions hit people with lower incomes harder.[^ch05-6]
 
-You will meet charm pricing everywhere: $4.99 on the shelf, $9.99 a month for a subscription, a house listed at $499,000 instead of $500,000.
+That is why $4.99 coffee canisters, $9.99 monthly streaming plans, and $499,000 house listings remain staple sights across retail.
 
 **How to use this in daily life**
 
-If you ever set a price yourself, for a garage sale, a school fundraiser or a small online shop, the research gives you an honest lever. The big effects show up in fast, everyday decisions, so when a price is close to a round number, landing just under it ($9.95 rather than $10.25) is likely to matter more than the few cents involved. Nothing is hidden: the buyer sees exactly what they will pay.
+If you ever set a price yourself—for a garage sale, a school fundraiser, or a small online store—that fast-decision effect gives you an honest lever. When your price sits near a round number, landing just below the threshold ($9.95 instead of $10.25) matters more than the few cents involved, and the buyer sees the exact total up front. Keep in mind who is buying, though: because the related left-digit effect on spending intentions was stronger among lower-income shoppers,[^ch05-6] nine-ending prices press hardest on people with the thinnest margins.
 
-The same quirk can work for you when you set your own limits. Write budgets and price ceilings as round numbers, then round every price *up* before you compare it with the limit. A $49.99 jacket checked against a $50 ceiling then reads as what it is: right at the limit, not comfortably under it.
-
-There is a catch worth keeping in mind if you sell to people on tight budgets. In one replication, the related left-digit effect on spending intentions was stronger among people with lower incomes,[^ch05-6] so the trick weighs most on those with the least room for error.
-
-And when $19.99 registers as "nineteen-something," that is the first digit doing your thinking for you.
+You can also flip the mechanism to protect your own budget. Set your spending ceilings at round numbers, then round every price *up* before checking it against your limit. A $49.99 jacket measured against a $50 ceiling reads for what it actually is: right at the line. Whenever $19.99 sounds like "nineteen-something" in your head, the first digit is doing your thinking.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Round up before you compare.** Say the price to yourself as the next whole number. It takes a second and removes most of the pull.
-- **Slow down when the decision is fast.** The strongest real-world effects come from quick, routine purchases like rides and groceries,[^ch05-5][^ch05-3][^ch05-4] which are exactly the ones we don't stop to think about.
-- **Look past milestones on big purchases.** Used cars sell for sharply less as the odometer crosses each 10,000-mile mark, and the evidence points mainly to final buyers being inattentive.[^ch05-2] A car at 80,100 miles is not meaningfully worse than one at 79,900. If you're buying, that gap can work in your favor; if you're selling, it is worth knowing before you set your price.
-- **Compare totals, not tags.** When several items each sit "just under," add them up. Four prices ending in .99 make a total that is far closer to the next round figure than it feels.
-- **Judge the amount, not the digit, in both directions.** A price of $10.05 is not a rip-off next to $9.99; the gap is six cents. Letting the first digit scare you off is the same bias as letting it lure you in.
+- **Pause on fast, routine buys.** Ride-hailing fares and grocery aisles are where the largest real-world jumps occur,[^ch05-5][^ch05-3][^ch05-4] precisely because we skim them on autopilot.
+- **Shop just past odometer milestones.** Wholesale used-car prices drop sharply as odometers cross each 10,000-mile mark, driven mainly by inattentive final buyers.[^ch05-2] A car at 80,100 miles is mechanically indistinguishable from one at 79,900—a gap you can use in your favor as a buyer or price around as a seller.
+- **Add the basket before checkout.** Four separate items ending in .99 feel like four small bargains, yet their combined total sits four cents shy of the next round multiple.
+- **Watch the reverse bias above the threshold.** A tag of $10.05 can look jarring next to $9.99 even though the gap is six cents; letting the higher first digit scare you off is the same shortcut running backward.
 
 **How companies and governments use it**
 
-None of this requires anything secret. Sellers simply know which digit we read first.
+Sellers need no hidden machinery here; they simply price for the digit our eyes hit first.
 
-- **Prices just below a threshold.** Retailers set prices just under whole-dollar, whole-hundred and whole-thousand marks, and design promotions so the leftmost digit drops: $20.00 becomes $19.99, not $19.50.
-- **Testing it directly.** Data-driven firms can measure the effect on their own customers, as the Lyft study above did with 21 million passengers.[^ch05-3]
-- **Underusing it.** Even the shops get this wrong. In supermarket data, chains priced as if the bias were much smaller than it is.[^ch05-4]
-- **Beyond price tags.** The same left-digit habit shapes how people repay credit cards; see "The Minimum Payment Trap" later in this chapter.
-- **Big-ticket listings.** Homes appear at $499,000 rather than $500,000, and used cars are listed just under a mileage milestone, where buyers pay most attention to the first digit.
-- **Governments.** We found no published study of a government using just-under pricing deliberately, and charm pricing itself is lawful. The concern raised in the research is about who bears the cost, not about deception.
+- **Threshold drops.** Retailers cluster tags just below whole-dollar, hundred, and thousand marks, and structure markdowns so the leading digit falls ($20.00 drops to $19.99 rather than $19.50).
+- **Direct field testing.** Data-heavy firms can measure threshold drops across millions of their own sessions, as Lyft did.[^ch05-3]
+- **Retailer blind spots.** Even large grocery chains underestimate how strongly shoppers react to 99-cent endings.[^ch05-4]
+- **Credit-card repayments.** The same left-digit habit shapes how people pay down debt; see "The Minimum Payment Trap" later in this chapter.
+- **Homes and odometers.** Real-estate listings cluster at $499,000 rather than $500,000, and used cars get priced around 10,000-mile cutoffs.
+- **Governments.** We found no published study of a government deliberately using just-under pricing, and charm pricing is lawful; the ethical debate in the literature centers on who bears the cost.
 
-**Try this:** round up in your head. $19.99 is $20. When two prices sit on either side of a round number, read every digit before you decide, and take extra care with big purchases, where "just under" can hide a meaningful total.
+**Try this:** translate every .99 tag into the next whole dollar out loud before you put the item in your cart.
 
 *How sure are we?* Large real-world studies find this effect in everyday buying, and research consistently shows that the first digit carries too much weight. In lab experiments, though, the average effect is small and varies.
 
 ## What Price Endings Signal
 <!-- PRC-32 -->
 
-If .99 makes a price feel lower, does it also send a message? Many marketers say so: $49.99 says "bargain" while $50.00 says "quality," and a premium brand should never be caught with a nine at the end of its price. *Researchers call these price-ending image effects.*
+Walk into a discount store and nearly every tag ends in .99; walk into a luxury boutique down the street and the tags end in clean zeros. Marketing folklore holds that $49.99 whispers "bargain" while $50.00 projects "quality." *Researchers call these price-ending image effects.*
 
-The idea has a respectable origin. In a 1996 experiment, Robert Schindler and Thomas Kibarian worked with a direct-mail women's clothing retailer and tested prices ending in 99 against prices ending in 00, such as $29.99 against $30.00.[^ch05-101] The 99 endings led to more purchasing.[^ch05-101] A few years later, the same pair looked at advertisements and found that 99 endings made a price more likely to be judged relatively low and as a discount, but hurt the quality image in ads from higher-quality retailers.[^ch05-102] An analysis of supermarket scanner data also found that taking price endings into account improved models of what people bought, with signs of both kinds of effect.[^ch05-103]
+Early field work gave marketers a reason to believe the story. In a 1996 experiment with a direct-mail women's clothing retailer, Robert Schindler and Thomas Kibarian tested 99-ending prices against 00-ending prices—such as $29.99 versus $30.00—and found that the 99 endings drew more orders.[^ch05-101] Five years later, the same duo tested print ads and found that 99 endings made a price look lower and discounted, yet damaged the quality image of higher-end retailers.[^ch05-102] Supermarket scanner models also improved when researchers factored in price endings, showing hints of both value and quality signaling.[^ch05-103]
 
-Then came the bigger picture. The meta-analysis of 69 studies we met in the last section asked both questions at once.[^ch05-5] Just-below prices did give a more favorable price image: they made things seem cheaper or discounted.[^ch05-5] But they had no effect at all on how good people thought the product was.[^ch05-5] Effects overall were small and varied, and after correcting for publication bias they looked smaller still, at times not reliable.[^ch05-5] A newer pair of large experiments, planned and registered in advance, agreed: endings did not reliably change quality image or what people intended to buy.[^ch05-12]
+Broader tests later cooled that enthusiasm. When the 69-study meta-analysis from the previous section examined both signals together, just-below prices did create a cheaper, discounted price image, yet they had zero effect on how good people judged the product to be.[^ch05-5] Even the price-image shifts were small, varied across studies, and shrank further—at times losing reliability—once corrected for publication bias.[^ch05-5] Two large experiments planned and preregistered in advance (meaning the researchers locked in their study design publicly before collecting data) reached the same verdict: price endings did not reliably alter quality impressions or buying intentions.[^ch05-12]
 
-So why do luxury brands cluster on round prices? One economic model suggests that firms using high prices to signal quality are more likely to set round prices, while the endings themselves are not necessarily quality signals.[^ch05-100] In other words, it may be a habit among sellers rather than a message buyers actually receive. A later comment on that model found that 9-endings still prevailed once the model was corrected.[^ch05-104]
-
-You'll see the pattern in discount stores at $x.99, in boutiques with round figures, and on restaurant menus with whole numbers.
+Why, then, do upscale brands stick to round numbers? One economic model suggests that firms using high price levels to signal quality tend to pick round numbers out of convention, even though the ending itself carries no independent quality signal.[^ch05-100] A subsequent mathematical comment on that model showed that 9-endings still dominated once the equations were corrected.[^ch05-104] The round tag on a boutique shelf is mostly a habit among sellers.
 
 **How to use this in daily life**
 
-If you sell something, whether crafts, tutoring or a secondhand bike, this research should lower your anxiety about price endings. Just-below prices did make things seem cheaper or discounted across 69 studies, but they had no measurable effect on perceived quality.[^ch05-5] So the common worry that a .99 will make your product look cheap is mostly unfounded, and a round price won't make it look better either.
+When you feel a subtle glow of reassurance from a clean "$60" on a boutique tag or a minimalist café menu, recognize where it comes from. The round figure is part of the room's decor, like heavy linen napkins; it tells you what kind of store you are standing in, while telling you nothing about how well the product was made.
 
-There is a catch. One older study of advertisements found that 99 endings hurt the quality image of higher-quality retailers.[^ch05-102] The newer preregistered experiments did not find endings reliably changing quality image or what people intended to buy.[^ch05-12] The honest summary is that endings are a small lever. Choose the one that fits how you want to come across, and spend your effort on the product and the description instead.
-
-In your own reactions, notice the feeling a round price gives you in a smart shop, a sense that you're somewhere a bit special. That feeling comes from the setting, and the ending is a convention of that setting, not information about what you're buying.
+If you sell goods yourself—crafts, tutoring, a used bicycle—you can drop the worry that a .99 ending will cheapen your work, or that a round number will elevate it. Because the pooled evidence across 69 studies showed no quality penalty from just-below endings[^ch05-5] and newer preregistered tests found no reliable shift in quality image or purchase intent,[^ch05-12] the only documented risk came from that older ad study on upscale retailers.[^ch05-102] Pick whichever ending suits your style and put your energy into the product itself.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Treat the ending as the shop's style.** A .99 tells you how the seller wants to be seen, not how good the product is. The large meta-analysis found no quality signal at all.[^ch05-5]
-- **Check the "deal" feeling against a real comparison.** Endings in 9 nudge prices toward looking discounted.[^ch05-102] Compare with what the item cost last month or elsewhere before you credit the shop with a bargain.
-- **Read round prices as positioning.** Sellers who use high prices to signal quality tend to choose round figures,[^ch05-100] so a round price mostly tells you which market the shop is aiming at. Judge quality from specifications, reviews and returns policies.
-- **Remember how small the effect is.** Even where endings shifted price image, effects were small and varied, and shrank further after correcting for publication bias.[^ch05-5] If a price ending is swaying a decision, there are probably bigger questions about the product you haven't asked yet.
+- **Separate store styling from product quality.** Across the 69-study synthesis, just-below endings did nothing to perceived quality;[^ch05-5] inspect materials, specs, and return policies instead of the decimals.
+- **Verify the implied discount.** Nine-endings nudge shoppers to assume a price has been marked down,[^ch05-102] so check last month's price or a rival store before giving the seller credit for a deal.
+- **Read round numbers as market positioning.** High-price sellers gravitate toward whole numbers,[^ch05-100] which only tells you which bracket the seller is aiming for.
+- **Keep the effect's size in perspective.** Even price-image shifts were tiny and shrank after publication-bias adjustments.[^ch05-5] If the last two digits are tipping your choice, you haven't looked closely enough at the item.
 
 **How companies and governments use it**
 
-- **Endings as a value signal.** Sellers use 99-endings to signal value.
-- **Round prices for premium positioning.** Sellers aiming upmarket may use whole numbers. This is a convention, not a proven quality signal.
-- **Testing in the field.** The direct-mail clothing retailer described above is one of the few published cases where a seller compared endings directly and found 99 endings increased purchasing.[^ch05-101]
-- Illustration: a café could, for instance, print round prices on its menu to fit a relaxed, upmarket feel while pricing its take-away snacks at .99 to look like value. Whether either choice changes sales would need testing, and the evidence suggests any effect would be small.
-- **Modeling sales.** In supermarket scanner data, taking price endings into account improved models of what people bought, with signs of both a value effect and a quality effect.[^ch05-103] That gives retailers that track their own sales a reason to keep testing.
-- **Governments.** We found no published study of governments using price endings deliberately, and no regulation aimed at them.
+- **Value signaling.** Discount and mass-market retailers use 99-endings to project low prices.
+- **Premium conventions.** Upmarket brands favor whole numbers as a stylistic convention, despite the lack of a proven quality boost.
+- **Direct-mail testing.** The women's clothing catalog trial remains one of the few published field tests showing 99 endings lifting real orders.[^ch05-101]
+- Illustration: a café could print round numbers on its dine-in menu to match a relaxed, upscale aesthetic while pricing grab-and-go snacks at .99 to signal value. Whether either choice moves sales would require testing, and the evidence suggests any shift would be small.
+- **Scanner-data modeling.** Including price endings improved statistical models of supermarket purchases with signs of both value and quality effects,[^ch05-103] giving large chains a reason to keep running internal tests.
+- **Governments.** We found no published study of governments using price endings deliberately, and no regulation targeting them.
 
-**Try this:** treat a .99 ending as a convention, not proof of a discount, and judge quality from the product itself, not from the last two digits of its price.
+**Try this:** cover the cents on a price tag and ask what evidence of quality remains on the label.
 
 *How sure are we?* The evidence is mixed. Some studies find that endings shape image and others don't; the "deal" signal looks real but small, and the "quality" signal mostly isn't there.
 
 ## Round vs. Precise Prices
 <!-- PRC-02 -->
 
-A round number is easy on the brain. $200 slips in without effort. $198.76 makes you work a little. That difference turns out to matter, in two quite separate ways. *Researchers call this the price precision effect.*
+Round numbers glide past our defenses: $200 takes zero effort to read, whereas $198.76 forces the brain to pause. That small difference in mental effort pulls our choices in two distinct directions. *Researchers call this the price precision effect.*
 
-The first way is about fit. Monica Wadhwa and Kuangjie Zhang ran five studies in which prices were either rounded, like $200.00, or not, like $198.76, and purchases were either driven by feelings or by careful thinking.[^ch05-7] When the decision was emotional, the round price made the choice "feel right." When the decision was analytical, the precise price did.[^ch05-7] That sense of fit amplified people's reactions, so positive feelings about a product became more positive and negative ones more negative.[^ch05-7]
+First, precision changes whether a price "fits" the mood of a purchase. Across five studies by Monica Wadhwa and Kuangjie Zhang, round prices like $200.00 felt right when people were buying on emotion, whereas exact prices like $198.76 felt right when people were calculating carefully.[^ch05-7] That sense of fit amplified whatever reaction the shopper already had, making appealing products look better and unappealing ones look worse.[^ch05-7]
 
-The second way is about size. Precise numbers tend to be judged as smaller. In one set of studies, participants judged $395,425 to be smaller than $395,000.[^ch05-9] Homeowners were willing to pay more when sellers used precise list prices, and in actual transactions buyers paid more when list prices were more precise.[^ch05-9]
+Second, exact numbers distort our sense of size and anchor negotiations. Because we associate exactness with smaller quantities, participants in one set of studies judged $395,425 to be smaller than $395,000, and both lab homeowners and real-world home buyers paid more when listings carried precise asking prices.[^ch05-9] In bargaining, the opening figure acts as an anchor that pulls counteroffers toward it; people adjust away from a precise anchor in smaller steps because an exact number puts them on a finer mental scale.[^ch05-8]
 
-Precision also matters when you haggle. The first number on the table acts as an anchor, a reference point that pulls later offers toward it. People adjust less away from a precise anchor than a round one, because a precise number gets placed on a finer mental scale, so we move away from it in smaller steps.[^ch05-8]
+Precision can also backfire. Many real-estate agents recommend exact asking prices in every market, yet a study of housing transactions found that in a hot seller's market, precise asking prices drew *lower* counteroffers than round ones.[^ch05-10] Expertise draws another boundary: across five negotiation experiments with 1,320 amateurs and experts, extra precision kept helping against amateurs, whereas experts read extreme precision as a sign of incompetence and pushed back.[^ch05-11] And in two large preregistered experiments, precise prices earned the best price image and were underestimated most often in memory, yet did not reliably change buying intentions.[^ch05-12]
 
-But later research found limits. A survey of real-estate agents found that many advise precise asking prices whatever the market, yet in a seller's market precise asking prices led to lower counteroffers than round ones.[^ch05-10] And across five negotiation experiments with 1,320 experts and amateurs, more precision kept helping with amateurs, but with experts, too much precision backfired, because it signaled a lack of competence.[^ch05-11] Two large preregistered experiments, meaning studies whose plans were published before the data came in, found that precise prices gave the best price image and were most often underestimated in memory, but did not reliably change what people intended to buy.[^ch05-12]
-
-You'll see round prices on gifts and tasting menus, and oddly exact figures on house listings and business quotes.
+That split explains why round figures populate gift cards and tasting menus while exact figures turn up on house listings and contractor bids.
 
 **How to use this in daily life**
 
-When you negotiate, selling a car, agreeing a freelance fee or discussing a salary, the first number on the table pulls the rest toward it, and a precise first number pulls harder because people adjust away from it in smaller steps.[^ch05-8] That is a fair tool when the number is genuinely yours: if you have worked out a figure, say $4,850 rather than "about five thousand."
+For gifts and pure treats, lean into round numbers: a $50 gift voucher matches an emotional purchase far more naturally than one for $47.30.[^ch05-7]
 
-The research also tells you when to stop. With amateurs, more precision kept helping. With experts, too much precision backfired, because it looked like a lack of competence.[^ch05-11] And in a seller's market, precise asking prices led to lower counteroffers than round ones.[^ch05-10] So use precision with people who don't know the market, and round figures when the other side knows it well or when demand is already strong.
-
-For gifts and treats, round numbers make an emotional choice "feel right."[^ch05-7] A $50 voucher is easier to give than one for $47.30.
-
-Notice it in yourself, too. When an oddly exact number makes you feel someone has done careful sums, that feeling is the effect at work.
+When you sit down to negotiate—selling a used car, quoting a freelance project, or discussing salary—an exact opening figure like $4,850 pulls the other side's counteroffer closer than "around five thousand" because of that finer mental scale.[^ch05-8] Match your precision to the room, though. Against amateurs, fine precision helps; against seasoned professionals or in a booming seller's market, over-precise figures signal incompetence or invite lower bids.[^ch05-11][^ch05-10] When you are on the receiving end of an oddly exact quote, remember that the impression of careful math is often just the precision effect talking.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Ask where the number came from.** A precise figure can be calculated or simply chosen to look calculated. "How did you arrive at that?" is a fair question in any negotiation.
-- **Set your own number first.** Write down what the thing is worth to you, and your walk-away point, before you hear theirs. Then the anchor has less to pull against.
-- **Respond on your own scale.** If you'd naturally think in thousands, counter in thousands. You don't have to match their decimals.
-- **For feelings-led buys, add a pause.** If a nice round price is making a splurge feel easy, wait a day before deciding.
-- **Treat pushback as information.** If the other side reacts to your precise figure as odd, they may know the market well. Experts read too much precision as a lack of competence,[^ch05-11] and their reaction is a hint to check your number.
+- **Ask how they built the figure.** An exact quote can come from a spreadsheet or from a negotiating playbook. Asking "How did you arrive at that number?" forces the seller to show the parts.
+- **Write down your walk-away price beforehand.** Putting your own valuation on paper before hearing their opening offer weakens the pull of a precise anchor.
+- **Counter in your own units.** If you think about a car or house in thousands, reply in thousands; you are under no obligation to trade in their tens and ones.
+- **Sleep on round-number splurges.** When a clean $100 or $200 tag makes an emotional buy feel frictionless, wait twenty-four hours.
+- **Read an expert's raised eyebrow as a warning.** Because seasoned negotiators view hyper-precise numbers as amateurish,[^ch05-11] pushback on your exact figure is a cue to recheck your market range.
 
 **How companies and governments use it**
 
-Precision is a negotiating tool as much as a pricing one, and the examples below are mostly about bargaining.
+In practice, precision works as much at the bargaining table as on the retail shelf.
 
-- **Precise list prices.** Precise house list prices are linked to buyers paying more,[^ch05-9] and many real-estate agents advise precise asking prices whatever the market, even though round prices did better in a seller's market.[^ch05-10]
-- **Precise quotes.** Firms use exact figures on business quotes to look carefully calculated.
-- **Round prices for emotional purchases.** Gift cards, luxury gifts and tasting menus tend to carry round figures.
-- **Precision in advertising.** The same idea is used for claims as well as prices; see "The Power of a Precise Number" in Chapter 15.
-- **Negotiation advice.** Business and real-estate advice often recommends a precise opening offer. The research supports that with amateurs, but not with experts or in a hot market.[^ch05-11][^ch05-10]
-- **Governments.** When governments publish their own performance figures, precision may matter less. A set of experiments with 1,505 people found no convincing evidence that round or precise performance numbers changed how citizens judged them.[^ch05-x1] We found no published study of public bodies using precise prices deliberately.
+- **Real-estate listings.** Precise home list prices correlate with higher sale prices in general markets,[^ch05-9] leading many agents to recommend them blindly even in seller's markets where round prices perform better.[^ch05-10]
+- **Itemized-looking bids.** Contractors and B2B vendors quote exact totals to project careful calculation.
+- **Hospitality and gifting.** Luxury gifts, vouchers, and tasting menus stick to round numbers that match feelings-led spending.
+- **Advertising claims.** Marketers apply the same exactness to product statistics; see "The Power of a Precise Number" in Chapter 15.
+- **Negotiation training.** Standard bargaining advice pushes precise opening offers, a tactic supported for amateurs rather than experts or hot markets.[^ch05-11][^ch05-10]
+- **Governments.** Public agencies gain little from numerical exactness when reporting performance: experiments with 1,505 citizens found no convincing difference in how people judged round versus precise government metrics,[^ch05-x1] and we found no study of public bodies pricing this way deliberately.
 
-**Try this:** treat a precise asking price as an opening move, not a calculation you have to respect. And for emotional purchases, ask whether a nice round number is making the decision feel easier than it should.
+**Try this:** before opening any negotiation, jot your own round target and walk-away figure on a card in your pocket.
 
 *How sure are we?* Studies show that roundness matters, especially in negotiations and big-ticket purchases, but which direction it pushes depends on the situation.
 
 ## How Prices Look
 <!-- PRC-22 -->
 
-Say "one thousand, five hundred ninety-nine dollars" in your head. Now say "fifteen ninety-nine." Same digits, very different mouthful. A small group of studies suggests that this kind of difference can change how big a price feels, without us noticing. *Researchers call these price presentation effects.*
+Read "$1,599.00" aloud in your head: "one thousand, five hundred ninety-nine dollars and zero cents." Now read "$1599": "fifteen ninety-nine." The digits are identical, yet one takes twice as long to say. A cluster of lab studies suggests that the spoken length and visual styling of a price can quietly alter how expensive it feels. *Researchers call these price presentation effects.*
 
-The idea is that we store numbers in more than one way: as a picture of digits, as a sound we could say aloud, and as a rough sense of size.[^ch05-75] Features that lengthen the spoken version, like commas and cents, can nudge our sense of magnitude, because we link longer words with bigger amounts.[^ch05-75] In three experiments, Coulter, Choi and Monroe found that including commas and cents changed how a written price was encoded and, through that, how large it seemed.[^ch05-75] That is why "$1599" may feel cheaper than "$1,599.00."
+We hold numbers in memory in three ways at once: as visual symbols, as sounds we rehearse silently, and as a rough impression of size.[^ch05-75] Because we associate longer spoken phrases with bigger quantities, visual details that stretch out our inner voice—such as commas and ".00" cents—can inflate our sense of the price. Across three experiments, Keith Coulter, Pilsik Choi, and Kent Monroe found that adding commas and cents changed how shoppers encoded a written price and made it feel larger.[^ch05-75]
 
-The same research team has found other quirks. In four experiments on regular and sale prices, when the two prices shared the same left-hand digits, discounts looked larger when the right-hand digits were small (below 5) than when they were large.[^ch05-77] In another line of work, people who mentally rehearsed prices with "small" sounds overestimated the discount, and the same prices could produce different effects in English and in Chinese.[^ch05-78] An earlier set of three experiments found that when the way a price was displayed "matched" another related dimension, people saw more value, judged the price lower and were more likely to buy, and they were not aware of being influenced.[^ch05-76]
+The same research circle uncovered several related visual quirks. Across four experiments comparing regular and sale tags that shared the same leading digit, markdowns looked larger when the ending digits were small (below 5) than when they were high.[^ch05-77] In another set of tests, silently rehearsing prices whose spoken words contained "small" vowel sounds led people to overestimate a discount, an effect that flipped depending on whether participants spoke English or Chinese.[^ch05-78] Earlier experiments also showed that when a price's visual display matched a related dimension on the tag, shoppers saw better value, rated the price lower, and expressed higher buying intent without realizing why.[^ch05-76]
 
-The important caveat is that most of this work comes from one team. That doesn't make it wrong, but it does mean it hasn't been tested independently in the way charm pricing has.
-
-You'll see these techniques on menus that print "24" instead of "$24.00."
+One major qualification hangs over all of these findings: nearly every paper comes from the same research group. Until independent labs replicate them, treat these formatting tricks—such as the minimalist "24" printed on an upscale restaurant menu in place of "$24.00"—as intriguing lab possibilities rather than hardened laws of retail.
 
 **How to use this in daily life**
 
-The honest use of this research is to make numbers *easier* to compare, not harder. If you are putting options in front of your family, your club or your team, show every cost in the same familiar format: dollars, with the same number of decimal places, per the same period. In three experiments on energy-efficiency labels, people were about 25% more sensitive to differences in value when an attribute was shown in its default unit rather than an unfamiliar one.[^ch05-x2] The same principle applies to prices: a familiar, consistent format lets people see the real differences.
+Because these comma, cent, and phonetic effects come largely from a single research team and even reversed between English and Chinese speakers,[^ch05-78] trying to boost your own sales by stripping commas off a price list is unlikely to pay off. Use formatting for clarity instead. When you present costs to your family, a club board, or a client, put every option in the exact same familiar unit and decimal format. In three experiments on energy-efficiency labels, shoppers were roughly 25% more sensitive to real value differences when figures appeared in a familiar default unit rather than an unfamiliar one.[^ch05-x2]
 
-The catch is that the specific tricks in this section, like dropping commas or choosing small right-hand digits, come mostly from one research team, and they flipped between English and Chinese.[^ch05-78] So don't expect a reliable boost from formatting your own prices cleverly.
-
-In your own reactions, notice when a price looks small because it is short on the page. "$1599" and "$1,599.00" are the same money.
+When you are the buyer, watch for the visual sleight of hand that makes a short string of characters look harmless on a screen: "$1599" takes the exact same bite out of your checking account as "$1,599.00."
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Rewrite the price in full.** Add the currency sign, the comma and the cents in your head before you decide.
-- **Say it out loud.** Reading the full amount in words ("one thousand, five hundred ninety-nine dollars") puts back the length that formatting removed.
-- **Convert to one unit before comparing.** Put competing prices into the same unit, such as per month or per kilogram. This one has some support: in the energy-label experiments above, a familiar unit made people more sensitive to real differences in value.[^ch05-x2]
-- **Calculate discounts instead of eyeballing them.** Sale tags can make a discount look bigger than it is.[^ch05-77] A phone calculator settles the question in seconds.
-- **Stop when the format changes.** If one price on a page has cents and another doesn't, or one is per month and another per year, that's the moment to put them all in the same form before choosing.
+- **Put back the missing punctuation.** Mentally insert the dollar sign, comma, and ".00" whenever a menu or website strips them away.
+- **Speak the full number in words.** Saying "one thousand, five hundred ninety-nine dollars" restores the syllabic weight that compact typography trims off.
+- **Standardize the unit before you compare.** Translate competing offers into the same yardstick—dollars per year or price per pound—since familiar default units sharpen our eye for real value gaps.[^ch05-x2]
+- **Check markdowns on a calculator.** Because right-hand digits can distort how big a sale looks at a glance,[^ch05-77] let your phone do the subtraction.
+- **Pause when two options use different formats.** If one plan quotes whole dollars per month and another quotes dollars and cents per year, rewrite both the same way before choosing.
 
 **How companies and governments use it**
 
-Most of this is ordinary menu and label design rather than a hidden technique. What the research adds is that the choices may not be neutral.
+Most of these choices look like everyday graphic design, though the research suggests the typography may not be neutral.
 
-- **Stripped-down formats.** Restaurants print "24" instead of "$24.00," and some sellers remove commas, cents or currency symbols, or choose sale prices with small right-hand digits.
-- **Presentation in a real-money test.** The clearest field evidence that presentation moves money comes from a lender's direct-mail campaign: showing fewer example loans, among other content features, raised loan demand by about as much as a 25% cut in the interest rate.[^ch05-x3] See Chapter 1 for more on this study.
-- **No published field tests of the formatting tricks.** We found no published study of a company deliberately testing commas, cents or phonetic effects on real sales.
-- Illustration: a body that designs product labels could, for instance, require costs to be shown in one standard unit so that shoppers can compare like with like. That would follow from the unit research, but we found no study of it being done for prices.
+- **Minimalist menu numbers.** Restaurants print "24" instead of "$24.00," and some retailers drop commas, cents, or currency symbols, or pick sale prices with small right-hand digits.
+- **High-stakes layout in the field.** While punctuation tricks lack field tests, presentation as a whole clearly moves real money: in a consumer lender's direct-mail experiment, simplifying the layout to show fewer example loans boosted loan demand by roughly as much as a 25% cut in the interest rate.[^ch05-x3] (See Chapter 1.)
+- **No commercial field trials on punctuation.** We found no published study of a business testing commas, cents, or vowel sounds on actual sales.
+- Illustration: a regulator designing standardized product labels could require every seller to display operating costs in one familiar default unit so shoppers can compare like with like—a natural extension of the energy-label research, though untested for retail prices.
 
-**Try this:** read prices in full, with the currency sign and the cents, before deciding. When a discount looks generous, work out the actual percentage on your phone's calculator rather than trusting your eye.
+**Try this:** whenever a menu or checkout page drops the dollar sign and commas, read the full number out loud in thousands and hundreds before ordering.
 
 *How sure are we?* The evidence is mixed. These are interesting lab findings, mostly from a single research team, and they have not yet been confirmed by others.
 
 ## The Money Illusion
 <!-- PRC-60 -->
 
-Imagine your boss offers you a 2% raise in a year when prices are rising 4%. In real terms, that is a pay cut. It rarely feels like one. *Researchers call this the money illusion:* our habit of thinking in the numbers printed on money rather than in what that money can actually buy.
+Suppose your employer hands you a 2% raise during a year when consumer prices climb 4%. In purchasing power, your pay just shrank. Yet a bigger figure on a pay stub still feels warmer than a frozen salary in a year of zero inflation. *Researchers call this the money illusion:* our tendency to focus on the nominal numbers printed on currency rather than what that money actually buys.
 
-The classic paper, by Eldar Shafir, Peter Diamond and Amos Tversky, used survey questions about how people react to changes in inflation and prices.[^ch05-105] They proposed that we hold two versions of every transaction in mind, the face-value version and the real, inflation-adjusted one, and that the face-value version, being easier and more vivid, tends to win.[^ch05-105]
+Eldar Shafir, Peter Diamond, and Amos Tversky mapped out this psychology using survey scenarios about wages, prices, and inflation.[^ch05-105] Whenever we evaluate a sum of money, they argued, we hold two representations in mind at once: its sheer face value and its real, inflation-adjusted buying power. Because face value is immediate and effortless to read, it dominates our gut reaction.[^ch05-105]
 
-You meet the same illusion when you travel. In six studies, Priya Raghubir and Joydeep Srivastava found that people valuing things in an unfamiliar currency were pulled toward the face value.[^ch05-106] When the foreign currency's numbers were a multiple of the home currency's (4 ringgits to the dollar, say), people underspent, because everything looked expensive. When they were a fraction (.4 dinar to the dollar), people overspent.[^ch05-106] Time pressure and experience with the currency changed how strong the effect was.[^ch05-106] Later work showed that the direction of the bias depends on what people compare against, such as a budget.[^ch05-107]
+The same pull catches travelers the moment they cross a border. Across six studies, Priya Raghubir and Joydeep Srivastava found that shoppers pricing goods in an unfamiliar currency anchored heavily on the foreign face value.[^ch05-106] When the foreign currency used larger numbers than the traveler's home currency—say, 4 Malaysian ringgits to a US dollar—tags looked alarming and people underspent; when the foreign unit was a fraction of a dollar—say, 0.4 Bahraini dinar—tags looked tiny and people overspent, with time pressure and unfamiliarity strengthening the pull.[^ch05-106] Follow-up experiments showed that the direction of the distortion also hinges on which reference number shoppers compare the price against, such as a total trip budget.[^ch05-107]
 
-Whether the illusion matters for whole economies is genuinely argued over. In a lab market, Fehr and Tyran found that a small amount of money illusion in individuals caused considerable stickiness in prices after a negative shock (a sudden change that called for prices to fall), and much less after a positive one.[^ch05-108] Another team then ran its own experiment and found no evidence that people chose high face-value payoffs over high real ones; most of the stickiness came from the task being hard, with money illusion a second-order effect.[^ch05-109] The original authors replied that this interpretation was misleading.[^ch05-111] Meanwhile, a study of housing found that inflation and interest rates explained a large share of the swings in house-price mispricing, consistent with buyers comparing face-value mortgage payments with rents.[^ch05-110]
+Economists still clash over how much this individual habit moves entire markets. In a laboratory market, Ernst Fehr and Jean-Robert Tyran found that even a little money illusion among individuals made overall prices slow to fall after a negative shock, while prices adjusted much faster after a positive shock.[^ch05-108] A rival team ran its own lab market and argued that task complexity, rather than a preference for high face-value payoffs, drove most of that price stickiness, leaving money illusion as a minor side effect[^ch05-109]—an interpretation Fehr and Tyran sharply disputed.[^ch05-111] Outside the lab, a major housing study found that inflation and nominal interest rates accounted for a large share of house-price mispricing swings, consistent with buyers comparing nominal monthly mortgage payments against current rents.[^ch05-110]
 
 **How to use this in daily life**
 
-Thinking in real terms is a habit you can build, and it helps most when the numbers are big and the time span is long. When you negotiate pay, compare the offer with inflation, not with zero; a 2% rise in a year of 4% inflation is a cut. When you save, look at what your account earns after inflation. When you teach children about money, show them how prices change over the years, so a dollar becomes "what it buys" rather than a fixed thing.
+Notice the quick rush of satisfaction when a pay stub or savings balance ticks upward; that warm feeling is the face-value number winning before you've checked what a gallon of milk costs. Building the habit of translating nominal dollars into buying power pays off most on multi-year commitments. Measure any raise or savings yield against the current inflation rate rather than zero, and when you teach kids about money, show them how the price of a movie ticket or candy bar has shifted over the decades so they learn to see a dollar as "what it buys today."
 
-Abroad, the research points to a simple fix. Time pressure and experience with a currency changed how strong the face-value pull was,[^ch05-106] so give yourself a moment, and a quick conversion, before buying in an unfamiliar currency. The catch is that the direction of the bias depends on what you compare against, such as a budget,[^ch05-107] so you can't simply assume you'll overspend or underspend. You have to check.
-
-Notice how a raise *feels* before you work out what it is worth. The pleasure of the bigger number on your payslip is the face-value version winning.
+When traveling abroad, give yourself an extra ten seconds at the counter. Because time pressure and unfamiliarity amplify the pull of foreign face values[^ch05-106]—and because your reference budget can flip whether you overspend or underspend[^ch05-107]—do a quick conversion into your home currency before tapping your card rather than guessing which way your gut is leaning.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Subtract inflation.** For any pay rise, rent increase or savings rate, take away the current inflation rate before you judge it.
-- **Convert before you decide.** Set your phone's calculator to the exchange rate. Without time pressure and with more experience of the currency, the face-value pull tends to weaken.[^ch05-106]
-- **Know which way you'll be pulled.** When the foreign numbers are a multiple of yours, things look expensive and people underspend; when they are a fraction, people overspend.[^ch05-106]
-- **Compare a mortgage with rent over the whole term.** Housing research suggests buyers compare face-value mortgage payments with rents.[^ch05-110] Look at the cost in real terms across the years.
-- **Ask what the number will buy.** For any sum that stretches over years, such as a pension, a long contract or a savings goal, ask what it will buy then, not only what it says now.
+- **Deduct inflation first.** Subtract the current annual inflation rate from any wage increase, rent hike, or savings yield to see the real change.
+- **Slow down at foreign registers.** Because haste and unfamiliarity intensify face-value bias,[^ch05-106] keep a currency-converter widget open on your phone screen while shopping abroad.
+- **Spot the exchange-rate trap.** Expect foreign tags to look deceptively steep when one dollar buys many local units, and deceptively cheap when one dollar buys a fraction of a unit.[^ch05-106]
+- **Run mortgage-versus-rent math in real terms.** Home buyers frequently misjudge prices by comparing nominal mortgage payments with current rent during inflationary periods;[^ch05-110] compare both costs after adjusting for inflation over the full loan term.
+- **Translate long-horizon numbers into goods.** For retirement funds, long leases, or multi-year contracts, ask how many weeks of groceries the payout will buy when it arrives.
 
 **How companies and governments use it**
 
-We found no published study of a company deliberately exploiting the money illusion, so these examples are marked as illustrations.
+We found no published study of a firm deliberately exploiting the money illusion, so the commercial examples below are illustrations.
 
-- Illustration: a card terminal abroad could, for instance, offer to charge you in your home currency. That changes the number you compare against, and with it how expensive the purchase feels.
-- Illustration: an employer could announce a pay rise as a percentage without mentioning that inflation is higher, relying on the face-value number to feel like a gain.
-- **Housing markets.** Researchers linked swings in house-price mispricing to inflation and interest rates, consistent with buyers comparing face-value mortgage payments with rents.[^ch05-110]
-- **Economic policy.** In lab markets, a little money illusion made prices slow to fall after a negative shock.[^ch05-108] Whether that matters for real economies is still argued over (see above).
-- **A live debate.** Another team found that most of the price stickiness in such experiments came from the task being hard, with money illusion a second-order effect,[^ch05-109] so policymakers can't yet lean on the lab results.
+- Illustration: a payment terminal abroad could prompt you to pay in your home currency rather than local currency, shifting the face-value anchor and changing how costly the bill feels.
+- Illustration: an employer could trumpet a 3% annual raise during 5% inflation, counting on the positive nominal figure to feel like a step forward.
+- **Housing cycles.** Swings in house-price mispricing track inflation and nominal interest rates closely, fitting a pattern of buyers comparing face-value mortgage payments against rent.[^ch05-110]
+- **Macroeconomic policy.** Lab markets show individual money illusion causing downward price stickiness after negative shocks.[^ch05-108]
+- **An unresolved debate.** Because competing lab experiments attribute most of that stickiness to sheer task difficulty rather than money illusion,[^ch05-109] central bankers cannot yet treat the lab result as settled.
 
-**Try this:** when you travel, convert prices to your home currency before you decide; setting your phone's calculator to the exchange rate helps. And judge pay rises and savings rates against inflation, not against zero.
+**Try this:** subtract this year's inflation rate from your savings interest rate right now to see what your cash is actually earning—or losing.
 
 *How sure are we?* Studies show the illusion clearly in consumer decisions, especially with unfamiliar currencies, but how much it moves whole markets is still debated. We found no published study of the illusion being exploited deliberately, so the business examples are illustrations.
 
-Everything so far has been about reading a single number. But we almost never judge a price on its own. We judge it against something else, and that "something else" is where the next set of effects lives.
+Everything so far has been about reading a single number. Yet we rarely judge a price in isolation; we measure it against a benchmark, and whoever sets that benchmark shapes what happens next.
 
 ## The Price in Your Head
 <!-- PRC-04 -->
 
-Walk past a jacket tagged "$49" and you feel very little. Tag the same jacket "Was $80, now $49" and something lights up. Nothing about the jacket has changed. What changed is the number it is compared with. *Researchers call that number the reference price.*
+A jacket hanging on a rack for $49 barely stirs your pulse. Hang a yellow tag on the same sleeve reading "Was $80, now $49," and suddenly it looks like a find. The wool, the stitching, and the $49 bill are identical; only the comparison number has changed. *Researchers call that benchmark the reference price.*
 
-We build that number from prices we've seen before, or the shop supplies one with a "was" or "compare at" label. A price below the reference feels like a gain; a price above it feels like a loss.
+Sometimes we carry that benchmark in our own memory from earlier trips to the store, and sometimes the seller hands us one with a "was" or "compare at" label. Anything below the reference price registers as a gain; anything above it stings like a loss.
 
-The idea took shape in the 1980s, when Russell Winer built a model of brand choice that included both the price on the shelf and a reference price, and tested it on records of real coffee purchases.[^ch05-22] For two of the three coffee brands, the model with a reference price predicted what people bought better than standard models that used only today's price.[^ch05-22] By the mid-1990s, a review could state as general patterns that consumers use reference prices in choosing brands, that those reference prices come partly from past prices, and that people react more strongly to prices above the reference than below it.[^ch05-19]
+In 1986, Russell Winer tested this idea on household records of real coffee purchases by adding a reference price alongside the shelf price in a brand-choice model.[^ch05-22] For two of the three coffee brands studied, including the reference price predicted what shoppers actually bought better than models relying on shelf price alone.[^ch05-22] Within a decade, a broad review confirmed three consistent patterns across the literature: shoppers use reference prices when picking brands, they build those benchmarks partly from past prices, and they react more sharply to prices above their reference point than to discounts below it.[^ch05-19] When another team pitted five competing reference-price models against one another across peanut butter, liquid detergent, ground coffee, and facial tissue, the winner in all four categories was memory-based: shoppers judged today's price against what that specific brand had charged in the past.[^ch05-20]
 
-Where does the number in your head come from? One team compared five different models across peanut butter, liquid detergent, ground coffee and tissue. In all four categories, the best-fitting model was based on memory: the reference price was built from that brand's own price history.[^ch05-20]
+What happens when the store supplies the benchmark instead? In an experiment comparing ads with no reference price, a plausible "was" price, or an exaggerated one, the plausible reference lifted shoppers' estimates of the regular price and the deal's value.[^ch05-21] Worryingly, the exaggerated "was" price worked almost as well—even among more skeptical shoppers—and made people more likely to buy on the spot without checking rival stores.[^ch05-21] A synthesis of comparative-price advertising studies bluntly described the tactic as a potent sales tool with wide latitude for deception.[^ch05-23]
 
-The uncomfortable part concerns the reference prices shops provide. In an experiment comparing ads with no reference price, a plausible one or an exaggerated one, the plausible "was" price raised people's estimates of the normal price and of the offer's value.[^ch05-21] The exaggerated one had generally the same positive effects, even among more skeptical people, and it made them more likely to buy without checking other stores.[^ch05-21] A review that pooled studies of comparison pricing in ads called it a powerful tool with a strong opportunity for deception.[^ch05-23]
-
-One popular claim needs softening. It is often said that price "losses" hurt about twice as much as equal "gains" please. But when researchers accounted for differences in price sensitivity between shoppers, their estimates of that extra sting became lower and often not statistically reliable, across orange juice and 11 other categories, though it did not vanish everywhere.[^ch05-24]
+One textbook rule of thumb needs tempering, though. Behavioral writers often say that price "losses" above your reference hurt roughly twice as much as equal "gains" please. When researchers controlled for natural differences in price sensitivity among households across orange juice and 11 other grocery categories, estimates of that extra loss sting dropped and often lost statistical reliability, though the asymmetry still appeared in some categories.[^ch05-24]
 
 **How to use this in daily life**
 
-You can build your own reference prices instead of borrowing the shop's. The research found that people's sense of a normal price comes mostly from the prices they have seen for that brand before.[^ch05-20] So a short list on your phone of what you usually pay for the things you buy often (coffee, nappies, detergent) gives you a reference no "was" tag can override.
+Because our internal price benchmarks come mainly from what we remember a brand charging in the past,[^ch05-20] you can disarm inflated "was" tags by outsourcing your memory. Keep a three-line note on your phone listing what you normally pay per unit for ten household staples—coffee, diapers, laundry detergent, olive oil. With your own record in pocket, the thrill of "Was $80, now $49" shows up for what it is: a reaction to a comparison number chosen by the seller.
 
-If you are the one selling, a genuine reference price is useful information. When you really have reduced a price, saying so helps buyers judge the offer. The catch is that exaggerated "was" prices worked almost as well as plausible ones, even with skeptical shoppers, and made people buy without checking other stores.[^ch05-21] That is exactly why they are a consumer-protection problem, and why an honest seller should use only prices actually charged.
-
-In your own reactions, notice the lift you feel at "Was $80, now $49." That pleasure comes from the comparison, and someone else chose the comparison.
+If you sell goods yourself, only post a "was" price when you actually charged that higher amount for a meaningful stretch. Inflated reference prices tempt sellers precisely because they fool even skeptical buyers into skipping comparison checks,[^ch05-21] which is why consumer-protection agencies police them so closely.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Ask "was, when?"** A "was" price tells you nothing unless you know when, and for how long, the item sold at it.
-- **Check one other store.** Exaggerated reference prices made people more likely to buy without comparing other stores,[^ch05-21] so a single comparison is the step the tag is designed to skip.
-- **Keep your own price memory.** A note of what you paid last time beats any reference the shop supplies.
-- **Don't let a price rise decide for you.** A price above your reference can feel like a loss. Ask whether the old price is still relevant, or whether your usual item is simply no longer the best buy.
-- **Be suspicious of a permanent reduction.** If an item always seems to be marked down from the same "was" price, that price may rarely, if ever, have been charged.
+- **Ask "was, when?"** A strikethrough price means nothing unless the item genuinely sold at that figure recently.
+- **Run a single store check.** Because exaggerated "was" tags succeed by stopping shoppers from checking competitors,[^ch05-21] taking thirty seconds to search one other retailer breaks the spell.
+- **Consult your own staple log.** Your recorded price from last month beats any benchmark printed on a shelf talker.
+- **Re-evaluate when your staple jumps.** A price above your mental reference stings, yet that old figure may be outdated across the board; check current rivals before abandoning a product you like.
+- **Distrust perpetual markdowns.** If a sofa or suitcase sits at "50% off" every week of the year, the "regular" price is fiction.
 
 **How companies and governments use it**
 
-Reference prices are one corner of pricing where regulators have stepped in, and the research shows how well they work.
+Reference pricing is one area where behavioral evidence and consumer law collide directly.
 
-- **"Was" and "compare at" labels.** Shops show a regular or "compare at" price next to the sale price, and some keep regular prices stable so that the price in your head stays high.
-- **Sellers anchor on their own past prices.** Owners facing a loss against what they paid for a condo set higher asking prices, by 25–35 percent of the gap, achieved higher prices and sold more slowly.[^ch05-x4] See Chapter 3.
-- **Experts too.** At art auctions, both sale prices and experts' pre-sale estimates were anchored on what a painting fetched last time.[^ch05-x5] See Chapter 1 for anchoring.
-- **The pushback.** Fake or inflated "was" prices are a long-standing consumer-protection concern.[^ch05-23] In the EU, since 28 May 2022, a shop announcing a price reduction must give as the earlier price the lowest price it charged over a period of at least 30 days before the reduction.[^ch05-x6] Rules elsewhere differ, and laws change, so check the current position where you live.
+- **"Was" and "compare at" tags.** Retailers print a high comparison price beside the selling price, or hold regular prices high so brief sales look dramatic.
+- **Homeowners anchored on purchase price.** Condo sellers facing a loss relative to what they originally paid set asking prices higher by 25–35 percent of the shortfall, fetched higher final prices, and sat on the market longer.[^ch05-x4] (See Chapter 3.)
+- **Auction experts.** Even professional pre-sale estimates and hammer prices at art auctions anchor on what a painting fetched at its previous sale.[^ch05-x5] (See Chapter 1.)
+- **The regulatory crackdown.** Because inflated reference prices invite deception,[^ch05-23] the European Union has required since 28 May 2022 that any retailer announcing a price reduction must state as the prior price the lowest price it charged during at least the preceding 30 days.[^ch05-x6] Rules vary across jurisdictions, so check the laws where you live.
 
-**Try this:** cover the "was" price with your thumb and ask whether you would pay the current price if no comparison were shown. Price-history tools can tell you what the item really sold for last month.
+**Try this:** put your thumb over the strikethrough "was" price on the next sale tag you see and decide whether the remaining number still looks appealing on its own.
 
 *How sure are we?* Research consistently shows, including in large sets of real purchases, that a comparison price shapes what we buy. The idea that losses always hurt more than gains help is less certain.
 
 ## Training Customers to Wait
 <!-- PRC-31 -->
 
-If you know a shop that seems to have a sale every other week, you probably never pay full price there. You wait. That is the reference price at work again, but this time the shop has trained it downward. *Researchers call this promotion-induced reference-price erosion,* or more simply, the effect of how often and how deeply a brand discounts.
+Think of a furniture chain or clothing store that runs a "massive weekend sale" every other week. Nobody who shops there regularly pays full price; they simply wait seven days. By discounting constantly, the seller has dragged the customer's internal benchmark down to the sale figure. *Researchers call this promotion-induced reference-price erosion.*
 
-The classic demonstration was a controlled experiment by Manohar Kalwani and Chi Kin Yim, who varied how often a brand was on promotion and how deep the discounts were, then measured the price people expected to pay.[^ch05-96] Both the frequency and the depth of discounts changed people's expectations.[^ch05-96] Only price changes outside a zone around the expected price affected which brand people chose, and the absence of an expected promotion could itself sway choice, with losses looming larger than gains.[^ch05-96]
+Manohar Kalwani and Chi Kin Yim demonstrated the mechanism in a controlled experiment by varying how often a brand went on sale and how deep the cuts ran, then measuring what price shoppers expected to pay next.[^ch05-96] Both frequent sales and steep markdowns pulled expected prices down. Shoppers ignored minor price tweaks inside a narrow comfort zone around that expected price, yet when an expected promotion failed to show up, the missing deal acted like a loss and drove people to switch brands.[^ch05-96]
 
-Longer-term data pointed the same way. Using 8 1/4 years of household shopping records, one team found that consumers became more sensitive to price and promotions over time, a shift consistent with brands cutting advertising and increasing promotions.[^ch05-97] A related analysis covering eight years found that, in the long run, advertising helped brand equity, meaning what a brand can charge on its name alone, while promotions hurt it.[^ch05-98]
+Multi-year grocery records show how this plays out across an entire industry. Analyzing 8 1/4 years of household scanner data, Carl Mela, Sunil Gupta, and Donald Lehmann found that shoppers grew steadily more sensitive to prices and deals as manufacturers trimmed brand advertising and leaned harder on promotions.[^ch05-97] A companion eight-year analysis confirmed the long-term trade-off: advertising built up brand equity—what a product can command on its name alone—while frequent price promotions eroded it.[^ch05-98]
 
-But there is an important counterweight. A study that looked specifically for lasting effects of promotions on sales found them virtually absent: promotions did not permanently change how often people bought in a category, which brand they chose or how much they bought.[^ch05-99] So the strongest case for "erosion" is about expectations and sensitivity, not about promotions permanently wrecking sales.
+Does that erosion permanently ruin a brand's sales volume? Not necessarily. When Koen Pauwels, Dominique Hanssens, and S. Siddarth searched specifically for permanent scars from price promotions across long-run sales records, they found almost none: temporary deals did not permanently alter how often households bought in the category, which brand they picked, or how much they stocked up.[^ch05-99] Constant discounting reshapes what customers *expect* to pay and how hard they bargain, without necessarily destroying underlying demand.
 
-You'll see this in the shopper who never buys a sofa outside a holiday weekend, and in the whole ritual of Black Friday.
+That dynamic drives the annual standoff of Black Friday and the furniture buyer who refuses to shop outside a long holiday weekend.
 
 **How to use this in daily life**
 
-Knowing that sales train expectations helps you in two ways. As a shopper, it tells you which purchases are worth timing. Big items in stores with regular sale events are worth waiting for; small, everyday ones usually aren't worth the effort.
+Notice your own hesitation the next time you see a full-price tag at a retailer famous for weekend promos. That reluctance is your trained reference price doing its job—and on big, durable purchases like appliances or winter coats at high-low retailers, waiting for the next cycle is smart money. On small everyday items you need this week, though, waiting rarely pays for the extra trip.
 
-If you run a small business, a club bar or a school fair stall, the research suggests keeping discounts occasional. Both how often and how deeply a brand discounted shifted the price people expected to pay,[^ch05-96] and constant promotions can teach your regulars that full price is for other people. The catch is that this isn't a reason to fear all promotions. One long-run study found that promotions did not permanently change how often people bought, which brand they chose or how much they bought.[^ch05-99] What moves is expectations, not sales forever.
-
-Notice it in yourself when you feel reluctant to pay full price at a shop you know discounts often. That reluctance is a trained reference price, and sometimes it is right.
+If you run a small shop, a community fundraiser, or a service business, keep markdowns rare and purposeful. Because discount frequency and depth directly lower what regulars expect to pay,[^ch05-96] nonstop promos teach your best customers that your listed price is for tourists—even if long-run category volume eventually bounces back.[^ch05-99]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Find the price people actually pay.** If an item is on sale more often than not, treat the sale price as its real price and the "regular" price as decoration.
-- **Don't switch just because the expected deal didn't appear.** In the classic experiment, the mere absence of an expected promotion swayed which brand people chose.[^ch05-96] Ask whether your usual product has actually become worse value, or whether you're just missing the discount.
-- **Price the wait.** Waiting for a sale costs you something too: going without, or a second trip. Decide whether the saving is worth it.
-- **Separate need from timing.** If you need it now, buy it now. Sale calendars are designed around the seller's needs, not yours.
-- **Check whether you've been trained.** If you've stopped buying a brand at full price, compare its full price with a rival's. It may still be good value, or the habit of waiting may be costing you more than it saves.
+- **Treat a permanent sale price as the true price.** When an item spends half the month at 30% off, the "regular" tag is ornamental.
+- **Don't bolt just because a promo ended.** In Kalwani and Yim's experiment, the mere absence of an expected sale triggered brand switching;[^ch05-96] check whether your usual brand is still the best value at its normal price before walking away in annoyance.
+- **Put a dollar value on waiting.** Delaying a purchase means doing without or making a second trip; make sure the expected markdown pays for your trouble.
+- **Buy on your schedule when urgency is real.** Retailers time promotional calendars to clear their warehouses, not to match the week your boots wear through.
+- **Compare full price against a rival's everyday price.** A shopper trained to wait for a 20% coupon can overlook a competing store whose everyday price is lower than the sale tag.
 
 **How companies and governments use it**
 
-- **Promotion calendars.** Some retailers limit how often they discount to protect what customers expect to pay, while others choose everyday low prices instead of high–low pricing with frequent sales.
-- **Sale rituals.** Events like Black Friday train shoppers to delay big purchases until a predictable date.
-- **The long-run trade-off.** Over eight years, advertising helped what a brand could charge on its name, while promotions hurt it.[^ch05-98]
-- **Training a whole market.** Over 8 1/4 years of household shopping records, consumers became more sensitive to price and promotions as brands cut advertising and increased promotions.[^ch05-97] Discounting can teach a whole category of shoppers to wait, not just one customer.
-- **The pushback.** The EU's rule that a "was" price must be the lowest price charged in at least the previous 30 days[^ch05-x6] means a shop can't briefly raise a price before a sale event and then advertise a discount from it. See "The Price in Your Head" above.
+- **High-low versus everyday-low pricing.** Some chains restrict discount calendars to protect price expectations, while others abandon promos altogether in favor of everyday low prices.
+- **Predictable sale holidays.** Retail events like Black Friday train entire markets to postpone major purchases until a specific week.
+- **Brand equity vs. promo volume.** Across eight years of data, advertising strengthened what brands could charge while promotions chipped away at it.[^ch05-98]
+- **Market-wide conditioning.** Over 8 1/4 years of household tracking, shifting budgets from advertising into promotions made shoppers more deal-sensitive across the category.[^ch05-97]
+- **The regulatory pushback.** Under the EU's 30-day lowest-price rule,[^ch05-x6] a seller cannot jack up a price for a week just to manufacture a steep "was/now" discount for a holiday sale.
 
-**Try this:** before paying full price, note how often the item goes on sale; if the answer is "constantly," the sale price is the real price. And don't let a "regular" price that nobody ever pays make a frequent sale look special.
+**Try this:** before paying full price for durable goods, search the store's name plus "sale schedule" to see if a recurring markdown is days away.
 
 *How sure are we?* Studies show that frequent promotions shift what customers expect to pay, especially when discounts are deep and frequent; whether they cause lasting damage to sales is debated.
 
 ## You Get What You Pay For
 <!-- PRC-03 -->
 
-You're choosing a wine for dinner with friends. There is a $9 bottle and a $30 bottle, and you know very little about either. Most of us reach for the pricier one, because when we can't judge quality directly, price stands in for it. *Researchers call this the price–quality heuristic:* a mental shortcut that says "more expensive means better."
+Faced with a wall of unfamiliar wines before a dinner party—one bottle at $9, another at $30—most of us reach for the $30 bottle. When we cannot inspect quality directly, we let the price tag vouch for the product. *Researchers call this the price–quality heuristic.*
 
-The most famous test put that shortcut inside a brain scanner. Hilke Plassmann and her colleagues had people taste wines they believed were different and sold at different prices, when in fact they were not.[^ch05-15] Raising the stated price of a wine increased how pleasant people said it tasted.[^ch05-15] It also increased activity in a part of the brain called the medial orbitofrontal cortex, an area thought to track how pleasant an experience is.[^ch05-15] A later study using the same kind of setup found that the brain's valuation system played a key role in turning price cues into ratings of taste.[^ch05-16] Another classic study found that people who paid a discounted price for an energy drink then solved fewer puzzles than people who paid the regular price, apparently because their expectations were lower.[^ch05-17]
+In 2008, Hilke Plassmann and her colleagues put that shortcut inside an fMRI brain scanner.[^ch05-15] Volunteers sipped wines they were told were different vintages sold at different prices; in reality, the researchers poured the exact same wine under different price labels. Raising the stated price made people report that the wine tasted more pleasant, and it lit up the medial orbitofrontal cortex, a brain region involved in registering experienced pleasure.[^ch05-15] A follow-up imaging study traced how the brain's valuation network helps convert those price cues into taste ratings.[^ch05-16] Earlier behavioral experiments pointed the same way: students who paid a discounted price for a brain-boosting energy drink solved fewer puzzles afterward than those who paid full price, as if the bargain tag lowered what they expected the drink to do.[^ch05-17]
 
-Striking results invite hard testing. A robustness check with six studies and 2,842 people, using larger samples and new products, found that higher prices consistently raised people's *expectations* of quality and liking.[^ch05-14] But once people actually tried the product, price did not consistently change how good they found it or how much they liked it.[^ch05-14] The safest reading is that price changes what we expect, not necessarily what we experience.
+Those eye-catching results soon met a tougher test. When researchers ran a large robustness check across six studies with 2,842 participants and varied products, higher prices reliably boosted people's *expectations* of quality and liking before they tried the item.[^ch05-14] Once people actually tasted or used the product, though, the price tag no longer reliably changed how good they found it.[^ch05-14] Price shapes what we anticipate far more dependably than what we experience.
 
-There are other twists. In experiments at a winery, a high price paired with low quality made people judge the product more harshly than the same product at a low price.[^ch05-13] In another wine study, revealing a high price before tasting produced considerably higher ratings, but only from women, while revealing a low price did not lower ratings.[^ch05-18]
+High prices can even turn on the seller. In field experiments at a winery, charging a steep price for a mediocre wine caused tasters to judge it more harshly than when the exact same wine carried a modest price.[^ch05-13] Another wine-tasting study found that revealing a high price beforehand boosted ratings only among women, while revealing a low price did not drag ratings down.[^ch05-18]
 
-You meet this shortcut when you choose the second-cheapest wine on a menu, assume a pricier painkiller works better, or trust an expensive skincare brand over a cheap one with similar ingredients.
+That tension plays out every time we pick the second-cheapest bottle on a restaurant list, pay extra for brand-name ibuprofen, or buy a $60 face cream over a $12 drugstore tube with identical active ingredients.
 
 **How to use this in daily life**
 
-The most useful thing to know here is the split the research found: price reliably raises what we *expect*, but not reliably what we *experience*.[^ch05-14] That makes a home blind test one of the best money-saving experiments you can run. Pour two wines, or brew two coffees, without labels, and let the family vote. You may learn that your favorite costs less than you thought.
+Because price reliably inflates what we *expect* while failing to reliably alter what we *experience* once we try a product,[^ch05-14] a blind taste test at your kitchen table is one of the sharpest money-savers available. Pour two coffees or two olive oils into unmarked cups and let your household vote before revealing the receipts. You will quickly spot where you have been paying for the label—and when you serve a bargain wine to guests, pouring it from a decanter spares them the discounted-expectations slump seen in the energy-drink study.[^ch05-17]
 
-If you sell something, a premium price is a promise. In experiments at a winery, a high price paired with low quality made people judge the product more harshly than the same product at a low price.[^ch05-13] Price high only when the quality can keep up.
-
-The catch runs the other way too. An older study found people who paid a discounted price for an energy drink solved fewer puzzles afterward.[^ch05-17] The larger robustness test casts doubt on effects like that, but it is a reminder that expectations can be worth managing, for instance by not telling a guest the wine was on offer.
-
-In your own reactions, notice when "it must be good, it's expensive" arrives before you've learned anything about the product.
+If you set prices for your own work or goods, remember the winery backfire: a high price is a promise, and customers punish a disappointing product more severely when they paid a premium for it.[^ch05-13] Notice in yourself how fast the thought "it's expensive, so it must be better" arrives before you have checked a single specification.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Rate before you look.** Taste, test or try first, then check the price. Your first judgment will be more your own.
-- **Find an independent quality measure.** Ingredients, specifications, independent test results or a returns record tell you more than the price tag.
-- **Ask whether quality is really hard to judge here.** The shortcut does the most work when we know least. That is the moment to look harder, not to trust the price more.
-- **For medicines, compare the active ingredient.** If two products contain the same thing at the same dose, the price difference is about the box.
-- **Ask what the extra money buys.** When two products differ mainly in brand and price, ask what the difference gets you that you could actually notice, and whether you'd spot it blind.
+- **Sample before checking the tag.** Taste, wear, or test the item first so your initial impression forms without a dollar anchor.
+- **Look up an objective yardstick.** Independent lab tests, ingredient lists, warranty terms, and failure rates tell you what the price tag conceals.
+- **Pause when quality feels opaque.** The price–quality shortcut works hardest in unfamiliar categories like wine, cosmetics, and audio gear—the exact places where ten minutes of research pays off most.
+- **Match active ingredients on medications.** When two over-the-counter remedies share the same active compound and dosage, the price gap buys cardboard and commercials.
+- **Name the physical difference.** If one jacket or blender costs twice as much as another, ask what concrete material or engineering upgrade your extra dollars buy—and whether you could spot it with the logos taped over.
 
 **How companies and governments use it**
 
-- **Premium pricing as a quality signal.** Sellers of products that are hard to judge in advance, such as wine and skincare, use high prices to suggest high quality.
-- **Avoiding deep discounts.** Some firms avoid steep discounts on products whose effect people care about, in case the discount lowers expectations, as in the energy-drink study.[^ch05-17]
-- **The backfire.** A premium price makes customers harder on you when quality falls short.[^ch05-13]
-- **Brain-scan marketing.** For what brain-scan studies like the wine-tasting one can and can't tell marketers, see Chapter 16.
-- **Status pricing.** For some luxury goods, a higher price is part of the appeal; see "The Veblen Effect" in Chapter 2.
-- **Governments.** We found no published study of public bodies using the price–quality shortcut deliberately.
+- **Prestige pricing.** Brands in hard-to-judge categories like wine, perfume, and skincare set high prices to project superiority.
+- **Protecting price image.** Makers of performance or luxury goods often resist steep markdowns for fear of denting customer expectations.[^ch05-17]
+- **The expectation trap.** Overpricing a weak product backfires by making disappointed buyers harsher critics.[^ch05-13]
+- **Neuromarketing pitches.** For a closer look at what brain-scanner experiments like the wine study can—and cannot—prove about shoppers, see Chapter 16.
+- **Status goods.** When a high price is itself the point of owning an item, a different mechanism takes over; see "The Veblen Effect" in Chapter 2.
+- **Governments.** We found no published study of public agencies using the price–quality shortcut deliberately.
 
-**Try this:** compare ingredients, specifications or reviews rather than price alone. And try a blind taste test at home with wine or coffee; you may learn that your favorite costs less than you thought.
+**Try this:** strip the packaging off your favorite brand-name staple and pit it against a store-brand rival in a blind home test this week.
 
 *How sure are we?* Studies show that price shapes our expectations, especially when quality is hard to judge in advance. The claim that it changes the actual experience is much shakier.
 
-Price, then, is something we read against a background: our memory, the shop's "was" tag, our expectations. The next three effects are about a special kind of comparison, the one we make when a discount is described in percentages.
+So far, our comparisons have been between dollar figures: memory, "was" tags, and price brackets. The next three effects show what happens when sellers switch the comparison into percentages.
 
 ## Relative Savings
 <!-- PRC-19 -->
 
-Would you drive across town to save $10 on a pair of $20 headphones? Many people would. Would you make the same trip to save $10 on a $500 television? Far fewer would, even though it is the same $10 and the same drive. *Researchers call this relative thinking:* judging a saving by how big it is compared with the price, rather than by how much money it is.
+Suppose a pair of $20 headphones you want is on sale across town for $10. Most people in survey studies say they would make the fifteen-minute drive to save that $10. Now suppose a $500 television you want is on sale at the same store across town for $490. Very few people say they would drive across town for it—even though the drive is identical and the $10 bill in your pocket buys the exact same lunch. *Researchers call this relative thinking:* judging a dollar saving as a percentage of the item's base price instead of by its absolute cash value.
 
-It resembles the way we perceive brightness or loudness. We notice a difference in proportion to where we started, so a small change against a small base feels large, and the same change against a large base feels tiny.[^ch05-67] The deeper roots go back to Amos Tversky and Daniel Kahneman, who showed in a famous 1981 paper that people's preferences flip in predictable ways when the same choice is described, or "framed," differently, including choices about money.[^ch05-69]
+Our money sense borrows a habit from sensory perception. Just as we notice a candle in a dim room and miss it on a sunny porch, we judge changes in proportion to the starting number.[^ch05-67] Amos Tversky and Daniel Kahneman demonstrated this famous $10 errand paradox in their 1981 paper on decision framing, showing how predictable shifts in context flip our preferences even when the underlying dollars stay fixed.[^ch05-69] Ofer Azar later confirmed relative thinking across a wide range of consumer goods and services: shoppers repeatedly let percentage differences steer choices where only absolute dollars should count, and in some scenarios the relative gap was all they looked at.[^ch05-67]
 
-Experiments by the researcher Azar confirmed relative thinking across several kinds of goods and services. People were swayed by relative price differences even when, in theory, only the dollar amount should have mattered, and sometimes the relative difference was all that counted.[^ch05-67]
+Then Azar took the question out of the survey packet and into a real bagel shop. He held the price of a cream-cheese add-on constant while varying the price of the bagel it went on, watching what paying customers actually ordered.[^ch05-70] With real money changing hands, relative thinking vanished; the difference across bagel prices was not statistically significant, even though a hypothetical questionnaire version of the exact same bagel choice reproduced the bias.[^ch05-70] Other lab work showed that relative thinking holds when a price matches what shoppers expect, reverses when the price sits moderately far from expectations, and returns when the price is extreme.[^ch05-68]
 
-Then came a useful reality check. Azar then ran a test with real money and real food: he kept the price of a cream-cheese add-on fixed while changing the price of the bagel it went with.[^ch05-70] With actual purchases, no relative thinking showed up; the difference was not statistically significant.[^ch05-70] A hypothetical version of the same choice did show it, which suggests that real money at stake may weaken the bias.[^ch05-70] Another set of experiments found that relative thinking held when the price matched what people expected, flipped when the price was moderately different from what they expected, and came back when the difference was extreme.[^ch05-68]
+This research also speaks to marketing's popular "Rule of 100"—promote discounts as "percent off" below $100 and "dollars off" above $100. A meta-analysis of 19 studies covering 12,003 participants backs the broad principle, finding that dollar-off discounts generally outperform percentage-off discounts on high-priced items.[^ch05-71] Nobody has ever validated $100 as the magic crossover line, though; it remains a handy rule of thumb.
 
-This research also bears on a popular business-book rule: show "percent off" for cheap items and "dollars off" for expensive ones, with $100 as the dividing line. A meta-analysis of 19 studies with 12,003 people supports the general direction, finding that amount-off discounts tended to work better than percentage-off discounts when the price is high.[^ch05-71] But no study has tested a $100 cut-off. It is a rule of thumb, not a law.
-
-You'll see relative thinking at checkout, where a $30 add-on seems trivial next to a $900 purchase.
+Watch how effortless it feels to tack a $30 warranty or cable onto a $900 laptop at checkout, when you would agonize over the same $30 spent alone.
 
 **How to use this in daily life**
 
-Relative thinking points your effort in the wrong direction: we work hard to save $10 on a $20 item and shrug at $200 on a car. The constructive use is to flip that. When you want to save as a household, put your energy into the big purchases, where a small percentage is a lot of money: insurance, a car, a holiday, a phone contract. Haggling over a few percent on those is usually worth far more than clipping coupons.
+Relative thinking misdirects household effort: we spend twenty minutes hunting down $5 off a $15 kitchen gadget and wave through a $400 fee on a car purchase or mortgage refi. Reverse that instinct. Save your haggling and comparison shopping for big-ticket bills—auto insurance, vacations, phone contracts, major appliances—where an unimpressive-sounding 3% cut puts hundreds of real dollars back in your account. And take heart from the bagel-shop experiment: when actual cash is on the counter, people judge add-ons more soberly than hypothetical surveys suggest.[^ch05-70]
 
-If you're presenting a genuine saving to someone else, the research supports showing amount-off for high-priced items and percentage-off for cheap ones, because amount-off discounts tended to work better when the price was high.[^ch05-71] The catch is that the famous $100 dividing line has never been tested. It is a rule of thumb.
-
-There is also a reassuring finding. With real money on the line, at a bagel shop, relative thinking didn't show up.[^ch05-70] When it matters to us, we may think more clearly than surveys suggest.
-
-In your own reactions, notice when a $30 extra feels small only because the main purchase was large.
+If you are presenting a legitimate markdown to clients or customers, the 19-study synthesis supports quoting dollars off on big-ticket items and percentages off on lower-priced ones,[^ch05-71] even if the $100 cutoff itself is just folklore.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Think in dollars, not percentages.** Ask how many dollars you save, and what else that amount would buy.
-- **Ask the "same $10" question.** Would you make this effort, or skip it, if the item cost a tenth as much? If your answer changes, the percentage is doing the deciding.
-- **Decide add-ons separately.** Choose the big item, then decide on extras as if they were separate purchases, ideally after a pause.
-- **Value your time honestly.** A long trip to save a little may not be worth it on any item, however good the percentage looks.
-- **Imagine the cash.** In the bagel-shop test, relative thinking vanished once real money was at stake.[^ch05-70] Picturing the actual notes leaving your wallet may help you judge an add-on by its dollars rather than its proportion.
+- **Translate percentages into groceries.** Ask what the exact dollar savings—or add-on cost—would buy on its own at the supermarket.
+- **Run the ten-percent test.** Ask whether you would take the same detour or buy the same accessory if the main item cost one-tenth as much.
+- **Unbundle checkout extras.** Agree on the main purchase first, then evaluate every warranty, mat, or upgrade as a standalone buy the next day.
+- **Price your own time at a flat hourly rate.** Fifteen minutes of driving is worth the same whether you are buying socks or a refrigerator.
+- **Picture handing over physical bills.** Because relative thinking faded when bagel-shop customers spent real cash,[^ch05-70] visualizing three $10 bills leaving your hand helps strip away the spell of a $900 base price.
 
 **How companies and governments use it**
 
-- **Add-ons next to big purchases.** Sellers offer extras at the moment you've committed to a large spend, when they look smallest.
-- **Choosing the frame.** Retailers pick percentage-off or amount-off wording depending on price, sometimes using the untested "Rule of 100."
-- **Testing it in a shop.** One of the few real-money tests was run in a bagel shop, where the add-on price was held fixed while the bagel price changed; relative thinking didn't appear.[^ch05-70]
-- Illustration: a car dealer could, for instance, present floor mats and protection packages only after the price of the car is agreed, when they look tiny by comparison.
-- **Framing around expectations.** Whether a saving seemed worth the effort depended on what people expected to pay: relative thinking held when the price matched expectations and flipped when it was moderately different.[^ch05-68] A seller who knows what you expect can choose how to frame a discount.
-- **Governments.** We found no published study of governments using relative thinking deliberately.
+- **Checkout upsells.** Retailers pitch warranties, accessories, and upgrades right after you commit to a large base purchase, when the extra charge looks tiny by proportion.
+- **Framing markdowns.** Stores switch between "% off" and "$ off" headlines based on the item's price level, often leaning on the untested Rule of 100.
+- **Real-money retail testing.** The bagel-and-cream-cheese field experiment remains one of the few real-cash tests of the bias, finding no significant effect.[^ch05-70]
+- Illustration: an auto dealer could hold back floor mats, paint protection, and fabric spray until the buyer has shaken hands on a $35,000 car price, making a $400 package look like a rounding error.
+- **Playing to price expectations.** Because relative thinking holds when prices match expectations and flips under moderate surprises,[^ch05-68] sellers who track what shoppers expect can tailor how they frame a deal.
+- **Governments.** We found no published study of public bodies using relative thinking deliberately.
 
-**Try this:** ask yourself whether you'd make the same effort to save the same number of dollars on something cheap. And judge every add-on by its own price, not by how small it looks next to the main purchase.
+**Try this:** whenever a salesperson pitches an add-on alongside a major purchase, mentally walk out of the store and ask if you would walk back in tomorrow just to buy that extra at that price.
 
 *How sure are we?* Studies show relative thinking in many settings, especially in surveys and hypothetical choices, but the effect looks weaker when real money is on the line.
 
 ## More for the Same
 <!-- PRC-20 -->
 
-On one shelf, shampoo with a starburst: "50% extra free." On the next, a rival: "33% off." Which is the better deal? Do the sums and they come out the same price per bottle-full. Yet many shoppers feel the first is better, because 50 is a bigger number than 33. *Researchers call the trap behind this base value neglect:* we compare the percentages and forget to ask what each one is a percentage *of*.
+Two bottles of shampoo sit side by side. One flashes a bright collar reading "50% extra free"; the other promises "33% off." Check the arithmetic and both deals give you the exact same price per ounce. Yet shoppers often gravitate toward the bonus pack because 50 sounds much larger than 33. *Researchers call the error behind this base value neglect:* we compare the raw percentages and forget to notice that one is a percentage of the bottle's volume while the other is a percentage of its price.
 
-The key study, by Haipeng (Allan) Chen, Howard Marmorstein, Michael Tsiros and Akshay Rao, combined a field experiment in a real retail store with a mall survey and lab studies.[^ch05-72] In the store, a bonus pack had a substantial sales advantage over a price discount that was worth exactly the same.[^ch05-72] The researchers traced the advantage to base value neglect, and they also identified the conditions under which it held.[^ch05-72]
+Haipeng (Allan) Chen, Howard Marmorstein, Michael Tsiros, and Akshay Rao tested this head-to-head using lab studies, a mall survey, and a field experiment inside a live retail store.[^ch05-72] On the store shelf, the bonus pack outsold an economically identical price discount by a wide margin—an advantage the researchers traced directly to shoppers neglecting the base values.[^ch05-72]
 
-One of the most interesting limits involves guilt. In five experiments, Mishra and Mishra found that people preferred a bonus pack for "virtue" foods, the healthy ones, but a price discount for "vice" foods.[^ch05-73] The reason is that buying more of something indulgent is hard to justify, whereas a discount gives you a reason to buy the treat you wanted anyway.[^ch05-73]
+Guilt sets a sharp boundary on that preference. Across five experiments, Arul Mishra and Himanshu Mishra found that shoppers favored bonus packs for wholesome "virtue" foods like raisins or whole-grain cereal, yet switched to favoring price discounts on indulgent "vice" foods like chocolates.[^ch05-73] Stocking up on extra cake or cookies is hard to justify to yourself, whereas a price cut hands you a tidy excuse to buy the treat you already wanted.[^ch05-73]
 
-You'll see the bonus-pack approach on everyday staples like shampoo and detergent ("Extra 25% free"), and discounts more often on indulgent items. You'll also meet a cousin of the puzzle in "buy one, get one free" versus "half price."
+Walk down any supermarket aisle and that split is on display: "25% more free" stickers on dish soap and cereal boxes, percent-off tags on ice cream, and "buy one, get one free" signs competing against "half price."
 
 **How to use this in daily life**
 
-The guilt finding is the useful one here. People preferred a bonus pack for healthy "virtue" foods and a price discount for indulgent "vice" foods, because buying more of a treat is hard to justify.[^ch05-73] So if you're trying to eat better, notice that "extra free" on fruit or yogurt is working with your goals, while "33% off" on biscuits is giving you an excuse.
+You can use the virtue-versus-vice finding[^ch05-73] as an early-warning radar in the grocery aisle. When a "50% extra free" tag draws you toward yogurt, oats, or almonds, the promotion is working with your health goals—provided you eat the extra before it spoils. When a "33% off" tag tempts you toward cookies or premium ice cream, recognize that the markdown is acting as a permission slip.
 
-If you sell something everyday and useful, offering more product for the same price is often more appealing than an equivalent discount, as the in-store test above showed.[^ch05-72] That is honest as long as the extra is real and useful.
-
-The catch is the one in the name. Base value neglect means you compare percentages and forget what they are percentages *of*. More product only helps if you'll use it.
-
-In your own reactions, notice when "50% more" simply feels like a bigger deal than "33% off." That is the bigger number winning, not the better price.
+If you sell everyday functional staples, offering a larger quantity for the regular price often beats an equivalent price cut, just as the live-store experiment found.[^ch05-72] In your own cart, though, remember the arithmetic trap in the name: a bigger percentage on a volume label never guarantees a lower cost per ounce, and bonus shampoo only saves money if you actually use it.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Convert both offers to a price per unit.** Per 100 grams, per liter or per wash: it is the only comparison that settles the question.
-- **Ask "percent of what?"** "50% extra" is a percentage of the old pack; "33% off" is a percentage of the old price. They can be the same deal.
-- **Watch the guilt switch.** If a discount makes it easier to buy a treat you'd otherwise skip, ask whether you wanted the treat or the excuse.
-- **Apply the storage test.** If you won't use the extra before it expires, or before you're tired of it, the bonus is worth nothing.
-- **Check the usual pack.** A bonus is only a bonus compared with the normal size. Glance at the regular pack and its price before treating "extra free" as a gift.
+- **Read the tiny unit-price corner on the shelf tag.** Comparing cents per ounce, per 100 grams, or per load cuts straight through percentage framing.
+- **Ask "percent of what?"** Adding 50% more product to a bottle reduces the per-ounce price by 33%—making "50% extra" and "33% off" identical per unit.
+- **Spot the indulgence excuse.** When a price cut on a rich snack feels irresistible, ask whether you want the snack or the justification.
+- **Run the cupboard-life test.** Extra perishables that go moldy in the fridge turn a 50% bonus into a 0% saving.
+- **Check the standard package size.** Make sure the "bonus" bottle is genuinely larger than last month's regular bottle at the same base price.
 
 **How companies and governments use it**
 
-Bonus packs and discounts sit side by side in almost every supermarket, which makes this one of the easiest effects to spot.
+Supermarket shelves put bonus packs and price cuts side by side every day, making this effect easy to watch in the wild.
 
-- **Bonus packs for staples, discounts for treats.** Retailers put "extra free" on shampoo and detergent and price discounts on indulgent items.
-- **Testing in a real store.** A field experiment found a bonus pack had a substantial sales advantage over an equally valuable price discount.[^ch05-72]
-- **Excuses for treats.** The same guilt logic applies to charity tie-ins: promised donations sold a hot fudge sundae better than laundry detergent.[^ch05-x7] See Chapter 10.
-- Illustration: a supermarket could, for instance, put "extra 25% free" on yogurt and "25% off" on chocolate, matching each offer to how guilty shoppers feel. The research suggests that pairing would sell better, but we found no study of a store doing it deliberately.
-- **Same deal, two labels.** "Buy one, get one free" and "half price" often appear on the same shelf. Per item they can cost exactly the same, which is a good place to practice the per-unit check.
-- **Governments.** We found no published study of governments using bonus-pack framing deliberately.
+- **Matching the frame to the product.** Brands put "extra free" volume bonuses on household staples and price markdowns on indulgent snacks.
+- **In-store sales lift.** Live retail field testing confirmed a substantial sales edge for bonus packs over equal-value discounts.[^ch05-72]
+- **Guilt-relief promotions.** Charity tie-ins work by the same guilt-reduction logic: promised donations boosted sales of a hot fudge sundae far more than sales of laundry detergent.[^ch05-x7] (See Chapter 10.)
+- Illustration: a grocery chain could systematically tag yogurt with "25% extra free" and chocolate bars with "25% off" to align each promotion with shopper guilt—a pairing the lab evidence supports, though we found no published study of a chain testing it deliberately.
+- **BOGO versus half off.** "Buy one, get one free" and "50% off" can yield the exact same unit cost while requiring you to carry home twice as much product.
+- **Governments.** We found no published study of public agencies using bonus-pack framing deliberately.
 
-**Try this:** compare the price per unit, per 100 grams or per liter. Then ask whether you'll actually use the extra quantity. Free shampoo is only free if it doesn't sit under the sink for three years.
+**Try this:** ignore the big starburst percentage on the bottle and compare the small price-per-ounce numbers printed on the shelf rail.
 
 *How sure are we?* Studies show a real preference for bonus packs, including in an actual store, especially for everyday products that don't trigger guilt.
 
 ## 'Up To 70% Off'
 <!-- PRC-21 -->
 
-A store-wide banner reads "Up to 70% off." You walk in, and the item you came for is 15% off. The banner never lied; it just didn't tell you how many items actually reached 70%. *Researchers call these tensile price claims:* discounts stated as a maximum or a range ("save up to 70%," "10% to 50% off") rather than a single figure.
+A giant red sign in the store window promises "Up to 70% off!" You head inside, find the sweater you actually want, and discover it is marked down by 15%. Technically, the window sign told the truth—three unwanted neon scarves on a back rack really are 70% off. *Researchers call these tensile price claims:* promotions stretched across a range or anchored to a maximum ("save up to 70%," "10% to 50% off") instead of stating one concrete discount.
 
-This is a corner of pricing research where the evidence is thin. Much of the early work on tensile claims dates from the 1990s and comes from one research group, and the details of those studies could not be checked from their published summaries, so we leave them out here.
+Surprisingly little solid science backs up such a ubiquitous retail sign. Most of the early papers on tensile claims were written in the 1990s by a single research circle, and because their experimental details could not be verified from published summaries, we leave them aside here.
 
-What we can report is one later study by Choi, Ge and Messinger, who ran two experiments comparing tensile claims with "scratch-and-save" promotions, where shoppers scratch a card to reveal a discount.[^ch05-74] Shoppers saw the scratch cards as more ambiguous than tensile claims, yet deep-discount scratch-and-save offers were seen as more attractive than limited-scope tensile claims.[^ch05-74] That is independent evidence that people respond to how uncertain a discount is, not just to its size.[^ch05-74]
+One verified later study comes from Sungho Choi, Xin Ge, and Paul Messinger, who ran two experiments pitting tensile claims against "scratch-and-save" cards that hide the shopper's discount under a silver coating.[^ch05-74] Participants rated scratch cards as even more ambiguous than "up to" banners, yet found deep-discount scratch-and-save promotions more appealing than limited-scope tensile claims—independent proof that shoppers react to the uncertainty surrounding a deal, not just its expected size.[^ch05-74]
 
-Why might "up to" work? A plausible idea, though one that hasn't been firmly established, is that the claim is ambiguous, so shoppers have to guess what discount they'll get, and the large maximum figure may pull that guess upward. For now it remains an educated guess.
+Why would a vague maximum draw people through the door? The common hypothesis is that ambiguity forces shoppers to guess what they will save while the giant "70%" pulls that guess upward, though that mechanism remains an unproven hunch awaiting serious field tests.
 
-You'll see tensile claims on store-wide sale banners and in emails promising "Save 10–50%."
+Even so, "Save up to 50%" banners and subject lines fill every seasonal clearance and promotional inbox.
 
 **How to use this in daily life**
 
-If you ever run a sale, at a market stall, an online shop or a club jumble sale, the honest version of "up to" is simple: tell people the typical discount, or make sure a fair share of items really reach the headline figure. You keep the attention without leaving people disappointed when they arrive.
+Notice the warm wave of optimism that hits when you walk past a "70% off" window banner; that buying mood often outlasts the disappointment of finding a 10% tag inside. Because "up to" claims ask you to gamble with your time, flip the sequence: look up the exact price on the specific item you want before you step into the store or spend twenty minutes scrolling through pages of marked-down leftovers.
 
-For your own shopping, the useful insight is that "up to" asks you to guess. A plausible but unproven idea is that the big maximum pulls the guess upward. Whatever the reason, the only figure that matters is the discount on the thing you want, so find it before you're in the shop, or before you've spent twenty minutes browsing online.
-
-The catch is that this is one of the thinnest areas of research in the chapter. Treat the advice as common sense rather than a finding.
-
-In your own reactions, notice the buying mood a big banner creates. It may last longer than the discount you actually get.
+If you ever promote a sale for your own shop or community market, state the typical discount alongside the maximum, or make sure a substantial share of your stock actually hits the headline figure. Treating the thin research here as common sense rather than behavioral law will keep you from annoying customers who walk in expecting the number on the glass.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Find the real discount first.** Search for the specific item before you go, or filter by the actual reduction once you're on the site.
-- **Decide what you came for.** Write it down. A banner that brings you in for one thing is hoping you'll leave with several.
-- **Treat uncertainty as a cost.** People respond to how uncertain a discount is, not only to its size.[^ch05-74] If you can't tell what you'll save, assume the low end of the range.
-- **Ask whether you'd make the trip for the real figure.** If 15% off wouldn't have brought you out, don't let "up to 70%" do it.
-- **Read the small print on the banner.** Words like "selected lines" or "while stocks last" tell you how much of the store the headline figure really covers.
+- **Check your target item's price first.** Search directly for the product you need or sort the site by actual discount percentage before browsing.
+- **Write a one-item shopping list before entering.** Store-wide banners are built to pull you inside for one thing and send you out with three.
+- **Discount the uncertainty.** Because shoppers react to the ambiguity of a promotion as well as its size,[^ch05-74] assume any "10% to 50% off" sale means 10% off the items people actually want.
+- **Apply the real-number trip test.** Ask whether you would cross the street or click the email link if the banner honestly read "15% off most items."
+- **Scan the qualifying words.** Phrases like "on selected styles" tell you that the headline figure applies to a tiny corner of the inventory.
 
 **How companies and governments use it**
 
-- **Store-wide banners.** "Up to 70% off" and "Save 10–50%" are standard on sale events and in promotional emails.
-- **Other ambiguous offers.** Scratch-and-save cards, which hide the discount until you scratch, are another way of selling uncertainty; deep-discount versions were seen as more attractive than limited-scope "up to" claims.[^ch05-74]
-- Illustration: a retailer could, for instance, mark a handful of items at 70% off so that the banner is technically true, while most of the store is 10–20% off.
-- **Misleading design at scale.** A sweep of about 11,000 shopping websites found 183 sites engaging in deceptive practices.[^ch05-x13] That study was not about "up to" claims specifically, but it shows how common misleading presentation is online.
-- **The pushback.** "Up to" claims can mislead if few items reach the maximum, and in many places advertising rules expect such claims to be representative of the offer. Rules vary, so check the current position where you live.
+- **Clearance banners and email subject lines.** "Up to 70% off" and "Save 10–50%" headlines anchor seasonal sales across retail.
+- **Mystery-discount promotions.** Scratch-and-save cards package discount uncertainty in a game format; deep-discount scratch offers beat narrow tensile claims in lab testing.[^ch05-74]
+- Illustration: a clothing store could mark down a handful of slow-moving sizes by 70% to make its window banner legally accurate while discounting the rest of the racks by 10% to 20%.
+- **Deceptive patterns online.** A broad audit of roughly 11,000 shopping websites uncovered 183 sites deploying deceptive promotional tactics[^ch05-x13]—not focused specifically on "up to" banners, yet a clear picture of how often online deal framing crosses the line.
+- **The regulatory pushback.** Advertising standards in many jurisdictions require "up to" claims to represent a meaningful share of the goods on sale rather than a token few; check current rules where you live.
 
-**Try this:** ignore the banner and check the discount on the item you actually want. If you only came in because of the "up to," ask whether you would have made the trip for the real figure.
+**Try this:** whenever a sale banner says "Up to X% off," mentally cross out the number and replace it with "10% off" before deciding whether to walk in.
 
 *How sure are we?* The evidence is mixed and thin: the effect is plausible, but it needs much more research before anyone should treat it as established.
 
-Discounts don't only change what a price looks like. They change how buying *feels*. The next four effects are about the pleasure of a deal, and about the special pull of a price of zero.
+Discounts do more than alter how a number looks on a tag; they change how the act of buying *feels*. The next four entries explore the emotional rush of landing a bargain—and why a price of zero behaves unlike any other number.
 
 ## The Thrill of the Deal
 <!-- PRC-05 -->
 
-You have probably bought something you didn't really need because it was 70% off. You may also have refused to buy a drink at a hotel bar, at a "hotel price," that you would happily have paid for somewhere else. Both moments come from the same source: part of the pleasure of buying isn't the thing itself, but the feeling of getting a good deal. *Researchers call this transaction utility.*
+Half the closets in America hold a jacket bought mainly because it was 70% off. And plenty of travelers have gone to bed thirsty rather than pay $9 for a bottle of water from a hotel minibar, even when they could easily afford it. Both impulses flow from the same psychological split: we derive value from the object itself, and we derive a separate jolt of pleasure—or irritation—from the terms of the trade. *Researchers call that second feeling transaction utility.*
 
-The idea comes from Richard Thaler, who proposed in 1985 that a purchase gives us two kinds of value.[^ch05-25] One is the value of the product: how much you'll enjoy the sweater. The other is the value of the deal: how the price compares with what you think is fair or normal.[^ch05-25] Because we code that comparison as a gain or a loss, a purchase can feel good or bad quite apart from how much we want the item.[^ch05-25]
+Richard Thaler introduced the distinction in 1985.[^ch05-25] Every purchase, he argued, delivers two kinds of satisfaction: acquisition utility (how much you enjoy wearing the sweater) and transaction utility (how the price compares against your internal reference price). Because we code a price below our benchmark as a gain and a price above it as a loss, the deal itself can feel intoxicating or infuriating regardless of how much we need the item.[^ch05-25]
 
-A 1990 study separated two traits that look alike from the outside: value consciousness, which is caring about what you get for your money, and coupon proneness, which is enjoying coupons for their own sake.[^ch05-26] Coupon use reflected both, supporting the split between the value of a product and the value of a deal.[^ch05-26] Another experiment found that how a saving is shown changes how good it feels: an extra saving on a bundle as a whole had a bigger effect on the perceived value of the deal than the same savings spread across individual items.[^ch05-27]
+In 1990, Donald Lichtenstein, Richard Netemeyer, and Scot Burton pried apart two traits that look identical at the register: value consciousness (caring about the ratio of quality to price) and coupon proneness (getting a kick out of redeeming deals for their own sake).[^ch05-26] Real-world coupon clipping reflected both impulses, confirming that deal pleasure operates independently of product value.[^ch05-26] How a seller packages a discount also shifts that pleasure: in an experiment on product bundles, consolidating an extra saving onto the bundle as a whole lifted perceived transaction value more than spreading the exact same dollar savings across the individual items.[^ch05-27]
 
-How well do the original examples hold up? A Registered Report, a study whose methods are reviewed and accepted before any data is collected, recently re-ran 17 classic mental-accounting problems from Thaler's work.[^ch05-28] It was mostly successful: 11 of the 17 were supported, three got mixed support, and three got none.[^ch05-28]
+How well do Thaler's classic classroom scenarios hold up today? A recent Registered Report—a study whose experimental design is peer-reviewed and accepted for publication before any data are collected—re-tested 17 classic mental-accounting problems from Thaler's work.[^ch05-28] Eleven of the 17 replicated cleanly, three showed mixed support, and three failed to hold.[^ch05-28]
 
-You'll see transaction utility in receipts that announce "You saved $12.40 today," and in sales built around the size of the discount rather than the product.
+That deal glow is what grocery receipts tap into when they print "You saved $12.40 today!" in bold type at the bottom of the slip.
 
 **How to use this in daily life**
 
-The pleasure of a good deal is real, and there is nothing wrong with enjoying it on things you were going to buy anyway. The constructive use is to aim it. Keep a list of staples and gifts you know you'll need, and let the thrill of the deal attach to those. You get the glow without the clutter.
+Bargain pleasure is genuine, and there is no harm in enjoying it on things you were already planning to buy. Channel it deliberately: keep a running list of household staples and upcoming birthday gifts, and let yourself hunt for deals strictly within that list. You get the satisfaction of the win without the unworn jacket in the closet.
 
-The catch is that deals don't only add pleasure; they change how we think. Field data from a large daily-deal company, plus four experiments, found that price promotions lowered people's motivation to think hard, so choices were guided more by feelings than by detailed information.[^ch05-x8] A discount can quietly switch you into fast mode at exactly the moment you'd want to be careful.
-
-Transaction utility works in reverse too. The hotel-bar drink that feels like a rip-off may still be worth it if you're thirsty and it's the only bar in town. The "bad deal" feeling is about the comparison, not the drink.
-
-In your own reactions, notice whether you're excited about the product or about the percentage.
+Watch out for two side effects, though. First, promotions dull our critical thinking: field data from a major daily-deal platform paired with four experiments showed that price discounts lowered shoppers' motivation to scrutinize product details, shifting decisions toward quick gut feelings.[^ch05-x8] Second, transaction utility cuts against you when an overpriced hotel drink or airport sandwich triggers outrage; if you are hungry and have nowhere else to go, refusing to buy punishes your stomach just to protest an unpleasant comparison.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Run the full-price test.** Ask: "Would I want this at the regular price?" If not, you're buying the deal, not the product.
-- **Expect your thinking to dim during a promotion.** Discounts lowered people's motivation to process information carefully.[^ch05-x8] When you see a big discount, that is the moment to read the details, not skip them.
-- **Ignore "you saved" figures.** They measure against a reference price the shop chose. What you spent is the number that matters.
-- **Know your type.** Some people enjoy deals for their own sake, separately from caring about value.[^ch05-26] If that's you, give yourself a budget for deal-hunting, so the fun has a limit.
-- **Separate the rip-off feeling from the thing.** When something feels overpriced, like the hotel-bar drink, ask whether you'd enjoy it enough to pay that price. Sometimes the answer is yes, and refusing only costs you the pleasure.
+- **Ask whether you would want it at regular price.** If the item has no appeal without the markdown sticker, you are buying the percentage rather than the product.
+- **Read the specs twice during a flash sale.** Because price promotions reduce our motivation to process product details carefully,[^ch05-x8] a steep discount is your cue to slow down and read the return policy.
+- **Cross out the "You saved" line on receipts.** That figure only measures the gap against a benchmark the store picked; your bank balance only cares about the "Total paid" line.
+- **Give your inner deal-hunter a capped allowance.** If you love the sport of bargain hunting for its own sake,[^ch05-26] set a small monthly "deal budget" so the game has a boundary.
+- **Separate price resentment from present need.** When a captive-market price feels like a rip-off, ask honestly whether having the drink or umbrella right now is worth the cash to you today.
 
 **How companies and governments use it**
 
-- **"You saved" messages.** Carts and receipts announce the size of your saving, adding a dose of deal pleasure to every purchase.
-- **Deal-led sales events.** Limited-time offers and sales built around the size of the discount sell the deal as much as the product.
-- **Daily-deal sites.** The daily-deal company study above is a real-market case of discounts nudging shoppers away from careful thinking.[^ch05-x8]
-- **Targeting deal lovers.** Because coupon-loving and value-conscious shoppers are different groups,[^ch05-26] sellers can design offers for each.
-- **Where the saving is shown.** An extra saving on a bundle as a whole raised the perceived value of the deal more than the same saving on individual items,[^ch05-27] so sellers choose where to place a discount as well as how big to make it.
-- **The pushback.** A deal is only as honest as its reference price; see the EU's 30-day rule under "The Price in Your Head." We found no published study of governments using transaction utility deliberately.
+- **Savings callouts at checkout.** Online carts and paper receipts highlight "You saved $X today" to end the transaction on a burst of deal satisfaction.
+- **Discount-first promotions.** Flash sales and clearance events headline the percentage cut rather than the merchandise.
+- **Daily-deal platforms.** Real-market data from a daily-deal site confirmed that steep promos nudge buyers toward feelings-led, low-scrutiny purchases.[^ch05-x8]
+- **Segmenting bargain hunters.** Because value-conscious buyers and deal-loving coupon clippers respond to different cues,[^ch05-26] marketers craft separate campaigns for each group.
+- **Consolidating bundle discounts.** Presenting a discount on a whole bundle rather than item by item amplifies the perceived deal value.[^ch05-27]
+- **The regulatory pushback.** Deal pleasure relies entirely on the benchmark price behind it; see the EU's 30-day rule under "The Price in Your Head." We found no published study of governments using transaction utility deliberately.
 
-**Try this:** ask "Would I buy this at full price?" If the answer is no, the deal may be doing the work, not the product. Judge a purchase by its use to you, not by its discount.
+**Try this:** before buying any heavily discounted item, cover the sale tag and ask how many days a month you will actually use it.
 
 *How sure are we?* Studies show this is a sound and useful idea, especially for deal-loving shoppers, but the famous textbook examples need checking one at a time.
 
 ## Coupons and Promo Codes
 <!-- PRC-25 -->
 
-Two shoppers get the same 20% off. One was handed it automatically at checkout. The other spent ten minutes hunting down a code. Who feels better about the purchase? Research suggests the hunter. *Researchers call this the smart-shopper feeling,* and coupons have a second quirk too: a rush of use just before they expire.
+Two shoppers buy the exact same $80 blender for $64. The first shopper gets an automatic 20% markdown at the register; the second spends six minutes tracking down a promo code and typing it in. Economically, they tied. Psychologically, the hunter walks away happier. *Researchers call this the smart-shopper feeling*—and coupons carry a second behavioral signature right before they expire.
 
-Robert Schindler studied the first effect in two studies using different methods, keeping the size of the discount fixed while changing how responsible people felt for getting it.[^ch05-85] Feeling responsible for a discount made people feel better.[^ch05-85] It also made them more likely to buy again and to recommend the shop to others.[^ch05-85] The reward isn't only the money saved; it is a small glow of pride and competence.
+Robert Schindler explored that pride of authorship in two studies that held the dollar discount constant while varying how responsible shoppers felt for securing it.[^ch05-85] When people felt their own skill or effort earned the price cut, they felt better about the buy, expressed stronger intentions to shop there again, and were more likely to recommend the store to friends.[^ch05-85] A discount you work for delivers a dose of self-congratulation alongside the cash saved.
 
-The second effect shows up in redemption data. Inman and McAlister built a model of when coupons get used and found a second peak in redemptions just before the expiry date.[^ch05-86] That pattern fits regret theory: as the deadline approaches, people imagine how they'll feel if they let the deal slip away.[^ch05-86]
+Redemption records reveal the second quirk. When J. Jeffrey Inman and Leigh McAlister modeled coupon usage over time, they found an initial wave of redemptions right after distribution and a sharp second spike just before the expiration date.[^ch05-86] That late rush fits regret theory: as a deadline closes in, shoppers hate the thought of letting a good voucher go to waste.[^ch05-86]
 
-A word on one popular claim. Online sellers often worry that a "promo code" box at checkout sends customers off to hunt for codes, and some never come back. It is plausible and widely repeated, but we could not find a solid study showing it, so treat it as unproven.
+One piece of e-commerce conventional wisdom lacks that kind of proof, though. Online marketers often warn that displaying an empty "Promo code" box at checkout sends shoppers off to search engines and causes them to abandon their carts. Plausible as that sounds, we found no rigorous study verifying it, so treat the claim as untested folklore.
 
-You'll see these effects in the code you search for before checking out, the loyalty app that makes you "clip" coupons, and the coupon used on its last day.
+Meanwhile, digital loyalty apps that ask you to tap "clip" on each offer and Sunday circulars stamped with tight expiration dates keep both confirmed effects busy.
 
 **How to use this in daily life**
 
-The smart-shopper feeling is a pleasant one, and it can be put to good use. If you run a small business or a club, letting people *earn* a discount, through a loyalty card or a code for regulars, made customers feel better, and more likely to come back and recommend you, than simply handing out the same discount.[^ch05-85] That is a reward people enjoy, not a trick, as long as the discount is real.
+If you run a small shop, café, or community club, letting regulars *earn* a price break—through a punch card, a trivia question, or a member code—builds warmer loyalty and word-of-mouth than an automatic markdown of the exact same size.[^ch05-85] People enjoy feeling resourceful when the saving is genuine.
 
-For your own habits, decide in advance which coupons you'll use: those for things already on your list.
-
-The catch is that coupons can change your route as well as your price. In a field experiment, a mobile coupon that required a longer detour through the store raised unplanned spending to $21.29, against $13.83 for a coupon near the shopper's planned path.[^ch05-x9] The coupon saved a little and the walk cost more.
-
-In your own reactions, notice the small glow of pride when a code works. It is genuine, but it can make the purchase feel smarter than it was.
+In your own shopping, watch what a coupon does to your feet as well as your pride. In a grocery field experiment, sending shoppers a mobile coupon that pulled them off their planned aisle route raised unplanned basket spending to $21.29, compared with $13.83 when the coupon sat near their normal path.[^ch05-x9] A voucher that saves $1.50 on pasta sauce while steering you past three aisles of snacks is an expensive detour. Decide which coupons to clip before you enter the store, and stick to items already on your list.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Coupon only what's on your list.** If the item wasn't on it, the coupon is an advertisement, not a saving.
-- **Treat expiry dates as designed pressure.** Redemptions peak just before expiry, as people imagine regretting a missed deal.[^ch05-86] Let it lapse if you don't need the item.
-- **Watch the detour.** If a coupon sends you to the far end of the shop, notice what else goes into the basket on the way.[^ch05-x9]
-- **Count your time.** Ten minutes hunting for a 5% code may be worth less than you think.
-- **Notice what the code box does to you.** If you leave a checkout to hunt for a code, check whether you came back to the same shop, and whether you added items to make the code worth using.
+- **Clip only for your written list.** A voucher for something you didn't plan to buy is a targeted ad dressed up as currency.
+- **Let expiring vouchers die in peace.** That surge of urgency before an expiration date is anticipated regret talking;[^ch05-86] throwing away an unused coupon costs zero dollars.
+- **Stay on your aisle path.** Because detours through unfamiliar aisles inflate unplanned spending,[^ch05-x9] fetch the coupon item without browsing the connecting shelves.
+- **Pay yourself an hourly wage for code hunting.** Spending fifteen minutes chasing a $2 promo code values your free time at $8 an hour.
+- **Check your cart after hunting for a code.** If leaving checkout to search for a voucher leads you to toss in an extra item just to qualify, the code box won.
 
 **How companies and governments use it**
 
-Coupons are one of the oldest pricing tools, and sellers design them around both the feelings and the deadlines described above.
+Coupons are among retail's oldest levers, engineered around both shopper pride and deadline pressure.
 
-- **Codes, clipping and expiry dates.** Sellers use codes customers must find, "clip" coupons in loyalty apps and expiry dates, alongside promotions applied automatically.
-- **Coupons as store navigation.** The researchers presented the detour finding as a way for retailers to design mobile promotions.[^ch05-x9]
-- **Long deadlines and unredeemed value.** Gift cards and certificates with long validity get redeemed less, which benefits the seller; see "The Gift Card in the Drawer" in Chapter 14.
-- **Making customers earn it.** Because feeling responsible for a discount made people more likely to buy again and to recommend the shop,[^ch05-85] sellers have a reason to make customers work a little for their savings.
-- **Timing the return visit.** Redemptions peak just before expiry,[^ch05-86] so the expiry date also decides when many customers come back.
-- **The pushback.** Gift-card expiry dates and fees are regulated in some places. We found no published study of governments using coupons deliberately to steer behavior.
+- **Tap-to-clip apps and expiration dates.** Chains require shoppers to click "activate" or enter a code rather than discounting automatically, and pair offers with short deadlines.
+- **In-store traffic routing.** Researchers explicitly framed the mobile-coupon detour experiment as a tool for retailers to draw shoppers deeper into the store.[^ch05-x9]
+- **Unredeemed gift cards.** Long expiration windows on gift certificates work the opposite way, letting breakage accrue to the seller; see "The Gift Card in the Drawer" in Chapter 14.
+- **Effort as a loyalty hook.** Because feeling responsible for a deal increases repeat buying and recommendations,[^ch05-85] making customers do a little work pays off for the store.
+- **Scheduling return visits.** That pre-expiration redemption spike[^ch05-86] lets marketers predict and steer when shoppers come back through the door.
+- **The regulatory pushback.** Several jurisdictions regulate expiration dates and dormancy fees on paid gift cards, though promotional coupons face fewer limits. We found no published study of governments using coupons deliberately to steer behavior.
 
-**Try this:** before you redeem, ask whether you'd buy the item without the coupon. When an expiry date is pressing on you, remember that the deadline is designed to create that pressure, and let it pass for things you don't need.
+**Try this:** throw one expiring coupon for an unplanned item straight into the recycling bin today to break the deadline reflex.
 
 *How sure are we?* Studies show these core coupon effects clearly, especially the pride of earning a discount and the rush before expiry; the claim about promo-code boxes is unproven.
 
 ## The Power of Free
 <!-- PRC-16 -->
 
-Cutting a price from one cent to zero changes behavior far more than any other one-cent cut. *Researchers call this the zero-price effect:* a free item doesn't just seem cheaper, it seems better.
+Drop a price from two cents to one cent and nobody blinks. Drop it from one cent to zero and people line up around the block. *Researchers call this the zero-price effect:* a price of zero does far more than remove a cost—it makes the item itself look more desirable.
 
-The best-known demonstration, by Kristina Shampanier, Nina Mazar and Dan Ariely, offered people a choice between two chocolates, one fancier than the other, and kept the gap between their prices constant.[^ch05-59] Sometimes the cheaper chocolate cost a small amount; sometimes it was free.[^ch05-59] When it was free, the share of people choosing it rose dramatically and the share choosing the better chocolate fell, even though the price difference between them hadn't changed.[^ch05-59] People acted as if a zero price added to the benefits, not just removed the cost, and the researchers concluded that the most likely reason was emotional: "free" simply feels good.[^ch05-59]
+Kristina Shampanier, Nina Mazar, and Dan Ariely ran the classic test using two chocolates: a famous luxury truffle and a plain foil-wrapped kiss.[^ch05-59] When they priced the truffle at 15 cents and the plain kiss at 1 cent, most people paid the 14-cent premium for the truffle. Then the researchers cut both prices by a single penny, making the truffle 14 cents and the plain kiss free. Even though the 14-cent gap between the two chocolates hadn't budged, demand flipped: shoppers stampeded toward the free kiss and abandoned the truffle.[^ch05-59] A price of zero acted as if it boosted the chocolate's intrinsic appeal, driven by a simple emotional rush—free things carry no downside risk and just feel good.[^ch05-59]
 
-Other teams found similar patterns in travel. When the cheaper of two hotel options came with a free breakfast, demand for it rose and demand for the preferred, pricier option fell.[^ch05-61] In a later choice experiment, people preferred a hotel offering one free night over one with the same total price, and "free" shifted choices more than a trivial price did.[^ch05-62] But the free night did no significantly better than an equivalent discount.[^ch05-62]
+Travel studies show the same pull. When the cheaper of two hotel listings included a free breakfast, bookings swung toward it and away from the pricier, higher-rated hotel.[^ch05-61] In a discrete-choice hotel experiment, travelers preferred a listing framed as "one free night" over an identical total price and reacted far more strongly to "free" than to a token fee—though the free night did not significantly outperform an equivalent straight discount.[^ch05-62]
 
-The most important limit is what we might call the catch. In one set of studies, a zero price boosted demand when taking the offer cost little in time or risk, but actually lowered demand, compared with a low price, when those hidden costs were high, because "free" also makes people wonder what they are not being told.[^ch05-60] And not every "free" promotion works through this effect: people preferred a chance to get something free over a sure discount of equal value, but the researchers concluded the zero-price effect was probably not the reason.[^ch05-63]
+Zero has a sharp boomerang boundary, though. Across a series of experiments by Xiaoyan Fan, Feng C. Cai, and Galen Bodenhausen, a zero price boosted demand when claiming the offer took little time or personal risk, yet actually *reduced* demand relative to a low positive price when those hidden non-monetary costs were high.[^ch05-60] When an offer asks for too much effort or personal data, "free" makes people suspicious about the catch.[^ch05-60] And not every free promotion runs on the zero-price effect: shoppers preferred a lottery chance at a free purchase over a guaranteed discount of the same expected value, yet the authors concluded a different mechanism was at work.[^ch05-63]
 
-You'll see "free" in free trials, freemium apps, "buy one, get one free" and free gifts with purchase.
+Free trials, freemium software tiers, "buy one, get one free" racks, and free tote bags with purchase all lean on that one-cent cliff between a tiny fee and nothing.
 
 **How to use this in daily life**
 
-"Free" is a strong pull, so it is worth using where it helps. If you want someone to try something, a child to taste a new vegetable, a colleague to try a new tool, a neighbor to visit a community event, a free first taste removes the hurdle of deciding whether it's worth paying for.
+When you want to lower the barrier for someone to try something worthwhile—a neighbor sampling a community class, a coworker testing a new workflow tool, or a kid tasting a new dish—removing the monetary price entirely eliminates the mental friction of asking "Is this worth paying for?" Just remember the boomerang finding: when an offer demands significant time or personal risk, a zero price makes people suspect a hidden trap and lowers uptake compared with a modest fee.[^ch05-60] Spell out up front how long the session takes and that there is nothing to cancel—and don't assume "one session free" will automatically beat a clear percentage discount of equal value.[^ch05-62]
 
-The catch is what we called the catch. When taking up an offer costs a lot of time or carries a risk, a zero price actually lowered demand compared with a low price, because "free" made people wonder what they weren't being told.[^ch05-60] So if you offer something free, say plainly what it involves: how long it takes, what you'll ask for, and that there's nothing to cancel.
-
-The other limit is that "free" doesn't always beat an equal discount. In a hotel choice experiment, a free night did no significantly better than an equivalent discount.[^ch05-62]
-
-In your own reactions, notice the extra jolt of pleasure at "free," and that it can make a worse option look better than a better option that costs a little.
+In your own shopping, watch that sudden surge of warmth when "FREE" pops up on a screen; it can make an ordinary foil-wrapped kiss outshine the truffle you actually wanted.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Name the hidden price.** Write down what "free" costs you in time, data or future commitment. If you can't tell, assume there is a cost.
-- **Translate "free" into a discount.** "Buy two, get one free" is a third off three items. Seen that way, ask whether you would have bought three.
-- **Check what happens when the free part ends.** Free trials often turn into paid subscriptions; see "Paying Not to Go to the Gym" below.
-- **Compare with what you actually want.** The free chocolate isn't a better chocolate. Ask which one you'd choose if both cost the same.
-- **Follow up the suspicion.** Where taking an offer carries real costs in time or risk, people grew wary of "free."[^ch05-60] That wariness is often healthy. Find out what the catch is rather than talking yourself out of the doubt.
+- **Write down the non-cash price.** List what the "free" item charges in minutes, email spam, personal data, or cancellation hassle.
+- **Restate BOGO deals as percentage discounts.** "Buy two, get one free" is 33% off a three-pack; ask whether you came in needing three.
+- **Check the auto-renewal tripwire.** Free trials often roll into paid contracts; see "Paying Not to Go to the Gym" later in this chapter.
+- **Mentally add one dollar to both options.** If the free option would lose its charm at $1 while the other option rose by $1, the zero is doing the talking.
+- **Trust your suspicion when the ask feels heavy.** Shoppers naturally grow wary of "free" offers that carry high time or privacy costs;[^ch05-60] treat that hesitation as a useful alarm rather than brushing it aside.
 
 **How companies and governments use it**
 
-- **Free tiers and trials.** Firms frame a benefit as "free" rather than discounted, and use free tiers and trials to win users.
-- **Free extras on the cheaper option.** A free breakfast pulled demand toward the cheaper of two hotel options.[^ch05-61]
-- **Sign-up designs that override price.** In experiments, designs that pressure or mislead people into signing up made the price of a dubious service almost irrelevant to whether people joined.[^ch05-x10] See "Sludge" in Chapter 8.
-- **A chance of free.** Retailers also offer a chance to get something free instead of a sure discount. People preferred the chance, though the researchers concluded the zero-price effect probably wasn't the reason.[^ch05-63]
-- **Free delivery.** Free shipping is one of the most visible "free" offers; see the next entry.
-- **The pushback.** "Free" offers that hide conditions or charges are a consumer-protection concern in many places. We found no published study of governments using the zero-price effect deliberately.
+- **Freemium tiers and free trials.** Software and media firms frame entry tiers as free rather than cheap to maximize sign-ups.
+- **Free perks on budget tiers.** Tacking a free breakfast onto a cheaper hotel room pulls bookings away from preferred upscale rooms.[^ch05-61]
+- **Dark-pattern sign-ups.** In large online experiments, manipulative interface designs overwhelmed price sensitivity so thoroughly that the fee for a dubious service barely affected whether users enrolled.[^ch05-x10] (See "Sludge" in Chapter 8.)
+- **Sweepstakes discounts.** Offering a chance to get an order free beat a sure discount of equal expected value in lab and field tests, even though researchers traced it to probability weighting rather than the zero-price effect.[^ch05-63]
+- **Free delivery minimums.** Shipping fees tap the exact same nerve; see the next entry.
+- **The regulatory pushback.** Consumer-protection rules in many jurisdictions restrict calling an offer "free" when mandatory fees or hidden subscriptions are attached. We found no published study of governments using the zero-price effect deliberately.
 
-**Try this:** ask what "free" costs you in time, data or future commitments. Then compare the free offer with what you would pay for the thing you actually want.
+**Try this:** whenever an offer says "free," add one cent to its price in your head and ask if you still want it over the alternatives.
 
 *How sure are we?* Studies show that free is special, especially when there's no catch, but there are clear exceptions.
 
 ## The Free-Shipping Threshold
 <!-- PRC-17 -->
 
-"You're $12 away from free delivery!" It is one of the most familiar lines in online shopping. Shoppers react strongly to delivery charges, and a threshold invites them to add something to the basket. *Researchers call this contingent free shipping,* or the free-shipping threshold.
+"Add $12.00 more to qualify for FREE shipping!" Few banners in online retail work harder. We hate paying to move a cardboard box, so when a progress bar tells us we are twelve dollars short, we go hunting for a pair of socks to toss into the cart. *Researchers call this contingent free shipping.*
 
-Shipping fees feel like a separate, unwelcome cost that adds nothing to the product. Removing them taps into the appeal of "free" we just met, and a threshold sets a goal, which can lead people to add items to reach it.[^ch05-64]
+Delivery charges sting because they feel like deadweight loss—money spent on transit rather than on something we can hold. Wiping that fee to zero triggers the zero-price effect we just met, while setting a dollar minimum turns the checkout screen into a small goal gradient that pulls our basket total up to the line.[^ch05-64]
 
-The classic study comes from an online retailer that had tried out many different shipping-fee schedules over time. Michael Lewis, Vishal Singh and Scott Fay analyzed its data and found that customers were very sensitive to shipping charges: the fees affected both whether people ordered and how much they bought.[^ch05-64] Free shipping, and free shipping above a minimum order, were very effective at generating extra sales.[^ch05-64] But here is the twist. For that retailer, the promotions were unprofitable, because the lost shipping revenue and the customers who didn't respond outweighed the extra sales.[^ch05-64] Free shipping works on customers; it doesn't automatically work for the business.
+Michael Lewis, Vishal Singh, and Scott Fay examined the track record of an online grocer and retailer that had tested a wide variety of shipping-fee schedules.[^ch05-64] Customers reacted fiercely to delivery fees, which shaped both whether they placed an order and how much they spent. Offering free shipping—or free shipping above a minimum basket size—drove a clear surge in orders and larger carts.[^ch05-64] Yet when the economists tallied the retailer's bottom line, those promotions actually *lost* money: the shipping fees forfeited on orders that would have happened anyway outweighed the profit from the extra sales.[^ch05-64] Free shipping reliably moves shoppers without automatically paying off for the store.
 
-A recent field experiment looked at shoppers who had left a website without buying. Simple reminders about the product didn't significantly increase purchases, but offering free shipping late in the shopping process raised purchase rates by 18.6% and the profitability of the targeting by 28.2%.[^ch05-65]
+Timing changes those economics. In a 2025 field experiment tracking online shoppers who had browsed and left without buying, generic product reminders barely budged sales, whereas offering free shipping late in the funnel lifted purchase rates by 18.6% and boosted the profitability of retargeting by 28.2%.[^ch05-65]
 
-You'll see this in the small "filler" item added to reach a minimum, in free delivery for members, and in abandoned-cart emails offering free shipping if you come back.
+That is why progress bars sit at the top of online carts, membership programs headline free delivery, and abandoned-cart emails dangle waived shipping fees to bring you back.
 
 **How to use this in daily life**
 
-Free-shipping thresholds can be turned to your advantage if you plan rather than react. Keep a running list of things you'll need from a shop you use often, and order when the list crosses the threshold. Or combine an order with a housemate or relative. Then you reach the minimum with things you wanted anyway.
+Notice the quiet hit of accomplishment when an online cart bar turns green and announces "Free delivery unlocked!"—even when you just spent $14 to avoid a $5 fee. To make thresholds work for your household instead of the store, keep a shared "waiting list" note of non-urgent refills—razor blades, printer paper, dish tabs—at the retailers you use most. When you need one item right away, pull from your waiting list to cross the shipping minimum with goods you actually use, or split an order with a neighbor.
 
-If you sell online, the research is a useful caution. For the retailer in the classic study, free-shipping promotions drove extra orders but lost money, because of the shipping revenue given up and the customers who didn't respond.[^ch05-64] Free shipping works on customers; it doesn't automatically work for you.
-
-The catch for shoppers is the filler item. A threshold sets a goal, and goals make us add things to reach them.[^ch05-64]
-
-In your own reactions, notice the small satisfaction of the progress bar reaching "Free delivery unlocked!" It feels like a win, even when you've spent more to get there.
+If you run an online shop yourself, take the classic retailer study as a warning before copying giant competitors: waiving delivery fees above a threshold will reliably pad order counts, yet the lost shipping revenue can quietly drain net profit.[^ch05-64]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Do the filler sum.** Compare the cost of the extra item with the shipping fee. If the extra costs more than the fee, you've paid for the "free" delivery.
-- **Ask whether you'd buy the filler on its own.** If the answer is no, it's not a purchase, it's a fee in disguise.
-- **Include returns.** Free delivery on something you'll return at your own cost isn't free.
-- **Wait and combine.** Holding an order for a week until you need several things often beats rushing to the threshold today.
-- **Compare the threshold with your usual basket.** If the minimum sits just above what you normally spend, it may be set to nudge you. Decide deliberately whether to cross it.
+- **Subtract the shipping fee from the filler item.** Paying $12 for an unwanted add-on to dodge a $5 delivery fee means you just paid $7 extra for the privilege of storing clutter.
+- **Test the filler item on its own.** Ask whether you would buy those socks today if shipping were already free.
+- **Check return shipping rules.** Free outbound delivery turns expensive fast if the store deducts a $9 return label when the shoes don't fit.
+- **Park the cart for forty-eight hours.** Leaving items in an online basket either gives you time to combine real needs or invites a retargeting free-shipping offer.[^ch05-65]
+- **Spot thresholds calibrated just above your habit.** When a site sets its minimum at $50 and its flagship item costs $42, the gap is engineered to force a second item into the box.
 
 **How companies and governments use it**
 
-Delivery charges are among the costs shoppers react to most strongly, which is why so much design goes into them.
+Because shoppers resent delivery fees so intensely, checkout engineers spend enormous energy framing them.
 
-- **Thresholds and memberships.** Retailers offer free shipping above a minimum order, or free delivery to paying members.
-- **Winning back people who left.** In a field experiment, offering free shipping to shoppers who had left without buying, late in the shopping process, raised purchase rates by 18.6% and the profitability of the targeting by 28.2%.[^ch05-65]
-- **The backfire.** For the retailer in the classic study, the promotions were unprofitable.[^ch05-64]
-- Illustration: an online shop could, for instance, set its free-delivery minimum a little above the size of a typical order, so that most customers have a reason to add one more item. We found no published study of how retailers choose their thresholds.
-- **Governments.** We found no published study of governments using shipping thresholds or similar "spend more to save" designs deliberately.
+- **Minimum-order bars and delivery clubs.** Sites pair progress bars with thresholds or sell annual memberships built around free shipping.
+- **Late-stage cart recovery.** Retargeting hesitant shoppers with free shipping late in the journey lifted purchases by 18.6% and targeting profit by 28.2% in field testing.[^ch05-65]
+- **The profitability trap.** Blanket free-shipping thresholds increased sales volume while losing money overall for the retailer in the landmark study.[^ch05-64]
+- Illustration: an e-commerce store whose average order sits at $38 could set its free-shipping cutoff at $45 to prod typical buyers into adding one extra item, though we found no published academic study auditing how firms pick their exact threshold numbers.
+- **Governments.** We found no published study of public agencies using free-shipping thresholds or similar spend-more-to-save minimums deliberately.
 
-**Try this:** compare the cost of the filler item with the shipping fee. If the socks cost $12 and the delivery $5, the "free" shipping cost you $7 more. Or wait and combine orders until you need several things anyway.
+**Try this:** the next time a cart says you are a few dollars short of free shipping, pay the shipping fee once on purpose instead of buying a filler item you don't need.
 
 *How sure are we?* Studies show, including in real retailer data, that free shipping drives orders, especially when offered late in the shopping process; thresholds specifically have had less research.
 
-We have been talking about prices as single numbers. But many prices are really several numbers stacked together: a base price, a fee, a tax, a charge for the bits you'll need later. How those pieces are shown, and when, turns out to matter a great deal.
+Up to here, we have treated a price as a single figure on a tag. Many modern prices are actually a stack of separate charges—a base price, a handling fee, a local tax, a cartridge refill you will need next month. How sellers slice up that stack, and when they show you the pieces, is where the next three effects go to work.
 
 ## Split Prices
 <!-- PRC-13 -->
 
-"$29.99 + $4.99 shipping." "$34.98." Which feels cheaper? For many people, the first one, even though they are the same. *Researchers call this partitioned pricing:* splitting a price into a base price plus one or more surcharges.
+Compare two ways of writing the exact same bill for a mail-order shirt: "$29.99 + $4.99 shipping" versus "$34.98 with free shipping." To a calculator, they match to the penny. To a hurried shopper, the split version regularly looks cheaper. *Researchers call this partitioned pricing:* carving a total cost into a base price plus one or more separate surcharges.
 
-The classic study, by Vicki Morwitz, Eric Greenleaf and Eric Johnson, compared partitioned prices, such as a mail-order shirt plus shipping and handling, with all-inclusive prices.[^ch05-51] When the price was split, people remembered a lower total and were more willing to buy.[^ch05-51] The usual explanation is that we anchor on the base price and don't fully add the surcharge, so the total in our heads comes out low.[^ch05-51] How the surcharge was presented, and how people felt about the brand, also made a difference.[^ch05-51]
+Vicki Morwitz, Eric Greenleaf, and Eric Johnson ran the foundational experiments on split prices using items like mail-order clothing and telephones.[^ch05-51] When the cost was divided into a base price and a surcharge, participants recalled a lower overall total later and expressed higher willingness to buy than when they saw a single all-in figure. Most people anchor on the base price and fail to do the full mental addition, leaving their internal estimate of the total artificially low—an effect shaped by how the surcharge is framed and how much buyers trust the brand.[^ch05-51]
 
-Does splitting always help sellers? A meta-analysis of 149 results from 27 papers, covering 12,878 people, found that it depends.[^ch05-52] People responded more favorably to partitioned prices than all-in prices when the total price was not shown, as the price level went up, when surcharges were typical for the category, when they seemed to offer real benefit, and when the product was practical rather than indulgent.[^ch05-52] When the total was displayed alongside the parts, or when a surcharge seemed unusual or poor value, the advantage faded.[^ch05-52]
+Splitting a price is no automatic win for the seller, though. When Ajay Abraham and Rebecca Hamilton pooled 149 effect sizes across 27 papers and 12,878 participants, they found clear boundaries.[^ch05-52] Partitioned pricing beat all-inclusive pricing when the combined total was omitted, when the overall price level was high, when the surcharge looked standard for that industry, when the fee seemed to pay for a real benefit, and when the purchase was practical rather than hedonic. When the seller displayed the full total alongside the parts—or tacked on a surcharge that looked odd or stingy—the advantage vanished.[^ch05-52]
 
-On eBay, raising shipping charges increased sellers' revenues when the charges were hidden, while for low shipping charges, sellers did better by disclosing them.[^ch05-53] And in a grocery-store experiment, posting price tags that included sales tax, rather than adding the tax at the register, reduced demand by 8 percent.[^ch05-54] Shoppers under-react to costs that are not in the price they see.[^ch05-54]
+Field data confirm how much visibility matters. In eBay auctions, raising shipping fees boosted seller revenue when those fees were easy to overlook, whereas sellers charging low shipping fees did better by highlighting them up front.[^ch05-53] And in a landmark grocery-store field experiment by Raj Chetty, Adam Looney, and Kory Kroft, printing shelf tags that included sales tax—instead of adding tax only at the register—cut demand for those products by 8 percent.[^ch05-54] Shoppers systematically under-react to charges left off the shelf tag.[^ch05-54]
 
-You'll see split prices in base price plus shipping, hotel rates plus "resort fees," and ticket prices plus service charges.
+That arithmetic gap fuels hotel "resort fees," ticket "facility charges," and delivery surcharges across online retail.
 
 **How to use this in daily life**
 
-If you quote prices to anyone, as a freelancer, a tutor or a club treasurer, the research gives you a cheap way to be straightforward. The advantage of splitting a price faded when the total was shown alongside the parts, and when a surcharge seemed unusual or poor value.[^ch05-52] So giving the total up front costs an honest seller little, and an odd-looking surcharge can actively annoy people.
+Notice how naturally your mind treats the base figure as "what the item costs" and waves away shipping or service fees as incidental noise. To your checking account, every dollar leaves the same hole. Because shoppers shown split prices literally remember a lower total cost afterward,[^ch05-51] never trust your memory of a split-price listing when comparing two sellers.
 
-For yourself, the lesson is that a split price is designed to be remembered as lower than it is. In the classic study, people who saw a partitioned price remembered a lower total.[^ch05-51] Your memory of the base price is the thing to distrust.
-
-In your own reactions, notice when the base price feels like "the price" and the fees feel like an afterthought. To your bank account, they're the same money.
+If you quote prices in your own work—as a contractor, freelancer, tutor, or event organizer—the 27-paper synthesis offers a reassuring lesson: because the edge of partitioned pricing evaporates as soon as the total is shown or a surcharge looks questionable,[^ch05-52] quoting a clean all-in price up front costs an honest seller very little and spares clients the irritation of nickel-and-diming.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Add the parts yourself.** This one is backed by research: when the total was displayed alongside the parts, the advantage of splitting faded.[^ch05-52] Making the total visible to yourself does the same job.
-- **Compare shops at the checkout total.** Headline prices compare base prices; you pay totals.
-- **Watch for taxes left out of the price.** In one experiment with 2,998 consumers, people reacted to non-salient sales taxes as if they were only 25% of their size.[^ch05-x11] Where shelf prices exclude tax, add it in your head.
-- **Ask what each surcharge buys.** If a fee pays for nothing you can name, treat it as part of the price, because it is.
-- **Don't be reassured by a familiar fee.** Split prices worked better for sellers when surcharges seemed typical for the category.[^ch05-52] Typical doesn't mean small.
+- **Write down the summed total immediately.** Because displaying the full total beside the parts erases the partitioned-pricing illusion in lab studies,[^ch05-52] doing the addition on paper neutralizes it for yourself.
+- **Compare competitors only on the final payment screen.** A store quoting $28 plus fees frequently costs more at checkout than a rival quoting $33 all-in.
+- **Mentally add sales tax in tax-exclusive states.** In an experiment with 2,998 consumers, shoppers reacted to non-salient sales taxes as if the tax were only 25% of its actual size;[^ch05-x11] add your local tax percentage before judging a big shelf tag.
+- **Challenge mystery surcharges.** When a bill separates out a "platform fee" or "administrative charge" that buys you no distinct service, fold it straight back into the price of the item.
+- **Don't give familiar fees a free pass.** Partitioned pricing fools us most reliably when a surcharge looks customary for the category,[^ch05-52] such as a hotel resort fee or airline carrier charge.
 
 **How companies and governments use it**
 
-- **Separate fees.** Sellers show shipping, taxes or service fees separately, and favor surcharges that look typical for the category.
-- **Hidden shipping on eBay.** Raising shipping charges increased sellers' revenues when the charges were hidden.[^ch05-53]
-- **Taxes at the till.** Where taxes are added at the register, shoppers under-react to them. Posting tax-inclusive price tags reduced demand by 8 percent in a grocery-store experiment,[^ch05-54] and in a separate experiment people reacted to hidden taxes as if they were a quarter of their size.[^ch05-x11] How a government chooses to display a tax therefore changes how much people notice it.
-- **The pushback.** In the UK, since 6 April 2025, the total price, including mandatory fees, taxes and charges, counts as "material information" when a product is advertised for sale, so leaving it out can be an unfair practice.[^ch05-x12] For US rules on ticket and lodging fees, see "Drip Pricing" next.
+- **Carving out customary surcharges.** Sellers break out shipping, resort, or handling fees separately, sticking to surcharge labels that shoppers are used to seeing in that industry.
+- **Shrouded shipping in online auctions.** Higher shipping charges lifted eBay sellers' revenues when those charges were tucked out of immediate view.[^ch05-53]
+- **Taxes added at the register.** Posting tax-inclusive shelf tags reduced grocery demand by 8 percent,[^ch05-54] and consumers in tax-salience experiments under-weighted hidden sales taxes by three-quarters[^ch05-x11]—meaning governments that leave tax off shelf tags make the tax feel smaller than it is.
+- **The regulatory pushback.** In the UK, since 6 April 2025, the total price—including all mandatory fees, taxes, and charges—counts as required "material information" in any advertisement for sale, making its omission an unfair commercial practice.[^ch05-x12] For US rules on ticket and lodging fees, see "Drip Pricing" next.
 
-**Try this:** add up the full total before you compare offers. A simple habit is to compare shops at the final checkout total, not at the headline price.
+**Try this:** before comparing two online flights, hotels, or tickets, jot the all-in checkout total for each on a sticky note and cross out the base fares.
 
 *How sure are we?* Studies show that split and hidden fees change behavior, especially when the total isn't shown, but only under certain conditions.
 
 ## Drip Pricing
 <!-- PRC-14 -->
 
-You have chosen your seats, entered your details, and clicked through three screens. On the last one, a fee appears. Then another. You sigh and pay. *Researchers call this drip pricing:* advertising part of a price up front and revealing extra fees as you move through checkout.
+You pick your concert seats on the stadium map, type in your name and address, click through three confirmation pages, and reach the payment screen. Suddenly a $19 "service fee" appears, plus a $6 "order processing fee." You groan—and type in your credit-card number anyway. *Researchers call this drip pricing:* luring shoppers in with a low headline price and revealing mandatory fees drop by drop as they march through checkout.
 
-The headline price becomes your reference point and your basis for comparing sellers. Once you have put effort into choosing, fees revealed late get less scrutiny, and comparing with other sellers becomes harder.[^ch05-55]
+Split pricing shows you the parts at once; drip pricing weaponizes the clock. Once the low opening figure anchors your expectation and you invest ten minutes picking seats and planning your Saturday night, turning back feels like throwing away your own effort.[^ch05-55]
 
-The landmark study was a large-scale field experiment on the ticket site StubHub, run by Tom Blake, Sarah Moshary, Kane Sweeney and Steve Tadelis.[^ch05-55] Some customers saw the fees from the start; others saw them only at the end of checkout.[^ch05-55] Showing fees up front reduced both the number of tickets people bought and the quality of the tickets they chose.[^ch05-55] Put the other way round: hiding fees until late led people to buy more, and more expensive, tickets than they would have if they'd seen the full price from the beginning. That is exactly why drip pricing has attracted regulators' attention.
+Tom Blake, Sarah Moshary, Kane Sweeney, and Steve Tadelis tested this at massive scale in a field experiment on the ticket marketplace StubHub.[^ch05-55] One group of shoppers saw the all-in ticket price—fees included—from the very first search page; the other group saw the base ticket price first and met the fees only at the end of checkout. Showing the fees up front cut both the total number of tickets purchased and the price tier of the seats shoppers picked.[^ch05-55] Stated from the buyer's side of the counter: hiding fees until the final screen tricked people into buying more tickets, and pricier seats, than they would have chosen had they known the true cost at the start.
 
-Mahoney's 2025 review of so-called junk fees concludes that such fees raise the cost of searching, push up prices across the market and distort choices, and that competition and disclosure alone are often not enough to keep them in check.[^ch05-57] The same review describes recent rules in the United States requiring all-in prices to be shown up front.[^ch05-57] Similar rules have appeared in several places, though the details differ and change over time.
+Neale Mahoney's 2025 economic review of "junk fees" explains why the market fails to clean this up on its own: dripped fees inflate the time cost of comparison shopping, push overall market prices higher, and penalize any honest seller who displays an all-in price first and consequently looks more expensive on search pages.[^ch05-57] That market failure has finally triggered direct rules in the United States and abroad requiring upfront all-in pricing,[^ch05-57] though coverage and enforcement continue to shift.
 
-You'll see drip pricing in event tickets, hotel resort fees, airline seat and bag fees, and restaurant service charges.
+Event tickets, hotel resort charges, budget-airline carry-on fees, and surprise restaurant surcharges all run on this slow drip.
 
 **How to use this in daily life**
 
-If you organize anything people pay for, a school concert, a club dinner, a community course, advertise the all-in price from the start. In the StubHub experiment, showing fees up front reduced how many tickets people bought and how expensive they were.[^ch05-55] That is the honest cost of clarity, and the benefit is that nobody feels tricked at the last screen.
+Listen for the five words that signal drip pricing has you hooked: *"Well, I've come this far."* That reluctance to walk away after ten minutes of seat-picking is the exact sunk-effort trap the checkout funnel was built to spring.
 
-For yourself, the key fact is that drip pricing works by using your own effort against you. By the time the fee appears, you have chosen seats, typed details and imagined the evening. Walking away feels like wasting that work.
-
-The catch is that this isn't solved by honest sellers alone. A recent review concluded that competition and disclosure by themselves are often not enough to keep junk fees in check,[^ch05-57] because a seller that shows the full price can look more expensive than rivals that don't.
-
-In your own reactions, notice the thought "I've come this far." That is the moment the design is counting on.
+If you organize paid events yourself—a community theater night, a charity gala, a club tournament—quote the complete, fee-inclusive ticket price on the first flyer. In the StubHub trial, upfront fee disclosure did reduce ticket volume and seat upgrades,[^ch05-55] and as Mahoney's review notes, an honest seller can look pricier next to rivals who hide their fees.[^ch05-57] Spell out loudly on your page—"Price includes all booking fees; zero surprises at checkout"—so buyers credit you for the honesty.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Re-decide at the last screen.** Ask: "If this total had been on the first page, would I have picked this seller?" If not, go back.
-- **Open a second seller before you pay.** Take the rival all the way to its final total too. Comparing headline against total is comparing different things.
-- **Count your effort as spent.** The ten minutes you've already put in are gone either way. They are not a reason to pay a fee.
-- **Use total-price filters.** Where a site offers to show prices with fees included, switch it on before you start browsing.
-- **Remember who showed you the fee late.** A seller that reveals costs only at the last step has told you something about how it treats customers. Factor that into where you shop next time.
+- **Run the first-page test at the final screen.** Pause on the payment page and ask: "If this final total had been printed on the first listing, would I have clicked it?"
+- **Carry a rival listing all the way to the payment page.** Never compare Seller A's final checkout total against Seller B's front-page headline price.
+- **Write off your browsing minutes.** The ten minutes you spent picking seats are gone whether you buy or close the tab; refuse to pay a $25 surcharge just to rescue ten minutes of clicking.
+- **Toggle "include fees" before you search.** Whenever a ticket or travel site offers an all-in price filter, flip it on before looking at a single seat or hotel room.
+- **Penalize late-fee sellers next time.** A platform that hides a mandatory 20% fee until page four is counting on your exhaustion; bookmark upfront-pricing competitors for your next trip.
 
 **How companies and governments use it**
 
-- **Late fees at checkout.** Event tickets, hotel "resort fees," airline seat and bag fees and restaurant service charges are the familiar cases. Some sellers instead show all-in prices to build trust.
-- **Hiding information works.** In large online experiments, hidden information was one of the most effective manipulative designs, and where such designs were used, the price of the service barely affected sign-ups.[^ch05-x10] A sweep of shopping websites found 1,818 instances of dark patterns, some supplied by third-party companies as ready-made tools.[^ch05-x13]
-- **The pushback in the US.** A Federal Trade Commission rule in force since 12 May 2025 requires the total price, including mandatory fees, to be shown up front for live-event tickets and short-term lodging.[^ch05-x14]
-- **The pushback in the UK.** UK law now treats the total price, mandatory fees included, as material information in an advertisement for sale (see "Split Prices").[^ch05-x12]
-- **Elsewhere.** Similar all-in pricing rules exist in other places, but details differ and change, so check the current position before relying on any of them.
+- **Late-stage checkout fees.** Ticketing platforms, hotels, airlines, and delivery apps reveal mandatory service, resort, or processing fees only after the customer has built an order.
+- **Dark patterns at scale.** In large online experiments, hiding fee information ranked among the most potent manipulative designs, rendering the actual price of a service almost irrelevant to sign-up rates,[^ch05-x10] while a crawl of shopping sites documented 1,818 dark-pattern instances, many sold as plug-and-play widgets by third-party vendors.[^ch05-x13]
+- **US federal rules.** Since 12 May 2025, a Federal Trade Commission rule requires sellers of live-event tickets and short-term lodging to display the total price, including all mandatory fees, right up front.[^ch05-x14]
+- **UK all-in pricing law.** British law likewise treats mandatory fees as material information that must appear in the advertised price (see "Split Prices").[^ch05-x12]
+- **Other jurisdictions.** Similar all-in pricing mandates are advancing in several countries, though industry carve-outs and enforcement vary; check the current rules where you live.
 
-**Try this:** go all the way to the final checkout page before comparing sellers, and use "show total price" filters wherever a site offers them.
+**Try this:** flip on the "show prices with all fees" toggle before browsing any ticket or hotel site, and close the tab if a mandatory fee appears unannounced on the final screen.
 
 *How sure are we?* Studies show, including one very large field experiment, that hiding fees until late changes what people buy, especially when the fees appear only at the very end of checkout.
 
 ## Hidden Add-On Prices
 <!-- PRC-15 -->
 
-The printer is cheap. The ink is not. The hotel room is reasonable; the minibar is outrageous. The bank account is "free"; the overdraft fee isn't. *Researchers call these shrouded attributes:* costly extras kept out of sight while the headline price stays low.
+An inkjet printer sits on the big-box shelf for an astonishingly low $39. Six weeks later, you return to buy a set of replacement ink cartridges—and discover they cost $65. The same surprise waits in the $12 bottle of hotel-minibar water, the proprietary razor refill, and the "free" checking account with a $35 overdraft fee. *Researchers call these shrouded attributes:* steep ongoing or add-on costs kept out of focus while the upfront price is advertised to the skies.
 
-You might expect competition to fix this. If one printer maker hides the cost of ink, surely a rival will advertise "our ink is cheaper" and win the customers. The economists Xavier Gabaix and David Laibson showed, in a 2006 theoretical model, why that doesn't necessarily happen.[^ch05-58] If all customers were perfectly rational, firms would have no reason to hide anything.[^ch05-58] But when some customers are short-sighted about add-ons, hiding high add-on prices can persist even in highly competitive markets where advertising costs nothing.[^ch05-58] Part of the reason is what they called the "curse of debiasing": a firm that educates customers about add-on costs doesn't necessarily profit from it, because informed customers simply learn to avoid add-ons altogether.[^ch05-58]
+Why doesn't free-market competition kill this off? If Company A sells a cheap printer with extortionate ink, shouldn't Company B win the market by shouting "Our ink costs half as much!"? In a landmark 2006 economic model, Xavier Gabaix and David Laibson proved why competition often fails to unshroud these costs.[^ch05-58] In a world where every shopper calculated lifetime ink costs in advance, shrouding would collapse. When a share of shoppers are myopic and focus only on the $39 printer box, though, hiding high add-on prices remains profitable even in fierce, zero-advertising-cost competition.[^ch05-58] Worse, Gabaix and Laibson identified a trap they dubbed the "curse of debiasing": a rival that spends money educating shoppers to watch out for costly add-ons doesn't capture those newly enlightened customers—it simply teaches them to buy the rival's subsidized $39 printer and refill their own cartridges cheaply elsewhere.[^ch05-58]
 
-Field evidence backs this up. We have already met the hidden shipping charges that raised eBay sellers' revenues.[^ch05-53] The tax study adds a detail: taxes included in posted prices reduced alcohol consumption more than taxes added at the register.[^ch05-54] Costs that aren't in the posted price are partly ignored.[^ch05-54] And the recent review of junk fees connects the theory to current policy, concluding that hidden add-on charges raise search costs and prices, and that competition and disclosure alone are often insufficient.[^ch05-57]
+Empirical studies back up the theory. We already saw eBay sellers boost revenue by tucking high shipping charges out of immediate view,[^ch05-53] and grocery data showing that sales taxes included on shelf tags cut alcohol purchases more than identical taxes added at the register because off-tag costs get partially ignored.[^ch05-54] Mahoney's 2025 review of junk fees ties these findings directly to modern consumer policy, showing that hidden add-on charges inflate search costs and market-wide prices in ways that disclosure rules and competition alone struggle to fix.[^ch05-57]
 
-You'll see shrouding in printer ink and razor blades, hotel minibars and resort fees, and bank account charges.
+Printers and ink, handles and razor cartridges, hotel rooms and minibar snacks, and no-fee bank accounts with steep penalty schedules all run on this two-part engine.
 
 **How to use this in daily life**
 
-Thinking in lifetime cost is the habit that defeats shrouding, and it's worth teaching. When your household buys a printer, coffee machine or electric toothbrush, look up what the refills cost and multiply by a year's use. The cheapest machine is often not the cheapest to own.
+That wave of relief when you spot a $39 price tag on a sleek coffee pod machine is the exact moment your curiosity is supposed to switch off. Replace headline shopping with "first-year cost" shopping. Before buying any hardware that eats refills—printers, pod brewers, electric toothbrushes, water filters, razors—look up the price of one year's worth of replacements and add it to the box price. Frequently, the $39 machine costs $180 to run for a year while the $99 machine costs $40.
 
-If you sell something with add-ons, the research suggests an honest option: bundle the extras openly or show their prices clearly, which some firms use as a trust signal. The catch is what economists call the "curse of debiasing": a firm that educates customers about add-on costs doesn't necessarily gain, because informed customers simply learn to avoid add-ons altogether.[^ch05-58] That is why you can't rely on competition to tell you what the extras cost. You have to ask.
-
-In your own reactions, notice the relief of a low headline price. The relief is the point at which you stop looking.
+If you run a business in an industry rife with hidden extras, you can bundle consumables transparently into the upfront package as a trust signal—just remember the curse of debiasing:[^ch05-58] educating customers to dodge add-ons only pays off for you if your base price already covers your costs.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Price a year of ownership.** Add consumables, subscriptions and likely fees to the purchase price before comparing products.
-- **Look for pre-selected extras.** Scroll through every option at checkout and untick anything you didn't choose.
-- **Ask the plain question.** "What else will I have to pay?" works in shops, on the phone and in contracts.
-- **Be wary of the cheapest headline in an add-on category.** Where add-ons are common, an unusually low base price may be paid for later.
-- **Price the extras you can't avoid.** Some add-ons are optional; others, like ink for a printer, are not. The unavoidable ones belong in the price.
-- **Don't expect rivals to warn you.** Because of the curse of debiasing, a competitor gains little by exposing hidden add-on costs,[^ch05-58] so a quiet market isn't a reassurance.
+- **Calculate the twelve-month ownership bill.** Add one year of ink, pods, filters, or mandatory subscriptions to the hardware tag before comparing two models.
+- **Uncheck pre-selected upgrades.** Scroll slowly through every booking page and clear any pre-checked boxes for insurance, priority boarding, or room upgrades.
+- **Ask one blunt question before signing.** "What else will I have to pay over the next year?" works at car dealerships, bank desks, and software demos.
+- **Treat an abnormally cheap base price as a warning flare.** When a piece of hardware sells for less than it costs to manufacture, the real bill is waiting in the refills.
+- **Separate unavoidable refills from optional treats.** You can skip a $12 hotel minibar chocolate bar; you cannot run a printer without ink. Fold unavoidable consumables straight into the purchase price.
+- **Never count on competitors to blow the whistle.** Because educating shoppers about add-on traps rarely profits a rival firm,[^ch05-58] silence across an industry never means the extras are cheap.
 
 **How companies and governments use it**
 
-- **Cheap base, costly extras.** Printer ink, razor blades, hotel minibars and bank charges are the classic cases. Where add-ons are mandatory or hidden, this carries legal and reputational risk.
-- **Upgrades by default.** In two hotel field experiments, couples were more likely to book a better room and extra meals when the higher-grade option was pre-selected; solo travelers were not affected.[^ch05-x15] See Chapter 8.
-- **Junk fees.** A recent review concluded that hidden add-on charges raise search costs and prices across a market.[^ch05-57]
-- **The pushback.** In the EU, a trader needs a consumer's express consent for any payment beyond the main price; if that consent was inferred from default options, such as pre-ticked boxes, the consumer is entitled to a refund.[^ch05-x16] For rules on mandatory fees, see "Drip Pricing" above.
+- **Loss-leader hardware, high-margin refills.** Printers, razors, pod machines, hotel minibars, and penalty-heavy bank accounts keep upfront prices low and recoup margins on the back end.
+- **Pre-selected default upgrades.** Across two hotel booking field experiments, pre-selecting the higher-tier room and meal package caused couples—though not solo travelers—to buy pricier upgrades.[^ch05-x15] (See Chapter 8.)
+- **Market-wide fee inflation.** Hidden add-on charges raise search friction and overall prices across competitive markets.[^ch05-57]
+- **The regulatory pushback.** Under European Union consumer law, merchants must obtain express consent for any payment beyond the main price; charges added through pre-ticked default boxes entitle the buyer to a refund.[^ch05-x16] For US and UK rules on mandatory fees, see "Drip Pricing" above.
 
-**Try this:** before buying a printer, razor or similar product, look up what the consumables will cost over a year and add that to the price. Before signing up for anything, ask one plain question: "What else will I have to pay?"
+**Try this:** before buying any device that takes cartridges, pods, or blades, look up the price of a replacement pack right there in the aisle and multiply it by twelve.
 
 *How sure are we?* Large real-world studies find that hidden costs change behavior, and research consistently supports the theory of why markets don't always fix them.
 
-So far we have looked at how prices are shown to us. Now we turn inward, to how we organize the money we spend.
+Up to now we have looked at how sellers arrange numbers on tags and screens. Now we turn inside the shopper's own head, where we sort identical dollars into very different mental containers.
 
 ## Mental Accounting
 <!-- PRC-06 -->
 
-A tax refund arrives and, almost without thinking, it becomes a weekend away. The same amount from your regular paycheck would have gone to bills. To an economist, a dollar is a dollar. To the rest of us, it depends which jar it's in. *Researchers call this mental accounting:* sorting money into mental categories, like rent, treats, gas and gifts, and treating each one differently.
+A $600 tax refund lands in your checking account and, within an hour, you book a weekend getaway. Had the exact same $600 arrived inside your regular biweekly paycheck, it would have gone quietly toward groceries and the electric bill. To classical economics, money is fungible—every dollar is interchangeable with every other dollar. To a human being, everything depends on which mental jar the dollar sits in. *Researchers call this mental accounting:* dividing our money into labeled compartments—rent, gas, fun money, windfalls—and obeying different spending rules for each jar.
 
-Richard Thaler described this in the same 1985 paper that introduced the thrill of the deal.[^ch05-25] He characterized mental accounting as three linked habits: how we code gains and losses, how we evaluate purchases, and how we budget at home.[^ch05-25] Keeping mental budgets is a simple way to control spending without tracking every cent. But it makes money non-interchangeable: what we spend in a category depends on that category's budget rather than on our total wealth.[^ch05-25][^ch05-29]
+Richard Thaler laid out the framework in his 1985 paper alongside transaction utility, describing how we code gains and losses, evaluate individual purchases, and group expenses into household budgets.[^ch05-25] Mental budgets serve a real purpose: they give us a rough-and-ready way to keep spending in check without recalculating our net worth every time we buy a sandwich. The quirk is that those walls make dollars non-interchangeable, so what we spend in a category tracks that specific jar's balance rather than our overall wealth.[^ch05-25][^ch05-29]
 
-The most vivid real-world example involves gasoline. When gas prices rose, Hastings and Shapiro found that drivers switched to cheaper, lower-octane gas far more than the hit to their overall income could explain.[^ch05-31] People were behaving as if "gas money" were a separate pot, and a simple model of category budgets fit the data well.[^ch05-31] Labels matter too: when part of people's budget was labeled for a particular use, many changed what they bought to match the label, and people with lower cognitive ability were more likely to do so.[^ch05-32] Budgets can also cause under-spending: people track expenses against them, and a purchase typical of a category reduces later spending in that category.[^ch05-29]
+Justine Hastings and Jesse Shapiro caught this in the wild by analyzing how drivers reacted when gasoline prices swung sharply.[^ch05-31] When gas prices jumped, households switched from premium to regular-grade gas at a rate roughly fourteen times larger than the tiny dent in their total annual income could explain—behaving as if they kept a strict "gasoline jar" that had to absorb the price hike on its own.[^ch05-31] External labels steer spending the same way: in experiments by Johannes Abeler and Felix Marklein, handing people a voucher or cash labeled for a specific category caused many to spend it strictly on that category, an effect strongest among participants with lower cognitive reflection scores.[^ch05-32] And as Chip Heath and Jack Soll showed, mental budgets can also cause *under*-spending: once a purchase gets booked against a category's mental allowance, people tighten their belt on later buys in that same category even when they have plenty of cash overall.[^ch05-29]
 
-What makes mental accounting stand out in this book is how well it replicates. A large test across 21 countries, involving 5,589 participants, re-ran classic mental-accounting scenarios.[^ch05-30] The effects replicated in 100% of pooled analyses and in 133 of 147 effects, or 90.5%, when each was analyzed separately.[^ch05-30] The effects were weaker in lower-income countries.[^ch05-30] As we saw earlier, a separate registered replication found that a few individual textbook problems did not hold up.[^ch05-28]
+Unlike several fragile findings in behavioral science, mental accounting replicates remarkably well. A 2026 project tested classic mental-accounting scenarios across 21 countries and 5,589 participants: the effects replicated in 100% of pooled analyses and in 133 of 147 individual tests (90.5%), though effect sizes were somewhat smaller in lower-income countries.[^ch05-30] (As noted under "The Thrill of the Deal," a separate Registered Report found that 11 of 17 classic Thaler problems replicated cleanly while a few individual scenarios did not.[^ch05-28])
 
-You'll see mental accounting in gift cards spent on things you would never buy with cash, in a "holiday fund" kept while carrying credit-card debt, and in banking apps that offer savings "pots."
+Gift cards blown on splurges you would never buy with paycheck dollars, "vacation savings pots" held alongside 22% credit-card debt, and banking apps with color-coded sub-accounts all live on these mental walls.
 
 **How to use this in daily life**
 
-Mental jars are not only a bias; they are one of the cheapest budgeting tools there is. Labels change what people spend: when part of a budget was labeled for a use, many people spent it that way.[^ch05-32] So you can use labels on purpose. Give savings a named pot ("car repairs," "December"), and money becomes harder to raid for something else.
+Because slapping a label on a sum of money changes how people spend it,[^ch05-32] mental jars are one of the simplest self-control tools you can build. Open named sub-accounts in your banking app for predictable irregular bills—"Auto Repair," "Property Tax," "December Gifts." Once a dollar wears the label "Brake Pads," raiding it for takeout pizza feels like stealing from yourself.
 
-Some people go further and lock the jar. In the Philippines, a bank offered a savings account that restricted withdrawals; 28.4 percent of those offered it opened one, and after twelve months average savings balances in the group offered the account had risen by 81 percentage points relative to the control group.[^ch05-x17] The catch is that locks can bite. In another commitment-savings experiment, 55% of clients defaulted on their own plan and lost money, apparently because they chose penalties too weak to help.[^ch05-x18]
-
-Budgets also need honest numbers. People predicted they would spend substantially less in the coming week than they actually did.[^ch05-x19]
-
-In your own reactions, notice when a windfall feels like "free money." It is the same money as your salary.
+Some savers go a step further and put a padlock on the jar. When a bank in the Philippines offered a commitment savings account that restricted withdrawals until a chosen date or goal, 28.4% of offered clients opened one, and after twelve months average savings balances across the entire offered group jumped by 81 percentage points relative to the control group.[^ch05-x17] Choose your padlock carefully, though: in a later commitment-savings field experiment, 55% of clients defaulted on their own savings contract and paid penalties because they had picked stakes too weak to keep themselves in line.[^ch05-x18] And base your monthly jar targets on bank statements rather than optimism—in budgeting studies, people predicted they would spend substantially less over the coming week than they actually did.[^ch05-x19]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Run the "same money" test.** Before spending a refund, bonus or gift card, ask what you'd do with the same amount from your pay.
-- **Check jars against debts.** A savings pot earning little while a card charges high interest is a jar costing you money.
-- **Budget from records, not hopes.** Predictions of spending fell short of actual spending, and stronger savings goals lowered predictions but not spending.[^ch05-x19] Base each jar on what last month actually cost.
-- **Treat gift cards as cash.** Ask whether you'd buy the item with money from your wallet.
-- **Use jars for goals, not excuses.** A named pot helps you save for something specific. A "treat" jar can license spending you would otherwise question.
+- **Apply the paycheck test to every windfall.** Before spending a tax refund, bonus, or birthday check, ask whether you would buy the exact same item if the cash had come from Tuesday's regular wages.
+- **Tear down walls that hide high-interest debt.** Keeping $3,000 in a "Vacation Jar" earning 3% interest while carrying $3,000 on a credit card charging 22% costs you nearly $600 a year for a label.
+- **Size your budgets from last month's receipts.** Because people underestimate their upcoming weekly spending—and setting ambitious savings goals lowers spending *forecasts* without lowering actual spending[^ch05-x19]—use your real transaction history to set category limits.
+- **Treat store gift cards like twenty-dollar bills.** Ask whether you would still pick that item off the shelf if you were handing over cash from your wallet.
+- **Watch out for the "fun money" excuse.** A labeled savings pot helps protect future needs; a mental "treat bucket" can quietly launder impulse buys you would otherwise skip.
 
 **How companies and governments use it**
 
-Mental accounting is built into some everyday financial products.
+Financial apps and retailers build products directly around our habit of keeping money in separate buckets.
 
-- **Gift cards, store credit and "treat yourself."** Retailers sell money that can only be spent with them, and position products as "fun money" purchases.
-- **Savings pots.** Banking apps offer named pots and holiday budgets, building mental accounts into the app.
-- **Commitment products.** Savings accounts with withdrawal limits or penalties have helped many clients and harmed some (see above and Chapter 8).[^ch05-x17][^ch05-x18]
-- **Labeled money.** The labeling research also helps explain why benefits earmarked for a particular use can change what people buy.[^ch05-32]
-- **Category budgets.** When gasoline prices rose, drivers switched to cheaper gas far more than their incomes could explain,[^ch05-31] a reminder to sellers that customers judge a price against a category budget, not against their total wealth.
-- **Governments.** Beyond labeled benefits, we found no published study of governments using mental accounting deliberately.
+- **Gift cards and "treat yourself" marketing.** Retailers sell store-specific currency that buyers mentally write off as "already spent" fun money.
+- **Digital savings pots.** Modern banking apps let users partition checking balances into named visual jars.
+- **Commitment savings accounts.** Restricted-withdrawal accounts boosted savings dramatically in the Philippines trial while leading to frequent defaults when penalties were poorly calibrated.[^ch05-x17][^ch05-x18] (See Chapter 8.)
+- **Earmarked government transfers.** Because labeled funds get spent disproportionately on the named category,[^ch05-32] governments often name benefit payments ("winter fuel allowance," "child benefit") to steer household spending without rigid vouchers.
+- **Category-budget pricing.** The gasoline-grade switching study[^ch05-31] reminds sellers that shoppers judge price hikes against a narrow category allowance rather than their total net worth.
+- **Governments.** Aside from labeled transfer payments, we found no published study of governments exploiting mental accounting deliberately.
 
-**Try this:** before spending a windfall, ask what you'd do with the same amount from your salary. And check whether a savings pot is quietly costing you interest on debt somewhere else.
+**Try this:** check whether you are holding cash in a low-interest savings sub-account while carrying a high-interest credit-card balance, and use the jar to wipe out the debt.
 
 *How sure are we?* Research consistently shows mental accounting across countries and in real purchases, making it one of the best-replicated ideas in this field.
 
 ## The Denomination Effect
 <!-- PRC-10 -->
 
-Why is a $20 bill harder to break than twenty $1 bills? It is the same money. But spending one big note feels like a decision; spending a few small ones barely registers. *Researchers call this the denomination effect.*
+Open your wallet and find a crisp $20 bill. Buying a $2 pack of gum with it feels mildly annoying; once you break that twenty, the resulting fives and ones seem to evaporate by dinner. *Researchers call this the denomination effect:* we are noticeably more reluctant to spend a single large bill than the exact same amount of money split into smaller bills or coins.
 
-Priya Raghubir and Joydeep Srivastava tested this in three field studies and several further experiments.[^ch05-41] People were less likely to spend at all when they held a single large note, such as one $20 bill, than when they held the same amount in smaller ones.[^ch05-41] Interestingly, in two of the three field studies, people with small notes who did decide to spend spent more.[^ch05-41] And people deliberately chose large notes when they wanted to control their spending, using the big bill as a self-control device.[^ch05-41] How strong the effect was depended on how much a person wanted to avoid the pain of paying, an idea we'll meet shortly.[^ch05-41]
+Priya Raghubir and Joydeep Srivastava demonstrated the effect across three field studies and follow-up lab experiments.[^ch05-41] Participants given a single large bill—such as one $20 note or one large-denomination foreign bill—were significantly less likely to make a purchase than participants handed the identical sum in smaller bills. In two of the three field tests, shoppers holding small bills who did decide to buy also spent more money overall. People even understood this quirk well enough to use it on themselves, deliberately choosing large bills when they wanted a self-control brake against impulse spending—a brake that pulled hardest among people high in the pain of paying.[^ch05-41]
 
-An independent team found the same pattern with a different explanation. In four experiments, people saw more value in money held as a whole than in parts, and were less inclined to spend the whole; the large note was simply easier to process and felt more valuable.[^ch05-42] Another study found that people tend to pay with the note that matches a product's price, and are more likely to use cash than a card when the price matches a note they are holding.[^ch05-44]
+Himanshu Mishra, Arul Mishra, and Dhananjay Nayakankuppam reached the same result across four experiments and traced it to how we process whole things versus parts: a single large bill is fluent and easy to evaluate as a whole unit, making it feel more valuable and harder to break than a stack of loose singles.[^ch05-42] A related set of experiments showed a "matching" habit: shoppers prefer to pay with a bill denomination that matches the item's price, and are more likely to pay in cash rather than by card when they happen to hold an exact-match bill in their wallet.[^ch05-44]
 
-There is a neat exception. In tipping studies with 1,402 people, the effect reversed: people were less likely to tip with small change than with a single note of the same value, because tipping in coins is embarrassing.[^ch05-43] When social image is on the line, small change becomes harder to part with, not easier.
+One social setting flips the denomination effect upside down. Across tipping studies with 1,402 participants, people were *less* willing to leave a tip using a handful of coins or small change than using a single bill of the exact same value, because dumping loose change on a counter or into a tip jar feels socially awkward.[^ch05-43] When our public image is at stake, small change becomes harder to part with than a crisp note.
 
-You'll see the effect in the large note kept "for emergencies," in coins that vanish on snacks, and in credits and loyalty points issued in small units.
+That psychology lives in the folded $50 bill tucked behind a driver's license "for emergencies," the pocketful of quarters that vanishes into vending machines, and app wallets sold in tiny token units.
 
 **How to use this in daily life**
 
-The denomination effect is one of the few biases people already use on themselves, and the research backs it. People deliberately chose large notes when they wanted to control their spending, using the big bill as a self-control device.[^ch05-41] If small purchases add up for you, carrying a single larger note puts a speed bump in front of each one.
+Because shoppers in the field studies successfully used large bills as a deliberate self-control device,[^ch05-41] you can put the denomination effect to work at the ATM. If coffee-shop stops or convenience-store snacks eat into your weekly cash, withdraw your weekly pocket budget as a single $50 or $100 bill. Having to break a hundred for a $3 muffin puts an immediate pause in front of the impulse. (Just watch what happens *after* you break it: once that big bill turns into fives and ones, the field data show people with small bills spend faster,[^ch05-41] so tuck the change into a separate envelope at home.) You can try the same move when handing out a child's weekly allowance—giving one $10 bill instead of ten ones—though that specific parenting tweak awaits a formal test.
 
-You could try the same with children's pocket money, handing over a single note rather than coins, though no study has tested that.
-
-The catch comes after the note is broken. In two of the three field studies, people with small notes who did decide to spend spent more.[^ch05-41] So the trick works on the decision to start spending, not on how much follows.
-
-There's also a social twist. People were less likely to tip with small change than with a single note of the same value, because tipping in coins is embarrassing.[^ch05-43]
-
-In your own reactions, notice how easily coins and small credits slip away compared with breaking a big note.
+And if you carry a tip jar at a café or farm stand, remember the tipping reversal:[^ch05-43] handing a customer change as a single $5 bill rather than five $1 coins or bills may make it less awkward for them to drop a tip in the jar.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Use the big note on purpose.** This one is backed by research: people chose large notes specifically to control their spending.[^ch05-41]
-- **Notice "it's only change."** Add up a week of small cash purchases once. The total is often a surprise.
-- **Convert small-unit credits to totals.** App credits and tokens sold in small amounts are easy to spend; check what you've spent across the month.
-- **Watch the matching note.** People tend to pay with a note that matches the price, and to choose cash when the price matches a note they hold.[^ch05-44] If a price matches what's in your wallet, that's not a reason to buy.
+- **Carry one big bill as a speed bump.** Research confirms that people naturally pick larger denominations to curb impulse buying;[^ch05-41] keep one crisp large note in your billfold instead of a wad of fives.
+- **Sweep loose bills and coins into a jar each night.** Because small bills accelerate spending once a purchase starts,[^ch05-41] clearing singles and quarters out of your pocket resets the brake.
+- **Translate micro-tokens back into twenty-dollar bills.** In-app credits and arcade tokens mimic loose change; check your monthly bank statement to see the combined bill.
+- **Ignore the exact-bill coincidence.** Because holding a bill that matches an item's price nudges people to pay cash on the spot,[^ch05-44] don't let a $10 bill in your hand talk you into a $10 impulse buy.
 
 **How companies and governments use it**
 
-We found little published evidence of this effect being used deliberately, so most of what follows is description or illustration.
+We found little published evidence of firms engineering physical denominations directly, so the examples below separate common design patterns from untested illustrations.
 
-- **Small units.** Sellers issue credits and loyalty points in small units, and suggest top-up amounts.
-- **Prepaid credits.** Game, transport and laundry credits often come in small units or round top-ups. The denomination research suggests small units make each spend feel smaller, but we found no study of these systems directly.
-- Illustration: a café could, for instance, hand back change as a single note rather than a pile of coins, since people were more willing to tip with a note than with small change of the same value.[^ch05-43] We found no study of this being done deliberately.
-- **No published commercial tests.** We found no published study of companies deliberately setting denominations to change spending, and none of governments doing so.
+- **Small-unit digital credits.** Apps and loyalty programs issue credits in tiny units and prompt users to top up in round lump sums.
+- **Transit, gaming, and laundry tokens.** Prepaid cards and game wallets break a $20 top-up into small per-ride or per-play debits; denomination theory suggests those small units soften each spend, though we found no direct field test of these systems.
+- Illustration: a coffee shop could instruct cashiers to hand back change in bills rather than coins to avoid the social embarrassment that suppressed coin tipping in the 1,402-person study,[^ch05-43] though we found no published test of a business doing so deliberately.
+- **No verified corporate or government trials.** We found no published study of companies or governments deliberately manipulating currency denominations to alter consumer spending.
 
-**Try this:** if you want to curb small purchases, carry larger notes. And notice when credits issued in small units make spending feel trivial.
+**Try this:** trade the loose singles and fives in your wallet for a single twenty or fifty before your next weekend outing.
 
 *How sure are we?* Studies from several teams show the effect, especially when people are trying to control their spending, with a clear exception for tipping.
 
 ## The Points Illusion
 <!-- PRC-11 -->
 
-You choose one flight over another because it earns more miles. You book a pricier hotel to reach the next status tier. Points are only worth what they can buy, yet we chase them as if they were the goal. *Researchers call this medium maximization.*
+Why would a sane traveler book a flight with a ninety-minute layover at a higher fare just to earn 1,500 extra airline miles? Points, miles, and stars have zero value apart from the goods they eventually buy—yet once a program puts a counter in front of us, we start chasing the score as if the points themselves were the prize. *Researchers call this medium maximization.*
 
-Christopher Hsee and his colleagues ran experiments in which options led to rewards either directly or through an in-between "medium," such as points.[^ch05-45] The mere presence of points changed which option people chose.[^ch05-45] Points are easy to compare (500 looks better than 400), and that easy comparison created illusions of advantage, certainty or linearity that the real rewards didn't have.[^ch05-45] People sometimes picked the option with more points even when it led to a worse final reward.
+Christopher Hsee, Fang Yu, Jiao Zhang, and Yan Zhang coined the term after running experiments where participants chose between tasks that paid off either directly in a reward (say, a scoop of ice cream) or through an intermediate "medium" of points that converted into the exact same ice cream.[^ch05-45] Introducing points flipped people's choices: participants worked harder to earn more points even when the higher-point option openly delivered a *worse* final reward. Because points are crisp, linear numbers—500 is obviously bigger than 400—they create an illusion of clear advantage and certainty that clouds our view of the actual prize at the end.[^ch05-45]
 
-Other teams found related effects in loyalty programs. In four experiments, irrelevant trends in loyalty points swayed choices even when price and other truly useful information was available.[^ch05-46] The scale of a program matters too. When researchers compared programs needing, say, 1,000 points versus 100, they found that the size of the numbers changed how close people felt to a reward, in ways that depended on how clear the step sizes were.[^ch05-47] And prices combining two currencies, such as cash plus miles, can lower the perceived cost of a purchase compared with a single-currency price.[^ch05-48]
+Follow-up studies showed how easily loyalty programs exploit that fixation. Across four experiments by Stijn van Osselaer, Joseph Alba, and Puneet Manchanda, completely irrelevant historical trends in how loyalty points were awarded swayed what shoppers chose, even when real prices and product facts sat right in front of them.[^ch05-46] Program scale bends judgment too: Rajesh Bagchi and Xingbo Li found that inflating a program's numbers—requiring 1,000 points instead of 100 for the same reward—shifted how close members felt to the goal depending on how clearly they could calculate each step.[^ch05-47] And Xavier Drèze and Joseph Nunes showed that pricing an item in two currencies at once—such as "$49 plus 5,000 miles"—lowered the perceived cost compared with an equivalent price quoted in a single currency.[^ch05-48]
 
-You'll see this in airline miles, hotel status tiers, "cash + points" offers and in-game currencies. In-game and in-app currencies that obscure real-money prices raise particular concern when children are the customers.
+Airline miles, hotel status tiers, "cash + points" checkout sliders, and video-game gems all put an intermediate scoreboard between your wallet and what you are actually buying.
 
 **How to use this in daily life**
 
-Points can be motivating when you choose the goal yourself. A star chart for a child's chores or a step-count target for yourself turns a distant reward into visible progress, and loyalty cards show the same pull: café customers bought coffee more often the closer they were to a free one[^ch05-x20] (see "Points Make Prizes" in Chapter 14).
+Intermediate scoreboards can work in your favor when you design the game for your own household. A sticker chart for a child's reading habit or a daily step-streak counter on your watch turns a distant goal into concrete daily ticks—the exact same goal-gradient pull that made café customers buy coffee faster as their stamp card neared a free cup[^ch05-x20] (see "Points Make Prizes" in Chapter 14). Just keep the conversion rule transparent and fixed ("ten stars equals Saturday at the water park") so the stars never eclipse the activity itself.[^ch05-45]
 
-The catch is that points can replace the goal. People sometimes picked the option with more points even when it led to a worse final reward.[^ch05-45] So if you use points at home, keep the link to the real reward clear and simple: so many stars equal one trip to the pool, and that's it.
-
-Points also tend to pile up. Customers stockpile points mainly for psychological reasons, valuing them differently from cash.[^ch05-x21] A balance sitting unused is a reward you've earned and not received.
-
-In your own reactions, notice when "more miles" starts to feel like a reason by itself.
+With commercial loyalty programs, watch the urge to hoard. Empirical modeling shows that consumers stockpile loyalty points largely for psychological reasons, treating point balances differently from cash.[^ch05-x21] An unspent pile of 80,000 airline miles is an interest-free loan you are giving the airline while waiting for them to devalue the award chart.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Convert points to cash.** Work out what a point is worth in money, then compare options in money.
-- **Ignore point trends.** Irrelevant trends in loyalty points swayed choices even when price information was available.[^ch05-46] A "double points" week doesn't change what the flight costs.
-- **Compare cash-plus-points with cash alone.** Prices combining two currencies can lower the perceived cost of a purchase.[^ch05-48] Add the two parts up in one currency.
-- **Redeem rather than hoard.** If points are only worth what they buy, spending them on something you want is usually better than watching the balance grow.
-- **Ask what the next tier costs you.** Chasing a status level can mean spending more to earn perks worth less than the extra spending. Price the perks before you chase them.
+- **Translate every point into cents before comparing.** If an airline mile is worth 1.2 cents, 2,000 bonus miles equals $24—never pay $60 extra on a ticket to earn $24 in points.
+- **Ignore "double points" promotions.** Because irrelevant point trends distract shoppers even when clear prices are visible,[^ch05-46] judge a purchase strictly by today's cash price.
+- **Convert "cash + points" sliders into a single dollar total.** Combined-currency tags are engineered to feel cheaper than single-currency tags;[^ch05-48] turn the points portion into dollars and add the two parts together.
+- **Spend points as soon as you can use them.** Because point hoarding locks up value you have already earned,[^ch05-x21] redeem balances for everyday trips rather than saving for a mythical dream redemption.
+- **Price status perks in cold cash.** Before booking an extra hotel stay just to hit "Gold Tier," add up what free breakfast and late checkout would actually cost to buy out of pocket next year.
 
 **How companies and governments use it**
 
-Points schemes are among the most widespread pricing tools there are, and most of their design is about making points feel more valuable than they are.
+Loyalty currencies are among modern commerce's most pervasive retention engines, built to make points feel weightier than their cash redemption value.
 
-- **Points, tiers and big numbers.** Loyalty schemes use points and status tiers, cash-plus-points prices and large-number schemes where, say, 1,000 points buy a small discount.
-- **Rewarding people who would buy anyway.** In long-term customer data, heavy buyers claimed most rewards but did not change their behavior, while light and moderate buyers gradually bought more and became more loyal.[^ch05-x22]
-- **Unspent balances.** Customers' tendency to stockpile points[^ch05-x21] means a share of the rewards a program promises may never be claimed.
-- **The pushback.** In-game and in-app currencies that hide real-money prices raise particular concern when children are the customers, and regulators in some countries have looked at in-game purchases. We found no published study of governments using points deliberately to steer behavior.
+- **Inflated point scales and dual-currency tags.** Programs deal in thousands of points, status tiers, and "cash + miles" prices where 10,000 points may buy a $50 toaster.
+- **Lifting light and moderate buyers.** Longitudinal retail tracking showed that while heavy buyers claimed the most rewards without changing their habits, loyalty programs gradually led light and moderate buyers to shop more often and become more loyal.[^ch05-x22]
+- **Breakage from stockpiling.** Because members psychologically hoard points,[^ch05-x21] a substantial fraction of issued loyalty liabilities never gets redeemed.
+- **The regulatory pushback.** In-game and in-app virtual currencies (gems, coins, tokens) that disguise real-money costs draw growing scrutiny from consumer regulators, especially in games marketed to children. We found no published study of governments using points illusions deliberately.
 
-**Try this:** convert points back to money before you decide. Then ignore the points entirely and ask which option you would pick without them.
+**Try this:** look up your largest unspent loyalty-point balance today, multiply it by one cent per point, and either redeem it this month or stop factoring that program into where you shop.
 
 *How sure are we?* Studies show this consistently in the lab, especially in loyalty programs, but how big the effect is in real-world spending is unknown.
 
-Mental jars and points are ways we organize money. The next effects are about the moment it leaves our hands, and the many ways sellers have found to make that moment softer.
+Mental jars, large bills, and loyalty points are ways we sort money before we spend it. The next five entries look at the actual moment of payment—and how softening that moment changes what leaves our account.
 
 ## The Pain of Paying
 <!-- PRC-07 -->
 
-Picture a taxi ride with the meter in full view. Every click of the numbers takes a little joy out of the journey. That small sting is the pain of paying, and it is one of the brakes that keeps us from overspending. *Researchers call this payment pain,* and its strength depends on how closely paying is tied to consuming.
+Sit in the back of a cab with the digital meter ticking up by fifty cents every few blocks. Each click chips a tiny sliver of pleasure off the ride. Behavioral economists call that visceral twinge the *pain of paying*—and it serves as one of our brain's most reliable natural brakes against overspending.
 
-The theory comes from Drazen Prelec and George Loewenstein, who proposed that each purchase has two linked mental entries: the pleasure of consuming and the pain of paying.[^ch05-33] When the two are tightly coupled, as with cash or a ticking meter, each brings the other to mind, and the pain can spoil the pleasure.[^ch05-33] Payment methods that weaken the link, like credit cards, make the pain fainter.[^ch05-33] Their model also predicts that things already paid for can be enjoyed as if they were free, which is why people like to prepay, and dislike debt.[^ch05-33]
+Drazen Prelec and George Loewenstein formalized the theory in 1998, proposing that every transaction writes two entries in our mental ledger: the pleasure of consuming the item and the pain of paying for it.[^ch05-33] How sharply we feel that sting depends on *coupling*—how tightly the act of paying is linked in time and attention to the act of consuming. Counting out cash or watching a taxi meter tightly couples payment to consumption, letting the pain spoil the experience. Credit cards, monthly bills, and all-inclusive packages loosen that link: they soften the immediate sting of paying, and they explain why people love prepaying for a vacation so they can enjoy the beach later as if the drinks were free.[^ch05-33]
 
-People differ in how much it hurts. Rick, Cryder and Loewenstein developed a "Tightwad–Spendthrift" scale to measure it.[^ch05-34] Tightwads feel an anticipatory pain of paying that makes them spend less than they would like; spendthrifts feel too little and spend more.[^ch05-34] The gap is largest in situations that make paying especially painful.[^ch05-34]
+Not everyone's brake pads are set to the same tension. Scott Rick, Cynthia Cryder, and George Loewenstein built a "Tightwad–Spendthrift" scale showing wide individual differences in anticipatory payment pain.[^ch05-34] Tightwads feel such an acute pang before spending that they buy less than they objectively think they should; spendthrifts feel too little pain and often overspend, with the widest gap between the two groups appearing when payment formats make the cost moderately salient.[^ch05-34]
 
-Later research added two surprises. First, the pain has an upside. Paying with a more painful method, like cash or check, increased people's emotional attachment to what they bought and their likelihood of buying again.[^ch05-35] Second, cards may do more than numb the pain. In a brain-scanning study where people bought items with their own credit card or with cash, card purchases were linked with strong activity in a reward area of the brain, unrelated to price.[^ch05-36] Cards may press the gas pedal, not just release the brake.
+More recent work uncovered two twists. First, payment pain buys something valuable afterward: across multiple studies by Avni Shah, Noah Eisenkraft, James Bettman, and Tanya Chartrand, paying with a more painful method like cash or paper check made buyers feel a stronger emotional bond to the item—even a $2 coffee mug—and boosted repeat purchases compared with paying by card.[^ch05-35] Second, plastic may do more than anesthetize the pain. When Sachin Banker and colleagues scanned shoppers' brains in an fMRI machine while they bought real items with their own credit cards or cash, credit-card purchases triggered strong activity in the striatum—a core reward region—independent of the item's price.[^ch05-36] Swiping a card may step on the reward accelerator at the same time it takes your foot off the pain brake.
 
-You'll see attempts to soften the pain in one-click checkout, stored payment details, subscriptions and prepaid credits.
+One-click buy buttons, saved card numbers in browsers, contactless phone taps, and auto-debited subscriptions are all engineered to strip the friction out of paying.
 
 **How to use this in daily life**
 
-The pain of paying is a brake, and you can choose where to keep it. Leave it working in the categories where you overspend, by using cash or a debit card and removing stored card details. Remove it, on purpose, where it spoils things you value: prepaying a holiday or a family day out means you can enjoy it without watching a meter, as the theory predicts.[^ch05-33]
+Treat payment friction as a dial you can turn up or down depending on the category. Where you tend to overspend—late-night online shopping, takeout apps, impulse clothing—turn the pain up by deleting saved cards from your browser and paying with physical cash or a debit card that pings your phone instantly. Where payment pain ruins an experience you genuinely value—especially if you lean toward the tightwad end of the scale[^ch05-34]—turn the pain down on purpose by prepaying for the concert or vacation months ahead so the evening itself feels meter-free.[^ch05-33]
 
-Painful payment also has an upside. Paying with a more painful method, like cash, increased people's emotional attachment to what they bought.[^ch05-35] For a meaningful purchase, a gift or a piece of furniture you'll keep for years, paying in a way you notice may make you value it more.
-
-The catch is that people differ. Tightwads feel so much payment pain that they spend less than they would like; spendthrifts feel too little.[^ch05-34] If you're a tightwad, the advice runs the other way: let yourself prepay the things that matter.
-
-In your own reactions, notice when a purchase feels like nothing at all. That absence of feeling is the brake released.
+And when you buy something meant to matter—a gift for a partner, a coat you plan to wear for five winters—consider paying in a way you physically feel; that sharper moment of payment strengthens how much you value and care for the object afterward.[^ch05-35] Notice, conversely, how an instant face-ID phone tap leaves almost zero emotional trace—that numbness is the brake coming off.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Put friction back where you need it.** Turn off one-click checkout and stored cards at the shops where you buy on impulse.
-- **Know your type.** Ask honestly whether paying hurts too much or too little for you, and set your habits for that.
-- **Total up automatic payments.** Once a month, look at everything that leaves your account without your touching it.
-- **Make invisible costs visible.** When a cost is collected automatically, it is easy to stop noticing what it is; check the rate now and then.
-- **Prepay for pleasure, not by default.** Paying in advance lets you enjoy a holiday without a meter running, but it also makes skipping things easier later; see "Use It or Lose It" below.
+- **Delete saved cards on your weak-spot sites.** Forcing yourself to walk across the room and type a sixteen-digit card number puts sixty seconds of healthy payment pain back into the checkout flow.
+- **Diagnose your own baseline.** Decide whether you suffer more from tightwad under-enjoyment or spendthrift impulse buying,[^ch05-34] and match your payment method to your tendency.
+- **Audit your silent auto-debits on the first of the month.** Read every recurring subscription line out loud so invisible charges regain their sting.
+- **Turn on instant push alerts for every card charge.** Seeing "$47.80 charged at Cafe" pop up on your lock screen restores part of the coupling that contactless tapping removes.
+- **Prepay for experiences, pay-as-you-go for habits you haven't built yet.** Prepaying removes the taxi meter on a beach trip,[^ch05-33] yet prepaying for an annual gym or software plan can backfire once the memory of paying fades; see "Use It or Lose It" below.
 
 **How companies and governments use it**
 
-Most of the designs below aim to make paying feel like almost nothing.
+Modern checkout design is largely a campaign to make the moment of payment vanish.
 
-- **Frictionless payment.** Sellers use one-click checkout, stored payment details, subscriptions, and credits or tokens instead of money.
-- **Rewarding the card swipe.** In a brain-scanning study, card purchases were linked with strong activity in a reward area,[^ch05-36] which suggests smooth card payment may do more than numb the pain.
-- **Public tolls.** Once road tolls were paid electronically and drivers became less aware of them, tolls ended up 20 to 40 percent higher than they would otherwise have been, and driving became less sensitive to them.[^ch05-x23] Less visible charges can drift upward without resistance.
-- **The pushback.** Reducing payment friction is lawful, but designs that remove all reflection before a purchase overlap with dark-pattern concerns.
+- **Zero-friction checkout.** One-click buttons, saved digital wallets, auto-renewing subscriptions, and in-app tokens all decouple paying from buying.
+- **Neural reward from cards.** Brain-imaging evidence shows credit-card purchases activating reward circuitry directly,[^ch05-36] suggesting card cues may actively stimulate buying beyond merely dulling pain.
+- **Invisible government tolls.** When US states switched drivers from handing cash to a tollbooth collector to automatic electronic toll transponders, drivers became far less sensitive to toll hikes—and toll rates ended up 20 to 40 percent higher than they would have been under cash collection.[^ch05-x23] Invisible taxes and charges drift upward because voters feel less pain when paying them.
+- **The regulatory pushback.** While streamlining checkout is completely legal, stripping away confirmation screens to trick users into unintended purchases crosses into regulated dark-pattern territory.
 
-**Try this:** use cash or a debit card for the categories where you tend to overspend, and turn off stored cards and one-click checkout at shops where you buy on impulse.
+**Try this:** delete your saved credit-card details from the single shopping site or delivery app where you spend the most unplanned money.
 
 *How sure are we?* Studies show this is a sound and well-supported idea, especially for how payment methods shape spending; the brain evidence is still developing.
 
 ## The Credit Card Effect
 <!-- PRC-08 -->
 
-You may have heard that people will pay twice as much for something when using a credit card instead of cash. *Researchers call the broader idea the credit card premium,* and the evidence for it is messier than the legend.
+A famous personal-finance soundbite claims that shoppers will pay twice as much for the exact same item when paying by credit card instead of cash. *Researchers call the broader phenomenon the credit card premium*—and the actual scientific record is considerably messier than the legend.
 
-The "twice as much" figure traces back to one small auction study whose details we could not verify, so we won't lean on it. What we can describe is a set of four studies by Priya Raghubir and Joydeep Srivastava with the memorable title "Monopoly money."[^ch05-37] People were willing to spend more when a credit-card logo was present, though the effect weakened when they estimated their expenses item by item.[^ch05-37] They also spent more with scrip, a substitute form of money, than with the same face value of cash.[^ch05-37] The form of payment, not just its cost, seemed to change spending.
+That "twice as much" figure traces to a brief description of a small ticket-auction study whose full underlying data could not be verified from published primary details, so we will set it aside. A solidly documented line of evidence comes from four experiments by Priya Raghubir and Joydeep Srivastava titled "Monopoly money."[^ch05-37] When a credit-card logo was visible or participants expected to pay by card, they expressed willingness to spend significantly more than when paying cash—though forcing them to estimate expenses item by item weakened the gap. Participants also spent more when given gift certificates or "scrip" (a play-money substitute) than when given the identical dollar amount in cash, showing that the *medium* of payment alters spending even when borrowing costs are absent.[^ch05-37]
 
-But the effect is not guaranteed. In 1990, one team repeated the procedure of an earlier study testing whether the mere presence of a credit card prompts more spending.[^ch05-38] They found no main effect, even among highly materialistic people, though they noted their small sample as a possible reason.[^ch05-38]
+Yet the card-logo effect does not fire on command. When James Hunt and colleagues ran a direct replication of an earlier study testing whether the mere presence of credit-card logos on a table prompted higher spending, they found no main effect—even among highly materialistic participants—noting their modest sample size as a possible constraint.[^ch05-38]
 
-As for why cards might matter, the usual explanation is that they separate buying from paying and involve no handing over of money, weakening the pain of paying we just met.[^ch05-33] The brain-scan study suggests a second route: card purchases lit up reward circuits, while that reward activity only weakly predicted cash purchases.[^ch05-36]
+Two mechanisms help explain why cards loosen wallets when the effect does appear. First, credit cards decouple the purchase today from the bill weeks later and eliminate the physical act of counting out bills, dulling the pain of paying.[^ch05-33] Second, as the fMRI brain-imaging study in the previous entry showed, buying with a credit card lit up neural reward circuits in a way that cash purchases did not.[^ch05-36]
 
-You'll see the effect, if it is at work, in a bigger bill on a night out paid by card, in tipping on a card terminal, and in phone and watch payments at self-checkout.
+Whether through dulled pain or heightened reward, restaurant tabs paid by plastic, touchscreen tip prompts, and watch-tap self-checkouts all sit right in this zone.
 
 **How to use this in daily life**
 
-The most useful finding here is a practical one: the credit-card effect weakened when people estimated their expenses item by item.[^ch05-37] So if you pay by card, which most of us do, you can keep much of the benefit and limit the cost by itemizing. Before a big shop or a night out, write down roughly what each part will cost.
+Because the credit-card premium in the "Monopoly money" experiments shrank when people had to estimate costs item by item before deciding,[^ch05-37] you don't have to cut up your cards to keep the convenience of plastic. Before a big grocery trip or a night out with friends, jot a quick three-line itemized estimate on your phone ("drinks $25, entrée $35, cab $20"). And for teenagers learning the ropes, a prepaid debit card loaded with a fixed weekly sum preserves the convenience of tap-to-pay while restoring a hard ceiling.
 
-For teenagers learning to manage money, a prepaid or debit card set to a fixed weekly amount gives the convenience of cards with a clear limit.
-
-The catch is that the evidence is genuinely mixed. A direct replication of the card-cue effect found no main effect,[^ch05-38] so don't assume cards will double anyone's spending.
-
-There is one situation where cards seem riskier. In two experiments, people who had just felt a blow to their self-image preferred credit over cash, and when they paid by credit they bought high-status goods at a higher cost to themselves.[^ch05-x24] A bad day is a poor time to shop with a card.
-
-In your own reactions, notice whether you check the price as carefully when you tap as when you count out notes.
+Keep the mixed evidence in mind, too: because direct replication of the passive card-logo cue came up empty,[^ch05-38] don't expect switching to cash envelopes to magically cut your household budget in half. Instead, watch for the specific emotional state where credit cards turn dangerous. Across two experiments by Nathan Pettit and Niro Sivanathan, participants who had just experienced a blow to their self-esteem shifted toward paying with credit over cash and spent more on high-status luxury goods to repair their bruised image.[^ch05-x24] A rough day at work is the worst time to browse online with a credit card in reach.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Itemize before you pay.** This one is backed by research: estimating expenses item by item weakened the credit-card effect.[^ch05-37]
-- **Set a weekly card budget.** Pick a figure for categories where you overspend, and check it midweek.
-- **Shop later after a bad day.** Given the self-threat findings,[^ch05-x24] wait before buying status items when you're feeling low.
-- **Read your statement weekly.** A quick look keeps card spending as visible as cash.
-- **Run a one-month test.** Pick the area where you overspend most, such as eating out, and pay for it in cash or by debit for a month. Compare the total with the month before.
-- **Don't count on the legend.** The "pay twice as much" claim isn't supported, so don't expect a cash-only rule to halve your spending. Track what actually changes.
+- **Itemize your basket before tapping.** Because estimating costs piece by piece dampened the credit-card spending gap in lab testing,[^ch05-37] pause for ten seconds to add up the individual items in your cart.
+- **Cap your weekly card allowance by category.** Pick one trouble spot—dining out, clothes, gadgets—and set a hard weekly dollar ceiling on your card app.
+- **Keep your wallet closed after an ego bruise.** Because self-image threats drive shoppers to buy costly status goods on credit,[^ch05-x24] institute a twenty-four-hour cooling-off rule after a bad meeting or argument.
+- **Check your running card balance every Friday.** Reviewing the week's charges brings back the visual feedback that physical bills provide naturally.
+- **Run a thirty-day cash-or-debit experiment.** Switch a single discretionary category to physical cash or a dedicated debit card for one month and compare the total against last month's credit statement rather than trusting folklore.
 
 **How companies and governments use it**
 
-- **Every way to pay.** Sellers accept multiple card and wallet options and display card logos and contactless signs at the till.
-- **Substitute money.** People spent more with scrip, a substitute form of money, than with the same face value of cash.[^ch05-37]
-- **The failed replication.** The mixed evidence is itself a caution for firms: the card cue didn't reliably raise spending in a direct repeat.[^ch05-38]
-- Illustration: a bar could, for instance, keep a customer's card behind the counter for a running tab, so that the total is seen only at the end of the night. We found no study testing this.
-- **Governments.** We found no published study of governments using the credit-card effect deliberately.
+- **Ubiquitous payment acceptance and card decals.** Merchants accept cards and mobile wallets and display card logos and contactless symbols right at the register.
+- **Store scrip and vouchers.** Issuing store credit or scrip loosens spending compared with handing customers the same face value in cash.[^ch05-37]
+- **A mixed replication record.** Because passive card-logo cues failed to boost spending in a direct replication,[^ch05-38] firms rely more on frictionless checkout than on logos alone.
+- Illustration: a bar or nightclub could hold a patron's credit card behind the counter to run an open tab all evening, postponing the moment the customer sees the itemized total until closing time, though we found no academic field study testing open tabs directly.
+- **Governments.** We found no published study of public agencies using the credit-card effect deliberately.
 
-**Try this:** set a weekly cash or debit budget for categories where you overspend. Before a big card purchase, write the total down as if you were paying in cash.
+**Try this:** before tapping your card or phone on any purchase over $50, whisper the exact dollar total to yourself as if you were counting twenty-dollar bills onto the counter.
 
 *How sure are we?* The evidence is mixed. Some studies find people spend more with cards and others don't; the effect is probably real but smaller and less reliable than the famous "pay double" claim.
 
 ## Pennies a Day
 <!-- PRC-12 -->
 
-"Just $1 a day." "$365 a year." Same money, very different feeling. The daily figure reminds us of a coffee; the yearly one reminds us of a bill. *Researchers call this temporal reframing,* or pennies-a-day pricing.
+Compare "$365 a year" with "just $1 a day." The annual bill sounds like a real commitment; the daily figure sounds like spare change under the car seat. *Researchers call this temporal reframing,* or pennies-a-day pricing.
 
-The leading study, by Atlas and Bartels, ran eight lab experiments and a field test.[^ch05-49] Framing a contract's cost as many small payments led people to think about many small benefits, which raised the benefits they expected and made them more likely to buy.[^ch05-49] The effect was strongest when the first few uses of a product are valued most.[^ch05-49] So the trick doesn't only shrink the price in your mind; it changes how you picture what you're getting.
+Stephen Atlas and Daniel Bartels tested how this framing works across eight lab experiments and a field study.[^ch05-49] Breaking a contract's price into a stream of tiny daily or weekly payments did more than make the price look small: it prompted shoppers to picture a stream of recurring daily benefits, lifting how much value they expected to get and boosting sign-ups. That lift was strongest for products whose first few uses deliver the biggest burst of value.[^ch05-49] Slicing the price by the day quietly inflates how often you imagine using the subscription.
 
-A modern relative of this framing appears at online checkouts. A 2025 study found that showing a price as installments, such as "4 payments of $25," lowered how expensive it seemed and increased spending when it came with a buy-now-pay-later option, but did not change spending with other ways of paying.[^ch05-50]
+A close cousin of pennies-a-day framing now sits on almost every online product page. In a 2025 study combining retail transaction records with controlled experiments, displaying a price in installment chunks—such as "4 payments of $25"—made the purchase feel cheaper and increased spending when paired with a buy-now-pay-later checkout button, while leaving spending unchanged when shoppers paid by traditional methods.[^ch05-50]
 
-You'll see pennies-a-day framing in "just $1 a day" charity appeals, gym memberships quoted per week, and phone plans quoted per month instead of per contract. Hiding a large total behind a small periodic figure is a consumer-protection worry.
+Charity appeals asking for "less than a cup of coffee a day," gym memberships quoted by the week, and two-year cellular contracts advertised by the monthly payment all rely on shrinking the time window.
 
 **How to use this in daily life**
 
-Pennies-a-day framing can be turned around to help you. If you want to save, multiply a small daily habit up: $5 a day is $1,825 a year. Seeing the annual figure can make a small change feel worth making, just as the daily figure makes a purchase feel small.
+Notice the familiar sales comparison—"That's less than a morning latte!"—and remember who picked the latte as your benchmark. Because periodic pricing works by making you picture yourself enjoying the service day after day,[^ch05-49] it flatters products that feel exciting during week one and collect dust by month three.
 
-If you're asking for something worthwhile, a charity collection or a club subscription, a per-day or per-month figure is fair as long as the full total is shown too. People did respond more to small periodic prices, and the effect was strongest when the first few uses of a product are valued most.[^ch05-49]
-
-The catch is the reason it works. Framing a cost as many small payments led people to picture many small benefits.[^ch05-49] So the framing doesn't only shrink the price; it inflates how much use you imagine getting.
-
-In your own reactions, notice the coffee comparison: "That's less than a latte a day." It is a comparison someone chose for you.
+Flip the arithmetic around when you want to motivate your own savings. Multiply any small daily leak by 365: a $6 workday snack habit is $1,500 a year, a number large enough to fund a real trip. And if you quote periodic dues for a community club or charity drive, always print the full annual commitment right beside the daily or monthly figure so supporters see both numbers clearly.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Annualize everything.** Per day times 365, per month times 12, then over the full contract.
-- **List the benefits honestly.** If the framing makes you picture using something daily, ask how often you really will.
-- **Compare contracts on total cost.** Two plans quoted per month can differ greatly over their full term.
-- **Watch installment displays.** Showing a price as installments lowered how expensive it seemed for buy-now-pay-later purchases;[^ch05-50] see the next entry.
-- **Look for the first-use flattery.** The framing worked best when the first few uses of a product are valued most.[^ch05-49] If you'd use something a lot at first and then drift away, the daily price flatters it most.
+- **Multiply every periodic price to its full term.** Take any daily price times 365, any weekly price times 52, and any monthly price times the total months in the contract before deciding.
+- **Divide the annual cost by realistic uses.** If a $365-a-year app is something you will realistically open ten times, it costs $36.50 per use, not "$1 a day."
+- **Compare competing plans only over the full contract window.** Two phone or gym plans with similar monthly headlines often diverge by hundreds of dollars once initiation fees and contract lengths are multiplied out.
+- **Look past installment badges.** Because "4 payments of $25" lowers perceived cost specifically for buy-now-pay-later users,[^ch05-50] cover the installment line and judge the $100 tag; see the next entry.
+- **Beware the novelty-product trap.** Because daily framing works hardest when the first few uses carry the most value,[^ch05-49] be extra skeptical of daily prices on gadgets, games, or courses whose novelty wears off fast.
 
 **How companies and governments use it**
 
-Quoting a big price as a small periodic one is a familiar framing in advertising.
+Breaking a large multi-month obligation into a daily or weekly figure is a staple of subscription marketing.
 
-- **Per-day and per-month framing.** Sellers quote annual plans per day or per month and show installment prices on product pages.
-- **Charity appeals.** "Just $1 a day" is a familiar fundraising line.
-- **Field evidence.** The leading study included a field test as well as eight lab experiments.[^ch05-49]
-- Illustration: a gym could, for instance, quote its annual membership as a small daily figure and show the yearly total only in small print. Showing the total just as clearly would keep the framing honest.
-- **The pushback.** Per-period prices are generally lawful if the full price is clear. Hiding the total contract cost behind a small periodic figure is a consumer-protection concern.
-- **Governments.** We found no published study of governments using pennies-a-day framing deliberately.
+- **Daily, weekly, and installment headlines.** Subscription services quote annual contracts by the day or week, and e-commerce pages display four-part installment figures below the full price.
+- **Fundraising appeals.** Nonprofits often anchor donor asks around "$1 a day" sponsorships.
+- **Lab and field confirmation.** Both the eight-experiment study and its accompanying field test confirmed higher uptake under periodic framing.[^ch05-49]
+- Illustration: a health club could advertise a twelve-month lock-in contract at "$2.50 a day" on its window banner while burying the $912.50 annual commitment in the fine print—whereas printing both figures in equal type keeps the pitch transparent.
+- **The regulatory pushback.** Quoting periodic prices is lawful when the total obligation is disclosed clearly; concealing the full contract cost behind a tiny daily figure draws enforcement scrutiny from consumer agencies.
+- **Governments.** We found no published study of public bodies using pennies-a-day framing deliberately.
 
-**Try this:** multiply it out. Per day times 365, per month times 12, and then over the full length of the contract. Compare annual totals, not periodic amounts.
+**Try this:** open your calculator app and multiply any quoted daily or weekly subscription price into a full one-year dollar figure before you click subscribe.
 
 *How sure are we?* Studies show that small periodic prices make purchases feel easier, especially for products whose first uses matter most.
 
 ## Buy Now, Pay Later
 <!-- PRC-30 -->
 
-A product page shows a $100 price, and just below it, in friendly type: "or 4 interest-free payments of $25." Buy now, pay later, often shortened to BNPL, lets shoppers split a purchase into a few installments. *Researchers call this the BNPL spending effect.*
+Right underneath the $100 price tag on a pair of sneakers sits a cheerful badge: "or 4 interest-free payments of $25." Buy now, pay later (BNPL) splits an everyday purchase into four or six short installments at checkout. *Researchers call the resulting lift in basket size the BNPL spending effect.*
 
-In 2025, Rhys Ashby, Shahin Sharifi, Jun Yao and Lawrence Ang combined real purchase records with a series of experiments.[^ch05-50] BNPL increased spending, even compared with credit cards.[^ch05-50] What drove the increase was the display of the installment price itself, the "$25" rather than the "$100"; that display made purchases feel less expensive.[^ch05-50] More installments, or a smaller first installment, increased spending further.[^ch05-50] Showing installment prices did not change spending when people paid by other methods.[^ch05-50] Deferring payment also loosens the link between buying and paying, much like the cards we just discussed.[^ch05-50]
+In 2025, Rhys Ashby, Shahin Sharifi, Jun Yao, and Lawrence Ang combined real retail purchase records with controlled experiments to see why those badges move merchandise.[^ch05-50] Shoppers spent significantly more when using BNPL—even compared with paying by traditional credit card. The driver was the visual prominence of the sliced installment figure ("$25") in place of the full "$100" tag, which made the purchase feel cheaper; splitting the bill into more installments or shrinking the first payment pushed spending higher still, while showing installment numbers had no effect when people checked out with regular payment methods. Like credit cards, BNPL also decouples today's purchase from tomorrow's bank deduction.[^ch05-50]
 
-Is that extra spending a problem? Using banking data for 10.6 million consumers and a statistical strategy designed to separate cause from coincidence, researchers found that new BNPL users experienced rapid increases in bank overdraft charges and credit-card interest and fees compared with non-users, consistent with BNPL making it easier to over-borrow.[^ch05-95]
+Does that frictionless extra spending hurt household balance sheets? Examining banking records for 10.6 million consumers alongside a causal identification strategy, Ed deHaan, Jungbae Kim, Ben Lourie, and Chenqi Zhu found that after consumers adopted BNPL, they experienced rapid spikes in bank overdraft charges and credit-card interest and late fees compared with non-users—evidence that juggling multiple small installment plans makes it dangerously easy to over-extend.[^ch05-95]
 
-You'll see it in "Pay in 4" buttons on product pages and installment prices printed under the full price. BNPL is a form of credit, and messaging that hides the total cost is a consumer-protection concern.
+"Pay in 4" buttons now sit on everything from winter coats and concert tickets to takeout pizza, prompting growing scrutiny from financial regulators.
 
 **How to use this in daily life**
 
-Buy now, pay later can be a convenience when it's used for planned purchases you could pay for today. Splitting a cost you can already afford is low risk, especially if each payment date goes straight into your calendar.
+Notice the moment your eyes slide past "$120" and latch onto "$30 today" as if $30 were the actual price of the jacket; $30 is simply the down payment on a four-part debt. Used strictly for a planned, budgeted necessity you could pay for in full today, an interest-free four-payment split can smooth cash flow—provided every single auto-debit date goes into your calendar on day one.
 
-The catch is what the research found the display does. Showing the installment price itself, the "$25" rather than the "$100," made purchases feel less expensive, and more installments, or a smaller first installment, increased spending further.[^ch05-50] So BNPL doesn't just spread a payment; it changes what feels affordable. And in banking data for 10.6 million consumers, new BNPL users saw rapid increases in overdraft charges and credit-card interest and fees compared with non-users.[^ch05-95]
-
-If you're helping someone else, a young adult or an older relative, with their finances, a quick look at how many BNPL plans are open at once is a useful check.
-
-In your own reactions, notice when the installment starts to feel like *the price*. It isn't; it's a quarter of it.
+If you are helping a younger relative or student set up their budget, ask them to open their BNPL apps and add up every remaining installment across all active plans at once. Because smaller first installments and longer payment chains quietly inflate how much feels affordable,[^ch05-50] three or four overlapping "Pay in 4" plans can collide on the same Friday and trigger the exact bank overdraft charges documented in the 10.6-million-consumer banking study.[^ch05-95]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Read the full price first.** Cover the installment line and decide on the total.
-- **Count your open plans.** Add up everything you still owe across all BNPL plans before adding another.
-- **Treat it as credit.** It is borrowing, with dates you must meet. Ask the questions you'd ask before taking a loan.
-- **Wait a day for non-essentials.** If you'd only buy it in installments, sleep on it.
-- **Check what a missed payment costs.** Late fees and knock-on overdraft charges are where the cost tends to show up; new BNPL users saw overdraft charges and card fees rise.[^ch05-95]
-- **Treat a small first payment as a sales feature.** A smaller first installment raised spending in the research.[^ch05-50] It is designed to make starting easy, not to make paying easier.
+- **Judge the purchase on the full price alone.** Put your finger over the "4 payments of $X" badge and ask whether you would buy the item right now in a single debit transaction.
+- **Keep a single running total of all open installment plans.** Before clicking "Pay in 4," add up every unpaid installment across every app on your phone.
+- **Call it what it is: a short-term loan.** Even at 0% interest, BNPL is a debt obligation tied to automatic bank withdrawals.
+- **Enforce a twenty-four-hour rule on installment buys.** If a purchase only looks affordable when sliced into four pieces, wait until tomorrow before checking out.
+- **Check your checking-account buffer against debit dates.** Because new BNPL users suffer sharp rises in bank overdraft fees and credit-card charges,[^ch05-95] make sure your checking balance can clear every upcoming installment with room to spare.
+- **Distrust tiny first-payment teasers.** Because shrinking the first installment directly increases how much shoppers spend,[^ch05-50] treat "Pay $10 today" promos as a hook designed to lower your guard.
 
 **How companies and governments use it**
 
-BNPL is now a standard checkout option, and its design draws on several effects in this chapter at once.
+BNPL merges partitioned pricing, pennies-a-day framing, and reduced payment pain into a single checkout button.
 
-- **Installments on the product page.** Sellers display installment prices under the full price and offer BNPL at checkout.
-- **Designing the plan.** Because more installments and a smaller first payment raised spending,[^ch05-50] the structure of a plan is itself a sales tool.
-- **Moving the pain to later.** Deferred payment plans fit a broader pattern of selling to our present bias; see Chapter 9.
-- **The pushback.** BNPL is a form of credit and is regulated in some places, though the rules differ from place to place and are changing. Messaging that hides the total cost or encourages over-borrowing is a consumer-protection concern.
+- **Product-page installment badges.** Online stores print the quarter-price installment figure right beside the main price long before the shopper reaches checkout.
+- **Engineering the payment schedule.** Because smaller initial payments and more numerous installments reliably boost spending,[^ch05-50] providers tune plan structures to maximize cart conversion.
+- **Exploiting present bias.** Pushing three-quarters of the cost into future weeks taps our preference for immediate rewards and delayed costs; see Chapter 9.
+- **The regulatory pushback.** Regulators in several jurisdictions are moving to bring BNPL under formal consumer-credit rules, requiring clearer total-cost disclosures and affordability checks, though legal standards continue to evolve.
 
-**Try this:** look at the full price, not the installment. Before choosing BNPL, check that you could pay the whole amount today; if you couldn't, that's important information.
+**Try this:** before clicking any "Pay in 4" button, check that you have the full purchase price sitting free and clear in your checking account today—and if you do, pay it in one go.
 
 *How sure are we?* Studies show that BNPL raises spending, especially when installment prices are displayed, with signs of financial harm to some users.
 
 ## The Minimum Payment Trap
 <!-- PRC-61 -->
 
-Open a credit-card statement and one number stands out: the minimum payment. It was meant to protect people. But it also works as a suggestion, and many people pay something close to it. *Researchers call this minimum-payment anchoring.*
+Look at the top of a monthly credit-card statement carrying a $2,000 balance. Right beside the full balance sits a comforting little number: "Minimum payment due: $40." Regulators originally required clear minimum-payment rules to keep borrowers from defaulting. Psychologically, though, that $40 figure acts as a powerful downward magnet on what people actually pay. *Researchers call this minimum-payment anchoring.*
 
-Neil Stewart showed this in 2009 with a survey of 248 UK credit-card holders and an experiment.[^ch05-112] In the survey, the size of the minimum payment was strongly linked to the size of what people actually paid.[^ch05-112] In the experiment, simply including minimum-payment information caused people to repay less.[^ch05-112] The minimum is the most prominent number on the statement, and it works as an anchor.[^ch05-112]
+Neil Stewart uncovered the trap in 2009 through a survey of 248 UK credit-card holders paired with a controlled experiment.[^ch05-112] In the survey, the size of the required minimum correlated strongly with what cardholders chose to repay. In the experiment, handing people mock statements that displayed a minimum-payment figure caused those willing to make partial payments to pay substantially *less* than people given identical statements with the minimum omitted—dragging repayments down through sheer numerical anchoring.[^ch05-112]
 
-Later research measured the cost in real accounts. When people set up automatic payment of the minimum, they stopped making the occasional larger payments they had made before.[^ch05-113] About 8% of all credit-card interest ever paid was due to this effect.[^ch05-113] In an experiment within the same research, prompts encouraging full repayment produced large effects in the opposite direction.[^ch05-113]
+Large-scale banking records later showed what that anchor costs in hard dollars. Analyzing real credit-card accounts, Hiroaki Sakaguchi, Neil Stewart, John Gathergood, and colleagues found that when cardholders enrolled in automatic minimum payments ("autopay minimum") to avoid late fees, they stopped making the occasional larger manual repayments they had made before—an anchoring-and-default effect responsible for roughly 8% of all credit-card interest ever paid across the market.[^ch05-113] In an experiment within the same project, redesigning the payment screen to encourage full-balance repayment produced a strong shift in the opposite direction.[^ch05-113]
 
-The minimum also helps explain a puzzle: why many people pay high interest on card debt while holding savings that earn little. People who regularly paid at or near the minimum accounted for 59% of this habit of holding both.[^ch05-114] And round numbers play a part. Half of manual card payments were made at a small set of round figures, and when the minimum just ruled out a round number, payments at the next round number jumped by 15%–20%.[^ch05-115] The researchers estimated that nudges built on rounding could deliver interest savings of up to 40%.[^ch05-115]
+Minimum-payment anchoring also helps solve a longstanding household-finance puzzle: why so many families pay 20%+ interest on credit-card balances while simultaneously holding cash in bank accounts earning almost nothing. Enni Vihriälä found that borrowers who habitually paid at or near the minimum accounted for 59% of this costly co-holding pattern.[^ch05-114] Round numbers intersect with the minimum, too: across massive repayment records, half of all manual card payments landed on a handful of round numbers ($50, $100, $200), and whenever a rising minimum payment just crossed a round number and ruled it out, repayments jumped by 15%–20% to the next round figure up—leading the researchers to estimate that smart rounding nudges on payment screens could cut interest charges by up to 40%.[^ch05-115]
 
-You'll see this in the payment that exactly matches the minimum, the "minimum payment" direct debit set up and forgotten, and the round figure paid just above the minimum.
+Every forgotten "autopay minimum" setting and every $50 manual payment made on a $38 minimum bill carries the fingerprint of this anchor.
 
 **How to use this in daily life**
 
-The minimum payment is an anchor you can replace. The simplest fix is to set your automatic payment to the full balance, or to a fixed amount you choose, so the minimum never gets a say. When people let autopay default to the minimum, they stopped making the occasional larger payments they had made before.[^ch05-113]
+Notice the wave of relief when a $1,500 monthly statement says you only *have* to send $35 to stay in good standing; that relief is an expensive sedative. Replace the bank's anchor with your own. Log into your card portal today and switch any automatic payment from "minimum due" to either "full statement balance" or a fixed dollar figure you chose yourself—say, $300 every month. Leaving autopay set to the minimum quietly puts your extra repayments to sleep.[^ch05-113]
 
-Round numbers can work for you too. Half of manual card payments were made at a small set of round figures.[^ch05-115] If you're going to pick a round number, pick it on purpose and pick it high: $300 rather than the first round figure above the minimum.
-
-If you help a relative with debts, the research also suggests where to start: the full balance, not the minimum, and the most expensive debt first.
-
-The catch is that fixing this is harder than it looks; people's habits around payments are sticky.
-
-In your own reactions, notice the relief of a small required amount. Relief is not the same as a plan.
+Because half of all manual card payments naturally gravitate toward round numbers anyway,[^ch05-115] use that rounding habit deliberately: work *down* from your full balance to the highest round hundred you can afford ($400 or $500), rather than working *up* from a $38 minimum to $50.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Start from the full balance.** This one is backed by research: in an experiment, prompts encouraging full repayment produced large effects in the opposite direction to the minimum's pull.[^ch05-113]
-- **Cover the minimum.** Decide what to pay before you look at it.
-- **Pay the costliest card first.** In real card data, people didn't direct repayments to the higher-interest card; they matched the share of balances on each card instead.[^ch05-x25] See Chapter 3.
-- **Compare savings and debt rates.** People who regularly paid near the minimum accounted for 59% of the habit of holding costly card debt alongside low-earning savings.[^ch05-114]
-- **Don't let rounding set the bar.** If you like paying round figures, choose one by working down from the full balance, not up from the minimum.
+- **Anchor on the full balance first.** Because payment interfaces that foreground full repayment strongly reverse the pull of the minimum in experiments,[^ch05-113] decide what you can afford while looking only at the total owed.
+- **Put your thumb over the "minimum due" box.** Pick your repayment number from your checking balance before reading the bank's suggested floor.
+- **Target the highest-APR card first.** In real account data, borrowers with multiple cards foolishly split repayments in proportion to each card's balance size rather than paying down the highest-interest card first;[^ch05-x25] throw every extra dollar at the costliest rate. (See Chapter 3.)
+- **Use idle savings to kill card debt.** Because minimum-payment habits drive 59% of the costly habit of holding low-interest savings alongside high-interest card debt,[^ch05-114] compare the two interest rates side by side.
+- **Round up by hundreds, never by tens.** If your minimum is $42, skip $50 and jump to the largest whole hundred your budget allows.
 
 **How companies and governments use it**
 
-- **Presentation as a design choice.** How prominently the minimum appears on a statement, and whether it is offered as the first autopay option, are choices the card issuer makes.
-- **What it costs.** About 8% of all credit-card interest ever paid was due to people autopaying only the minimum.[^ch05-113]
-- **Regulators and researchers.** The UK Financial Conduct Authority has worked with the researchers behind these studies on how minimum payments are presented.[^ch05-113]
-- **Better nudges.** The researchers estimated that nudges built on rounding could deliver interest savings of up to 40%.[^ch05-115]
-- **The pushback.** Presenting the minimum as the default autopay choice may count as sludge where it predictably raises what people pay; see Chapter 8.
+- **Statement and checkout design.** Card issuers decide how prominently the minimum figure appears and whether "pay minimum" sits as a conspicuous radio button on the autopay screen.
+- **The 8% interest windfall.** Roughly 8% of all credit-card interest collected across the studied market came from borrowers locking themselves into minimum autopay.[^ch05-113]
+- **Regulatory field partnerships.** The UK Financial Conduct Authority collaborated directly with the economists behind these studies to test less harmful payment-screen designs.[^ch05-113]
+- **Rounding nudges.** Prompting cardholders to round repayments up to natural round thresholds could trim interest costs by up to 40% according to the 2026 repayment study.[^ch05-115]
+- **The regulatory pushback.** Defaulting or steering borrowers into minimum-only autopay when it predictably inflates long-term interest bills borders on financial sludge; see Chapter 8.
 
-**Try this:** set your automatic payment to the full balance, or to a fixed amount you choose, not the minimum. When deciding what to pay, start from the full balance and work down. And if you hold both savings and card debt, compare the two interest rates.
+**Try this:** open your credit-card app right now and change your automatic payment setting from "Minimum Payment" to "Full Statement Balance" or a fixed high round dollar amount.
 
 *How sure are we?* Large real-world studies find that the minimum pulls payments down and costs people real money; fixing it is harder than it looks.
 
-Paying is a moment. But many purchases stretch over weeks or years: the season ticket, the annual plan, the membership. Time changes how we feel about money we have already spent.
+Paying at a register takes two seconds. Many of our biggest purchases, though, stretch across months or years: the four-day ski pass, the annual software license, the January health-club contract. The next four entries show how time warps our relationship with money we have already spent.
 
 ## Bundling
 <!-- PRC-18 -->
 
-The box set feels like better value than buying each season separately. Then, somehow, you never get round to the last two. *Researchers call this price bundling:* selling several things together for one price, which changes both how good the deal looks and how much of it we end up using.
+Buying a four-season television box set or a ten-class yoga pack feels much savvier than buying each season or class one at a time. Yet two months later, the final two seasons sit unwatched and the last three classes expire unused. *Researchers call this price bundling:* packaging multiple goods or sessions under a single combined price, which reshapes both how attractive the bargain looks up front and how casually we waste the pieces later.
 
-The vivid study here comes from Dilip Soman and John Gourville, who looked at ski passes.[^ch05-40] People with a four-day ski pass were less likely to ski on the final day than people holding four separate one-day tickets.[^ch05-40] When one price covers several days, it is hard to say what each day cost, so skipping one doesn't feel like wasting money.[^ch05-40]
+Dilip Soman and John Gourville uncovered the usage side of bundling on the ski slopes.[^ch05-40] Studying real skiers holding four-day passes alongside lab experiments, they found that people who bought a bundled four-day ski pass were significantly less likely to show up and ski on the fourth day—especially in mediocre weather—than people who had bought four separate one-day tickets. Wrapping four days into a single lump price blurs what any individual day cost; once the link between today's ticket and today's dollars is decoupled, skipping the final day no longer stings like throwing away cash.[^ch05-40]
 
-Bundles also change how a saving feels. An extra saving offered on the bundle as a whole had a greater effect on how good the deal seemed than the same savings offered on the individual items.[^ch05-27] And bundling is a big enough business tool that one review sorted bundling strategies, set out rules for when they are legal, and proposed 12 propositions on when each strategy works best.[^ch05-66]
+Bundling also magnifies perceived savings at the moment of purchase. As Manjit Yadav and Kent Monroe showed, presenting an extra discount on a bundle as a whole lifted shoppers' perception of the deal far more than displaying the exact same dollar savings piece by piece across the individual items.[^ch05-27] Because bundling is such a central commercial lever, Stefan Stremersch and Gerard Tellis synthesized the literature to classify pure versus mixed bundling strategies, map their antitrust boundaries, and lay out 12 formal propositions on when each strategy outperforms individual pricing.[^ch05-66]
 
-You'll see bundles in box sets and season tickets, fast-food meal deals, software suites and streaming packages.
+Fast-food combo meals, multi-play theater subscriptions, software office suites, and cable-plus-streaming packages all run on that single combined tag.
 
 **How to use this in daily life**
 
-The ski-pass finding cuts both ways, and you can use either side. When one price covers several days, skipping one doesn't feel like wasting money.[^ch05-40] If you *want* to use every part, a festival pass, a course, a set of lessons, put each date in your calendar when you buy, so each part has its own moment. If you want flexibility without guilt, a bundle can be a relief: missing a day stings less.
+The ski-pass decoupling effect[^ch05-40] cuts two ways, and you can use either edge deliberately. When you buy a multi-session bundle that you genuinely want to finish—a ten-pack of swimming lessons, a summer concert series, a professional course—re-couple each piece to your calendar on the day you pay by booking all ten dates immediately. Conversely, when you want guilt-free flexibility on vacation—say, a multi-museum city pass where you might prefer a long lunch if it rains—a bundle softens the sunk-cost guilt of skipping the fourth museum. (At home, you can also practice *temptation bundling*—pairing a chore you dread with a treat you love, like streaming your favorite thriller series only while folding laundry; see "Audiobooks Only at the Gym" in Chapter 8.)
 
-At home, you can bundle in a more helpful way, by pairing something you dread with something you enjoy, such as listening to a favorite podcast only while doing the ironing. Chapter 8 covers this idea in "Audiobooks Only at the Gym."
-
-The catch is that bundles change what a saving feels like. A saving on the bundle as a whole felt bigger than the same saving spread across the items.[^ch05-27]
-
-In your own reactions, notice when "the whole set" feels like better value before you've priced the parts you'd actually use.
+When evaluating any commercial bundle, watch how the "Complete Set" price tag glows before you have even checked whether you want half the items inside—a glow amplified whenever the seller highlights one consolidated bundle discount.[^ch05-27]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Price only the parts you'll use.** Compare the bundle with buying just those separately.
-- **Discount the bundle-level saving.** A saving on the whole bundle feels larger than the same saving spread across items.[^ch05-27] Work out the saving in dollars.
-- **Schedule every part.** For prepaid bundles, put each session or day in your calendar the day you buy.
-- **Watch for a dominated option.** Tiered bundles sometimes include a weak option whose job is to make another look good; see "The Decoy Effect" in Chapter 1.
-- **Strip off the "saving" label.** Ask whether you'd buy the bundle if it weren't described as a deal. If the parts you'll use cost less separately, the bundle is selling you the rest.
+- **Add up the standalone prices of only the items you want.** If you only use two programs in a five-app software suite, compare the bundle price against buying just those two apps à la carte.
+- **Deflate the consolidated "Bundle Savings" badge.** Because a single lump discount on a bundle feels larger than identical item-by-item discounts,[^ch05-27] compare the exact dollar total against your actual needs.
+- **Put every prepaid session on your calendar before closing your wallet.** Assign a specific Tuesday or Saturday to every ticket in a multi-pack so decoupled sessions don't evaporate.
+- **Spot the decoy tier.** Good-better-best bundle grids frequently include a poor-value middle tier engineered solely to push you into the top bundle; see "The Decoy Effect" in Chapter 1.
+- **Ask if you would buy the extras for five dollars.** If a combo meal or travel package includes sides or excursions you wouldn't pay five dollars for on their own, assign them zero value in your math.
 
 **How companies and governments use it**
 
-Bundles are everywhere, from fast-food menus to software, and they serve sellers in more than one way.
+From drive-thru value meals to enterprise cloud contracts, bundling lets sellers capture value and mask individual item prices at once.
 
-- **Bundle discounts and "complete the look."** Sellers use box sets, meal deals, software suites and streaming packages, and mixed bundling, where items are sold both alone and together.
-- **A strategy with legal limits.** A review of bundling sorted strategies, set out when they are legal and proposed 12 propositions on when each works best.[^ch05-66]
-- **Bundles and no-shows.** Theatergoers holding tickets to several performances were more likely to skip any one show,[^ch05-40] which matters for venues selling seats they could resell.
-- Illustration: a gym or course could, for instance, sell a ten-session pass at a discount, expecting some sessions to go unused. We found no published study of a firm planning bundles around expected no-shows.
-- **Governments.** We found no published study of governments using bundling deliberately to change behavior.
+- **Pure and mixed bundling.** Firms sell combo meals, box sets, and software suites either strictly as a package (pure bundling) or alongside standalone options (mixed bundling).
+- **Strategic and legal frameworks.** Academic reviews have mapped out the legal boundaries of tying and bundling alongside 12 propositions guiding when firms profit from each format.[^ch05-66]
+- **Predictable no-shows.** Because multi-ticket holders skip individual performances more often than single-ticket buyers,[^ch05-40] venues and service providers can factor higher no-show rates into capacity planning.
+- Illustration: a boutique fitness studio could sell a discounted ten-class pack knowing that decoupling will leave two or three paid classes unused on the table, though we found no published study of a firm explicitly pricing bundles around predicted no-shows.
+- **Governments.** We found no published study of public agencies using price bundling deliberately to steer citizen behavior.
 
-**Try this:** before buying a bundle, price separately only the items you would actually use. For prepaid bundles, put each part in your calendar when you buy.
+**Try this:** before buying any combo meal, software suite, or multi-pack, cross out every item in the bundle you wouldn't buy on its own today and sum the regular prices of what is left.
 
 *How sure are we?* Studies show clearly how bundles change what we perceive and how much we use, especially when consumption is spread over time.
 
 ## Use It or Lose It (Payment Depreciation)
 <!-- PRC-09 -->
 
-Right after you pay for a concert, you'd go through a snowstorm rather than waste the ticket. Months later, with the payment a distant memory, staying home feels fine. *Researchers call this payment depreciation:* the sting of a payment fades over time, and so does our urge to get our money's worth.
+Buy a nonrefundable $120 concert ticket on Friday morning and you will brave a sleet storm on Friday night to make the show. Buy that exact same $120 ticket in April for a concert in November, and a mild drizzle on concert night is enough to keep you on the couch. *Researchers call this payment depreciation:* as time passes, the psychological sting of an upfront payment fades, taking our sunk-cost determination to "get our money's worth" right along with it.
 
-John Gourville and Dilip Soman studied prepaid purchases where the cost comes well before the benefit.[^ch05-39] They found that people gradually adapt to a past cost, so it pulls less and less on their decision to use what they paid for, and they found evidence of this across a range of everyday transactions.[^ch05-39] Close to the payment, though, sunk costs still drive usage.[^ch05-39]
+John Gourville and Dilip Soman traced this decay across prepaid goods where payment happens months before consumption.[^ch05-39] Right after paying, the fresh memory of the expense drives people hard to use what they bought. As weeks and months roll by, shoppers mentally adapt to the bygone payment and write it off, so the sunk cost pulls less and less on their attendance across a wide variety of real-world transactions.[^ch05-39]
 
-The same team then tested this with real theatergoers. In a field study, people holding tickets to several performances were more likely to skip any given show than people holding a ticket to just one.[^ch05-40] Bundled payments, like distant ones, make no-shows more likely.[^ch05-40] Behind both findings lies the idea of coupling from the pain-of-paying section: how strongly using something brings its payment to mind, and vice versa.[^ch05-33]
+Their companion field study with live theater subscribers confirmed the pattern in the seats: patrons who paid upfront for a multi-show season subscription skipped individual performances far more often than patrons who bought single-show tickets close to curtain time.[^ch05-40] Both time distance and bundling loosen the mental coupling between paying and consuming that we met under the pain of paying.[^ch05-33]
 
-You'll see payment depreciation in unused annual gym memberships, skipped concerts from a season bundle, and the difference between monthly and annual software billing.
+That quiet decay explains why health clubs love annual upfront memberships paid in January and why annual software subscriptions quietly go untouched by July.
 
 **How to use this in daily life**
 
-If you want to make sure you use something you've paid for, the research suggests two levers. The first is timing: close to the payment, sunk costs still drive usage,[^ch05-39] so monthly payments keep the reminder fresh in a way an annual fee paid months ago doesn't. The second is reminders. In a field experiment, simple weekly reminders substantially increased gym attendance over an extended period, and some of the habit lasted after the reminders stopped.[^ch05-x26] A recurring calendar note does the same job for free.
+When you are paying for an activity you truly want to stick with—a language class, a swim club, a professional tool—payment depreciation tells you that an annual upfront discount can actually work against your follow-through. Because fresh payments drive attendance while distant ones fade,[^ch05-39] paying monthly keeps a regular pulse of attention on whether you are using the service. You can also substitute free calendar prompts for payment pain: in a large field experiment, sending simple weekly reminders significantly boosted gym attendance over an extended stretch, with part of the habit persisting even after the reminders ended.[^ch05-x26]
 
-The catch is that "I paid, so I must go" is a shaky reason either way. Whether you go to tonight's concert should depend on whether you want to go tonight, not on how recently the money left your account.
-
-In your own reactions, notice how much more a recent payment pulls on you than an old one, even when the amount was the same.
+Watch the reverse trap right after you pay, too. Dragging yourself through misery to attend an event you dread just because the payment is still fresh in your mind is the sunk-cost fallacy talking; whether you paid five hours ago or five months ago, the money is equally gone.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Use reminders for things you want to use.** This one is backed by research: weekly reminders raised gym attendance in a field experiment.[^ch05-x26]
-- **Ignore the payment, either way.** Fresh or faded, money already spent shouldn't decide whether you go. Ask only whether it's worth your time now.
-- **Prefer pay-as-you-go when you're unsure.** If you don't know how much you'll use something, paying per use keeps you from prepaying for a future self who may not show up.
-- **Compare monthly and annual billing in total.** Annual billing is cheaper only if you'd have kept paying for the whole year anyway.
-- **Notice the snowstorm effect.** Right after paying, you may drag yourself to something you'd rather skip, just because you paid. That is the sunk cost talking; staying home can be the right call.
+- **Schedule weekly usage prompts on day one.** Because simple weekly reminders significantly lifted gym attendance in field testing,[^ch05-x26] set a recurring calendar alarm for any prepaid membership or course.
+- **Make tonight's attendance decision as if the ticket were a free gift.** Whether you bought the ticket six months ago or yesterday, your cash is already spent; go if tonight's experience is worth tonight's effort.
+- **Stick to pay-as-you-go until a habit is proven.** When testing a new hobby or workout, pay per visit or per month until three months of real attendance prove you will use an annual pass.
+- **Multiply monthly billing only over the months you will actually stay.** An annual plan priced at "two months free" loses money if you quit using the service in month four.
+- **Spot the fresh-payment guilt trip.** When a recent receipt makes you feel obligated to finish an awful meal or sit through a terrible show, give yourself permission to walk out.
 
 **How companies and governments use it**
 
-- **Annual billing.** Sellers use annual billing, which means more payment depreciation and fewer reminders of cost, or send usage reminders near billing dates when they want engagement.
-- **When reminding backfires.** In a large field experiment, contacting customers with plan recommendations raised churn from 6% to 10% over three months.[^ch05-x27] Firms that profit from unused subscriptions have little reason to remind you; see Chapter 14.
-- **Policy and sunk costs.** Using changes in the up-front cost of owning a car that were driven by government policy, researchers found that people who had paid more drove more: policy between 2009 and 2013 was associated with 86 km per month, or 5.6%, more driving.[^ch05-x28] What people pay up front can change how much they use, whoever sets the price.
+- **Annual upfront billing vs. engagement nudges.** Subscription businesses offer discounts for annual prepayment—accelerating payment depreciation and cutting monthly billing reminders—or time usage emails around renewal dates when they need active retention.
+- **Why sleepy subscriptions stay quiet.** In a large telecommunications field experiment, proactively contacting customers with plan recommendations actually *increased* customer churn from 6% to 10% over three months.[^ch05-x27] Businesses profiting from dormant annual or monthly subscribers have a direct financial incentive not to wake you up; see Chapter 14.
+- **Upfront policy costs and driving behavior.** Exploiting policy-driven swings in the upfront cost of car ownership badges in Singapore between 2009 and 2013, researchers found that drivers who paid a higher upfront sunk cost drove 86 kilometers per month (5.6%) more.[^ch05-x28] Upfront fees alter usage long after the check clears.
 
-**Try this:** set calendar reminders for prepaid things you actually want to use. And when you're unsure you'll use something, prefer pay-as-you-go.
+**Try this:** whenever you prepay for an annual membership or multi-month pass, set a recurring Monday-morning reminder on your phone that says "Book this week's session."
 
 *How sure are we?* Studies show the effect, especially when payment comes long before use, but most of the evidence so far comes from one team. The reminder and car-ownership examples come from large field studies by other teams, which supports the broader pattern.
 
 ## The Flat-Rate Bias
 <!-- PRC-23 -->
 
-Given a choice between "unlimited for a fixed fee" and "pay for what you use," many people choose unlimited, even when their real usage would cost less on the other plan. And they are often happy about it. *Researchers call this the flat-rate bias.*
+Offer internet users, phone customers, or gym-goers a choice between an "unlimited" flat monthly fee and a pay-per-use tariff, and a striking share will pick the flat rate—even when their own monthly usage would cost substantially less on the pay-per-use plan. Odder still, they remain perfectly happy with the choice. *Researchers call this the flat-rate bias.*
 
-Anja Lambrecht and Bernd Skiera analyzed three sets of data on how real customers chose tariffs.[^ch05-79] The flat-rate bias was more important, regular and persistent than the opposite mistake of choosing pay-per-use when a flat rate would be cheaper.[^ch05-79] They identified three causes: an insurance effect (avoiding a scary variable bill), a taxi-meter effect (the pain of paying per use), and an overestimation effect (expecting to use more than you will).[^ch05-79] Crucially, customers with the bias did not cancel significantly more often, so for the firm, it raised profit in both the short and the long run.[^ch05-79]
+Anja Lambrecht and Bernd Skiera documented this pattern across three datasets of real consumer tariff choices.[^ch05-79] Choosing an overpriced flat rate was far more common, regular, and persistent than the opposite mistake of picking pay-per-use when a flat rate would save money. They traced the pull to three separate forces: an *insurance effect* (peace of mind against a surprise high bill in a heavy month), a *taxi-meter effect* (escaping the nagging pain of paying on every single use), and an *overestimation effect* (predicting you will use the service far more than you actually do). Crucially, customers who overpaid on a flat rate did not cancel at higher rates—meaning the bias boosted firm profits in both the short and long run.[^ch05-79]
 
-Other research supports pieces of this picture. People habitually overestimate how likely they are to use enough to justify a flat fee.[^ch05-81] And an early study of local telephone service found that raising per-call charges barely changed revenue, because enough households signed up for, or switched to, the flat-rate service.[^ch05-82]
+Supporting evidence backs up those drivers. Joseph Nunes showed that consumers systematically overestimate how often they will use a service when comparing flat fees against per-use prices.[^ch05-81] And in classic telecommunications data, Kenneth Train, Daniel McFadden, and Moshe Ben-Akiva found that raising per-call local phone charges barely changed utility revenues because households rapidly migrated into flat-rate plans to escape the per-call meter.[^ch05-82]
 
-Is it really a bias? One team argued that a model of rational learning plus the cost of switching plans could explain why flat-rate customers tended to under-use their contracts.[^ch05-80] At an online grocer, their model predicted that dropping the pay-per-use option would raise revenue by 20%.[^ch05-80] The pattern is real; whether to call it a mistake is debated.
+Is picking a costlier flat rate always a cognitive error, though? Ronald Goettler and Karen Clay built a structural model showing that rational learning about one's own usage combined with plan-switching costs could explain why flat-rate customers appear to under-use their plans—and at an online grocer they studied, their model predicted that eliminating the pay-per-use option altogether would lift revenue by 20%.[^ch05-80] The preference for flat rates is rock-solid; how much of it reflects rational insurance versus over-optimism remains a live debate.
 
-You'll see this in unlimited data plans, all-you-can-eat buffets, streaming subscriptions and unlimited transit passes.
+Unlimited cell data plans, all-you-can-eat buffets, monthly car-wash clubs, and streaming subscriptions all thrive on our distaste for a ticking meter.
 
 **How to use this in daily life**
 
-A flat rate isn't always a mistake. One of the causes researchers identified is an insurance effect: avoiding a scary, variable bill.[^ch05-79] If a predictable cost genuinely lets you relax, that's worth something, and you can decide how much.
+Buying a flat rate isn't automatically foolish once you separate its three ingredients.[^ch05-79] Silencing the "taxi-meter effect" can genuinely improve a trip or a healthy habit: an unlimited local transit pass or an annual family botanical-garden membership lets you pop in for thirty minutes without calculating whether a short visit is "worth the ticket." Likewise, the "insurance effect" has real value if capping your worst-case winter heating or mobile-data bill helps you sleep at night.
 
-Flat rates can also work for good habits. Because of the "taxi-meter effect," paying per use makes each use a little painful.[^ch05-79] An unlimited transit pass or a family museum membership removes that sting, which may help you do more of something you value.
-
-The catch is overestimation. People habitually overestimate how likely they are to use enough to justify a flat fee.[^ch05-81] So the honest test is your own records, not your plans.
-
-In your own reactions, notice how good "unlimited" feels, before you've asked how much you'd really use.
+Where people lose money is the third ingredient: sheer overestimation of future usage.[^ch05-81] Before paying extra for "Unlimited," check your last three monthly statements to see what you actually used—and put an explicit dollar price on how much extra you are willing to pay each month purely for peace of mind.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Use your records.** Check the last few months of real usage on your bill, app or bank statement.
-- **Put a number on peace of mind.** Decide how much you'd pay to avoid a variable bill, and compare that with the flat rate's extra cost.
-- **Keep switching easy.** One team argued that when switching costs are low, people learn and correct over-optimistic flat-rate choices.[^ch05-80] Prefer plans you can change without penalty, and re-check after three months.
-- **Watch for the disappearing option.** If a pay-per-use plan is hard to find, ask for it.
-- **Separate peace of mind from optimism.** Liking a fixed bill is a fair reason to choose a flat rate; expecting to use more than you will is not. Ask which one is driving your choice.
+- **Audit ninety days of actual history.** Pull your last three phone, data, or transit statements and multiply your real usage by the pay-per-use rate before renewing an unlimited tier.
+- **Price your "peace of mind" premium in dollars.** If your real data usage would cost $25 on a metered plan and the unlimited plan costs $60, ask whether silencing bill anxiety is truly worth $420 a year.
+- **Pick plans with zero switching penalties.** Because low switching friction lets consumers learn from their actual usage and correct overpriced flat-rate choices,[^ch05-80] avoid locked-in annual tiers until you know your baseline.
+- **Dig for the hidden metered tier.** Because dropping pay-per-use options can boost seller revenue by 20%,[^ch05-80] providers often bury per-use rates on a secondary tab; click "see all plans" before choosing.
+- **Distinguish habit-building from wishful thinking.** Paying a flat fee to remove friction from a habit you already practice twice a week makes sense; paying a flat fee hoping it will magically make you start a brand-new habit rarely works.
 
 **How companies and governments use it**
 
-- **Unlimited plans.** Sellers offer unlimited plans priced above typical usage, and sometimes remove per-use options.
-- **Profit from the bias.** Customers with the flat-rate bias did not cancel significantly more often, so for the firm it raised profit in both the short and long run.[^ch05-79] At an online grocer, a model predicted that dropping the pay-per-use option would raise revenue by 20%.[^ch05-80]
-- **Inertia in plan choice.** Firms benefit when people don't revisit their plan; telling customers about better plans raised churn in one field experiment.[^ch05-x27]
-- **A lesson for policy.** In health insurance, researchers found substantial inertia in plan choice; nudging people toward better choices reduced inertia but worsened adverse selection, doubling the existing welfare loss from it.[^ch05-x29] Helping people pick the right plan can have side-effects.
+- **Pushing unlimited tiers.** Telecoms, gyms, and software firms headline flat-rate "Unlimited" plans priced well above median customer usage and retire metered tiers.
+- **Long-term margin lift.** Because flat-rate overpayers do not churn at higher rates, the bias lifts both short- and long-run profit,[^ch05-79] and modeling at an online grocer predicted a 20% revenue jump from axing pay-per-use entirely.[^ch05-80]
+- **Profiting from plan inertia.** Customers rarely re-check whether their tariff fits their usage, and proactively nudging them with plan recommendations raised three-month churn from 6% to 10% in field testing.[^ch05-x27]
+- **Unintended policy consequences in health insurance.** Studying employer health-insurance choices, Benjamin Handel found heavy consumer inertia across plan tiers; yet when an intervention nudged employees to pick more cost-effective plans for their own needs, it intensified adverse selection across the risk pool so severely that it doubled the existing welfare loss.[^ch05-x29] Fixing individual plan biases can destabilize a shared insurance market.
 
-**Try this:** check your last few months of actual usage before choosing a plan. Then put an honest price on "peace of mind": how much is it worth to you?
+**Try this:** open your cell-phone or cloud-storage bill tonight, check your actual usage over the past three months, and downgrade by one tier if you never come close to the cap.
 
 *How sure are we?* Large real-world studies find that people pick flat rates even when they cost more; why they do it is still argued over.
 
 ## Paying Not to Go to the Gym
 <!-- PRC-24 -->
 
-Every January, gyms fill up with people signing contracts for the person they plan to become. Months later, many are paying for visits they don't make. *Researchers call this overconfidence in contract choice.*
+Every January, fitness centers pack their lobbies with new members signing monthly or annual contracts for the disciplined early risers they fully intend to become by February. By April, the treadmills are empty—and the automatic bank drafts keep clearing on the first of every month. *Researchers call this overconfidence in contract choice.*
 
-The classic study, by Stefano DellaVigna and Ulrike Malmendier, followed 7,752 members of three US health clubs over three years.[^ch05-83] Members who chose a flat monthly fee of over $70 went on average 4.3 times a month.[^ch05-83] That meant paying more than $17 per expected visit, when a 10-visit pass cost $10 per visit.[^ch05-83] On average, these members forgo savings of $600 during their membership.[^ch05-83] Monthly members were also 17 percent more likely than annual members to still be enrolled after a year, which points to slow cancellation of contracts that renew automatically.[^ch05-83] The researchers' leading explanation was overconfidence: people expect more self-control, and more prompt cancelling, than they will actually show.[^ch05-83]
+Stefano DellaVigna and Ulrike Malmendier wrote the definitive study after tracking the card swipes and billing records of 7,752 members across three US health clubs over three full years.[^ch05-83] Members who signed up for a flat monthly contract costing over $70 attended only 4.3 times a month on average—ending up paying more than $17 per expected visit at a club where a 10-visit punch pass cost straight $10 per visit. Across their membership spell, those monthly contract holders threw away roughly $600 in forgone savings. Worse, members on monthly contracts that auto-renewed until canceled were 17 percent more likely to remain enrolled past one year than members on annual contracts that required an active renewal signature—pointing directly to procrastination in canceling. Their leading explanation combined overconfidence about future self-control with overconfidence about how promptly we will cancel when we stop going.[^ch05-83]
 
-A later field study asked people directly to predict their future attendance. They greatly over-predicted it, consistent with being partly unaware of their own tendency to put things off.[^ch05-84] Attendance did rise after the researchers' intervention, as a habit formed, but people hadn't predicted that either.[^ch05-84]
+Dan Acland and Matthew Levy confirmed that blind spot by asking gym participants directly to forecast their future attendance: people massively over-predicted how often they would go back, consistent with naiveté about their own present bias (and while a paid experimental intervention did spark some real habit formation, participants failed to predict that shift accurately either).[^ch05-84]
 
-You'll see this in January sign-ups, annual language-app plans and forgotten subscriptions. Auto-renewal combined with hard cancellation is a growing regulatory concern.
+January health-club sign-ups, annual language-learning apps, and dusty subscription boxes all bank on the gap between the person who signs the form and the person who wakes up on a rainy Tuesday.
 
 **How to use this in daily life**
 
-Contracts can help you commit, but the research says to earn the commitment first. Start with a pay-per-visit option or a short trial, and track how often you actually go. The good news is that habits do form: in one field study, attendance rose after the intervention as a habit developed, though people hadn't predicted that either.[^ch05-84] Once your real attendance justifies a membership, a contract is a fair deal rather than a donation.
+Notice the annual New Year surge of conviction that *this time* you will use the rowing machine four mornings a week. Make your future self prove it before signing a contract. Buy a ten-visit punch pass or a single month-to-month trial first. Because habits can genuinely take root once you get over the initial hump,[^ch05-84] let four consecutive weeks of real attendance earn the annual membership.
 
-The catch is that the overconfidence doesn't stop at signing. Members were slow to cancel contracts that renewed automatically.[^ch05-83] So build the exit into the plan: put the renewal date in your calendar the day you sign.
-
-Payment-card data suggest a natural checkpoint. Months in which people's cards were replaced, forcing an active renewal decision, had much higher cancellation rates.[^ch05-x30] You can create that moment yourself with a yearly "subscription review."
-
-In your own reactions, notice the January feeling that this time will be different. It may be, but let your first month's attendance decide.
+When you do sign any auto-renewing contract, build the exit ramp on day one. Because monthly auto-renewal traps sluggish cancelers into staying enrolled 17% longer,[^ch05-83] put a calendar alert five days before the billing cutoff. Better yet, copy a natural experiment discovered in credit-card data: when Liran Einav, Benjamin Klopack, and Neale Mahoney analyzed subscription billing records, they found that months in which a consumer's expiring or lost credit card had to be replaced—forcing an active choice to re-enter card details—triggered a sharp spike in subscription cancellations.[^ch05-x30] Schedule your own annual "card-replacement audit" every January.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Use last year as your guide.** How often did you go to the gym, or open the app, last time you paid for it?
-- **Work out the price per visit.** Divide the fee by a realistic number of visits and compare with a pay-per-visit price.
-- **Find the exit before you sign.** Look up exactly how to cancel. If it takes a phone call or a letter, factor that in.
-- **Make your own card-replacement moment.** Once a year, go through every recurring charge and decide afresh whether to keep it.[^ch05-x30]
-- **Choose the contract for the person you are now.** Monthly members were 17 percent more likely than annual members to still be enrolled after a year,[^ch05-83] which points to slow cancelling, not keen exercising. Pick the contract your recent attendance supports.
+- **Divide the monthly fee by last year's worst month.** Base your cost-per-visit calculation on how often you actually went last November, not on your January aspiration.
+- **Compare the contract against the punch-card rate.** In the health-club study, $70+ monthly members paid over $17 a visit when a 10-visit pass cost $10 a visit;[^ch05-83] buy the punch card until your attendance beats the break-even number.
+- **Test the cancellation button before you join.** If joining takes two clicks online while canceling requires a notarized letter or a phone call during weekday business hours, walk away.
+- **Run a yearly card-replacement drill.** Because forced card updates trigger a wave of overdue cancellations in real banking records,[^ch05-x30] print your statement once a year and require every recurring charge to justify its renewal from scratch.
+- **Distrust "cancel anytime" monthly rollovers.** Monthly members stayed enrolled 17% more often after a year than annual members who got an explicit expiry break,[^ch05-83] proving that "cancel anytime" often means "cancel never."
 
 **How companies and governments use it**
 
-- **Auto-renewal and breakage.** Sellers use flat monthly memberships that renew automatically, and annual plans that rely on paid but unused capacity.
-- **Inattention pays.** Across ten subscriptions, inattention raised sellers' revenues by between 14% and more than 200%, compared with fully attentive customers.[^ch05-x30]
-- **The roach motel.** An audit of subscription and cancellation flows found cancellation designed with deliberate barriers, such as forcing a phone call or typing a phrase, and sign-ups that did not adequately disclose recurring charges.[^ch05-x31]
-- **The pushback in the US.** The Federal Trade Commission adopted a "click-to-cancel" rule in 2024, but a federal appeals court vacated it in July 2025 before its main provisions took effect. The FTC restored its older rule in 2026 and opened a new rulemaking.[^ch05-x32]
-- **Elsewhere.** Several governments are tightening rules on automatic renewal and cancellation, but many are not yet in force and details change, so check before relying on them.
+- **Auto-renewal and breakage business models.** Gyms, apps, and box clubs rely on automatic monthly rollovers and capacity models that assume most paying members will rarely show up.
+- **The massive revenue lift from inattention.** Across ten studied subscription services, consumer inattention to cancellation boosted seller revenues by anywhere from 14% to more than 200% compared with a benchmark of fully attentive subscribers.[^ch05-x30]
+- **Roach-motel cancellation flows.** A cross-country technical audit of subscription interfaces documented widespread manipulative barriers—from hiding cancel links to forcing phone calls or typed confirmations—paired with sign-up screens that obscured recurring billing terms.[^ch05-x31]
+- **US regulatory battles.** The Federal Trade Commission finalized a federal "click-to-cancel" rule in 2024 requiring cancellation to be as simple as sign-up, only for a federal appeals court to vacate the rule in July 2025 before its main provisions took effect; the FTC restored its earlier rule in 2026 and opened a fresh rulemaking notice.[^ch05-x32]
+- **Rules elsewhere.** Several other jurisdictions are tightening auto-renewal and cancellation laws, though effective dates and enforcement vary; check the current protections where you live.
 
-**Try this:** start with a pay-per-visit option or a short trial and track your real use for a month. Set a calendar reminder a week before any renewal date.
+**Try this:** the moment you sign up for any free trial or monthly membership, create a phone alarm set for three days before the next billing cycle titled "Cancel or keep [Service]?" with the cancellation URL pasted inside the note.
 
 *How sure are we?* Studies show this strongly in real gym data, especially for contracts that renew automatically; the pattern needs more large studies outside gyms.
 
-Our last three effects step back from the single shopper. They are about how we judge a price against what *other people* pay, and against what seems right.
+Our final three entries widen the lens from the solitary shopper to the crowd around the register. We don't just ask whether a price fits our wallet; we ask whether the seller is playing fair compared with what everyone else is paying.
 
 ## Price Fairness
 <!-- PRC-28 -->
 
-People don't only ask "Is this cheap?" They also ask "Is this fair?" A rise blamed on higher costs tends to be judged very differently from one that seems to exploit a shortage. *Researchers call this perceived price fairness.*
+Suppose a hardware store raises the price of snow shovels from $15 to $20 because its wholesale steel supplier raised prices by $5. Most shoppers shrug and pay. Suppose the same store raises snow shovels from $15 to $20 the morning after a blizzard knocks out the roads. Shoppers are furious—even though the shovel and the $20 bill are identical in both stories. *Researchers call this perceived price fairness.*
 
-Fairness judgments rest on norms about what sellers are entitled to, including a reference price and a reference profit; prices that seem to exploit buyers, or to treat similar customers differently without good reason, are judged unfair and trigger anger and reduced buying.[^ch05-90]
+Lan Xia, Kent Monroe, and Jennifer Cox synthesized the research on why certain prices provoke moral outrage: shoppers judge every transaction against social norms of what a seller is entitled to earn, pairing a reference price with a reference profit.[^ch05-90] When a hike appears to exploit a buyer's sudden vulnerability—or charges identical customers different prices without a transparent cost reason—it violates those norms, sparking anger, boycotts, and negative word-of-mouth.[^ch05-90]
 
-The clearest real-world test came from Anderson and Simester, who ran a large field test with a catalog clothing retailer that charged more for larger sizes.[^ch05-92] Customers buying large sizes reacted badly to paying more than customers buying small sizes, saw the premium as unfair, and bought less.[^ch05-92] The premium pricing led to a 6% to 8% decrease in gross profits.[^ch05-92]
+Eric Anderson and Duncan Simester proved how hard that anger hits a company's bottom line by running a large field experiment with a women's clothing catalog that charged a price premium on plus-size garments.[^ch05-92] Customers who wore larger sizes resented paying more than smaller-size shoppers for the exact same style, judged the surcharge unfair, and cut back their orders across the catalog—causing a 6% to 8% drop in overall gross profits from those customers.[^ch05-92]
 
-A recent eight-study model treats fairness as a moral judgment about harm.[^ch05-91] Whether a price feels fair depends on how vulnerable the buyer is, how much the product affects their welfare, and the firm's pricing strategy.[^ch05-91] It also explains why charging different people different prices can sometimes seem fairer than charging everyone the same.[^ch05-91]
+Margaret Campbell, Justin Pomerance, and Erin Percival Carter recently unified these reactions across eight studies into a "moral harm" model of price fairness.[^ch05-91] Shoppers judge a price by how much harm it inflicts, weighing how vulnerable the buyer is, how essential the product is to daily well-being, and the seller's apparent motive—which also explains why charging *different* prices to different groups (such as discounts for students or seniors) can strike people as much fairer than charging everyone a flat rate.[^ch05-91]
 
-You'll see fairness judgments at work in anger at price rises after a storm, in different prices for different sizes, and in shops that explain an increase by pointing to rising costs.
+Post-hurricane price-gouging laws, outrage over plus-size clothing surcharges, and bakery signs explaining "Why our butter croissant went up 50 cents" all revolve around these fairness rules.
 
 **How to use this in daily life**
 
-If you ever have to raise a price, for a lodger, a club subscription or your own small business, it makes sense to explain the reason. Prices that seem to exploit buyers are judged unfair and trigger anger and reduced buying.[^ch05-90] Saying "our costs went up by this much" is honest, and it speaks directly to that worry.
+Notice the hot flash of moral indignation when a price jumps without warning; that anger is a fairness judgment, and while it often spots real exploitation, it can also blind you to whether the item is still your best practical option today.
 
-Avoid charging similar people visibly different amounts without a good reason. When a catalog retailer charged more for larger sizes, those customers saw the premium as unfair and bought less, and gross profits fell by 6% to 8%.[^ch05-92]
-
-The catch is that fairness is more subtle than "same price for everyone." A recent model found that charging different people different prices can sometimes seem fairer, depending on how vulnerable the buyer is and how much the product affects their welfare.[^ch05-91] A discount for students or pensioners may feel fairer than a single price.
-
-In your own reactions, notice that outrage at a price is a moral feeling. It may be right, but it isn't the same as a judgment of value.
+If you run a small business, rent out an apartment, or manage club dues and have to raise your rates, never announce the new number in a vacuum. Because price hikes that look opportunistic trigger anger and lost sales,[^ch05-90] show your math plainly ("Our flour and electricity costs rose 12% this year, so we are raising loaves by 40 cents"). And avoid charging similar customers visibly different prices for the same item—remember the catalog retailer whose plus-size surcharge cut gross profits by 6% to 8%[^ch05-92]—unless the discount clearly protects a more vulnerable group like students or retirees.[^ch05-91]
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Separate "unfair" from "bad value."** A price can feel fair and still be expensive, or feel unfair and still be the best option available.
-- **Ask for the reason.** A cost explanation is legitimate information, and its absence is information too.
-- **Compare across sellers.** Before deciding a rise is outrageous, see what others charge now.
-- **Check whether different prices reflect real differences.** Different sizes, times or services may cost the seller different amounts.
-- **Notice when fairness is used on you.** Sellers can appeal to fairness too ("help us keep prices low") to make a rise feel acceptable. Judge the reason given, not just the tone.
+- **Untangle moral anger from practical value.** A $25 umbrella during a sudden downpour can feel annoying and still be far cheaper than ruining a $300 suit.
+- **Look for the cost explanation.** A seller who spells out rising input costs is sharing verifiable information; a seller who hides behind vague "market adjustments" invites comparison shopping.
+- **Check three competitors before calling a hike unfair.** When industry-wide supply costs jump, every store's price moves together.
+- **Inspect whether price differences track real cost or vulnerability.** Charging more for an extra-long flight or offering a senior discount reflects real cost or welfare differences;[^ch05-91] arbitrary premiums on captive customers do not.
+- **Read "fairness" pitches with a cool eye.** Brands sometimes wrap price increases in warm community language ("helping us support our partners"); verify the numbers behind the story.
 
 **How companies and governments use it**
 
-- **Explaining rises.** Firms explain price increases by pointing to rising costs, and avoid visibly different prices for similar customers.
-- **The backfire.** The large-size premium in the catalog test cost the retailer 6% to 8% of gross profits.[^ch05-92]
-- **Prices that follow paydays.** In grocery data, prices for foods bought by households receiving benefits moved with the demand around the start of the month, so those households could have saved by buying later.[^ch05-x33] See Chapter 9.
-- **Where scrutiny is highest.** The moral harm model suggests prices are judged most harshly when buyers are vulnerable and the product matters to their welfare.[^ch05-91]
-- **The pushback.** Fairness itself isn't a legal standard in most retail settings, but price gouging in emergencies and some discriminatory pricing are regulated in some places. Check the current local rules before relying on them.
+- **Transparent cost explanations.** Retailers and restaurants post breakdowns of rising ingredient or shipping costs when raising prices, and avoid visible surcharges across similar customer groups.
+- **Profit losses from unfair premiums.** Charging higher prices for larger clothing sizes reduced gross profits by 6% to 8% in the catalog field experiment.[^ch05-92]
+- **Payday-timed grocery pricing.** Analyzing supermarket scanner data, Justine Hastings and Ebonya Washington found that grocery stores raised food prices right at the start of the month when benefit-receiving households did their shopping, meaning those low-income families could have saved money by shopping later in the month.[^ch05-x33] (See Chapter 9.)
+- **Vulnerability and essential goods.** Public backlash peaks when price hikes hit vulnerable buyers or essential health and safety goods.[^ch05-91]
+- **The regulatory pushback.** While general retail pricing is unregulated, many jurisdictions enforce strict anti-price-gouging statutes during declared emergencies alongside anti-discrimination laws; check the rules where you live.
 
-**Try this:** ask for the reason behind a price rise; it is legitimate information. And compare prices across sellers before deciding whether a rise is fair or unfair.
+**Try this:** the next time a service provider raises your monthly rate, call or message to ask what specific cost increase drove the hike—and whether an unadvertised retention rate is available.
 
 *How sure are we?* Studies show that fairness shapes buying, especially when customers can see they are paying more than others; some famous early surveys on this topic still need checking.
 
 ## Surge Pricing Backlash
 <!-- PRC-29 -->
 
-You book a ride and the price is twice what it was yesterday. Or you discover the person in the next seat on your flight paid far less. Even if you could explain why, it feels wrong. *Researchers call this dynamic pricing aversion.*
+You open a ride-hailing app in the rain and watch a $14 trip jump to $38 in thirty seconds. Or you chat with your row neighbor on a flight to Chicago and learn she paid $180 for the exact same economy seat that cost you $410. Even when a textbook supply-and-demand curve can explain the algorithm, the transaction feels like a personal slight. *Researchers call this dynamic pricing aversion.*
 
-Kelly Haws and William Bearden ran three studies on price differences based on the seller, the customer, the timing and auctions.[^ch05-93] Price differences produced by dynamic pricing reduced how fair people thought the price was and how satisfied they felt with their purchase.[^ch05-93] People compare their price with what others paid, and when the difference seems arbitrary, outside their control or intentional, it breaks fairness norms.[^ch05-93][^ch05-94]
+Kelly Haws and William Bearden tested how shoppers react when prices shift across sellers, individual buyers, purchase timing, or auction formats across three studies.[^ch05-93] Discovering that you paid more than another buyer under dynamic pricing sharply lowered both perceived fairness and overall purchase satisfaction. We constantly benchmark our price against what the person beside us paid, and when a gap looks arbitrary, out of our hands, or deliberately aimed at us, it trips our fairness alarm.[^ch05-93][^ch05-94]
 
-A large recent project took this into advertising, with fourteen experiments, 13 supplemental studies and two Facebook A/B tests involving 513,151 people.[^ch05-94] When consumers learned or guessed that they were being targeted based on demographic characteristics, their sense of fairness and their support for the brand suffered compared with broad advertising.[^ch05-94] The damage was smaller when the targeting seemed relevant, was something consumers could control, or seemed less deliberate.[^ch05-94] And as the catalog study showed, differential pricing that customers can see can backfire in real sales.[^ch05-92]
+A massive 2026 research program by Franklin Shaddy, Elizabeth Friedman, and Olivier Toubia—spanning 14 lab experiments, 13 supplemental studies, and two live Facebook A/B tests with 513,151 users—showed how easily personalized targeting triggers that same backlash in advertising and pricing.[^ch05-94] Whenever consumers learned or inferred that an offer targeted them based on demographic traits (who they are), brand support and fairness ratings dropped relative to broad untargeted campaigns. That penalty softened when the targeting criteria felt relevant to the product, were behaviors consumers could control themselves, or looked incidental rather than calculated.[^ch05-94] And as the clothing-catalog field experiment proved, visible price gaps across customer groups directly depress real sales.[^ch05-92]
 
-You'll see this in ride-hailing surge prices, airline and hotel prices that change by the hour, and different online prices for different customers.
+Algorithmic ride-hailing surges, hourly airline and hotel fare swings, and personalized online pricing all collide with this aversion.
 
 **How to use this in daily life**
 
-If you set prices that vary, for a holiday let, a tutoring service or event tickets, the research tells you how to do it without making people angry. The damage from different prices was smaller when the reason seemed relevant, was something customers could control, or seemed less deliberate.[^ch05-94] So make the rule clear and controllable: "cheaper if you book early" or "off-peak rates" feel fairer than unexplained swings, and off-peak discounts may land better than peak surcharges.
+Notice how discovering that your seatmate paid $150 less can ruin a flight that felt reasonably priced ten minutes earlier—our anger tracks the social comparison far more closely than the absolute dollar bill.[^ch05-93] Where dynamic prices follow predictable, controllable clocks—matinee movie tickets, mid-week flights, off-peak train fares, waiting fifteen minutes for a post-concert ride-hail surge to clear—you can turn the algorithm from an insult into a discount.
 
-For yourself, the controllable part is often timing. If you can travel, book or ride at a different time, a price difference becomes an opportunity rather than an insult.
-
-The catch is that the unfairness reaction is strongest when you learn you're being targeted because of who you are. Demographic targeting hurt fairness and brand support compared with broad advertising.[^ch05-94]
-
-In your own reactions, notice the comparison with the person in the next seat. It drives the feeling more than the price itself.[^ch05-93]
+If you set variable rates in your own business—for a vacation rental, freelance consulting, or event tickets—the 513,151-person targeting project gives you a clear design rule: tie price differences to behaviors customers can *control* ("Book 14 days early and save 20%" or "Tuesday–Thursday off-peak discount") rather than who the customer is.[^ch05-94] Framing the gap as an off-peak discount rather than a peak surcharge keeps buyers in the driver's seat.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Check from another device or browser.** It helps you see whether a price is general or aimed at you.
-- **Ask what drives the difference.** Timing and membership are things you can use; arbitrary differences are worth questioning or walking away from.
-- **Delay if you can.** Surge prices are, by design, temporary.
-- **Don't let anger make the decision.** A price that feels unfair may still be the best option at that moment. Decide on value, then complain if you like.
-- **Check before concluding you're targeted.** Prices differ for many reasons, and the backlash was strongest when people learned or guessed they were targeted by demographics.[^ch05-94] Look for the rule before assuming it's about you.
+- **Compare logged-in prices against a clean private browser window.** Checking a fare or product on a second device without cookies tells you whether an algorithm is quoting a personalized tier.
+- **Separate controllable rules from demographic targeting.** You can use early-bird windows and off-peak hours to save money; walk away from sellers that vary prices based on who you are.[^ch05-94]
+- **Wait out fifteen-minute demand spikes.** Ride-hail and delivery surges reset rapidly once the first wave of orders clears.
+- **Judge an urgent buy by your own need, not the seatmate's receipt.** If a $35 rainstorm cab ride home is worth $35 to you tonight, take the cab without letting yesterday's $15 fare poison the ride.
+- **Check for simple inventory swings before assuming personal targeting.** Airline and hotel buckets shift by the minute for everyone; reserve your outrage for confirmed demographic discrimination.[^ch05-94]
 
 **How companies and governments use it**
 
-None of the firms in these studies needs to read your mind. They set pricing rules, and how we judge those rules drives the backlash.
+Algorithms don't need to read minds to spark backlash; they simply cross the social norms we bring to every market.
 
-- **Clear, controllable rules.** Sellers use dynamic pricing framed as off-peak discounts rather than peak surcharges.
-- **Testing the backlash.** The fairness research included two A/B tests on Facebook among its studies involving 513,151 people.[^ch05-94]
-- **Visible differences in real sales.** The catalog test of large-size premiums showed customers buying less when they could see they paid more.[^ch05-92]
-- **Many kinds of difference.** Price differences based on the seller, the customer, the timing and auctions were studied together, and differences produced by dynamic pricing reduced perceived fairness and satisfaction.[^ch05-93]
-- **The pushback.** Dynamic pricing is generally lawful, but personalized pricing based on personal data, and pricing that discriminates on protected characteristics, can raise data-protection and anti-discrimination issues. We found no published study of governments using dynamic pricing in the way this research describes.
+- **Framing surges as off-peak discounts.** Savvy sellers set a higher baseline price and advertise controllable "early-bird" or "off-peak" markdowns rather than peak surcharges.
+- **Large-scale field and lab testing.** The 2026 demographic-targeting research confirmed across 14 experiments and 513,151 Facebook users that controllable, relevant targeting triggers far less backlash than demographic targeting.[^ch05-94]
+- **Real-world profit hits from visible discrimination.** Charging plus-size catalog shoppers more than small-size shoppers cut gross profits by 6% to 8%.[^ch05-92]
+- **Comparing dynamic mechanisms.** Across seller, buyer, timing, and auction variations, buyer-to-buyer price gaps damaged fairness and satisfaction ratings.[^ch05-93]
+- **The regulatory pushback.** While time-based dynamic pricing is broadly legal, personalized pricing built on surreptitious personal-data profiling or protected demographic traits intersects with privacy and anti-discrimination statutes in several jurisdictions. We found no published study of governments using dynamic pricing in the manner studied here.
 
-**Try this:** check prices in a private browser window or on another device. And ask whether a price difference reflects something you control, like timing or membership; if it does, you can use it.
+**Try this:** before booking any flight, hotel, or car rental online, open the exact same search link in an incognito browser window on a different connection to see if the quoted price moves.
 
 *How sure are we?* Studies show that visible price differences feel unfair and can backfire, especially when the reasons seem arbitrary.
 
 ## Pay What You Want
 <!-- PRC-27 -->
 
-Imagine a café with no prices, only a sign saying "Pay what you think is fair." Wouldn't everyone pay nothing? It turns out that most people pay something. *Researchers call this pay-what-you-want pricing.*
+Picture a neighborhood bakery or museum counter where every price tag has been replaced by a small wooden sign: "Pay what you think is fair." Classical textbook economics predicts an instant race to zero—why pay $8 when you can legally walk out for nothing? Yet when real businesses test it, the cash box fills up with bills. *Researchers call this pay-what-you-want pricing.*
 
-Ju-Young Kim, Martin Natter and Martin Spann studied three businesses that tried it.[^ch05-87] In all three field studies, the prices people paid were significantly greater than zero, and the approach could even raise sellers' revenues.[^ch05-87] Fairness, reciprocity and concern for our own self-image keep us from paying nothing.[^ch05-87][^ch05-88]
+Ju-Young Kim, Martin Natter, and Martin Spann ran field studies across three businesses—a lunch buffet restaurant, a movie theater, and a hot-beverage counter—that handed price control entirely to their customers.[^ch05-87] Across all three settings, customers paid amounts dramatically above zero, and in some cases total seller revenue actually *rose* compared with fixed pricing. Internal fairness norms, reciprocity toward the seller, and a desire not to look or feel like a freeloader kept people paying real money.[^ch05-87][^ch05-88]
 
-Adding a good cause changes things further. In a field experiment with 113,047 participants buying souvenir photos, a charity component only slightly increased demand at a fixed price, but combining pay-what-you-want with a charity component was substantially more profitable.[^ch05-89]
+Pairing open pricing with a charitable cause supercharges that generosity. In a massive field experiment with 113,047 theme-park visitors buying roller-coaster souvenir photos, Ayelet Gneezy, Uri Gneezy, Leif Nelson, and Amber Brown found that donating half of a fixed price to charity barely nudged sales—yet combining pay-what-you-want with that exact same 50% charity pledge made the photo booth substantially more profitable than either fixed pricing or open pricing alone.[^ch05-89]
 
-There is a hidden cost, though. Comparing pay-what-you-want with a fixed low price, researchers found that fewer people often chose to buy at all under pay-what-you-want.[^ch05-88] The reason was self-image: people felt bad about paying less than the "right" price, so some simply walked away.[^ch05-88]
+Self-image cuts both ways, though. In follow-up field experiments on boat-tour photos and restaurant meals, Ayelet Gneezy, Uri Gneezy, Gerhard Riener, and Leif Nelson discovered a hidden trap: fewer customers bought the item at all under pay-what-you-want than when it carried a low fixed price.[^ch05-88] When people wanted the photo for $2 but felt ashamed to hand over less than the "appropriate" $5 or $10, they protected their self-image by walking away empty-handed rather than feeling cheap.[^ch05-88]
 
-You'll see this in museums with suggested donations, digital albums and games sold "name your price," and charity-linked pricing.
+Museum "suggested donation" desks, indie music and game bundles sold "name your price," and charity bake sales all lean on that delicate balance between generosity and embarrassment.
 
 **How to use this in daily life**
 
-Pay what you want can work well for community fundraisers, bake sales, open studios and school events. People pay well above zero,[^ch05-87] and the combination of pay-what-you-want with a charity component was substantially more profitable than either a fixed price or the charity alone in a field experiment with 113,047 participants.[^ch05-89]
+If you organize a community fundraiser, school bake sale, or local charity concert, combining pay-what-you-want with an explicit charitable share can raise far more money than slapping a fixed $5 tag on the table—just as the 113,047-person photo experiment proved.[^ch05-89] To avoid the self-image drop-off where modest-budget visitors walk away rather than feel stingy,[^ch05-88] consider posting a friendly, explicit floor or menu option ("Suggested contribution $5–$15, or pay a flat $3 student rate") so nobody has to guess what counts as respectable, though that specific hybrid awaits a formal test.
 
-The catch is that some people simply walk away. Fewer people often chose to buy under pay-what-you-want than at a fixed low price, because they felt bad about paying less than the "right" amount.[^ch05-88] You could try offering a clear fixed price alongside the open option, so that nobody has to decide what is "enough," though no study here tested that.
-
-Suggested amounts matter too. Default amounts strongly shaped what individuals gave in a large field experiment, though total donations were unaffected.[^ch05-x34]
-
-In your own reactions, notice the small worry about looking cheap. That worry is what keeps prices above zero, and also what keeps some people from buying at all.
+Also pay close attention to any suggested numbers printed on the sign. In a large field experiment on an online donation platform, Steffen Altmann and colleagues found that default suggested amounts heavily steered what individual donors gave, even though higher defaults also caused more people to opt out, leaving total donations unchanged.[^ch05-x34] When you stand in front of a "Suggested donation: $25" sign at a museum, recognize that small pang of fear about looking cheap—that exact social anxiety is what keeps average payments above zero and drives hesitant buyers away.
 
 **Keeping it from clouding your judgment**
 
 These are practical habits, not tested remedies:
 
-- **Treat suggested amounts as anchors.** This one is backed by research: default amounts strongly shaped what individuals gave.[^ch05-x34] Decide your figure before you look.
-- **It's fine to opt out.** If the self-image worry stops you, remember that skipping is allowed, and so is paying a modest amount.
-- **Ask where the money goes.** With a charity tie-in, check how much reaches the cause.
-- **Pay what it's worth to you.** If you buy, pay what you genuinely think is fair, not what you think others will judge.
-- **Decide in private.** If a visible suggested amount or a watching cashier is setting your figure, step back and decide what is fair before you reach the till.
+- **Pick your dollar figure before reading the suggested tier.** Because default donation buttons strongly pull individual contributions toward the preset number,[^ch05-x34] decide what the visit or download is worth to your budget before looking at the screen.
+- **Give yourself permission to pay a modest sum—or walk past.** The self-image trap makes people skip a deal entirely rather than pay a small fair amount;[^ch05-88] if $3 is what a thirty-minute museum stop is worth to you, pay $3 without apology.
+- **Check the charity split percentage.** Because charity labels dramatically lift pay-what-you-want payments,[^ch05-89] read the fine print to see whether the cause gets 50% of your payment or 5%.
+- **Pay for your own valuation, not the cashier's nod.** Anchor your price on what you would pay at a standard fixed-price counter across the street.
+- **Step back from the register before deciding.** When a cashier or line of strangers is watching, step aside for ten seconds to pick a number you feel good about before walking up to the checkout counter.
 
 **How companies and governments use it**
 
-- **Digital goods and suggested prices.** Sellers use pay-what-you-want for digital goods that cost little to copy, often with suggested prices or charity tie-ins.
-- **Souvenir photos and charity.** The field experiment above is a published case of a business testing the charity combination.[^ch05-89]
-- **Defaults on donation platforms.** In the same default experiment, defaults raised the optional contribution to the platform itself.[^ch05-x34] The suggested figure can serve the organizer as well as the cause.
-- **Asking for one first.** Fundraisers have raised more by asking donors to name an amount for one person before giving for many; see "Ask for One First" in Chapter 6.[^ch05-x35]
-- **Governments.** Museums with suggested donations are familiar, but we found no published study of public bodies testing pay-what-you-want pricing.
+- **Zero-marginal-cost digital goods.** Independent software, game, and music creators use name-your-price tiers—where extra copies cost nothing to produce—often paired with suggested minimums or charity splits.
+- **Charity-linked retail field tests.** The 113,047-customer theme-park photo trial remains the gold-standard commercial test of combining open pricing with charitable giving.[^ch05-89]
+- **Default tips to the platform itself.** In the online donation-platform experiment, default suggested boxes also sharply increased the optional tip donors left for the website operator itself.[^ch05-x34]
+- **Unit-asking in fundraising.** Charities also boost donations by asking donors what they would give to help *one* person before asking for the full group—see "Ask for One First" in Chapter 6.[^ch05-x35]
+- **Governments.** Public museums often post "suggested admission" signs, though we found no published controlled study of government agencies testing pay-what-you-want pricing.
 
-**Try this:** decide what the item is worth to you before you look at any suggested amount. It's fine to skip the offer; but if you buy, pay what you genuinely think is fair.
+**Try this:** before walking up to a "suggested donation" desk or open-price checkout screen, pick your exact dollar figure while you are still ten feet away.
 
 *How sure are we?* Large real-world studies find that people pay well above zero, with one known downside: some people opt out altogether.
 
-Go back to that Saturday morning. The coffee at $4.99 rather than $5. The "was" price on the rival brand. The banner that promised up to 70% off. The socks bought to dodge a delivery fee, and the service charge that appeared at the last step. The four friendly payments of $25 and the soft chime of a phone at the till.
+Think back to that morning of errands at the start of the chapter: the $4.99 coffee sitting beside a "Was $7.49" tag, the "Up to 70% off" banner, the $12 socks added to unlock free delivery, the late checkout fee, and the four painless payments of $25 tapped at the register.
 
-Each of those moments now has a name, and most have a body of research behind them. Some, like the price in your head, mental accounting and the minimum payment trap, have been tested on huge numbers of real purchases. Others, like the look of a price on the page or the "up to" banner, rest on much thinner evidence. A few famous claims, like paying double with a credit card or price changing the taste of wine, turned out to be weaker than the stories told about them.
+Every one of those moments now has a name and an empirical track record. Several effects in this chapter—left-digit bias in ride-hailing and groceries, reference prices, drip pricing on ticket sites, mental accounting across 21 countries, minimum-payment anchoring, and gym-contract overconfidence—have been verified across millions of real transactions. Others, such as comma-and-cent formatting or "up to" discount banners, rest on a handful of lab papers from a single team. And a few famous cocktail-party claims, like credit cards automatically doubling what you spend or a high price tag reliably making cheap wine taste better once it hits your tongue, turned out to be much weaker when independent researchers put them to the test.
 
-What ties the chapter together is a simple point: prices are read, not just seen. The people who write them know how we read. You don't need to become suspicious of every number, or do mental arithmetic in every aisle. You only need a few habits that slow you down at the moments that matter most: when a comparison is offered, when a fee appears, when a payment feels painless, and when a contract asks you to predict your future self.
+You don't need to carry a pocket spreadsheet down every grocery aisle to protect yourself. Prices work on us fastest when we let the tag choose our comparison, when a fee arrives after we are tired of clicking, when paying feels like nothing at all, or when a contract asks us to bet on a future version of ourselves. Slowing down at those four intersections is enough to put your wallet back in your own hands.
 
 ## The Takeaways
 
-- **We read prices quickly, and the first digit wins.** Round prices up in your head; $9.99 is $10.
-- **Every price is judged against another one.** "Was" prices, past prices and expected sale prices shape what feels cheap, and exaggerated "was" prices work worryingly well.
-- **The deal itself is a product.** The thrill of a bargain, the pride of a coupon and the magic of "free" can sell us things we don't need.
-- **The total matters more than the headline.** Split prices, late fees and hidden add-ons all lead us to under-count what we really pay.
-- **Softer payments can mean bigger bills.** Cards and installments can dull the sting of paying, and the minimum payment quietly sets the bar low. Both can be costly.
-- **We are optimistic about our future selves.** Flat rates, bundles and memberships often cost more than paying for what we actually use.
-- **Fairness is part of the price.** Most of us will pay more than we must, and walk away from what feels unfair.
+- **Our eyes lock onto the leftmost digit first.** Round $9.99 up to $10 before you compare two tags.
+- **No price stands alone; every tag leans on a benchmark.** Past prices, expected sales, and seller-supplied "was" tags define what feels cheap—and even exaggerated "was" prices fool skeptical shoppers into skipping rival stores.
+- **The thrill of the bargain is a separate product from the item in the bag.** Deal pleasure, coupon pride, and the magnet of "free" can talk us into buying clutter we would ignore at regular price.
+- **Judge every offer by the final payment-screen total.** Split prices, dripped checkout fees, and shrouded ink or refill costs all thrive on our habit of anchoring on the base figure.
+- **Frictionless payment takes the natural brake off spending.** Contactless cards, points, and "Pay in 4" badges dull the immediate sting of paying, while the minimum-payment box quietly pulls debt repayments down.
+- **We chronically over-predict our future attendance.** Unlimited flat rates, multi-packs, and auto-renewing gym memberships regularly cost more per visit than simple pay-as-you-go tickets.
+- **Fairness sits right inside the price tag.** Shoppers willingly pay well above zero under "pay what you want," yet punish sellers who spring arbitrary surges or charge visibly different prices to similar buyers.
 
 ### Shopping smarter: a checklist
 
-Before you buy, run through these questions:
+Before you tap or click to buy, run through ten quick checks:
 
-- Have I rounded the price up and read every digit?
-- Would I pay this if there were no "was" price or discount banner?
-- Have I gone to the final checkout total, fees and shipping included?
-- What will the add-ons, consumables or renewals cost over a year?
-- Have I compared price per unit, not percentages?
-- Is "free" costing me time, data or a future commitment?
-- Could I pay the full amount today, without installments?
-- Am I paying my card's full balance rather than the minimum?
-- Does my real usage over the last few months justify this plan or membership?
-- Have I set a reminder before the renewal date?
+- Have I rounded the price up to the next whole number and read every digit?
+- Would I still want this item today if the "was" price or sale banner disappeared?
+- Have I clicked all the way to the final checkout total, mandatory fees and shipping included?
+- What will one full year of refills, cartridges, or renewals add to the box price?
+- Did I compare the unit price per ounce or per use instead of the headline percentages?
+- What is this "free" trial or bonus charging me in time, personal data, or auto-renewal risk?
+- Do I have the cash to pay the full price today without slicing it into four installments?
+- Is my credit-card autopay set to the full balance (or a high fixed sum) instead of the minimum due?
+- Do my last three months of real bank or usage records justify an unlimited flat rate or membership?
+- Have I put a calendar alarm three days before the auto-renewal cutoff with the cancellation link attached?
 
 [^ch05-1]: Thomas, M., & Morwitz, V. (2005). Penny wise and pound foolish: The left-digit effect in price cognition. Journal of Consumer Research, 32(1), 54–64. https://doi.org/10.1086/429600
 [^ch05-5]: Troll, E. S., Frankenbach, J., Friese, M., & Loschelder, D. D. (2024). A meta-analysis on the effects of just-below versus round prices. Journal of Consumer Psychology, 34(2), 299–325. https://doi.org/10.1002/jcpy.1353

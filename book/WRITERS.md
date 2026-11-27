@@ -1,6 +1,6 @@
 # Brief for Chapter Writers
 
-You are writing one chapter of *The Price in Your Head: The Science of Why We Buy, and How to Shop Smarter*, a popular-science ebook for general readers.
+You are writing one chapter of *You Thought It Was Your Idea: Real-Life Inception and the 316 Tested Mind Hacks Behind Every Purchase*, a popular-science ebook for general readers.
 
 ## Read first
 

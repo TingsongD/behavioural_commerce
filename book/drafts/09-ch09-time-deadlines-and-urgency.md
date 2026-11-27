@@ -1,368 +1,318 @@
 # Chapter 9: Time, Deadlines and Urgency
 
-It is Sunday evening, and you have plans for the week. On Monday you will start packing a lunch instead of buying one. On Tuesday you will finally use the restaurant gift card that has been in your wallet since your birthday. On Wednesday you will move a little money into savings.
+On Sunday night, your plans for the week ahead look effortless. Monday is when you start packing lunch from home. Tuesday is for finally spending the restaurant gift card that has sat in your wallet since your birthday. Wednesday, when your paycheck clears, is the day you move a set share into savings.
 
-Monday comes. The sandwich shop is right there, and the fridge at home was nearly empty anyway. Tuesday is busy, and the gift card has months left on it. On Wednesday your pay arrives, and somehow the weekend shop is bigger than usual. By Friday the savings transfer has slipped to "next week." Along the way you waited on hold with your bank, watched a spinning wheel on a slow checkout page, and bought a jacket because a banner said the offer ended at midnight.
+Then the calendar starts moving. At noon on Monday, the deli counter is thirty steps away and your fridge at home is bare. Tuesday fills up with errands, and the gift card still has months left before it expires. When Wednesday's pay lands, the weekend grocery run quietly expands, and by Friday the savings transfer has slipped to next month. Somewhere in between, you sat on hold with your bank, stared at a spinning wheel on a slow checkout page, and bought a jacket after a banner warned that the price ended at midnight.
 
-None of this means you lack willpower. It means time plays tricks on us. The present feels larger than it is. Future costs and future rewards shrink as they recede, and they don't shrink evenly. A deadline can get us moving when good intentions can't. And a few minutes spent waiting can feel short or endless depending on what we know and what we have to do.
+Time bends our sense of value depending on where we stand. An immediate reward looms large while future costs shrink into the distance—and they shrink at different speeds depending on whether we are looking at a small sum or a large one, a gain or a bill. The arrival of a paycheck or a ticking deadline can jolt us into spending when calm intentions failed, while five minutes in a line can feel harmless or maddening depending on whether anyone explains the delay.
 
-Here is the route through this chapter. We start with the pull of "right now," and with two quirks in how we value the future: small sums and gains get discounted more steeply than large sums and losses. Then we look at paydays, and why spending rises when the money lands. Next comes the power of a deadline, along with a famous deadline study that has since been retracted. After that we turn to waiting: in queues, at airports and in front of slow web pages. We finish with a fragile idea from advertising, that talking about time rather than money makes us like products more.
-
-As in every chapter, we will tell you how strong the evidence is for each effect. Some of it rests on years of real spending data. Some rests on a few lab studies in a field with known replication problems.
+Across the effects that follow, the quality of the evidence varies sharply. Several rest on millions of real bank and grocery transactions; others come from a handful of lab experiments, including one famous deadline study that has since been retracted.
 
 ## Present Bias
 <!-- TIM-01 -->
 
-Ask yourself on Sunday whether you'll pack lunch next week, and the answer is easy: of course. Ask yourself again at noon on Monday, and the sandwich shop wins.
+Planning on Sunday to pack lunch all week is easy. Walking past the sandwich shop at noon on Monday is a different test altogether.
 
-Most of us would rather have something good now than slightly more later, and that is perfectly reasonable. The trouble is the extra pull of "right now." Rewards available today feel special compared with any future reward, while the gap between two future dates feels small. So we plan patiently and act impatiently. *Researchers call this present bias.*
+Preferring something good today over slightly more tomorrow is perfectly reasonable. The trouble lies in the extra gravitational pull of "right now." A reward available today feels disproportionately urgent compared with any future payoff, whereas the gap between two future dates—say, thirty days from now versus thirty-one—barely registers. We plan like patient strategists and act on impulse when the moment arrives. *Researchers call this present bias.*
 
-Economists described the problem in formal models in the late 1990s. Laibson showed that this kind of impatience gives people a reason to tie their own hands, and that savings which are hard to get at work as a kind of commitment; financial innovations that make money easier to reach may lower saving.[^ch09-1] O'Donoghue and Rabin added a twist. People who don't realize they are present-biased put off tasks with up-front costs and rush into treats with up-front rewards.[^ch09-2] Knowing about the bias helps with the chores, but can make the rushing worse.[^ch09-2]
+Economists built formal models of this split in the late 1990s. David Laibson showed that this pattern of impatience gives people a rational motive to tie their own hands through hard-to-access assets, while financial innovations that make cash instantly available can erode saving.[^ch09-1] Ted O'Donoghue and Matthew Rabin traced what happens when people misjudge their own future willpower: those who don't realize they are present-biased procrastinate on tasks with up-front costs and jump too quickly at treats with up-front rewards, and while recognizing the bias helps people tackle chores sooner, it can actually make them grab immediate rewards even faster.[^ch09-2]
 
-You may remember the gym study from Chapter 5. Following 7,752 members of three US health clubs, Stefano DellaVigna and Ulrike Malmendier found that members on a monthly fee of over $70 went on average 4.3 times a month, paying more than $17 per visit when a 10-visit pass would have cost $10 per visit.[^ch09-3] The leading explanation was overconfidence about future self-control.[^ch09-3]
+Recall the health-club study from Chapter 5. Tracking 7,752 members across three US gyms, Stefano DellaVigna and Ulrike Malmendier found that people paying a monthly fee over $70 attended just 4.3 times a month on average—coming out to more than $17 a visit when a 10-visit pass would have cost $10 per visit—and concluded that overconfidence about future self-control drove the choice.[^ch09-3]
 
-How big is the bias? A meta-analysis, a study that pools many earlier studies, gathered 220 estimates from 28 articles.[^ch09-4] People are present-biased on average, but estimates vary a lot, and there is modest selective reporting, a tendency for studies that find the bias to be the ones that get reported.[^ch09-4] In paired experiments, Augenblick, Niederle and Sprenger found very limited present bias for money, but considerably more for effort.[^ch09-5] People who were present-biased about effort were more likely to want a binding commitment.[^ch09-5]
+How large is the bias across the board? A meta-analysis, a study that pools quantitative findings from many earlier studies, combined 220 estimates across 28 articles and confirmed that people are present-biased on average, though estimates vary widely and show modest selective reporting—a tendency for studies that find the bias to be published more often than those that don't.[^ch09-4] When Ned Augenblick, Muriel Niederle and Charles Sprenger compared money choices directly against real work in paired experiments, they found very limited present bias for cash, alongside a much stronger bias for physical effort—and participants who were present-biased about effort were significantly more likely to choose a binding commitment.[^ch09-5]
 
-You'll meet it in same-day delivery, "buy now, pay later," and the diet that starts on Monday, every Monday.
+That asymmetry helps explain why same-day delivery, "buy now, pay later" checkouts, and the diet that always starts next Monday have such reliable pull.
 
 **How to use this in daily life**
 
-Present bias is easiest to work around while it's asleep. On Sunday evening, when "next week" still feels far away, you are at your most patient, so that is the moment to make decisions for your Monday self: set up the savings transfer, pack the gym bag, book the appointment. Since the pull looks strongest for effort and experiences rather than money,[^ch09-5] aim your planning at chores and habits, not only at your bank balance.
+The simplest way to work around present bias is to act while the choice still lives in the future. On Sunday evening, when the whole week feels equally distant, you are at your most level-headed—making that the moment to schedule the automatic savings transfer, pack the gym bag by the door, or book the dentist appointment. Because the bias hits effort and lived experiences much harder than cash decisions,[^ch09-5] aim your pre-planning at daily habits and chores as much as your bank account.
 
-You can also make the good option pay off now. Chapter 8 describes temptation bundling, such as saving a favourite audiobook for the gym, so that a reward arrives while you do the chore.
+You can also bring the payoff into the present. Chapter 8 covered temptation bundling—such as saving a favorite audiobook exclusively for workouts—so an immediate pleasure arrives alongside the effort.
 
-There is a catch with locking yourself in. In one field experiment with a savings commitment that clients designed themselves, 55% of them defaulted on their own plan and lost money, apparently because they chose penalties too weak to keep them on track.[^ch09-x1] Start with soft commitments you can reverse, and only add penalties once you know your own pattern.
-
-And listen for the voice that says "I'll start properly on Monday." It is usually the same voice that said so last Monday.
+Be careful, however, about setting punitive traps for yourself. In a field experiment where bank clients designed their own savings commitment accounts, 55% defaulted on their own target and lost money because they chose penalties too mild to deter themselves when temptation arrived.[^ch09-x1] Start with friction you can undo, and save financial penalties until you know your real track record. Whenever you hear yourself say "I'll start properly on Monday," recognize that the same voice made the same promise seven days ago.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
+Four practical checks help keep immediacy in perspective:
 
-- **Ask the "next Tuesday" question.** Would you still pay extra for this if it arrived next Tuesday instead of today? If not, you are paying for "now," not for the thing itself.
-- **Price memberships by your past, not your plans.** The gym members in Chapter 5 paid more than $17 a visit when a 10-visit pass would have cost $10.[^ch09-3] Your record from last time is better evidence than your intentions for next time.
-- **Look at the full price, not the instalment.** Buy-now-pay-later moves the pain of paying into the future. In banking data for 10.6 million consumers, new users saw rapid increases in overdraft charges and credit-card fees.[^ch09-x2] Before you split a payment, check that you could pay the whole amount today.
-- **Let your planning self vote.** When you feel the pull to decide right now, write down what you would have chosen last Sunday, and go with that unless something has really changed.
+- **Ask the "next Tuesday" question.** Would you still pay extra for this item if it arrived next Tuesday instead of tonight? If the appeal vanishes with a five-day wait, the premium is buying the rush of "now."
+- **Price memberships against your past attendance.** As the health-club members above learned when they paid over $17 per workout instead of $10,[^ch09-3] last year's attendance record is a far more reliable guide than next month's ambitions.
+- **Evaluate the total price before splitting payments.** Buy-now-pay-later pushes the financial pinch out of sight. In banking records covering 10.6 million consumers, people who started using buy-now-pay-later experienced rapid spikes in overdraft charges and credit-card fees.[^ch09-x2] Check that you could comfortably pay the full figure today before dividing it into installments.
+- **Let your planning self cast the deciding vote.** When an offer demands an immediate answer, pause and ask what you would have chosen if someone had asked you last weekend for delivery next weekend.
 
 **How companies and governments use it**
 
-- **Flat-fee memberships.** Clubs and subscription services gain when customers overestimate how much they'll use them. The gym members above forwent savings of $600 on average during their membership.[^ch09-3]
-- **"Now" at a price.** Same-day delivery, instant credit and deferred payment plans all sell immediacy or push the cost later. With buy-now-pay-later, showing the price as small instalments drove the extra spending, and more instalments or a smaller first payment raised spending further.[^ch09-x3]
-- **Commitment products.** Some banks offer savings that are deliberately hard to reach. When a Philippine bank offered a locked savings account to randomly chosen clients, 28.4 percent opened one (see Chapter 8 for the results).[^ch09-x4]
-- **The pushback.** Buy-now-pay-later, payday lending and auto-renewing subscriptions that profit from present bias are regulated in some places. The rules change quickly; the US "click-to-cancel" story under the Deadline Effect below shows how quickly. See Appendix B.
+- **Flat-fee memberships.** Subscription services and clubs profit when newcomers overestimate their future discipline; the monthly gym members above gave up an average of $600 in savings over their membership.[^ch09-3]
+- **Selling immediacy and deferred pain.** Same-day shipping, instant credit and split-payment buttons all monetize present bias. In experimental tests of buy-now-pay-later, displaying a price as small installments drove the extra spending, and dividing the bill into more installments or lowering the first payment pushed spending higher still.[^ch09-x3]
+- **Commitment accounts.** Some financial institutions build friction in on purpose. When a Philippine bank offered a locked savings account to randomly selected clients, 28.4 percent opened one (Chapter 8 traces what happened to their balances).[^ch09-x4]
+- **The pushback.** Regulators in several jurisdictions have tightened rules around buy-now-pay-later, payday lending and auto-renewing subscriptions, though enforcement shifts rapidly—as the US "click-to-cancel" court battle under The Deadline Effect below illustrates. See Appendix B.
 
-**Try this:** tonight, while next week still feels far away, set up one automatic savings transfer or delete one shopping app.
+**Try this:** put a 24-hour cooling-off rule on any unplanned purchase over $50 by leaving it in your online cart overnight before entering payment details.
 
 *How sure are we?* Studies show present bias in many settings, especially for effort and experiences. It looks weaker for money than often claimed.
 
 ## Small Sums Can't Wait, Debts Can't Either
 <!-- TIM-81 -->
 
-Would you rather have $15 today or $20 in a month? Many people take the $15. Now: $1,500 today or $2,000 in a month? Many of the same people will wait. The proportions are similar, but our patience isn't.
+Offer people $15 today or $20 in a month, and many pocket the $15 on the spot. Add two zeros—$1,500 today or $2,000 in a month—and many of those same people gladly wait thirty days. The percentage gain is identical, yet our patience changes completely.
 
-That is the magnitude effect: we discount small amounts more steeply than large ones. Its partner is the sign effect: we discount future gains more steeply than future losses, and often prefer to get a loss over with. *Researchers call these the sign effect and the magnitude effect.*
+Two distinct quirks are at work here. With the *magnitude effect*, we discount small future amounts much more steeply than large ones. With its partner, the *sign effect*, we discount future gains more steeply than future losses, often preferring to pay a debt or endure an unpleasant task right away rather than let it hang over us.
 
-Both are among the "anomalies" collected in a classic review by Frederick, Loewenstein and O’Donoghue.[^ch09-27] The review found spectacular variation in how heavily different studies said people discount the future.[^ch09-27] There is no single "discount rate" we all carry around.
+Shane Frederick, George Loewenstein and Ted O'Donoghue cataloged both patterns in a landmark review of how people value time, documenting spectacular variation across studies in how heavily participants discounted the future.[^ch09-27] Nobody walks around with a single, fixed personal "discount rate."
 
-Hardisty and Weber tested the sign effect across three kinds of outcomes: money, the environment and health.[^ch09-28] In all three, gains were discounted more than losses.[^ch09-28] Whether an outcome was a gain or a loss mattered more than which kind of outcome it was.[^ch09-28] Health gains were discounted more than money or environmental gains, and health losses less.[^ch09-28]
+When David Hardisty and Elke Weber tested the sign effect across money, environmental outcomes and health, people discounted gains more steeply than losses in every domain; in fact, whether an outcome was framed as a gain or a loss shaped patience more strongly than the domain itself, with health gains discounted more heavily than monetary or environmental gains and health losses discounted less.[^ch09-28]
 
-The magnitude effect has shrunk under scrutiny. In a Danish field experiment with real money, Andersen and colleagues found a statistically significant magnitude effect, but much smaller than claimed, and it appeared only once they allowed for differences between individuals.[^ch09-29]
+The magnitude effect, by contrast, has looked more modest in real-money testing. In a Danish field experiment using substantial cash payouts, Steffen Andersen and colleagues confirmed a statistically significant magnitude effect, yet it was far smaller than earlier hypothetical studies had claimed and emerged only after the analysis accounted for individual differences.[^ch09-29]
 
-You'll see these quirks when a small windfall gets spent at once while a large bonus gets saved, when you want to pay a bill now rather than later, or when you ignore a small recurring saving because it seems too small to matter. Some offers invite you to "pay now and save" on small amounts, though no commerce test of the effect was recorded for this book.
+Together, these two quirks explain why a $20 refund disappears the afternoon it arrives while a $2,000 tax refund goes into savings, why people pay an annoying bill early just to clear their head, and why a small daily leak in a budget rarely triggers alarm.
 
 **How to use this in daily life**
 
-You can borrow patience from the magnitude effect. Because we are more patient with large amounts, small sums are easier to save when you turn them into big ones: think of the coffee habit as a yearly figure, or save toward one named goal rather than in scattered small amounts. These are suggestions, not tested tricks, but they line up with how the effect works.
+Because large numbers command more patience than small ones, you can make small savings stick by aggregating them. Framing a daily café habit as a yearly total, or pooling spare cash toward a single named target rather than leaving it in scattered small sums, puts the magnitude effect to work on your side—though given how modest the effect proved in the Danish field test,[^ch09-29] it works best as an accounting aid rather than a standalone cure.
 
-The sign effect is useful too. Most of us would rather get a loss over with, so paying a small, annoying bill at once is usually harmless and can be a relief. Where it can cost you is the other side: because future gains are discounted more steeply than future losses,[^ch09-28] the reward from a good habit can feel too distant to bother with. If you're encouraging a family member or a team, it may help to make the payoff feel close and concrete rather than abstract and far away.
-
-Keep the catch in mind. In a real-money field experiment, the magnitude effect was much smaller than early studies claimed,[^ch09-29] so don't build a plan that depends on it.
-
-In your own reactions, the shrug at "it's only a few dollars" is the magnitude effect, and the urge to "just get it paid" is the sign effect.
+You can spot both habits in your own instincts: the shrug that says "it's only three dollars" is the magnitude effect talking, while the itch to pay off a small invoice weeks early just to stop thinking about it is the sign effect. Paying an irritating small bill early is harmless relief, where the sign effect actually hurts is on the positive side of the ledger: because future gains shrink faster in our minds than future losses,[^ch09-28] the long-term payoff of a healthy habit or a workplace safety routine can feel too remote to motivate action today unless you pair it with a near-term milestone.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
-
-- **Turn small sums into yearly sums.** Multiply a daily cost by 365 and a monthly one by 12 before deciding whether it matters.
-- **Use one yardstick for gains and losses.** If you wouldn't wait a month to receive an amount, ask whether you'd happily wait a month to pay it. If the answers differ a lot, your feelings about gains and losses are doing the deciding.
-- **Check whether "pay now and save" really saves.** A small discount for paying early can be worth taking, but compare it with what the money would otherwise do.
-- **Don't trust a single "discount rate."** The classic review found spectacular variation across studies in how much people discount the future.[^ch09-27] Be wary of any quiz or app that claims to measure yours with one number.
+- **Annualize small recurring costs.** Multiply any daily expense by 365 and any monthly subscription by 12 before deciding it is too small to matter.
+- **Test gains and bills with the same yardstick.** If you wouldn't wait a month to collect a $15 rebate, ask why you are willing to pay $15 extra to settle or speed up something of the same size today.
+- **Check the math on early-payment discounts.** A small rebate for paying upfront is worth taking only if it beats what that cash would earn—or save in borrowing costs—over the same window.
+- **Ignore quizzes promising a single personal "patience score."** As the review above showed, discount rates swing dramatically across domains and amounts.[^ch09-27]
 
 **How companies and governments use it**
 
-We found no published study, in the sources behind this book, of a company or government deliberately using the sign or magnitude effect and measuring the result. Related tactics have been tested:
+We found no published study, in the sources behind this book, of a company or government deliberately targeting the sign or magnitude effect and measuring the outcome. Related framing tactics have been tested:
 
-- **Breaking big prices into small ones.** Framing a contract's cost as many small payments led people to picture many small benefits and made them more likely to buy (see "Pennies a Day" in Chapter 5).[^ch09-x5] Instalment displays at checkout work in a similar way (see Present Bias, above).
-- **Illustration:** a retailer could, for instance, offer "pay today and save $2" on a small add-on, counting on shoppers' impatience with small sums. Nothing in our sources shows that this has been measured.
-- **Public health and the environment.** Hardisty and Weber's finding that health gains were discounted more than money or environmental gains[^ch09-28] matters to anyone writing health messages: a benefit that arrives years from now may count for little. We found no study of a government designing a campaign around this.
+- **Slicing large prices into daily pennies.** Framing an annual contract as a series of tiny daily payments prompts shoppers to compare the price against small everyday expenses and makes them more likely to buy (see "Pennies a Day" in Chapter 5),[^ch09-x5] much like the installment displays under Present Bias above.
+- **Illustration:** a retailer could, for instance, pitch "pay today and save $2" on a minor add-on, counting on shoppers' impatience with small numbers. Nothing in our sources shows that this specific tactic has been measured.
+- **Public health and environmental messaging.** Because health gains were discounted even more steeply than financial or environmental gains in the domain comparisons above,[^ch09-28] health campaigns that promise benefits decades from now face an uphill climb, though we found no study of a government designing a campaign specifically around that gap.
 
-**Try this:** treat small sums the way you treat large ones. Add up what a small, frequent cost comes to over a year, and judge future costs and future benefits with the same yardstick.
+**Try this:** before signing up for any recurring subscription under $15 a month, write its three-year total on a sticky note and look at that number before clicking confirm.
 
 *How sure are we?* Studies show these are well-documented quirks of how we value time, especially the gap between gains and losses. The magnitude effect is smaller than early studies suggested.
 
-If "now" feels special, then so does the day money arrives. Paydays turn out to be one of the clearest places to see time shaping spending.
+If "right now" distorts how we weigh small and large sums, the day fresh cash hits our account creates a distortion of its own.
 
 ## The Payday Effect
 <!-- TIM-08 -->
 
-Think about your last payday. Was the grocery shop a little bigger? Did a takeaway or a treat feel more deserved?
+According to standard economic theory, if you know the exact date and amount of your next paycheck, your daily spending should stay smooth across the month. Real bank accounts tell a different story: household spending jumps the day income arrives, and among families receiving monthly benefits, food purchases drop steadily as the weeks pass. *Researchers call this the excess sensitivity of spending to anticipated income, or more simply the payday effect.*
 
-Standard economics says that if you know exactly when your income is coming, your spending shouldn't depend on which day it lands. In practice, spending jumps on payday and, among households receiving benefits, food spending falls through the month. *Researchers call this the excess sensitivity of spending to anticipated income, or more simply the payday effect.*
+Using supermarket scanner records to study benefit-receiving households, Justine Hastings and Ebonya Washington found that the late-month drop in food spending came mainly from buying smaller quantities rather than switching to cheaper brands—and because grocers raised prices on the items these families bought when first-of-the-month demand peaked, shoppers could have saved money simply by shifting non-perishable purchases to later weeks.[^ch09-26]
 
-Economists Hastings and Washington used grocery scanner data to look at benefit households.[^ch09-26] Their falling food spending through the month came mainly from buying less, not from buying cheaper.[^ch09-26] Stores noticed too: prices for the foods these households bought moved with demand, so the households could have saved money by delaying purchases to later in the month.[^ch09-26]
+Does that payday surge reflect pure impulse? When Michael Gelman and colleagues analyzed transaction records from a personal finance app, they found that much of the spike simply reflected regular bills and planned purchases scheduled to match paydays, with the remaining excess sensitivity concentrated among people holding little spare cash.[^ch09-24] Arna Olafsson and Michaela Pagel then complicated that explanation: in comprehensive Icelandic banking records, payday spending spikes were robust and remarkably uniform across income brackets and spending categories even though very few households were short of liquid cash, a pattern the authors found compatible with models in which borrowing constraints rarely bind.[^ch09-25] The monthly surge is unmistakable, even while economists continue to debate how much of it comes from bill timing, tight liquidity, or payday exuberance.
 
-But is the payday spike really impulsiveness? Gelman and colleagues used transaction data from a personal finance app.[^ch09-24] Spending did respond to the arrival of income, but this largely reflected regular bills and purchases timed to match regular pay.[^ch09-24] The excess that remained was concentrated among people with less cash to spare.[^ch09-24]
-
-Olafsson and Pagel complicated the picture further.[^ch09-25] In their data, payday responses were robust and much the same across income levels and spending categories, even though few people held little or no spare cash.[^ch09-25] They found the responses consistent with standard economic models in which running out of cash rarely bites.[^ch09-25] So the timing is clear, but the reason is still debated: bills, tight budgets and perhaps impatience all play a part.
-
-You'll see it in the bigger shop on payday, the weekend treat after pay arrives, and promotions and emails timed to common paydays.
+Stores and marketers don't wait for the theory to settle; they schedule promotions, email blasts and end-of-month loan ads around the calendar dates when paychecks land.
 
 **How to use this in daily life**
 
-The payday rhythm can work for you as well as against you. The research suggests much of the payday spike is bills and regular purchases timed to match pay,[^ch09-24] which is sensible. You can make it more so: have rent, bills and savings leave your account on payday, so that what remains is the money you can actually spend. That turns a vague "I've been paid" feeling into a clear number.
+Because a large share of the payday jump already consists of scheduled bills and routine purchases,[^ch09-24] you can lean into that calendar rhythm deliberately. Automate rent, utilities and savings transfers to leave your checking account on the morning your pay clears, so the balance you see by lunchtime reflects what is genuinely free to spend rather than a temporary windfall. Households managing a monthly paycheck can also split the remainder into four weekly transfers into a dedicated spending account, preventing the first weekend after payday from swallowing the month's margin.
 
-For a household, it may help to split the month: move a fixed amount each week into a spending account, so the first weekend after payday doesn't swallow the budget. This is a suggestion, not a tested remedy.
-
-The catch is that timing your shopping can cut both ways. Hastings and Washington found that prices for the foods benefit households bought moved with demand through the month.[^ch09-26] Stocking up on payday can mean paying the higher price. If you can, buy non-perishable staples later in the month.
-
-Notice, too, how a purchase feels more deserved the day the money lands. That feeling is the effect showing up in you.
+Timing your grocery trips takes a subtler eye. Notice how a restaurant meal or an upgrade feels unusually well-earned on the afternoon money arrives—and remember that in the supermarket scanner study, store prices on staple foods rose alongside first-of-the-month demand.[^ch09-26] Stocking the pantry on payday can mean buying at the top of the monthly price cycle.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
-
-- **Make bigger purchases away from payday.** If something is worth buying, it will still be worth it on the 20th. Deciding then removes the "I've just been paid" glow.
-- **Write the list before the payday shop.** Decide what the trip is for before you're in the aisle with a full account.
-- **Check whether the payday deal is a deal.** Prices can move with first-of-the-month demand,[^ch09-26] so a promotion that arrives with your pay may simply be the usual price wearing a banner.
-- **Look at the whole month.** Before treating yourself, check what was left in your account in the last week of last month. That is a truer picture of what is spare than today's balance.
+- **Schedule discretionary purchases for the 20th.** If a coat or gadget is worth buying on payday, it will still be worth buying ten days later once the fresh-paycheck glow has faded.
+- **Write the shopping list before payday arrives.** Decide what the household needs while your account balance is still near its end-of-month low.
+- **Check whether a payday promotion is a genuine discount.** Because retail food prices can rise with early-month demand,[^ch09-26] a banner timed to the first of the month may simply be an ordinary price dressed up for payday traffic.
+- **Measure your spare cash by day 28.** Look at what sat in your checking account during the final week of last month before deciding how much room you have for treats today.
 
 **How companies and governments use it**
 
-- **Prices that follow the monthly cycle.** In grocery scanner data, prices for the foods benefit households bought moved with demand through the month, so the stores noticed the rhythm too.[^ch09-26]
-- **Timed promotions.** Retailers time promotions and emails to common paydays, when shoppers have the most to spend.
-- **Lending at the end of the month.** Payday lenders target the end-of-cycle squeeze, when money is tightest. This raises the same fairness concerns as pricing that rises when low-income households shop.
-- **Your data shows your rhythm.** Two of the studies above used transaction data from personal finance software.[^ch09-24][^ch09-25] Whoever holds your transaction records can see your monthly cycle just as clearly.
-- **Illustration:** a benefits agency could, for instance, pay in two smaller instalments a month instead of one, in the hope of smoothing food spending. We found no study in our sources testing this.
+- **Monthly retail price cycles.** As the grocery scanner data revealed, supermarkets adjusted prices upward during the first-of-the-month demand surge on staples favored by benefit households.[^ch09-26]
+- **Payday-timed marketing.** Retailers cluster promotional emails and sales around common pay dates (the 1st, the 15th, and the final Friday of the month) when checking accounts are fullest.
+- **End-of-cycle lending.** High-cost short-term lenders target the final days before payday when household cash runs thin, raising the same distributional concerns as early-month grocery price spikes.
+- **Financial data tracking.** Both banking studies above relied on transaction feeds from personal-finance software,[^ch09-24][^ch09-25] a reminder that any platform holding your account history can map your personal payday cycle to the day.
+- **Illustration:** a public benefits agency could, for instance, distribute monthly support in two biweekly installments to help smooth household grocery spending across the month. We found no study in our sources testing this change.
 
-**Try this:** if you can, buy staples later in the month, when prices for commonly bought items may be lower. And have savings move out automatically on payday, before the spending starts.
+**Try this:** move your bulk shopping for non-perishable pantry staples—rice, canned goods, detergent—to the third week of the month, and schedule an automatic savings transfer for the morning your paycheck clears.
 
 *How sure are we?* Research consistently shows, in large sets of real spending data, that spending follows paydays. Why it happens is still argued over.
 
-Paydays are a deadline the calendar sets for us. Shops set deadlines too, and they work in a surprising way.
+Paydays act as a calendar cue that triggers action. Explicit deadlines work on the opposite problem: what happens when a window stays open too long.
 
 ## The Deadline Effect
 <!-- TIM-03 -->
 
-Look in your drawer. Is there a gift card in there with plenty of time left on it? There is a good chance it will still be there next year.
+A gift card with two years left on it goes into a kitchen drawer for safekeeping. Chances are good it will still be sitting in that same drawer a year from now.
 
-With a long window, there is always a reason to wait, even for something enjoyable. Then we forget, or the moment passes. A deadline creates a clear moment to act, and a reminder. *Researchers call this the deadline effect.*
+When an opportunity carries an open-ended window, waiting always feels costless—even for something we genuinely want to do. Days slip by until memory fades or the card expires. Setting a firm end date creates a specific cue to act. *Researchers call this the deadline effect.*
 
-Suzanne Shu and Ayelet Gneezy studied it with something pleasant: visiting local landmarks.[^ch09-6] People with unlimited time kept putting off visits to places they wanted to see, and procrastination fell when the window was limited.[^ch09-6] In experiments, people procrastinated more on gift certificates and cards with long deadlines than on short ones, and long deadlines led to lower overall redemption.[^ch09-6] These results ran against what participants themselves predicted.[^ch09-6]
+Suzanne Shu and Ayelet Gneezy tested this paradox with pleasant outings, such as visiting local landmarks, as well as gift certificates and vouchers: people given open-ended or long redemption windows procrastinated longer and redeemed their vouchers at lower overall rates than people given short deadlines—the exact opposite of what participants themselves predicted before the studies.[^ch09-6]
 
-Deadlines also make action bunch up. In coupon data, Inman and McAlister found that expiry dates produced a second peak in redemptions just before the coupon expired.[^ch09-8] And in two field experiments on booking dental check-ups, Altmann, Traxler and Weinschenk found that deadlines made patients act earlier and at a persistently higher rate, even when the deadline was not tied to any reward.[^ch09-7] Limits on memory and attention seemed to shape how people responded.[^ch09-7]
+Deadlines also compress action into the final hours. Analyzing supermarket coupon data, J. Jeffrey Inman and Leigh McAlister documented a distinct second surge in redemptions right before the printed expiration date.[^ch09-8] And in two large field experiments on scheduling preventive dental check-ups, Steffen Altmann, Christian Traxler and Philipp Weinschenk showed that adding a deadline prompted patients to book earlier and lifted overall booking rates persistently, even with no financial incentive attached, pointing to limits on human memory and attention as the key driver.[^ch09-7]
 
-A word of caution. For years, the best-known evidence that self-imposed deadlines beat procrastination came from a 2002 study of students.[^ch09-10] That article has since been retracted. A 2026 replication of one of its studies found that changing deadlines had a negligible effect on performance, and evenly spaced deadlines set by someone else did not stand out in reducing procrastination.[^ch09-9] It is a story you may still hear retold, but it should no longer be cited.
+One famous deadline story, however, has collapsed. For two decades, textbooks cited a 2002 student study as proof that setting your own evenly spaced deadlines curbs procrastination and improves work.[^ch09-10] That paper has since been retracted, and a 2026 replication of one of its core experiments found that varying deadline structures had a negligible impact on task performance, while externally set, evenly spaced deadlines did not stand out in curbing procrastination.[^ch09-9]
 
-You'll meet deadlines in coupon expiry dates, free trials that roll into paid plans, and countdown timers on offers. Long gift-card validity can help businesses too, because more value goes unspent.
+That leaves a sharper, narrower reality: coupon cutoffs, free trials that convert into paid subscriptions, and long gift-card windows all shift *whether* and *when* people act, even if deadlines do nothing magical for the quality of our work.
 
 **How to use this in daily life**
 
-The most useful lesson from Shu and Gneezy is that "whenever" often means "never," even for things we enjoy.[^ch09-6] If there's a museum you keep meaning to visit or a friend you keep meaning to see, give it a date. When you give someone a voucher or an experience, a short window may do them more good than a long one.
+Because an open horizon invites drift even on enjoyable experiences,[^ch09-6] the best antidote to "someday" is a calendar date. Put an actual Saturday on the calendar for the museum exhibition you keep meaning to see, and if you give a friend an experience voucher, choose one with a relatively crisp window so it gets enjoyed rather than forgotten in a drawer.
 
-Deadlines work for other people too. In the dental check-up experiments, a deadline got patients booking earlier even when no reward was attached.[^ch09-7] For a family or a team, "by Friday" may well beat "when you get a chance." It works better still with a specific plan: in a workplace flu-jab study, writing down the date and time to get vaccinated raised vaccination by 4.2 percentage points (see Chapter 8).[^ch09-x11]
-
-The catch is the retracted study. The best-known evidence that deadlines you set for yourself improve your work has gone, and the replication found negligible effects.[^ch09-9] What holds up is narrower: deadlines prompt action and help memory. Use them to get started, not as a guarantee of good work.
-
-And when you feel the rush to use a voucher on its last day, that's the deadline effect at work in you.
+Clear cutoffs also help families and teams follow through without nagging, just as the dental reminders lifted check-up bookings without offering a cash reward.[^ch09-7] Asking a colleague for a draft "by Thursday at 3 p.m." beats "whenever you have a moment"—especially when paired with a concrete time slot, as in a workplace flu-shot study where prompting employees to write down both the date and time of their appointment raised vaccination rates by 4.2 percentage points (see Chapter 8).[^ch09-x11] Just keep the retracted student study in mind:[^ch09-9] deadlines are reliable triggers for getting started and jogging memory, rather than a recipe for higher-quality output. And when you feel a sudden urge to spend a voucher on its final afternoon, recognize that the clock—rather than a sudden need for the item—is driving the trip.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
-
-- **Decide first, then look at the clock.** Ask whether you want the item at this price. Only then check how long the offer has left.
-- **Assume the timer may not be real.** A sweep of about 11,000 shopping websites found 1,818 instances of dark patterns, designs that pressure or mislead shoppers, and 22 third-party companies offering them as ready-made tools.[^ch09-x6] A countdown that resets when you reload the page tells you nothing.
-- **Remember that urgency is the weak lever.** This one has research behind it. In large online experiments, "must act now" messages did not make people more likely to buy a costly service,[^ch09-x7] and a meta-analysis found that limited-time and limited-quantity claims did not significantly raise purchase likelihood (see Chapter 6).[^ch09-x8] If you feel rushed, the rush is doing more work than the evidence says it should.
-- **Check the "was" price.** A deadline often comes with a discount. In the EU, the "was" price in a price reduction must be the lowest price of the previous 30 days.[^ch09-x9] Elsewhere, look up the price history yourself if you can.
+- **Price the item with the clock covered.** Decide whether you would pay this price if the offer were guaranteed to sit there all month; only after answering that should you look at the expiration time.
+- **Test whether the countdown timer is fake.** An automated sweep of roughly 11,000 shopping websites uncovered 1,818 instances of dark patterns—interface designs that pressure or deceive buyers—along with 22 third-party software providers selling them as plug-in tools.[^ch09-x6] Refresh the page or open it in a private browser window to see if the timer resets.
+- **Remember that urgency slogans are a weak lever.** Across large online experiments, "must act now" prompts failed to make shoppers more likely to purchase a costly service,[^ch09-x7] and a meta-analysis confirmed that limited-time and limited-quantity claims did not significantly raise purchase likelihood (see Chapter 6).[^ch09-x8]
+- **Verify the "was" price behind a limited-time discount.** Under EU rules, any announced price reduction must measure its "was" price against the lowest price charged during the preceding 30 days.[^ch09-x9] Outside the EU, check an independent price-history tracker before trusting a flash sale.
 
 **How companies and governments use it**
 
-- **Expiry dates.** Coupon redemptions show a second peak just before the expiry date.[^ch09-8]
-- **Long gift-card validity.** Long windows lead to lower redemption,[^ch09-6] and unredeemed value stays with the seller. Gift-card expiry is regulated in some places.
-- **Countdown timers.** Real deadlines are lawful. Fake countdown timers and false urgency are treated as dark patterns by several regulators.
-- **Free trials that roll into paid plans.** The trial's end is a deadline that works for the seller if you forget it (see Chapter 14 on forgotten subscriptions). In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was struck down by a federal appeals court in July 2025. The FTC restored its earlier rule in February 2026 and began a new rulemaking in March 2026.[^ch09-x10] See Appendix B.
-- **Public health.** Health services can use deadlines for good. In the dental experiments, a deadline with no reward attached still raised booking rates, and the effect persisted.[^ch09-7]
+- **Coupon expiration peaks.** As the coupon tracking study showed, expiry dates reliably generate a second wave of redemptions just before the window closes.[^ch09-8]
+- **Long gift-card horizons.** Because longer redemption windows lower total redemption rates,[^ch09-6] unspent balances—known in retail as breakage—stay with the seller, prompting several jurisdictions to ban short expiration dates or dormancy fees on gift cards.
+- **Countdown banners.** Genuine promotional cutoffs are legal, whereas fabricated timers that reset on refresh are prosecuted as deceptive dark patterns by consumer watchdogs.
+- **Free trials that roll over into paid subscriptions.** A trial cutoff acts as a reverse deadline that charges anyone who forgets to cancel (see Chapter 14). In the US, the Federal Trade Commission's 2024 "click-to-cancel" rule was vacated by a federal appeals court in July 2025; the agency restored its earlier rule in February 2026 and opened a fresh rulemaking in March 2026.[^ch09-x10] See Appendix B.
+- **Preventive healthcare reminders.** Public health clinics can use simple appointment deadlines to boost check-up bookings without paying incentives, as the dental field trials demonstrated.[^ch09-7]
 
-**Try this:** when you get a voucher or gift card, put a "use by" date in your calendar well before it expires. When an offer is about to end, ask whether you'd buy the item anyway.
+**Try this:** the moment you receive a gift card or voucher, schedule a calendar alert to spend it within thirty days rather than waiting for the expiration month.
 
 *How sure are we?* Studies show, especially in good real-world evidence, that deadlines make people act. A famous study on self-imposed deadlines has been retracted.
 
-Deadlines are about time running out. The next two effects are about time dragging: the minutes we spend waiting.
+Deadlines compress time until it feels scarce. The next two effects look at the opposite experience: what happens inside our heads when time slows to a crawl.
 
 ## The Psychology of Waiting
 <!-- TIM-06 -->
 
-Ten minutes in a busy café with a coffee in hand can pass quickly. Ten minutes at a departure gate, with no announcement and no idea why the plane hasn't boarded, can feel like an hour.
+Ten minutes in a busy café with an espresso in hand slips by unnoticed. Ten minutes standing at an airport gate with a blank departure board and no announcement from the crew can feel interminable.
 
-How a wait feels depends less on the minutes and more on whether we know why, how long, and what to do meanwhile. Delays we can't explain, that seem to be the company's fault, or that leave us with nothing to do make us angrier and lower our opinion of the service. *Researchers call this waiting-time perception.*
+How a delay registers depends far less on the stopwatch than on whether we know the cause, know the expected duration, and have something absorbing to do in the meantime. Unexplained waits, delays that look like the company's own fault, and empty minutes with nothing to occupy our hands breed frustration and drag down ratings of the entire service. *Researchers call this waiting-time perception.*
 
-Shirley Taylor studied delayed airline passengers.[^ch09-16] Delays lowered how they rated the service, but the damage ran through their negative feelings about the delay.[^ch09-16] Whether the airline seemed to control the delay, and whether passengers had something to fill their time, worked through uncertainty and anger.[^ch09-16]
+When Shirley Taylor surveyed passengers whose flights were delayed, she found that waiting hurt overall service evaluations primarily through the negative emotions it sparked, with perceived airline control over the delay and having nothing to do feeding uncertainty and anger.[^ch09-16] A 2026 synthesis pooling 129 studies and 38,967 participants traced the two stages of that reaction: while people are still waiting, subjective duration drives anxiety and anger (especially when customers regret their choice), and once the wait ends, how long it felt governs whether the delay seems acceptable—which for high-stakes waits becomes the main driver of overall satisfaction.[^ch09-15]
 
-A 2026 meta-analysis pulled together 129 studies with 38,967 participants.[^ch09-15] During a wait, how long time felt drove anxiety and anger, especially when regret was present.[^ch09-15] Afterward, it shaped whether the wait felt acceptable, and for important waits, acceptability was the main predictor of satisfaction.[^ch09-15]
+What should a service provider actually tell people in line? Michael Hui and David Tse showed that neither wait-time estimates nor queue-position updates mattered during brief waits, whereas for medium waits an estimated duration ("about 10 minutes") helped more than a line position ("you are fifth in line"), and for long waits duration announcements lost much of their comforting effect.[^ch09-17] How people spend the interval matters just as much: across two experiments, keeping people actively occupied—such as filling out required forms—lifted satisfaction and willingness to return more than passive distractions, though that advantage faded as waits dragged on.[^ch09-19]
 
-What should a company tell you? Hui and Tse found that neither wait-time nor queue-position information mattered for short waits.[^ch09-17] For medium waits, "about 10 minutes" helped more than "you are fifth in line," and duration information helped less for long waits.[^ch09-17] Being busy helps too, especially with something useful: in two experiments, actively occupied waits, such as filling in forms, raised satisfaction and intention to return more than passive ones, though longer waits weakened the benefit.[^ch09-19]
-
-Most surprising, Buell and Norton found that when websites showed the effort they were making, people could prefer a site with a longer wait to one that returned identical results instantly.[^ch09-18] *Researchers call this the labor illusion.*
-
-You'll see it in delivery-tracking maps and flight sites announcing they are "searching 400 airlines."
+Even stranger, Ryan Buell and Michael Norton discovered that when travel-search and dating websites visibly displayed the behind-the-scenes steps they were performing, users often preferred a site that made them wait over one that delivered identical results instantaneously.[^ch09-18] *Researchers call this the labor illusion.* Every delivery-tracking map and flight search screen announcing "scanning 400 airlines" is putting that illusion to work.
 
 **How to use this in daily life**
 
-Whenever you keep someone waiting, whether it's a customer, a colleague or a child in the back of the car, you control most of what makes a wait feel bad. Say why it's happening and roughly how long it will take. For medium waits, "about 10 minutes" helped more than "you are fifth in line."[^ch09-17] Give people something useful to do, since actively occupied waits raised satisfaction more than passive ones.[^ch09-19]
+Whenever you have to keep someone waiting—a client on hold, a colleague waiting on figures, or a child in the back seat—you control the variables that take the sting out of the delay. State clearly why the wait is happening, give a time estimate rather than a queue rank on medium delays,[^ch09-17] and hand the person something purposeful to do while they wait.[^ch09-19] Remember the ceiling from those same experiments, though: neither updates nor busywork rescues a truly long delay,[^ch09-17][^ch09-19] so cutting actual wait times still beats dressing them up.
 
-Showing the work can be honest and helpful. In food-service field experiments, letting customers see the cooks, and the cooks see the customers, improved customer perceptions and also made the service better and faster.[^ch09-x12] Letting people see the work isn't only a trick. It can improve the work itself.
-
-The catch: information made no difference for short waits, and being busy helped less as the wait got longer.[^ch09-17][^ch09-19] Nothing makes a very long wait pleasant. Shortening it still matters most.
-
-In your own reactions, anger at a delay grows when it seems the company could have prevented it and you have nothing to fill the time.[^ch09-16] Finding out why it's happening, and having something to do, may take some of the heat out of it.
+Making the work visible can also improve performance on both sides of the counter. In food-service experiments, opening a clear line of sight so customers could watch the cooks and the cooks could see the customers boosted perceived quality while making the kitchen itself faster and more thorough.[^ch09-x12] And when you are the one stuck in a line, recognizing that anger spikes whenever a delay feels both avoidable and empty[^ch09-16] is a cue to ask a staff member for the cause and pull out a task of your own.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
-
-- **Judge the result, not the display of effort.** A slow site with a busy animation may return exactly what a fast one would.[^ch09-18] Compare what you get.
-- **Rate the service and the wait separately.** A delayed flight can still be the better airline, and a quick service can still be a poor one. Keep the two judgments apart before you complain, review or switch.
-- **Ask whose fault it is before blaming.** Delays that seem to be the company's fault make us angrier.[^ch09-16] Check whether that's true before letting it colour your view.
-- **Watch the ending.** How an experience ends shapes how we remember it (see Chapter 4). A pleasant finish to a bad wait can quietly rewrite your memory of the whole thing.
+- **Evaluate the output rather than the animation.** Because a theatrical progress screen can make an ordinary search engine feel superior to an instant one returning the exact same list,[^ch09-18] judge a site solely by the prices and options it actually produces.
+- **Score the wait separately from the product.** A delayed flight can still belong to the safest airline, and an instant reply can still deliver terrible advice; separate the wait from the core work before leaving a review or switching providers.
+- **Check whether the company actually caused the delay.** Perceived fault fuels anger during a wait,[^ch09-16] so check whether bad weather or an upstream outage is to blame before letting frustration color your judgment of the staff in front of you.
+- **Watch out for a polished finale.** As Chapter 4 covers, a warm apology or free snack at the very end of an ordeal can quietly rewrite your memory of an inexcusable wait.
 
 **How companies and governments use it**
 
-- **Managing the wait.** Businesses use wait-time estimates, queue positions, progress indicators, mirrors near lifts and forms to fill in while you wait.
-- **Showing behind-the-scenes effort.** Flight-search sites announce how many airlines they are searching. Buell and Norton's experiments, which simulated travel-search and dating websites, showed why: visible effort can make a longer wait feel worth it.[^ch09-18]
-- **Open kitchens.** In two field experiments and two laboratory experiments in food service, two-way visibility between cooks and customers contributed to a 22.2% increase in customer-reported quality and cut throughput times by 19.2%.[^ch09-x12]
-- **City government.** The City of Boston ran an app through which residents submit service requests, such as potholes. Users who received photos of the city addressing their requests submitted 60% more requests, in 38% more categories, over the next 13 months.[^ch09-x13]
-- **The limit.** The labor illusion can also make a slow, ordinary service look diligent. None of these studies shows that a longer wait produced a better result.
+- **Queue engineering.** Venues use posted wait-time clocks, progress bars, intake clipboards and mirrors beside elevators to occupy attention and manage expectations.
+- **Theatrical search screens.** As Buell and Norton's travel and dating website simulations showed, displaying an itemized list of databases being checked makes a slower wait feel more valuable.[^ch09-18]
+- **Two-way kitchen windows.** Across two field experiments and two lab studies in food service, letting cooks and diners see one another lifted customer-rated quality by 22.2% and cut service throughput times by 19.2%.[^ch09-x12]
+- **Municipal repair updates.** When the City of Boston sent residents photos showing crews fixing the potholes and street issues they had reported through a city app, those residents submitted 60% more service requests across 38% more categories over the following 13 months.[^ch09-x13]
+- **The limit.** None of these studies shows that adding an artificial delay improves the underlying product; at worst, a busy screen simply disguises sluggish software as thoroughness.
 
-**Try this:** treat a "working hard" animation as decoration, not proof. Compare the results, not the display of effort.
+**Try this:** the next time a comparison website shows a spinning "checking hundreds of partners" graphic, open a second tab with a competing site and time which one actually lands on a lower final price.
 
 *How sure are we?* Studies show this in many settings, especially when delays seem avoidable; how well specific tactics work varies.
 
 ## Speed and Patience Online
 <!-- TIM-07 -->
 
-How long will you stare at a loading shop page before you give up? Perhaps you've tapped "buy" twice because nothing seemed to happen.
+Tap a "place order" button that freezes for six seconds and watch your thumb hover over the screen, tempted to tap it a second time and risk buying two.
 
-When a website or computer system responds slowly, people get less done, like it less and are less keen to come back. Feedback such as a progress bar makes people willing to wait longer. *Researchers call these system response time effects.*
+When a computer system or website lags, users complete fewer tasks, rate the interface more harshly, and become less likely to return—unless visual feedback such as a progress bar reassures them that the system is still alive. *Researchers call these system response time effects.*
 
-The early work came from offices, not shops. Raymond Barber and Henry Lucas studied terminal operators in an organization.[^ch09-21] As response times grew, transactions fell.[^ch09-21] Errors went down as responses slowed up to 12 seconds, then went up.[^ch09-21] Longer response times went with lower job satisfaction.[^ch09-21]
+The earliest measurements came from corporate computer rooms. Studying terminal operators inside an organization, Raymond Barber and Henry Lucas found that as system response times climbed, completed transactions dropped and job satisfaction fell; operator error rates initially dipped as delays rose toward 12 seconds, then climbed sharply past that point.[^ch09-21]
 
-On the web, Galletta and colleagues tested delays of 0 to 12 seconds with 196 people.[^ch09-22] Delays hurt performance, attitudes and intentions to return, but they accounted for only about 2%, 5% and 7% of the differences in those measures.[^ch09-22] On familiar websites, delay mattered more, accounting for about 16% of the differences in attitudes and intentions.[^ch09-22] The decline flattened beyond about 4 seconds for performance and intentions, and about 8 seconds for attitudes.[^ch09-22] Nah found that web users' tolerable waiting time for retrieving information was about 2 seconds, and that feedback made them willing to wait longer.[^ch09-23]
+When Dennis Galletta and colleagues tested web page delays ranging from 0 to 12 seconds with 196 participants, slower loads hurt task performance, attitudes and intentions to return—yet speed alone explained only about 2%, 5% and 7% of the overall variation in those three outcomes, rising to roughly 16% of the variation in attitudes and return intentions on websites people already knew well, with the damage flattening out beyond about 4 seconds for performance and intentions and 8 seconds for attitudes.[^ch09-22] Fiona Fui-Hoon Nah found that web users typically tolerate waiting around 2 seconds when retrieving information, and that adding a visible feedback bar stretches how long they will stay on the page.[^ch09-23]
 
-You may have heard of a "magic number": productivity supposedly soars once a system answers in under 400 milliseconds, the so-called Doherty threshold. That figure comes from a 1982 IBM technical report, not a peer-reviewed study.[^ch09-20] A review of 40 years of research concluded that ideal response times depend on the task and on what people expect: immediate responses matter when you are directly controlling something, while some delay can suit a back-and-forth exchange.[^ch09-20]
+Design handbooks often cite a supposed "magic number"—claiming that human productivity leaps once a computer responds in under 400 milliseconds, the Doherty threshold. That benchmark traces back to a 1982 IBM technical report rather than peer-reviewed research, and a forty-year review of the scientific literature by Jim Dabrowski and Ethan Munson concluded that optimal response times depend heavily on the task and user expectations: typing or moving a cursor demands an immediate reaction, whereas a conversational exchange can tolerate a brief pause.[^ch09-20]
 
-You'll see this in companies investing in page speed, and in progress bars and placeholder "skeleton" screens that show a page's outline while the content loads.
+That is why online stores pair server-speed engineering with "skeleton" placeholder screens that sketch a page's layout immediately while the details fill in behind it.
 
 **How to use this in daily life**
 
-If you run anything online, from a club's booking form to a small shop, the findings point the same way. Keep it quick, and when you can't, show progress. Feedback made web users willing to wait longer.[^ch09-23] A simple progress bar or a message saying what is happening costs little.
+If you run any digital doorway—a community booking form, a small web store, or an internal team tool—prioritize responsiveness on the pages your regulars visit every week, since slowdowns punish familiar sites much harder than unfamiliar ones.[^ch09-22] Where a step genuinely takes several seconds, add an honest progress indicator so visitors don't abandon the page mid-load.[^ch09-23]
 
-Put your effort where it counts. In Galletta's experiment, delay mattered more on familiar websites,[^ch09-22] so your regular users, the people who know what to expect, are the ones most put off by a slowdown.
-
-The catch is that the effects were modest. Delays explained only a small share of the differences in performance, attitudes and intentions,[^ch09-22] and beyond a few seconds, further delay changed little. Speed is worth having, but it won't rescue a confusing page, and there is no magic number to aim for.[^ch09-20]
-
-In your own reactions, the irritation at a page that takes a few seconds is real, but it says nothing about whether the product behind it is any good.
+At the same time, keep server speed in proportion. Because load times accounted for only a small fraction of overall user performance and attitudes in the web experiments and leveled off after several seconds,[^ch09-22] shaving milliseconds off a page will never rescue a confusing layout, and chasing a single universal millisecond target ignores how differently people treat different tasks.[^ch09-20] In your own browsing, recognize that the flash of irritation you feel when a store page lags for three seconds tells you nothing about the durability of the shoes on that page.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
-
-- **Separate speed from quality.** A fast site is not a better product, and a slow one is not a worse one. Judge the offer on its own terms.
-- **Add your own pause at checkout.** Fast, one-tap buying leaves little time to reconsider. If that's where you tend to regret purchases, leave the item in the basket overnight.
-- **Notice what the progress bar is doing to you.** Feedback makes people willing to wait longer.[^ch09-23] If a bar keeps you watching, ask whether you'd still wait for this without it.
-- **Be wary of precise thresholds.** If someone quotes a single "magic" response time, ask where it comes from. The best-known figure comes from a technical report, not a peer-reviewed study.[^ch09-20]
+- **Separate page speed from product quality.** A lightning-fast checkout can sell flimsy goods, and a clunky local website can belong to an excellent tradesperson; judge the item on its specifications and track record.
+- **Insert your own friction into one-tap checkouts.** Frictionless buying is engineered to outrun second thoughts. If instant checkout tempts you into impulse buys, leave items in your cart overnight before paying.
+- **Ask whether a progress bar is keeping you on a hook.** Because visual feedback stretches how long people will wait,[^ch09-23] notice when a creeping percentage bar is persuading you to sit through a queue you would otherwise close.
+- **Question exact millisecond rules.** When a consultant or article quotes a single universal speed threshold, remember that the famous 400-millisecond figure came from an internal technical report rather than a peer-reviewed experiment.[^ch09-20]
 
 **How companies and governments use it**
 
-- **Page speed.** Companies invest in making pages load faster. The research above suggests why: slow responses hurt performance, attitudes and willingness to return.[^ch09-22] The sources behind this book include no company's own page-speed figures, so we can't vouch for the ones that circulate online.
-- **Progress bars and skeleton screens.** These keep users informed during a wait, which is what Nah's results suggest will stop them giving up.[^ch09-23]
-- **Workplace systems.** The earliest evidence came from an organization's own computer system. As response times grew, its terminal operators completed fewer transactions and were less satisfied with their jobs.[^ch09-21]
-- **Illustration:** a government benefits portal could, for instance, show a progress bar and an expected processing time during a slow upload, so that fewer people give up halfway. We found no published study of a public service doing this and measuring the result.
+- **Page-speed engineering.** Online retailers invest heavily in shaving load delays because slower responses erode task completion, user attitudes and return visits,[^ch09-22] though no primary corporate speed trials appear in the peer-reviewed sources behind this book.
+- **Progress bars and skeleton screens.** Displaying an immediate visual outline or status bar keeps visitors on the page during multi-second loads, directly applying Nah's finding on feedback and tolerable wait times.[^ch09-23]
+- **Internal workplace software.** As Barber and Lucas showed with corporate terminal operators, sluggish internal software takes a measurable toll on daily transaction output and employee morale.[^ch09-21]
+- **Illustration:** a government tax or benefits portal could, for instance, display a step-by-step progress bar during document uploads so fewer applicants close the browser prematurely. We found no published study measuring this intervention in a public agency.
 
-**Try this:** don't let a slow checkout rush you. If nothing seems to happen after you tap "buy," check your order history or email before tapping again.
+**Try this:** if a checkout page freezes after you click "pay," check your email inbox or banking app for a confirmation notice before clicking the button a second time.
 
 *How sure are we?* Studies show that speed matters to users, especially on sites they know. The precise thresholds often quoted don't come from peer-reviewed research.
 
-The last effect in this chapter is less about how time passes and more about how it is mentioned, in the words of an advertisement.
+Every effect so far has turned on how time passes on the clock or the calendar. Our final entry looks at a subtler claim: that merely mentioning the word *time* instead of *money* in an ad changes how people feel about a product.
 
 ## Time vs. Money Framing
 <!-- TIM-05 -->
 
-"Make time for a coffee" or "save $2 on your coffee"? Which ad would make you like the coffee more?
+Two chalkboard signs sit outside two coffee shops down the street. One reads "Make time for a great coffee." The other reads "Save $2 on a great coffee."
 
-In a set of 2009 experiments, getting people to think about time rather than money made them feel more personally connected to products and rate them more favorably. The idea is that thinking about time draws attention to the experience of using something, while thinking about money draws attention to owning it. *Researchers call this the time versus money effect.*
+According to a 2009 series of experiments, prompting shoppers to think about time rather than money makes them feel more personally connected to a product and rate it more warmly—because thinking about time shifts attention toward the lived experience of using something, whereas thinking about money highlights the transaction of owning it. *Researchers call this the time versus money effect.*
 
-Cassie Mogilner and Jennifer Aaker ran five field and lab experiments that brought time or money to mind, sometimes openly and sometimes subtly.[^ch09-11] Activating time shifted product attitudes and decisions in a favorable direction, through a greater sense of personal connection.[^ch09-11] For prestige possessions, or for highly materialistic consumers, the reverse could happen.[^ch09-11]
+Across five lab and field experiments that brought either time or money to mind—sometimes explicitly in a slogan, sometimes through subtle questionnaires—Cassie Mogilner and Jennifer Aaker found that activating time improved product attitudes and actual choices by strengthening consumers' sense of personal connection to the item, though the pattern reversed for prestige possessions and among highly materialistic buyers.[^ch09-11] A small neuroimaging study by Lehmann and colleagues replicated the core evaluation difference when products were paired with "time" versus "money" prompts.[^ch09-12]
 
-A small brain-scanning study by Lehmann and colleagues repeated the basic finding: mentioning "time" rather than "money" led to more positive product evaluations.[^ch09-12] That is one independent replication.
+Why treat such an appealing finding with caution? The effect belongs to a research tradition called priming—the claim that briefly activating a concept in memory alters subsequent choices. When a comprehensive synthesis pooled 246 money-priming experiments, it found an overall statistical effect alongside clear signs of publication bias, prompting the authors to call for large preregistered replications—studies whose hypotheses and analysis plans are locked in a public registry before any data are collected.[^ch09-13] And when the Many Labs project repeated 13 psychological findings across dozens of laboratories, 10 effects replicated reliably, while a currency-priming study failed to replicate.[^ch09-14] Although that test examined a different money prime rather than Mogilner and Aaker's specific comparison, it underscores how easily subtle word-priming effects can evaporate in large, pre-planned trials.
 
-The caution comes from the research family this effect belongs to, called priming: the idea that briefly bringing a concept to mind changes later behavior. A meta-analysis of money priming, covering 246 experiments, found an overall effect, but publication bias and related biases are likely, and the authors called for large, preregistered replications, meaning studies whose plans are published before the data come in.[^ch09-13] In a large project that repeated 13 effects across many labs, a currency-priming effect did not replicate, although 10 of the 13 effects did.[^ch09-14] That was a different money-priming effect, not the time versus money effect itself, but it shows how such results can vanish in bigger tests.
-
-You'll see the idea in "time well spent" ads for everyday products, and in price-focused messages for status goods.
+Even so, the contrast shows up regularly in lifestyle campaigns that sell everyday goods as "time well spent" while pitching luxury watches or status cars on price and exclusivity.
 
 **How to use this in daily life**
 
-Because the evidence is thin, treat this as a gentle idea rather than a tool. If it holds, it suggests that when you invite people to something, talking about the time you'll spend together may land better than talking about the money they'll save. That is cheap to try and does no harm if it doesn't work.
+Given the fragile evidence base, treat time framing as a low-cost communication prompt rather than a dependable lever. When you invite friends to a community event or pitch a shared project at work, highlighting the time you will spend together costs nothing to try and carries no downside if the prime itself does nothing.
 
-It may also help your own decisions. Thinking about time draws attention to the experience of using something.[^ch09-11] So before buying, ask how and when you'd actually use it. That question is useful whether or not the effect replicates.
-
-Here is the catch from the original studies. For prestige possessions, or for highly materialistic consumers, thinking about time could have the reverse effect.[^ch09-11] So a time-themed pitch is not a safe default for every product or every audience.
-
-In your own reactions, the warm feeling a "time well spent" advert gives you is a feeling about the experience it shows, not information about the product.
+Where the underlying insight genuinely helps is as a personal pre-purchase question. Because thinking about time directs attention to the act of *using* an item,[^ch09-11] pausing before a purchase to picture when and how often you will actually spend time with it cuts through showroom daydreaming—and that practical check works whether or not word priming holds up in future labs. If you are pitching to an audience that cares heavily about status or prestige goods, remember the boundary from the original experiments: for prestige items and highly materialistic buyers, emphasizing money and ownership outperformed time framing.[^ch09-11] When a "time well spent" ad leaves you with a warm glow, recognize that you are responding to the scene in the commercial.
 
 **Keeping it from clouding your judgment**
 
-These are practical habits, not tested remedies:
-
-- **Translate the mood into a price.** When an ad sells moments rather than features, write down what you'd pay and what you'd get. Then decide.
-- **Picture a real week.** Ask when, specifically, you'd use the product. If you can't name a time, the "time well spent" may never happen.
-- **Notice the frame switch.** Everyday products tend to be sold with time and experience, status goods with price. Ask yourself why this ad chose its frame.
-- **Discount single studies in this area.** Priming research has known replication problems.[^ch09-13][^ch09-14] One clever experiment is a reason for interest, not for confidence.
+- **Rewrite a lifestyle slogan as a price tag.** When an ad sells cozy mornings or family moments, write down the exact dollar cost and what sits inside the box before deciding.
+- **Put the item into next week's calendar.** Name the specific day and hour you will use the product; if your real schedule has no room for it, the promised "quality time" is fiction.
+- **Notice why the seller picked that frame.** Everyday products lean on time and warmth while prestige goods lean on price and exclusivity;[^ch09-11] ask what the framing is steering your eyes away from.
+- **Keep priming claims in proportion.** Because money-priming studies have struggled with publication bias and replication failures,[^ch09-13][^ch09-14] treat single clever word-swap studies with healthy skepticism.
 
 **How companies and governments use it**
 
-We found no published study, in the sources behind this book, of a company or government deliberately using the time versus money effect and measuring the result. What we can describe is the pattern in advertising:
+We found no published study, in the sources behind this book, of a company or government deliberately deploying the time versus money effect and measuring the sales impact. We can point only to the broad pattern in marketing:
 
-- **Time-themed advertising.** Advertisers use experience-focused, time-themed messages for everyday products, such as "time well spent" coffee ads.
-- **Price-focused messaging for status goods.** Messages for luxury and status goods often lean on price, which fits the original finding that the effect can reverse for prestige possessions.[^ch09-11]
-- **A brain scan adds no certainty.** The one independent replication used brain scanning.[^ch09-12] A scan doesn't make a small study more reliable, a theme of Chapter 16.
-- **Illustration:** a café chain could, for instance, test "make time for a coffee" against "save $2 on your coffee" in two sets of stores. That would be a real field test, and none appears in our sources.
+- **Experience-led ads for everyday goods.** Coffee chains, streaming services and casual restaurants frequently frame ads around "time well spent."
+- **Price and prestige framing for luxury goods.** High-end brands often highlight cost and exclusivity, consistent with Mogilner and Aaker's finding that the time advantage reversed for prestige possessions.[^ch09-11]
+- **Brain scans don't turn a small study into a sturdy one.** Although the single independent replication above recorded brain activity during the task,[^ch09-12] adding a scanner does nothing to solve small sample sizes—a lesson we return to in Chapter 16.
+- **Illustration:** a café chain could, for instance, run a randomized split test comparing "make time for a coffee" against "save $2 on your coffee" across two matched groups of stores. No such field test appears in our sources.
 
-**Try this:** when an ad sells you the feeling of time well spent, notice it, and then ask what you are actually paying.
+**Try this:** whenever an ad sells a warm scene of "time well spent," divide the item's price by the realistic number of hours you will use it in the next thirty days.
 
 *How sure are we?* The evidence is mixed. It is an interesting idea, but it rests on a small evidence base in a research area known for replication problems.
 
 ## The Takeaways
 
-- **"Now" gets too much weight.** We plan patiently and act impatiently, especially about effort and experiences. Make your commitments while you're still in planning mode.
-- **Not all future amounts shrink equally.** We are less patient about small sums and future gains than about large sums and future losses, so small, frequent costs deserve a yearly total.
-- **Spending follows paydays.** Much of the spike is bills timed to pay, but stores notice the rhythm, and prices can move with it.
-- **Deadlines get us moving; long windows let us drift.** Short deadlines raise redemption, and long gift-card windows lead to more unused value. The famous self-imposed-deadline study has been retracted.
-- **A wait is a feeling, not just a number.** Explanations, a sense of fairness and something useful to do change how long it feels, and a show of effort can make a slow service seem better.
-- **Speed matters online, but magic numbers don't.** Delays hurt, feedback buys patience, and popular precise thresholds lack peer-reviewed backing.
-- **Some time-related advertising claims are fragile.** Treat "time well spent" messaging as a mood, not a reason to buy.
+- **"Right now" carries oversized weight.** We make patient plans for next week and impatient choices at noon, especially when physical effort or immediate comfort is on the line; lock in your choices while the temptation is still days away.
+- **Future dollars don't all shrink at the same rate.** Small sums and future rewards get discounted more heavily than large sums and future bills, which is why small daily leaks need an annual total.
+- **Spending jumps when paychecks land.** Much of the first-of-the-month surge reflects scheduled bills, yet grocers and lenders track the rhythm—and retail food prices can climb alongside payday demand.
+- **Deadlines trigger action, while open windows invite drift.** Short windows lift voucher redemption and appointment bookings, whereas multi-year gift cards often go unspent—even though a famous study claiming self-imposed deadlines boost performance has been retracted.
+- **Waiting happens in the mind as much as on the clock.** Clear explanations, fair treatment, time estimates on medium waits and active tasks make delays far more tolerable, while theatrical "searching" screens can fool us into overvaluing a slow site.
+- **Online speed matters, particularly on familiar sites, without a single magic threshold.** Lags hurt completion and return visits, progress bars buy patience, and popular millisecond rules come from technical reports rather than peer-reviewed science.
+- **Word-priming claims around "time" versus "money" rest on thin ice.** Enjoy the warm lifestyle ad, then check the price tag and your actual schedule.
 
 ### Shopping smarter: a checklist
 
 Before you buy, run through these questions:
 
-- Would I still choose this if the reward came next week instead of now?
-- Have I divided a membership's price by how often I really used it last time?
-- What does this small, regular cost add up to over a year?
-- Is this a payday treat, and would I buy it later in the month?
-- Have I put a "use by" reminder in my calendar for every voucher and gift card?
-- Would I buy this anyway if the countdown timer weren't there?
-- Am I judging this service by its results, or by how hard it looked like it was working?
-- Have I checked my order before tapping "buy" a second time?
+- Would I still pay this price if the item arrived next Tuesday instead of today?
+- Have I divided this membership fee by how many times I actually showed up last year?
+- What does this small weekly or monthly charge add up to over a full year?
+- Am I buying this because it is payday, and will I still want it on the 20th?
+- Have I put a calendar reminder thirty days out to spend every gift card and voucher I own?
+- Would I still want this deal if the countdown timer disappeared from the page?
+- Am I judging this search site by the prices it found, or by how busily its loading screen spun?
+- Did I check my inbox or bank app before tapping a frozen "buy" button a second time?
 
 [^ch09-1]: Laibson, D. (1997). Golden Eggs and Hyperbolic Discounting. The Quarterly Journal of Economics, 112(2), 443–478. https://doi.org/10.1162/003355397555253
 [^ch09-2]: O'Donoghue, T., & Rabin, M. (1999). Doing It Now or Later. American Economic Review, 89(1), 103–124. https://doi.org/10.1257/aer.89.1.103

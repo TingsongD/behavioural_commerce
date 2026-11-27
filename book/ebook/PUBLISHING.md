@@ -1,4 +1,4 @@
-# Publishing Kit: *The Price in Your Head*
+# Publishing Kit: *You Thought It Was Your Idea*
 
 Everything you need to upload the ebook to the stores. Store rules change, so check each platform's current help pages before you upload. The steps below describe how these services generally work.
 
@@ -13,7 +13,7 @@ Everything you need to upload the ebook to the stores. Store rules change, so ch
 
 ## 2. The file to upload
 
-`book/ebook/build/the-price-in-your-head.epub` is a reflowable EPUB 3 file with a table of contents. Its endnotes appear as pop-up footnotes on most devices. All of the major platforms accept EPUB:
+`book/ebook/build/you-thought-it-was-your-idea.epub` is a reflowable EPUB 3 file with a table of contents. Its endnotes appear as pop-up footnotes on most devices. All of the major platforms accept EPUB:
 
 | Platform | Where | What to upload | Notes |
 |---|---|---|---|
@@ -31,14 +31,14 @@ Everything you need to upload the ebook to the stores. Store rules change, so ch
 
 ## 4. Store listing (draft: edit freely)
 
-**Title:** The Price in Your Head
-**Subtitle:** The Science of Why We Buy, and How to Shop Smarter
+**Title:** You Thought It Was Your Idea
+**Subtitle:** Real-Life Inception and the 316 Tested Mind Hacks Behind Every Purchase
 
 **Description (about 170 words):**
 
 > Why does $9.99 feel so much cheaper than $10? Why do "only 3 left!" warnings work, why does free shipping make us spend more, and why do we keep subscriptions we never use?
 >
-> *The Price in Your Head* is a guide to the psychology of buying, built on the research rather than the hype. It covers more than 300 effects from psychology, behavioural economics, marketing science and neuroscience, from anchoring and charm pricing to social proof, defaults, scarcity and loss aversion. Every one was checked against the published research, including the failed replications.
+> *You Thought It Was Your Idea* is a guide to the psychology of buying, built on the research rather than the hype. It covers more than 300 effects from psychology, behavioural economics, marketing science and neuroscience, from anchoring and charm pricing to social proof, defaults, scarcity and loss aversion. Every one was checked against the published research, including the failed replications.
 >
 > Each effect comes with the study behind it, what later research found, where you'll meet it in shops and online, and how to protect yourself. You'll learn which famous findings stand on solid ground, which are shaky, and which collapsed altogether, along with the retracted papers and hyped brain-scan claims that still circulate in marketing books.
 >
@@ -67,7 +67,7 @@ pip install epubcheck
 ```
 
 ```bash
-python3 -m epubcheck book/ebook/build/the-price-in-your-head.epub
+python3 -m epubcheck book/ebook/build/you-thought-it-was-your-idea.epub
 ```
 
 It needs Java installed.
