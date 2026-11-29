@@ -62,6 +62,6 @@ To work in Word or Google Docs instead, open `build/manuscript.docx`, or import 
 - **Each entry has:** the science (story, studies, limits), plus **How to use this in daily life**, **Keeping it from clouding your judgment**, **How companies and governments use it**, **Try this**, and *How sure are we?* The myths chapter uses adapted sections instead.
 - **Fact-checks** ([`ebook/AUDIT.md`](ebook/AUDIT.md), [`ebook/AUDIT-ch15-17.md`](ebook/AUDIT-ch15-17.md), [`ebook/CHECKS.md`](ebook/CHECKS.md)):
   - **All 911 research items cleared:** verified against Crossref, OpenAlex, EuropePMC, Unpaywall open-access PDFs, and official errata/retraction notices, and reconciled sentence-by-sentence with `book/drafts/*.md` (full audit trail in each record's `verification.resolved_notes`).
-- **Before uploading to stores:** drop in the final author-supplied cover (`book/ebook/cover.jpg`, 1,600 × 2,560 px RGB JPEG) and re-run `bash scripts/rebuild.sh` (see [`ebook/PUBLISHING.md`](ebook/PUBLISHING.md)).
+- **Cover & store readiness:** `book/ebook/cover.jpg` (**1,600 × 2,560 px** RGB JPEG) is embedded directly into `book/ebook/build/hijacking-free-will.epub` with zero W3C EPUBCheck errors or warnings (see [`ebook/PUBLISHING.md`](ebook/PUBLISHING.md) and [`ebook/STORE_METADATA.md`](ebook/STORE_METADATA.md)).
 
 The research manuscript (`manuscript/`) remains the source material.
