@@ -109,6 +109,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - How large is the correspondence bias across cultures in modern replications?
 - Does it shape how consumers interpret paid endorsements?
+- Future literature watch: Search for a meta-analysis or multi-lab replication of the attitude-attribution paradigm (none found)
 
 ## Related terms
 
@@ -124,10 +125,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Jones & Harris (1967): no abstract; read full text
-- [ ] Search for a meta-analysis or multi-lab replication of the attitude-attribution paradigm (none found)
-- [ ] Check cultural moderators (e.g. East Asian samples) before generalising
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

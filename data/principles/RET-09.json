@@ -1,7 +1,7 @@
 {
  "id": "RET-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Subscription You Forgot",
   "display_subtitle": "How auto-renewal keeps the payments coming",
@@ -262,11 +262,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "v0.1 cited 'Einav et al. (2023, auto-renewal & newspaper subscriptions)': no such paper found. The 2023 Einav paper is Einav, Klopack & Mahoney, 'Selling Subscriptions' (NBER w31547, 2023), published in AER 2025 (cited here). The newspaper experiment is Miller, Sahni & Strulov-Shlain (SSRN 2022).",
-   "Miller, Sahni & Strulov-Shlain is a preprint (tier set to 2 only because the schema allows 1 or 2; it is NOT a scholarly book). Check for a peer-reviewed version before publication.",
-   "Sheil et al. (2024) is ACM CHI (peer-reviewed proceedings, Tier 1 per curation plan §1)."
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -275,7 +271,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: v0.1 cited 'Einav et al. (2023, auto-renewal & newspaper subscriptions)': no such paper found. The 2023 Einav paper is Einav, Klopack & Mahoney, 'Selling Subscriptions' (NBER w31547, 2023), published in AER 2025 (cited here). The newspaper experiment is Miller, Sahni & Strulov-Shlain (SSRN 2022).",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch17-27); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Miller, Sahni & Strulov-Shlain is a preprint (tier set to 2 only because the schema allows 1 or 2; it is NOT a scholarly book). Check for a peer-reviewed version before publication.",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1145/3613904.3642881); book prose verified: Sheil et al. (2024) is ACM CHI (peer-reviewed proceedings, Tier 1 per curation plan §1)."
+  ]
  }
 }

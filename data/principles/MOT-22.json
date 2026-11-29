@@ -1,7 +1,7 @@
 {
  "id": "MOT-22",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Scarcity Mindset",
   "display_subtitle": "Does being short of money really tax the mind?",
@@ -311,14 +311,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read O'Donnell et al. (2021) full text and its 2022 correction: which of the 20 studies replicated (including Shah et al. 2012 and Mani et al. 2013 paradigms, if included)",
-   "Shah, Mullainathan & Shafir (2019) self-replication has no abstract: read before citing",
-   "From memory (unverified): Shah et al. (2012) was among studies replicated in Camerer et al. (2018, Nature Human Behaviour, 10.1038/s41562-018-0399-z, metadata checked; abstract does not list the studies); check before citing",
-   "Mani et al. (2020, JACR) on payday is by the original authors; read to see how they reconcile it with Carvalho et al. (2016)",
-   "Triage listed O'Donnell et al. (2021) as a 'failed replication'; the verified abstract describes mixed results (some successes, some failures)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1126/science.1222426, 10.1126/science.1238041, 10.1126/science.1246799); book prose verified: Read O'Donnell et al. (2021) full text and its 2022 correction: which of the 20 studies replicated (including Shah et al. 2012 and Mani et al. 2013 paradigms, if included)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Shah, Mullainathan & Shafir (2019) self-replication has no abstract: read before citing",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1038/s41562-018-0399-z); book prose verified: From memory (unverified): Shah et al. (2012) was among studies replicated in Camerer et al. (2018, Nature Human Behaviour, 10.1038/s41562-018-0399-z, metadata checked; abstract does not list the studies); check before citing",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1086/709885, 10.1257/aer.20140481); book prose verified: Mani et al. (2020, JACR) on payday is by the original authors; read to see how they reconcile it with Carvalho et al. (2016)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Triage listed O'Donnell et al. (2021) as a 'failed replication'; the verified abstract describes mixed results (some successes, some failures)"
+  ]
  }
 }

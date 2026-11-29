@@ -145,10 +145,4 @@ Kruger and Dunning proposed a 'dual burden': lacking skill both causes errors an
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Gignac & Zajenkowski (2020) and Schlösser et al. (2013) full texts (no abstracts)
-- [ ] Nuhfer et al. (2016) appear in Numeracy: check indexing status
-- [ ] Check Jansen, Rafferty & Griffiths (2021, Nature Human Behaviour, 10.1038/s41562-021-01057-0) for a rational-model account
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

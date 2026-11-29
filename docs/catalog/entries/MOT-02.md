@@ -123,6 +123,7 @@ A head start changes how we see the task. Instead of something we haven't begun,
 
 - Does the effect hold up in a preregistered, large-sample replication?
 - Does a head start still work once customers recognise it as a standard marketing tactic?
+- Future literature watch: Search for preregistered or large-sample replications of the endowed progress effect (none found via oa.py search)
 
 ## Related terms
 
@@ -138,10 +139,4 @@ A head start changes how we see the task. Instead of something we haven't begun,
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Nunes & Drèze (2006) full text: confirm the car-wash setting and the completion rates (often quoted as 34% vs 19%; currently unverified-memory and NOT for publication)
-- [ ] Search for preregistered or large-sample replications of the endowed progress effect (none found via oa.py search)
-- [ ] Read Zhang & Huang (2010) to confirm the direction of the low-progress result described in 'why it happens'
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

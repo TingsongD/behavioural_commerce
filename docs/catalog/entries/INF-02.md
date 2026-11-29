@@ -151,9 +151,4 @@ Psychologists explain this as a desire to be consistent with our earlier choices
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Lokhorst et al. (2013): extract the pooled effect size and any publication-bias tests from the full text
-- [ ] Freedman & Fraser (1966): verify the classic yard-sign compliance figures from the full text before quoting
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

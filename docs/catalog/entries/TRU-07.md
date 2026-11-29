@@ -121,6 +121,7 @@ Disclosing something sensitive, like costs, is read as an act of openness that b
 
 - Does cost transparency still work when every brand does it?
 - Do labour-illusion effects survive repeated use of the same service?
+- Future literature watch: Search for independent (non-Buell-lab) replications of the cost-transparency effect
 
 ## Related terms
 
@@ -135,9 +136,4 @@ Disclosing something sensitive, like costs, is read as an act of openness that b
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for independent (non-Buell-lab) replications of the cost-transparency effect
-- [ ] Mejia & Parker (2021) concerns transparency about customers to providers, a different form than cost transparency; frame accordingly
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

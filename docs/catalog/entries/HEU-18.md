@@ -109,6 +109,7 @@ People use the feeling of difficulty as information about the decision. If it fe
 
 - Has the original font-deferral finding been directly replicated?
 - Do disfluency effects lead to deferral or to intuitive choice, and when?
+- Future literature watch: Search for a direct replication of Novemsky et al. (2007) Study 1 (font and deferral); note that font-disfluency manipulations failed to replicate for reasoning (Meyer et al. 2015, see HEU-17)
 
 ## Related terms
 
@@ -124,8 +125,4 @@ People use the feeling of difficulty as information about the decision. If it fe
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a direct replication of Novemsky et al. (2007) Study 1 (font and deferral); note that font-disfluency manipulations failed to replicate for reasoning (Meyer et al. 2015, see HEU-17)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

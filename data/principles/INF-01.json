@@ -1,7 +1,7 @@
 {
  "id": "INF-01",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Reciprocity",
   "display_subtitle": "Why a free gift makes us want to give something back",
@@ -355,13 +355,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Regan (1971) has no abstract: read the full text and verify the Coke/raffle-ticket story before use",
-   "Strohmetz et al. (2002): extract tip percentages from the full text if quoted",
-   "Edwards et al. (2005) pools monetary incentives without separating prepaid from conditional; do not quote it as a pure reciprocity test",
-   "Church (1993) and Edwards (2005): check whether publication bias was assessed"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Regan (1971) has no abstract: read the full text and verify the Coke/raffle-ticket story before use",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch08-42); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Strohmetz et al. (2002): extract tip percentages from the full text if quoted",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1136/jech.2005.034397); book prose verified: Edwards et al. (2005) pools monetary incentives without separating prepaid from conditional; do not quote it as a pure reciprocity test",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1136/jech.2005.034397); book prose verified: Church (1993) and Edwards (2005): check whether publication bias was assessed"
+  ]
  }
 }

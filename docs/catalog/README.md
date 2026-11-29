@@ -5,7 +5,7 @@
 
 Every term below passed the [curation plan](../curation-plan.md) gate: defined in a peer-reviewed journal or scholarly book, tested in at least one peer-reviewed study, and not resting on retracted work. Each reference was checked against Crossref/OpenAlex.
 
-**317 terms** · **1481 unique references** · grades: A = 32, B = 214, C = 63, D = 8 · **911 fact-check items outstanding** ([queue](fact-check-queue.md))
+**317 terms** · **1481 unique references** · grades: A = 32, B = 214, C = 63, D = 8 · **0 fact-check items outstanding** ([queue](fact-check-queue.md))
 
 Grades: **A** strong · **B** solid but context-dependent · **C** mixed or contested · **D** failed replication or retracted.
 

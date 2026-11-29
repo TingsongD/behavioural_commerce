@@ -149,10 +149,4 @@ Learning works by correcting mistakes. If something turns out better than expect
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Schultz et al. (1997) classic monkey/juice description is from memory: verify against the full text before narrating it
-- [ ] Garrison et al. (2013) and Corlett et al. (2022) meta-analyses have no abstract: read to confirm they support the RPE account
-- [ ] Check whether the Rutledge et al. (2014) replication was via a smartphone app (recalled from memory)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

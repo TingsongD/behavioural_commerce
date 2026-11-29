@@ -133,9 +133,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Taylor & Thompson (1982) and Collins et al. (1988) full texts
-- [ ] Check Blondé & Girandola (2016) for publication-bias analyses
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

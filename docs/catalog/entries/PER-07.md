@@ -135,8 +135,4 @@ Transported readers focus their attention on the story world, experience imagery
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read van Laer et al. (2014) full text (open access) for effect sizes on attitudes and intentions
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

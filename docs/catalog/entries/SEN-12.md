@@ -146,10 +146,4 @@ People use a simple visual rule, height, to judge volume, and adjust insufficien
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Wansink (1996) 10.1177/002224299606000301 and Wansink & van Ittersum (2003) 10.1086/378621 were checked: not flagged as retracted by oa.py, but deliberately not used because of the author's retractions and established data problems. Check Retraction Watch for any notices.
-- [ ] Check whether Zlatevska et al. (2014) and Hollands et al. (2015) include retracted Wansink studies and whether results hold without them.
-- [ ] Cochrane metadata lists volume '2018(11)' from Crossref; confirm the correct citation form (CD011045.pub2).
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

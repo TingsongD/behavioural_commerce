@@ -124,6 +124,7 @@ Numbers are encoded visually, verbally (how they sound) and as an analogue sense
 
 - Have independent teams replicated the comma/cents or right-digit effects?
 - Do format effects change real spending in shops or online?
+- Future literature watch: Search for independent replications of Coulter et al. (2012) and Coulter & Coulter (2007)
 
 ## Related terms
 
@@ -140,9 +141,4 @@ Numbers are encoded visually, verbally (how they sound) and as an analogue sense
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Yang, Kimes & Sessarego (2009, IJHM) full text before any 'no $ sign' claim; the Cornell Center for Hospitality Research report version is not Tier 1
-- [ ] Search for independent replications of Coulter et al. (2012) and Coulter & Coulter (2007)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

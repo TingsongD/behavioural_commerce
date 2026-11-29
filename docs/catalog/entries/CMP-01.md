@@ -142,6 +142,7 @@ Burger's review identifies several processes that may be triggered: self-percept
 
 - Does the technique still work today, given the null 2013 replications?
 - Does it work for commercial rather than prosocial requests?
+- Future literature watch: Search for a preregistered multi-site FITD replication
 
 ## Related terms
 
@@ -161,12 +162,4 @@ Burger's review identifies several processes that may be triggered: self-percept
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Burger (1999) also reviews meta-analyses; extract its conclusions on the conditions that produce FITD from the full text
-- [ ] Search for a preregistered multi-site FITD replication
-- [ ] Pascual & Guéguen (2005) is co-authored by N. Guéguen, whose compliance research has faced integrity questions; check for retractions/expressions of concern before relying on it (it is not sole support here)
-- [ ] Dillard et al. (1984): FITD depended on whether an incentive was given for the first request; get the direction from the full text
-- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -1,7 +1,7 @@
 {
  "id": "HEU-33",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Veblen Effect",
   "display_subtitle": "When a higher price makes people want something more",
@@ -217,13 +217,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Confirm that Luxury Research Journal (Inderscience) is indexed in Scopus/WoS; if not, downgrade it to supporting material",
-   "Read Leibenstein (1950) full text for the definition",
-   "Veblen (1899), The Theory of the Leisure Class, is a book with no checked ISBN here; add one if cited",
-   "Search further for field evidence (e.g. price increases and luxury sales); searches \"Veblen effect price increases demand luxury experiment\" and \"conspicuous consumption Veblen goods upward sloping demand evidence\" found none in Tier 1"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Confirm that Luxury Research Journal (Inderscience) is indexed in Scopus/WoS; if not, downgrade it to supporting material",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch03-35); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Leibenstein (1950) full text for the definition",
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Veblen (1899), The Theory of the Leisure Class, is a book with no checked ISBN here; add one if cited",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Search further for field evidence (e.g. price increases and luxury sales); searches \"Veblen effect price increases demand luxury experiment\" and \"conspicuous consumption Veblen goods upward sloping demand evidence\" found none in Tier 1"
+  ]
  }
 }

@@ -44,13 +44,13 @@ We overweight what feels good now. Chores with delayed payoffs lose to immediate
 - **Finding:** Giving audiobooks plus encouragement to temptation bundle increased weekly workout likelihood by 10–14% during and up to seventeen weeks after the programme; encouragement added only a modest effect beyond giving the audiobook alone.
 - **Why it matters:** Works at scale, but much of the effect comes simply from having something enjoyable to listen to.
 
-### The gym megastudy ⚠️ *(unverified, not for publication)*
+### The gym megastudy
 
 **Milkman et al., Nature, 2021** [doi:10.1038/s41586-021-04128-4](https://doi.org/10.1038/s41586-021-04128-4)
 
 - **Setting:** Gym members in a large megastudy of behavioural interventions
-- **Design:** Megastudy
-- **Finding:** UNVERIFIED (no abstract available): a megastudy testing dozens of interventions to increase gym visits; whether temptation-bundling arms stood out is not confirmed here.
+- **Design:** Field megastudy testing 54 four-week digital interventions among 61,293 fitness-chain members
+- **Finding:** 45% of tested interventions significantly increased weekly gym visits (by 9% to 27%), led by microrewards for returning after a missed workout; 8% produced measurable post-intervention carry-over.
 - **Why it matters:** Shows how such ideas compare head to head.
 
 ## By the numbers
@@ -112,6 +112,7 @@ We overweight what feels good now. Chores with delayed payoffs lose to immediate
 
 - Does temptation bundling work outside exercise (saving, studying, healthy eating)?
 - How can the effect be sustained beyond a few weeks?
+- Future literature watch: Search for independent (non-Milkman-lab) replications
 
 ## Related terms
 
@@ -126,9 +127,4 @@ We overweight what feels good now. Chores with delayed payoffs lose to immediate
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Milkman et al. (2021, Nature) for whether temptation-bundling arms were tested and how they ranked
-- [ ] Search for independent (non-Milkman-lab) replications
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

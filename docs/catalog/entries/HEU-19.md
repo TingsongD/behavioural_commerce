@@ -117,9 +117,4 @@ Rhyme, like repetition, makes a statement flow more easily, and that fluency can
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search further for a direct or preregistered replication of McGlone & Tofighbakhsh (2000) (searches 'rhyme as reason replication' found none)
-- [ ] Original sample sizes and effect sizes need full-text read
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

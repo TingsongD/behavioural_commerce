@@ -124,6 +124,7 @@ Low awareness, confusion and the effort of understanding complex documents stop 
 
 - Why do simplified letters move registration but not final receipt?
 - Does simplification work in commerce settings (contracts, plan choice) as it does in public programmes?
+- Future literature watch: Search for commerce tests of simplification (e.g. simplified price plans or contracts)
 
 ## Related terms
 
@@ -141,9 +142,4 @@ Low awareness, confusion and the effort of understanding complex documents stop 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Bhargava & Manoli (2015) for claiming rates by letter version
-- [ ] Search for commerce tests of simplification (e.g. simplified price plans or contracts)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

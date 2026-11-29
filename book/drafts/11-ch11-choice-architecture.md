@@ -339,7 +339,7 @@ At a wine tasting, the host pours five glasses one after another. When the fifth
 
 When we experience options sequentially over time, we remember—and often prefer—the opening item and the closing item, while the middle gets lost. *Researchers call this the serial position effect*: the advantage for the start is *primacy*, and the advantage for the end is *recency*.
 
-Psychologist Bennet Murdock mapped the curve precisely in 1962 by reading word lists to participants and plotting recall probability by list position.[^ch11-32] Memory was strong for the first 3 or 4 words, dropped to a low flat plateau across the middle, and rose steeply over the final 8 words.[^ch11-32]
+Psychologist Bennet Murdock mapped the curve precisely in 1962 by testing free recall of word lists and plotting recall probability by list position.[^ch11-32] Memory was strong for the first 3 or 4 words, dropped to a low flat plateau across the middle, and rose steeply over the final 8 words.[^ch11-32]
 
 Antonia Mantonakis and her colleagues showed that this memory curve carries over into consumer preference.[^ch11-33] Participants tasted sequences of wine glasses (secretly poured from the exact same bottle!) and picked a favorite: overall, the very first glass tasted enjoyed a large primacy advantage.[^ch11-33] Among participants with high wine knowledge tasting longer flights, however, the pattern flipped into a recency effect, favoring the final glasses instead.[^ch11-33] Which end wins depends on sequence length and the judge's expertise. In retail marketing, advice to put the key benefit at the start and end of an ad or product carousel is widespread, though untested in our commercial sources.
 
@@ -458,7 +458,7 @@ Across two studies, Susan Broniarczyk, Wayne Hoyer, and Leigh McAlister tested h
 
 When an online grocer later cut items across 94% of its categories, Peter Boatwright and Joseph Nunes analyzed the natural experiment.[^ch11-67] Across 42 categories examined, sales rose by an average of 11%, climbing in more than two-thirds of them, and 75% of tracked households increased their overall spending.[^ch11-67] Shoppers welcomed the removal of near-identical duplicates, while reacting differently when package sizes were cut.[^ch11-67]
 
-A second statistical analysis of that same online grocer's assortment cut by Sharad Borle and colleagues, however, reached the opposite verdict across the whole customer base: the reduction lowered overall store sales, as some customers shopped less often and bought less per trip.[^ch11-68] Cuts that look painless inside a single aisle can still cost a store loyal customers whose favorites disappeared. Discount grocers with compact ranges, supermarkets pruning slow flavors, and streaming platforms trimming back-catalog titles all walk that line.
+A follow-up correction note and a broader statistical re-analysis of that same online grocer's assortment cut by Sharad Borle, Boatwright, Nunes, and colleagues, however, reached the opposite verdict across the whole customer base: the reduction lowered overall store sales, as some customers shopped less often and bought less per trip.[^ch11-68] Cuts that look painless inside a single aisle can still cost a store loyal customers whose favorites disappeared. Discount grocers with compact ranges, supermarkets pruning slow flavors, and streaming platforms trimming back-catalog titles all walk that line.
 
 **How to use this in daily life**
 

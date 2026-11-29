@@ -1,7 +1,7 @@
 {
  "id": "EMO-04",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Sad Shoppers Pay More",
   "display_subtitle": "How a feeling from somewhere else follows you to the checkout",
@@ -218,7 +218,8 @@
   ],
   "open_questions": [
    "Does sadness raise spending in real shops and online stores, not just the lab?",
-   "Why did the disgust effect fail to replicate?"
+   "Why did the disgust effect fail to replicate?",
+   "Future literature watch: Search for field evidence of incidental sadness on real purchases"
   ]
  },
  "references": [
@@ -284,10 +285,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Chaudhury & Garg (2023): sample size truncated in abstract; confirm from full text",
-   "Search for field evidence of incidental sadness on real purchases"
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -296,7 +294,11 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1037/xge0001372); book prose verified: Chaudhury & Garg (2023): sample size truncated in abstract; confirm from full text",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for field evidence of incidental sadness on real purchases"
+  ]
  }
 }

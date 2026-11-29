@@ -143,10 +143,4 @@ Cancelling requires attention and effort at a moment when nothing prompts it. Wh
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] v0.1 cited 'Einav et al. (2023, auto-renewal & newspaper subscriptions)': no such paper found. The 2023 Einav paper is Einav, Klopack & Mahoney, 'Selling Subscriptions' (NBER w31547, 2023), published in AER 2025 (cited here). The newspaper experiment is Miller, Sahni & Strulov-Shlain (SSRN 2022).
-- [ ] Miller, Sahni & Strulov-Shlain is a preprint (tier set to 2 only because the schema allows 1 or 2; it is NOT a scholarly book). Check for a peer-reviewed version before publication.
-- [ ] Sheil et al. (2024) is ACM CHI (peer-reviewed proceedings, Tier 1 per curation plan §1).
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -132,9 +132,4 @@ Thinking takes effort. When a decision matters to us (high involvement), we inve
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Petty & Cacioppo (1986) (v0.1 source; Communication and Persuasion, Springer, DOI 10.1007/978-1-4612-4964-1 seen in search) not checked: run oa.py check before citing
-- [ ] Petty & Cacioppo (1984): read full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

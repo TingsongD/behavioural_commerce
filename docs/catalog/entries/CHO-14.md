@@ -145,9 +145,4 @@ People who know they tend to favour the present over the future can rationally c
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read the retraction notice for Ariely & Wertenbroch (2002) (notice DOI 10.1177/09567976261488042) to state the reason accurately before mentioning it in the book
-- [ ] Read Bryan, Karlan & Nelson (2010) for a broader evidence summary
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

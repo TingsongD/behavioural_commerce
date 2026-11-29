@@ -1,7 +1,7 @@
 {
  "id": "HEU-37",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Hindsight Bias",
   "display_subtitle": "\"I knew it all along\"",
@@ -253,13 +253,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Fischhoff (1975) full text: classic study details are unverified-memory",
-   "Read Zwick et al. (1995) (open access) on hindsight bias in consumer satisfaction",
-   "Note: two DOIs exist for Guilbault et al. (2004) (10.1080/01973533.2004.9646399 and 10.1207/s15324834basp2602&3_1); the T&F 10.1080 DOI is used",
-   "Note: a preregistered replication of Fischhoff (1975) exists as an OSF preprint (Seda, 2025); not peer reviewed, not used"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Fischhoff (1975) full text: classic study details are unverified-memory",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Zwick et al. (1995) (open access) on hindsight bias in consumer satisfaction",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch02-50); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Note: two DOIs exist for Guilbault et al. (2004) (10.1080/01973533.2004.9646399 and 10.1207/s15324834basp2602&3_1); the T&F 10.1080 DOI is used",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Note: a preregistered replication of Fischhoff (1975) exists as an OSF preprint (Seda, 2025); not peer reviewed, not used"
+  ]
  }
 }

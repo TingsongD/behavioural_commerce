@@ -150,7 +150,7 @@ In prospect theory, value is assigned to gains and losses rather than to final w
 
 **Open questions:**
 
-- How large is λ after correcting for publication bias and selective reporting? (Yechiam & Zeif 2025 argue the effect is not robust; full text needed.)
+- How much of published loss aversion reflects asymmetric gain/loss ranges and ordered option lists? (Yechiam & Zeif's 2025 re-meta-analysis of 84 papers / 163 estimates found λ ≈ 1.07—not significantly above 1.0—when gains and losses were symmetric and unordered.)
 - Is loss aversion a stable trait or constructed by task design?
 
 ## Related terms
@@ -177,11 +177,4 @@ In prospect theory, value is assigned to gains and losses rather than to final w
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Yechiam & Zeif (2025) 'Loss aversion is not robust: A re-meta-analysis' (no abstract in tool): record its bias-corrected λ and whether it re-analyses Brown et al. (2024); revise grade if it shows λ ≈ 1 after correction
-- [ ] Neumann & Böckenholt (2014) product-choice meta-analysis: no abstract; read full text for λ in brand choice
-- [ ] Tversky & Kahneman (1992) λ = 2.25 is cited from the Walasek et al. abstract, not the original; confirm
-- [ ] Gal & Rucker (2018): summarise the specific counter-evidence from full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

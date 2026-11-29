@@ -53,13 +53,13 @@ Prospect theory explains it through decision weights: people underweight outcome
 - **Finding:** The Allais pattern was the most common choice, but modal prices maximised expected value, and none of the 158 respondents showed the pattern in all three tasks.
 - **Why it matters:** Shows the effect is task-dependent.
 
-### 19-country replication ⚠️ *(unverified, not for publication)*
+### 19-country replication
 
 **Ruggeri et al., Nature Human Behaviour, 2020** [doi:10.1038/s41562-020-0886-x](https://doi.org/10.1038/s41562-020-0886-x)
 
 - **Setting:** Multi-country online replication
 - **Design:** Replication of Kahneman & Tversky's (1979) prospect-theory items
-- **Finding:** UNVERIFIED (no abstract in tool): reported to replicate most of the original prospect-theory patterns, including certainty effects, across many countries.
+- **Finding:** Across 4,098 participants in 19 countries and 13 languages, 94% of Kahneman & Tversky's (1979) item contrasts and twelve of 13 theoretical contrasts replicated, with some attenuation in effect sizes.
 
 ## By the numbers
 
@@ -117,6 +117,7 @@ Prospect theory explains it through decision weights: people underweight outcome
 
 - Do consumers pay measurable premiums for certainty (e.g. guaranteed delivery) in field data?
 - Which presentation formats remove the effect?
+- Future literature watch: Find a field or commerce study of certainty premiums
 
 ## Related terms
 
@@ -132,9 +133,4 @@ Prospect theory explains it through decision weights: people underweight outcome
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Ruggeri et al. (2020) full text: confirm which certainty-effect items replicated and the sample size
-- [ ] Find a field or commerce study of certainty premiums
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

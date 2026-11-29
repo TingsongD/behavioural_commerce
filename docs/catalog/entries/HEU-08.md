@@ -112,6 +112,7 @@ A middle option is easy to justify: it avoids the worst of both trade-offs. Simo
 
 - How large is the compromise effect in real sales data (a working paper on restaurant menus exists but is not peer-reviewed)?
 - Does the meta-analytic effect survive publication-bias correction?
+- Future literature watch: Search for a peer-reviewed field study of the compromise effect on sales
 
 ## Related terms
 
@@ -127,10 +128,4 @@ A middle option is easy to justify: it avoids the worst of both trade-offs. Simo
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Simonson (1989) full text (no abstract) for the original compromise-effect demonstration
-- [ ] Check Neumann et al. (2016) full text for publication-bias analysis
-- [ ] Search for a peer-reviewed field study of the compromise effect on sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

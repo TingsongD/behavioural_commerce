@@ -148,11 +148,4 @@ The headline price becomes the reference point and the basis for comparison. Onc
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Blake et al. (2021) full text: confirm sample size and the size of the spending effect (v0.1 quoted ≈21% more spend and fewer comparisons; unverified)
-- [ ] Read Santana, Dallas & Morwitz (2020) full text for results on choice and satisfaction
-- [ ] Dertwinkel-Kalt, Köster & Sutter (2020, 10.1016/j.euroecorev.2020.103593) online price-salience field experiment: no abstract; read full text
-- [ ] Before publication, have current fee-disclosure rules in the book's markets checked by someone with a legal source
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

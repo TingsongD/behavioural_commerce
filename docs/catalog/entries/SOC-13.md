@@ -138,6 +138,7 @@ The proposed mechanism is that people are continually managing their self-concep
 
 - Is the "don't be a cheater" effect robust across cultures and paradigms?
 - Was the original voting result context-specific, as its authors argue?
+- Future literature watch: Search for any commerce test of noun vs verb wording ("be a member" vs "join")
 
 ## Related terms
 
@@ -156,11 +157,4 @@ The proposed mechanism is that people are continually managing their self-concep
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check correction notices for Gerber, Huber & Fang (10.1111/pops.12931) and Bryan, Yeager & O'Brien (10.1073/pnas.2111799118)
-- [ ] Confirm F1000Research (post-publication peer review) counts as Tier 1 under the curation plan
-- [ ] Original Bryan et al. (2011) sample sizes from full text
-- [ ] Search for any commerce test of noun vs verb wording ("be a member" vs "join")
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -103,6 +103,7 @@ When many items share one price, the cost of each is blurred. That can make the 
 
 - Do bundles increase total spending or just shift it?
 - How do subscription bundles (streaming, software) affect usage at scale?
+- Future literature watch: Search for a meta-analysis of bundle presentation effects
 
 ## Related terms
 
@@ -117,9 +118,4 @@ When many items share one price, the cost of each is blurred. That can make the 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a meta-analysis of bundle presentation effects
-- [ ] Read Stremersch & Tellis (2002) for legality rules if the book discusses them
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

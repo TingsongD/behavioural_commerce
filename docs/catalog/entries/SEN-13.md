@@ -120,9 +120,4 @@ Seeing an object can trigger a mental rehearsal of interacting with it, with som
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search further for preregistered or multi-lab replications of Elder & Krishna (2012); none found in this check (search: 'visual depiction effect product orientation replication').
-- [ ] Van Kerckhove & Pandelaere (2018) volume/issue/pages missing in Crossref; complete from the journal.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

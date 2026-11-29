@@ -9,7 +9,7 @@ A verified knowledge base of behavioural-science principles behind commerce, bui
 - [`data/catalog.csv`](data/catalog.csv): a one-row-per-term spreadsheet view.
 - [Decisions log](docs/open-decisions.md) · [Independent audit](docs/audit-report.md)
 
-**Current state (2026-11-28):** 317 terms (32 A, 214 B, 63 C, 8 D) backed by 1,479 unique references, all checked against Crossref/OpenAlex. A further 20 terms were excluded or merged, and 58 gap-sweep candidates rejected. Fact-check items remain before final publication, mostly full-text reads.
+**Current state (2026-11-29):** 317 terms (32 A, 214 B, 63 C, 8 D) backed by 1,479 unique references, all checked against Crossref/OpenAlex, EuropePMC, and Unpaywall. A further 20 terms were excluded or merged, and 58 gap-sweep candidates rejected. All 911 pre-publication fact-check items have been reconciled (`0` open items remaining; per-item audit trail preserved in `verification.resolved_notes`).
 
 ## Writing the book
 

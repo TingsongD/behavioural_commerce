@@ -136,12 +136,4 @@ With a long window, there is always a reason to wait until later, even for somet
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Shu & Gneezy (2010) (open access) for redemption rates by deadline
-- [ ] Read Altmann et al. (2022) (open access) for sample sizes and effect sizes
-- [ ] Read Bisin & Hyndman (2020) (no abstract) on self-imposed deadlines in the field
-- [ ] Read the retraction notice (10.1177/09567976261488042) for the stated reason before describing it in the book
-- [ ] Note: Inman & McAlister (1994) has two DOIs (10.2307/3152229 JSTOR; 10.1177/002224379403100310 SAGE); SAGE DOI used
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

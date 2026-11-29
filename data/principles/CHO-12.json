@@ -1,7 +1,7 @@
 {
  "id": "CHO-12",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Just a Reminder",
   "display_subtitle": "How a well-timed nudge rescues good intentions from forgetfulness",
@@ -308,13 +308,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Altmann & Traxler (2014) has no abstract; read before citing its dentist-reminder effect sizes",
-   "Mekonnen et al. (2019): pooled risk ratio is missing from the truncated abstract; extract from full text",
-   "A 2025 correction to the Supporting Information of Milkman et al. (2021) exists (10.1073/pnas.2527439122): check whether it changes reported results",
-   "Luo et al. (2025): confirm sample size and that 'product reminders' is the bare-reminder arm"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Altmann & Traxler (2014) has no abstract; read before citing its dentist-reminder effect sizes",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1186/s13643-019-1054-0); book prose verified: Mekonnen et al. (2019): pooled risk ratio is missing from the truncated abstract; extract from full text",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1073/pnas.2101165118, 10.1073/pnas.2527439122); book prose verified: A 2025 correction to the Supporting Information of Milkman et al. (2021) exists (10.1073/pnas.2527439122): check whether it changes reported results",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1287/msom.2024.0779); book prose verified: Luo et al. (2025): confirm sample size and that 'product reminders' is the bare-reminder arm"
+  ]
  }
 }

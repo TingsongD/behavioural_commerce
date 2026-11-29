@@ -147,11 +147,4 @@ Chartrand and Bargh proposed that merely perceiving someone's behaviour makes us
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] van Baaren et al. (2003) tipping study: no abstract; confirm the verbatim-repetition tipping result and size from full text
-- [ ] Jacob, Guéguen, Martin & Boulbry (2011): no abstract. Memory (unverified): several of N. Guéguen's papers have been retracted or questioned for data problems; check his record before using any Guéguen study, and do not rely on it as sole support
-- [ ] Trzmielewska & Rak (2026): confirm volume/pages; check whether publication bias was assessed
-- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

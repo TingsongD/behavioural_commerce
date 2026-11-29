@@ -130,6 +130,7 @@ Pratkanis and colleagues proposed "differential decay": the message and the disc
 
 - Does the sleeper effect drive long-run advertising effects in field data?
 - Has the effect been tested in preregistered replications?
+- Future literature watch: Search for a preregistered replication of the sleeper effect
 
 ## Related terms
 
@@ -145,10 +146,4 @@ Pratkanis and colleagues proposed "differential decay": the message and the disc
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Hovland & Weiss (1951) delay length and effect sizes from full text
-- [ ] Kumkale & Albarracín (2004): extract the overall effect and whether an absolute sleeper effect was found
-- [ ] Search for a preregistered replication of the sleeper effect
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

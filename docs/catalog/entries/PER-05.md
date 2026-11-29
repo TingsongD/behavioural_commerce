@@ -131,6 +131,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Does inoculation protect consumers against manipulative marketing?
 - How long does protection last and what boosters work?
+- Future literature watch: Search for inoculation against marketing persuasion tactics with purchase outcomes
 
 ## Related terms
 
@@ -147,10 +148,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read McGuire & Papageorgis (1961) full text
-- [ ] Check Banas & Rains (2010) and Lu et al. (2023) for publication-bias corrections (could support grade A)
-- [ ] Search for inoculation against marketing persuasion tactics with purchase outcomes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

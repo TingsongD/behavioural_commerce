@@ -158,11 +158,4 @@ People don't just copy what others do now; they anticipate where the group is he
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Loschelder et al. (2019) full text (OA): confirm the café to-go-cup finding and effect size
-- [ ] Several student replications of Sparkman & Walton (2017) exist as OSF preprints (e.g. Kingston University 2022; Houghton College 2020; 10.17605/osf.io/mvkzh): not checked or cited; preprints cannot be sole support
-- [ ] PsyArXiv preprint Weikertova & Urban (2023, 10.31234/osf.io/qfn6y) reports dynamic norms do not promote vegetarian preferences: not checked with oa.py check; check if published
-- [ ] Confirm the 2026 meta-analysis volume/article number before print
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

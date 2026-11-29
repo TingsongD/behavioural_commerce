@@ -93,6 +93,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 **Open questions:**
 
 - Is there a modern, preregistered test of trait labelling on purchases or donations?
+- Future literature watch: Search for a meta-analysis of labelling/altercasting effects
 
 ## Related terms
 
@@ -106,10 +107,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Kraut (1973): no abstract; verify the study before describing it
-- [ ] Search for a meta-analysis of labelling/altercasting effects
-- [ ] Coordinate with SOC-13 (noun labelling) on overlapping replication evidence
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

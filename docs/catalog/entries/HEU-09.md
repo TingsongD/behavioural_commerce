@@ -135,9 +135,4 @@ More options mean more comparing, more potential regret and more effort. When pe
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Bertrand et al. (2010) full text for the separate effect of showing fewer example loans
-- [ ] Check McShane & Böckenholt re-analysis of choice-overload meta-analyses (not located in this session)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

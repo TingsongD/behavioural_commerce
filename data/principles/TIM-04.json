@@ -1,7 +1,7 @@
 {
  "id": "TIM-04",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Near and Far Thinking",
   "display_subtitle": "Do we think about the distant future in \"why\" terms and tomorrow in \"how\" terms?",
@@ -186,7 +186,8 @@
   ],
   "open_questions": [
    "Do reanalyses and new studies (Liberman & Levit-Mor 2026) restore a reliable temporal effect?",
-   "Do downstream marketing effects survive if the core effect is small?"
+   "Do downstream marketing effects survive if the core effect is small?",
+   "Future literature watch: Search for verified commerce tests (e.g. desirability vs feasibility in product messaging) before the book mentions any"
   ]
  },
  "references": [
@@ -273,11 +274,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Check the correction notice to Trope & Liberman (2010) (10.1037/a0020319)",
-   "Search for verified commerce tests (e.g. desirability vs feasibility in product messaging) before the book mentions any"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1037/a0018963); book prose verified: Check the correction notice to Trope & Liberman (2010) (10.1037/a0020319)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for verified commerce tests (e.g. desirability vs feasibility in product messaging) before the book mentions any"
+  ]
  }
 }

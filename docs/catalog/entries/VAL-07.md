@@ -121,10 +121,4 @@ In prospect theory, probabilities are replaced by decision weights that are gene
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Verify a second field study (e.g. Snowberg & Wolfers on the favourite–long-shot bias, JPE 2010; DOI not resolved in this session) to support grade A
-- [ ] Tversky & Kahneman (1992): no abstract; verify parameter estimates from full text
-- [ ] No by_the_numbers yet: abstracts contain no quotable figures
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -142,6 +142,7 @@ Memory does not store a running total. It keeps a few snapshots, and the most in
 
 - How strong is the rule for multi-stage customer journeys (online orders, subscriptions)?
 - Are negative peaks weighted more than positive peaks in commerce settings?
+- Future literature watch: Search for a field experiment manipulating the ending of a commercial service experience
 
 ## Related terms
 
@@ -161,11 +162,4 @@ Memory does not store a running total. It keeps a few snapshots, and the most in
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Alaybek et al. (2022) meta-analysis and its 2024 corrigendum (10.1016/j.obhdp.2023.104278): extract effect sizes for peak, end and duration; may support upgrade to A (Route 1 with tourism/field study)
-- [ ] Do et al. (2008) has no abstract: read before citing
-- [ ] Not used: Just, Sigirci & Wansink (2015) "Peak-end pizza" (J. Product & Brand Management) carries a correction notice and comes from the Wansink buffet-study programme, several papers of which were retracted; do not use as support
-- [ ] Search for a field experiment manipulating the ending of a commercial service experience
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

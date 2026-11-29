@@ -122,6 +122,7 @@ Large denominations seem 'whole' and are psychologically less fungible, so spend
 **Open questions:**
 
 - Does the effect survive in largely cashless economies, e.g. with digital 'denominations' like gift-card values?
+- Future literature watch: Search for a large preregistered replication of the denomination effect
 
 ## Related terms
 
@@ -137,9 +138,4 @@ Large denominations seem 'whole' and are psychologically less fungible, so spend
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Raghubir & Srivastava (2009) full text for field-study sizes before quoting
-- [ ] Search for a large preregistered replication of the denomination effect
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

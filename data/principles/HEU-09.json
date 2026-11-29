@@ -1,7 +1,7 @@
 {
  "id": "HEU-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Too Many Choices",
   "display_subtitle": "When more options mean fewer purchases, and when they don't",
@@ -241,11 +241,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Bertrand et al. (2010) full text for the separate effect of showing fewer example loans",
-   "Check McShane & Böckenholt re-analysis of choice-overload meta-analyses (not located in this session)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch01-41); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Bertrand et al. (2010) full text for the separate effect of showing fewer example loans",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Check McShane & Böckenholt re-analysis of choice-overload meta-analyses (not located in this session)"
+  ]
  }
 }

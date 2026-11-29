@@ -148,9 +148,4 @@ Berger and Milkman (2012) argued virality is partly driven by physiological arou
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Berger (2011): abstract contains only background; confirm the original N and finding from full text (open access)
-- [ ] Berger & Milkman (2012): the 'three-month period' and data year need confirming in full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

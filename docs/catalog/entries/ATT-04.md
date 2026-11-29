@@ -137,10 +137,4 @@ Retrospective evaluations appear to be built from a weighted average of "snapsho
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Alaybek et al. (2022) meta-analysis (and corrigendum 10.1016/j.obhdp.2023.104278) for the size of duration effects
-- [ ] Langer, Sarin & Weber (2005) and Liersch & McKenzie (2009) have no abstracts: read before citing (payment sequences; elimination by graphs)
-- [ ] Section kept as General / lab psychology per triage hint; the strongest real-world evidence is medical (Health) — editor to confirm
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

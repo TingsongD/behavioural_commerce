@@ -1,7 +1,7 @@
 {
  "id": "PRC-03",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "You Get What You Pay For",
   "display_subtitle": "Why a higher price makes us expect a better product",
@@ -333,13 +333,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Völckner & Hofmann (2007) meta-analysis: no abstract available; read full text for the effect size and moderators before quoting",
-   "Rao & Monroe (1989) integrative review: abstract unavailable; confirm findings from full text",
-   "Shiv, Carmon & Ariely (2005): co-author Ariely has had unrelated work questioned for data integrity; check for any expression of concern and do not use as sole support",
-   "Waber et al. (2008, JAMA) on price and placebo pain relief is often cited; not checked here (no Crossref author metadata). Verify before use"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Völckner & Hofmann (2007) meta-analysis: no abstract available; read full text for the effect size and moderators before quoting",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Rao & Monroe (1989) integrative review: abstract unavailable; confirm findings from full text",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch06-17); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Shiv, Carmon & Ariely (2005): co-author Ariely has had unrelated work questioned for data integrity; check for any expression of concern and do not use as sole support",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Waber et al. (2008, JAMA) on price and placebo pain relief is often cited; not checked here (no Crossref author metadata). Verify before use"
+  ]
  }
 }

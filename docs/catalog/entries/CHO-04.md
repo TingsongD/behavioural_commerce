@@ -158,9 +158,4 @@ People have limited attention and tend to put off unpleasant tasks. When a step 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Bettinger et al. (2012) combined assistance with information: confirm in full text how much is attributable to assistance alone
-- [ ] Luguri & Strahilevitz (2021): extract the exact sign-up percentages by condition from the full text if the book quotes them
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

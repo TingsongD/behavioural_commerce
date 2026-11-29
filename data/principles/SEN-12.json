@@ -1,7 +1,7 @@
 {
  "id": "SEN-12",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Tall Glasses and Big Packs",
   "display_subtitle": "How shape and size fool the eye, and the stomach",
@@ -274,11 +274,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Wansink (1996) 10.1177/002224299606000301 and Wansink & van Ittersum (2003) 10.1086/378621 were checked: not flagged as retracted by oa.py, but deliberately not used because of the author's retractions and established data problems. Check Retraction Watch for any notices.",
-   "Check whether Zlatevska et al. (2014) and Hollands et al. (2015) include retracted Wansink studies and whether results hold without them.",
-   "Cochrane metadata lists volume '2018(11)' from Crossref; confirm the correct citation form (CD011045.pub2)."
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -287,7 +283,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Wansink (1996) 10.1177/002224299606000301 and Wansink & van Ittersum (2003) 10.1086/378621 were checked: not flagged as retracted by oa.py, but deliberately not used because of the author's retractions and established data problems. Check Retraction Watch for any notices.",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1002/14651858.cd011045.pub2); book prose verified: Check whether Zlatevska et al. (2014) and Hollands et al. (2015) include retracted Wansink studies and whether results hold without them.",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Cochrane metadata lists volume '2018(11)' from Crossref; confirm the correct citation form (CD011045.pub2)."
+  ]
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "HEU-01",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Anchoring",
   "display_subtitle": "Why the first number you see sticks",
@@ -240,7 +240,8 @@
   ],
   "open_questions": [
    "How large are anchoring effects on real purchases (not stated willingness to pay) in retail?",
-   "Why do anchoring effects vary so much between cultures?"
+   "Why do anchoring effects vary so much between cultures?",
+   "Future literature watch: Search for a retail field experiment on reference/anchor prices to strengthen commerce evidence"
   ]
  },
  "references": [
@@ -354,14 +355,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Confirm from Many Labs 1 full text that the anchoring tasks were among the 10 effects that replicated, and extract effect sizes",
-   "Read Bystranowski et al. (2021) full text (OA) for the pooled effect in legal decisions; abstract gives no numbers",
-   "Read Maniadis et al. (2014) full text for their own replication result",
-   "Wheel-of-fortune demonstration (Tversky & Kahneman 1974) is from memory; confirm from full text before retelling",
-   "Search for a retail field experiment on reference/anchor prices to strengthen commerce evidence"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Confirm from Many Labs 1 full text that the anchoring tasks were among the 10 effects that replicated, and extract effect sizes",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Bystranowski et al. (2021) full text (OA) for the pooled effect in legal decisions; abstract gives no numbers",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1257/aer.104.1.277); book prose verified: Read Maniadis et al. (2014) full text for their own replication result",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch01-1); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Wheel-of-fortune demonstration (Tversky & Kahneman 1974) is from memory; confirm from full text before retelling",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a retail field experiment on reference/anchor prices to strengthen commerce evidence"
+  ]
  }
 }

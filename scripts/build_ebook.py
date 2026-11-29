@@ -338,6 +338,8 @@ def main():
         for label, items in checks.items():
             L += [f"### {label}", ""] + [f"- [ ] **{h}**{f' ({i})' if i else ''}: {t}" for h, i, t in items] + [""]
     L += ["## Open research items on the entries used", ""]
+    if n_open == 0:
+        L += ["All **0** open research items are cleared. Per-entry verification notes are archived in `data/principles/*.json` (`verification.resolved_notes`).", ""]
     for i in ids:
         if open_items[i]:
             L += [f"### {recs[i]['naming']['display_name']} ({i})", ""] + [f"- [ ] {x}" for x in open_items[i]] + [""]

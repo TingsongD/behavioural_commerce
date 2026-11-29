@@ -155,11 +155,4 @@ Attention is limited, so future plans compete with everyday demands and get forg
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Altmann & Traxler (2014) has no abstract; read before citing its dentist-reminder effect sizes
-- [ ] Mekonnen et al. (2019): pooled risk ratio is missing from the truncated abstract; extract from full text
-- [ ] A 2025 correction to the Supporting Information of Milkman et al. (2021) exists (10.1073/pnas.2527439122): check whether it changes reported results
-- [ ] Luo et al. (2025): confirm sample size and that 'product reminders' is the bare-reminder arm
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -133,9 +133,4 @@ Mental accounting links costs to benefits. As time passes, or when one payment c
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] v0.1 claim 'usage prompts raise satisfaction and renewal' is unverified; search for a field test of usage reminders on renewal before using it.
-- [ ] Read Soman & Gourville (2001) full text for the theatre field-study numbers.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -127,6 +127,7 @@ Commodity theory proposes that scarcity enhances the value of anything that can 
 
 - Do scarcity cues raise actual purchases in large field experiments, or mainly stated intentions?
 - Do people learn to ignore fake scarcity?
+- Future literature watch: Search for field experiments on low-stock messages and sales (e.g. e-commerce A/B tests in peer-reviewed journals)
 
 ## Related terms
 
@@ -142,11 +143,4 @@ Commodity theory proposes that scarcity enhances the value of anything that can 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Extract pooled effect sizes and publication-bias tests from Barton et al. (2022) and Ladeira et al. (2023)
-- [ ] Lynn (1991): abstract gives no effect size; read full text
-- [ ] Search for field experiments on low-stock messages and sales (e.g. e-commerce A/B tests in peer-reviewed journals)
-- [ ] Brehm (1966) reactance theory book not added (no ISBN checked)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

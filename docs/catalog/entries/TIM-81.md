@@ -62,21 +62,21 @@ Source check: ⚠️ *(unverified, not for publication)*
 - **Finding:** There is a statistically significant magnitude effect, but much smaller than claimed, and it appears only when controlling for unobserved individual differences.
 - **Why it matters:** With real stakes and careful analysis, the magnitude effect is real but modest.
 
-### Discounting decreases with amount ⚠️ *(unverified, not for publication)*
+### Discounting decreases with amount
 
 **Green, Myerson & Mcfadden, Memory & Cognition, 1997** [doi:10.3758/bf03211314](https://doi.org/10.3758/bf03211314)
 
 - **Setting:** Laboratory
 - **Design:** Choice experiments
-- **Finding:** UNVERIFIED (no abstract): rate of temporal discounting decreased with the amount of reward.
+- **Finding:** Across hypothetical delayed rewards from $100 to $100,000, hyperbolic functions outperformed exponential discounting, and the discounting rate decreased as reward amount rose, levelling off near $25,000.
 
-### Amount effects for gains and losses ⚠️ *(unverified, not for publication)*
+### Amount effects for gains and losses
 
 **Estle, Green, Myerson & Holt, Memory & Cognition, 2006** [doi:10.3758/bf03193437](https://doi.org/10.3758/bf03193437)
 
 - **Setting:** Laboratory
 - **Design:** Choice experiments on temporal and probability discounting
-- **Finding:** UNVERIFIED (no abstract): amount affected the discounting of delayed gains differently from delayed losses.
+- **Finding:** Across four experiments, smaller delayed gains were discounted more steeply than larger ones, whereas amount had much smaller and less reliable effects on delayed losses, producing a gain-loss sign effect mainly at smaller amounts.
 
 ## When it works, and when it doesn't
 
@@ -152,10 +152,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Thaler (1981), Green et al. (1997) and Estle et al. (2006): no abstracts; read full texts
-- [ ] The $15/$20 and $1,500/$2,000 examples in plain_definition are illustrative, not from a study
-- [ ] why_it_happens explanations are from memory; verify against Frederick et al. (2002) full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

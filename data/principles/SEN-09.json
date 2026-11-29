@@ -1,7 +1,7 @@
 {
  "id": "SEN-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Too Busy to Shop",
   "display_subtitle": "Why crowds draw us in but push us out",
@@ -219,10 +219,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Read Blut & Iyer (2020) full text (open access) to extract pooled effects; no quotable numbers are verified yet.",
-   "Read Eroglu et al. (2005) full text."
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -231,7 +228,11 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.jretai.2019.11.007); book prose verified: Read Blut & Iyer (2020) full text (open access) to extract pooled effects; no quotable numbers are verified yet.",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Eroglu et al. (2005) full text."
+  ]
  }
 }

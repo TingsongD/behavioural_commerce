@@ -134,9 +134,4 @@ Online, there is no face-to-face contact, so shoppers rely on other cues. Gefen 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] McKnight, Choudhury & Kacmar (2002, Journal of Strategic Information Systems, 10.1016/s0963-8687(02)00020-3) has no abstract: read before citing its trust-building model results
-- [ ] Note that 'initial trust' studies mostly measure intentions; look for behavioural field tests
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

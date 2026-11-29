@@ -265,6 +265,8 @@ When we judge whether a product will deliver a benefit, we look for confirming e
 
 **The presenter's paradox.** Weaver, Garcia & Schwarz, Journal of Consumer Research, 2012[^ch03-15]. Seven studies. Presenters included all available favourable information, but evaluators averaged, so mildly favourable additions lowered evaluations. Presenters even spent more to make a bundle look more costly, which cheapened its value in evaluators' eyes. *Why it matters:* Explains why a 'free gift' thrown in can make a premium bundle feel cheaper.
 
+**Drug ads and side-effect lists.** Sivanathan & Kakkar, Nature Human Behaviour, 2017[^ch03-16]. Six experiments (N = 3,059 US participants). Listing frequent minor side effects alongside severe ones in direct-to-consumer drug ads diluted judged overall severity and increased drug attractiveness compared with listing severe side effects alone. *Why it matters:* Shows dilution can make risks, not just benefits, seem smaller.
+
 ### By the numbers
 
 - Across seven studies, adding mildly favourable items made offerings look worse to evaluators[^ch03-15]
@@ -317,28 +319,28 @@ Ask people what they would pay to save a number of animals, and the answer hardl
 
 ### What the research shows
 
-**Music, pandas and muggers.** Hsee & Rottenstreich, Journal of Experimental Psychology: General, 2004[^ch03-16]. Experiments contrasting valuation by feeling and by calculation. When people rely on feeling, they are sensitive to whether something is present but largely insensitive to how much; when they calculate, sensitivity to scope is more constant. *Why it matters:* Emotional appeals make numbers matter less.
+**Music, pandas and muggers.** Hsee & Rottenstreich, Journal of Experimental Psychology: General, 2004[^ch03-17]. Experiments contrasting valuation by feeling and by calculation. When people rely on feeling, they are sensitive to whether something is present but largely insensitive to how much; when they calculate, sensitivity to scope is more constant. *Why it matters:* Emotional appeals make numbers matter less.
 
-**Oil spills in Arctic Norway.** Lopes & Kipperberg, Environmental and Resource Economics, 2020[^ch03-17]. Survey analysis testing confounds. Baseline scope sensitivity was ambiguous: willingness to pay differed only between very large and small spills (NOK 1869 vs NOK 1086). Sensitivity improved after controlling for confounds such as respondents' beliefs that the good would really be delivered. *Why it matters:* Some apparent insensitivity comes from how surveys are designed and understood, not purely from bias.
+**Oil spills in Arctic Norway.** Lopes & Kipperberg, Environmental and Resource Economics, 2020[^ch03-18]. Survey analysis testing confounds. Baseline scope sensitivity was ambiguous: willingness to pay differed only between very large and small spills (NOK 1869 vs NOK 1086). Sensitivity improved after controlling for confounds such as respondents' beliefs that the good would really be delivered. *Why it matters:* Some apparent insensitivity comes from how surveys are designed and understood, not purely from bias.
 
-**How elastic is scope?.** Dugstad, Grimsrud, Kipperberg, Lindhjem & Navrud, Environmental and Resource Economics, 2021[^ch03-18]. Scope elasticity analysis. Scope tests are uncommon in discrete choice studies; when flexible models are used, scope sensitivity tends to be inelastic (willingness to pay rises less than proportionally with quantity). *Why it matters:* People do respond to scale, just much less than proportionally.
+**How elastic is scope?.** Dugstad, Grimsrud, Kipperberg, Lindhjem & Navrud, Environmental and Resource Economics, 2021[^ch03-19]. Scope elasticity analysis. Scope tests are uncommon in discrete choice studies; when flexible models are used, scope sensitivity tends to be inelastic (willingness to pay rises less than proportionally with quantity). *Why it matters:* People do respond to scale, just much less than proportionally.
 
 ### By the numbers
 
-- In a Norwegian survey, willingness to pay differed significantly only between very large and small oil spills: NOK 1869 vs NOK 1086[^ch03-17]
+- In a Norwegian survey, willingness to pay differed significantly only between very large and small oil spills: NOK 1869 vs NOK 1086[^ch03-18]
 
 ### It works best when
 
-- Valuation is driven by feelings or vivid images[^ch03-16]
+- Valuation is driven by feelings or vivid images[^ch03-17]
 
 ### It weakens or disappears when
 
-- People calculate rather than feel[^ch03-16]
-- Surveys control for respondents' doubts about delivery and screen out confused responses[^ch03-17]
+- People calculate rather than feel[^ch03-17]
+- Surveys control for respondents' doubts about delivery and screen out confused responses[^ch03-18]
 
 ### Myth vs. reality
 
-- **Myth:** People completely ignore numbers when they value causes. **Reality:** Contingent valuation studies often find some scope sensitivity, typically inelastic, and part of the measured insensitivity reflects survey confounds.[^ch03-17][^ch03-18]
+- **Myth:** People completely ignore numbers when they value causes. **Reality:** Contingent valuation studies often find some scope sensitivity, typically inelastic, and part of the measured insensitivity reflects survey confounds.[^ch03-18][^ch03-19]
 
 ### Where you'll see it
 
@@ -375,41 +377,41 @@ A 'phantom' is an attractive option you see but can't choose, like a model that 
 
 ### Why it happens
 
-The most supported explanation is a relative-advantage account based on loss aversion: compared with the phantom, the similar target loses little, while the dissimilar competitor loses a lot on the phantom's strong attribute (Pettibone & Wedell, 2007). Whether people know the phantom is unavailable, and how close it is, changes the direction of the effect (Scarpi & Pizzi, 2013).[^ch03-19][^ch03-20]
+The most supported explanation is a relative-advantage account based on loss aversion: compared with the phantom, the similar target loses little, while the dissimilar competitor loses a lot on the phantom's strong attribute (Pettibone & Wedell, 2007). Whether people know the phantom is unavailable, and how close it is, changes the direction of the effect (Scarpi & Pizzi, 2013).[^ch03-20][^ch03-21]
 
 ### The classic study
 
-Anthony Pratkanis and Peter Farquhar, Basic and Applied Social Psychology, 1992[^ch03-21]. Reviewed 13 research domains on unavailable alternatives, going back almost 60 years.
+Anthony Pratkanis and Peter Farquhar, Basic and Applied Social Psychology, 1992[^ch03-22]. Reviewed 13 research domains on unavailable alternatives, going back almost 60 years.
 
 - Identified seven empirical generalisations about how unavailable ('phantom') options influence decisions.
 - Argued these findings question basic assumptions of formal choice theory.
 
 ### What the research shows
 
-**Testing the explanations.** Pettibone & Wedell, Journal of Behavioral Decision Making, 2007[^ch03-19]. Two experiments placing phantom decoys at five locations in attribute space. Phantom decoy effects were robust across all decoy locations but one, and the pattern best fitted a relative-advantage model based on loss aversion, rather than similarity substitution or range weighting. *Why it matters:* Shows the effect is reliable in the lab and points to loss aversion as the reason.
+**Testing the explanations.** Pettibone & Wedell, Journal of Behavioral Decision Making, 2007[^ch03-20]. Two experiments placing phantom decoys at five locations in attribute space. Phantom decoy effects were robust across all decoy locations but one, and the pattern best fitted a relative-advantage model based on loss aversion, rather than similarity substitution or range weighting. *Why it matters:* Shows the effect is reliable in the lab and points to loss aversion as the reason.
 
-**Known vs. surprise sell-outs.** Scarpi & Pizzi, Journal of Behavioral Decision Making, 2013[^ch03-20]. Experiments crossing phantom location with whether its unavailability was known. Known phantoms were stronger when close and favoured the target; unknown phantoms were stronger when far and favoured the competitor. Phantom knowledge, not location, drove post-choice perceived justice, satisfaction and repatronage intention. *Why it matters:* A sold-out message can help or backfire, and can affect whether customers come back.
+**Known vs. surprise sell-outs.** Scarpi & Pizzi, Journal of Behavioral Decision Making, 2013[^ch03-21]. Experiments crossing phantom location with whether its unavailability was known. Known phantoms were stronger when close and favoured the target; unknown phantoms were stronger when far and favoured the competitor. Phantom knowledge, not location, drove post-choice perceived justice, satisfaction and repatronage intention. *Why it matters:* A sold-out message can help or backfire, and can affect whether customers come back.
 
-**When the effect flips.** Trueblood & Pettibone, Journal of Behavioral Decision Making, 2017[^ch03-22]. Three experiments. In perceptual choice, participants preferred competitor options to target options, the opposite of the pattern typically found in consumer choice. *Why it matters:* A reminder that the effect is not universal; it depends on the kind of decision.
+**When the effect flips.** Trueblood & Pettibone, Journal of Behavioral Decision Making, 2017[^ch03-23]. Three experiments. In perceptual choice, participants preferred competitor options to target options, the opposite of the pattern typically found in consumer choice. *Why it matters:* A reminder that the effect is not universal; it depends on the kind of decision.
 
 ### By the numbers
 
-- Phantom decoy effects were robust at four of five tested positions in attribute space[^ch03-19]
-- In three perceptual-choice experiments, the usual phantom effect reversed[^ch03-22]
+- Phantom decoy effects were robust at four of five tested positions in attribute space[^ch03-20]
+- In three perceptual-choice experiments, the usual phantom effect reversed[^ch03-23]
 
 ### It works best when
 
-- The phantom is close to the target and people know in advance it is unavailable[^ch03-20]
-- The phantom dominates the target on attributes, consistent with a loss-aversion account[^ch03-19]
+- The phantom is close to the target and people know in advance it is unavailable[^ch03-21]
+- The phantom dominates the target on attributes, consistent with a loss-aversion account[^ch03-20]
 
 ### It weakens or disappears when
 
-- The unavailability is a surprise and the phantom is far away: the effect can favour the competitor instead[^ch03-20]
-- Simple perceptual decisions rather than consumer choices: the direction reverses[^ch03-22]
+- The unavailability is a surprise and the phantom is far away: the effect can favour the competitor instead[^ch03-21]
+- Simple perceptual decisions rather than consumer choices: the direction reverses[^ch03-23]
 
 ### Myth vs. reality
 
-- **Myth:** Showing a sold-out option always pushes people towards the option you want to sell. **Reality:** The direction depends on how close the phantom is and whether people knew it was unavailable; in some conditions it favours the competitor.[^ch03-20]
+- **Myth:** Showing a sold-out option always pushes people towards the option you want to sell. **Reality:** The direction depends on how close the phantom is and whether people knew it was unavailable; in some conditions it favours the competitor.[^ch03-21]
 
 ### Where you'll see it
 
@@ -451,34 +453,34 @@ People differ in how much they want to feel distinct from others. Those high in 
 
 ### Why it happens
 
-Possessions are a way of expressing identity. When we feel too similar to others, products that are scarce, customised or unusual let us restore a sense of being distinct.[^ch03-23]
+Possessions are a way of expressing identity. When we feel too similar to others, products that are scarce, customised or unusual let us restore a sense of being distinct.[^ch03-24]
 
 ### The classic study
 
-C. R. Snyder and Howard Fromkin, Journal of Abnormal Psychology, 1977[^ch03-24]. Introduced need for uniqueness as a positive striving to be different from others and developed a scale to measure it.
+C. R. Snyder and Howard Fromkin, Journal of Abnormal Psychology, 1977[^ch03-25]. Introduced need for uniqueness as a positive striving to be different from others and developed a scale to measure it.
 
 - The Uniqueness Scale met normal psychometric criteria (reliability, test-retest, factor structure).
 - Eight separate validation studies were reported.
 
 ### What the research shows
 
-**A consumer version of the scale.** Tian, Bearden & Hunter, Journal of Consumer Research, 2001[^ch03-23]. Scale development and validation studies. Defines consumers' need for uniqueness and develops and validates a trait measure of it through a series of studies. *Why it matters:* Lets researchers measure who is most drawn to "different" products.
+**A consumer version of the scale.** Tian, Bearden & Hunter, Journal of Consumer Research, 2001[^ch03-24]. Scale development and validation studies. Defines consumers' need for uniqueness and develops and validates a trait measure of it through a series of studies. *Why it matters:* Lets researchers measure who is most drawn to "different" products.
 
-**Which scarcity message works?.** Roy & Sharma, Journal of Advertising, 2015[^ch03-25]. Two experiments crossing need for uniqueness, scarcity type and message framing. People low in need for uniqueness responded more to demand scarcity ("selling fast"), while those high in need for uniqueness responded more to supply scarcity ("limited edition"), in attitudes and purchase intentions. *Why it matters:* "Limited run" and "bestseller" appeal to different people.
+**Which scarcity message works?.** Roy & Sharma, Journal of Advertising, 2015[^ch03-26]. Two experiments crossing need for uniqueness, scarcity type and message framing. People low in need for uniqueness responded more to demand scarcity ("selling fast"), while those high in need for uniqueness responded more to supply scarcity ("limited edition"), in attitudes and purchase intentions. *Why it matters:* "Limited run" and "bestseller" appeal to different people.
 
-**Uniqueness and pricing.** Amaldoss & Jain, Journal of Marketing Research, 2005[^ch03-26]. Model plus laboratory test. A desire for uniqueness leads to higher prices and profits; in the lab, demand among uniqueness-seeking consumers may rise with price. *Why it matters:* Explains premium pricing for exclusive items.
+**Uniqueness and pricing.** Amaldoss & Jain, Journal of Marketing Research, 2005[^ch03-27]. Model plus laboratory test. A desire for uniqueness leads to higher prices and profits; in the lab, demand among uniqueness-seeking consumers may rise with price. *Why it matters:* Explains premium pricing for exclusive items.
 
 ### It works best when
 
-- Supply-scarcity appeals ("limited edition") for high-uniqueness consumers, especially under loss framing[^ch03-25]
+- Supply-scarcity appeals ("limited edition") for high-uniqueness consumers, especially under loss framing[^ch03-26]
 
 ### It weakens or disappears when
 
-- Low-uniqueness consumers prefer demand-scarcity ("popular") appeals instead[^ch03-25]
+- Low-uniqueness consumers prefer demand-scarcity ("popular") appeals instead[^ch03-26]
 
 ### Myth vs. reality
 
-- **Myth:** "Limited edition" works on everyone. **Reality:** Supply-scarcity appeals worked better for people high in need for uniqueness; people low in it responded more to popularity cues.[^ch03-25]
+- **Myth:** "Limited edition" works on everyone. **Reality:** Supply-scarcity appeals worked better for people high in need for uniqueness; people low in it responded more to popularity cues.[^ch03-26]
 
 ### Where you'll see it
 
@@ -516,11 +518,11 @@ Most of the time, seeing that lots of people like something makes us want it mor
 
 ### Why it happens
 
-Products can signal identity. If everyone has something, it no longer signals that you are distinctive, and it may signal belonging to a group you don't want to be associated with. So people abandon popular options mainly in domains seen as expressing who they are.[^ch03-27][^ch03-28]
+Products can signal identity. If everyone has something, it no longer signals that you are distinctive, and it may signal belonging to a group you don't want to be associated with. So people abandon popular options mainly in domains seen as expressing who they are.[^ch03-28][^ch03-29]
 
 ### The classic study
 
-Jonah Berger and Chip Heath, Journal of Consumer Research, 2007 (concept from Leibenstein, Quarterly Journal of Economics, 1950)[^ch03-27]. Four studies tested when consumers avoid options preferred by majorities or by other social groups, across product domains seen as more or less symbolic of identity.
+Jonah Berger and Chip Heath, Journal of Consumer Research, 2007 (concept from Leibenstein, Quarterly Journal of Economics, 1950)[^ch03-28]. Four studies tested when consumers avoid options preferred by majorities or by other social groups, across product domains seen as more or less symbolic of identity.
 
 - Consumers were more likely to diverge from majorities in identity-relevant domains (e.g. music or hairstyles) than in others (e.g. backpacks or stereos).
 - In identity domains, participants avoided options preferred by majorities and abandoned preferences shared with majorities.
@@ -528,24 +530,24 @@ Jonah Berger and Chip Heath, Journal of Consumer Research, 2007 (concept from Le
 
 ### What the research shows
 
-**Leibenstein's theory.** Leibenstein, Quarterly Journal of Economics, 1950[^ch03-29]. Theoretical analysis of non-functional demand. The paper's sections define bandwagon, snob and Veblen effects as forms of non-functional demand. *Why it matters:* Where the name comes from.
+**Leibenstein's theory.** Leibenstein, Quarterly Journal of Economics, 1950[^ch03-30]. Theoretical analysis of non-functional demand. The paper's sections define bandwagon, snob and Veblen effects as forms of non-functional demand. *Why it matters:* Where the name comes from.
 
-**Loud and quiet luxury.** Han, Nunes & Drèze, Journal of Marketing, 2010[^ch03-28]. Field experiments and market data. Wealthy consumers low in need for status pay a premium for "quiet" goods only their peers recognise; wealthy consumers high in need for status use "loud" logos to dissociate from the less affluent. *Why it matters:* Exclusivity can mean hiding the brand from the mass market.
+**Loud and quiet luxury.** Han, Nunes & Drèze, Journal of Marketing, 2010[^ch03-29]. Field experiments and market data. Wealthy consumers low in need for status pay a premium for "quiet" goods only their peers recognise; wealthy consumers high in need for status use "loud" logos to dissociate from the less affluent. *Why it matters:* Exclusivity can mean hiding the brand from the mass market.
 
-**Uniqueness vs conformity in pricing.** Amaldoss & Jain, Journal of Marketing Research, 2005[^ch03-26]. Duopoly model and lab experiment. A desire for uniqueness leads to higher prices and profits, while a desire for conformity leads to lower prices and profits; in the lab, demand among uniqueness-seeking consumers may rise with price. *Why it matters:* Explains why exclusive brands price high and limit supply.
+**Uniqueness vs conformity in pricing.** Amaldoss & Jain, Journal of Marketing Research, 2005[^ch03-27]. Duopoly model and lab experiment. A desire for uniqueness leads to higher prices and profits, while a desire for conformity leads to lower prices and profits; in the lab, demand among uniqueness-seeking consumers may rise with price. *Why it matters:* Explains why exclusive brands price high and limit supply.
 
 ### It works best when
 
-- The product domain is symbolic of identity (music, hairstyles)[^ch03-27]
-- Consumers are wealthy and want to dissociate from the less affluent[^ch03-28]
+- The product domain is symbolic of identity (music, hairstyles)[^ch03-28]
+- Consumers are wealthy and want to dissociate from the less affluent[^ch03-29]
 
 ### It weakens or disappears when
 
-- Functional product domains (e.g. backpacks, stereos)[^ch03-27]
+- Functional product domains (e.g. backpacks, stereos)[^ch03-28]
 
 ### Myth vs. reality
 
-- **Myth:** Popularity always sells. **Reality:** In identity-relevant categories, people avoid options preferred by majorities.[^ch03-27]
+- **Myth:** Popularity always sells. **Reality:** In identity-relevant categories, people avoid options preferred by majorities.[^ch03-28]
 
 ### Where you'll see it
 
@@ -582,33 +584,33 @@ Normally, raising a price lowers demand. The Veblen effect is the idea that for 
 
 ### Why it happens
 
-If a product is valued for what it says about its owner, a high price is a feature: it proves the owner could afford it and keeps it out of reach of others. Consumers who want to be unique may also value the exclusivity that a high price creates.[^ch03-26]
+If a product is valued for what it says about its owner, a high price is a feature: it proves the owner could afford it and keeps it out of reach of others. Consumers who want to be unique may also value the exclusivity that a high price creates.[^ch03-27]
 
 ### The classic study
 
-Harvey Leibenstein, Quarterly Journal of Economics, 1950 (building on Thorstein Veblen's The Theory of the Leisure Class, 1899)[^ch03-29]. A theoretical paper separating "functional" demand from "non-functional" demand driven by others' consumption and by price.
+Harvey Leibenstein, Quarterly Journal of Economics, 1950 (building on Thorstein Veblen's The Theory of the Leisure Class, 1899)[^ch03-30]. A theoretical paper separating "functional" demand from "non-functional" demand driven by others' consumption and by price.
 
 - The paper contains sections defining the bandwagon, snob and Veblen effects (from the table-of-contents abstract).
 
 ### What the research shows
 
-**A lab test of rising demand with price.** Amaldoss & Jain, Journal of Marketing Research, 2005[^ch03-26]. Duopoly model plus laboratory test. Identifies when a desire for uniqueness can increase demand among some consumers as price rises, and finds lab support for that claim. *Why it matters:* Shows the effect can occur, but for a subset of consumers.
+**A lab test of rising demand with price.** Amaldoss & Jain, Journal of Marketing Research, 2005[^ch03-27]. Duopoly model plus laboratory test. Identifies when a desire for uniqueness can increase demand among some consumers as price rises, and finds lab support for that claim. *Why it matters:* Shows the effect can occur, but for a subset of consumers.
 
-**Eight experiments on luxury prices.** Dahm, Luxury Research Journal, 2021[^ch03-30]. Eight experiments. Reports that the Veblen effect exists but varies between hard and soft luxury goods depending on intrinsic or extrinsic purchase motivations. Notes the effect has been neglected by research for decades. *Why it matters:* Suggests the effect is category-specific.
+**Eight experiments on luxury prices.** Dahm, Luxury Research Journal, 2021[^ch03-31]. Eight experiments. Reports that the Veblen effect exists but varies between hard and soft luxury goods depending on intrinsic or extrinsic purchase motivations. Notes the effect has been neglected by research for decades. *Why it matters:* Suggests the effect is category-specific.
 
-**Loud and quiet luxury.** Han, Nunes & Drèze, Journal of Marketing, 2010[^ch03-28]. Field experiments and market data. Consumers high in need for status prefer conspicuously branded luxury goods; those who cannot afford them use loud counterfeits to emulate the wealthy. *Why it matters:* Status signalling through visible luxury is real, though this study is about logos, not price per se.
+**Loud and quiet luxury.** Han, Nunes & Drèze, Journal of Marketing, 2010[^ch03-29]. Field experiments and market data. Consumers high in need for status prefer conspicuously branded luxury goods; those who cannot afford them use loud counterfeits to emulate the wealthy. *Why it matters:* Status signalling through visible luxury is real, though this study is about logos, not price per se.
 
 ### It works best when
 
-- Consumers have a strong desire for uniqueness[^ch03-26]
+- Consumers have a strong desire for uniqueness[^ch03-27]
 
 ### It weakens or disappears when
 
-- Varies by luxury category (hard vs soft luxury) and by purchase motivation[^ch03-30]
+- Varies by luxury category (hard vs soft luxury) and by purchase motivation[^ch03-31]
 
 ### Myth vs. reality
 
-- **Myth:** Luxury brands can raise prices indefinitely and sell more. **Reality:** The lab evidence shows rising demand with price only for some consumers (those seeking uniqueness) and in some categories.[^ch03-26][^ch03-30]
+- **Myth:** Luxury brands can raise prices indefinitely and sell more. **Reality:** The lab evidence shows rising demand with price only for some consumers (those seeking uniqueness) and in some categories.[^ch03-27][^ch03-31]
 
 ### Where you'll see it
 
@@ -644,11 +646,11 @@ We react more favourably to the same product, price or ad when it carries a bran
 
 ### Why it happens
 
-Judging quality takes effort and knowledge. A brand we know, linked in memory with favourable, strong and unique associations, lets us skip that work. Where consumers lack information, the shortcut can lead them to pay for a name rather than a difference.[^ch03-31][^ch03-32]
+Judging quality takes effort and knowledge. A brand we know, linked in memory with favourable, strong and unique associations, lets us skip that work. Where consumers lack information, the shortcut can lead them to pay for a name rather than a difference.[^ch03-32][^ch03-33]
 
 ### The classic study
 
-Bart Bronnenberg, Jean-Pierre Dubé, Matthew Gentzkow and Jesse Shapiro, Quarterly Journal of Economics, 2015[^ch03-32]. Used household purchase data to compare how often informed or expert shoppers buy national brands over store brands in physically identical product categories.
+Bart Bronnenberg, Jean-Pierre Dubé, Matthew Gentzkow and Jesse Shapiro, Quarterly Journal of Economics, 2015[^ch03-33]. Used household purchase data to compare how often informed or expert shoppers buy national brands over store brands in physically identical product categories.
 
 - Pharmacists chose national-brand headache remedies over store brands only 9 percent of the time, compared with 26 percent for the average consumer.
 - Chefs devoted 12 percentage points less of their purchases of pantry staples (salt, sugar) to national brands than similar non-chefs.
@@ -656,28 +658,28 @@ Bart Bronnenberg, Jean-Pierre Dubé, Matthew Gentzkow and Jesse Shapiro, Quarter
 
 ### What the research shows
 
-**Defining brand equity.** Keller, Journal of Marketing, 1993[^ch03-31]. Conceptual model. Defines customer-based brand equity as the differential effect of brand knowledge on consumer response; it occurs when consumers are familiar with the brand and hold favourable, strong and unique associations. *Why it matters:* The standard definition.
+**Defining brand equity.** Keller, Journal of Marketing, 1993[^ch03-32]. Conceptual model. Defines customer-based brand equity as the differential effect of brand knowledge on consumer response; it occurs when consumers are familiar with the brand and hold favourable, strong and unique associations. *Why it matters:* The standard definition.
 
-**Does what consumers think match what they buy?.** Datta, Ailawadi & van Heerde, Journal of Marketing, 2017[^ch03-33]. Comparison of survey-based and sales-based brand equity. Sales-based brand equity was fairly strongly associated with consumers' ratings of brand relevance, esteem and knowledge, but slightly negatively with "energized differentiation". *Why it matters:* How people feel about a brand does show up in what they buy.
+**Does what consumers think match what they buy?.** Datta, Ailawadi & van Heerde, Journal of Marketing, 2017[^ch03-34]. Comparison of survey-based and sales-based brand equity. Sales-based brand equity was fairly strongly associated with consumers' ratings of brand relevance, esteem and knowledge, but slightly negatively with "energized differentiation". *Why it matters:* How people feel about a brand does show up in what they buy.
 
 ### By the numbers
 
-- Pharmacists bought national-brand headache remedies over store brands only 9 percent of the time, versus 26 percent for the average shopper[^ch03-32]
-- Chefs devoted 12 percentage points less of their pantry-staple purchases to national brands than similar non-chefs[^ch03-32]
-- Analysis covered 290 brands in 25 packaged-goods categories over ten years of scanner data[^ch03-33]
+- Pharmacists bought national-brand headache remedies over store brands only 9 percent of the time, versus 26 percent for the average shopper[^ch03-33]
+- Chefs devoted 12 percentage points less of their pantry-staple purchases to national brands than similar non-chefs[^ch03-33]
+- Analysis covered 290 brands in 25 packaged-goods categories over ten years of scanner data[^ch03-34]
 
 ### It works best when
 
-- Consumers are less informed or expert about the category[^ch03-32]
-- Health products, where misinformation explains more of the brand premium[^ch03-32]
+- Consumers are less informed or expert about the category[^ch03-33]
+- Health products, where misinformation explains more of the brand premium[^ch03-33]
 
 ### It weakens or disappears when
 
-- Most food and drink categories, where misinformation explains a much smaller share of the premium[^ch03-32]
+- Most food and drink categories, where misinformation explains a much smaller share of the premium[^ch03-33]
 
 ### Myth vs. reality
 
-- **Myth:** Paying for a brand is always irrational. **Reality:** For most food and drink categories, misinformation explained only a small share of the brand premium; brands may reflect real differences or preferences there.[^ch03-32]
+- **Myth:** Paying for a brand is always irrational. **Reality:** For most food and drink categories, misinformation explained only a small share of the brand premium; brands may reflect real differences or preferences there.[^ch03-33]
 
 ### Where you'll see it
 
@@ -714,23 +716,23 @@ A watch labelled "Swiss made" or a bag in "Italian leather" seems better before 
 
 ### What the research shows
 
-**A 2022 meta-analysis.** De Nisco & Oduro, Journal of International Consumer Marketing, 2022[^ch03-34]. Meta-analysis (25,827 observations, 1,239 effect sizes). Partitioned country of origin has a significant positive influence on consumer behaviour, larger on purchase intention than on product or brand evaluation. Country-of-brand has the largest effect, and effects depend on context and study design. *Why it matters:* Where the brand is "from" matters more than where it was assembled.
+**A 2022 meta-analysis.** De Nisco & Oduro, Journal of International Consumer Marketing, 2022[^ch03-35]. Meta-analysis (25,827 observations, 1,239 effect sizes). Partitioned country of origin has a significant positive influence on consumer behaviour, larger on purchase intention than on product or brand evaluation. Country-of-brand has the largest effect, and effects depend on context and study design. *Why it matters:* Where the brand is "from" matters more than where it was assembled.
 
 ### By the numbers
 
-- A meta-analysis of 82 samples (25,827 observations, 1,239 effect sizes) found a significant positive country-of-origin effect, strongest on purchase intention[^ch03-34]
+- A meta-analysis of 82 samples (25,827 observations, 1,239 effect sizes) found a significant positive country-of-origin effect, strongest on purchase intention[^ch03-35]
 
 ### It works best when
 
-- The origin cue is the country of the brand (rather than of manufacture or parts)[^ch03-34]
+- The origin cue is the country of the brand (rather than of manufacture or parts)[^ch03-35]
 
 ### It weakens or disappears when
 
-- Effects vary with cues, culture, product category and study design[^ch03-34]
+- Effects vary with cues, culture, product category and study design[^ch03-35]
 
 ### Myth vs. reality
 
-- **Myth:** "Made in" labels drive most buying decisions. **Reality:** Meta-analytic effects depend strongly on context and study design, and the brand's perceived country matters more than the country of manufacture.[^ch03-34]
+- **Myth:** "Made in" labels drive most buying decisions. **Reality:** Meta-analytic effects depend strongly on context and study design, and the brand's perceived country matters more than the country of manufacture.[^ch03-35]
 
 ### Where you'll see it
 
@@ -769,39 +771,39 @@ Investors tend to hold shares in their local phone company, their employer and t
 
 ### Why it happens
 
-What we know feels less risky. But there is a rival explanation: local investors may genuinely know more about nearby companies. Studies disagree about how much of the preference is a bias and how much is an informational advantage.[^ch03-35][^ch03-36][^ch03-37]
+What we know feels less risky. But there is a rival explanation: local investors may genuinely know more about nearby companies. Studies disagree about how much of the preference is a bias and how much is an informational advantage.[^ch03-36][^ch03-37][^ch03-38]
 
 ### The classic study
 
-Gur Huberman, Review of Financial Studies, 2001[^ch03-35]. Studied where shareholders of the US Regional Bell Operating Companies (RBOCs) lived.
+Gur Huberman, Review of Financial Studies, 2001[^ch03-36]. Studied where shareholders of the US Regional Bell Operating Companies (RBOCs) lived.
 
 - Shareholders of each regional phone company tended to live in the area it served, and its customers tended to hold its shares rather than other RBOCs'.
 - This geographic bias fits wider patterns: concentrated household portfolios, employees owning employer stock, and home-country bias.
 
 ### What the research shows
 
-**Company stock in 401(k)s.** Benartzi, Journal of Finance, 2001[^ch03-38]. Analysis of plan allocations. About a third of assets in large retirement plans were in company stock. Employees of firms with the worst 10-year performance put 10.37% of discretionary contributions into company stock, versus 39.70% for the best performers; allocations did not predict future performance. *Why it matters:* Betting your savings on your employer doubles your risk.
+**Company stock in 401(k)s.** Benartzi, Journal of Finance, 2001[^ch03-39]. Analysis of plan allocations. About a third of assets in large retirement plans were in company stock. Employees of firms with the worst 10-year performance put 10.37% of discretionary contributions into company stock, versus 39.70% for the best performers; allocations did not predict future performance. *Why it matters:* Betting your savings on your employer doubles your risk.
 
-**Home bias at home.** Coval & Moskowitz, Journal of Finance, 1999[^ch03-37]. Portfolio holdings analysis. Managers strongly preferred locally headquartered firms, particularly small, highly levered firms producing non-traded goods. The authors suggest asymmetric information may drive this. *Why it matters:* Even professionals favour the local, perhaps for good reasons.
+**Home bias at home.** Coval & Moskowitz, Journal of Finance, 1999[^ch03-38]. Portfolio holdings analysis. Managers strongly preferred locally headquartered firms, particularly small, highly levered firms producing non-traded goods. The authors suggest asymmetric information may drive this. *Why it matters:* Even professionals favour the local, perhaps for good reasons.
 
-**Local does as local is.** Ivković & Weisbenner, Journal of Finance, 2005[^ch03-36]. Return analysis of local vs non-local holdings. Households strongly preferred local stocks, and earned an additional annualised 3.2% on local holdings, suggesting they exploited local knowledge rather than simple familiarity. *Why it matters:* A challenge: sometimes "familiar" really means "better informed".
+**Local does as local is.** Ivković & Weisbenner, Journal of Finance, 2005[^ch03-37]. Return analysis of local vs non-local holdings. Households strongly preferred local stocks, and earned an additional annualised 3.2% on local holdings, suggesting they exploited local knowledge rather than simple familiarity. *Why it matters:* A challenge: sometimes "familiar" really means "better informed".
 
 ### By the numbers
 
-- Employees of the worst-performing firms put 10.37% of discretionary retirement-plan contributions into company stock; those at the best performers put 39.70%[^ch03-38]
-- Households earned an extra 3.2% a year on local stock holdings compared with non-local holdings[^ch03-36]
+- Employees of the worst-performing firms put 10.37% of discretionary retirement-plan contributions into company stock; those at the best performers put 39.70%[^ch03-39]
+- Households earned an extra 3.2% a year on local stock holdings compared with non-local holdings[^ch03-37]
 
 ### It works best when
 
-- Small, highly levered local firms producing non-traded goods[^ch03-37]
+- Small, highly levered local firms producing non-traded goods[^ch03-38]
 
 ### It weakens or disappears when
 
-- Not a pure bias where local investors have real information: local holdings outperformed in one large household sample[^ch03-36]
+- Not a pure bias where local investors have real information: local holdings outperformed in one large household sample[^ch03-37]
 
 ### Myth vs. reality
 
-- **Myth:** Investing locally is always an irrational bias. **Reality:** In a large broker dataset, local holdings earned higher returns, consistent with local knowledge, especially for stocks outside the S&P 500.[^ch03-36]
+- **Myth:** Investing locally is always an irrational bias. **Reality:** In a large broker dataset, local holdings earned higher returns, consistent with local knowledge, especially for stocks outside the S&P 500.[^ch03-37]
 
 ### Where you'll see it
 
@@ -841,40 +843,40 @@ If we think someone else has touched a product, we tend to like it less, as if t
 
 ### Why it happens
 
-Humans carry an old intuition that things which touch stay connected and pass on their 'essence'. When contact with other shoppers is made salient, disgust lowers product evaluations (Argo, Dahl & Morales, 2006). With an attractive contact source of the opposite sex, the same physical-contact logic produces positive contagion (Argo et al., 2008). Later work argues contact is neither necessary nor sufficient: other kinds of connection can transfer properties too (Morales et al., 2018).[^ch03-39][^ch03-40][^ch03-41]
+Humans carry an old intuition that things which touch stay connected and pass on their 'essence'. When contact with other shoppers is made salient, disgust lowers product evaluations (Argo, Dahl & Morales, 2006). With an attractive contact source of the opposite sex, the same physical-contact logic produces positive contagion (Argo et al., 2008). Later work argues contact is neither necessary nor sufficient: other kinds of connection can transfer properties too (Morales et al., 2018).[^ch03-40][^ch03-41][^ch03-42]
 
 ### The classic study
 
-Jennifer Argo, Darren Dahl and Andrea Morales, Journal of Marketing, 2006[^ch03-39]. Proposed a theory of consumer contamination and tested it by manipulating cues that made it more salient that other shoppers had touched a product.
+Jennifer Argo, Darren Dahl and Andrea Morales, Journal of Marketing, 2006[^ch03-40]. Proposed a theory of consumer contamination and tested it by manipulating cues that made it more salient that other shoppers had touched a product.
 
 - Consumers evaluated products previously touched by other shoppers less favourably.
 - Disgust was investigated as the underlying mechanism.
 
 ### What the research shows
 
-**The attractive toucher.** Argo, Dahl & Morales, Journal of Marketing Research, 2008[^ch03-40]. Three field experiments. Product evaluations were higher when consumers believed a highly attractive person had touched the product, but only when the toucher and observer were of the opposite sex. The authors describe this as the first experimental evidence of positive contagion in marketing or psychology, driven by a physical model of contagion. *Why it matters:* The same touch that spoils a product can, from the right person, add value.
+**The attractive toucher.** Argo, Dahl & Morales, Journal of Marketing Research, 2008[^ch03-41]. Three field experiments. Product evaluations were higher when consumers believed a highly attractive person had touched the product, but only when the toucher and observer were of the opposite sex. The authors describe this as the first experimental evidence of positive contagion in marketing or psychology, driven by a physical model of contagion. *Why it matters:* The same touch that spoils a product can, from the right person, add value.
 
-**Shared goods and the 'yuck' factor.** Hazée, Van Vaerenbergh, Delcourt & Warlop, Journal of Service Research, 2019[^ch03-42]. Four experiments. Contamination concerns were greater for objects used close to the body and shared with unfamiliar users, and lowered evaluations of the sharing service. High brand equity reduced the concerns; ads showing other users touching shared items hurt evaluations among people with contamination on their minds. *Why it matters:* Relevant to rentals, resale and the sharing economy, where 'someone else used this' is unavoidable.
+**Shared goods and the 'yuck' factor.** Hazée, Van Vaerenbergh, Delcourt & Warlop, Journal of Service Research, 2019[^ch03-43]. Four experiments. Contamination concerns were greater for objects used close to the body and shared with unfamiliar users, and lowered evaluations of the sharing service. High brand equity reduced the concerns; ads showing other users touching shared items hurt evaluations among people with contamination on their minds. *Why it matters:* Relevant to rentals, resale and the sharing economy, where 'someone else used this' is unavoidable.
 
 ### By the numbers
 
-- Three field experiments in a real store found products rated higher after an attractive opposite-sex shopper touched them[^ch03-40]
-- Four experiments found contamination concerns lower evaluations of access-based (sharing) services[^ch03-42]
+- Three field experiments in a real store found products rated higher after an attractive opposite-sex shopper touched them[^ch03-41]
+- Four experiments found contamination concerns lower evaluations of access-based (sharing) services[^ch03-43]
 
 ### It works best when
 
-- Cues make it salient that another shopper actually touched the product[^ch03-39]
-- The shared object is used close to the body and shared with unfamiliar users[^ch03-42]
-- Positive contagion: the toucher is highly attractive and of the opposite sex to the observer[^ch03-40]
+- Cues make it salient that another shopper actually touched the product[^ch03-40]
+- The shared object is used close to the body and shared with unfamiliar users[^ch03-43]
+- Positive contagion: the toucher is highly attractive and of the opposite sex to the observer[^ch03-41]
 
 ### It weakens or disappears when
 
-- The service brand has high brand equity (users are assumed to be more competent)[^ch03-42]
-- Physical contact is neither necessary nor sufficient for contagion; other connections can carry it (theoretical review)[^ch03-41]
+- The service brand has high brand equity (users are assumed to be more competent)[^ch03-43]
+- Physical contact is neither necessary nor sufficient for contagion; other connections can carry it (theoretical review)[^ch03-42]
 
 ### Myth vs. reality
 
-- **Myth:** Contagion only ever makes products less appealing. **Reality:** Positive contagion exists: products touched by a highly attractive opposite-sex person were evaluated more favourably in field experiments.[^ch03-40]
+- **Myth:** Contagion only ever makes products less appealing. **Reality:** Positive contagion exists: products touched by a highly attractive opposite-sex person were evaluated more favourably in field experiments.[^ch03-41]
 
 ### Where you'll see it
 
@@ -914,11 +916,11 @@ Tell people a snack is unhealthy and they expect it to taste better, enjoy it mo
 
 ### Why it happens
 
-People learn from experience and culture that 'treat' foods tend to be rich and 'diet' foods are sold on health rather than taste. Raghunathan, Naylor & Hoyer (2006) showed the association operates at an implicit level and affects enjoyment even among people who don't report the belief.[^ch03-43][^ch03-44]
+People learn from experience and culture that 'treat' foods tend to be rich and 'diet' foods are sold on health rather than taste. Raghunathan, Naylor & Hoyer (2006) showed the association operates at an implicit level and affects enjoyment even among people who don't report the belief.[^ch03-44][^ch03-45]
 
 ### The classic study
 
-Raj Raghunathan, Rebecca Walker Naylor and Wayne Hoyer, Journal of Marketing, 2006[^ch03-43]. Four experiments varying how healthy the same food items were portrayed to be.
+Raj Raghunathan, Rebecca Walker Naylor and Wayne Hoyer, Journal of Marketing, 2006[^ch03-44]. Four experiments varying how healthy the same food items were portrayed to be.
 
 - The less healthy an item was portrayed, the better its inferred taste.
 - It was enjoyed more during actual consumption.
@@ -927,31 +929,33 @@ Raj Raghunathan, Rebecca Walker Naylor and Wayne Hoyer, Journal of Marketing, 20
 
 ### What the research shows
 
-**Can health consciousness fix it?.** Mai & Hoffmann, Journal of Public Policy & Marketing, 2015[^ch03-44]. Three studies including an Implicit Association Test. Health consciousness weakened the intuition only through controlled, deliberate processes; the intuition partly worked implicitly and independently of health consciousness. *Why it matters:* Simply telling people to care about health may not undo the gut-level belief.
+**Can health consciousness fix it?.** Mai & Hoffmann, Journal of Public Policy & Marketing, 2015[^ch03-45]. Three studies including an Implicit Association Test. Health consciousness weakened the intuition only through controlled, deliberate processes; the intuition partly worked implicitly and independently of health consciousness. *Why it matters:* Simply telling people to care about health may not undo the gut-level belief.
 
-**Parents pass it on.** Briers, Huh, Chan & Mukhopadhyay, Journal of Consumer Research, 2024[^ch03-45]. Survey and experiments. Parents who believe tasty food is unhealthy were more likely to use extrinsic rewards to get children to eat healthily, which backfired: rewards increased children's unhealthy food consumption and, in turn, body mass index. *Why it matters:* The belief has consequences beyond our own plate.
+**Parents pass it on.** Briers, Huh, Chan & Mukhopadhyay, Journal of Consumer Research, 2024[^ch03-46]. Survey and experiments. Parents who believe tasty food is unhealthy were more likely to use extrinsic rewards to get children to eat healthily, which backfired: rewards increased children's unhealthy food consumption and, in turn, body mass index. *Why it matters:* The belief has consequences beyond our own plate.
 
-**Dutch families on a budget.** van der Heijden, te Molder, de Graaf & Jager, Food Quality and Preference, 2020[^ch03-46]. Implicit association tests and questionnaires. Children and parents implicitly associated healthy foods with tastiness (D = −0.19 and D = −0.46), contrary to the hypothesis; explicitly, children rated unhealthy food pictures as tastier. *Why it matters:* Implicit and explicit beliefs can point in different directions.
+**The French exception.** Werle, Trendel & Ardito, Food Quality and Preference, 2013[^ch03-47]. Two studies (implicit associations and lab taste test) with French consumers. French consumers implicitly linked healthy food with tastiness (the reverse of US findings), and rated a neutral food labelled healthy as tastier, more pleasurable, and higher quality than when labelled unhealthy. *Why it matters:* Suggests the belief is cultural, not built in.
+
+**Dutch families on a budget.** van der Heijden, te Molder, de Graaf & Jager, Food Quality and Preference, 2020[^ch03-48]. Implicit association tests and questionnaires. Children and parents implicitly associated healthy foods with tastiness (D = −0.19 and D = −0.46), contrary to the hypothesis; explicitly, children rated unhealthy food pictures as tastier. *Why it matters:* Implicit and explicit beliefs can point in different directions.
 
 ### By the numbers
 
-- Four experiments: portraying food as less healthy raised its inferred taste, enjoyment and choice under hedonic goals[^ch03-43]
-- In 37 Dutch parent-child pairs, the implicit association ran the other way (healthy = tasty)[^ch03-46]
+- Four experiments: portraying food as less healthy raised its inferred taste, enjoyment and choice under hedonic goals[^ch03-44]
+- In 37 Dutch parent-child pairs, the implicit association ran the other way (healthy = tasty)[^ch03-48]
 
 ### It works best when
 
-- A hedonic goal is salient (choosing a treat)[^ch03-43]
-- The person explicitly believes health and taste trade off (but it also appears, more weakly, without that belief)[^ch03-43]
+- A hedonic goal is salient (choosing a treat)[^ch03-44]
+- The person explicitly believes health and taste trade off (but it also appears, more weakly, without that belief)[^ch03-44]
 
 ### It weakens or disappears when
 
-- Some populations hold the reverse belief (French consumers per the title; Dutch low-income families implicitly)[^ch03-47][^ch03-46]
-- Deliberate thinking by health-conscious consumers dampens its explicit form, though not its implicit form[^ch03-44]
+- Some populations hold the reverse belief (French consumers per the title; Dutch low-income families implicitly)[^ch03-47][^ch03-48]
+- Deliberate thinking by health-conscious consumers dampens its explicit form, though not its implicit form[^ch03-45]
 
 ### Myth vs. reality
 
-- **Myth:** Everyone believes healthy food tastes worse. **Reality:** The intuition varies by culture and group; some samples show the opposite association.[^ch03-47][^ch03-46]
-- **Myth:** Bribing children to eat vegetables helps them eat better. **Reality:** In studies of parents who hold the intuition, extrinsic rewards increased children's unhealthy food consumption.[^ch03-45]
+- **Myth:** Everyone believes healthy food tastes worse. **Reality:** The intuition varies by culture and group; some samples show the opposite association.[^ch03-47][^ch03-48]
+- **Myth:** Bribing children to eat vegetables helps them eat better. **Reality:** In studies of parents who hold the intuition, extrinsic rewards increased children's unhealthy food consumption.[^ch03-46]
 
 ### Where you'll see it
 
@@ -989,19 +993,19 @@ The story goes that Benjamin Franklin won over a rival by asking to borrow a rar
 
 ### What the research shows
 
-**It's the asking.** Niiya, The Journal of Social Psychology, 2016[^ch03-48]. Confederate asks for help directly vs participants help without a direct request. Participants asked for help by a confederate liked the confederate more than at baseline, saw them as more sociable and felt closer. There was no such increase when participants helped without receiving a direct request. *Why it matters:* Helping alone did not raise liking; being asked did. That challenges the classic explanation.
+**It's the asking.** Niiya, The Journal of Social Psychology, 2016[^ch03-49]. Confederate asks for help directly vs participants help without a direct request. Participants asked for help by a confederate liked the confederate more than at baseline, saw them as more sociable and felt closer. There was no such increase when participants helped without receiving a direct request. *Why it matters:* Helping alone did not raise liking; being asked did. That challenges the classic explanation.
 
 ### It works best when
 
-- The person is asked directly for help[^ch03-48]
+- The person is asked directly for help[^ch03-49]
 
 ### It weakens or disappears when
 
-- People help without being asked: no increase in liking[^ch03-48]
+- People help without being asked: no increase in liking[^ch03-49]
 
 ### Myth vs. reality
 
-- **Myth:** Getting people to do you favours reliably makes them like you, because they justify their effort. **Reality:** In a modern experiment, helping without a direct request did not increase liking; the direct request did. The classic dissonance study is small, old and unverified here.[^ch03-48]
+- **Myth:** Getting people to do you favours reliably makes them like you, because they justify their effort. **Reality:** In a modern experiment, helping without a direct request did not increase liking; the direct request did. The classic dissonance study is small, old and unverified here.[^ch03-49]
 
 ### Where you'll see it
 
@@ -1037,37 +1041,37 @@ In 1993 a short report suggested that students did slightly better on spatial ta
 
 ### Why it happens
 
-Enjoyable, energetic music raises arousal and improves mood, which can briefly help performance. When arousal and mood are controlled statistically the 'Mozart effect' disappears, and a story people like works as well as music.[^ch03-49][^ch03-50]
+Enjoyable, energetic music raises arousal and improves mood, which can briefly help performance. When arousal and mood are controlled statistically the 'Mozart effect' disappears, and a story people like works as well as music.[^ch03-50][^ch03-51]
 
 ### What the research shows
 
-**Failure to replicate.** Steele, Bass & Crook, Psychological Science, 1999[^ch03-51]. Replication following the original authors' procedural instructions. Produced neither a statistically significant Mozart effect nor an effect size of practical significance, consistent with other labs' failures. *Why it matters:* Even following the original recipe, the effect did not appear.
+**Failure to replicate.** Steele, Bass & Crook, Psychological Science, 1999[^ch03-52]. Replication following the original authors' procedural instructions. Produced neither a statistically significant Mozart effect nor an effect size of practical significance, consistent with other labs' failures. *Why it matters:* Even following the original recipe, the effect did not appear.
 
-**An artefact of preference.** Nantais & Schellenberg, Psychological Science, 1999[^ch03-50]. Two experiments comparing music, a narrated story and silence. The music advantage disappeared when the control condition was a narrated story; performance followed listeners' preference. *Why it matters:* It is enjoyment that matters, not Mozart.
+**An artefact of preference.** Nantais & Schellenberg, Psychological Science, 1999[^ch03-51]. Two experiments comparing music, a narrated story and silence. The music advantage disappeared when the control condition was a narrated story; performance followed listeners' preference. *Why it matters:* It is enjoyment that matters, not Mozart.
 
-**Arousal and mood.** Thompson, Schellenberg & Husain, Psychological Science, 2001[^ch03-49]. Mozart vs a slow, sad Albinoni piece vs silence. Only the pleasant, energetic Mozart improved spatial performance; when arousal and mood differences were held constant, the effect disappeared. *Why it matters:* Upbeat music can perk you up briefly; it does not raise intelligence.
+**Arousal and mood.** Thompson, Schellenberg & Husain, Psychological Science, 2001[^ch03-50]. Mozart vs a slow, sad Albinoni piece vs silence. Only the pleasant, energetic Mozart improved spatial performance; when arousal and mood differences were held constant, the effect disappeared. *Why it matters:* Upbeat music can perk you up briefly; it does not raise intelligence.
 
-**Mozart and epilepsy.** Oberleiter & Pietschnig, Scientific Reports, 2023[^ch03-52]. Multiverse meta-analysis (k = 8, N = 207). Non-significant trivial-to-small summary effects (g from 0.09 to 0.43), likely inflated; little reason to suspect a specific Mozart effect on epilepsy. *Why it matters:* The myth has spread into medicine, and the evidence there is weak too.
+**Mozart and epilepsy.** Oberleiter & Pietschnig, Scientific Reports, 2023[^ch03-53]. Multiverse meta-analysis (k = 8, N = 207). Non-significant trivial-to-small summary effects (g from 0.09 to 0.43), likely inflated; little reason to suspect a specific Mozart effect on epilepsy. *Why it matters:* The myth has spread into medicine, and the evidence there is weak too.
 
 ### By the numbers
 
-- A multiverse meta-analysis of Mozart and epilepsy found non-significant, trivial-to-small effects (g from 0.09 to 0.43)[^ch03-52]
+- A multiverse meta-analysis of Mozart and epilepsy found non-significant, trivial-to-small effects (g from 0.09 to 0.43)[^ch03-53]
 
 ### It works best when
 
-- The music is pleasant and energetic, raising arousal and mood[^ch03-49]
-- Listeners prefer the music to the control condition[^ch03-50]
+- The music is pleasant and energetic, raising arousal and mood[^ch03-50]
+- Listeners prefer the music to the control condition[^ch03-51]
 
 ### It weakens or disappears when
 
-- Arousal and mood are controlled[^ch03-49]
-- The comparison is an enjoyable story instead of silence[^ch03-50]
-- Independent labs follow the original procedure[^ch03-51]
+- Arousal and mood are controlled[^ch03-50]
+- The comparison is an enjoyable story instead of silence[^ch03-51]
+- Independent labs follow the original procedure[^ch03-52]
 
 ### Myth vs. reality
 
-- **Myth:** Playing Mozart to babies makes them smarter. **Reality:** The original claim concerned a brief effect on spatial tasks in college students; replications failed or traced any boost to arousal and mood.[^ch03-49]
-- **Myth:** Mozart's music has special healing effects for epilepsy. **Reality:** A multiverse meta-analysis found non-significant, likely inflated effects and concluded there is little reason to suspect a specific Mozart effect.[^ch03-52]
+- **Myth:** Playing Mozart to babies makes them smarter. **Reality:** The original claim concerned a brief effect on spatial tasks in college students; replications failed or traced any boost to arousal and mood.[^ch03-50]
+- **Myth:** Mozart's music has special healing effects for epilepsy. **Reality:** A multiverse meta-analysis found non-significant, likely inflated effects and concluded there is little reason to suspect a specific Mozart effect.[^ch03-53]
 
 ### Where you'll see it
 
@@ -1106,40 +1110,41 @@ Enjoyable, energetic music raises arousal and improves mood, which can briefly h
 [^ch03-13]: Eisend, M. (2013). The Moderating Influence of Involvement on Two-Sided Advertising Effects. Psychology &amp; Marketing, 30(7), 566–575. https://doi.org/10.1002/mar.20628
 [^ch03-14]: Meyvis, T., & Janiszewski, C. (2002). Consumers’ Beliefs about Product Benefits: The Effect of Obviously Irrelevant Product Information. Journal of Consumer Research, 28(4), 618–635. https://doi.org/10.1086/338205
 [^ch03-15]: Weaver, K., Garcia, S. M., & Schwarz, N. (2012). The Presenter's Paradox. Journal of Consumer Research, 39(3), 445–460. https://doi.org/10.1086/664497
-[^ch03-16]: Hsee, C. K., & Rottenstreich, Y. (2004). Music, Pandas, and Muggers: On the Affective Psychology of Value. Journal of Experimental Psychology: General, 133(1), 23–30. https://doi.org/10.1037/0096-3445.133.1.23
-[^ch03-17]: Lopes, A. F., & Kipperberg, G. (2020). Diagnosing Insensitivity to Scope in Contingent Valuation. Environmental and Resource Economics, 77(1), 191–216. https://doi.org/10.1007/s10640-020-00470-9
-[^ch03-18]: Dugstad, A., Grimsrud, K. M., Kipperberg, G., Lindhjem, H., & Navrud, S. (2021). Scope Elasticity of Willingness to pay in Discrete Choice Experiments. Environmental and Resource Economics, 80(1), 21–57. https://doi.org/10.1007/s10640-021-00577-7
-[^ch03-19]: Pettibone, J. C., & Wedell, D. H. (2007). Testing alternative explanations of phantom decoy effects. Journal of Behavioral Decision Making, 20(3), 323–341. https://doi.org/10.1002/bdm.557
-[^ch03-20]: Scarpi, D., & Pizzi, G. (2013). The Impact of Phantom Decoys on Choices and Perceptions. Journal of Behavioral Decision Making, 26(5), 451–461. https://doi.org/10.1002/bdm.1778
-[^ch03-21]: Pratkanis, A. R., & Farquhar, P. H. (1992). A Brief History of Research on Phantom Alternatives: Evidence for Seven Empirical Generalizations About Phantoms. Basic and Applied Social Psychology, 13(1), 103–122. https://doi.org/10.1207/s15324834basp1301_9
-[^ch03-22]: Trueblood, J. S., & Pettibone, J. C. (2017). The Phantom Decoy Effect in Perceptual Decision Making. Journal of Behavioral Decision Making, 30(2), 157–167. https://doi.org/10.1002/bdm.1930
-[^ch03-23]: Tian, K. T., Bearden, W. O., & Hunter, G. L. (2001). Consumers' Need for Uniqueness: Scale Development and Validation. Journal of Consumer Research, 28(1), 50–66. https://doi.org/10.1086/321947
-[^ch03-24]: Snyder, C. R., & Fromkin, H. L. (1977). Abnormality as a positive characteristic: The development and validation of a scale measuring need for uniqueness. Journal of Abnormal Psychology, 86(5), 518–527. https://doi.org/10.1037/0021-843x.86.5.518
-[^ch03-25]: Roy, R., & Sharma, P. (2015). Scarcity Appeal in Advertising: Exploring the Moderating Roles of Need for Uniqueness and Message Framing. Journal of Advertising, 44(4), 349–359. https://doi.org/10.1080/00913367.2015.1018459
-[^ch03-26]: Amaldoss, W., & Jain, S. (2005). Pricing of Conspicuous Goods: A Competitive Analysis of Social Effects. Journal of Marketing Research, 42(1), 30–42. https://doi.org/10.1509/jmkr.42.1.30.56883
-[^ch03-27]: Berger, J., & Heath, C. (2007). Where Consumers Diverge from Others: Identity Signaling and Product Domains. Journal of Consumer Research, 34(2), 121–134. https://doi.org/10.1086/519142
-[^ch03-28]: Han, Y. J., Nunes, J. C., & Drèze, X. (2010). Signaling Status with Luxury Goods: The Role of Brand Prominence. Journal of Marketing, 74(4), 15–30. https://doi.org/10.1509/jmkg.74.4.015
-[^ch03-29]: Leibenstein, H. (1950). Bandwagon, Snob, and Veblen Effects in the Theory of Consumers' Demand. The Quarterly Journal of Economics, 64(2), 183. https://doi.org/10.2307/1882692
-[^ch03-30]: Fassnacht, M., & Dahm, J. M. (2021). Growing luxury brands by increasing the price: does the Veblen effect exist. Luxury Research J., 2(1/2), 99. https://doi.org/10.1504/lrj.2021.116292
-[^ch03-31]: Keller, K. L. (1993). Conceptualizing, Measuring, and Managing Customer-Based Brand Equity. Journal of Marketing, 57(1), 1–22. https://doi.org/10.1177/002224299305700101
-[^ch03-32]: Bronnenberg, B. J., Dubé, J. P., Gentzkow, M., & Shapiro, J. M. (2015). Do Pharmacists Buy Bayer? Informed Shoppers and the Brand Premium. The Quarterly Journal of Economics, 130(4), 1669–1726. https://doi.org/10.1093/qje/qjv024
-[^ch03-33]: Datta, H., Ailawadi, K. L., & van Heerde, H. J. (2017). How Well Does Consumer-Based Brand Equity Align with Sales-Based Brand Equity and Marketing-Mix Response? Journal of Marketing, 81(3), 1–20. https://doi.org/10.1509/jm.15.0340
-[^ch03-34]: De Nisco, A., & Oduro, S. (2022). Partitioned Country-of-Origin Effect on Consumer Behavior: A Meta-Analysis. Journal of International Consumer Marketing, 34(5), 592–615. https://doi.org/10.1080/08961530.2021.2022062
-[^ch03-35]: Huberman, G. (2001). Familiarity Breeds Investment. Review of Financial Studies, 14(3), 659–680. https://doi.org/10.1093/rfs/14.3.659
-[^ch03-36]: IVKOVIĆ, Z., & WEISBENNER, S. (2005). Local Does as Local Is: Information Content of the Geography of Individual Investors' Common Stock Investments. The Journal of Finance, 60(1), 267–306. https://doi.org/10.1111/j.1540-6261.2005.00730.x
-[^ch03-37]: Coval, J. D., & Moskowitz, T. J. (1999). Home Bias at Home: Local Equity Preference in Domestic Portfolios. The Journal of Finance, 54(6), 2045–2073. https://doi.org/10.1111/0022-1082.00181
-[^ch03-38]: Benartzi, S. (2001). Excessive Extrapolation and the Allocation of 401(k) Accounts to Company Stock. The Journal of Finance, 56(5), 1747–1764. https://doi.org/10.1111/0022-1082.00388
-[^ch03-39]: Argo, J. J., Dahl, D. W., & Morales, A. C. (2006). Consumer Contamination: How Consumers React to Products Touched by Others. Journal of Marketing, 70(2), 81–94. https://doi.org/10.1509/jmkg.70.2.081
-[^ch03-40]: Argo, J. J., Dahl, D. W., & Morales, A. C. (2008). Positive Consumer Contagion: Responses to Attractive Others in a Retail Context. Journal of Marketing Research, 45(6), 690–701. https://doi.org/10.1509/jmkr.45.6.690
-[^ch03-41]: Morales, A. C., Dahl, D. W., & Argo, J. J. (2018). Amending the Law of Contagion: A General Theory of Property Transference. Journal of the Association for Consumer Research, 3(4), 555–565. https://doi.org/10.1086/698907
-[^ch03-42]: Hazée, S., Van Vaerenbergh, Y., Delcourt, C., & Warlop, L. (2019). Sharing Goods? Yuck, No! An Investigation of Consumers’ Contamination Concerns About Access-Based Services. Journal of Service Research, 22(3), 256–271. https://doi.org/10.1177/1094670519838622
-[^ch03-43]: Raghunathan, R., Naylor, R. W., & Hoyer, W. D. (2006). The Unhealthy = Tasty Intuition and Its Effects on Taste Inferences, Enjoyment, and Choice of Food Products. Journal of Marketing, 70(4), 170–184. https://doi.org/10.1509/jmkg.70.4.170
-[^ch03-44]: Mai, R., & Hoffmann, S. (2015). How to Combat the Unhealthy = Tasty Intuition: The Influencing Role of Health Consciousness. Journal of Public Policy & Marketing, 34(1), 63–83. https://doi.org/10.1509/jppm.14.006
-[^ch03-45]: Briers, B., Huh, Y. E., Chan, E., & Mukhopadhyay, A. (2024). Intergenerational Effects of Lay Beliefs: How Parents’ Unhealthy = Tasty Intuition Influences Their Children’s Food Consumption and Body Mass Index. Journal of Consumer Research, 50(6), 1074–1096. https://doi.org/10.1093/jcr/ucad048
-[^ch03-46]: van der Heijden, A., te Molder, H., de Graaf, C., & Jager, G. (2020). Healthy is (not) tasty? Implicit and explicit associations between food healthiness and tastiness in primary school-aged children and parents with a lower socioeconomic position. Food Quality and Preference, 84, 103939. https://doi.org/10.1016/j.foodqual.2020.103939
+[^ch03-16]: Sivanathan, N., & Kakkar, H. (2017). The unintended consequences of argument dilution in direct-to-consumer drug advertisements. Nature Human Behaviour, 1(11), 797–802. https://doi.org/10.1038/s41562-017-0223-1
+[^ch03-17]: Hsee, C. K., & Rottenstreich, Y. (2004). Music, Pandas, and Muggers: On the Affective Psychology of Value. Journal of Experimental Psychology: General, 133(1), 23–30. https://doi.org/10.1037/0096-3445.133.1.23
+[^ch03-18]: Lopes, A. F., & Kipperberg, G. (2020). Diagnosing Insensitivity to Scope in Contingent Valuation. Environmental and Resource Economics, 77(1), 191–216. https://doi.org/10.1007/s10640-020-00470-9
+[^ch03-19]: Dugstad, A., Grimsrud, K. M., Kipperberg, G., Lindhjem, H., & Navrud, S. (2021). Scope Elasticity of Willingness to pay in Discrete Choice Experiments. Environmental and Resource Economics, 80(1), 21–57. https://doi.org/10.1007/s10640-021-00577-7
+[^ch03-20]: Pettibone, J. C., & Wedell, D. H. (2007). Testing alternative explanations of phantom decoy effects. Journal of Behavioral Decision Making, 20(3), 323–341. https://doi.org/10.1002/bdm.557
+[^ch03-21]: Scarpi, D., & Pizzi, G. (2013). The Impact of Phantom Decoys on Choices and Perceptions. Journal of Behavioral Decision Making, 26(5), 451–461. https://doi.org/10.1002/bdm.1778
+[^ch03-22]: Pratkanis, A. R., & Farquhar, P. H. (1992). A Brief History of Research on Phantom Alternatives: Evidence for Seven Empirical Generalizations About Phantoms. Basic and Applied Social Psychology, 13(1), 103–122. https://doi.org/10.1207/s15324834basp1301_9
+[^ch03-23]: Trueblood, J. S., & Pettibone, J. C. (2017). The Phantom Decoy Effect in Perceptual Decision Making. Journal of Behavioral Decision Making, 30(2), 157–167. https://doi.org/10.1002/bdm.1930
+[^ch03-24]: Tian, K. T., Bearden, W. O., & Hunter, G. L. (2001). Consumers' Need for Uniqueness: Scale Development and Validation. Journal of Consumer Research, 28(1), 50–66. https://doi.org/10.1086/321947
+[^ch03-25]: Snyder, C. R., & Fromkin, H. L. (1977). Abnormality as a positive characteristic: The development and validation of a scale measuring need for uniqueness. Journal of Abnormal Psychology, 86(5), 518–527. https://doi.org/10.1037/0021-843x.86.5.518
+[^ch03-26]: Roy, R., & Sharma, P. (2015). Scarcity Appeal in Advertising: Exploring the Moderating Roles of Need for Uniqueness and Message Framing. Journal of Advertising, 44(4), 349–359. https://doi.org/10.1080/00913367.2015.1018459
+[^ch03-27]: Amaldoss, W., & Jain, S. (2005). Pricing of Conspicuous Goods: A Competitive Analysis of Social Effects. Journal of Marketing Research, 42(1), 30–42. https://doi.org/10.1509/jmkr.42.1.30.56883
+[^ch03-28]: Berger, J., & Heath, C. (2007). Where Consumers Diverge from Others: Identity Signaling and Product Domains. Journal of Consumer Research, 34(2), 121–134. https://doi.org/10.1086/519142
+[^ch03-29]: Han, Y. J., Nunes, J. C., & Drèze, X. (2010). Signaling Status with Luxury Goods: The Role of Brand Prominence. Journal of Marketing, 74(4), 15–30. https://doi.org/10.1509/jmkg.74.4.015
+[^ch03-30]: Leibenstein, H. (1950). Bandwagon, Snob, and Veblen Effects in the Theory of Consumers' Demand. The Quarterly Journal of Economics, 64(2), 183. https://doi.org/10.2307/1882692
+[^ch03-31]: Fassnacht, M., & Dahm, J. M. (2021). Growing luxury brands by increasing the price: does the Veblen effect exist. Luxury Research J., 2(1/2), 99. https://doi.org/10.1504/lrj.2021.116292
+[^ch03-32]: Keller, K. L. (1993). Conceptualizing, Measuring, and Managing Customer-Based Brand Equity. Journal of Marketing, 57(1), 1–22. https://doi.org/10.1177/002224299305700101
+[^ch03-33]: Bronnenberg, B. J., Dubé, J. P., Gentzkow, M., & Shapiro, J. M. (2015). Do Pharmacists Buy Bayer? Informed Shoppers and the Brand Premium. The Quarterly Journal of Economics, 130(4), 1669–1726. https://doi.org/10.1093/qje/qjv024
+[^ch03-34]: Datta, H., Ailawadi, K. L., & van Heerde, H. J. (2017). How Well Does Consumer-Based Brand Equity Align with Sales-Based Brand Equity and Marketing-Mix Response? Journal of Marketing, 81(3), 1–20. https://doi.org/10.1509/jm.15.0340
+[^ch03-35]: De Nisco, A., & Oduro, S. (2022). Partitioned Country-of-Origin Effect on Consumer Behavior: A Meta-Analysis. Journal of International Consumer Marketing, 34(5), 592–615. https://doi.org/10.1080/08961530.2021.2022062
+[^ch03-36]: Huberman, G. (2001). Familiarity Breeds Investment. Review of Financial Studies, 14(3), 659–680. https://doi.org/10.1093/rfs/14.3.659
+[^ch03-37]: IVKOVIĆ, Z., & WEISBENNER, S. (2005). Local Does as Local Is: Information Content of the Geography of Individual Investors' Common Stock Investments. The Journal of Finance, 60(1), 267–306. https://doi.org/10.1111/j.1540-6261.2005.00730.x
+[^ch03-38]: Coval, J. D., & Moskowitz, T. J. (1999). Home Bias at Home: Local Equity Preference in Domestic Portfolios. The Journal of Finance, 54(6), 2045–2073. https://doi.org/10.1111/0022-1082.00181
+[^ch03-39]: Benartzi, S. (2001). Excessive Extrapolation and the Allocation of 401(k) Accounts to Company Stock. The Journal of Finance, 56(5), 1747–1764. https://doi.org/10.1111/0022-1082.00388
+[^ch03-40]: Argo, J. J., Dahl, D. W., & Morales, A. C. (2006). Consumer Contamination: How Consumers React to Products Touched by Others. Journal of Marketing, 70(2), 81–94. https://doi.org/10.1509/jmkg.70.2.081
+[^ch03-41]: Argo, J. J., Dahl, D. W., & Morales, A. C. (2008). Positive Consumer Contagion: Responses to Attractive Others in a Retail Context. Journal of Marketing Research, 45(6), 690–701. https://doi.org/10.1509/jmkr.45.6.690
+[^ch03-42]: Morales, A. C., Dahl, D. W., & Argo, J. J. (2018). Amending the Law of Contagion: A General Theory of Property Transference. Journal of the Association for Consumer Research, 3(4), 555–565. https://doi.org/10.1086/698907
+[^ch03-43]: Hazée, S., Van Vaerenbergh, Y., Delcourt, C., & Warlop, L. (2019). Sharing Goods? Yuck, No! An Investigation of Consumers’ Contamination Concerns About Access-Based Services. Journal of Service Research, 22(3), 256–271. https://doi.org/10.1177/1094670519838622
+[^ch03-44]: Raghunathan, R., Naylor, R. W., & Hoyer, W. D. (2006). The Unhealthy = Tasty Intuition and Its Effects on Taste Inferences, Enjoyment, and Choice of Food Products. Journal of Marketing, 70(4), 170–184. https://doi.org/10.1509/jmkg.70.4.170
+[^ch03-45]: Mai, R., & Hoffmann, S. (2015). How to Combat the Unhealthy = Tasty Intuition: The Influencing Role of Health Consciousness. Journal of Public Policy & Marketing, 34(1), 63–83. https://doi.org/10.1509/jppm.14.006
+[^ch03-46]: Briers, B., Huh, Y. E., Chan, E., & Mukhopadhyay, A. (2024). Intergenerational Effects of Lay Beliefs: How Parents’ Unhealthy = Tasty Intuition Influences Their Children’s Food Consumption and Body Mass Index. Journal of Consumer Research, 50(6), 1074–1096. https://doi.org/10.1093/jcr/ucad048
 [^ch03-47]: Werle, C. O. C., Trendel, O., & Ardito, G. (2013). Unhealthy food is not tastier for everybody: The “healthy=tasty” French intuition. Food Quality and Preference, 28(1), 116–121. https://doi.org/10.1016/j.foodqual.2012.07.007
-[^ch03-48]: Niiya, Y. (2016). Does a Favor Request Increase Liking Toward the Requester? The Journal of Social Psychology, 156(2), 211–221. https://doi.org/10.1080/00224545.2015.1095706
-[^ch03-49]: Thompson, W. F., Schellenberg, E. G., & Husain, G. (2001). Arousal, Mood, and The Mozart Effect. Psychological Science, 12(3), 248–251. https://doi.org/10.1111/1467-9280.00345
-[^ch03-50]: Nantais, K. M., & Schellenberg, E. G. (1999). The Mozart Effect: An Artifact of Preference. Psychological Science, 10(4), 370–373. https://doi.org/10.1111/1467-9280.00170
-[^ch03-51]: Steele, K. M., Bass, K. E., & Crook, M. D. (1999). The Mystery of the Mozart Effect: Failure to Replicate. Psychological Science, 10(4), 366–369. https://doi.org/10.1111/1467-9280.00169
-[^ch03-52]: Oberleiter, S., & Pietschnig, J. (2023). Unfounded authority, underpowered studies, and non-transparent reporting perpetuate the Mozart effect myth: a multiverse meta-analysis. Scientific Reports, 13(1). https://doi.org/10.1038/s41598-023-30206-w
+[^ch03-48]: van der Heijden, A., te Molder, H., de Graaf, C., & Jager, G. (2020). Healthy is (not) tasty? Implicit and explicit associations between food healthiness and tastiness in primary school-aged children and parents with a lower socioeconomic position. Food Quality and Preference, 84, 103939. https://doi.org/10.1016/j.foodqual.2020.103939
+[^ch03-49]: Niiya, Y. (2016). Does a Favor Request Increase Liking Toward the Requester? The Journal of Social Psychology, 156(2), 211–221. https://doi.org/10.1080/00224545.2015.1095706
+[^ch03-50]: Thompson, W. F., Schellenberg, E. G., & Husain, G. (2001). Arousal, Mood, and The Mozart Effect. Psychological Science, 12(3), 248–251. https://doi.org/10.1111/1467-9280.00345
+[^ch03-51]: Nantais, K. M., & Schellenberg, E. G. (1999). The Mozart Effect: An Artifact of Preference. Psychological Science, 10(4), 370–373. https://doi.org/10.1111/1467-9280.00170
+[^ch03-52]: Steele, K. M., Bass, K. E., & Crook, M. D. (1999). The Mystery of the Mozart Effect: Failure to Replicate. Psychological Science, 10(4), 366–369. https://doi.org/10.1111/1467-9280.00169
+[^ch03-53]: Oberleiter, S., & Pietschnig, J. (2023). Unfounded authority, underpowered studies, and non-transparent reporting perpetuate the Mozart effect myth: a multiverse meta-analysis. Scientific Reports, 13(1). https://doi.org/10.1038/s41598-023-30206-w

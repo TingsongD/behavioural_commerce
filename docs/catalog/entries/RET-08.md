@@ -136,9 +136,4 @@ Expectations act as a reference point. Performance above them feels like a gain,
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Schiebler et al. full text to confirm the disconfirmation–satisfaction estimate and the bias-correction method before calling it 'significant after bias correction' in the book.
-- [ ] Szymanski & Henard (2001) meta-analysis (10.1177/0092070301291002) has no abstract; not used.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

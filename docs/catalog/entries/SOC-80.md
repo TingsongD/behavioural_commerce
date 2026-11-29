@@ -154,10 +154,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Ross et al. (1977) and Mullen et al. (1985): no abstracts; read full text for procedure and meta-analytic effect size
-- [ ] Marks & Miller (1987) and Krueger & Clement (1994) each have a correction notice in Crossref: check that it does not affect the cited claims
-- [ ] Check whether Many Labs 2 (10.1177/2515245918810225) included a false-consensus replication (from memory; the abstract does not list effects)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

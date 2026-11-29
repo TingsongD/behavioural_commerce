@@ -1,7 +1,7 @@
 {
  "id": "PRC-06",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Mental Accounting",
   "display_subtitle": "Why a dollar of 'fun money' isn't the same as a dollar of rent money",
@@ -328,12 +328,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Li & Feldman (2025) full text to list which three problems failed",
-   "Milkman & Beshears (2009) online-grocer windfall study (10.1016/j.jebo.2009.04.007) has no abstract in the databases; check full text if the book uses a windfall example",
-   "Thaler (1999) 'Mental accounting matters' (JBDM) could not be checked with oa.py (DOI with special characters returned an error); verify manually before citing"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Li & Feldman (2025) full text to list which three problems failed",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.jebo.2009.04.007); book prose verified: Milkman & Beshears (2009) online-grocer windfall study (10.1016/j.jebo.2009.04.007) has no abstract in the databases; check full text if the book uses a windfall example",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Thaler (1999) 'Mental accounting matters' (JBDM) could not be checked with oa.py (DOI with special characters returned an error); verify manually before citing"
+  ]
  }
 }

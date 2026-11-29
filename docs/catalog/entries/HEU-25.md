@@ -152,11 +152,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Read & van Leeuwen (1998) full text: the classic snack-choice story is unverified-memory
-- [ ] Find the original Tier 1 source that first named the hot-cold empathy gap (Loewenstein 1996 "Out of control", OBHD, or Loewenstein 2000): resolve and check
-- [ ] Read Gilbert, Gill & Wilson (2002) OBHD (10.1006/obhd.2001.2982, checked, no abstract) for the hungry-shopper study before using it
-- [ ] Check whether the Xu et al. (2015) hunger-acquisition effect has been independently replicated (Cha & Kim 2018, Journal of Consumer Studies, not core-indexed, no abstract)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

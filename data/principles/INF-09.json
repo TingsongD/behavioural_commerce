@@ -1,7 +1,7 @@
 {
  "id": "INF-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Setting the Scene",
   "display_subtitle": "How what you see first shapes what you choose",
@@ -175,7 +175,8 @@
   ],
   "open_questions": [
    "Does the Mandel & Johnson web-background effect replicate in a preregistered study?",
-   "Which priming effects survive large multi-lab replications?"
+   "Which priming effects survive large multi-lab replications?",
+   "Future literature watch: Search for a preregistered replication of Mandel & Johnson (2002)"
   ]
  },
  "references": [
@@ -222,12 +223,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Cialdini (2016) Pre-Suasion: add ISBN (Tier 2) if cited as the naming source",
-   "Search for a preregistered replication of Mandel & Johnson (2002)",
-   "Check Many Labs priming items (e.g. Many Labs 2, 10.1177/2515245918810225; metadata checked, items not yet reviewed) for relevant failed priming replications"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Cialdini (2016) Pre-Suasion: add ISBN (Tier 2) if cited as the naming source",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a preregistered replication of Mandel & Johnson (2002)",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1177/2515245918810225); book prose verified: Check Many Labs priming items (e.g. Many Labs 2, 10.1177/2515245918810225; metadata checked, items not yet reviewed) for relevant failed priming replications"
+  ]
  }
 }

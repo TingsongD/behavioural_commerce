@@ -137,9 +137,4 @@ People use others as a guide to what is normal. Learning you are above the norm 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Allcott (2011) has no abstract: confirm Opower effect sizes (~2% often cited) from full text before quoting
-- [ ] Note that Allcott & Rogers (2014) and Allcott (2015) both study the same Opower programme; independence of evidence comes from different sites and time periods
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

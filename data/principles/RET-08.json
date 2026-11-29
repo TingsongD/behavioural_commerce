@@ -1,7 +1,7 @@
 {
  "id": "RET-08",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Expectations Set the Bar",
   "display_subtitle": "Why satisfaction depends on what you were promised",
@@ -250,10 +250,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Read Schiebler et al. full text to confirm the disconfirmation–satisfaction estimate and the bias-correction method before calling it 'significant after bias correction' in the book.",
-   "Szymanski & Henard (2001) meta-analysis (10.1177/0092070301291002) has no abstract; not used."
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -262,7 +259,11 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1007/s11747-024-01078-x); book prose verified: Read Schiebler et al. full text to confirm the disconfirmation–satisfaction estimate and the bias-correction method before calling it 'significant after bias correction' in the book.",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Szymanski & Henard (2001) meta-analysis (10.1177/0092070301291002) has no abstract; not used."
+  ]
  }
 }

@@ -45,14 +45,14 @@ The leading explanation is overconfidence about future self-control or efficienc
 - **Finding:** Subjects greatly over-predicted their future attendance, consistent with partial naiveté about present bias; attendance rose after the intervention (habit formation), which subjects did not predict.
 - **Why it matters:** Direct evidence that people overestimate how often they'll go.
 
-### Incentives for new gym members ⚠️ *(unverified, not for publication)*
+### Incentives for new gym members
 
 **Carrera, Royer, Stehr & Sydnor, Journal of Health Economics, 2018** [doi:10.1016/j.jhealeco.2018.02.010](https://doi.org/10.1016/j.jhealeco.2018.02.010)
 
 - **Setting:** New gym members
-- **Design:** No abstract available
-- **Finding:** UNVERIFIED (no abstract available). Title indicates a field experiment on financial incentives for new gym members.
-- **Why it matters:** Read before use.
+- **Design:** Randomised controlled trial with 690 new fitness-facility members
+- **Finding:** Modest incentives ($30, $60, or a $30 physical item for 9 visits over 6 weeks) had only small effects during the 6-week incentive period and no effect on post-incentive attendance trajectories; new members showed substantial overconfidence about future visits.
+- **Why it matters:** Shows overconfidence among new gym members and how hard it is to buy lasting exercise habits.
 
 ### Usage estimation model
 
@@ -119,6 +119,7 @@ The leading explanation is overconfidence about future self-control or efficienc
 **Open questions:**
 
 - Does the pattern hold in other subscription markets with modern cancellation rules?
+- Future literature watch: Search for large-scale replications in subscription data outside gyms; would support an upgrade to A via Route 2
 
 ## Related terms
 
@@ -134,9 +135,4 @@ The leading explanation is overconfidence about future self-control or efficienc
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Carrera et al. (2018) full text (open access): check whether it also documents over-prediction
-- [ ] Search for large-scale replications in subscription data outside gyms; would support an upgrade to A via Route 2
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

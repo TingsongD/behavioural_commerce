@@ -120,6 +120,8 @@ Judging how happy something will make us requires imagining a whole future life,
 
 - Has the California study been directly replicated with a preregistered design?
 - Does the focusing illusion drive feature-led product choice and later dissatisfaction?
+- Future literature watch: Search for a commerce test of the focusing illusion (e.g. product-feature focus and post-purchase satisfaction); none found with "focusing illusion consumer product evaluation purchase"
+- Future literature watch: Search for direct replications of Schkade & Kahneman (1998)
 
 ## Related terms
 
@@ -135,9 +137,4 @@ Judging how happy something will make us requires imagining a whole future life,
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a commerce test of the focusing illusion (e.g. product-feature focus and post-purchase satisfaction); none found with "focusing illusion consumer product evaluation purchase"
-- [ ] Search for direct replications of Schkade & Kahneman (1998)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

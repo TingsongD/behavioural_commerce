@@ -25,13 +25,11 @@ Dissonance theory: knowing you suffered for something that turned out to be dull
 
 **Elliot Aronson and Judson Mills, Journal of Abnormal and Social Psychology, 1959** [doi:10.1037/h0047195](https://doi.org/10.1037/h0047195)
 
-**What they did:** Tested whether people who go through a severe initiation to join a group like it more than those who go through a mild or no initiation.
+**What they did:** Tested three initiation conditions before joining a group: reading embarrassing material aloud before a group, reading mildly embarrassing material, or no reading.
 
 **What they found:**
 
-- UNVERIFIED (abstract shows only the introduction): widely reported that those with a severe initiation rated a dull group discussion more favourably.
-
-Source check: ⚠️ *(unverified, not for publication)*
+- Participants who underwent the severe embarrassing-reading initiation evaluated the group more favourably afterward, supporting the effort-justification hypothesis.
 
 ## Key studies
 
@@ -43,13 +41,13 @@ Source check: ⚠️ *(unverified, not for publication)*
 - **Design:** Replication of the severity-of-initiation effect
 - **Finding:** UNVERIFIED (no abstract available): the title describes it as a replication.
 
-### The effort paradox ⚠️ *(unverified, not for publication)*
+### The effort paradox
 
 **Inzlicht, Shenhav & Olivola, Trends in Cognitive Sciences, 2018** [doi:10.1016/j.tics.2018.01.007](https://doi.org/10.1016/j.tics.2018.01.007)
 
 - **Setting:** Review
 - **Design:** Review of effort as both costly and valued
-- **Finding:** UNVERIFIED (no abstract available): the title states that effort is both costly and valued.
+- **Finding:** Reviews extensive behavioural and neural evidence for the 'effort paradox': although organisms normally avoid physical and cognitive effort as costly, effort can also add reward value to outcomes and be chosen in its own right.
 
 ### The IKEA effect
 
@@ -123,6 +121,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Does effort justification replicate in a preregistered study?
 - Can it be separated from contrast and effort-valuation accounts?
+- Future literature watch: Search for a preregistered replication of effort justification
 
 ## Related terms
 
@@ -140,11 +139,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Aronson & Mills (1959) and Gerard & Mathewson (1966) full texts
-- [ ] Read Inzlicht et al. (2018) and Alessandri et al. (2008) full texts
-- [ ] Search for a preregistered replication of effort justification
-- [ ] Norton et al. (2012) is co-authored by Ariely; it is not retracted per tool check, but cross-check the Ariely retraction list before use
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -128,6 +128,7 @@ Touch provides information about texture, hardness, temperature and weight, and 
 
 - Has the mere-touch ownership effect been tested in a preregistered replication?
 - Does in-store touch change actual purchases in field data?
+- Future literature watch: Search for preregistered replications of the mere-touch effect.
 
 ## Related terms
 
@@ -144,9 +145,4 @@ Touch provides information about texture, hardness, temperature and weight, and 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Peck & Childers (2006) 'If I touch it I have to have it' (10.1016/j.jbusres.2006.01.014) has no abstract; read before citing for impulse-purchase claims.
-- [ ] Search for preregistered replications of the mere-touch effect.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

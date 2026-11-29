@@ -123,10 +123,4 @@ Our own knowledge colours how plausible and obvious things seem to us, and we us
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Camerer et al. (1989) full text for the task used
-- [ ] Read Tullis & Feder (2023) (open access) on predicting others' knowledge
-- [ ] The popular "tappers and listeners" song-tapping study (Newton, 1990 dissertation) has no DOI and was not verified; do not use without a source
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

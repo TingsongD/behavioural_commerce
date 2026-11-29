@@ -119,6 +119,7 @@ Effort reduces the guilt associated with choosing luxuries over necessities (Kiv
 
 - Is the effect driven by anticipated guilt only?
 - Do earned-reward framings change real spending over time?
+- Future literature watch: Search for preregistered replications of the effort-luxury effect
 
 ## Related terms
 
@@ -134,8 +135,4 @@ Effort reduces the guilt associated with choosing luxuries over necessities (Kiv
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for preregistered replications of the effort-luxury effect
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

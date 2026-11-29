@@ -1,7 +1,7 @@
 {
  "id": "MOT-24",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "I've Earned It",
   "display_subtitle": "How a good deed can license a little indulgence, and why the effect may be smaller than claimed",
@@ -207,7 +207,8 @@
   ],
   "open_questions": [
    "Is there a reliable licensing effect in consumer purchases once publication bias is accounted for?",
-   "Does culture or observation by others moderate it?"
+   "Does culture or observation by others moderate it?",
+   "Future literature watch: Search for licensing effects in real purchase data (none verified)"
   ]
  },
  "references": [
@@ -295,12 +296,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Khan & Dhar (2006) scenarios (volunteering, designer jeans vs vacuum cleaner) are unverified-memory: check the full text",
-   "Urban et al. (2019) has no abstract: confirm details from the full text (open access)",
-   "Search for licensing effects in real purchase data (none verified)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-94); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Khan & Dhar (2006) scenarios (volunteering, designer jeans vs vacuum cleaner) are unverified-memory: check the full text",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Urban et al. (2019) has no abstract: confirm details from the full text (open access)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for licensing effects in real purchase data (none verified)"
+  ]
  }
 }

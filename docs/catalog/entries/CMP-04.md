@@ -108,6 +108,7 @@ Burger's experiments suggested two parts: a norm of reciprocity that calls for r
 **Open questions:**
 
 - Does TNA work online, without the time pressure of a live pitch?
+- Future literature watch: Search for online/e-commerce tests of the technique
 
 ## Related terms
 
@@ -122,9 +123,4 @@ Burger's experiments suggested two parts: a norm of reciprocity that calls for r
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check publication bias in Lee et al. (2019)
-- [ ] Search for online/e-commerce tests of the technique
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

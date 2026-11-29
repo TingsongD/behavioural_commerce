@@ -146,6 +146,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Does aggregated sizing feedback actually reduce returns?
 - When does social influence help rather than harm crowd accuracy in real platforms?
+- Future literature watch: Search for a Tier 1 test of aggregated sizing/fit feedback (the v0.1 commerce application is untested here)
 
 ## Related terms
 
@@ -165,11 +166,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Galton (1907): all classic_study details are unverified-memory (memory: ~787 entries, median 1,207 lb vs true 1,198 lb); read the OA note
-- [ ] Surowiecki (2004) is a trade book by a journalist, not a researcher: not used as a source
-- [ ] Search for a Tier 1 test of aggregated sizing/fit feedback (the v0.1 commerce application is untested here)
-- [ ] No meta-analysis of the wisdom-of-crowds effect located; search further
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

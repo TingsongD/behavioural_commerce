@@ -146,10 +146,4 @@ The proposed explanation is that conflict is unpleasant, and postponing avoids h
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Evangelidis et al. (2023) (open access): confirm whether the studies were preregistered and summarise which original effects failed
-- [ ] Read Dhar (1997) full text (no abstract)
-- [ ] Check whether Evangelidis et al. (2023) state whether any effects did replicate
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

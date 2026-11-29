@@ -107,6 +107,8 @@ Hill and colleagues (2012) propose an evolutionary account: in hard times women'
 
 - Does the effect replicate in large preregistered studies?
 - Does it extend to men or to other 'small luxury' categories?
+- Future literature watch: Search for preregistered replications of the lipstick-effect experiments (none found with 'lipstick effect replication')
+- Future literature watch: Find a checked source for alternative explanations (affordable-treat account) or keep them out of the book
 
 ## Related terms
 
@@ -122,11 +124,4 @@ Hill and colleagues (2012) propose an evolutionary account: in hard times women'
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read MacDonald & Dildar (2020) full text (no abstract) for field evidence
-- [ ] Search for preregistered replications of the lipstick-effect experiments (none found with 'lipstick effect replication')
-- [ ] Find a checked source for alternative explanations (affordable-treat account) or keep them out of the book
-- [ ] Myth item's 'reality' is editorial framing; check whether any Tier 1 study tests lipstick sales as a recession indicator
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

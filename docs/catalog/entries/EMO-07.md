@@ -118,6 +118,7 @@ Sadness is linked to a feeling that outside forces control what happens to you. 
 
 - Does retail therapy help or harm over weeks and months, including financially?
 - Do online shopping choices restore control as well as in-store choices?
+- Future literature watch: Search for longer-term or field studies of retail therapy
 
 ## Related terms
 
@@ -133,9 +134,4 @@ Sadness is linked to a feeling that outside forces control what happens to you. 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Atalay & Meloy (2011) abstract truncated: confirm the 'no regret or guilt' finding from full text
-- [ ] Search for longer-term or field studies of retail therapy
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

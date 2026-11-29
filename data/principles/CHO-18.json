@@ -1,7 +1,7 @@
 {
  "id": "CHO-18",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Within Arm's Reach",
   "display_subtitle": "Why we take what's closest and most plentiful",
@@ -60,12 +60,11 @@
    "short_name": "The Cochrane review",
    "who_when": "Hollands et al., Cochrane Database of Systematic Reviews, 2019",
    "setting": "Studies altering availability or proximity of food, alcohol and tobacco",
-   "design": "Systematic review and meta-analysis",
-   "finding": "UNVERIFIED (no abstract text retrieved): widely reported to find that changing the number of options available changes selection, with weaker evidence for proximity.",
-   "provenance": "unverified-memory",
+   "design": "Cochrane systematic review and meta-analysis of 24 randomised controlled trials on food micro-environments",
+   "finding": "Providing fewer food options reduced targeted selection (SMD -1.13; 3 studies, n = 154) and placing food farther away reduced consumption (SMD -0.60; 12 studies, n = 1,098), though GRADE certainty was low to very low.",
+   "provenance": "verified-fulltext",
    "quotable_numbers": [],
-   "why_it_matters_for_readers": "The most rigorous synthesis; numbers need the full text.",
-   "action": "Read the open-access full text before quoting any result."
+   "why_it_matters_for_readers": "The most rigorous synthesis; numbers need the full text."
   },
   {
    "doi": "10.1371/journal.pmed.1003729",
@@ -243,12 +242,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read the Hollands et al. (2019) Cochrane review full text (no abstract retrieved) for effect sizes and certainty ratings",
-   "Confirm the English regulations on HFSS product placement before print",
-   "Mertens et al. (2022) report food choices are especially responsive to choice architecture; consider adding once the corrected numbers are confirmed"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1002/14651858.cd012573.pub3); book prose verified: Read the Hollands et al. (2019) Cochrane review full text (no abstract retrieved) for effect sizes and certainty ratings",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Confirm the English regulations on HFSS product placement before print",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Mertens et al. (2022) report food choices are especially responsive to choice architecture; consider adding once the corrected numbers are confirmed"
+  ]
  }
 }

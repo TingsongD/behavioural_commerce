@@ -128,11 +128,4 @@ Music with strong national associations can activate related knowledge in memory
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read North et al. (1999) full text: bottle counts and statistical tests.
-- [ ] Areni & Kim (1993) classical vs Top-40 music in a wine store (Advances in Consumer Research) has no DOI found; check by hand before citing.
-- [ ] Read Mattila & Wirtz (2001) full text.
-- [ ] Search further for independent replications of musical-fit effects on product choice.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

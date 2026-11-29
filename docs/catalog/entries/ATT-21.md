@@ -116,6 +116,7 @@ Seeing an object can trigger a mental simulation of interacting with it, similar
 
 - Has the visual depiction effect been directly replicated with preregistration?
 - Do AR try-on tools raise purchases or just returns?
+- Future literature watch: Search for direct replications of Elder & Krishna (2012) (search "visual depiction effect replication product orientation dominant hand" found none)
 
 ## Related terms
 
@@ -131,9 +132,4 @@ Seeing an object can trigger a mental simulation of interacting with it, similar
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for direct replications of Elder & Krishna (2012) (search "visual depiction effect replication product orientation dominant hand" found none)
-- [ ] Escalas (2004) abstract truncated: confirm design and sample from full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

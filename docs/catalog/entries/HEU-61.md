@@ -121,6 +121,8 @@ The most supported explanation is a relative-advantage account based on loss ave
 
 - Does the phantom effect appear in real online stores with out-of-stock items?
 - How do repeated sell-outs affect trust and repeat purchase?
+- Future literature watch: Search for field or online-store evidence on stockouts as phantom decoys (e.g. the stockout literature)
+- Future literature watch: Search for a meta-analysis of context effects including phantoms
 
 ## Related terms
 
@@ -139,11 +141,4 @@ The most supported explanation is a relative-advantage account based on loss ave
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Highhouse (1996) full text (no abstract): confirm it shows a phantom effect in job-candidate choice
-- [ ] Read Pratkanis & Farquhar (1992) for the seven generalisations
-- [ ] Search for field or online-store evidence on stockouts as phantom decoys (e.g. the stockout literature)
-- [ ] Search for a meta-analysis of context effects including phantoms
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

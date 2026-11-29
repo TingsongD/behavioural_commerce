@@ -131,9 +131,4 @@ Fox, Ratner and Lieb argue that people have a general urge to diversify. Faced w
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read the Li & Feldman Registered Report (PCI RR recommendation 10.24072/pci.rr.100314; OSF osf.io/397xg) and record whether Studies 1, 2 and 5 replicated — this could change the grade
-- [ ] Benartzi & Thaler (2001): confirm in full text which parts are field data and which are experiments
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

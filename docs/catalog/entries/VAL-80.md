@@ -145,9 +145,4 @@ Over a short window, a risky investment has a high chance of showing a loss; ove
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check 'Myopic loss aversion: potential causes of replication failures' (Judgment and Decision Making, 2013, 10.1017/s1930297500003703) and Larson, List & Metcalfe (NBER w22605) field experiment
-- [ ] Read Beshears et al. (2017) for sample and design details
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

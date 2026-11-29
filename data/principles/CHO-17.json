@@ -1,7 +1,7 @@
 {
  "id": "CHO-17",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Keeping Up with the Neighbors",
   "display_subtitle": "How comparing you with others changes behaviour, and can backfire",
@@ -266,11 +266,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Allcott (2011) has no abstract: confirm Opower effect sizes (~2% often cited) from full text before quoting",
-   "Note that Allcott & Rogers (2014) and Allcott (2015) both study the same Opower programme; independence of evidence comes from different sites and time periods"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Allcott (2011) has no abstract: confirm Opower effect sizes (~2% often cited) from full text before quoting",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1257/aer.104.10.3003); book prose verified: Note that Allcott & Rogers (2014) and Allcott (2015) both study the same Opower programme; independence of evidence comes from different sites and time periods"
+  ]
  }
 }

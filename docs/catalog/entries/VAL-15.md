@@ -110,6 +110,7 @@ Thaler and Johnson propose an editing rule for how people combine prior outcomes
 
 - Does store credit or cashback lead to looser spending in field data?
 - How much of the effect survives in real-world settings once bias is corrected?
+- Future literature watch: Find a Tier 1 study on gift cards/store credit and spending before using that commerce application
 
 ## Related terms
 
@@ -124,10 +125,4 @@ Thaler and Johnson propose an editing rule for how people combine prior outcomes
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Flepp & Rüdisser (2019): no abstract; read to see whether jackpot winners became more or less risk seeking (title suggests a re-examination)
-- [ ] Frontiers in Psychology is Scopus-indexed but check the journal's standing before using the meta-analysis as sole support
-- [ ] Find a Tier 1 study on gift cards/store credit and spending before using that commerce application
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

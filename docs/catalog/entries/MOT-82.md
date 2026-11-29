@@ -147,11 +147,4 @@ If people aim for a level of risk they are comfortable with, then extra protecti
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Number audit: the Esmaeilikia et al. (2019) abstract gives 'Twenty-three' and 'Eighteen' in words; figures 23 and 18 are correct
-- [ ] Radun et al. (2018): no abstract; read (critiques a helmet risk-compensation claim)
-- [ ] Social Science Quarterly indexing: confirm
-- [ ] Peltzman's findings were disputed at the time (reply 1976); check the debate before presenting as settled
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

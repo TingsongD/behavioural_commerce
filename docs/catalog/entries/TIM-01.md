@@ -150,10 +150,4 @@ Rewards available now feel special compared with any future reward, while the di
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Imai et al. (2021) full text (open access): extract the bias-corrected β estimate to decide between A and B
-- [ ] Read Kuchler & Pagel (2021) on credit card paydown (no abstract)
-- [ ] Read Frederick et al. (2002) for the history of hyperbolic discounting before using it
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

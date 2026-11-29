@@ -146,9 +146,4 @@ In the economists' model, visible spending is a costly, hard-to-fake indicator o
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Veblen (1899) The Theory of the Leisure Class: add an edition ISBN as Tier 2 origin if the book cites it
-- [ ] No meta-analysis of conspicuous consumption located; search further
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

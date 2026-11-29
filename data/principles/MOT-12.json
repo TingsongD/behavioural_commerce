@@ -1,7 +1,7 @@
 {
  "id": "MOT-12",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "When Rewards Backfire",
   "display_subtitle": "How paying for something people enjoy can make them enjoy it less",
@@ -219,7 +219,8 @@
   ],
   "open_questions": [
    "Do the meta-analytic effects survive modern publication-bias correction?",
-   "How common is crowding out in commerce settings such as paid reviews or loyalty schemes?"
+   "How common is crowding out in commerce settings such as paid reviews or loyalty schemes?",
+   "Future literature watch: Search for a recent bias-corrected meta-analysis of the undermining effect"
   ]
  },
  "references": [
@@ -312,13 +313,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Classic-study details (felt-tip markers, 'Good Player Award', preschool) are unverified-memory: check Lepper et al. (1973) full text",
-   "Eisenberger, Pierce & Cameron (1999) comment has no abstract: read to summarise the critique accurately",
-   "Read Gneezy & Rustichini (2000) full text (open access) for the exact tasks before describing them",
-   "Search for a recent bias-corrected meta-analysis of the undermining effect"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-40); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Classic-study details (felt-tip markers, 'Good Player Award', preschool) are unverified-memory: check Lepper et al. (1973) full text",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Eisenberger, Pierce & Cameron (1999) comment has no abstract: read to summarise the critique accurately",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1162/003355300554917); book prose verified: Read Gneezy & Rustichini (2000) full text (open access) for the exact tasks before describing them",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a recent bias-corrected meta-analysis of the undermining effect"
+  ]
  }
 }

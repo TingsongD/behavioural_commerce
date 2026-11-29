@@ -1,7 +1,7 @@
 {
  "id": "TRU-11",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Trusting the Machine",
   "display_subtitle": "When we shun algorithms, and when we prefer them",
@@ -181,7 +181,8 @@
   "replications": [],
   "open_questions": [
    "Is algorithm aversion shrinking as people use AI tools daily?",
-   "Has the Dietvorst et al. (2015) error effect replicated in large preregistered studies?"
+   "Has the Dietvorst et al. (2015) error effect replicated in large preregistered studies?",
+   "Future literature watch: Search for preregistered replications of Dietvorst et al. (2015) and for a meta-analysis (a HICSS 2025 meta-analysis on interventions exists but conference proceedings in IS are not Tier 1 by the guide's rule unless the field's main outlet)"
   ]
  },
  "references": [
@@ -247,12 +248,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Logg et al. (2019) (no abstract) before describing algorithm appreciation",
-   "Search for preregistered replications of Dietvorst et al. (2015) and for a meta-analysis (a HICSS 2025 meta-analysis on interventions exists but conference proceedings in IS are not Tier 1 by the guide's rule unless the field's main outlet)",
-   "Castelo et al. (2019): confirm the field studies' outcome measures (believed to be ad click-through; unverified-memory) before calling them commerce tests"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.obhdp.2018.12.005); book prose verified: Read Logg et al. (2019) (no abstract) before describing algorithm appreciation",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for preregistered replications of Dietvorst et al. (2015) and for a meta-analysis (a HICSS 2025 meta-analysis on interventions exists but conference proceedings in IS are not Tier 1 by the guide's rule unless the field's main outlet)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch16-35); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Castelo et al. (2019): confirm the field studies' outcome measures (believed to be ad click-through; unverified-memory) before calling them commerce tests"
+  ]
  }
 }

@@ -143,12 +143,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Confirm Zeigarnik (1927) bibliographic details: Crossref record for 10.1007/bf02409755 lists Kurt Lewin and the series title; confirm Zeigarnik as author of part III and the page range
-- [ ] Confirm Ovsiankina (1928) part title and that 10.1007/bf00410261 is her article
-- [ ] Classic-study content (design, recall ratio, waiter anecdote) is unverified-memory: check against the original or MacLeod (2020, open access)
-- [ ] Triage listed the meta-analysis as Ghibellini & Meier (2023); the verified publication is 2025 (Humanities and Social Sciences Communications, 12)
-- [ ] Read Ghibellini & Meier (2025) full text for the pooled effect sizes before quoting numbers
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

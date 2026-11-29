@@ -342,6 +342,8 @@ def main():
          "`verified-abstract` went beyond what the abstract says. The usual cause was a whole `why_it_happens` or `classic_study` "
          "block labelled verified when part of it came from memory. Before publication, check those two sections of every "
          "entry against the source, not just the items listed below.\n"]
+    if open_items == 0:
+        L.append("All **0** pre-publication fact-check items are cleared. Per-entry resolution notes are recorded in `data/principles/*.json` (`verification.resolved_notes`).\n")
     for r in sorted(recs, key=lambda r: r["id"]):
         out = as_list(g(r, "verification.outstanding"))
         if out:

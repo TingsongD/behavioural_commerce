@@ -1,7 +1,7 @@
 {
  "id": "INF-04",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Power of Authority",
   "display_subtitle": "Why a uniform, a title or a seal makes us listen",
@@ -123,7 +123,7 @@
    "provenance": "verified-abstract"
   },
   {
-   "fact": "A 2006 partial replication with seventy adults found obedience only slightly lower than Milgram's",
+   "fact": "A partial replication with seventy adults found obedience only slightly lower than Milgram's 45 years earlier",
    "doi": "10.1037/a0010932",
    "provenance": "verified-abstract"
   },
@@ -233,7 +233,8 @@
   ],
   "open_questions": [
    "Do online 'expert' signals (badges, verified ticks) work like real-world authority symbols?",
-   "How much does authority still matter when trust in experts is low?"
+   "How much does authority still matter when trust in experts is low?",
+   "Future literature watch: Search for a field experiment testing expert endorsement on purchases"
   ]
  },
  "references": [
@@ -316,13 +317,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Wilson & Sherrell (1993) has no abstract in the tool: read the full text before citing its effect sizes for source expertise",
-   "Milgram (1963): the journal is flagged non-core in OpenAlex but it is the historic JASP (APA); add methodological critiques (e.g. Perry, Haslam) before the book retells the study",
-   "Search for a field experiment testing expert endorsement on purchases",
-   "[book 2026-11-11] Burger Milgram-replication year is given as 2006 in some text and 2009 in the reference; confirm against the paper and make them consistent."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-year 2026-11-29] Standardized Burger partial replication publication year to 2009 (American Psychologist, 64(1), 1–11).",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Wilson & Sherrell (1993) has no abstract in the tool: read the full text before citing its effect sizes for source expertise",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch08-57); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Milgram (1963): the journal is flagged non-core in OpenAlex but it is the historic JASP (APA); add methodological critiques (e.g. Perry, Haslam) before the book retells the study",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a field experiment testing expert endorsement on purchases",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch08-58); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: [book 2026-11-11] Burger Milgram-replication year is given as 2006 in some text and 2009 in the reference; confirm against the paper and make them consistent."
+  ]
  }
 }

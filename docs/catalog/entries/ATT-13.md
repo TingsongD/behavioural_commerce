@@ -117,6 +117,8 @@ Following someone else's gaze is a basic social skill. Driver et al. (1999) foun
 
 - Does gaze direction in ads change purchases, not just attention and memory?
 - How large are gaze-cueing effects in cluttered, real-world feeds?
+- Future literature watch: Search for a meta-analysis of gaze-cueing effect sizes
+- Future literature watch: Search for a field test of gaze direction on sales or click-through
 
 ## Related terms
 
@@ -133,10 +135,4 @@ Following someone else's gaze is a basic social skill. Driver et al. (1999) foun
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Friesen & Kingstone (1998) has no abstract: read before describing it
-- [ ] Search for a meta-analysis of gaze-cueing effect sizes
-- [ ] Search for a field test of gaze direction on sales or click-through
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

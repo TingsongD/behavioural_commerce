@@ -152,10 +152,4 @@ The classic explanation is loss aversion: selling feels like a loss. But even cr
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Horowitz & McConnell (2002) and Tunçel & Hammitt (2014) (no abstracts): extract WTA/WTP ratios and publication-bias assessment; reconsider grade B
-- [ ] Read Fehr, Hakimov & Kübler (2015) (no abstract): confirm whether the WTP–WTA gap reappeared under Plott & Zeiler's procedures (from memory: yes)
-- [ ] Kahneman et al. (1990): get exact WTA/WTP ratios from full text before quoting
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

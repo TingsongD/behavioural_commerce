@@ -137,10 +137,4 @@ Shipping fees feel like a separate, unwelcome cost that adds nothing to the prod
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] v0.1 'industry data' claim removed; do not reintroduce without a Tier 1 source
-- [ ] Read Lewis (2006, J. Retailing) full text (no abstract)
-- [ ] Read Lewis et al. (2006) for the size of the threshold effect on basket size
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

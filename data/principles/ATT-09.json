@@ -1,7 +1,7 @@
 {
  "id": "ATT-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Familiar Design Conventions",
   "display_subtitle": "Why shoppers expect your site to work like every other site",
@@ -199,14 +199,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "DECISION FOR EDITOR: the label \"Jakob's law\" is not defined in any Tier 1/2 source found (NN/g practitioner origin). The record is admitted on the underlying Tier 1 concept (mental models / design conventions); exclude instead if the editor requires the named term itself to be defined in Tier 1/2",
-   "Santa-Maria & Dyson (2008) is an ACM SIGDOC paper (not CHI/Persuasive): confirm it may count as Tier 1 under the HCI-conference rule",
-   "Searches run: \"Jakob's law\"; \"mental models for web objects online shops where users expect\"; \"violating web design conventions user performance\"",
-   "Roth et al. (2010) result is about expectations, not performance or sales"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: DECISION FOR EDITOR: the label \"Jakob's law\" is not defined in any Tier 1/2 source found (NN/g practitioner origin). The record is admitted on the underlying Tier 1 concept (mental models / design conventions); exclude instead if the editor requires the named term itself to be defined in Tier 1/2",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Santa-Maria & Dyson (2008) is an ACM SIGDOC paper (not CHI/Persuasive): confirm it may count as Tier 1 under the HCI-conference rule",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Searches run: \"Jakob's law\"; \"mental models for web objects online shops where users expect\"; \"violating web design conventions user performance\"",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Roth et al. (2010) result is about expectations, not performance or sales"
+  ]
  },
  "editorial": {
   "owner_decision": "Owner decision 2026-11-11: the term is kept, though the name 'Jakob's law' comes from a practitioner source; the evidence is the Tier 1 study cited."

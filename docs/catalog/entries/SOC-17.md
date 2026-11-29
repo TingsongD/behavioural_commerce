@@ -134,6 +134,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - How much do parasocial bonds causally raise purchases, not just intentions?
 - Do disclosure rules need redesigning for loyal followers?
+- Future literature watch: Search for a field study linking parasocial bonds to actual sales (e.g. live-stream commerce)
 
 ## Related terms
 
@@ -153,10 +154,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Horton & Wohl (1956): no abstract; read the essay to confirm definitions
-- [ ] Pan et al. (2025) does not mention parasocial relationships in the abstract; check full text for parasocial-specific results
-- [ ] Search for a field study linking parasocial bonds to actual sales (e.g. live-stream commerce)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

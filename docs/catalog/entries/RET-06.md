@@ -124,10 +124,4 @@ Surprise amplifies positive emotion, so an unexpected positive experience can fe
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Oliver, Rust & Varki (1997) full text; Crossref lists only 'R. Oliver' as author, so the APA entry needs the full author list (Oliver, R. L., Rust, R. T., & Varki, S.) confirmed from the journal.
-- [ ] Read Rust & Oliver (2000) full text.
-- [ ] A tourism/hospitality delight meta-analysis (10.30519/ahtr.986781) was found but not checked.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -140,9 +140,4 @@ Sludge works through the same limits on attention and willpower that make fricti
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Luo et al. (2023): extract the sludge-specific effect size and publication-bias analysis from the open-access full text
-- [ ] Thaler (2018, Science) 'Nudge, not sludge' is an editorial essay cited as an early Tier 1 use of the term; read it in full before quoting it
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

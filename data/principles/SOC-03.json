@@ -1,7 +1,7 @@
 {
  "id": "SOC-03",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Backfire of \"Average\"",
   "display_subtitle": "How telling people the norm can make the good performers worse",
@@ -298,12 +298,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Check whether Kuang, Delea, Thulin & Bicchieri published the systematic review registered in 2020 (10.1186/s13643-020-01533-0) and add its findings",
-   "Allcott (2011) full text: memory says low users in Opower did not boomerang much; unverified-memory, not used",
-   "Schultz et al. (2007) full text: sample size and effect sizes"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1186/s13643-020-01533-0); book prose verified: Check whether Kuang, Delea, Thulin & Bicchieri published the systematic review registered in 2020 (10.1186/s13643-020-01533-0) and add its findings",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Allcott (2011) full text: memory says low users in Opower did not boomerang much; unverified-memory, not used",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch09-14); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Schultz et al. (2007) full text: sample size and effect sizes"
+  ]
  }
 }

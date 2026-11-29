@@ -146,10 +146,4 @@ Proposed mechanisms: bright light raises mental alertness, which favours healthi
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Biswas et al. (2017) is co-authored by Brian Wansink; not retracted per oa.py, but must not be the sole support. Check Retraction Watch and the journal page for any expression of concern.
-- [ ] Read Areni & Kim (1994) full text.
-- [ ] Williams & Bargh (2008) (10.1126/science.1162548) is the original warmth-priming paper referred to by the replications; not cited as support.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

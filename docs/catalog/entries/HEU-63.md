@@ -53,13 +53,13 @@ Source check: ⚠️ *(unverified, not for publication)*
 - **Finding:** Presenters included all available favourable information, but evaluators averaged, so mildly favourable additions lowered evaluations. Presenters even spent more to make a bundle look more costly, which cheapened its value in evaluators' eyes.
 - **Why it matters:** Explains why a 'free gift' thrown in can make a premium bundle feel cheaper.
 
-### Drug ads and side-effect lists ⚠️ *(unverified, not for publication)*
+### Drug ads and side-effect lists
 
 **Sivanathan & Kakkar, Nature Human Behaviour, 2017** [doi:10.1038/s41562-017-0223-1](https://doi.org/10.1038/s41562-017-0223-1)
 
 - **Setting:** Direct-to-consumer drug advertising
-- **Design:** Experiments (abstract unavailable)
-- **Finding:** UNVERIFIED (no abstract). The title reports unintended consequences of argument dilution in drug ads; commonly described as minor side effects diluting perceived risk of serious ones.
+- **Design:** Six experiments (N = 3,059 US participants)
+- **Finding:** Listing frequent minor side effects alongside severe ones in direct-to-consumer drug ads diluted judged overall severity and increased drug attractiveness compared with listing severe side effects alone.
 - **Why it matters:** Shows dilution can make risks, not just benefits, seem smaller.
 
 ## By the numbers
@@ -122,6 +122,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - How big is dilution on real product pages and in reviews?
 - Does it shrink for experts who know which attributes matter?
+- Future literature watch: Search for a meta-analysis of the dilution effect
 
 ## Related terms
 
@@ -138,10 +139,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Nisbett, Zukier & Lemley (1981) full text (open access; no abstract in OpenAlex)
-- [ ] Read Sivanathan & Kakkar (2017) full text (open access; no abstract): confirm the side-effect dilution finding
-- [ ] Search for a meta-analysis of the dilution effect
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

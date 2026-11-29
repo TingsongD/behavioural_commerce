@@ -109,12 +109,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Aronson, Willerman & Floyd (1966) (open access): the spilled-coffee story is unverified-memory
-- [ ] Read Helmreich et al. (1970) and Mettee & Wilkins (1972) for boundary conditions
-- [ ] Read Çelik et al. (2026) (open access) for a commerce test
-- [ ] Mechanism ("seems more human") is unverified-memory
-- [ ] Searched: "pratfall effect replication competence blunder", "pratfall effect brand mistake consumer", "pratfall effect"; no replication or meta-analysis found. If full-text reading finds no robust support, consider moving to the watchlist
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

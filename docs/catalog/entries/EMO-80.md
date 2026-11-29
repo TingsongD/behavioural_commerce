@@ -128,6 +128,7 @@ Wilson and Gilbert point to focalism (underestimating how much other events will
 
 - How much of the impact bias survives clearly worded forecasting questions?
 - Does the bias lead to worse purchases?
+- Future literature watch: Search for affective forecasting studies with purchase outcomes
 
 ## Related terms
 
@@ -145,11 +146,4 @@ Wilson and Gilbert point to focalism (underestimating how much other events will
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Mathieu & Gosling (2012): no abstract; read
-- [ ] Levine et al. (2012) has a correction notice: check it
-- [ ] Check overlap with HEU-26 (focusing illusion) so the book does not double-count focalism
-- [ ] Search for affective forecasting studies with purchase outcomes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

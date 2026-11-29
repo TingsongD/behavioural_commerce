@@ -63,13 +63,13 @@ Landmark dates break time into chapters. Dai, Milkman and Riis propose that each
 - **Finding:** Commuter cycling fell about 22% over the work week, a decline nearly identical to the fall in gym attendance (about 21%), which the authors describe as replicating the original fresh start effect.
 - **Why it matters:** An independent team finds the same 'Monday high' in everyday behaviour.
 
-### Fresh starts and retirement saving ⚠️ *(unverified, not for publication)*
+### Fresh starts and retirement saving
 
 **Beshears, Dai, Milkman & Benartzi, Organizational Behavior and Human Decision Processes, 2021** [doi:10.1016/j.obhdp.2021.06.005](https://doi.org/10.1016/j.obhdp.2021.06.005)
 
 - **Setting:** Retirement savings
-- **Design:** UNVERIFIED (no abstract available); recalled as a field experiment with mailings framed around a fresh start
-- **Finding:** UNVERIFIED (no abstract available). Recalled as: framing a savings increase around a fresh-start date raised commitments to save more.
+- **Design:** Field experiment with university employees (N = 6,082) receiving retirement-savings mailings
+- **Finding:** Framing a future savings-increase date around a fresh-start landmark (e.g. a birthday or the first day of spring) increased future contribution elections without reducing immediate elections, raising plan contributions over the next eight months.
 
 ## By the numbers
 
@@ -151,10 +151,4 @@ Landmark dates break time into chapters. Dai, Milkman and Riis propose that each
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Beshears et al. (2021) has no abstract: read the full text (open access) to confirm the retirement-savings field experiment; if confirmed, consider Route 2 to grade A and a Personal finance angle
-- [ ] Read Wang et al. (2026) full text: check for publication-bias correction and whether any included studies are commerce purchases (which would move the section to Commerce & marketing)
-- [ ] Read Dai et al. (2014) full text for the size of the gym-visit increases before quoting any figure
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

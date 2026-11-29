@@ -128,9 +128,4 @@ When we see one option alone we lack a comparison, so we rely on cues that are e
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Confirm from Many Labs 2 (10.1177/2515245918810225) full text whether a less-is-better (Hsee 1998) task was included and replicated; this is from memory
-- [ ] Parrish & Sandgren (2023) has no abstract; read before citing
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

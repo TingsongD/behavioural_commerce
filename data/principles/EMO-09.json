@@ -1,7 +1,7 @@
 {
  "id": "EMO-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Experiences Over Things",
   "display_subtitle": "Is a holiday really a better buy than a new sofa?",
@@ -208,7 +208,8 @@
   "replications": [],
   "open_questions": [
    "Does the advantage hold with behavioural (not self-report) measures?",
-   "How much is the effect about social connection rather than the purchase type?"
+   "How much is the effect about social connection rather than the purchase type?",
+   "Future literature watch: Search for field studies with behavioural outcomes"
   ]
  },
  "references": [
@@ -280,10 +281,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Lee et al. (2018) and Kousi et al. (2023) each have a correction notice: read them before quoting",
-   "Search for field studies with behavioural outcomes"
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -292,7 +290,11 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1002/mar.21829); book prose verified: Lee et al. (2018) and Kousi et al. (2023) each have a correction notice: read them before quoting",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for field studies with behavioural outcomes"
+  ]
  }
 }

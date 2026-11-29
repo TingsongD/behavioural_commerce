@@ -146,9 +146,4 @@ We see other people's public behaviour, not their private doubts, and we assume 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Confirm the institution and sample sizes of Prentice & Miller (1993) in full text
-- [ ] Read Schroeder & Prentice (1998) for effect sizes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

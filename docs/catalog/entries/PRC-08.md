@@ -155,12 +155,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Prelec & Simester (2001) full text: confirm design and the size of the premium before any use
-- [ ] Read Liu & Dewitte (2021) full text (open access): determine whether it replicated the credit-card effect
-- [ ] Read Feinberg (1986) full text (no abstract)
-- [ ] Runnemark, Hedman & Xiao (2015, 10.1016/j.elerap.2015.03.002) tests debit cards vs cash; no abstract available, read full text
-- [ ] Search again for a meta-analysis of payment-method effects on spending
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -123,6 +123,7 @@ Miller (1956) observed that immediate memory is severely limited and that people
 
 - Does multi-step ('chunked') checkout increase completion compared with a single page?
 - How do capacity limits shape comparison shopping with many attributes?
+- Future literature watch: Search for peer-reviewed experiments on multi-step vs single-page checkout or forms (none found in this pass)
 
 ## Related terms
 
@@ -138,10 +139,4 @@ Miller (1956) observed that immediate memory is severely limited and that people
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Chase & Simon (1973) before using the chess example
-- [ ] Search for peer-reviewed experiments on multi-step vs single-page checkout or forms (none found in this pass)
-- [ ] Cowan (2001) abstract is truncated in OpenAlex; read the full text before quoting details
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

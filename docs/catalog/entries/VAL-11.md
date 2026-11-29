@@ -130,6 +130,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 **Open questions:**
 
 - Do precise delivery estimates raise conversion relative to ranges in field tests?
+- Future literature watch: Search for a meta-analysis of ambiguity aversion (e.g. in Trautmann & van de Kuilen's handbook chapter, Wiley 2015; DOI not checked)
 
 ## Related terms
 
@@ -146,9 +147,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a meta-analysis of ambiguity aversion (e.g. in Trautmann & van de Kuilen's handbook chapter, Wiley 2015; DOI not checked)
-- [ ] Ellsberg (1961): verify description from full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

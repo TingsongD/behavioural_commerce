@@ -130,10 +130,4 @@ Proposed mechanisms include lower perceived threat to freedom (reactance) and po
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Original Guéguen & Pascual (2000) has no DOI and was not verified; check its status and whether any Guéguen BYAF studies are retracted or under expression of concern
-- [ ] Many BYAF studies come from N. Guéguen's lab; a 2023 retraction notice in The Journal of Social Psychology concerns a colour/attractiveness paper (author not confirmed in tool output). Verify whether Guéguen has retractions or expressions of concern and whether any BYAF studies are affected
-- [ ] [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

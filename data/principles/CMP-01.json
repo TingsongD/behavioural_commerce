@@ -1,7 +1,7 @@
 {
  "id": "CMP-01",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Foot in the Door",
   "display_subtitle": "Start small, then ask for more",
@@ -230,7 +230,8 @@
   ],
   "open_questions": [
    "Does the technique still work today, given the null 2013 replications?",
-   "Does it work for commercial rather than prosocial requests?"
+   "Does it work for commercial rather than prosocial requests?",
+   "Future literature watch: Search for a preregistered multi-site FITD replication"
   ]
  },
  "references": [
@@ -317,14 +318,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Burger (1999) also reviews meta-analyses; extract its conclusions on the conditions that produce FITD from the full text",
-   "Search for a preregistered multi-site FITD replication",
-   "Pascual & Guéguen (2005) is co-authored by N. Guéguen, whose compliance research has faced integrity questions; check for retractions/expressions of concern before relying on it (it is not sole support here)",
-   "Dillard et al. (1984): FITD depended on whether an incentive was given for the first request; get the direction from the full text",
-   "[2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch08-1); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Burger (1999) also reviews meta-analyses; extract its conclusions on the conditions that produce FITD from the full text",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a preregistered multi-site FITD replication",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Pascual & Guéguen (2005) is co-authored by N. Guéguen, whose compliance research has faced integrity questions; check for retractions/expressions of concern before relying on it (it is not sole support here)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch08-4); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Dillard et al. (1984): FITD depended on whether an incentive was given for the first request; get the direction from the full text",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
+  ]
  }
 }

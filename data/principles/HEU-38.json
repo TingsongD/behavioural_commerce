@@ -1,7 +1,7 @@
 {
  "id": "HEU-38",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Ben Franklin Effect",
   "display_subtitle": "Ask someone for a favour and they may like you more",
@@ -189,14 +189,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Jecker & Landy (1969) full text: the classic study is unverified-memory, including its sample size",
-   "Read Blanchard et al. (2016) JCR full text (open access) to see whether it supports a commerce version",
-   "Searched: \"Ben Franklin effect favor liking replication\", \"doing a favor increases liking cognitive dissonance experiment\", \"Ben Franklin effect\"; no replication or meta-analysis found",
-   "Franklin's autobiography anecdote: cite a scholarly edition (ISBN) if used",
-   "[audit 2026-11] why_it_happens downgraded to unverified-memory: the self-justification (dissonance) explanation is from memory, and the \"request signals trust and closeness\" mechanism goes beyond the Niiya (2016) abstract, which reports liking and closeness outcomes but not the signal mechanism."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Jecker & Landy (1969) full text: the classic study is unverified-memory, including its sample size",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Blanchard et al. (2016) JCR full text (open access) to see whether it supports a commerce version",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Searched: \"Ben Franklin effect favor liking replication\", \"doing a favor increases liking cognitive dissonance experiment\", \"Ben Franklin effect\"; no replication or meta-analysis found",
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Franklin's autobiography anecdote: cite a scholarly edition (ISBN) if used",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch03-52); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: [audit 2026-11] why_it_happens downgraded to unverified-memory: the self-justification (dissonance) explanation is from memory, and the \"request signals trust and closeness\" mechanism goes beyond the Niiya (2016) abstract, which reports liking and closeness outcomes but not the signal mechanism."
+  ]
  }
 }

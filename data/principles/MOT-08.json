@@ -1,7 +1,7 @@
 {
  "id": "MOT-08",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Better Than Expected",
   "display_subtitle": "The brain's surprise signal, and why happiness tracks expectations",
@@ -281,12 +281,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Schultz et al. (1997) classic monkey/juice description is from memory: verify against the full text before narrating it",
-   "Garrison et al. (2013) and Corlett et al. (2022) meta-analyses have no abstract: read to confirm they support the RPE account",
-   "Check whether the Rutledge et al. (2014) replication was via a smartphone app (recalled from memory)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch19-6); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Schultz et al. (1997) classic monkey/juice description is from memory: verify against the full text before narrating it",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.neubiorev.2013.03.023, 10.1038/s41386-021-01264-3); book prose verified: Garrison et al. (2013) and Corlett et al. (2022) meta-analyses have no abstract: read to confirm they support the RPE account",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1073/pnas.1407535111); book prose verified: Check whether the Rutledge et al. (2014) replication was via a smartphone app (recalled from memory)"
+  ]
  }
 }

@@ -125,6 +125,7 @@ Thinking things through uses the same limited mental workspace as holding inform
 
 - Has Shiv & Fedorikhin (1999) been directly replicated with preregistration?
 - How large are load effects in real shopping, outside the lab?
+- Future literature watch: Search for a direct preregistered replication of Shiv & Fedorikhin (1999)
 
 ## Related terms
 
@@ -143,10 +144,4 @@ Thinking things through uses the same limited mental workspace as holding inform
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Ball et al. (2023) "replication attempt" (no abstract): record which load effects did or did not replicate; may lower grade to C
-- [ ] Search for a direct preregistered replication of Shiv & Fedorikhin (1999)
-- [ ] Sweller (1988) concerns learning, not consumer choice; use only as the origin of the term
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

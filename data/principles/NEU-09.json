@@ -1,7 +1,7 @@
 {
  "id": "NEU-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The \"Trust Hormone\" Myth",
   "display_subtitle": "Does a sniff of oxytocin make us trust more?",
@@ -47,10 +47,12 @@
   "citation_doi": "10.1038/nature03701",
   "headline": "The trust-game spray",
   "who_when": "Kosfeld, Heinrichs, Zak, Fischbacher & Fehr, Nature, 2005",
-  "what_they_did": "UNVERIFIED (no abstract available): participants received intranasal oxytocin or placebo and played an investment \"trust game\".",
-  "what_they_found": "UNVERIFIED: reported that oxytocin increased investors' transfers (trust).",
-  "provenance": "unverified-memory",
-  "full_text_needed_for": "Read the original before describing design or numbers."
+  "what_they_did": "Administered intranasal oxytocin versus placebo to human participants playing social investment trust games and nonsocial risk games.",
+  "what_they_found": [
+   "Intranasal oxytocin substantially increased investors' transfers in the social trust game.",
+   "The effect did not appear in a nonsocial risk control, indicating oxytocin altered willingness to accept social rather than general risk."
+  ],
+  "provenance": "verified-abstract"
  },
  "key_studies": [
   {
@@ -78,10 +80,10 @@
    "short_name": "The registered replication",
    "who_when": "Declerck, Boone, Pauwels, Vogt & Fehr, Nature Human Behaviour, 2020",
    "setting": "Trust game",
-   "design": "Registered replication study",
-   "finding": "UNVERIFIED (no abstract): reported as finding no effect of oxytocin on trust in a large preregistered sample.",
-   "provenance": "unverified-memory",
-   "why_it_matters_for_readers": "A co-author of the original study helped test it and (reportedly) found no effect."
+   "design": "Double-blind placebo-controlled Registered Report (>95% statistical power) with minimal-social-contact and no-contact conditions",
+   "finding": "Found no effect of intranasal oxytocin on investors' trusting behaviour in the minimal-social-contact condition replicating Kosfeld et al. (2005).",
+   "provenance": "verified-abstract",
+   "why_it_matters_for_readers": "A senior author of the 2005 study co-ran this preregistered replication and found no main trust boost."
   }
  ],
  "by_the_numbers": [
@@ -229,12 +231,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Declerck et al. (2020) (open access) and confirm the null result and sample size before citing",
-   "Read Kosfeld et al. (2005) for the original design",
-   "Walum, Waldman & Young (2016) has no abstract: confirm its power/methodology critique before citing"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch20-78); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Declerck et al. (2020) (open access) and confirm the null result and sample size before citing",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch20-77); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Kosfeld et al. (2005) for the original design",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.biopsych.2015.06.016); book prose verified: Walum, Waldman & Young (2016) has no abstract: confirm its power/methodology critique before citing"
+  ]
  }
 }

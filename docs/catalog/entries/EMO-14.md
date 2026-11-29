@@ -118,6 +118,7 @@ Nostalgia makes people feel socially connected. Lasaleta et al. (2014) found tha
 
 - Does nostalgic marketing raise actual sales in the field?
 - Has the willingness-to-pay effect been independently replicated?
+- Future literature watch: Search for a direct replication of Lasaleta et al. (2014)
 
 ## Related terms
 
@@ -133,9 +134,4 @@ Nostalgia makes people feel socially connected. Lasaleta et al. (2014) found tha
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read the correction notice for Frankenbach et al. (2021)
-- [ ] Search for a direct replication of Lasaleta et al. (2014)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

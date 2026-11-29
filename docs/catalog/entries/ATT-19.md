@@ -118,6 +118,7 @@ We can filter out unattended speech, but the filter is not complete for very imp
 
 - Does name personalisation keep working as consumers get used to it?
 - Is the email effect driven by attention capture or by greater processing effort?
+- Future literature watch: Search for a preregistered replication of the own-name effect (search "Röer Cowan cocktail party preregistered replication own name" found none)
 
 ## Related terms
 
@@ -133,9 +134,4 @@ We can filter out unattended speech, but the filter is not complete for very imp
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Confirm in Moray (1959) full text that the own-name finding is reported there and with what frequency
-- [ ] Search for a preregistered replication of the own-name effect (search "Röer Cowan cocktail party preregistered replication own name" found none)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -148,10 +148,4 @@ The minimum is the most prominent number on the statement and acts as a psycholo
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Keys & Wang (2019) full text (no abstract) before using any US figures
-- [ ] Disconfirming evidence on remedies: Guttman-Kenney, Adams, Hunt, Laibson, Stewart & Leary, 'The Semblance of Success in Nudging Consumers to Pay Down Credit Card Debt' (NBER working paper 10.3386/w31926; not Tier 1) reports an active-choice nudge cut minimum-autopay enrolment from 36.9% to 9.6% without reducing debt after seven cycles; check for a peer-reviewed version
-- [ ] Read Stewart (2009) full text for the experimental effect size
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

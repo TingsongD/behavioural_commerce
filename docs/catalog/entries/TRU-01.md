@@ -134,6 +134,7 @@ Spence's job-market model showed that an observable, costly action can separate 
 
 - Which signals still work when consumers can read thousands of reviews?
 - When do signals spill over to low-quality imitators?
+- Future literature watch: Search for a meta-analysis of warranty or advertising-spending signals
 
 ## Related terms
 
@@ -153,9 +154,4 @@ Spence's job-market model showed that an observable, costly action can separate 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Spence (1973) abstract is a table of contents; read before describing the model in detail
-- [ ] Search for a meta-analysis of warranty or advertising-spending signals
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

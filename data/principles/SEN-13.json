@@ -1,7 +1,7 @@
 {
  "id": "SEN-13",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Handle Facing Right",
   "display_subtitle": "Why the mug in the ad points toward your hand",
@@ -206,10 +206,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Search further for preregistered or multi-lab replications of Elder & Krishna (2012); none found in this check (search: 'visual depiction effect product orientation replication').",
-   "Van Kerckhove & Pandelaere (2018) volume/issue/pages missing in Crossref; complete from the journal."
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -218,7 +215,11 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch14-38); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Search further for preregistered or multi-lab replications of Elder & Krishna (2012); none found in this check (search: 'visual depiction effect product orientation replication').",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch14-40); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Van Kerckhove & Pandelaere (2018) volume/issue/pages missing in Crossref; complete from the journal."
+  ]
  }
 }

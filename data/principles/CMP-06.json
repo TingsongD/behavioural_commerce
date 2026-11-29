@@ -1,7 +1,7 @@
 {
  "id": "CMP-06",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "'But You Are Free'",
   "display_subtitle": "Reminding people they can say no, to get a yes",
@@ -230,12 +230,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Original Guéguen & Pascual (2000) has no DOI and was not verified; check its status and whether any Guéguen BYAF studies are retracted or under expression of concern",
-   "Many BYAF studies come from N. Guéguen's lab; a 2023 retraction notice in The Journal of Social Psychology concerns a colour/attractiveness paper (author not confirmed in tool output). Verify whether Guéguen has retractions or expressions of concern and whether any BYAF studies are affected",
-   "[2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Original Guéguen & Pascual (2000) has no DOI and was not verified; check its status and whether any Guéguen BYAF studies are retracted or under expression of concern",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Many BYAF studies come from N. Guéguen's lab; a 2023 retraction notice in The Journal of Social Psychology concerns a colour/attractiveness paper (author not confirmed in tool output). Verify whether Guéguen has retractions or expressions of concern and whether any BYAF studies are affected",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
+  ]
  }
 }

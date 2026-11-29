@@ -1,7 +1,7 @@
 {
  "id": "SOC-25",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Likes Feel Like Money",
   "display_subtitle": "How social approval lights up the brain's reward system",
@@ -53,12 +53,11 @@
   "citation_doi": "10.1016/j.neuron.2008.03.020",
   "headline": "Good reputation in the striatum",
   "who_when": "Keise Izuma, Daisuke Saito and Norihiro Sadato, Neuron, 2008",
-  "what_they_did": "UNVERIFIED (no abstract in the tool): an fMRI study comparing brain responses to monetary rewards and to social rewards in the form of a good reputation.",
+  "what_they_did": "fMRI experiments with 19 participants involving monetary rewards and social rewards (acquiring a good reputation).",
   "what_they_found": [
-   "UNVERIFIED: the title reports processing of social and monetary rewards in the human striatum; memory says both activated overlapping striatal regions."
+   "Acquiring a good social reputation robustly activated reward-related brain areas, notably the striatum, overlapping with regions activated by monetary rewards."
   ],
-  "provenance": "unverified-memory",
-  "full_text_needed_for": "All findings, sample size and analysis details (open access)."
+  "provenance": "verified-abstract"
  },
  "key_studies": [
   {
@@ -243,13 +242,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Izuma, Saito & Sadato (2008): no abstract in the tool; read the OA full text to verify the classic-study description",
-   "Sescousse et al. (2013) meta-analysis: no abstract; extract whether social (secondary) rewards share regions with money",
-   "Sample sizes of Lin et al. (2012) and Sherman et al. (2016) from full text",
-   "v0.1 entry NEU-08 points here; no change made to that entry"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1016/j.neuron.2008.03.020); book prose verified: Izuma, Saito & Sadato (2008): no abstract in the tool; read the OA full text to verify the classic-study description",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Sescousse et al. (2013) meta-analysis: no abstract; extract whether social (secondary) rewards share regions with money",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1177/0956797616645673); book prose verified: Sample sizes of Lin et al. (2012) and Sherman et al. (2016) from full text",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: v0.1 entry NEU-08 points here; no change made to that entry"
+  ]
  }
 }

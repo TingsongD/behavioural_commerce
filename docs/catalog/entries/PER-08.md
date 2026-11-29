@@ -140,9 +140,4 @@ Promotion focus is linked to eager strategies (seeking hits), prevention focus t
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Crowe & Higgins (1997) full text
-- [ ] Gorman et al. (2012) work meta-analysis (10.1016/j.jvb.2011.07.005) seen in search; not checked
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

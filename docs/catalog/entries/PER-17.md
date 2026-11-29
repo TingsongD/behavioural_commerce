@@ -116,6 +116,7 @@ When the rhetorical form is subtle, it can enhance elaboration of the arguments;
 
 - Is there a meta-analysis of rhetorical-question effects?
 - Do question headlines change purchases, not just clicks?
+- Future literature watch: Search for a meta-analysis of rhetorical questions
 
 ## Related terms
 
@@ -131,9 +132,4 @@ When the rhetorical form is subtle, it can enhance elaboration of the arguments;
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Petty et al. (1981) and Burnkrant & Howard (1984) full texts
-- [ ] Search for a meta-analysis of rhetorical questions
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

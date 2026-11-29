@@ -33,13 +33,13 @@ Reaching further or walking to another aisle is a small effort cost, and what's 
 
 ## Key studies
 
-### The Cochrane review ⚠️ *(unverified, not for publication)*
+### The Cochrane review
 
 **Hollands et al., Cochrane Database of Systematic Reviews, 2019** [doi:10.1002/14651858.cd012573.pub3](https://doi.org/10.1002/14651858.cd012573.pub3)
 
 - **Setting:** Studies altering availability or proximity of food, alcohol and tobacco
-- **Design:** Systematic review and meta-analysis
-- **Finding:** UNVERIFIED (no abstract text retrieved): widely reported to find that changing the number of options available changes selection, with weaker evidence for proximity.
+- **Design:** Cochrane systematic review and meta-analysis of 24 randomised controlled trials on food micro-environments
+- **Finding:** Providing fewer food options reduced targeted selection (SMD -1.13; 3 studies, n = 154) and placing food farther away reduced consumption (SMD -0.60; 12 studies, n = 1,098), though GRADE certainty was low to very low.
 - **Why it matters:** The most rigorous synthesis; numbers need the full text.
 
 ### A healthier supermarket layout
@@ -134,10 +134,4 @@ Reaching further or walking to another aisle is a small effort cost, and what's 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read the Hollands et al. (2019) Cochrane review full text (no abstract retrieved) for effect sizes and certainty ratings
-- [ ] Confirm the English regulations on HFSS product placement before print
-- [ ] Mertens et al. (2022) report food choices are especially responsive to choice architecture; consider adding once the corrected numbers are confirmed
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -65,7 +65,7 @@ Price creates expectations about quality, and expectations shape experience. Sch
 ## Myths and misconceptions
 
 - **Myth:** Seeing a brain region "light up" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire).  
-  **Reality:** This is reverse inference: most regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). Predicting behaviour from activity is a different, more defensible use. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004) ⚠️ *(unverified, not for publication)*
+  **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004)
 - **Myth:** Expensive wine really is better to everyone.  
   **Reality:** The studies show expectations from price change experience; they do not show that pricier wine is objectively better. [doi:10.1073/pnas.0706929105](https://doi.org/10.1073/pnas.0706929105) *(editorial)*
 
@@ -106,6 +106,7 @@ Price creates expectations about quality, and expectations shape experience. Sch
 
 - How big is the effect in real purchases, outside the lab?
 - Do experts show the effect less?
+- Future literature watch: Shiv et al. (2005) behavioural effect: search for replications
 
 ## Related terms
 
@@ -121,11 +122,4 @@ Price creates expectations about quality, and expectations shape experience. Sch
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
-- [ ] Read Plassmann et al. (2008) full text for sample size (small fMRI sample from memory) and exact prices before quoting
-- [ ] Shiv et al. (2005) behavioural effect: search for replications
-- [ ] Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

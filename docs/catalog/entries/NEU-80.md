@@ -121,6 +121,7 @@ Near-misses recruit striatal and insula circuitry that also responds to wins, wh
 
 - How much do near-misses increase real gambling spend?
 - Do near-miss mechanics in video games have similar effects?
+- Future literature watch: Search for a meta-analysis of near-miss effects (none found)
 
 ## Related terms
 
@@ -138,11 +139,4 @@ Near-misses recruit striatal and insula circuitry that also responds to wins, wh
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Number audit: the Kassinove & Schare (2001) abstract says 'One hundred eighty' in words; 180 is correct
-- [ ] Reid (1986): no abstract; read
-- [ ] Check gambling regulations on near-miss frequency (e.g. UK, Australia) before stating them
-- [ ] Search for a meta-analysis of near-miss effects (none found)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

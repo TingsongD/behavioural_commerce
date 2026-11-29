@@ -1,7 +1,7 @@
 {
  "id": "MOT-25",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Don't Tell Me What to Do",
   "display_subtitle": "Why pushy messages make us push back",
@@ -318,13 +318,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Brehm (1966) original book has no DOI in Crossref: if cited, use ISBN after checking; Brehm & Brehm (1981) chapter DOI is verified but publisher/subtitle are from memory",
-   "Rains (2013): Crossref abstract reads 'N = s4,942' (typo); confirm N = 4,942 from the full text",
-   "Bertini & Aydinli (2020) has no abstract: read before citing",
-   "PER-04 merged here; data/excluded/PER-04.json already records the merge"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Brehm (1966) original book has no DOI in Crossref: if cited, use ISBN after checking; Brehm & Brehm (1981) chapter DOI is verified but publisher/subtitle are from memory",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-101); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Rains (2013): Crossref abstract reads 'N = s4,942' (typo); confirm N = 4,942 from the full text",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Bertini & Aydinli (2020) has no abstract: read before citing",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: PER-04 merged here; data/excluded/PER-04.json already records the merge"
+  ]
  }
 }

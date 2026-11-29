@@ -131,6 +131,7 @@ Burger and colleagues linked the effect to Heider's 'unit relations': a perceive
 
 - Does incidental similarity raise actual purchases, not just intentions?
 - Do similarity effects survive with influencers and AI agents?
+- Future literature watch: Search for a preregistered replication of the incidental-similarity compliance effect
 
 ## Related terms
 
@@ -147,9 +148,4 @@ Burger and colleagues linked the effect to Heider's 'unit relations': a perceive
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Byrne (1971) similarity–attraction book not added: find an ISBN if the book cites it
-- [ ] Search for a preregistered replication of the incidental-similarity compliance effect
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

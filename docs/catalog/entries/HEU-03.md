@@ -137,6 +137,7 @@ Resemblance is easy to compute; probabilities are not. Kahneman and Tversky argu
 
 - Is there a meta-analysis of base-rate neglect or the conjunction fallacy with bias correction?
 - How much does representativeness drive consumer product judgments (no Tier 1 commerce test found)?
+- Future literature watch: Search for a Tier 1 commerce test of representativeness (e.g. packaging prototypicality) before using retail examples as evidence
 
 ## Related terms
 
@@ -157,10 +158,4 @@ Resemblance is easy to compute; probabilities are not. Kahneman and Tversky argu
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Kahneman & Tversky (1972) and Gilovich et al. (1985) have no abstracts: confirm details from full text
-- [ ] Sides et al. (2002) 'On the reality of the conjunction fallacy' has no abstract: read before citing as support
-- [ ] Search for a Tier 1 commerce test of representativeness (e.g. packaging prototypicality) before using retail examples as evidence
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

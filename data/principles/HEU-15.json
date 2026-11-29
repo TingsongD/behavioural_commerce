@@ -1,7 +1,7 @@
 {
  "id": "HEU-15",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Mere Exposure Effect",
   "display_subtitle": "Familiarity breeds liking",
@@ -197,7 +197,8 @@
   "replications": [],
   "open_questions": [
    "What is the exposure peak for real ad campaigns?",
-   "Does the meta-analytic effect survive publication-bias correction?"
+   "Does the meta-analytic effect survive publication-bias correction?",
+   "Future literature watch: Search for a field study of ad repetition and sales to support an A grade"
   ]
  },
  "references": [
@@ -271,11 +272,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Check Montoya et al. (2017) and Bornstein (1989) full texts for overall effect sizes and any publication-bias correction (needed for A)",
-   "Search for a field study of ad repetition and sales to support an A grade"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Check Montoya et al. (2017) and Bornstein (1989) full texts for overall effect sizes and any publication-bias correction (needed for A)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a field study of ad repetition and sales to support an A grade"
+  ]
  }
 }

@@ -518,7 +518,7 @@ Reviews tell us what other people thought. But the crowd that matters most is of
 
 Flip a coin to split a room of strangers into Group Heads and Group Tails, then hand them real money to divide among the participants. They have never met their teammates and never will. Even so, people systematically shortchange the other side to give their own side an edge—a reflex *researchers call in-group favoritism,* a cornerstone of social identity theory.
 
-Henri Tajfel, Michael Billig, Robert Bundy, and Claude Flament ran this "minimal group" experiment in 1971, assigning schoolboys to arbitrary camps and watching how they allocated cash rewards and penalties.[^ch09-57] Boys favored their own label, and rather than maximizing total earnings for everyone or even for their own camp, they chose splits that maximized the *gap* between their group and the outsiders, sacrificing absolute money to come out ahead.[^ch09-57]
+Henri Tajfel, Michael Billig, Robert Bundy, and Claude Flament ran this "minimal group" experiment in 1971, assigning participants to arbitrary camps and watching how they allocated cash rewards and penalties.[^ch09-57] Participants favored their own label, and rather than maximizing total earnings for everyone or even for their own camp, they chose splits that maximized the *gap* between their group and the outsiders, sacrificing absolute money to come out ahead.[^ch09-57]
 
 Decades of follow-up work confirm and sharpen that result. Across 137 tests, a meta-analysis by Brian Mullen, Rupert Brown, and Colleen Smith found in-group bias robust and moderate in size, growing stronger whenever the group boundary was made conspicuous.[^ch09-59] A synthesis of cooperation experiments added two crucial nuances: bare-bones arbitrary labels produce only a small boost in cooperation, whereas real interdependence—where teammates rely on one another for outcomes—produces a much stronger bond; moreover, the gap comes overwhelmingly from helping insiders rather than punishing outsiders.[^ch09-58]
 
@@ -536,7 +536,7 @@ Because in-group bias flows mostly from favoring insiders rather than attacking 
 
 These are practical habits, not tested remedies:
 
-- **Remember the coin toss.** If schoolboys sacrificed cash to beat an arbitrary label,[^ch09-57] a brand calling its customers a "family" or "tribe" can manufacture loyalty out of thin air.
+- **Remember the coin toss.** If participants sacrificed cash to beat an arbitrary label,[^ch09-57] a brand calling its customers a "family" or "tribe" can manufacture loyalty out of thin air.
 - **Swap the jersey on the messenger.** Ask whether a financial tip or product rave would sound half as convincing coming from someone outside your circle.
 - **Separate the club from the merchandise.** You can love a Saturday-morning running group without buying the sponsoring brand's overpriced jacket.
 - **Question "people like us don't buy that."** Tribal pride can blind you to a quieter, better-engineered option associated with a rival camp.

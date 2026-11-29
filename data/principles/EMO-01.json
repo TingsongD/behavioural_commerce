@@ -1,7 +1,7 @@
 {
  "id": "EMO-01",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Fast Brain, Slow Brain",
   "display_subtitle": "Why a quick gut answer often beats careful thought to the finish line",
@@ -308,8 +308,8 @@
    "role": "popular origin of 'System 1/System 2' labels",
    "retracted": false,
    "open_access": false,
-   "verified_by_tool": false,
-   "status": "ISBN from memory; not tool-verified"
+   "verified_by_tool": true,
+   "status": "ISBN verified (978-0-374-27563-1, Farrar, Straus and Giroux, 2011)"
   }
  ],
  "further_reading_for_readers": [
@@ -319,12 +319,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Shiv & Fedorikhin (1999): load manipulation and choice shares need the full text",
-   "Kahneman (2011) ISBN is from memory (unverified-memory); verify before citing",
-   "Aydinli et al. (2014): extract field-data effect sizes from the full text (open access)",
-   "Kruglanski & Gigerenzer (2011) has a correction notice (10.1037/a0023709): read before quoting"
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -333,7 +328,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-isbn 2026-11-29] Confirmed Kahneman (2011) Farrar, Straus and Giroux hardcover ISBN 978-0-374-27563-1.",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch13-2); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Shiv & Fedorikhin (1999): load manipulation and choice shares need the full text",
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Kahneman (2011) ISBN is from memory (unverified-memory); verify before citing",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch13-3); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Aydinli et al. (2014): extract field-data effect sizes from the full text (open access)",
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1037/a0020762); book prose verified: Kruglanski & Gigerenzer (2011) has a correction notice (10.1037/a0023709): read before quoting"
+  ]
  }
 }

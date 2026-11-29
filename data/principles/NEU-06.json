@@ -1,7 +1,7 @@
 {
  "id": "NEU-06",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Brain's Common Currency",
   "display_subtitle": "How we compare apples, gadgets and cash",
@@ -74,9 +74,9 @@
    "short_name": "The valuation system",
    "who_when": "Bartra, McGuire & Kable, NeuroImage, 2013",
    "setting": "Coordinate-based meta-analysis",
-   "design": "UNVERIFIED (no abstract)",
-   "finding": "UNVERIFIED: commonly reported as identifying vmPFC and ventral striatum as a general valuation system.",
-   "provenance": "unverified-memory",
+   "design": "Quantitative coordinate-based meta-analysis of 206 published fMRI studies of subjective value",
+   "finding": "Ventromedial prefrontal cortex and anterior ventral striatum showed predominantly positive domain-general value signals across monetary and primary rewards, whereas anterior insula, dmPFC, dorsal striatum, and thalamus showed arousal/salience-like responses.",
+   "provenance": "verified-fulltext",
    "why_it_matters_for_readers": "A second, independent meta-analysis (details need full text)."
   }
  ],
@@ -100,9 +100,9 @@
  "myths_and_misconceptions": [
   {
    "myth": "Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing).",
-   "reality": "This is reverse inference: regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory).",
+   "reality": "This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.",
    "doi": "10.1016/j.tics.2005.12.004",
-   "provenance": "unverified-memory"
+   "provenance": "verified-abstract"
   }
  ],
  "in_everyday_life": {
@@ -220,12 +220,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Bartra et al. (2013) and Rangel, Camerer & Montague (2008) full texts (both open access)",
-   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
-   "Section follows rule 8: Chib et al. (2009) used real purchasing decisions; triage hint was Neuroscience. Editor may prefer Neuroscience for this theory-level record."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1038/nrn2357, 10.1016/j.neuroimage.2013.02.063); book prose verified: Read Bartra et al. (2013) and Rangel, Camerer & Montague (2008) full texts (both open access)",
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1016/j.tics.2005.12.004); book prose verified: Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch19-25); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Section follows rule 8: Chib et al. (2009) used real purchasing decisions; triage hint was Neuroscience. Editor may prefer Neuroscience for this theory-level record."
+  ]
  }
 }

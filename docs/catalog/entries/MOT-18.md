@@ -125,6 +125,7 @@ When we see effort being made on our behalf, we feel a sense of reciprocity towa
 
 - Has an independent research team replicated the labour illusion?
 - At what point does a longer wait outweigh the benefit of visible effort?
+- Future literature watch: Search for independent replications of the labour illusion (none found via oa.py search)
 
 ## Related terms
 
@@ -139,10 +140,4 @@ When we see effort being made on our behalf, we feel a sense of reciprocity towa
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for independent replications of the labour illusion (none found via oa.py search)
-- [ ] Read Buell & Norton (2011) full text for boundary conditions (e.g. when waits are too long) before writing 'when it doesn't work'
-- [ ] Buell & Choi (2025) is about trade-off transparency, not effort; keep it clearly labelled as related
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

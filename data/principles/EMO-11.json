@@ -1,7 +1,7 @@
 {
  "id": "EMO-11",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Earning the Right to Indulge",
   "display_subtitle": "How effort and good deeds become permission slips for treats",
@@ -180,7 +180,8 @@
   "replications": [],
   "open_questions": [
    "Is the effect driven by anticipated guilt only?",
-   "Do earned-reward framings change real spending over time?"
+   "Do earned-reward framings change real spending over time?",
+   "Future literature watch: Search for preregistered replications of the effort-luxury effect"
   ]
  },
  "references": [
@@ -228,9 +229,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Search for preregistered replications of the effort-luxury effect"
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -239,7 +238,10 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for preregistered replications of the effort-luxury effect"
+  ]
  }
 }

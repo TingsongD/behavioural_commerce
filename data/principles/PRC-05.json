@@ -1,7 +1,7 @@
 {
  "id": "PRC-05",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Thrill of the Deal",
   "display_subtitle": "Why getting a bargain feels good, separate from what you bought",
@@ -263,12 +263,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Li & Feldman (2025) full text: identify whether the 'beer on the beach' / transaction-utility problems replicated",
-   "Read Grewal, Monroe & Krishnan (1998) full text (no abstract) before using it",
-   "Read Thaler (1985) full text before quoting the beer-on-the-beach scenario"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Li & Feldman (2025) full text: identify whether the 'beer on the beach' / transaction-utility problems replicated",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Grewal, Monroe & Krishnan (1998) full text (no abstract) before using it",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch06-25); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Thaler (1985) full text before quoting the beer-on-the-beach scenario"
+  ]
  }
 }

@@ -165,10 +165,4 @@ Keeping mental budgets is a simple way to control spending without tracking ever
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Li & Feldman (2025) full text to list which three problems failed
-- [ ] Milkman & Beshears (2009) online-grocer windfall study (10.1016/j.jebo.2009.04.007) has no abstract in the databases; check full text if the book uses a windfall example
-- [ ] Thaler (1999) 'Mental accounting matters' (JBDM) could not be checked with oa.py (DOI with special characters returned an error); verify manually before citing
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

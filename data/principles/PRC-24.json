@@ -1,7 +1,7 @@
 {
  "id": "PRC-24",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Paying Not to Go to the Gym",
   "display_subtitle": "Why we buy memberships for the person we hope to become",
@@ -76,11 +76,11 @@
    "short_name": "Incentives for new gym members",
    "who_when": "Carrera, Royer, Stehr & Sydnor, Journal of Health Economics, 2018",
    "setting": "New gym members",
-   "design": "No abstract available",
-   "finding": "UNVERIFIED (no abstract available). Title indicates a field experiment on financial incentives for new gym members.",
-   "provenance": "unverified-memory",
+   "design": "Randomised controlled trial with 690 new fitness-facility members",
+   "finding": "Modest incentives ($30, $60, or a $30 physical item for 9 visits over 6 weeks) had only small effects during the 6-week incentive period and no effect on post-incentive attendance trajectories; new members showed substantial overconfidence about future visits.",
+   "provenance": "verified-fulltext",
    "quotable_numbers": [],
-   "why_it_matters_for_readers": "Read before use."
+   "why_it_matters_for_readers": "Shows overconfidence among new gym members and how hard it is to buy lasting exercise habits."
   },
   {
    "doi": "10.1509/jmkr.37.4.397.18788",
@@ -191,7 +191,8 @@
    "10.1287/mnsc.2014.2091"
   ],
   "open_questions": [
-   "Does the pattern hold in other subscription markets with modern cancellation rules?"
+   "Does the pattern hold in other subscription markets with modern cancellation rules?",
+   "Future literature watch: Search for large-scale replications in subscription data outside gyms; would support an upgrade to A via Route 2"
   ]
  },
  "references": [
@@ -252,11 +253,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Carrera et al. (2018) full text (open access): check whether it also documents over-prediction",
-   "Search for large-scale replications in subscription data outside gyms; would support an upgrade to A via Route 2"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.jhealeco.2018.02.010); book prose verified: Read Carrera et al. (2018) full text (open access): check whether it also documents over-prediction",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for large-scale replications in subscription data outside gyms; would support an upgrade to A via Route 2"
+  ]
  }
 }

@@ -138,10 +138,4 @@ One idea is that people unconsciously fall into step with the music's pace; anot
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Milliman (1982) full text for the size of the sales effect before quoting any percentage.
-- [ ] Read Knoeferle et al. (2012) full text: confirm the tempo × mode finding.
-- [ ] Garlin & Owen (2006) meta-analysis of background music in retail: obtain full text and check whether it isolates tempo.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

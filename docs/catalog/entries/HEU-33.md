@@ -126,11 +126,4 @@ If a product is valued for what it says about its owner, a high price is a featu
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Confirm that Luxury Research Journal (Inderscience) is indexed in Scopus/WoS; if not, downgrade it to supporting material
-- [ ] Read Leibenstein (1950) full text for the definition
-- [ ] Veblen (1899), The Theory of the Leisure Class, is a book with no checked ISBN here; add one if cited
-- [ ] Search further for field evidence (e.g. price increases and luxury sales); searches "Veblen effect price increases demand luxury experiment" and "conspicuous consumption Veblen goods upward sloping demand evidence" found none in Tier 1
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

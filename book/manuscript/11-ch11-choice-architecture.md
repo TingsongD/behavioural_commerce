@@ -87,7 +87,7 @@ Brigitte Madrian and Dennis Shea, Quarterly Journal of Economics, 2001[^ch11-3].
 
 ### The ethical line
 
-Defaults can serve people (pension enrolment) or exploit them (pre-ticked paid add-ons). In the EU, pre-ticked boxes for extra payments are not allowed under consumer law (unverified-memory; confirm the legal reference before print). Pre-selected paid extras are a dark-pattern risk.
+Defaults can serve people (pension enrolment) or exploit them (pre-ticked paid add-ons). In the EU, pre-ticked boxes for extra payments are prohibited under the Consumer Rights Directive (Directive 2011/83/EU, Article 22). Pre-selected paid extras are a dark-pattern risk.
 
 ### How sure are we?
 
@@ -124,6 +124,8 @@ Carroll, Choi, Laibson, Madrian & Metrick, Quarterly Journal of Economics, 2009[
 **Blood donation.** Stutzer, Goette & Zehnder, The Economic Journal, 2011[^ch11-13]. Large-scale field experiment asking people to actively consent or dissent. Asking people to make an active decision substantially increased actual donations among those who had not already formed a preference. *Why it matters:* Active choice can raise prosocial behaviour without any default.
 
 **Enhanced active choice.** Keller, Harlam, Loewenstein & Volpp, Journal of Consumer Psychology, 2011[^ch11-14]. Series of studies including two field experiments. Introduced 'enhanced active choice', which requires a choice while highlighting what is lost by the non-preferred option, as an alternative where automatic enrolment is infeasible or unethical. *Why it matters:* A practical middle ground between defaults and doing nothing.
+
+**Active choice in the health record.** Patel et al., Journal of General Internal Medicine, 2017[^ch11-15]. Observational difference-in-differences study across three internal-medicine practices (n = 45,926 patients). Prompting clinicians in the electronic health record to actively 'accept' or 'cancel' an influenza vaccine order raised vaccination order rates by an adjusted 6.6 percentage points relative to control practices. *Why it matters:* Shows the idea in a modern health-system setting.
 
 ### By the numbers
 
@@ -179,11 +181,11 @@ Friction is the effort, time and confusion it takes to get something done. Even 
 
 ### Why it happens
 
-People have limited attention and tend to put off unpleasant tasks. When a step is confusing or effortful, it competes with everything else in life and often loses, even when the payoff is large. Field experiments find that removing paperwork or offering help has much bigger effects than information alone, which points to the hassle itself, not lack of knowledge, as the barrier.[^ch11-15][^ch11-16]
+People have limited attention and tend to put off unpleasant tasks. When a step is confusing or effortful, it competes with everything else in life and often loses, even when the payoff is large. Field experiments find that removing paperwork or offering help has much bigger effects than information alone, which points to the hassle itself, not lack of knowledge, as the barrier.[^ch11-16][^ch11-17]
 
 ### The classic study
 
-Bettinger, Long, Oreopoulos & Sanbonmatsu, Quarterly Journal of Economics, 2012[^ch11-15]. Low-income families getting help with their taxes at H&R Block were randomly offered immediate help completing the US federal student-aid form (FAFSA), plus aid estimates; others got only the information.
+Bettinger, Long, Oreopoulos & Sanbonmatsu, Quarterly Journal of Economics, 2012[^ch11-16]. Low-income families getting help with their taxes at H&R Block were randomly offered immediate help completing the US federal student-aid form (FAFSA), plus aid estimates; others got only the information.
 
 - Help with the form substantially increased aid applications and, ultimately, college attendance.
 - High-school seniors whose parents got the help were 8 percentage points more likely to complete two years of college (from 28% to 36%).
@@ -191,35 +193,35 @@ Bettinger, Long, Oreopoulos & Sanbonmatsu, Quarterly Journal of Economics, 2012[
 
 ### What the research shows
 
-**Food-aid sign-up.** Finkelstein & Notowidigdo, Quarterly Journal of Economics, 2019[^ch11-16]. Randomised field experiment with 30,000 people: information only, information plus application help, or nothing. Within nine months 6% of the control group enrolled, versus 11% with information only and 18% with information plus application assistance. *Why it matters:* Help with the paperwork tripled sign-ups for a benefit people were already entitled to.
+**Food-aid sign-up.** Finkelstein & Notowidigdo, Quarterly Journal of Economics, 2019[^ch11-17]. Randomised field experiment with 30,000 people: information only, information plus application help, or nothing. Within nine months 6% of the control group enrolled, versus 11% with information only and 18% with information plus application assistance. *Why it matters:* Help with the paperwork tripled sign-ups for a benefit people were already entitled to.
 
-**When the benefits office closes.** Deshpande & Li, American Economic Journal: Economic Policy, 2019[^ch11-17]. Natural experiment. Office closures led to a persistent 16 percent decline in disability recipients nearby, hitting people with moderately severe conditions and less education hardest. *Why it matters:* Hassle doesn't just reduce take-up; it changes who gets help.
+**When the benefits office closes.** Deshpande & Li, American Economic Journal: Economic Policy, 2019[^ch11-18]. Natural experiment. Office closures led to a persistent 16 percent decline in disability recipients nearby, hitting people with moderately severe conditions and less education hardest. *Why it matters:* Hassle doesn't just reduce take-up; it changes who gets help.
 
-**Dark patterns at the checkout.** Luguri & Strahilevitz, Journal of Legal Analysis, 2021[^ch11-18]. Two large online experiments. Mild dark patterns more than doubled sign-ups and aggressive ones nearly quadrupled them; obstruction (making 'no' harder) was among the most effective tactics. *Why it matters:* Friction can be used against shoppers too: making the 'no' path harder sells things people don't want.
+**Dark patterns at the checkout.** Luguri & Strahilevitz, Journal of Legal Analysis, 2021[^ch11-19]. Two large online experiments. Mild dark patterns more than doubled sign-ups and aggressive ones nearly quadrupled them; obstruction (making 'no' harder) was among the most effective tactics. *Why it matters:* Friction can be used against shoppers too: making the 'no' path harder sells things people don't want.
 
-**Nudge and sludge meta-analysis.** Luo, Li, Soman & Zhao, Royal Society Open Science, 2023[^ch11-19]. Meta-analysis. Interventions that change effort were more effective than those targeting intrinsic motivation; nudges (reducing friction) and sludges (adding it) had similar effect sizes. The authors caution about possible publication bias. *Why it matters:* Effort is one of the most reliable levers in behaviour change.
+**Nudge and sludge meta-analysis.** Luo, Li, Soman & Zhao, Royal Society Open Science, 2023[^ch11-20]. Meta-analysis. Interventions that change effort were more effective than those targeting intrinsic motivation; nudges (reducing friction) and sludges (adding it) had similar effect sizes. The authors caution about possible publication bias. *Why it matters:* Effort is one of the most reliable levers in behaviour change.
 
 ### By the numbers
 
-- Help completing the student-aid form raised two-year college completion from 28% to 36% for seniors whose parents were helped[^ch11-15]
-- Food-aid enrolment: 6% with no contact, 11% with information, 18% with information plus application help[^ch11-16]
-- Closing a benefits field office cut local disability recipients by 16 percent[^ch11-17]
+- Help completing the student-aid form raised two-year college completion from 28% to 36% for seniors whose parents were helped[^ch11-16]
+- Food-aid enrolment: 6% with no contact, 11% with information, 18% with information plus application help[^ch11-17]
+- Closing a benefits field office cut local disability recipients by 16 percent[^ch11-18]
 
 ### It works best when
 
-- Friction is removed through hands-on assistance rather than information alone[^ch11-15]
-- Needier people face greater optimisation frictions[^ch11-16]
-- Less educated consumers were more susceptible to mild dark patterns[^ch11-18]
+- Friction is removed through hands-on assistance rather than information alone[^ch11-16]
+- Needier people face greater optimisation frictions[^ch11-17]
+- Less educated consumers were more susceptible to mild dark patterns[^ch11-19]
 
 ### It weakens or disappears when
 
-- Information without help: aid estimates alone did not improve college outcomes[^ch11-15]
-- Effort-based effects in published field experiments may be inflated by publication bias[^ch11-19]
+- Information without help: aid estimates alone did not improve college outcomes[^ch11-16]
+- Effort-based effects in published field experiments may be inflated by publication bias[^ch11-20]
 
 ### Myth vs. reality
 
-- **Myth:** People don't claim benefits or finish tasks because they don't care or don't know. **Reality:** Information alone often had little effect; assistance with the actual form or application had large effects.[^ch11-15][^ch11-16]
-- **Myth:** A few extra clicks can't matter for a big decision. **Reality:** In large online experiments, obstruction and other dark patterns more than doubled sign-ups for a dubious service.[^ch11-18]
+- **Myth:** People don't claim benefits or finish tasks because they don't care or don't know. **Reality:** Information alone often had little effect; assistance with the actual form or application had large effects.[^ch11-16][^ch11-17]
+- **Myth:** A few extra clicks can't matter for a big decision. **Reality:** In large online experiments, obstruction and other dark patterns more than doubled sign-ups for a dubious service.[^ch11-19]
 
 ### Where you'll see it
 
@@ -262,11 +264,11 @@ Sludge is excessive or unjustified friction: forms, waits, jargon and confusing 
 
 ### Why it happens
 
-Sludge works through the same limits on attention and willpower that make friction powerful. Some sludge is accidental (outdated websites), some deliberate (making cancellation hard). Conceptual work links it to transaction costs, and a meta-analysis of field experiments found that friction-adding 'sludge' interventions change behaviour about as much as friction-reducing nudges.[^ch11-20][^ch11-19]
+Sludge works through the same limits on attention and willpower that make friction powerful. Some sludge is accidental (outdated websites), some deliberate (making cancellation hard). Conceptual work links it to transaction costs, and a meta-analysis of field experiments found that friction-adding 'sludge' interventions change behaviour about as much as friction-reducing nudges.[^ch11-21][^ch11-20]
 
 ### The classic study
 
-Jamie Luguri & Lior Strahilevitz, Journal of Legal Analysis, 2021[^ch11-18]. Exposed representative samples of American consumers to mild or aggressive dark patterns, including obstruction (making it harder to decline), when offered a dubious paid service.
+Jamie Luguri & Lior Strahilevitz, Journal of Legal Analysis, 2021[^ch11-19]. Exposed representative samples of American consumers to mild or aggressive dark patterns, including obstruction (making it harder to decline), when offered a dubious paid service.
 
 - Mild dark patterns more than doubled sign-ups; aggressive ones made sign-up almost four times as likely.
 - Obstruction, hidden information and trick questions were among the most effective tactics.
@@ -275,29 +277,29 @@ Jamie Luguri & Lior Strahilevitz, Journal of Legal Analysis, 2021[^ch11-18]. Exp
 
 ### What the research shows
 
-**Sludge versus nudge.** Luo, Li, Soman & Zhao, Royal Society Open Science, 2023[^ch11-19]. Meta-analysis. Sludge and nudge interventions had similar effect sizes; interventions targeting effort were more effective than those targeting intrinsic motivation. Possible publication bias means caution. *Why it matters:* Adding hassle is as powerful as removing it.
+**Sludge versus nudge.** Luo, Li, Soman & Zhao, Royal Society Open Science, 2023[^ch11-20]. Meta-analysis. Sludge and nudge interventions had similar effect sizes; interventions targeting effort were more effective than those targeting intrinsic motivation. Possible publication bias means caution. *Why it matters:* Adding hassle is as powerful as removing it.
 
-**Administrative burden in disability benefits.** Deshpande & Li, American Economic Journal: Economic Policy, 2019[^ch11-17]. Natural experiment. Closings led to a persistent 16 percent decline in disability recipients nearby, with congestion at neighbouring offices the main channel. *Why it matters:* A real-world example of sludge screening out people who qualify.
+**Administrative burden in disability benefits.** Deshpande & Li, American Economic Journal: Economic Policy, 2019[^ch11-18]. Natural experiment. Closings led to a persistent 16 percent decline in disability recipients nearby, with congestion at neighbouring offices the main channel. *Why it matters:* A real-world example of sludge screening out people who qualify.
 
-**Who is most vulnerable to sludge?.** Lades, Samahita, Martin, Sunstein & Baekgaard, Behavioural Public Policy, 2025[^ch11-21]. Survey. People reported most vulnerability to outdated websites with broken links, unfriendly staff, jargon-filled documents and hard-to-navigate websites; people with poor mental health reported more vulnerability. *Why it matters:* Sludge hits those with the least spare capacity hardest.
+**Who is most vulnerable to sludge?.** Lades, Samahita, Martin, Sunstein & Baekgaard, Behavioural Public Policy, 2025[^ch11-22]. Survey. People reported most vulnerability to outdated websites with broken links, unfriendly staff, jargon-filled documents and hard-to-navigate websites; people with poor mental health reported more vulnerability. *Why it matters:* Sludge hits those with the least spare capacity hardest.
 
 ### By the numbers
 
-- Mild dark patterns more than doubled sign-ups for a dubious service; aggressive ones made sign-up almost four times as likely[^ch11-18]
-- A meta-analysis of 184 field experiments with over two million participants found sludge and nudge interventions had similar effect sizes[^ch11-19]
+- Mild dark patterns more than doubled sign-ups for a dubious service; aggressive ones made sign-up almost four times as likely[^ch11-19]
+- A meta-analysis of 184 field experiments with over two million participants found sludge and nudge interventions had similar effect sizes[^ch11-20]
 
 ### It works best when
 
-- Consumers are less educated (mild dark patterns)[^ch11-18]
-- People report poor mental health, procrastinate, or lack time and mental energy[^ch11-21]
+- Consumers are less educated (mild dark patterns)[^ch11-19]
+- People report poor mental health, procrastinate, or lack time and mental energy[^ch11-22]
 
 ### It weakens or disappears when
 
-- Aggressive dark patterns generated a powerful consumer backlash, whereas mild ones did not[^ch11-18]
+- Aggressive dark patterns generated a powerful consumer backlash, whereas mild ones did not[^ch11-19]
 
 ### Myth vs. reality
 
-- **Myth:** Sludge is just an idea from a book, not a measured effect. **Reality:** Experiments show obstruction-type dark patterns substantially increase sign-ups, and a meta-analysis of field experiments finds sludge effects comparable to nudges.[^ch11-18][^ch11-19]
+- **Myth:** Sludge is just an idea from a book, not a measured effect. **Reality:** Experiments show obstruction-type dark patterns substantially increase sign-ups, and a meta-analysis of field experiments finds sludge effects comparable to nudges.[^ch11-19][^ch11-20]
 
 ### Where you'll see it
 
@@ -340,43 +342,43 @@ Salience is how much something stands out. Shoppers give more weight to costs an
 
 ### Why it happens
 
-Attention is limited. When a cost isn't on the tag, many shoppers simply don't fully factor it in. Bordalo, Gennaioli and Shleifer's model adds that an attribute grabs attention when it stands out relative to the other options on offer, and consumers then over-weight it.[^ch11-22][^ch11-23]
+Attention is limited. When a cost isn't on the tag, many shoppers simply don't fully factor it in. Bordalo, Gennaioli and Shleifer's model adds that an attribute grabs attention when it stands out relative to the other options on offer, and consumers then over-weight it.[^ch11-23][^ch11-24]
 
 ### The classic study
 
-Raj Chetty, Adam Looney & Kory Kroft, American Economic Review, 2009[^ch11-22]. In a grocery store, posted price tags were changed to show the price including sales tax for some products. The authors also compared alcohol taxes included in shelf prices with taxes added at the register.
+Raj Chetty, Adam Looney & Kory Kroft, American Economic Review, 2009[^ch11-23]. In a grocery store, posted price tags were changed to show the price including sales tax for some products. The authors also compared alcohol taxes included in shelf prices with taxes added at the register.
 
 - Tax-inclusive price tags reduced demand by 8 percent.
 - Increases in taxes included in posted prices reduced alcohol consumption more than increases in taxes applied at the register.
 
 ### What the research shows
 
-**Ticket fees on StubHub.** Blake, Moshary, Sweeney & Tadelis, Marketing Science, 2021[^ch11-24]. Large-scale field experiment. Disclosing fees upfront reduced both the quantity and the quality (price level) of tickets bought. *Why it matters:* Back-loaded fees ('drip pricing') make people buy more and pricier tickets.
+**Ticket fees on StubHub.** Blake, Moshary, Sweeney & Tadelis, Marketing Science, 2021[^ch11-25]. Large-scale field experiment. Disclosing fees upfront reduced both the quantity and the quality (price level) of tickets bought. *Why it matters:* Back-loaded fees ('drip pricing') make people buy more and pricier tickets.
 
-**Online shopping with hidden taxes.** Taubinsky & Rees-Jones, Review of Economic Studies, 2018[^ch11-25]. Experiment with 2,998 consumers varying tax size and salience. Replicated the finding that consumers under-react to non-salient sales taxes, reacting as if taxes were only 25% of their size, with large differences between people; tripling tax rates nearly doubled attention. *Why it matters:* Shows the effect replicates and that it varies a lot between shoppers.
+**Online shopping with hidden taxes.** Taubinsky & Rees-Jones, Review of Economic Studies, 2018[^ch11-26]. Experiment with 2,998 consumers varying tax size and salience. Replicated the finding that consumers under-react to non-salient sales taxes, reacting as if taxes were only 25% of their size, with large differences between people; tripling tax rates nearly doubled attention. *Why it matters:* Shows the effect replicates and that it varies a lot between shoppers.
 
-**Electronic tolls.** Amy Finkelstein, Quarterly Journal of Economics, 2009[^ch11-26]. Panel analysis. Once tolls were paid electronically and drivers became less aware of them, tolls ended up 20 to 40 percent higher than they would otherwise have been, and driving became less sensitive to tolls. *Why it matters:* Less visible costs can drift upward without resistance.
+**Electronic tolls.** Amy Finkelstein, Quarterly Journal of Economics, 2009[^ch11-27]. Panel analysis. Once tolls were paid electronically and drivers became less aware of them, tolls ended up 20 to 40 percent higher than they would otherwise have been, and driving became less sensitive to tolls. *Why it matters:* Less visible costs can drift upward without resistance.
 
 ### By the numbers
 
-- Showing tax-inclusive price tags cut demand by 8 percent in a grocery-store field experiment[^ch11-22]
-- Online shoppers reacted to non-salient sales taxes as if they were only 25% of their size[^ch11-25]
-- Tolls rose 20 to 40 percent higher after switching to electronic collection[^ch11-26]
+- Showing tax-inclusive price tags cut demand by 8 percent in a grocery-store field experiment[^ch11-23]
+- Online shoppers reacted to non-salient sales taxes as if they were only 25% of their size[^ch11-26]
+- Tolls rose 20 to 40 percent higher after switching to electronic collection[^ch11-27]
 
 ### It works best when
 
-- Costs are added at the register or at the end of checkout rather than shown in the posted price[^ch11-22]
-- Fees are revealed late in a purchase flow[^ch11-24]
+- Costs are added at the register or at the end of checkout rather than shown in the posted price[^ch11-23]
+- Fees are revealed late in a purchase flow[^ch11-25]
 
 ### It weakens or disappears when
 
-- Tax rates are large: tripling tax rates nearly doubled consumers' attention to them[^ch11-25]
-- Consumers differ widely: some under-react much more than others[^ch11-25]
+- Tax rates are large: tripling tax rates nearly doubled consumers' attention to them[^ch11-26]
+- Consumers differ widely: some under-react much more than others[^ch11-26]
 
 ### Myth vs. reality
 
-- **Myth:** Rational shoppers always include taxes and fees in their decisions. **Reality:** Field and online experiments show consumers under-react to costs that are not shown in the posted price.[^ch11-22][^ch11-25]
-- **Myth:** Hiding fees only shifts when people pay, not what they buy. **Reality:** On StubHub, upfront fee disclosure reduced both how many tickets people bought and how expensive they were.[^ch11-24]
+- **Myth:** Rational shoppers always include taxes and fees in their decisions. **Reality:** Field and online experiments show consumers under-react to costs that are not shown in the posted price.[^ch11-23][^ch11-26]
+- **Myth:** Hiding fees only shifts when people pay, not what they buy. **Reality:** On StubHub, upfront fee disclosure reduced both how many tickets people bought and how expensive they were.[^ch11-25]
 
 ### Where you'll see it
 
@@ -419,43 +421,43 @@ When options are presented in a list, the ones at the beginning (and sometimes t
 
 ### Why it happens
 
-Looking at options takes effort, so people examine the top of a list first and often stop there. In the Expedia field experiment, rankings worked by lowering search costs for top-ranked hotels: they changed what people clicked on, not what they bought once they had looked. In elections, name-order effects appear among voters with little information or mixed feelings about the candidates.[^ch11-27][^ch11-28]
+Looking at options takes effort, so people examine the top of a list first and often stop there. In the Expedia field experiment, rankings worked by lowering search costs for top-ranked hotels: they changed what people clicked on, not what they bought once they had looked. In elections, name-order effects appear among voters with little information or mixed feelings about the candidates.[^ch11-28][^ch11-29]
 
 ### The classic study
 
-Eran Dayan & Maya Bar-Hillel, Judgment and Decision Making, 2011[^ch11-29]. Two studies, one in the lab and one in a real restaurant, moved the same dishes and drinks to different positions within their menu sections.
+Eran Dayan & Maya Bar-Hillel, Judgment and Decision Making, 2011[^ch11-30]. Two studies, one in the lab and one in a real restaurant, moved the same dishes and drinks to different positions within their menu sections.
 
 - Items at the beginning or end of their category list were up to twice as popular as when placed in the middle.
 
 ### What the research shows
 
-**Expedia's randomised rankings.** Raluca Ursu, Marketing Science, 2018[^ch11-27]. Field experiment with randomised rankings plus a search model. Rankings affected which hotels consumers searched but, once a hotel had been examined, did not affect whether it was booked; the average position effect was worth $1.92, lower than earlier non-experimental estimates. *Why it matters:* Top placement buys attention, not automatic sales.
+**Expedia's randomised rankings.** Raluca Ursu, Marketing Science, 2018[^ch11-28]. Field experiment with randomised rankings plus a search model. Rankings affected which hotels consumers searched but, once a hotel had been examined, did not affect whether it was booked; the average position effect was worth $1.92, lower than earlier non-experimental estimates. *Why it matters:* Top placement buys attention, not automatic sales.
 
-**California ballots.** Pasek, Schneider, Krosnick et al., Public Opinion Quarterly, 2014[^ch11-28]. Quasi-randomised natural experiments. A small primacy effect appeared consistently, larger for lower-visibility offices, in high-turnout years and in races that were not close. *Why it matters:* Order matters most when people know least.
+**California ballots.** Pasek, Schneider, Krosnick et al., Public Opinion Quarterly, 2014[^ch11-29]. Quasi-randomised natural experiments. A small primacy effect appeared consistently, larger for lower-visibility offices, in high-turnout years and in races that were not close. *Why it matters:* Order matters most when people know least.
 
-**Health-insurance shopping.** Dellaert, Johnson, Duncan & Baker, Journal of Marketing, 2024[^ch11-30]. One field study and three experiments. Ordering options best-to-worst combined with partitioning improved insurance choices; when the best options were not at the top, partitioning discouraged search. *Why it matters:* Ordering is a tool that can help consumers, if the ranking is good.
+**Health-insurance shopping.** Dellaert, Johnson, Duncan & Baker, Journal of Marketing, 2024[^ch11-31]. One field study and three experiments. Ordering options best-to-worst combined with partitioning improved insurance choices; when the best options were not at the top, partitioning discouraged search. *Why it matters:* Ordering is a tool that can help consumers, if the ranking is good.
 
-**Food placement review.** Bucher et al., British Journal of Nutrition, 2016[^ch11-31]. Systematic review. Manipulating food product order or proximity can influence food choice, but higher-quality studies are needed. *Why it matters:* Evidence extends beyond menus to cafeterias and shops.
+**Food placement review.** Bucher et al., British Journal of Nutrition, 2016[^ch11-32]. Systematic review. Manipulating food product order or proximity can influence food choice, but higher-quality studies are needed. *Why it matters:* Evidence extends beyond menus to cafeterias and shops.
 
 ### By the numbers
 
-- Menu items placed first or last in their section were up to twice as popular as when placed in the middle[^ch11-29]
-- On Expedia, the causal value of a higher ranking position averaged $1.92[^ch11-27]
+- Menu items placed first or last in their section were up to twice as popular as when placed in the middle[^ch11-30]
+- On Expedia, the causal value of a higher ranking position averaged $1.92[^ch11-28]
 
 ### It works best when
 
-- Decision-makers have little information or feel ambivalent (lower-visibility offices)[^ch11-28]
-- Options are ranked by a good model of what users need, and the set is partitioned[^ch11-30]
+- Decision-makers have little information or feel ambivalent (lower-visibility offices)[^ch11-29]
+- Options are ranked by a good model of what users need, and the set is partitioned[^ch11-31]
 
 ### It weakens or disappears when
 
-- Once consumers have examined an option, its rank no longer affected purchase on Expedia[^ch11-27]
-- Major-party candidates in statewide races: earlier studies challenged order effects there[^ch11-28]
+- Once consumers have examined an option, its rank no longer affected purchase on Expedia[^ch11-28]
+- Major-party candidates in statewide races: earlier studies challenged order effects there[^ch11-29]
 
 ### Myth vs. reality
 
-- **Myth:** Being ranked first makes people buy your product. **Reality:** On Expedia, rankings changed what people looked at but not what they bought after looking.[^ch11-27]
-- **Myth:** Ranking effects are huge. **Reality:** Experimental estimates of the position effect on Expedia were lower than earlier non-experimental estimates.[^ch11-27]
+- **Myth:** Being ranked first makes people buy your product. **Reality:** On Expedia, rankings changed what people looked at but not what they bought after looking.[^ch11-28]
+- **Myth:** Ranking effects are huge. **Reality:** Experimental estimates of the position effect on Expedia were lower than earlier non-experimental estimates.[^ch11-28]
 
 ### Where you'll see it
 
@@ -499,7 +501,7 @@ Give people a list to remember and they recall the first few and the last few it
 
 ### The classic study
 
-Bennet Murdock, Journal of Experimental Psychology, 1962[^ch11-32]. Measured free recall of word lists, plotting how well each word was recalled by its position in the list (the serial position curve).
+Bennet Murdock, Journal of Experimental Psychology, 1962[^ch11-33]. Measured free recall of word lists, plotting how well each word was recalled by its position in the list (the serial position curve).
 
 - Recall showed a steep primacy effect over the first 3 or 4 words.
 - An S-shaped recency effect extended over the last 8 words.
@@ -507,23 +509,25 @@ Bennet Murdock, Journal of Experimental Psychology, 1962[^ch11-32]. Measured fre
 
 ### What the research shows
 
-**The wine-tasting experiment.** Mantonakis, Rodero, Lesschaeve & Hastie, Psychological Science, 2009[^ch11-33]. Large-scale experiment. The first wine tasted had a large advantage in the final choice; participants knowledgeable about wine showed a recency effect in longer sequences. *Why it matters:* Order shapes product preferences, not just memory.
+**The wine-tasting experiment.** Mantonakis, Rodero, Lesschaeve & Hastie, Psychological Science, 2009[^ch11-34]. Large-scale experiment. The first wine tasted had a large advantage in the final choice; participants knowledgeable about wine showed a recency effect in longer sequences. *Why it matters:* Order shapes product preferences, not just memory.
+
+**Song contests and figure skating.** Wändi Bruine de Bruin, Acta Psychologica, 2005[^ch11-35]. Analysis of real competition scores. Ratings increased linearly with serial position under both end-of-sequence judging (Eurovision Song Contest) and step-by-step judging (Eurovision and World/European Figure Skating Contests). *Why it matters:* Shows order effects in expert real-world judgments.
 
 ### By the numbers
 
-- Primacy extended over the first 3 or 4 words in a list; recency over the last 8[^ch11-32]
+- Primacy extended over the first 3 or 4 words in a list; recency over the last 8[^ch11-33]
 
 ### It works best when
 
-- Primacy in choice: the first wine in a tasting sequence had a large advantage[^ch11-33]
+- Primacy in choice: the first wine in a tasting sequence had a large advantage[^ch11-34]
 
 ### It weakens or disappears when
 
-- Recency rather than primacy appeared for wine-knowledgeable participants in longer sequences[^ch11-33]
+- Recency rather than primacy appeared for wine-knowledgeable participants in longer sequences[^ch11-34]
 
 ### Myth vs. reality
 
-- **Myth:** Going first is always best (or always worst). **Reality:** Which end wins depends on the task and the people: in wine tasting the first option dominated overall, but experts showed recency in longer sequences.[^ch11-33]
+- **Myth:** Going first is always best (or always worst). **Reality:** Which end wins depends on the task and the people: in wine tasting the first option dominated overall, but experts showed recency in longer sequences.[^ch11-34]
 
 ### Where you'll see it
 
@@ -561,11 +565,11 @@ People like to spread their money or choices evenly across the categories in fro
 
 ### Why it happens
 
-Fox, Ratner and Lieb argue that people have a general urge to diversify. Faced with categories, a simple rule is to give each one a share. Because the categories themselves are set by the presenter, subtle changes in grouping change the result. The effect is weaker for people with experience or strong preferences of their own.[^ch11-34]
+Fox, Ratner and Lieb argue that people have a general urge to diversify. Faced with categories, a simple rule is to give each one a share. Because the categories themselves are set by the presenter, subtle changes in grouping change the result. The effect is weaker for people with experience or strong preferences of their own.[^ch11-36]
 
 ### The classic study
 
-Craig Fox, Rebecca Ratner & Daniel Lieb, Journal of Experimental Psychology: General, 2005[^ch11-34]. Six studies asked people to allocate money to beneficiaries, consumption experiences to future time periods, or choices from a menu, while varying how the options were grouped.
+Craig Fox, Rebecca Ratner & Daniel Lieb, Journal of Experimental Psychology: General, 2005[^ch11-36]. Six studies asked people to allocate money to beneficiaries, consumption experiences to future time periods, or choices from a menu, while varying how the options were grouped.
 
 - Allocations shifted with the grouping of options in all three kinds of decision.
 - Partition dependence was weaker among people with more relevant experience.
@@ -573,25 +577,25 @@ Craig Fox, Rebecca Ratner & Daniel Lieb, Journal of Experimental Psychology: Gen
 
 ### What the research shows
 
-**Naive diversification in retirement plans.** Benartzi & Thaler, American Economic Review, 2001[^ch11-35]. Analysis of plan data and experiments. Some investors divide contributions evenly across the funds offered (the '1/n strategy'), so the share invested in stocks depends strongly on the share of stock funds in the plan menu. *Why it matters:* The menu, not the investor, ends up setting the stock share.
+**Naive diversification in retirement plans.** Benartzi & Thaler, American Economic Review, 2001[^ch11-37]. Analysis of plan data and experiments. Some investors divide contributions evenly across the funds offered (the '1/n strategy'), so the share invested in stocks depends strongly on the share of stock funds in the plan menu. *Why it matters:* The menu, not the investor, ends up setting the stock share.
 
-**Health-insurance exchanges.** Dellaert, Johnson, Duncan & Baker, Journal of Marketing, 2024[^ch11-30]. One field study and three experiments. Partitioning helped consumers focus on the best plans when the best options were listed first, but discouraged search and hurt choices when they were not. *Why it matters:* Grouping can help shoppers, but only if the ordering inside is right.
+**Health-insurance exchanges.** Dellaert, Johnson, Duncan & Baker, Journal of Marketing, 2024[^ch11-31]. One field study and three experiments. Partitioning helped consumers focus on the best plans when the best options were listed first, but discouraged search and hurt choices when they were not. *Why it matters:* Grouping can help shoppers, but only if the ordering inside is right.
 
-**Replication with financial aid.** Xing et al., PLOS ONE, 2020[^ch11-36]. Two experiments replicating and extending Fox et al. Participants showed clear partition dependence in both experiments, even when shown both possible partitions (a 'high transparency' version). *Why it matters:* Telling people the grouping is arbitrary did not make the effect go away.
+**Replication with financial aid.** Xing et al., PLOS ONE, 2020[^ch11-38]. Two experiments replicating and extending Fox et al. Participants showed clear partition dependence in both experiments, even when shown both possible partitions (a 'high transparency' version). *Why it matters:* Telling people the grouping is arbitrary did not make the effect go away.
 
 ### It works best when
 
-- People lack experience discriminating among the options[^ch11-34]
-- Ordering puts the best options first, in which case partitioning focuses attention on them[^ch11-30]
+- People lack experience discriminating among the options[^ch11-36]
+- Ordering puts the best options first, in which case partitioning focuses attention on them[^ch11-31]
 
 ### It weakens or disappears when
 
-- People have strong or accessible intrinsic preferences[^ch11-34]
-- The best options are not at the top: partitioning then discourages search[^ch11-30]
+- People have strong or accessible intrinsic preferences[^ch11-36]
+- The best options are not at the top: partitioning then discourages search[^ch11-31]
 
 ### Myth vs. reality
 
-- **Myth:** Spreading your choices evenly is always the safe, diversified option. **Reality:** Even splits across a menu make the outcome depend on how the menu was built: in retirement plans the stock share tracked the share of stock funds offered.[^ch11-35]
+- **Myth:** Spreading your choices evenly is always the safe, diversified option. **Reality:** Even splits across a menu make the outcome depend on how the menu was built: in retirement plans the stock share tracked the share of stock funds offered.[^ch11-37]
 
 ### Where you'll see it
 
@@ -629,11 +633,11 @@ Simplification means making information and forms easier to understand: shorter,
 
 ### Why it happens
 
-Low awareness, confusion and the effort of understanding complex documents stop people acting. In an IRS experiment, simplification and making the benefit salient raised claiming, whereas trying to reduce perceived stigma or audit fears did not, suggesting confusion, not stigma, was the main barrier.[^ch11-37]
+Low awareness, confusion and the effort of understanding complex documents stop people acting. In an IRS experiment, simplification and making the benefit salient raised claiming, whereas trying to reduce perceived stigma or audit fears did not, suggesting confusion, not stigma, was the main barrier.[^ch11-39]
 
 ### The classic study
 
-Saurabh Bhargava & Dayanand Manoli, American Economic Review, 2015[^ch11-37]. The IRS sent experimental mailings to 35,050 tax filers who had not claimed the Earned Income Tax Credit despite an initial notice, varying simplicity and content.
+Saurabh Bhargava & Dayanand Manoli, American Economic Review, 2015[^ch11-39]. The IRS sent experimental mailings to 35,050 tax filers who had not claimed the Earned Income Tax Credit despite an initial notice, varying simplicity and content.
 
 - Receiving any mailing, a simplified mailing, and a mailing that made the benefit more salient all led to substantial additional claiming.
 - Attempts to reduce perceived stigma, application costs or audit fears did not.
@@ -641,32 +645,32 @@ Saurabh Bhargava & Dayanand Manoli, American Economic Review, 2015[^ch11-37]. Th
 
 ### What the research shows
 
-**California scholarships.** Linos, Reddy & Rothstein, Behavioural Public Policy, 2024[^ch11-38]. Two large-scale field experiments (N = 265,570). Simplified communication increased scholarship registrations by 9% and belonging messages by 11%, but neither changed whether students ultimately received the scholarship; a simplified letter that also made cost comparisons salient raised enrolment in the lowest net-cost option by 10.4%. *Why it matters:* Simplification moves the first step more reliably than the final outcome.
+**California scholarships.** Linos, Reddy & Rothstein, Behavioural Public Policy, 2024[^ch11-40]. Two large-scale field experiments (N = 265,570). Simplified communication increased scholarship registrations by 9% and belonging messages by 11%, but neither changed whether students ultimately received the scholarship; a simplified letter that also made cost comparisons salient raised enrolment in the lowest net-cost option by 10.4%. *Why it matters:* Simplification moves the first step more reliably than the final outcome.
 
-**When letters don't work.** Linos, Prohofsky, Ramesh, Rothstein & Unrath, American Economic Journal: Economic Policy, 2022[^ch11-39]. Six pre-registered large-scale field experiments (N = 1 million). Varying content, design, messenger and mode of messages produced no evidence of any effect on filing or claiming the EITC. *Why it matters:* Simplified outreach cannot overcome every barrier, especially for people outside the system.
+**When letters don't work.** Linos, Prohofsky, Ramesh, Rothstein & Unrath, American Economic Journal: Economic Policy, 2022[^ch11-41]. Six pre-registered large-scale field experiments (N = 1 million). Varying content, design, messenger and mode of messages produced no evidence of any effect on filing or claiming the EITC. *Why it matters:* Simplified outreach cannot overcome every barrier, especially for people outside the system.
 
-**Systematic review of take-up nudges.** Daigneault et al., Journal of Policy Analysis and Management, 2025[^ch11-40]. Systematic review (no meta-analysis because of heterogeneity). Most studies reported positive effects on take-up but not on applications; providing and framing information, and providing assistance, stood out. *Why it matters:* Puts single studies in context.
+**Systematic review of take-up nudges.** Daigneault et al., Journal of Policy Analysis and Management, 2025[^ch11-42]. Systematic review (no meta-analysis because of heterogeneity). Most studies reported positive effects on take-up but not on applications; providing and framing information, and providing assistance, stood out. *Why it matters:* Puts single studies in context.
 
 ### By the numbers
 
-- An IRS field experiment mailed 35,050 tax filers who had missed a benefit; simplified and more salient letters led to substantial additional claiming[^ch11-37]
-- Simplifying scholarship communication raised registrations by 9% across experiments with 265,570 students, but did not change scholarship receipt[^ch11-38]
-- Six pre-registered experiments with 1 million households found no evidence that behaviourally designed letters increased EITC claims among non-filers[^ch11-39]
+- An IRS field experiment mailed 35,050 tax filers who had missed a benefit; simplified and more salient letters led to substantial additional claiming[^ch11-39]
+- Simplifying scholarship communication raised registrations by 9% across experiments with 265,570 students, but did not change scholarship receipt[^ch11-40]
+- Six pre-registered experiments with 1 million households found no evidence that behaviourally designed letters increased EITC claims among non-filers[^ch11-41]
 
 ### It works best when
 
-- People are already in the system (tax filers who missed a credit)[^ch11-37]
-- Simplification is combined with salient cost comparisons[^ch11-38]
+- People are already in the system (tax filers who missed a credit)[^ch11-39]
+- Simplification is combined with salient cost comparisons[^ch11-40]
 
 ### It weakens or disappears when
 
-- Target households do not file tax returns at all[^ch11-39]
-- The outcome is the final step (receiving aid) rather than registration[^ch11-38]
-- Messages target stigma or perceived audit risk[^ch11-37]
+- Target households do not file tax returns at all[^ch11-41]
+- The outcome is the final step (receiving aid) rather than registration[^ch11-40]
+- Messages target stigma or perceived audit risk[^ch11-39]
 
 ### Myth vs. reality
 
-- **Myth:** A better-designed letter can fix low take-up. **Reality:** Six pre-registered experiments with 1 million households found no effect of behaviourally designed letters on EITC claiming among non-filers.[^ch11-39]
+- **Myth:** A better-designed letter can fix low take-up. **Reality:** Six pre-registered experiments with 1 million households found no effect of behaviourally designed letters on EITC claiming among non-filers.[^ch11-41]
 
 ### Where you'll see it
 
@@ -703,11 +707,11 @@ Short-term memory holds only a few items at a time. People get around this by gr
 
 ### Why it happens
 
-Miller (1956) observed that immediate memory is severely limited and that people stretch this bottleneck by organising input into chunks. Cowan (2001) reviewed later evidence and concluded the true limit is smaller than Miller's famous 'seven': around four chunks, when people can't use rehearsal or prior knowledge to build bigger chunks.[^ch11-41][^ch11-42]
+Miller (1956) observed that immediate memory is severely limited and that people stretch this bottleneck by organising input into chunks. Cowan (2001) reviewed later evidence and concluded the true limit is smaller than Miller's famous 'seven': around four chunks, when people can't use rehearsal or prior knowledge to build bigger chunks.[^ch11-43][^ch11-44]
 
 ### The classic study
 
-George Miller, Psychological Review, 1956[^ch11-41]. A review of experiments on absolute judgment and immediate memory, framed with information theory.
+George Miller, Psychological Review, 1956[^ch11-43]. A review of experiments on absolute judgment and immediate memory, framed with information theory.
 
 - The span of absolute judgment and of immediate memory impose severe limits on how much information people can take in.
 - People stretch the bottleneck by recoding input into chunks.
@@ -715,28 +719,28 @@ George Miller, Psychological Review, 1956[^ch11-41]. A review of experiments on 
 
 ### What the research shows
 
-**It's four, not seven.** Nelson Cowan, Behavioral and Brain Sciences, 2001[^ch11-42]. Target review article. A wide range of data suggest a central short-term memory limit of about four chunks; Miller's seven was a rough estimate and rhetorical device. *Why it matters:* The real limit is smaller than most people think.
+**It's four, not seven.** Nelson Cowan, Behavioral and Brain Sciences, 2001[^ch11-44]. Target review article. A wide range of data suggest a central short-term memory limit of about four chunks; Miller's seven was a rough estimate and rhetorical device. *Why it matters:* The real limit is smaller than most people think.
 
-**Do progress bars help?.** Villar, Callegaro & Yang, Social Science Computer Review, 2013[^ch11-43]. Meta-analysis. A constant progress indicator did not significantly reduce drop-offs; fast-to-slow indicators reduced drop-offs, slow-to-fast ones increased them, and with small incentives a constant indicator increased drop-offs. *Why it matters:* Breaking a task into visible steps is not automatically helpful.
+**Do progress bars help?.** Villar, Callegaro & Yang, Social Science Computer Review, 2013[^ch11-45]. Meta-analysis. A constant progress indicator did not significantly reduce drop-offs; fast-to-slow indicators reduced drop-offs, slow-to-fast ones increased them, and with small incentives a constant indicator increased drop-offs. *Why it matters:* Breaking a task into visible steps is not automatically helpful.
 
 ### By the numbers
 
-- Short-term memory holds about four chunks, not seven[^ch11-42]
-- Across 32 randomised experiments, a constant progress bar did not significantly reduce survey drop-offs[^ch11-43]
+- Short-term memory holds about four chunks, not seven[^ch11-44]
+- Across 32 randomised experiments, a constant progress bar did not significantly reduce survey drop-offs[^ch11-45]
 
 ### It works best when
 
-- Information can be organised into meaningful units (recoding)[^ch11-41]
+- Information can be organised into meaningful units (recoding)[^ch11-43]
 
 ### It weakens or disappears when
 
-- Rehearsal and long-term knowledge cannot be used to build larger chunks: the limit then shows as about four items[^ch11-42]
-- Progress indicators that move slowly at the start increased drop-offs[^ch11-43]
+- Rehearsal and long-term knowledge cannot be used to build larger chunks: the limit then shows as about four items[^ch11-44]
+- Progress indicators that move slowly at the start increased drop-offs[^ch11-45]
 
 ### Myth vs. reality
 
-- **Myth:** People can hold 'seven plus or minus two' items in mind. **Reality:** Later evidence points to a limit of about four chunks; Miller's seven was a rough estimate.[^ch11-42]
-- **Myth:** Showing a progress bar keeps people from abandoning a multi-step form. **Reality:** A meta-analysis of 32 web-survey experiments found constant progress indicators did not significantly reduce drop-offs.[^ch11-43]
+- **Myth:** People can hold 'seven plus or minus two' items in mind. **Reality:** Later evidence points to a limit of about four chunks; Miller's seven was a rough estimate.[^ch11-44]
+- **Myth:** Showing a progress bar keeps people from abandoning a multi-step form. **Reality:** A meta-analysis of 32 web-survey experiments found constant progress indicators did not significantly reduce drop-offs.[^ch11-45]
 
 ### Where you'll see it
 
@@ -774,11 +778,11 @@ A reminder is a message that arrives near the moment of action and points to som
 
 ### Why it happens
 
-Attention is limited, so future plans compete with everyday demands and get forgotten. Karlan and colleagues model undersaving as limited attention to upcoming expenses, which reminders correct. Messages tied to the person's own goals work better than generic ones.[^ch11-44]
+Attention is limited, so future plans compete with everyday demands and get forgotten. Karlan and colleagues model undersaving as limited attention to upcoming expenses, which reminders correct. Messages tied to the person's own goals work better than generic ones.[^ch11-46]
 
 ### The classic study
 
-Karlan, McConnell, Mullainathan & Zinman, Management Science, 2016[^ch11-44]. Field experiments with three banks sent reminder messages to clients who had recently opened commitment savings accounts.
+Karlan, McConnell, Mullainathan & Zinman, Management Science, 2016[^ch11-46]. Field experiments with three banks sent reminder messages to clients who had recently opened commitment savings accounts.
 
 - Reminders increased the share of clients reaching their savings goals.
 - Messages mentioning both the savings goal and the financial incentive were especially effective.
@@ -786,34 +790,34 @@ Karlan, McConnell, Mullainathan & Zinman, Management Science, 2016[^ch11-44]. Fi
 
 ### What the research shows
 
-**Flu-shot text megastudy.** Milkman et al., PNAS, 2021[^ch11-45]. Field experiment (N = 47,306) testing 19 text-message nudges. Texts sent before a primary-care visit boosted vaccination rates by an average of 5%; the best message reminded patients twice that a flu shot was reserved for them. *Why it matters:* Simple reminders work at scale in health.
+**Flu-shot text megastudy.** Milkman et al., PNAS, 2021[^ch11-47]. Field experiment (N = 47,306) testing 19 text-message nudges. Texts sent before a primary-care visit boosted vaccination rates by an average of 5%; the best message reminded patients twice that a flu shot was reserved for them. *Why it matters:* Simple reminders work at scale in health.
 
-**Health-insurance deadline.** Domurat, Menashe & Yin, American Economic Review, 2021[^ch11-46]. Field experiment with letters to 87,000 households. Reminders about the enrolment deadline raised enrolment by 1.3 percentage points (16 percent). *Why it matters:* Small absolute effects can still matter for large populations.
+**Health-insurance deadline.** Domurat, Menashe & Yin, American Economic Review, 2021[^ch11-48]. Field experiment with letters to 87,000 households. Reminders about the enrolment deadline raised enrolment by 1.3 percentage points (16 percent). *Why it matters:* Small absolute effects can still matter for large populations.
 
-**Abandoned online carts.** Luo, Wang, Wu & Moriguchi, Manufacturing & Service Operations Management, 2025[^ch11-47]. Field experiment. Simple product reminders did not significantly increase purchases, whereas retargeting with free-shipping or free-return offers did. *Why it matters:* In shopping, a bare reminder may not be enough.
+**Abandoned online carts.** Luo, Wang, Wu & Moriguchi, Manufacturing & Service Operations Management, 2025[^ch11-49]. Field experiment. Simple product reminders did not significantly increase purchases, whereas retargeting with free-shipping or free-return offers did. *Why it matters:* In shopping, a bare reminder may not be enough.
 
-**Text reminders for childhood vaccination.** Mekonnen et al., Systematic Reviews, 2019[^ch11-48]. Systematic review and meta-analysis. Pooled evidence on text-message reminders for routine childhood vaccination; the Harbord test found no evidence of publication bias. *Why it matters:* Shows reminder effects in health are not just a product of selective publication.
+**Text reminders for childhood vaccination.** Mekonnen et al., Systematic Reviews, 2019[^ch11-50]. Systematic review and meta-analysis. Pooled evidence on text-message reminders for routine childhood vaccination; the Harbord test found no evidence of publication bias. *Why it matters:* Shows reminder effects in health are not just a product of selective publication.
 
 ### By the numbers
 
-- Text reminders before a doctor's visit raised flu vaccination by an average of 5% across 47,306 patients[^ch11-45]
-- Deadline reminders raised health-insurance enrolment by 1.3 percentage points (16 percent)[^ch11-46]
+- Text reminders before a doctor's visit raised flu vaccination by an average of 5% across 47,306 patients[^ch11-47]
+- Deadline reminders raised health-insurance enrolment by 1.3 percentage points (16 percent)[^ch11-48]
 
 ### It works best when
 
-- Messages mention the person's own goal and the financial incentive[^ch11-44]
-- The message frames the action as already reserved for the person and comes from an expected source[^ch11-45]
+- Messages mention the person's own goal and the financial incentive[^ch11-46]
+- The message frames the action as already reserved for the person and comes from an expected source[^ch11-47]
 
 ### It weakens or disappears when
 
-- Additional late reminders: no additive effect[^ch11-44]
-- Generic product reminders to online shoppers who abandoned a cart[^ch11-47]
-- Surprising, casual or interactive messages performed worse[^ch11-45]
+- Additional late reminders: no additive effect[^ch11-46]
+- Generic product reminders to online shoppers who abandoned a cart[^ch11-49]
+- Surprising, casual or interactive messages performed worse[^ch11-47]
 
 ### Myth vs. reality
 
-- **Myth:** Cart-abandonment reminders recover lots of sales. **Reality:** In a field experiment, simple product reminders did not significantly increase purchases; offers addressing risk (free returns, free shipping) did.[^ch11-47]
-- **Myth:** More reminders are always better. **Reality:** Additional late reminders had no additive effect on savings.[^ch11-44]
+- **Myth:** Cart-abandonment reminders recover lots of sales. **Reality:** In a field experiment, simple product reminders did not significantly increase purchases; offers addressing risk (free returns, free shipping) did.[^ch11-49]
+- **Myth:** More reminders are always better. **Reality:** Additional late reminders had no additive effect on savings.[^ch11-46]
 
 ### Where you'll see it
 
@@ -852,11 +856,11 @@ An implementation intention is a specific plan linking a situation to an action:
 
 ### Why it happens
 
-Specifying the moment of action in advance means the situation itself triggers the behaviour, so people don't need to remember or decide again later. A large meta-analysis found plans work best in a contingent if-then format, when people are motivated and when they rehearse the plan.[^ch11-49]
+Specifying the moment of action in advance means the situation itself triggers the behaviour, so people don't need to remember or decide again later. A large meta-analysis found plans work best in a contingent if-then format, when people are motivated and when they rehearse the plan.[^ch11-51]
 
 ### The classic study
 
-Milkman, Beshears, Choi, Laibson & Madrian, PNAS, 2011[^ch11-50]. Employees of a large firm received reminder mailings about free on-site flu-vaccination clinics; randomly chosen employees' mailings also prompted them to write down the date, or the date and time, they planned to be vaccinated.
+Milkman, Beshears, Choi, Laibson & Madrian, PNAS, 2011[^ch11-52]. Employees of a large firm received reminder mailings about free on-site flu-vaccination clinics; randomly chosen employees' mailings also prompted them to write down the date, or the date and time, they planned to be vaccinated.
 
 - Vaccination was 33.1% in the control group.
 - Writing down just a date raised vaccination by 1.5 percentage points (not statistically significant).
@@ -864,29 +868,29 @@ Milkman, Beshears, Choi, Laibson & Madrian, PNAS, 2011[^ch11-50]. Employees of a
 
 ### What the research shows
 
-**642 tests of if-then plans.** Sheeran, Listrom & Gollwitzer, European Review of Social Psychology, 2025[^ch11-49]. Meta-analysis. Implementation intentions were effective across outcomes (d from .27 to .66), with larger effects for contingent if-then plans, motivated participants and rehearsed plans. *Why it matters:* The largest synthesis to date.
+**642 tests of if-then plans.** Sheeran, Listrom & Gollwitzer, European Review of Social Psychology, 2025[^ch11-51]. Meta-analysis. Implementation intentions were effective across outcomes (d from .27 to .66), with larger effects for contingent if-then plans, motivated participants and rehearsed plans. *Why it matters:* The largest synthesis to date.
 
-**Text-message megastudy.** Milkman et al., PNAS, 2021[^ch11-45]. Field experiment (N = 47,306) testing 19 text nudges. Texts boosted vaccination by an average of 5%; the best performers framed the shot as already reserved for the patient rather than relying on elaborate planning content. *Why it matters:* At scale, simple reminders can matter as much as planning prompts.
+**Text-message megastudy.** Milkman et al., PNAS, 2021[^ch11-47]. Field experiment (N = 47,306) testing 19 text nudges. Texts boosted vaccination by an average of 5%; the best performers framed the shot as already reserved for the patient rather than relying on elaborate planning content. *Why it matters:* At scale, simple reminders can matter as much as planning prompts.
 
 ### By the numbers
 
-- Prompting employees to write down the date and time of their flu shot raised vaccination by 4.2 percentage points from a 33.1% baseline[^ch11-50]
-- Across 642 tests, if-then planning improved outcomes with effects from d = .27 to .66[^ch11-49]
+- Prompting employees to write down the date and time of their flu shot raised vaccination by 4.2 percentage points from a 33.1% baseline[^ch11-52]
+- Across 642 tests, if-then planning improved outcomes with effects from d = .27 to .66[^ch11-51]
 
 ### It works best when
 
-- Plans use an if-then format[^ch11-49]
-- People are highly motivated to pursue the goal[^ch11-49]
-- Plans are rehearsed[^ch11-49]
-- The plan specifies both date and time, not just a date[^ch11-50]
+- Plans use an if-then format[^ch11-51]
+- People are highly motivated to pursue the goal[^ch11-51]
+- Plans are rehearsed[^ch11-51]
+- The plan specifies both date and time, not just a date[^ch11-52]
 
 ### It weakens or disappears when
 
-- Only a date is specified: the effect was not statistically significant[^ch11-50]
+- Only a date is specified: the effect was not statistically significant[^ch11-52]
 
 ### Myth vs. reality
 
-- **Myth:** Any kind of planning helps. **Reality:** In the flu-shot field experiment, writing down only a date had no significant effect; date plus time did.[^ch11-50]
+- **Myth:** Any kind of planning helps. **Reality:** In the flu-shot field experiment, writing down only a date had no significant effect; date plus time did.[^ch11-52]
 
 ### Where you'll see it
 
@@ -923,43 +927,43 @@ A commitment device is something you choose now that makes it harder or costlier
 
 ### Why it happens
 
-People who know they tend to favour the present over the future can rationally choose to bind themselves. In a Philippine bank study, women whose survey answers suggested a preference for commitment were more likely to open a locked savings account. But people who only partly understand their self-control problems may choose commitments that are too weak to work.[^ch11-51][^ch11-52]
+People who know they tend to favour the present over the future can rationally choose to bind themselves. In a Philippine bank study, women whose survey answers suggested a preference for commitment were more likely to open a locked savings account. But people who only partly understand their self-control problems may choose commitments that are too weak to work.[^ch11-53][^ch11-54]
 
 ### The classic study
 
-Ashraf, Karlan & Yin, Quarterly Journal of Economics, 2006[^ch11-51]. Designed a commitment savings product for a Philippine bank, restricting access to savings, and offered it to a randomly chosen subset of 710 clients out of 1,777 surveyed.
+Ashraf, Karlan & Yin, Quarterly Journal of Economics, 2006[^ch11-53]. Designed a commitment savings product for a Philippine bank, restricting access to savings, and offered it to a randomly chosen subset of 710 clients out of 1,777 surveyed.
 
 - 202 clients (28.4 percent) accepted and opened the account.
 - After twelve months, average savings balances rose by 81 percentage points in the treatment group relative to the control group.
 
 ### What the research shows
 
-**Betting on quitting smoking.** Giné, Karlan & Zinman, American Economic Journal: Applied Economics, 2010[^ch11-53]. Randomised field experiment offering a deposit contract forfeited if a nicotine test was failed. 11 percent of smokers offered the product took it up, and those offered it were 3 percentage points more likely to pass the six-month test, with effects persisting in surprise tests at 12 months. *Why it matters:* Commitment can change health behaviour, but few people sign up.
+**Betting on quitting smoking.** Giné, Karlan & Zinman, American Economic Journal: Applied Economics, 2010[^ch11-55]. Randomised field experiment offering a deposit contract forfeited if a nicotine test was failed. 11 percent of smokers offered the product took it up, and those offered it were 3 percentage points more likely to pass the six-month test, with effects persisting in surprise tests at 12 months. *Why it matters:* Commitment can change health behaviour, but few people sign up.
 
-**When commitment fails.** Anett John, Management Science, 2020[^ch11-52]. Field experiment offering a self-designed installment-savings commitment account. Average savings rose a lot, but 55% of clients defaulted on their own plan and lost money, apparently because they chose penalties too low to overcome their self-control problems. *Why it matters:* Commitment products can harm the people who most need them.
+**When commitment fails.** Anett John, Management Science, 2020[^ch11-54]. Field experiment offering a self-designed installment-savings commitment account. Average savings rose a lot, but 55% of clients defaulted on their own plan and lost money, apparently because they chose penalties too low to overcome their self-control problems. *Why it matters:* Commitment products can harm the people who most need them.
 
-**A famous deadline study fails to replicate.** Hyndman & Bisin, Psychological Science, 2026[^ch11-54]. Replication of Study 2 of Ariely & Wertenbroch (2002). Changing deadlines had a negligible effect on performance, and evenly spaced external deadlines did not stand out; the original article has since been retracted. *Why it matters:* A well-known classroom example of self-imposed deadlines should no longer be cited as evidence.
+**A famous deadline study fails to replicate.** Hyndman & Bisin, Psychological Science, 2026[^ch11-56]. Replication of Study 2 of Ariely & Wertenbroch (2002). Changing deadlines had a negligible effect on performance, and evenly spaced external deadlines did not stand out; the original article has since been retracted. *Why it matters:* A well-known classroom example of self-imposed deadlines should no longer be cited as evidence.
 
 ### By the numbers
 
-- A Philippine commitment savings account raised average savings balances by 81 percentage points after a year[^ch11-51]
-- Only 28.4 percent of clients offered the commitment account opened one[^ch11-51]
-- In another field experiment, 55% of clients defaulted on the commitment plans they chose and lost money[^ch11-52]
+- A Philippine commitment savings account raised average savings balances by 81 percentage points after a year[^ch11-53]
+- Only 28.4 percent of clients offered the commitment account opened one[^ch11-53]
+- In another field experiment, 55% of clients defaulted on the commitment plans they chose and lost money[^ch11-54]
 
 ### It works best when
 
-- People are aware of their present bias (women with lower discounting of the future relative to the present were more likely to take up)[^ch11-51]
+- People are aware of their present bias (women with lower discounting of the future relative to the present were more likely to take up)[^ch11-53]
 
 ### It weakens or disappears when
 
-- People choose penalties too weak to overcome their temptation[^ch11-52]
-- Take-up is voluntary: most people decline (11 percent take-up for the smoking contract)[^ch11-53]
-- Self-imposed deadlines for coursework: a replication found negligible effects[^ch11-54]
+- People choose penalties too weak to overcome their temptation[^ch11-54]
+- Take-up is voluntary: most people decline (11 percent take-up for the smoking contract)[^ch11-55]
+- Self-imposed deadlines for coursework: a replication found negligible effects[^ch11-56]
 
 ### Myth vs. reality
 
-- **Myth:** Self-imposed deadlines reliably beat procrastination (the Ariely & Wertenbroch study). **Reality:** That article has been retracted, and a replication of its Study 2 found negligible effects of deadline changes on performance.[^ch11-55][^ch11-54]
-- **Myth:** Commitment devices only help. **Reality:** In one field experiment, 55% of clients defaulted on the commitments they chose and lost money.[^ch11-52]
+- **Myth:** Self-imposed deadlines reliably beat procrastination (the Ariely & Wertenbroch study). **Reality:** That article has been retracted, and a replication of its Study 2 found negligible effects of deadline changes on performance.[^ch11-57][^ch11-56]
+- **Myth:** Commitment devices only help. **Reality:** In one field experiment, 55% of clients defaulted on the commitments they chose and lost money.[^ch11-54]
 
 ### Where you'll see it
 
@@ -1003,11 +1007,11 @@ Temptation bundling means only allowing yourself something you crave (a 'want') 
 
 ### Why it happens
 
-We overweight what feels good now. Chores with delayed payoffs lose to immediate pleasures. Bundling borrows the pull of the pleasure to get the chore done, and reduces guilt about the indulgence.[^ch11-56][^ch11-57]
+We overweight what feels good now. Chores with delayed payoffs lose to immediate pleasures. Bundling borrows the pull of the pleasure to get the chore done, and reduces guilt about the indulgence.[^ch11-58][^ch11-59]
 
 ### The classic study
 
-Katherine Milkman, Julia Minson & Kevin Volpp, Management Science, 2014[^ch11-56]. Gym-goers were randomly assigned to have tempting audiobooks available only at the gym, to be encouraged to restrict their audiobooks to the gym, or to a control group.
+Katherine Milkman, Julia Minson & Kevin Volpp, Management Science, 2014[^ch11-58]. Gym-goers were randomly assigned to have tempting audiobooks available only at the gym, to be encouraged to restrict their audiobooks to the gym, or to a control group.
 
 - Initially, the full treatment group visited the gym 51% more often and the encouragement group 29% more often than controls.
 - The effects declined over time, especially after Thanksgiving.
@@ -1015,26 +1019,28 @@ Katherine Milkman, Julia Minson & Kevin Volpp, Management Science, 2014[^ch11-56
 
 ### What the research shows
 
-**Teaching the idea at scale.** Kirgios, Mandel, Park, Milkman, Gromet, Kay & Duckworth, Organizational Behavior and Human Decision Processes, 2020[^ch11-57]. Field experiment (N = 6,792). Giving audiobooks plus encouragement to temptation bundle increased weekly workout likelihood by 10–14% during and up to seventeen weeks after the programme; encouragement added only a modest effect beyond giving the audiobook alone. *Why it matters:* Works at scale, but much of the effect comes simply from having something enjoyable to listen to.
+**Teaching the idea at scale.** Kirgios, Mandel, Park, Milkman, Gromet, Kay & Duckworth, Organizational Behavior and Human Decision Processes, 2020[^ch11-59]. Field experiment (N = 6,792). Giving audiobooks plus encouragement to temptation bundle increased weekly workout likelihood by 10–14% during and up to seventeen weeks after the programme; encouragement added only a modest effect beyond giving the audiobook alone. *Why it matters:* Works at scale, but much of the effect comes simply from having something enjoyable to listen to.
+
+**The gym megastudy.** Milkman et al., Nature, 2021[^ch11-60]. Field megastudy testing 54 four-week digital interventions among 61,293 fitness-chain members. 45% of tested interventions significantly increased weekly gym visits (by 9% to 27%), led by microrewards for returning after a missed workout; 8% produced measurable post-intervention carry-over. *Why it matters:* Shows how such ideas compare head to head.
 
 ### By the numbers
 
-- Gym-only access to tempting audiobooks initially raised gym visits by 51%[^ch11-56]
-- 61% of participants later paid to keep gym-only access to tempting audiobooks[^ch11-56]
-- Audiobooks plus temptation-bundling encouragement raised the chance of a weekly workout by 10–14% in a field experiment with 6,792 people[^ch11-57]
+- Gym-only access to tempting audiobooks initially raised gym visits by 51%[^ch11-58]
+- 61% of participants later paid to keep gym-only access to tempting audiobooks[^ch11-58]
+- Audiobooks plus temptation-bundling encouragement raised the chance of a weekly workout by 10–14% in a field experiment with 6,792 people[^ch11-59]
 
 ### It works best when
 
-- The treat is truly restricted to the 'should' activity (full treatment beat encouragement only)[^ch11-56]
+- The treat is truly restricted to the 'should' activity (full treatment beat encouragement only)[^ch11-58]
 
 ### It weakens or disappears when
 
-- Over time, and especially after holiday disruptions, effects declined[^ch11-56]
-- Encouragement is added on top of simply providing the treat: the extra benefit was modest[^ch11-57]
+- Over time, and especially after holiday disruptions, effects declined[^ch11-58]
+- Encouragement is added on top of simply providing the treat: the extra benefit was modest[^ch11-59]
 
 ### Myth vs. reality
 
-- **Myth:** Temptation bundling creates a permanent habit. **Reality:** Effects declined over time in the original study.[^ch11-56]
+- **Myth:** Temptation bundling creates a permanent habit. **Reality:** Effects declined over time in the original study.[^ch11-58]
 
 ### Where you'll see it
 
@@ -1071,11 +1077,11 @@ Feedback is information about your own past behaviour: your energy bill broken d
 
 ### Why it happens
 
-Feedback makes invisible behaviour visible and draws attention to it. Kluger and DeNisi's theory says feedback works best when it focuses attention on the task and how to do it, and worse when it shifts attention to the self (for example, 'how good am I?').[^ch11-58]
+Feedback makes invisible behaviour visible and draws attention to it. Kluger and DeNisi's theory says feedback works best when it focuses attention on the task and how to do it, and worse when it shifts attention to the self (for example, 'how good am I?').[^ch11-61]
 
 ### The classic study
 
-Avraham Kluger & Angelo DeNisi, Psychological Bulletin, 1996[^ch11-58]. A historical review and meta-analysis of 607 effect sizes (23,663 observations) on feedback interventions and performance.
+Avraham Kluger & Angelo DeNisi, Psychological Bulletin, 1996[^ch11-61]. A historical review and meta-analysis of 607 effect sizes (23,663 observations) on feedback interventions and performance.
 
 - Feedback improved performance on average (d = .41).
 - Over one-third of feedback interventions decreased performance.
@@ -1083,33 +1089,33 @@ Avraham Kluger & Angelo DeNisi, Psychological Bulletin, 1996[^ch11-58]. A histor
 
 ### What the research shows
 
-**Energy feedback meta-analysis.** Karlin, Zinger & Ford, Psychological Bulletin, 2015[^ch11-59]. Meta-analysis. Feedback reduced energy use overall (r = .071) with wide variation (r from −.080 to .480), moderated by frequency, medium, comparison message, duration and combination with goals or incentives. *Why it matters:* Small average effect, big variation.
+**Energy feedback meta-analysis.** Karlin, Zinger & Ford, Psychological Bulletin, 2015[^ch11-62]. Meta-analysis. Feedback reduced energy use overall (r = .071) with wide variation (r from −.080 to .480), moderated by frequency, medium, comparison message, duration and combination with goals or incentives. *Why it matters:* Small average effect, big variation.
 
-**Opower home energy reports.** Allcott & Rogers, American Economic Review, 2014[^ch11-60]. Long-running randomised programme. Reports produced 'action and backsliding' cycles that faded over time; when reports stopped after two years, effects decayed at only 10–20 percent per year, and people kept responding to repeated reports. *Why it matters:* Feedback can create lasting habits if repeated.
+**Opower home energy reports.** Allcott & Rogers, American Economic Review, 2014[^ch11-63]. Long-running randomised programme. Reports produced 'action and backsliding' cycles that faded over time; when reports stopped after two years, effects decayed at only 10–20 percent per year, and people kept responding to repeated reports. *Why it matters:* Feedback can create lasting habits if repeated.
 
-**Do early results generalise?.** Hunt Allcott, Quarterly Journal of Economics, 2015[^ch11-61]. Analysis of site selection bias. Predictions from the first 10 sites substantially overstated efficacy in the next 101, because early adopters were more responsive. *Why it matters:* Early success stories can oversell how well a programme scales.
+**Do early results generalise?.** Hunt Allcott, Quarterly Journal of Economics, 2015[^ch11-64]. Analysis of site selection bias. Predictions from the first 10 sites substantially overstated efficacy in the next 101, because early adopters were more responsive. *Why it matters:* Early success stories can oversell how well a programme scales.
 
 ### By the numbers
 
-- Across 607 effect sizes, feedback improved performance on average (d = .41), but over a third of feedback interventions made performance worse[^ch11-58]
-- Opower energy reports reached more than six million households; after reports stopped, effects decayed at only 10–20 percent per year[^ch11-60]
-- Results from the first 10 Opower sites overstated efficacy in the next 101[^ch11-61]
+- Across 607 effect sizes, feedback improved performance on average (d = .41), but over a third of feedback interventions made performance worse[^ch11-61]
+- Opower energy reports reached more than six million households; after reports stopped, effects decayed at only 10–20 percent per year[^ch11-63]
+- Results from the first 10 Opower sites overstated efficacy in the next 101[^ch11-64]
 
 ### It works best when
 
-- Feedback focuses attention on the task rather than the self[^ch11-58]
-- Energy feedback varies with frequency, medium, comparison message, duration and combination with goals or incentives[^ch11-59]
-- Feedback is repeated over time[^ch11-60]
+- Feedback focuses attention on the task rather than the self[^ch11-61]
+- Energy feedback varies with frequency, medium, comparison message, duration and combination with goals or incentives[^ch11-62]
+- Feedback is repeated over time[^ch11-63]
 
 ### It weakens or disappears when
 
-- Feedback directs attention to the self[^ch11-58]
-- Programmes scale beyond early, more responsive sites[^ch11-61]
+- Feedback directs attention to the self[^ch11-61]
+- Programmes scale beyond early, more responsive sites[^ch11-64]
 
 ### Myth vs. reality
 
-- **Myth:** Feedback always helps. **Reality:** Over a third of feedback interventions decreased performance in a large meta-analysis.[^ch11-58]
-- **Myth:** Results from pilot programmes predict results at scale. **Reality:** Early Opower sites substantially overstated efficacy in later sites.[^ch11-61]
+- **Myth:** Feedback always helps. **Reality:** Over a third of feedback interventions decreased performance in a large meta-analysis.[^ch11-61]
+- **Myth:** Results from pilot programmes predict results at scale. **Reality:** Early Opower sites substantially overstated efficacy in later sites.[^ch11-64]
 
 ### Where you'll see it
 
@@ -1146,42 +1152,42 @@ Social comparison feedback tells people how their behaviour compares with others
 
 ### Why it happens
 
-People use others as a guide to what is normal. Learning you are above the norm pushes you down; learning you are below it can pull you up. Adding a sign of approval, such as a smiley face for low users, removes that pull. When the comparison is far above you, it can discourage rather than motivate.[^ch11-62][^ch11-63]
+People use others as a guide to what is normal. Learning you are above the norm pushes you down; learning you are below it can pull you up. Adding a sign of approval, such as a smiley face for low users, removes that pull. When the comparison is far above you, it can discourage rather than motivate.[^ch11-65][^ch11-66]
 
 ### The classic study
 
-Schultz, Nolan, Cialdini, Goldstein & Griskevicius, Psychological Science, 2007[^ch11-62]. Households received feedback on their energy use compared with the neighbourhood average; some also received an approving or disapproving symbol.
+Schultz, Nolan, Cialdini, Goldstein & Griskevicius, Psychological Science, 2007[^ch11-65]. Households received feedback on their energy use compared with the neighbourhood average; some also received an approving or disapproving symbol.
 
 - A descriptive message about average neighbourhood use produced savings among high-consumption households but a boomerang (higher use) among low-consumption households.
 - Adding an injunctive message conveying approval or disapproval eliminated the boomerang effect.
 
 ### What the research shows
 
-**Opower at scale.** Allcott & Rogers, American Economic Review, 2014[^ch11-60]. Long-running randomised programme. Reports caused cycles of action and backsliding that faded over time; after reports stopped, effects decayed at 10–20 percent per year. *Why it matters:* Peer comparison works at national scale and lasts.
+**Opower at scale.** Allcott & Rogers, American Economic Review, 2014[^ch11-63]. Long-running randomised programme. Reports caused cycles of action and backsliding that faded over time; after reports stopped, effects decayed at 10–20 percent per year. *Why it matters:* Peer comparison works at national scale and lasts.
 
-**Site selection bias.** Hunt Allcott, Quarterly Journal of Economics, 2015[^ch11-61]. Analysis of replications. Early sites substantially overstated efficacy in later sites because early adopters were more environmentalist and more responsive. *Why it matters:* The first trials made peer comparison look better than it is on average.
+**Site selection bias.** Hunt Allcott, Quarterly Journal of Economics, 2015[^ch11-64]. Analysis of replications. Early sites substantially overstated efficacy in later sites because early adopters were more environmentalist and more responsive. *Why it matters:* The first trials made peer comparison look better than it is on average.
 
-**Peer information that backfired.** Beshears, Choi, Laibson, Madrian & Milkman, Journal of Finance, 2015[^ch11-63]. Field experiment. Telling low-saving employees how many similar co-workers were saving decreased savings among some non-participants, and higher peer savings rates also decreased savings; discouragement from upward comparison seemed to drive this. *Why it matters:* Showing people they lag far behind can make them give up.
+**Peer information that backfired.** Beshears, Choi, Laibson, Madrian & Milkman, Journal of Finance, 2015[^ch11-66]. Field experiment. Telling low-saving employees how many similar co-workers were saving decreased savings among some non-participants, and higher peer savings rates also decreased savings; discouragement from upward comparison seemed to drive this. *Why it matters:* Showing people they lag far behind can make them give up.
 
 ### By the numbers
 
-- Opower's social comparison energy reports reached more than six million households[^ch11-60]
-- Results from the first 10 Opower sites overstated efficacy in the next 101[^ch11-61]
+- Opower's social comparison energy reports reached more than six million households[^ch11-63]
+- Results from the first 10 Opower sites overstated efficacy in the next 101[^ch11-64]
 
 ### It works best when
 
-- Recipients are above the norm (high users)[^ch11-62]
-- An injunctive signal of approval or disapproval is added[^ch11-62]
-- Recipients live in more environmentalist areas (Opower)[^ch11-61]
+- Recipients are above the norm (high users)[^ch11-65]
+- An injunctive signal of approval or disapproval is added[^ch11-65]
+- Recipients live in more environmentalist areas (Opower)[^ch11-64]
 
 ### It weakens or disappears when
 
-- Recipients are below the norm and receive only a descriptive message (boomerang)[^ch11-62]
-- The peer comparison is far above the recipient: savings fell[^ch11-63]
+- Recipients are below the norm and receive only a descriptive message (boomerang)[^ch11-65]
+- The peer comparison is far above the recipient: savings fell[^ch11-66]
 
 ### Myth vs. reality
 
-- **Myth:** Telling people what others do always nudges them toward the norm in a good way. **Reality:** Low users increased consumption after descriptive feedback, and peer information decreased some employees' retirement savings.[^ch11-62][^ch11-63]
+- **Myth:** Telling people what others do always nudges them toward the norm in a good way. **Reality:** Low users increased consumption after descriptive feedback, and peer information decreased some employees' retirement savings.[^ch11-65][^ch11-66]
 
 ### Where you'll see it
 
@@ -1219,37 +1225,39 @@ People choose more of what is easy to reach and more of what is plentiful. Shops
 
 ### Why it happens
 
-Reaching further or walking to another aisle is a small effort cost, and what's in front of us also catches attention. In a cafeteria experiment, moving a food about 10 inches further away or swapping a spoon for tongs reduced how much people took.[^ch11-64]
+Reaching further or walking to another aisle is a small effort cost, and what's in front of us also catches attention. In a cafeteria experiment, moving a food about 10 inches further away or swapping a spoon for tongs reduced how much people took.[^ch11-67]
 
 ### The classic study
 
-Paul Rozin and colleagues, Judgment and Decision Making, 2011[^ch11-64]. In a pay-by-weight salad bar in an adult cafeteria, researchers made individual foods slightly harder to reach (about 10 inches further away) or changed the serving utensil.
+Paul Rozin and colleagues, Judgment and Decision Making, 2011[^ch11-67]. In a pay-by-weight salad bar in an adult cafeteria, researchers made individual foods slightly harder to reach (about 10 inches further away) or changed the serving utensil.
 
 - Making a food slightly harder to reach, or changing the utensil, modestly but reliably reduced intake, in the range of 8–16%.
 
 ### What the research shows
 
-**A healthier supermarket layout.** Vogel et al., PLOS Medicine, 2021[^ch11-65]. Prospective matched controlled cluster trial (pilot). Moving fruit and vegetables to the entrance and removing confectionery from checkouts and aisle ends increased store-level fruit and vegetable sales (about 9,820 extra portions per store per week at 6 months) and lowered confectionery sales at 3 months. *Why it matters:* A real retail test of placement.
+**The Cochrane review.** Hollands et al., Cochrane Database of Systematic Reviews, 2019[^ch11-68]. Cochrane systematic review and meta-analysis of 24 randomised controlled trials on food micro-environments. Providing fewer food options reduced targeted selection (SMD -1.13; 3 studies, n = 154) and placing food farther away reduced consumption (SMD -0.60; 12 studies, n = 1,098), though GRADE certainty was low to very low. *Why it matters:* The most rigorous synthesis; numbers need the full text.
 
-**Food position review.** Bucher et al., British Journal of Nutrition, 2016[^ch11-31]. Systematic review. Manipulating product order or proximity can influence food choice, but high-quality studies quantifying intake are lacking. *Why it matters:* Promising, but evidence quality is a concern.
+**A healthier supermarket layout.** Vogel et al., PLOS Medicine, 2021[^ch11-69]. Prospective matched controlled cluster trial (pilot). Moving fruit and vegetables to the entrance and removing confectionery from checkouts and aisle ends increased store-level fruit and vegetable sales (about 9,820 extra portions per store per week at 6 months) and lowered confectionery sales at 3 months. *Why it matters:* A real retail test of placement.
+
+**Food position review.** Bucher et al., British Journal of Nutrition, 2016[^ch11-32]. Systematic review. Manipulating product order or proximity can influence food choice, but high-quality studies quantifying intake are lacking. *Why it matters:* Promising, but evidence quality is a concern.
 
 ### By the numbers
 
-- Moving salad-bar foods about 10 inches further away, or switching the utensil, cut intake by 8–16%[^ch11-64]
-- A healthier supermarket layout added about 9,820 portions of fruit and vegetables per store per week at 6 months[^ch11-65]
+- Moving salad-bar foods about 10 inches further away, or switching the utensil, cut intake by 8–16%[^ch11-67]
+- A healthier supermarket layout added about 9,820 portions of fruit and vegetables per store per week at 6 months[^ch11-69]
 
 ### It works best when
 
-- Healthy items are moved to prominent places such as store entrances[^ch11-65]
+- Healthy items are moved to prominent places such as store entrances[^ch11-69]
 
 ### It weakens or disappears when
 
-- Household purchasing of confectionery did not change even though store sales fell[^ch11-65]
-- Studies rarely measure total intake or compensation elsewhere[^ch11-31]
+- Household purchasing of confectionery did not change even though store sales fell[^ch11-69]
+- Studies rarely measure total intake or compensation elsewhere[^ch11-32]
 
 ### Myth vs. reality
 
-- **Myth:** Removing sweets from checkouts makes people buy fewer sweets overall. **Reality:** In a supermarket trial, store confectionery sales fell, but no difference was seen in tracked households' confectionery purchasing.[^ch11-65]
+- **Myth:** Removing sweets from checkouts makes people buy fewer sweets overall. **Reality:** In a supermarket trial, store confectionery sales fell, but no difference was seen in tracked households' confectionery purchasing.[^ch11-69]
 
 ### Where you'll see it
 
@@ -1291,39 +1299,39 @@ We don't count products on a shelf. We check whether our favourite is there and 
 
 ### Why it happens
 
-Counting options is effortful, so people use shortcuts: is my favourite here, and does the category look big? Broniarczyk, Hoyer & McAlister (1998) showed these two cues drive assortment perceptions; removing redundant items also reduces clutter that shoppers welcome (Boatwright & Nunes, 2001).[^ch11-66][^ch11-67]
+Counting options is effortful, so people use shortcuts: is my favourite here, and does the category look big? Broniarczyk, Hoyer & McAlister (1998) showed these two cues drive assortment perceptions; removing redundant items also reduces clutter that shoppers welcome (Boatwright & Nunes, 2001).[^ch11-70][^ch11-71]
 
 ### The classic study
 
-Susan Broniarczyk, Wayne Hoyer and Leigh McAlister, Journal of Marketing Research, 1998[^ch11-66]. Two studies on how consumers form assortment perceptions when the number of items in a grocery category is reduced.
+Susan Broniarczyk, Wayne Hoyer and Leigh McAlister, Journal of Marketing Research, 1998[^ch11-70]. Two studies on how consumers form assortment perceptions when the number of items in a grocery category is reduced.
 
 - Retailers could make substantive reductions without hurting assortment perceptions and store choice, as long as only low-preference items were removed and category space was held constant.
 - Two heuristic cues mattered: the availability of a favourite product and the shelf space given to the category.
 
 ### What the research shows
 
-**The online grocer's big cut.** Boatwright & Nunes, Journal of Marketing, 2001[^ch11-67]. Natural experiment in which 94% of categories had large SKU cuts. Sales increased by an average of 11% across the 42 categories examined; sales rose in more than two-thirds of them, and 75% of households increased overall expenditure. Shoppers welcomed the removal of redundant items, but reacted differently to cuts in sizes. *Why it matters:* A real case where less choice sold more.
+**The online grocer's big cut.** Boatwright & Nunes, Journal of Marketing, 2001[^ch11-71]. Natural experiment in which 94% of categories had large SKU cuts. Sales increased by an average of 11% across the 42 categories examined; sales rose in more than two-thirds of them, and 75% of households increased overall expenditure. Shoppers welcomed the removal of redundant items, but reacted differently to cuts in sizes. *Why it matters:* A real case where less choice sold more.
 
-**The same kind of cut, a different verdict.** Borle, Boatwright, Kadane, Nunes & Shmueli, Marketing Science, 2005[^ch11-68]. Model of store- and category-level effects of a large assortment reduction. The assortment reduction reduced overall store sales, lowering both shopping frequency and purchase quantity, in contrast to the earlier studies. *Why it matters:* Cuts that look harmless category by category can still cost the store customers.
+**The same kind of cut, a different verdict.** Borle, Boatwright, Kadane, Nunes & Shmueli, Marketing Science, 2005[^ch11-72]. Model of store- and category-level effects of a large assortment reduction. The assortment reduction reduced overall store sales, lowering both shopping frequency and purchase quantity, in contrast to the earlier studies. *Why it matters:* Cuts that look harmless category by category can still cost the store customers.
 
 ### By the numbers
 
-- After an online grocer cut SKUs in 94% of categories, sales rose an average of 11% across 42 categories[^ch11-67]
+- After an online grocer cut SKUs in 94% of categories, sales rose an average of 11% across 42 categories[^ch11-71]
 
 ### It works best when
 
-- Only low-preference items are removed and category shelf space is kept constant[^ch11-66]
-- The items removed are redundant (little attribute-level difference)[^ch11-67]
+- Only low-preference items are removed and category shelf space is kept constant[^ch11-70]
+- The items removed are redundant (little attribute-level difference)[^ch11-71]
 
 ### It weakens or disappears when
 
-- Cuts remove sizes or other attributes customers care about[^ch11-67]
-- Effects are measured at the store level and on retention: shopping frequency and quantity fell[^ch11-68]
+- Cuts remove sizes or other attributes customers care about[^ch11-71]
+- Effects are measured at the store level and on retention: shopping frequency and quantity fell[^ch11-72]
 
 ### Myth vs. reality
 
-- **Myth:** Cutting the range always loses sales. **Reality:** In one natural experiment, sales rose 11% on average after cuts of redundant items.[^ch11-67]
-- **Myth:** Less choice always sells more. **Reality:** Another analysis of a large assortment reduction found lower store sales, shopping frequency and purchase quantity.[^ch11-68]
+- **Myth:** Cutting the range always loses sales. **Reality:** In one natural experiment, sales rose 11% on average after cuts of redundant items.[^ch11-71]
+- **Myth:** Less choice always sells more. **Reality:** Another analysis of a large assortment reduction found lower store sales, shopping frequency and purchase quantity.[^ch11-72]
 
 ### Where you'll see it
 
@@ -1362,57 +1370,61 @@ Susan Broniarczyk, Wayne Hoyer and Leigh McAlister, Journal of Marketing Researc
 [^ch11-12]: Carroll, G. D., Choi, J. J., Laibson, D., Madrian, B. C., & Metrick, A. (2009). Optimal Defaults and Active Decisions*. Quarterly Journal of Economics, 124(4), 1639–1674. https://doi.org/10.1162/qjec.2009.124.4.1639
 [^ch11-13]: Stutzer, A., Goette, L., & Zehnder, M. (2011). Active Decisions and Prosocial Behaviour: A Field Experiment on Blood Donation. The Economic Journal, 121(556), F476–F493. https://doi.org/10.1111/j.1468-0297.2011.02477.x
 [^ch11-14]: Keller, P. A., Harlam, B., Loewenstein, G., & Volpp, K. G. (2011). Enhanced active choice: A new method to motivate behavior change. Journal of Consumer Psychology, 21(4), 376–383. https://doi.org/10.1016/j.jcps.2011.06.003
-[^ch11-15]: Bettinger, E. P., Long, B. T., Oreopoulos, P., & Sanbonmatsu, L. (2012). The Role of Application Assistance and Information in College Decisions: Results from the H&R Block Fafsa Experiment*. The Quarterly Journal of Economics, 127(3), 1205–1242. https://doi.org/10.1093/qje/qjs017
-[^ch11-16]: Finkelstein, A., & Notowidigdo, M. J. (2019). Take-Up and Targeting: Experimental Evidence from SNAP. The Quarterly Journal of Economics, 134(3), 1505–1556. https://doi.org/10.1093/qje/qjz013
-[^ch11-17]: Deshpande, M., & Li, Y. (2019). Who Is Screened Out? Application Costs and the Targeting of Disability Programs. American Economic Journal: Economic Policy, 11(4), 213–248. https://doi.org/10.1257/pol.20180076
-[^ch11-18]: Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006
-[^ch11-19]: Luo, Y., Li, A., Soman, D., & Zhao, J. (2023). A meta-analytic cognitive framework of nudge and sludge. Royal Society Open Science, 10(11), 230053. https://doi.org/10.1098/rsos.230053
-[^ch11-20]: Shahab, S., & Lades, L. K. (2024). Sludge and transaction costs. Behavioural Public Policy, 8(2), 327–348. https://doi.org/10.1017/bpp.2021.12
-[^ch11-21]: Lades, L. K., Samahita, M., Martin, L., Sunstein, C. R., & Baekgaard, M. (2025). Vulnerability to and acceptability of different types of sludge. Behavioural Public Policy, 1–30. https://doi.org/10.1017/bpp.2025.10020
-[^ch11-22]: Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. American Economic Review, 99(4), 1145–1177. https://doi.org/10.1257/aer.99.4.1145
-[^ch11-23]: Bordalo, P., Gennaioli, N., & Shleifer, A. (2013). Salience and Consumer Choice. Journal of Political Economy, 121(5), 803–843. https://doi.org/10.1086/673885
-[^ch11-24]: Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price Salience and Product Choice. Marketing Science, 40(4), 619–636. https://doi.org/10.1287/mksc.2020.1261
-[^ch11-25]: Taubinsky, D., & Rees-Jones, A. (2018). Attention Variation and Welfare: Theory and Evidence from a Tax Salience Experiment. The Review of Economic Studies, 85(4), 2462–2496. https://doi.org/10.1093/restud/rdx069
-[^ch11-26]: Finkelstein, A. (2009). E-ZTAX : Tax Salience and Tax Rates *. Quarterly Journal of Economics, 124(3), 969–1010. https://doi.org/10.1162/qjec.2009.124.3.969
-[^ch11-27]: Ursu, R. M. (2018). The Power of Rankings: Quantifying the Effect of Rankings on Online Consumer Search and Purchase Decisions. Marketing Science, 37(4), 530–552. https://doi.org/10.1287/mksc.2017.1072
-[^ch11-28]: Pasek, J., Schneider, D., Krosnick, J. A., Tahk, A., Ophir, E., & Milligan, C. (2014). Prevalence and Moderators of the Candidate Name-Order Effect. Public Opinion Quarterly, 78(2), 416–439. https://doi.org/10.1093/poq/nfu013
-[^ch11-29]: Dayan, E., & Bar-Hillel, M. (2011). Nudge to nobesity II: Menu positions influence food orders. Judgment and Decision Making, 6(4), 333–342. https://doi.org/10.1017/s1930297500001947
-[^ch11-30]: Dellaert, B. G. C., Johnson, E. J., Duncan, S., & Baker, T. (2024). Choice Architecture for Healthier Insurance Decisions: Ordering and Partitioning Together Can Improve Consumer Choice. Journal of Marketing, 88(1), 15–30. https://doi.org/10.1177/00222429221119086
-[^ch11-31]: Bucher, T., Collins, C., Rollo, M. E., McCaffrey, T. A., De Vlieger, N., Van der Bend, D., Truby, H., & Perez-Cueto, F. J. A. (2016). Nudging consumers towards healthier choices: a systematic review of positional influences on food choice. British Journal of Nutrition, 115(12), 2252–2263. https://doi.org/10.1017/s0007114516001653
-[^ch11-32]: Murdock, B. B. (1962). The serial position effect of free recall. Journal of Experimental Psychology, 64(5), 482–488. https://doi.org/10.1037/h0045106
-[^ch11-33]: Mantonakis, A., Rodero, P., Lesschaeve, I., & Hastie, R. (2009). Order in Choice. Psychological Science, 20(11), 1309–1312. https://doi.org/10.1111/j.1467-9280.2009.02453.x
-[^ch11-34]: Fox, C. R., Ratner, R. K., & Lieb, D. S. (2005). How Subjective Grouping of Options Influences Choice and Allocation: Diversification Bias and the Phenomenon of Partition Dependence. Journal of Experimental Psychology: General, 134(4), 538–551. https://doi.org/10.1037/0096-3445.134.4.538
-[^ch11-35]: Benartzi, S., & Thaler, R. H. (2001). Naive Diversification Strategies in Defined Contribution Saving Plans. American Economic Review, 91(1), 79–98. https://doi.org/10.1257/aer.91.1.79
-[^ch11-36]: Xing, C., Williams, K., Hom, J., Kandlur, M., Owoyemi, P., Paul, J., Alexander, R., Shackney, E., & Barth, H. (2020). Partition dependence in financial aid distribution to income categories. PLOS ONE, 15(4), e0231135. https://doi.org/10.1371/journal.pone.0231135
-[^ch11-37]: Bhargava, S., & Manoli, D. (2015). Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment. American Economic Review, 105(11), 3489–3529. https://doi.org/10.1257/aer.20121493
-[^ch11-38]: Linos, E., Reddy, V., & Rothstein, J. (2024). Demystifying college costs: how nudges can and can't help. Behavioural Public Policy, 8(3), 497–518. https://doi.org/10.1017/bpp.2022.1
-[^ch11-39]: Linos, E., Prohofsky, A., Ramesh, A., Rothstein, J., & Unrath, M. (2022). Can Nudges Increase Take-Up of the EITC? Evidence from Multiple Field Experiments. American Economic Journal: Economic Policy, 14(4), 432–452. https://doi.org/10.1257/pol.20200603
-[^ch11-40]: Daigneault, P., Ouimet, M., Fortier‐Chouinard, A., Tadida, E. Z. N., & Baby‐Bouchard, A. (2025). How effective are behavioral interventions to increase the take‐up of social benefits? A systematic review of field experiments. Journal of Policy Analysis and Management, 44(3), 997–1059. https://doi.org/10.1002/pam.70005
-[^ch11-41]: Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81–97. https://doi.org/10.1037/h0043158
-[^ch11-42]: Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences, 24(1), 87–114. https://doi.org/10.1017/s0140525x01003922
-[^ch11-43]: Villar, A., Callegaro, M., & Yang, Y. (2013). Where Am I? A Meta-Analysis of Experiments on the Effects of Progress Indicators for Web Surveys. Social Science Computer Review, 31(6), 744–762. https://doi.org/10.1177/0894439313497468
-[^ch11-44]: Karlan, D., McConnell, M., Mullainathan, S., & Zinman, J. (2016). Getting to the Top of Mind: How Reminders Increase Saving. Management Science, 62(12), 3393–3411. https://doi.org/10.1287/mnsc.2015.2296
-[^ch11-45]: Milkman, K. L., Patel, M. S., Gandhi, L., Graci, H. N., Gromet, D. M., Ho, H., Kay, J. S., Lee, T. W., Akinola, M., Beshears, J., Bogard, J. E., Buttenheim, A., Chabris, C. F., Chapman, G. B., Choi, J. J., Dai, H., Fox, C. R., Goren, A., Hilchey, M. D., ... Duckworth, A. L. (2021). A megastudy of text-based nudges encouraging patients to get vaccinated at an upcoming doctor’s appointment. Proceedings of the National Academy of Sciences, 118(20), e2101165118. https://doi.org/10.1073/pnas.2101165118
-[^ch11-46]: Domurat, R., Menashe, I., & Yin, W. (2021). The Role of Behavioral Frictions in Health Insurance Marketplace Enrollment and Risk: Evidence from a Field Experiment. American Economic Review, 111(5), 1549–1574. https://doi.org/10.1257/aer.20190823
-[^ch11-47]: Luo, X., Wang, L., Wu, Q., & Moriguchi, T. (2025). From Stopping to Shopping: A Field Experiment on Free Return and Free Shipping Retargeting Policies in Online Retail Operations. Manufacturing & Service Operations Management, 27(4), 1224–1241. https://doi.org/10.1287/msom.2024.0779
-[^ch11-48]: Mekonnen, Z. A., Gelaye, K. A., Were, M. C., Gashu, K. D., & Tilahun, B. C. (2019). Effect of mobile text message reminders on routine childhood vaccination: a systematic review and meta-analysis. Systematic Reviews, 8(1), 154. https://doi.org/10.1186/s13643-019-1054-0
-[^ch11-49]: Sheeran, P., Listrom, O., & Gollwitzer, P. M. (2025). The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests. European Review of Social Psychology, 36(1), 162–194. https://doi.org/10.1080/10463283.2024.2334563
-[^ch11-50]: Milkman, K. L., Beshears, J., Choi, J. J., Laibson, D., & Madrian, B. C. (2011). Using implementation intentions prompts to enhance influenza vaccination rates. Proceedings of the National Academy of Sciences, 108(26), 10415–10420. https://doi.org/10.1073/pnas.1103170108
-[^ch11-51]: Ashraf, N., Karlan, D., & Yin, W. (2006). Tying Odysseus to the Mast: Evidence From a Commitment Savings Product in the Philippines. The Quarterly Journal of Economics, 121(2), 635–672. https://doi.org/10.1162/qjec.2006.121.2.635
-[^ch11-52]: John, A. (2020). When Commitment Fails: Evidence from a Field Experiment. Management Science, 66(2), 503–529. https://doi.org/10.1287/mnsc.2018.3236
-[^ch11-53]: Giné, X., Karlan, D., & Zinman, J. (2010). Put Your Money Where Your Butt Is: A Commitment Contract for Smoking Cessation. American Economic Journal: Applied Economics, 2(4), 213–235. https://doi.org/10.1257/app.2.4.213
-[^ch11-54]: Hyndman, K., & Bisin, A. (2026). Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”. Psychological Science, 37(8), 557–571. https://doi.org/10.1177/09567976261460772
-[^ch11-55]: Ariely, D., & Wertenbroch, K. (2002). Procrastination, Deadlines, and Performance: Self-Control by Precommitment. Psychological Science, 13(3), 219–224. https://doi.org/10.1111/1467-9280.00441 (Retracted.)
-[^ch11-56]: Milkman, K. L., Minson, J. A., & Volpp, K. G. M. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. Management Science, 60(2), 283–299. https://doi.org/10.1287/mnsc.2013.1784
-[^ch11-57]: Kirgios, E. L., Mandel, G. H., Park, Y., Milkman, K. L., Gromet, D. M., Kay, J. S., & Duckworth, A. L. (2020). Teaching temptation bundling to boost exercise: A field experiment. Organizational Behavior and Human Decision Processes, 161, 20–35. https://doi.org/10.1016/j.obhdp.2020.09.003
-[^ch11-58]: Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284. https://doi.org/10.1037/0033-2909.119.2.254
-[^ch11-59]: Karlin, B., Zinger, J. F., & Ford, R. (2015). The effects of feedback on energy conservation: A meta-analysis. Psychological Bulletin, 141(6), 1205–1227. https://doi.org/10.1037/a0039650
-[^ch11-60]: Allcott, H., & Rogers, T. (2014). The Short-Run and Long-Run Effects of Behavioral Interventions: Experimental Evidence from Energy Conservation. American Economic Review, 104(10), 3003–3037. https://doi.org/10.1257/aer.104.10.3003
-[^ch11-61]: Allcott, H. (2015). Site Selection Bias in Program Evaluation *. The Quarterly Journal of Economics, 130(3), 1117–1165. https://doi.org/10.1093/qje/qjv015
-[^ch11-62]: Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2007). The Constructive, Destructive, and Reconstructive Power of Social Norms. Psychological Science, 18(5), 429–434. https://doi.org/10.1111/j.1467-9280.2007.01917.x
-[^ch11-63]: Beshears, J., Choi, J. J., Laibson, D., Madrian, B. C., & Milkman, K. L. (2015). The Effect of Providing Peer Information on Retirement Savings Decisions. The Journal of Finance, 70(3), 1161–1201. https://doi.org/10.1111/jofi.12258
-[^ch11-64]: Rozin, P., Scott, S., Dingley, M., Urbanek, J. K., Jiang, H., & Kaltenbach, M. (2011). Nudge to nobesity I: Minor changes in accessibility decrease food intake. Judgment and Decision Making, 6(4), 323–332. https://doi.org/10.1017/s1930297500001935
-[^ch11-65]: Vogel, C., Crozier, S., Penn-Newman, D., Ball, K., Moon, G., Lord, J., Cooper, C., & Baird, J. (2021). Altering product placement to create a healthier layout in supermarkets: Outcomes on store sales, customer purchasing, and diet in a prospective matched controlled cluster study. PLOS Medicine, 18(9), e1003729. https://doi.org/10.1371/journal.pmed.1003729
-[^ch11-66]: Broniarczyk, S. M., Hoyer, W. D., & McAlister, L. (1998). Consumers’ Perceptions of the Assortment Offered in a Grocery Category: The Impact of Item Reduction. Journal of Marketing Research, 35(2), 166–176. https://doi.org/10.1177/002224379803500203
-[^ch11-67]: Boatwright, P., & Nunes, J. C. (2001). Reducing Assortment: An Attribute-Based Approach. Journal of Marketing, 65(3), 50–63. https://doi.org/10.1509/jmkg.65.3.50.18330
-[^ch11-68]: Borle, S., Boatwright, P., Kadane, J. B., Nunes, J. C., & Shmueli, G. (2005). The Effect of Product Assortment Changes on Customer Retention. Marketing Science, 24(4), 616–622. https://doi.org/10.1287/mksc.1050.0121
+[^ch11-15]: Patel, M. S., Volpp, K. G., Small, D. S., Wynne, C., Zhu, J., Yang, L., Honeywell, S., & Day, S. C. (2017). Using Active Choice Within the Electronic Health Record to Increase Influenza Vaccination Rates. Journal of General Internal Medicine, 32(7), 790–795. https://doi.org/10.1007/s11606-017-4046-6
+[^ch11-16]: Bettinger, E. P., Long, B. T., Oreopoulos, P., & Sanbonmatsu, L. (2012). The Role of Application Assistance and Information in College Decisions: Results from the H&R Block Fafsa Experiment*. The Quarterly Journal of Economics, 127(3), 1205–1242. https://doi.org/10.1093/qje/qjs017
+[^ch11-17]: Finkelstein, A., & Notowidigdo, M. J. (2019). Take-Up and Targeting: Experimental Evidence from SNAP. The Quarterly Journal of Economics, 134(3), 1505–1556. https://doi.org/10.1093/qje/qjz013
+[^ch11-18]: Deshpande, M., & Li, Y. (2019). Who Is Screened Out? Application Costs and the Targeting of Disability Programs. American Economic Journal: Economic Policy, 11(4), 213–248. https://doi.org/10.1257/pol.20180076
+[^ch11-19]: Luguri, J., & Strahilevitz, L. J. (2021). Shining a Light on Dark Patterns. Journal of Legal Analysis, 13(1), 43–109. https://doi.org/10.1093/jla/laaa006
+[^ch11-20]: Luo, Y., Li, A., Soman, D., & Zhao, J. (2023). A meta-analytic cognitive framework of nudge and sludge. Royal Society Open Science, 10(11), 230053. https://doi.org/10.1098/rsos.230053
+[^ch11-21]: Shahab, S., & Lades, L. K. (2024). Sludge and transaction costs. Behavioural Public Policy, 8(2), 327–348. https://doi.org/10.1017/bpp.2021.12
+[^ch11-22]: Lades, L. K., Samahita, M., Martin, L., Sunstein, C. R., & Baekgaard, M. (2025). Vulnerability to and acceptability of different types of sludge. Behavioural Public Policy, 1–30. https://doi.org/10.1017/bpp.2025.10020
+[^ch11-23]: Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. American Economic Review, 99(4), 1145–1177. https://doi.org/10.1257/aer.99.4.1145
+[^ch11-24]: Bordalo, P., Gennaioli, N., & Shleifer, A. (2013). Salience and Consumer Choice. Journal of Political Economy, 121(5), 803–843. https://doi.org/10.1086/673885
+[^ch11-25]: Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price Salience and Product Choice. Marketing Science, 40(4), 619–636. https://doi.org/10.1287/mksc.2020.1261
+[^ch11-26]: Taubinsky, D., & Rees-Jones, A. (2018). Attention Variation and Welfare: Theory and Evidence from a Tax Salience Experiment. The Review of Economic Studies, 85(4), 2462–2496. https://doi.org/10.1093/restud/rdx069
+[^ch11-27]: Finkelstein, A. (2009). E-ZTAX : Tax Salience and Tax Rates *. Quarterly Journal of Economics, 124(3), 969–1010. https://doi.org/10.1162/qjec.2009.124.3.969
+[^ch11-28]: Ursu, R. M. (2018). The Power of Rankings: Quantifying the Effect of Rankings on Online Consumer Search and Purchase Decisions. Marketing Science, 37(4), 530–552. https://doi.org/10.1287/mksc.2017.1072
+[^ch11-29]: Pasek, J., Schneider, D., Krosnick, J. A., Tahk, A., Ophir, E., & Milligan, C. (2014). Prevalence and Moderators of the Candidate Name-Order Effect. Public Opinion Quarterly, 78(2), 416–439. https://doi.org/10.1093/poq/nfu013
+[^ch11-30]: Dayan, E., & Bar-Hillel, M. (2011). Nudge to nobesity II: Menu positions influence food orders. Judgment and Decision Making, 6(4), 333–342. https://doi.org/10.1017/s1930297500001947
+[^ch11-31]: Dellaert, B. G. C., Johnson, E. J., Duncan, S., & Baker, T. (2024). Choice Architecture for Healthier Insurance Decisions: Ordering and Partitioning Together Can Improve Consumer Choice. Journal of Marketing, 88(1), 15–30. https://doi.org/10.1177/00222429221119086
+[^ch11-32]: Bucher, T., Collins, C., Rollo, M. E., McCaffrey, T. A., De Vlieger, N., Van der Bend, D., Truby, H., & Perez-Cueto, F. J. A. (2016). Nudging consumers towards healthier choices: a systematic review of positional influences on food choice. British Journal of Nutrition, 115(12), 2252–2263. https://doi.org/10.1017/s0007114516001653
+[^ch11-33]: Murdock, B. B. (1962). The serial position effect of free recall. Journal of Experimental Psychology, 64(5), 482–488. https://doi.org/10.1037/h0045106
+[^ch11-34]: Mantonakis, A., Rodero, P., Lesschaeve, I., & Hastie, R. (2009). Order in Choice. Psychological Science, 20(11), 1309–1312. https://doi.org/10.1111/j.1467-9280.2009.02453.x
+[^ch11-35]: Bruine de Bruin, W. (2005). Save the last dance for me: unwanted serial position effects in jury evaluations. Acta Psychologica, 118(3), 245–260. https://doi.org/10.1016/j.actpsy.2004.08.005
+[^ch11-36]: Fox, C. R., Ratner, R. K., & Lieb, D. S. (2005). How Subjective Grouping of Options Influences Choice and Allocation: Diversification Bias and the Phenomenon of Partition Dependence. Journal of Experimental Psychology: General, 134(4), 538–551. https://doi.org/10.1037/0096-3445.134.4.538
+[^ch11-37]: Benartzi, S., & Thaler, R. H. (2001). Naive Diversification Strategies in Defined Contribution Saving Plans. American Economic Review, 91(1), 79–98. https://doi.org/10.1257/aer.91.1.79
+[^ch11-38]: Xing, C., Williams, K., Hom, J., Kandlur, M., Owoyemi, P., Paul, J., Alexander, R., Shackney, E., & Barth, H. (2020). Partition dependence in financial aid distribution to income categories. PLOS ONE, 15(4), e0231135. https://doi.org/10.1371/journal.pone.0231135
+[^ch11-39]: Bhargava, S., & Manoli, D. (2015). Psychological Frictions and the Incomplete Take-Up of Social Benefits: Evidence from an IRS Field Experiment. American Economic Review, 105(11), 3489–3529. https://doi.org/10.1257/aer.20121493
+[^ch11-40]: Linos, E., Reddy, V., & Rothstein, J. (2024). Demystifying college costs: how nudges can and can't help. Behavioural Public Policy, 8(3), 497–518. https://doi.org/10.1017/bpp.2022.1
+[^ch11-41]: Linos, E., Prohofsky, A., Ramesh, A., Rothstein, J., & Unrath, M. (2022). Can Nudges Increase Take-Up of the EITC? Evidence from Multiple Field Experiments. American Economic Journal: Economic Policy, 14(4), 432–452. https://doi.org/10.1257/pol.20200603
+[^ch11-42]: Daigneault, P., Ouimet, M., Fortier‐Chouinard, A., Tadida, E. Z. N., & Baby‐Bouchard, A. (2025). How effective are behavioral interventions to increase the take‐up of social benefits? A systematic review of field experiments. Journal of Policy Analysis and Management, 44(3), 997–1059. https://doi.org/10.1002/pam.70005
+[^ch11-43]: Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81–97. https://doi.org/10.1037/h0043158
+[^ch11-44]: Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences, 24(1), 87–114. https://doi.org/10.1017/s0140525x01003922
+[^ch11-45]: Villar, A., Callegaro, M., & Yang, Y. (2013). Where Am I? A Meta-Analysis of Experiments on the Effects of Progress Indicators for Web Surveys. Social Science Computer Review, 31(6), 744–762. https://doi.org/10.1177/0894439313497468
+[^ch11-46]: Karlan, D., McConnell, M., Mullainathan, S., & Zinman, J. (2016). Getting to the Top of Mind: How Reminders Increase Saving. Management Science, 62(12), 3393–3411. https://doi.org/10.1287/mnsc.2015.2296
+[^ch11-47]: Milkman, K. L., Patel, M. S., Gandhi, L., Graci, H. N., Gromet, D. M., Ho, H., Kay, J. S., Lee, T. W., Akinola, M., Beshears, J., Bogard, J. E., Buttenheim, A., Chabris, C. F., Chapman, G. B., Choi, J. J., Dai, H., Fox, C. R., Goren, A., Hilchey, M. D., ... Duckworth, A. L. (2021). A megastudy of text-based nudges encouraging patients to get vaccinated at an upcoming doctor’s appointment. Proceedings of the National Academy of Sciences, 118(20), e2101165118. https://doi.org/10.1073/pnas.2101165118
+[^ch11-48]: Domurat, R., Menashe, I., & Yin, W. (2021). The Role of Behavioral Frictions in Health Insurance Marketplace Enrollment and Risk: Evidence from a Field Experiment. American Economic Review, 111(5), 1549–1574. https://doi.org/10.1257/aer.20190823
+[^ch11-49]: Luo, X., Wang, L., Wu, Q., & Moriguchi, T. (2025). From Stopping to Shopping: A Field Experiment on Free Return and Free Shipping Retargeting Policies in Online Retail Operations. Manufacturing & Service Operations Management, 27(4), 1224–1241. https://doi.org/10.1287/msom.2024.0779
+[^ch11-50]: Mekonnen, Z. A., Gelaye, K. A., Were, M. C., Gashu, K. D., & Tilahun, B. C. (2019). Effect of mobile text message reminders on routine childhood vaccination: a systematic review and meta-analysis. Systematic Reviews, 8(1), 154. https://doi.org/10.1186/s13643-019-1054-0
+[^ch11-51]: Sheeran, P., Listrom, O., & Gollwitzer, P. M. (2025). The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests. European Review of Social Psychology, 36(1), 162–194. https://doi.org/10.1080/10463283.2024.2334563
+[^ch11-52]: Milkman, K. L., Beshears, J., Choi, J. J., Laibson, D., & Madrian, B. C. (2011). Using implementation intentions prompts to enhance influenza vaccination rates. Proceedings of the National Academy of Sciences, 108(26), 10415–10420. https://doi.org/10.1073/pnas.1103170108
+[^ch11-53]: Ashraf, N., Karlan, D., & Yin, W. (2006). Tying Odysseus to the Mast: Evidence From a Commitment Savings Product in the Philippines. The Quarterly Journal of Economics, 121(2), 635–672. https://doi.org/10.1162/qjec.2006.121.2.635
+[^ch11-54]: John, A. (2020). When Commitment Fails: Evidence from a Field Experiment. Management Science, 66(2), 503–529. https://doi.org/10.1287/mnsc.2018.3236
+[^ch11-55]: Giné, X., Karlan, D., & Zinman, J. (2010). Put Your Money Where Your Butt Is: A Commitment Contract for Smoking Cessation. American Economic Journal: Applied Economics, 2(4), 213–235. https://doi.org/10.1257/app.2.4.213
+[^ch11-56]: Hyndman, K., & Bisin, A. (2026). Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”. Psychological Science, 37(8), 557–571. https://doi.org/10.1177/09567976261460772
+[^ch11-57]: Ariely, D., & Wertenbroch, K. (2002). Procrastination, Deadlines, and Performance: Self-Control by Precommitment. Psychological Science, 13(3), 219–224. https://doi.org/10.1111/1467-9280.00441 (Retracted.)
+[^ch11-58]: Milkman, K. L., Minson, J. A., & Volpp, K. G. M. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. Management Science, 60(2), 283–299. https://doi.org/10.1287/mnsc.2013.1784
+[^ch11-59]: Kirgios, E. L., Mandel, G. H., Park, Y., Milkman, K. L., Gromet, D. M., Kay, J. S., & Duckworth, A. L. (2020). Teaching temptation bundling to boost exercise: A field experiment. Organizational Behavior and Human Decision Processes, 161, 20–35. https://doi.org/10.1016/j.obhdp.2020.09.003
+[^ch11-60]: Milkman, K. L., Gromet, D., Ho, H., Kay, J. S., Lee, T. W., Pandiloski, P., Park, Y., Rai, A., Bazerman, M., Beshears, J., Bonacorsi, L., Camerer, C., Chang, E., Chapman, G., Cialdini, R., Dai, H., Eskreis-Winkler, L., Fishbach, A., Gross, J. J., ... Duckworth, A. L. (2021). Megastudies improve the impact of applied behavioural science. Nature, 600(7889), 478–483. https://doi.org/10.1038/s41586-021-04128-4
+[^ch11-61]: Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284. https://doi.org/10.1037/0033-2909.119.2.254
+[^ch11-62]: Karlin, B., Zinger, J. F., & Ford, R. (2015). The effects of feedback on energy conservation: A meta-analysis. Psychological Bulletin, 141(6), 1205–1227. https://doi.org/10.1037/a0039650
+[^ch11-63]: Allcott, H., & Rogers, T. (2014). The Short-Run and Long-Run Effects of Behavioral Interventions: Experimental Evidence from Energy Conservation. American Economic Review, 104(10), 3003–3037. https://doi.org/10.1257/aer.104.10.3003
+[^ch11-64]: Allcott, H. (2015). Site Selection Bias in Program Evaluation *. The Quarterly Journal of Economics, 130(3), 1117–1165. https://doi.org/10.1093/qje/qjv015
+[^ch11-65]: Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2007). The Constructive, Destructive, and Reconstructive Power of Social Norms. Psychological Science, 18(5), 429–434. https://doi.org/10.1111/j.1467-9280.2007.01917.x
+[^ch11-66]: Beshears, J., Choi, J. J., Laibson, D., Madrian, B. C., & Milkman, K. L. (2015). The Effect of Providing Peer Information on Retirement Savings Decisions. The Journal of Finance, 70(3), 1161–1201. https://doi.org/10.1111/jofi.12258
+[^ch11-67]: Rozin, P., Scott, S., Dingley, M., Urbanek, J. K., Jiang, H., & Kaltenbach, M. (2011). Nudge to nobesity I: Minor changes in accessibility decrease food intake. Judgment and Decision Making, 6(4), 323–332. https://doi.org/10.1017/s1930297500001935
+[^ch11-68]: Hollands, G. J., Carter, P., Anwer, S., King, S. E., Jebb, S. A., Ogilvie, D., Shemilt, I., Higgins, J. P. T., & Marteau, T. M. (2019). Altering the availability or proximity of food, alcohol, and tobacco products to change their selection and consumption. Cochrane Database of Systematic Reviews, 2019(9). https://doi.org/10.1002/14651858.cd012573.pub3
+[^ch11-69]: Vogel, C., Crozier, S., Penn-Newman, D., Ball, K., Moon, G., Lord, J., Cooper, C., & Baird, J. (2021). Altering product placement to create a healthier layout in supermarkets: Outcomes on store sales, customer purchasing, and diet in a prospective matched controlled cluster study. PLOS Medicine, 18(9), e1003729. https://doi.org/10.1371/journal.pmed.1003729
+[^ch11-70]: Broniarczyk, S. M., Hoyer, W. D., & McAlister, L. (1998). Consumers’ Perceptions of the Assortment Offered in a Grocery Category: The Impact of Item Reduction. Journal of Marketing Research, 35(2), 166–176. https://doi.org/10.1177/002224379803500203
+[^ch11-71]: Boatwright, P., & Nunes, J. C. (2001). Reducing Assortment: An Attribute-Based Approach. Journal of Marketing, 65(3), 50–63. https://doi.org/10.1509/jmkg.65.3.50.18330
+[^ch11-72]: Borle, S., Boatwright, P., Kadane, J. B., Nunes, J. C., & Shmueli, G. (2005). The Effect of Product Assortment Changes on Customer Retention. Marketing Science, 24(4), 616–622. https://doi.org/10.1287/mksc.1050.0121

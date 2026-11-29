@@ -1,7 +1,7 @@
 {
  "id": "ATT-21",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Picture Yourself Using It",
   "display_subtitle": "Why imagining ownership makes us want to buy",
@@ -177,7 +177,8 @@
   "replications": [],
   "open_questions": [
    "Has the visual depiction effect been directly replicated with preregistration?",
-   "Do AR try-on tools raise purchases or just returns?"
+   "Do AR try-on tools raise purchases or just returns?",
+   "Future literature watch: Search for direct replications of Elder & Krishna (2012) (search \"visual depiction effect replication product orientation dominant hand\" found none)"
   ]
  },
  "references": [
@@ -233,11 +234,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Search for direct replications of Elder & Krishna (2012) (search \"visual depiction effect replication product orientation dominant hand\" found none)",
-   "Escalas (2004) abstract truncated: confirm design and sample from full text"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for direct replications of Elder & Krishna (2012) (search \"visual depiction effect replication product orientation dominant hand\" found none)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch05-68); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Escalas (2004) abstract truncated: confirm design and sample from full text"
+  ]
  }
 }

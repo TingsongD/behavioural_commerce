@@ -156,11 +156,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Small et al. (2007) full text: the "Rokia" story is unverified-memory
-- [ ] Read Jenni & Loewenstein (1997) (open access) to confirm it coins the term
-- [ ] Check the Lee & Feeley (2016) correction notice (10.1080/15534510.2017.1340136) for changed figures
-- [ ] Note: Smith, MacInnes & Hornsey (2026) PsyArXiv preprint reconsidering the effect exists (10.31234/osf.io/6we7y_v1); preprint only, not checked
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

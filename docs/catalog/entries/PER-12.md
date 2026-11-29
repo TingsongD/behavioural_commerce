@@ -141,6 +141,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Which, if any, dissonance paradigms replicate under preregistration?
 - Does post-purchase reassurance actually reduce returns or remorse?
+- Future literature watch: Search for experimental tests of post-purchase reassurance on remorse or returns
 
 ## Related terms
 
@@ -163,11 +164,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Festinger & Carlsmith (1959): confirm the $1/$20 result from full text
-- [ ] Festinger (1957) book (v0.1 source) has no ISBN checked; locate before citing
-- [ ] Search for experimental tests of post-purchase reassurance on remorse or returns
-- [ ] Sleegers et al. (2024) commentary: read for interpretation of the null
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

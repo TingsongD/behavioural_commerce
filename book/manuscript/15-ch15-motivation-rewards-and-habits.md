@@ -250,6 +250,8 @@ Hengchen Dai, Katherine Milkman and Jason Riis, Management Science, 2014[^ch15-1
 
 **Monday cyclists.** Fast et al., International Journal of Behavioral Nutrition and Physical Activity, 2025[^ch15-14] ‡. Observational real-world data from five sources, including 563,290 fitness-centre visit counts. Commuter cycling fell about 22% over the work week, a decline nearly identical to the fall in gym attendance (about 21%), which the authors describe as replicating the original fresh start effect. *Why it matters:* An independent team finds the same 'Monday high' in everyday behaviour.
 
+**Fresh starts and retirement saving.** Beshears, Dai, Milkman & Benartzi, Organizational Behavior and Human Decision Processes, 2021[^ch15-15]. Field experiment with university employees (N = 6,082) receiving retirement-savings mailings. Framing a future savings-increase date around a fresh-start landmark (e.g. a birthday or the first day of spring) increased future contribution elections without reducing immediate elections, raising plan contributions over the next eight months.
+
 ### By the numbers
 
 - Across 31 studies (N = 13,765), temporal landmarks had a small positive average effect (g = 0.332), with very high heterogeneity (I² = 90.8%)[^ch15-13]
@@ -307,35 +309,35 @@ The Zeigarnik effect is the old claim that we remember unfinished tasks better t
 
 ### Why it happens
 
-Unfinished goals seem to stay active in the mind. In experiments by Masicampo and Baumeister, unfinished goals caused intrusive thoughts and made goal-related words more accessible, and these effects disappeared when people made a specific plan for finishing the goal. Whether that activation actually improves memory for the task is a different question, and there the evidence is weak: the memory advantage has proven hard to replicate and may depend on things like the experimenter's authority and how involved people are in the task.[^ch15-15][^ch15-16]
+Unfinished goals seem to stay active in the mind. In experiments by Masicampo and Baumeister, unfinished goals caused intrusive thoughts and made goal-related words more accessible, and these effects disappeared when people made a specific plan for finishing the goal. Whether that activation actually improves memory for the task is a different question, and there the evidence is weak: the memory advantage has proven hard to replicate and may depend on things like the experimenter's authority and how involved people are in the task.[^ch15-16][^ch15-17]
 
 ### What the research shows
 
-**The meta-analysis.** Ghibellini & Meier, Humanities and Social Sciences Communications, 2025[^ch15-16] ‡. Meta-analysis of Zeigarnik (recall) and Ovsiankina (resumption) studies. No memory advantage for unfinished tasks, but a general tendency to resume them; the Zeigarnik effect may depend on situational factors (e.g. experimenter authority, task involvement) that were more common historically. *Why it matters:* Overturns one of pop psychology's favourite 'facts'.
+**The meta-analysis.** Ghibellini & Meier, Humanities and Social Sciences Communications, 2025[^ch15-17] ‡. Meta-analysis of Zeigarnik (recall) and Ovsiankina (resumption) studies. No memory advantage for unfinished tasks, but a general tendency to resume them; the Zeigarnik effect may depend on situational factors (e.g. experimenter authority, task involvement) that were more common historically. *Why it matters:* Overturns one of pop psychology's favourite 'facts'.
 
-**Large anagram study.** Ghibellini & Meier, Quarterly Journal of Experimental Psychology, 2025[^ch15-17] ‡. Over 1,000 adults solved 12 anagrams; unsolved ones were shown the solution after 60 seconds; free recall measured. Overall, people recalled more unsolved than solved anagrams, but only those high in 'hope of success' showed a greater tendency to remember unsolved ones. *Why it matters:* Any memory advantage may depend on personality and on how much people care about succeeding.
+**Large anagram study.** Ghibellini & Meier, Quarterly Journal of Experimental Psychology, 2025[^ch15-18] ‡. Over 1,000 adults solved 12 anagrams; unsolved ones were shown the solution after 60 seconds; free recall measured. Overall, people recalled more unsolved than solved anagrams, but only those high in 'hope of success' showed a greater tendency to remember unsolved ones. *Why it matters:* Any memory advantage may depend on personality and on how much people care about succeeding.
 
-**Making a plan quiets the mind.** Masicampo & Baumeister, Journal of Personality and Social Psychology, 2011[^ch15-15] ‡. Several studies activating unfulfilled goals, with or without a chance to make specific plans. Unfinished goals caused intrusive thoughts, higher accessibility of goal-related words and poorer performance on an unrelated anagram task; making specific plans eliminated these effects. *Why it matters:* If an unfinished task is nagging at you, writing down a plan may be enough to let it go.
+**Making a plan quiets the mind.** Masicampo & Baumeister, Journal of Personality and Social Psychology, 2011[^ch15-16] ‡. Several studies activating unfulfilled goals, with or without a chance to make specific plans. Unfinished goals caused intrusive thoughts, higher accessibility of goal-related words and poorer performance on an unrelated anagram task; making specific plans eliminated these effects. *Why it matters:* If an unfinished task is nagging at you, writing down a plan may be enough to let it go.
 
 ### By the numbers
 
-- A meta-analysis found no memory advantage for unfinished tasks, but a general tendency to resume them[^ch15-16]
-- In a study of more than 1,000 adults solving 12 anagrams, only people high in 'hope of success' showed a greater tendency to remember the unsolved ones[^ch15-17]
+- A meta-analysis found no memory advantage for unfinished tasks, but a general tendency to resume them[^ch15-17]
+- In a study of more than 1,000 adults solving 12 anagrams, only people high in 'hope of success' showed a greater tendency to remember the unsolved ones[^ch15-18]
 
 ### It works best when
 
-- People are high in 'hope of success' (achievement motivation)[^ch15-17]
-- Possibly when the experimenter has authority, the task is demanding and people are highly involved (proposed explanations, not yet tested directly)[^ch15-16]
+- People are high in 'hope of success' (achievement motivation)[^ch15-18]
+- Possibly when the experimenter has authority, the task is demanding and people are highly involved (proposed explanations, not yet tested directly)[^ch15-17]
 
 ### It weakens or disappears when
 
-- In general: the memory advantage did not survive meta-analysis[^ch15-16]
-- People make a specific plan for the unfinished goal, which removes intrusive thoughts and interference[^ch15-15]
+- In general: the memory advantage did not survive meta-analysis[^ch15-17]
+- People make a specific plan for the unfinished goal, which removes intrusive thoughts and interference[^ch15-16]
 
 ### Myth vs. reality
 
-- **Myth:** We remember unfinished tasks better than finished ones (the Zeigarnik effect is a solid fact). **Reality:** A recent meta-analysis found no memory advantage for unfinished tasks; the memory advantage has proven particularly hard to replicate.[^ch15-16]
-- **Myth:** Cliffhangers and 'incomplete profile' nags work because of the Zeigarnik memory effect. **Reality:** If they work, the better-supported explanation is the tendency to resume interrupted tasks (Ovsiankina effect), not superior memory. No commerce test of either was found.[^ch15-16]
+- **Myth:** We remember unfinished tasks better than finished ones (the Zeigarnik effect is a solid fact). **Reality:** A recent meta-analysis found no memory advantage for unfinished tasks; the memory advantage has proven particularly hard to replicate.[^ch15-17]
+- **Myth:** Cliffhangers and 'incomplete profile' nags work because of the Zeigarnik memory effect. **Reality:** If they work, the better-supported explanation is the tendency to resume interrupted tasks (Ovsiankina effect), not superior memory. No commerce test of either was found.[^ch15-17]
 
 ### Where you'll see it
 
@@ -374,44 +376,44 @@ Curiosity is the uncomfortable feeling of noticing a gap in our knowledge. That 
 
 ### Why it happens
 
-Loewenstein argued that curiosity is a kind of deprivation: once we notice that we're missing a piece of information, we feel a pull to get it, much like hunger. This explains why curiosity is intense, short-lived, linked to impulsiveness, and often disappointing once satisfied. Brain-imaging work found that feeling curious about a trivia answer activated regions previously linked to anticipated reward, and people were willing to spend scarce tokens or waiting time to learn answers they were curious about.[^ch15-18][^ch15-19]
+Loewenstein argued that curiosity is a kind of deprivation: once we notice that we're missing a piece of information, we feel a pull to get it, much like hunger. This explains why curiosity is intense, short-lived, linked to impulsiveness, and often disappointing once satisfied. Brain-imaging work found that feeling curious about a trivia answer activated regions previously linked to anticipated reward, and people were willing to spend scarce tokens or waiting time to learn answers they were curious about.[^ch15-19][^ch15-20]
 
 ### The classic study
 
-George Loewenstein, Psychological Bulletin, 1994[^ch15-18]. Reviewed two waves of curiosity research from the 1960s to the 1980s and proposed a new account.
+George Loewenstein, Psychological Bulletin, 1994[^ch15-19]. Reviewed two waves of curiosity research from the 1960s to the 1980s and proposed a new account.
 
 - Earlier theories failed to explain why people voluntarily seek out curiosity and did not identify the situations that trigger it.
 - Loewenstein proposed that curiosity arises from perceiving a gap in knowledge or understanding, explaining its intensity, transience, link to impulsivity and tendency to disappoint when satisfied.
 
 ### What the research shows
 
-**Curiosity lights up the reward system.** Kang et al., Psychological Science, 2009[^ch15-19] ‡. Brain scanning while reading trivia questions, followed by behavioural studies. Curiosity correlated with activity in caudate regions linked to anticipated reward; more curious participants spent more scarce resources (tokens or waiting time) to learn answers, and higher curiosity predicted better recall of surprising answers 1 to 2 weeks later. *Why it matters:* Shows that curiosity behaves like wanting a reward, and that people will pay for it.
+**Curiosity lights up the reward system.** Kang et al., Psychological Science, 2009[^ch15-20] ‡. Brain scanning while reading trivia questions, followed by behavioural studies. Curiosity correlated with activity in caudate regions linked to anticipated reward; more curious participants spent more scarce resources (tokens or waiting time) to learn answers, and higher curiosity predicted better recall of surprising answers 1 to 2 weeks later. *Why it matters:* Shows that curiosity behaves like wanting a reward, and that people will pay for it.
 
-**The Pandora effect.** Hsee & Ruan, Psychological Science, 2016[^ch15-20] ‡. Four controlled experiments. Curiosity led people to expose themselves to aversive stimuli, even electric shocks, with no apparent benefit, in order to resolve uncertainty. *Why it matters:* Curiosity can work against our own interests.
+**The Pandora effect.** Hsee & Ruan, Psychological Science, 2016[^ch15-21] ‡. Four controlled experiments. Curiosity led people to expose themselves to aversive stimuli, even electric shocks, with no apparent benefit, in order to resolve uncertainty. *Why it matters:* Curiosity can work against our own interests.
 
-**Unfinished teasers can backfire.** Mandler et al., Psychology & Marketing, 2024[^ch15-21] ‡. A qualitative pilot study and five experiments. Unfinished teasers ('This article is…') reduced purchases of paid content but increased consumption of free content; payment requirements activated persuasion knowledge and suppressed the curiosity effect. *Why it matters:* Clickbait-style teasers work for free content, but can put people off when money is involved.
+**Unfinished teasers can backfire.** Mandler et al., Psychology & Marketing, 2024[^ch15-22] ‡. A qualitative pilot study and five experiments. Unfinished teasers ('This article is…') reduced purchases of paid content but increased consumption of free content; payment requirements activated persuasion knowledge and suppressed the curiosity effect. *Why it matters:* Clickbait-style teasers work for free content, but can put people off when money is involved.
 
-**Curiosity reduces scepticism toward ads.** Hüttl-Maack, Sedghi & Daume, Journal of Consumer Psychology, 2024[^ch15-22] ‡. Four studies. Creating an information gap and then resolving it made consumers less sceptical of the advertised product, improving attitudes and purchase intentions, via positive affect. *Why it matters:* The 'tease then reveal' format can lower our guard.
+**Curiosity reduces scepticism toward ads.** Hüttl-Maack, Sedghi & Daume, Journal of Consumer Psychology, 2024[^ch15-23] ‡. Four studies. Creating an information gap and then resolving it made consumers less sceptical of the advertised product, improving attitudes and purchase intentions, via positive affect. *Why it matters:* The 'tease then reveal' format can lower our guard.
 
 ### By the numbers
 
-- Curious participants recalled surprising trivia answers better 1 to 2 weeks later[^ch15-19]
-- In four experiments, curiosity led people to expose themselves to electric shocks with no apparent benefit[^ch15-20]
-- Across seven studies (n = 2835), mystery products increased consumers' desire to talk about them[^ch15-23]
+- Curious participants recalled surprising trivia answers better 1 to 2 weeks later[^ch15-20]
+- In four experiments, curiosity led people to expose themselves to electric shocks with no apparent benefit[^ch15-21]
+- Across seven studies (n = 2835), mystery products increased consumers' desire to talk about them[^ch15-24]
 
 ### It works best when
 
-- The content is free: unfinished teasers increased consumption of free content[^ch15-21]
-- The gap is created and then resolved, producing positive affect[^ch15-22]
+- The content is free: unfinished teasers increased consumption of free content[^ch15-22]
+- The gap is created and then resolved, producing positive affect[^ch15-23]
 
 ### It weakens or disappears when
 
-- The content must be paid for: unfinished teasers reduced purchases because persuasion knowledge was activated[^ch15-21]
-- Consumers are closed-minded: the conversation-boosting effect of mystery products was attenuated[^ch15-23]
+- The content must be paid for: unfinished teasers reduced purchases because persuasion knowledge was activated[^ch15-22]
+- Consumers are closed-minded: the conversation-boosting effect of mystery products was attenuated[^ch15-24]
 
 ### Myth vs. reality
 
-- **Myth:** Curiosity-bait always boosts sales. **Reality:** Unfinished teasers reduced purchases of paid digital content while increasing consumption of free content.[^ch15-21]
+- **Myth:** Curiosity-bait always boosts sales. **Reality:** Unfinished teasers reduced purchases of paid digital content while increasing consumption of free content.[^ch15-22]
 
 ### Where you'll see it
 
@@ -455,39 +457,39 @@ When rewards arrive unpredictably, rather than every time, people (and animals) 
 
 ### Why it happens
 
-In consumer studies, the uncertainty itself seems to be part of the fun. Shen and colleagues found that when people focus on the process of chasing a reward, uncertainty produces excitement, which boosts motivation. A follow-up found that finding out what you got works like a reward in its own right: the extra repetition happened only when the uncertainty was resolved straight away.[^ch15-24][^ch15-25]
+In consumer studies, the uncertainty itself seems to be part of the fun. Shen and colleagues found that when people focus on the process of chasing a reward, uncertainty produces excitement, which boosts motivation. A follow-up found that finding out what you got works like a reward in its own right: the extra repetition happened only when the uncertainty was resolved straight away.[^ch15-25][^ch15-26]
 
 ### What the research shows
 
-**Uncertain rewards motivate more.** Shen, Fishbach & Hsee, Journal of Consumer Research, 2015[^ch15-24] ‡. Four studies comparing an uncertain reward (50% chance of $2, 50% chance of $1) with a certain, higher-value reward ($2). People invested more effort, time and money to qualify for the uncertain reward, but only when focused on the process of pursuing the reward rather than on the reward itself. *Why it matters:* Explains why 'mystery discounts' can beat a guaranteed better deal.
+**Uncertain rewards motivate more.** Shen, Fishbach & Hsee, Journal of Consumer Research, 2015[^ch15-25] ‡. Four studies comparing an uncertain reward (50% chance of $2, 50% chance of $1) with a certain, higher-value reward ($2). People invested more effort, time and money to qualify for the uncertain reward, but only when focused on the process of pursuing the reward rather than on the reward itself. *Why it matters:* Explains why 'mystery discounts' can beat a guaranteed better deal.
 
-**Uncertain discounts bring people back.** Shen, Hsee & Talloen, Journal of Consumer Research, 2019[^ch15-25] ‡. Four experiments on repeating a behaviour (e.g. a purchase) after an incentive. People repeated a behaviour more when its incentive was uncertain than when it was certain, even when the certain incentive was financially better; the effect required immediate resolution of the uncertainty. *Why it matters:* Directly relevant to scratch-card discounts and 'spin to win' offers.
+**Uncertain discounts bring people back.** Shen, Hsee & Talloen, Journal of Consumer Research, 2019[^ch15-26] ‡. Four experiments on repeating a behaviour (e.g. a purchase) after an incentive. People repeated a behaviour more when its incentive was uncertain than when it was certain, even when the certain incentive was financially better; the effect required immediate resolution of the uncertainty. *Why it matters:* Directly relevant to scratch-card discounts and 'spin to win' offers.
 
-**Loot boxes and problem gambling.** Garea et al., International Gambling Studies, 2021[^ch15-26] ‡. Meta-analysis of 15 studies (problem gambling) and 7 studies (excessive gaming). Loot-box spending correlated with problem-gambling symptoms (r = 0.26) and excessive gaming (r = 0.25); trim-and-fill increased the gambling association to r = 0.37. *Why it matters:* Randomised paid rewards are linked to gambling problems, though the studies are correlational.
+**Loot boxes and problem gambling.** Garea et al., International Gambling Studies, 2021[^ch15-27] ‡. Meta-analysis of 15 studies (problem gambling) and 7 studies (excessive gaming). Loot-box spending correlated with problem-gambling symptoms (r = 0.26) and excessive gaming (r = 0.25); trim-and-fill increased the gambling association to r = 0.37. *Why it matters:* Randomised paid rewards are linked to gambling problems, though the studies are correlational.
 
-**Partial reinforcement isn't always stronger.** Grady et al., Behavioral Neuroscience, 2016[^ch15-27] ‡. Four groups with continuous or partial pairings during acquisition. Partial pairing alone did not produce a strong conditioned response by the end of acquisition; partial followed by continuous pairing gave both strong conditioning and slower extinction. *Why it matters:* Unpredictable reinforcement is not a magic bullet: in humans the details of the schedule matter.
+**Partial reinforcement isn't always stronger.** Grady et al., Behavioral Neuroscience, 2016[^ch15-28] ‡. Four groups with continuous or partial pairings during acquisition. Partial pairing alone did not produce a strong conditioned response by the end of acquisition; partial followed by continuous pairing gave both strong conditioning and slower extinction. *Why it matters:* Unpredictable reinforcement is not a magic bullet: in humans the details of the schedule matter.
 
 ### By the numbers
 
-- People worked harder for a 50% chance of $2 (otherwise $1) than for a guaranteed $2, when focused on the chase[^ch15-24]
-- Across 15 studies, loot-box spending correlated with problem-gambling symptoms at r = 0.26 (r = 0.37 after trim-and-fill)[^ch15-26]
-- In a survey of 1155 adolescents, the link between loot-box spending and problem gambling was more than twice as strong as in adults[^ch15-28]
+- People worked harder for a 50% chance of $2 (otherwise $1) than for a guaranteed $2, when focused on the chase[^ch15-25]
+- Across 15 studies, loot-box spending correlated with problem-gambling symptoms at r = 0.26 (r = 0.37 after trim-and-fill)[^ch15-27]
+- In a survey of 1155 adolescents, the link between loot-box spending and problem gambling was more than twice as strong as in adults[^ch15-29]
 
 ### It works best when
 
-- People focus on the process of pursuing the reward rather than the reward itself[^ch15-24]
-- The uncertainty is resolved immediately, and only after people have started repeating the behaviour[^ch15-25]
+- People focus on the process of pursuing the reward rather than the reward itself[^ch15-25]
+- The uncertainty is resolved immediately, and only after people have started repeating the behaviour[^ch15-26]
 
 ### It weakens or disappears when
 
-- People focus on the outcome (the reward itself)[^ch15-24]
-- Resolution of the uncertainty is delayed[^ch15-25]
-- In human fear conditioning, purely partial pairing weakened acquisition[^ch15-27]
+- People focus on the outcome (the reward itself)[^ch15-25]
+- Resolution of the uncertainty is delayed[^ch15-26]
+- In human fear conditioning, purely partial pairing weakened acquisition[^ch15-28]
 
 ### Myth vs. reality
 
-- **Myth:** Loot boxes have been proven to cause gambling problems. **Reality:** The meta-analytic evidence shows a reliable correlation, not proof of cause; the authors of a large adolescent survey note that loot boxes either cause problem gambling or let companies profit from it.[^ch15-26][^ch15-28]
-- **Myth:** Unpredictable rewards always beat predictable ones. **Reality:** The consumer effect appears only under specific conditions: focus on the process, and immediate resolution of the uncertainty.[^ch15-24][^ch15-25]
+- **Myth:** Loot boxes have been proven to cause gambling problems. **Reality:** The meta-analytic evidence shows a reliable correlation, not proof of cause; the authors of a large adolescent survey note that loot boxes either cause problem gambling or let companies profit from it.[^ch15-27][^ch15-29]
+- **Myth:** Unpredictable rewards always beat predictable ones. **Reality:** The consumer effect appears only under specific conditions: focus on the process, and immediate resolution of the uncertainty.[^ch15-25][^ch15-26]
 
 ### Where you'll see it
 
@@ -531,30 +533,37 @@ Paid randomised rewards (loot boxes) are regulated or restricted in some jurisdi
 
 ### Why it happens
 
-According to Berridge and Robinson, 'wanting' is produced by large, robust brain systems that include dopamine, while 'liking', the actual pleasure of a reward, depends on smaller and more fragile systems that don't rely on dopamine. Because the two systems are separate, things that boost wanting, such as cues linked to a reward or stress, don't necessarily make the reward any more enjoyable.[^ch15-29][^ch15-30]
+According to Berridge and Robinson, 'wanting' is produced by large, robust brain systems that include dopamine, while 'liking', the actual pleasure of a reward, depends on smaller and more fragile systems that don't rely on dopamine. Because the two systems are separate, things that boost wanting, such as cues linked to a reward or stress, don't necessarily make the reward any more enjoyable.[^ch15-30][^ch15-31]
+
+### The classic study
+
+Kent Berridge and Terry Robinson, Brain Research Reviews, 1998[^ch15-32]. Reviewed neurochemical, electrophysiological, and behavioural reward literature alongside taste-reactivity experiments in rats depleted of up to 99% of nucleus accumbens and neostriatal dopamine.
+
+- Dopamine-depleted rats showed normal hedonic taste reactions to sucrose versus quinine and normal hedonic learning.
+- The authors concluded dopamine is not needed for hedonic 'liking' or reward learning, but instead mediates incentive salience ('wanting').
 
 ### What the research shows
 
-**A quarter-century of incentive sensitization.** Berridge & Robinson, American Psychologist, 2016[^ch15-29] ‡. Narrative review. Wanting and liking rely on dissociable circuitry; wanting depends on mesolimbic dopamine while liking does not; evidence for incentive-sensitization theory of addiction has continued to grow and is expanding to behavioural addictions. *Why it matters:* The current statement of the theory by its originators.
+**A quarter-century of incentive sensitization.** Berridge & Robinson, American Psychologist, 2016[^ch15-30] ‡. Narrative review. Wanting and liking rely on dissociable circuitry; wanting depends on mesolimbic dopamine while liking does not; evidence for incentive-sensitization theory of addiction has continued to grow and is expanding to behavioural addictions. *Why it matters:* The current statement of the theory by its originators.
 
-**Stress boosts wanting, not liking.** Pool, Brosch, Delplanque & Sander, Journal of Experimental Psychology: Animal Learning and Cognition, 2015[^ch15-30] ‡. Pavlovian-instrumental transfer task with a stress or no-stress induction. Stressed participants put in more effort when the reward cue appeared, but did not report the reward as more pleasurable. *Why it matters:* Suggests why stress can drive cravings and 'retail therapy' without extra enjoyment.
+**Stress boosts wanting, not liking.** Pool, Brosch, Delplanque & Sander, Journal of Experimental Psychology: Animal Learning and Cognition, 2015[^ch15-31] ‡. Pavlovian-instrumental transfer task with a stress or no-stress induction. Stressed participants put in more effort when the reward cue appeared, but did not report the reward as more pleasurable. *Why it matters:* Suggests why stress can drive cravings and 'retail therapy' without extra enjoyment.
 
-**Lusting while loathing.** Litt, Khan & Shiv, Psychological Science, 2010[^ch15-31] ‡. Two experiments in which participants were 'jilted' (failed to obtain a desired outcome). People who failed to win a prize were willing to pay more for it than winners, yet more likely to trade it away once they got it. *Why it matters:* Missing out can make us want something more while liking it less: a direct consumer illustration.
+**Lusting while loathing.** Litt, Khan & Shiv, Psychological Science, 2010[^ch15-33] ‡. Two experiments in which participants were 'jilted' (failed to obtain a desired outcome). People who failed to win a prize were willing to pay more for it than winners, yet more likely to trade it away once they got it. *Why it matters:* Missing out can make us want something more while liking it less: a direct consumer illustration.
 
 ### By the numbers
 
-- People who failed to win a prize were willing to pay more for it than winners, but more likely to trade it away once they had it[^ch15-31]
-- Under stress, people worked harder when a chocolate-reward cue appeared, without finding the reward more pleasant[^ch15-30]
+- People who failed to win a prize were willing to pay more for it than winners, but more likely to trade it away once they had it[^ch15-33]
+- Under stress, people worked harder when a chocolate-reward cue appeared, without finding the reward more pleasant[^ch15-31]
 
 ### It works best when
 
-- Wanting is triggered by reward-associated cues, especially in susceptible individuals with sensitized dopamine systems[^ch15-29]
-- People are under stress[^ch15-30]
-- People have been thwarted from obtaining a desired outcome, especially those low in felt affect intensity[^ch15-31]
+- Wanting is triggered by reward-associated cues, especially in susceptible individuals with sensitized dopamine systems[^ch15-30]
+- People are under stress[^ch15-31]
+- People have been thwarted from obtaining a desired outcome, especially those low in felt affect intensity[^ch15-33]
 
 ### Myth vs. reality
 
-- **Myth:** Dopamine is the pleasure chemical. **Reality:** According to incentive-sensitization theory, dopamine drives 'wanting'; 'liking' is mediated by separate systems that do not depend on dopamine.[^ch15-29]
+- **Myth:** Dopamine is the pleasure chemical. **Reality:** According to incentive-sensitization theory, dopamine drives 'wanting'; 'liking' is mediated by separate systems that do not depend on dopamine.[^ch15-30]
 
 ### Where you'll see it
 
@@ -597,40 +606,40 @@ We get pleasure (or dread) from thinking about things that haven't happened yet.
 
 ### Why it happens
 
-Standard economics says we should want good things as soon as possible. Loewenstein pointed out that anticipation is itself a source of pleasure (savouring) or pain (dread), which explains why people sometimes delay a treat or get something unpleasant over with quickly. Later work suggests savouring leaves emotional memory traces that are reactivated during the experience and when we remember it.[^ch15-32][^ch15-33]
+Standard economics says we should want good things as soon as possible. Loewenstein pointed out that anticipation is itself a source of pleasure (savouring) or pain (dread), which explains why people sometimes delay a treat or get something unpleasant over with quickly. Later work suggests savouring leaves emotional memory traces that are reactivated during the experience and when we remember it.[^ch15-34][^ch15-35]
 
 ### The classic study
 
-George Loewenstein, The Economic Journal, 1987[^ch15-32]. Developed a model of intertemporal choice that adds utility from anticipating delayed consumption.
+George Loewenstein, The Economic Journal, 1987[^ch15-34]. Developed a model of intertemporal choice that adds utility from anticipating delayed consumption.
 
 - The model explains why someone who generally prefers things sooner may still delay desirable outcomes, or get unpleasant ones over with quickly.
 - It has implications for saving, for estimating discount rates and for policy aimed at short-sighted behaviour.
 
 ### What the research shows
 
-**Waiting for Merlot.** Kumar, Killingsworth & Gilovich, Psychological Science, 2014[^ch15-34] ‡. Four studies, including a large-scale experience-sampling study and an archival analysis. People derived more happiness from anticipating experiential purchases than material ones; waiting for an experience was more pleasurable and exciting than waiting for a possession. *Why it matters:* If you want the waiting to feel good, buy experiences.
+**Waiting for Merlot.** Kumar, Killingsworth & Gilovich, Psychological Science, 2014[^ch15-36] ‡. Four studies, including a large-scale experience-sampling study and an archival analysis. People derived more happiness from anticipating experiential purchases than material ones; waiting for an experience was more pleasurable and exciting than waiting for a possession. *Why it matters:* If you want the waiting to feel good, buy experiences.
 
-**The holiday happiness study.** Nawijn, Marchand, Veenhoven & Vingerhoets, Applied Research in Quality of Life, 2010[^ch15-35] ‡. Pre-test/post-test study of 1,530 Dutch individuals, 974 of them vacationers. Vacationers were happier than non-vacationers before the trip, possibly because they were anticipating it; afterwards, there was generally no difference unless the trip was very relaxed. *Why it matters:* The happiness boost from a holiday may come more from looking forward to it than from the trip itself.
+**The holiday happiness study.** Nawijn, Marchand, Veenhoven & Vingerhoets, Applied Research in Quality of Life, 2010[^ch15-37] ‡. Pre-test/post-test study of 1,530 Dutch individuals, 974 of them vacationers. Vacationers were happier than non-vacationers before the trip, possibly because they were anticipating it; afterwards, there was generally no difference unless the trip was very relaxed. *Why it matters:* The happiness boost from a holiday may come more from looking forward to it than from the trip itself.
 
-**Savouring makes the real thing better.** Chun, Diehl & MacInnis, Journal of Marketing, 2017[^ch15-33] ‡. Five studies with different manipulations. Savouring an upcoming experience increased enjoyment both during the experience and when it was remembered. *Why it matters:* Anticipation isn't just a prelude; it can improve the experience itself.
+**Savouring makes the real thing better.** Chun, Diehl & MacInnis, Journal of Marketing, 2017[^ch15-35] ‡. Five studies with different manipulations. Savouring an upcoming experience increased enjoyment both during the experience and when it was remembered. *Why it matters:* Anticipation isn't just a prelude; it can improve the experience itself.
 
 ### By the numbers
 
-- In a study of 1,530 Dutch adults, 974 holidaymakers were happier than non-holidaymakers before their trip, but generally not after it[^ch15-35]
-- Four studies found that waiting for an experience is more pleasurable and exciting than waiting for a material good[^ch15-34]
+- In a study of 1,530 Dutch adults, 974 holidaymakers were happier than non-holidaymakers before their trip, but generally not after it[^ch15-37]
+- Four studies found that waiting for an experience is more pleasurable and exciting than waiting for a material good[^ch15-36]
 
 ### It works best when
 
-- The purchase is an experience (a trip, a meal) rather than a material good[^ch15-34]
+- The purchase is an experience (a trip, a meal) rather than a material good[^ch15-36]
 
 ### It weakens or disappears when
 
-- Something interferes with people's motivation, ability or opportunity to form or retrieve emotional memories of savouring[^ch15-33]
-- The outcome is unpleasant: anticipation becomes dread, and people prefer to get it over with[^ch15-32]
+- Something interferes with people's motivation, ability or opportunity to form or retrieve emotional memories of savouring[^ch15-35]
+- The outcome is unpleasant: anticipation becomes dread, and people prefer to get it over with[^ch15-34]
 
 ### Myth vs. reality
 
-- **Myth:** A holiday makes you happier for weeks afterwards. **Reality:** In a Dutch study, holidaymakers were generally no happier than non-holidaymakers after their trip, unless it had been very relaxed; the clearest difference was before the trip.[^ch15-35]
+- **Myth:** A holiday makes you happier for weeks afterwards. **Reality:** In a Dutch study, holidaymakers were generally no happier than non-holidaymakers after their trip, unless it had been very relaxed; the clearest difference was before the trip.[^ch15-37]
 
 ### Where you'll see it
 
@@ -669,11 +678,11 @@ Self-determination theory says we have three basic psychological needs: autonomy
 
 ### Why it happens
 
-Ryan and Deci argue that humans are naturally inclined to be curious and engaged, but that this depends on the social conditions around them. When our need for autonomy, competence and relatedness is supported, we act out of genuine interest or personal value. When we feel pressured or controlled, we may still act, but motivation is more fragile and well-being suffers.[^ch15-36]
+Ryan and Deci argue that humans are naturally inclined to be curious and engaged, but that this depends on the social conditions around them. When our need for autonomy, competence and relatedness is supported, we act out of genuine interest or personal value. When we feel pressured or controlled, we may still act, but motivation is more fragile and well-being suffers.[^ch15-38]
 
 ### The classic study
 
-Richard Ryan and Edward Deci, American Psychologist, 2000[^ch15-36]. Summarised research on the social conditions that support or undermine intrinsic motivation, self-regulation and well-being.
+Richard Ryan and Edward Deci, American Psychologist, 2000[^ch15-38]. Summarised research on the social conditions that support or undermine intrinsic motivation, self-regulation and well-being.
 
 - The findings led to the postulate of three innate psychological needs: competence, autonomy and relatedness.
 - Satisfying these needs yields enhanced self-motivation and mental health; thwarting them diminishes motivation and well-being.
@@ -681,30 +690,30 @@ Richard Ryan and Edward Deci, American Psychologist, 2000[^ch15-36]. Summarised 
 
 ### What the research shows
 
-**SDT in health care.** Ng et al., Perspectives on Psychological Science, 2012[^ch15-37] ‡. Meta-analysis of 184 independent data sets. Practitioner support for autonomy was related to patients' need satisfaction, and need satisfaction and autonomous motivation were positively related to beneficial health outcomes. *Why it matters:* How a doctor talks to you may affect whether you stick with treatment.
+**SDT in health care.** Ng et al., Perspectives on Psychological Science, 2012[^ch15-39] ‡. Meta-analysis of 184 independent data sets. Practitioner support for autonomy was related to patients' need satisfaction, and need satisfaction and autonomous motivation were positively related to beneficial health outcomes. *Why it matters:* How a doctor talks to you may affect whether you stick with treatment.
 
-**SDT-based interventions.** Ntoumanis et al., Health Psychology Review, 2021[^ch15-38] ‡. Meta-analysis of 73 experimental intervention studies. SDT-based interventions produced small-to-medium changes in motivation and health behaviours, including at follow-up, and small positive changes in physical and psychological health; effects were modest and heterogeneous. *Why it matters:* Experimental evidence that supporting autonomy changes behaviour, not just attitudes.
+**SDT-based interventions.** Ntoumanis et al., Health Psychology Review, 2021[^ch15-40] ‡. Meta-analysis of 73 experimental intervention studies. SDT-based interventions produced small-to-medium changes in motivation and health behaviours, including at follow-up, and small positive changes in physical and psychological health; effects were modest and heterogeneous. *Why it matters:* Experimental evidence that supporting autonomy changes behaviour, not just attitudes.
 
-**Is motivation really a continuum?.** Howard, Gagné & Bureau, Psychological Bulletin, 2017[^ch15-39] ‡. Meta-analysis of 486 samples (over 205,000 participants). Results largely supported a continuum-like structure of motivation, but did not support separating integrated regulation or three subtypes of intrinsic motivation. *Why it matters:* The core idea holds up, though some of the theory's finer categories don't.
+**Is motivation really a continuum?.** Howard, Gagné & Bureau, Psychological Bulletin, 2017[^ch15-41] ‡. Meta-analysis of 486 samples (over 205,000 participants). Results largely supported a continuum-like structure of motivation, but did not support separating integrated regulation or three subtypes of intrinsic motivation. *Why it matters:* The core idea holds up, though some of the theory's finer categories don't.
 
 ### By the numbers
 
-- A meta-analysis of seventy-three experimental studies found SDT-based health interventions produced small-to-medium improvements in health behaviours[^ch15-38]
-- Data from 486 samples and over 205,000 participants largely supported SDT's continuum of motivation[^ch15-39]
-- 184 independent data sets linked autonomy support and need satisfaction with better health outcomes[^ch15-37]
+- A meta-analysis of seventy-three experimental studies found SDT-based health interventions produced small-to-medium improvements in health behaviours[^ch15-40]
+- Data from 486 samples and over 205,000 participants largely supported SDT's continuum of motivation[^ch15-41]
+- 184 independent data sets linked autonomy support and need satisfaction with better health outcomes[^ch15-39]
 
 ### It works best when
 
-- Interventions increase need support and autonomous motivation (controlled motivation did not predict behaviour change)[^ch15-38]
+- Interventions increase need support and autonomous motivation (controlled motivation did not predict behaviour change)[^ch15-40]
 
 ### It weakens or disappears when
 
-- Effects of SDT-based interventions are modest and vary widely between studies[^ch15-38]
-- Finer distinctions (integrated regulation; three types of intrinsic motivation) were not supported[^ch15-39]
+- Effects of SDT-based interventions are modest and vary widely between studies[^ch15-40]
+- Finer distinctions (integrated regulation; three types of intrinsic motivation) were not supported[^ch15-41]
 
 ### Myth vs. reality
 
-- **Myth:** Applying SDT transforms behaviour dramatically. **Reality:** In health interventions, effects are real but modest and heterogeneous.[^ch15-38]
+- **Myth:** Applying SDT transforms behaviour dramatically. **Reality:** In health interventions, effects are real but modest and heterogeneous.[^ch15-40]
 
 ### Where you'll see it
 
@@ -742,45 +751,45 @@ When people get an expected, tangible reward for an activity they already find i
 
 ### Why it happens
 
-One explanation, from self-perception theory, is that we infer our own motives from our behaviour: 'I did it for the reward, so I must not really like it'. Self-determination theory adds that rewards can feel controlling, which undermines our sense of autonomy. Positive feedback, which signals competence rather than control, tends to have the opposite effect.[^ch15-40][^ch15-41]
+One explanation, from self-perception theory, is that we infer our own motives from our behaviour: 'I did it for the reward, so I must not really like it'. Self-determination theory adds that rewards can feel controlling, which undermines our sense of autonomy. Positive feedback, which signals competence rather than control, tends to have the opposite effect.[^ch15-42][^ch15-43]
 
 ### The classic study
 
-Mark Lepper, David Greene and Richard Nisbett, Journal of Personality and Social Psychology, 1973[^ch15-40]. A field experiment with children who already showed interest in a drawing activity. Some agreed to draw in order to get an award (expected award); some got the award as a surprise (unexpected award); some got nothing.
+Mark Lepper, David Greene and Richard Nisbett, Journal of Personality and Social Psychology, 1973[^ch15-42]. A field experiment with children who already showed interest in a drawing activity. Some agreed to draw in order to get an award (expected award); some got the award as a surprise (unexpected award); some got nothing.
 
 - Children in the expected-award condition later showed less intrinsic interest in the activity than children in the unexpected-award or no-award conditions.
 
 ### What the research shows
 
-**The 128-study meta-analysis.** Deci, Koestner & Ryan, Psychological Bulletin, 1999[^ch15-41] ‡. Meta-analysis of 128 studies. Engagement-, completion- and performance-contingent rewards significantly undermined free-choice intrinsic motivation (d = -0.40, -0.36, -0.28); positive feedback enhanced it (d = 0.33). *Why it matters:* The strongest case that tangible, expected rewards can undermine interest.
+**The 128-study meta-analysis.** Deci, Koestner & Ryan, Psychological Bulletin, 1999[^ch15-43] ‡. Meta-analysis of 128 studies. Engagement-, completion- and performance-contingent rewards significantly undermined free-choice intrinsic motivation (d = -0.40, -0.36, -0.28); positive feedback enhanced it (d = 0.33). *Why it matters:* The strongest case that tangible, expected rewards can undermine interest.
 
-**The sceptical meta-analysis.** Cameron & Pierce, Review of Educational Research, 1994[^ch15-42] ‡. Meta-analysis of 96 between-groups experiments. Overall, reward did not decrease intrinsic motivation; verbal praise increased it; the only negative effect was a minimal one when expected tangible rewards were given simply for doing a task. *Why it matters:* The debate is real: the effect is narrower than pop psychology suggests.
+**The sceptical meta-analysis.** Cameron & Pierce, Review of Educational Research, 1994[^ch15-44] ‡. Meta-analysis of 96 between-groups experiments. Overall, reward did not decrease intrinsic motivation; verbal praise increased it; the only negative effect was a minimal one when expected tangible rewards were given simply for doing a task. *Why it matters:* The debate is real: the effect is narrower than pop psychology suggests.
 
-**Paying for online reviews.** Khern-am-nuai, Kannan & Ghasemkhani, Information Systems Research, 2018[^ch15-43] ‡. Natural experiment (difference-in-differences) when a platform suddenly began paying for reviews. Reviews became more positive but lower in quality; existing reviewers participated less after monetary incentives were introduced. *Why it matters:* A real-world case consistent with crowding out among people who were already contributing for free.
+**Paying for online reviews.** Khern-am-nuai, Kannan & Ghasemkhani, Information Systems Research, 2018[^ch15-45] ‡. Natural experiment (difference-in-differences) when a platform suddenly began paying for reviews. Reviews became more positive but lower in quality; existing reviewers participated less after monetary incentives were introduced. *Why it matters:* A real-world case consistent with crowding out among people who were already contributing for free.
 
-**Pay enough or don't pay at all.** Gneezy & Rustichini, Quarterly Journal of Economics, 2000[^ch15-44] ‡. Experiments comparing no pay with small and larger payments. Offering money did not always help: participants offered monetary incentives sometimes performed worse than those offered nothing, although larger amounts beat smaller ones. *Why it matters:* Small rewards can be worse than none.
+**Pay enough or don't pay at all.** Gneezy & Rustichini, Quarterly Journal of Economics, 2000[^ch15-46] ‡. Experiments comparing no pay with small and larger payments. Offering money did not always help: participants offered monetary incentives sometimes performed worse than those offered nothing, although larger amounts beat smaller ones. *Why it matters:* Small rewards can be worse than none.
 
 ### By the numbers
 
-- Across 128 studies, expected tangible rewards undermined free-choice interest (d = -0.40 for engagement-contingent rewards), while positive feedback increased it (d = 0.33)[^ch15-41]
-- A meta-analysis of 96 experiments concluded that, overall, reward does not decrease intrinsic motivation[^ch15-42]
-- Across 183 samples (N = 212,468), intrinsic motivation still predicted performance when incentives were present[^ch15-45]
+- Across 128 studies, expected tangible rewards undermined free-choice interest (d = -0.40 for engagement-contingent rewards), while positive feedback increased it (d = 0.33)[^ch15-43]
+- A meta-analysis of 96 experiments concluded that, overall, reward does not decrease intrinsic motivation[^ch15-44]
+- Across 183 samples (N = 212,468), intrinsic motivation still predicted performance when incentives were present[^ch15-47]
 
 ### It works best when
 
-- Rewards are tangible and expected, especially for simply engaging in or completing a task[^ch15-41][^ch15-42]
-- The people rewarded are children rather than college students[^ch15-41]
-- Incentives are directly tied to performance ('crowding out' of intrinsic motivation's role)[^ch15-45]
+- Rewards are tangible and expected, especially for simply engaging in or completing a task[^ch15-43][^ch15-44]
+- The people rewarded are children rather than college students[^ch15-43]
+- Incentives are directly tied to performance ('crowding out' of intrinsic motivation's role)[^ch15-47]
 
 ### It weakens or disappears when
 
-- The reward is unexpected[^ch15-40]
-- The reward is verbal praise or positive feedback, which increases interest[^ch15-41][^ch15-42]
+- The reward is unexpected[^ch15-42]
+- The reward is verbal praise or positive feedback, which increases interest[^ch15-43][^ch15-44]
 
 ### Myth vs. reality
 
-- **Myth:** Rewards always kill motivation. **Reality:** The undermining effect is specific to expected tangible rewards; positive feedback increases interest, and one meta-analysis found no overall decrease from reward.[^ch15-41][^ch15-42]
-- **Myth:** The question is settled. **Reality:** Meta-analyses have reached 'dramatically opposed' conclusions; commentators disagree on which review is right.[^ch15-46]
+- **Myth:** Rewards always kill motivation. **Reality:** The undermining effect is specific to expected tangible rewards; positive feedback increases interest, and one meta-analysis found no overall decrease from reward.[^ch15-43][^ch15-44]
+- **Myth:** The question is settled. **Reality:** Meta-analyses have reached 'dramatically opposed' conclusions; commentators disagree on which review is right.[^ch15-48]
 
 ### Where you'll see it
 
@@ -818,41 +827,41 @@ Setting a clear, demanding goal tends to improve performance compared with vague
 
 ### The classic study
 
-Edwin Locke and Gary Latham, American Psychologist, 2002[^ch15-47]. Summarised 35 years of empirical research on goal setting.
+Edwin Locke and Gary Latham, American Psychologist, 2002[^ch15-49]. Summarised 35 years of empirical research on goal setting.
 
 - They described the core findings of the theory, the mechanisms by which goals operate, moderators of goal effects, and the relation of goals to satisfaction and incentives.
 - They argued for the theory's external validity and practical significance, and also described its limitations.
 
 ### What the research shows
 
-**Goal setting in randomised trials.** Epton, Currie & Armitage, Journal of Consulting and Clinical Psychology, 2017[^ch15-48] ‡. Systematic review and meta-analysis of randomised controlled trials: 141 papers, 384 effect sizes, N = 16,523. Goal setting had a small positive unique effect on behaviour change (d = .34), especially when goals were difficult, set publicly or shared by a group. *Why it matters:* The best estimate of how much goal setting itself changes behaviour.
+**Goal setting in randomised trials.** Epton, Currie & Armitage, Journal of Consulting and Clinical Psychology, 2017[^ch15-50] ‡. Systematic review and meta-analysis of randomised controlled trials: 141 papers, 384 effect sizes, N = 16,523. Goal setting had a small positive unique effect on behaviour change (d = .34), especially when goals were difficult, set publicly or shared by a group. *Why it matters:* The best estimate of how much goal setting itself changes behaviour.
 
-**Goals help most on simple tasks.** Wood, Mento & Locke, Journal of Applied Psychology, 1987[^ch15-49] ‡. Meta-analysis of 125 studies examining task complexity as a moderator. Goal-setting effects were strongest for easy tasks (d = .76) and weakest for complex tasks such as business simulations and research productivity (d = .42). *Why it matters:* Goals help most where effort, not strategy, is the bottleneck.
+**Goals help most on simple tasks.** Wood, Mento & Locke, Journal of Applied Psychology, 1987[^ch15-51] ‡. Meta-analysis of 125 studies examining task complexity as a moderator. Goal-setting effects were strongest for easy tasks (d = .76) and weakest for complex tasks such as business simulations and research productivity (d = .42). *Why it matters:* Goals help most where effort, not strategy, is the bottleneck.
 
-**A large field experiment that found nothing.** Dobronyi, Oreopoulos & Petronijevic, Journal of Research on Educational Effectiveness, 2019[^ch15-50] ‡. Randomised field experiment of two online goal-setting interventions, with or without reminders. No evidence of an effect on grade point average, course credits or second-year persistence. *Why it matters:* A short online goal-setting exercise is not a reliable fix.
+**A large field experiment that found nothing.** Dobronyi, Oreopoulos & Petronijevic, Journal of Research on Educational Effectiveness, 2019[^ch15-52] ‡. Randomised field experiment of two online goal-setting interventions, with or without reminders. No evidence of an effect on grade point average, course credits or second-year persistence. *Why it matters:* A short online goal-setting exercise is not a reliable fix.
 
-**Goals gone wild.** Ordóñez, Schweitzer, Galinsky & Bazerman, Academy of Management Perspectives, 2009[^ch15-51] ‡. Review and argument. The authors argue that the benefits of goal setting have been overstated and identify side effects including narrow focus, distorted risk preferences, unethical behaviour, inhibited learning and reduced intrinsic motivation. *Why it matters:* Targets can encourage cutting corners.
+**Goals gone wild.** Ordóñez, Schweitzer, Galinsky & Bazerman, Academy of Management Perspectives, 2009[^ch15-53] ‡. Review and argument. The authors argue that the benefits of goal setting have been overstated and identify side effects including narrow focus, distorted risk preferences, unethical behaviour, inhibited learning and reduced intrinsic motivation. *Why it matters:* Targets can encourage cutting corners.
 
 ### By the numbers
 
-- Across 384 effect sizes from randomised trials (N = 16,523), goal setting had a small positive effect on behaviour (d = .34)[^ch15-48]
-- Goal-setting effects were larger on easy tasks (d = .76) than on complex tasks (d = .42)[^ch15-49]
-- In a field experiment with about 1,400 students, online goal-setting exercises had no detectable effect on grades or persistence[^ch15-50]
+- Across 384 effect sizes from randomised trials (N = 16,523), goal setting had a small positive effect on behaviour (d = .34)[^ch15-50]
+- Goal-setting effects were larger on easy tasks (d = .76) than on complex tasks (d = .42)[^ch15-51]
+- In a field experiment with about 1,400 students, online goal-setting exercises had no detectable effect on grades or persistence[^ch15-52]
 
 ### It works best when
 
-- The goal is difficult, set publicly, or a group goal[^ch15-48]
-- The task is simple (e.g. reaction time, brainstorming)[^ch15-49]
+- The goal is difficult, set publicly, or a group goal[^ch15-50]
+- The task is simple (e.g. reaction time, brainstorming)[^ch15-51]
 
 ### It weakens or disappears when
 
-- The task is complex (business simulations, scientific work)[^ch15-49]
-- The intervention is a brief online goal-setting exercise for students[^ch15-50]
+- The task is complex (business simulations, scientific work)[^ch15-51]
+- The intervention is a brief online goal-setting exercise for students[^ch15-52]
 
 ### Myth vs. reality
 
-- **Myth:** Writing down your goals guarantees success. **Reality:** The average effect of goal setting in randomised trials is small (d = .34), and a large field experiment with students found no effect at all.[^ch15-48][^ch15-50]
-- **Myth:** Goals have no downside. **Reality:** Critics argue goal setting can narrow focus, distort risk-taking and encourage unethical behaviour.[^ch15-51]
+- **Myth:** Writing down your goals guarantees success. **Reality:** The average effect of goal setting in randomised trials is small (d = .34), and a large field experiment with students found no effect at all.[^ch15-50][^ch15-52]
+- **Myth:** Goals have no downside. **Reality:** Critics argue goal setting can narrow focus, distort risk-taking and encourage unethical behaviour.[^ch15-53]
 
 ### Where you'll see it
 
@@ -891,11 +900,11 @@ A habit is a behaviour that has become automatic because we've repeated it in th
 
 ### Why it happens
 
-When we repeat an action in the same context, our brain gradually links the context to the action. After enough repetitions, seeing the context is enough to trigger the behaviour, even without a conscious goal. These links build slowly and don't shift much with our current goals or the occasional slip, which is why habits are both useful and hard to break. Everyday pressures such as time pressure, distraction and tiredness make us fall back on habits even more.[^ch15-52][^ch15-53]
+When we repeat an action in the same context, our brain gradually links the context to the action. After enough repetitions, seeing the context is enough to trigger the behaviour, even without a conscious goal. These links build slowly and don't shift much with our current goals or the occasional slip, which is why habits are both useful and hard to break. Everyday pressures such as time pressure, distraction and tiredness make us fall back on habits even more.[^ch15-54][^ch15-55]
 
 ### The classic study
 
-Phillippa Lally, Cornelia van Jaarsveld, Henry Potts and Jane Wardle, European Journal of Social Psychology, 2010[^ch15-54]. 96 volunteers chose an eating, drinking or exercise behaviour to do daily in the same context (e.g. 'after breakfast') for 12 weeks, and rated how automatic it felt every day.
+Phillippa Lally, Cornelia van Jaarsveld, Henry Potts and Jane Wardle, European Journal of Social Psychology, 2010[^ch15-56]. 96 volunteers chose an eating, drinking or exercise behaviour to do daily in the same context (e.g. 'after breakfast') for 12 weeks, and rated how automatic it felt every day.
 
 - Automaticity rose along a curve that levelled off over time.
 - The time to reach 95% of each person's plateau ranged from 18 to 254 days.
@@ -903,36 +912,36 @@ Phillippa Lally, Cornelia van Jaarsveld, Henry Potts and Jane Wardle, European J
 
 ### What the research shows
 
-**Gym-goers and hospital handwashing.** Buyalskaya, Ho, Milkman, Li, Duckworth & Camerer, PNAS, 2023 (corrected 2023)[^ch15-55] ‡. Machine-learning analysis of large panel data sets. It typically took months to form a gym habit but weeks to form a handwashing habit; more predictable gym-goers responded less to an intervention to boost attendance. *Why it matters:* Huge real-world data reject a single 'magic number' of days.
+**Gym-goers and hospital handwashing.** Buyalskaya, Ho, Milkman, Li, Duckworth & Camerer, PNAS, 2023 (corrected 2023)[^ch15-57] ‡. Machine-learning analysis of large panel data sets. It typically took months to form a gym habit but weeks to form a handwashing habit; more predictable gym-goers responded less to an intervention to boost attendance. *Why it matters:* Huge real-world data reject a single 'magic number' of days.
 
-**Meta-analysis of habit-formation interventions.** Singh, Murphy, Maher & Smith, Healthcare, 2024[^ch15-56] ‡. Systematic review and meta-analysis: 20 studies, 2601 participants. Interventions significantly increased habit scores (SMD 0.69); four studies reporting time to habit gave medians of 59–66 days and means of 106–154 days, with individual variation from 4 to 335 days. Most studies had a high risk of bias. *Why it matters:* Two months is a typical median, but averages are longer and individuals vary hugely.
+**Meta-analysis of habit-formation interventions.** Singh, Murphy, Maher & Smith, Healthcare, 2024[^ch15-58] ‡. Systematic review and meta-analysis: 20 studies, 2601 participants. Interventions significantly increased habit scores (SMD 0.69); four studies reporting time to habit gave medians of 59–66 days and means of 106–154 days, with individual variation from 4 to 335 days. Most studies had a high risk of bias. *Why it matters:* Two months is a typical median, but averages are longer and individuals vary hugely.
 
-**Habitual tuna buyers.** Camerer, Xin & Zhao, Journal of the Experimental Analysis of Behavior, 2024[^ch15-57] ‡. Structural 'neural autopilot' model fitted to field data. Support for a model in which people repeat past choices when reward prediction errors are small, more strongly for tuna purchases than for Weibo posting. *Why it matters:* Supermarket choices show the hallmarks of autopilot.
+**Habitual tuna buyers.** Camerer, Xin & Zhao, Journal of the Experimental Analysis of Behavior, 2024[^ch15-59] ‡. Structural 'neural autopilot' model fitted to field data. Support for a model in which people repeat past choices when reward prediction errors are small, more strongly for tuna purchases than for Weibo posting. *Why it matters:* Supermarket choices show the hallmarks of autopilot.
 
-**Habit predicts eating and exercise.** Gardner, de Bruijn & Lally, Annals of Behavioral Medicine, 2011[^ch15-58] ‡. Systematic review and meta-analysis of studies using the Self-Report Habit Index (21 datasets). Habit-behaviour correlations were medium-to-strong (r = 0.44 to 0.46), and habit moderated the intention-behaviour relation in eight tests. *Why it matters:* Habits, not just intentions, drive what we eat and how much we move.
+**Habit predicts eating and exercise.** Gardner, de Bruijn & Lally, Annals of Behavioral Medicine, 2011[^ch15-60] ‡. Systematic review and meta-analysis of studies using the Self-Report Habit Index (21 datasets). Habit-behaviour correlations were medium-to-strong (r = 0.44 to 0.46), and habit moderated the intention-behaviour relation in eight tests. *Why it matters:* Habits, not just intentions, drive what we eat and how much we move.
 
 ### By the numbers
 
-- In the classic study, the time to reach 95% of habit automaticity ranged from 18 to 254 days[^ch15-54]
-- Across four studies, median time to habit formation was 59–66 days, but means were 106–154 days and individuals ranged from 4 to 335 days[^ch15-56]
-- Gym habits took months to form, handwashing habits weeks, in data covering over 12 million gym visits and 40 million handwashing opportunities[^ch15-55]
-- Corrected estimate: about 68 to 78 days for gym-goers to reach the 95% asymptote[^ch15-59]
+- In the classic study, the time to reach 95% of habit automaticity ranged from 18 to 254 days[^ch15-56]
+- Across four studies, median time to habit formation was 59–66 days, but means were 106–154 days and individuals ranged from 4 to 335 days[^ch15-58]
+- Gym habits took months to form, handwashing habits weeks, in data covering over 12 million gym visits and 40 million handwashing opportunities[^ch15-57]
+- Corrected estimate: about 68 to 78 days for gym-goers to reach the 95% asymptote[^ch15-61]
 
 ### It works best when
 
-- The behaviour is repeated consistently in the same context[^ch15-54]
-- People are under time pressure, distracted or depleted, so habits dominate[^ch15-53]
+- The behaviour is repeated consistently in the same context[^ch15-56]
+- People are under time pressure, distracted or depleted, so habits dominate[^ch15-55]
 
 ### It weakens or disappears when
 
-- Formation is slower for complex behaviours like going to the gym (months) than for simpler ones like handwashing (weeks)[^ch15-55]
-- Strongly habitual gym-goers responded less to an intervention designed to increase attendance[^ch15-55]
+- Formation is slower for complex behaviours like going to the gym (months) than for simpler ones like handwashing (weeks)[^ch15-57]
+- Strongly habitual gym-goers responded less to an intervention designed to increase attendance[^ch15-57]
 
 ### Myth vs. reality
 
-- **Myth:** It takes 21 days to form a habit. **Reality:** In the classic study it took between 18 and 254 days; large-scale data found months for gym habits.[^ch15-54][^ch15-55]
-- **Myth:** It takes exactly 66 days to form a habit. **Reality:** Around two months is a typical median (59–66 days across four studies), but means were 106–154 days and individuals varied from 4 to 335 days. There is no magic number.[^ch15-56]
-- **Myth:** Missing a day ruins a new habit. **Reality:** In the classic study, missing one opportunity did not materially affect habit formation.[^ch15-54]
+- **Myth:** It takes 21 days to form a habit. **Reality:** In the classic study it took between 18 and 254 days; large-scale data found months for gym habits.[^ch15-56][^ch15-57]
+- **Myth:** It takes exactly 66 days to form a habit. **Reality:** Around two months is a typical median (59–66 days across four studies), but means were 106–154 days and individuals varied from 4 to 335 days. There is no magic number.[^ch15-58]
+- **Myth:** Missing a day ruins a new habit. **Reality:** In the classic study, missing one opportunity did not materially affect habit formation.[^ch15-56]
 
 ### Where you'll see it
 
@@ -976,11 +985,11 @@ People value products more when they have assembled or made them themselves. Ama
 
 ### Why it happens
 
-When our labour succeeds, it seems to make the product partly 'ours'. A conceptual replication found that psychological ownership, the feeling that something is mine, helps explain why self-assembled products are valued more. Because the effect disappears when the product is destroyed or unfinished, it appears to depend on successful completion, not effort alone.[^ch15-60][^ch15-61]
+When our labour succeeds, it seems to make the product partly 'ours'. A conceptual replication found that psychological ownership, the feeling that something is mine, helps explain why self-assembled products are valued more. Because the effect disappears when the product is destroyed or unfinished, it appears to depend on successful completion, not effort alone.[^ch15-62][^ch15-63]
 
 ### The classic study
 
-Michael Norton, Daniel Mochon and Dan Ariely, Journal of Consumer Psychology, 2012[^ch15-61]. Four studies in which consumers assembled IKEA boxes, folded origami and built Lego sets, then valued their creations.
+Michael Norton, Daniel Mochon and Dan Ariely, Journal of Consumer Psychology, 2012[^ch15-63]. Four studies in which consumers assembled IKEA boxes, folded origami and built Lego sets, then valued their creations.
 
 - Participants valued their amateur creations about as highly as experts' creations, and expected others to share their opinion.
 - The effect disappeared when participants built and then destroyed their creations, or failed to complete them.
@@ -988,30 +997,30 @@ Michael Norton, Daniel Mochon and Dan Ariely, Journal of Consumer Psychology, 20
 
 ### What the research shows
 
-**Independent conceptual replication.** Sarstedt, Neubert & Barth, Journal of Marketing Behavior, 2017[^ch15-60] ‡. Conceptual replication and extension of Norton et al. (2012) and Mochon et al. (2012). Results supported the robustness of the original effect: consumers showed higher willingness to pay when they assembled products themselves, and psychological ownership acted as a mechanism. *Why it matters:* Another team found the same thing.
+**Independent conceptual replication.** Sarstedt, Neubert & Barth, Journal of Marketing Behavior, 2017[^ch15-62] ‡. Conceptual replication and extension of Norton et al. (2012) and Mochon et al. (2012). Results supported the robustness of the original effect: consumers showed higher willingness to pay when they assembled products themselves, and psychological ownership acted as a mechanism. *Why it matters:* Another team found the same thing.
 
-**IKEA versus trophy.** Bühren & Pleßner, Journal of Consumer Marketing, 2023[^ch15-62] ‡. Experiments comparing the IKEA effect with the 'trophy winner' effect. For inexpensive items, winning the product in competition raised valuation more than building it; the authors conclude that labour invested in the product itself matters more the more expensive the product is. *Why it matters:* Effort is only one of several ways that 'earning' a product raises its value.
+**IKEA versus trophy.** Bühren & Pleßner, Journal of Consumer Marketing, 2023[^ch15-64] ‡. Experiments comparing the IKEA effect with the 'trophy winner' effect. For inexpensive items, winning the product in competition raised valuation more than building it; the authors conclude that labour invested in the product itself matters more the more expensive the product is. *Why it matters:* Effort is only one of several ways that 'earning' a product raises its value.
 
-**No IKEA effect for children's vegetable snacks.** Raghoebar, van Kleef & de Vet, British Food Journal, 2017[^ch15-63] ‡. Between-subjects experiment with 86 children aged four to six. Crafting a snack from vegetables did not significantly increase vegetable consumption or liking compared with crafting from non-food objects. *Why it matters:* The effect may not carry over to getting young children to eat their greens.
+**No IKEA effect for children's vegetable snacks.** Raghoebar, van Kleef & de Vet, British Food Journal, 2017[^ch15-65] ‡. Between-subjects experiment with 86 children aged four to six. Crafting a snack from vegetables did not significantly increase vegetable consumption or liking compared with crafting from non-food objects. *Why it matters:* The effect may not carry over to getting young children to eat their greens.
 
 ### By the numbers
 
-- In a study of 86 children aged four to six, making a vegetable snack themselves did not increase how much they ate or liked it[^ch15-63]
-- Four studies with IKEA boxes, origami and Lego found people valued their own amateur creations about as highly as experts' work[^ch15-61]
+- In a study of 86 children aged four to six, making a vegetable snack themselves did not increase how much they ate or liked it[^ch15-65]
+- Four studies with IKEA boxes, origami and Lego found people valued their own amateur creations about as highly as experts' work[^ch15-63]
 
 ### It works best when
 
-- The task is completed successfully[^ch15-61]
-- The product is more expensive (labour invested in the product matters more)[^ch15-62]
+- The task is completed successfully[^ch15-63]
+- The product is more expensive (labour invested in the product matters more)[^ch15-64]
 
 ### It weakens or disappears when
 
-- The creation is destroyed or left unfinished[^ch15-61]
-- Young children crafting vegetable snacks (no effect on eating or liking)[^ch15-63]
+- The creation is destroyed or left unfinished[^ch15-63]
+- Young children crafting vegetable snacks (no effect on eating or liking)[^ch15-65]
 
 ### Myth vs. reality
 
-- **Myth:** Any effort makes people love a product. **Reality:** The effect dissipated when people failed to complete or destroyed what they built: it is successful labour that counts.[^ch15-61]
+- **Myth:** Any effort makes people love a product. **Reality:** The effect dissipated when people failed to complete or destroyed what they built: it is successful labour that counts.[^ch15-63]
 
 ### Where you'll see it
 
@@ -1050,42 +1059,42 @@ When a website or service shows us the work being done on our behalf, such as a 
 
 ### Why it happens
 
-When we see effort being made on our behalf, we feel a sense of reciprocity towards the provider, and that feeling, together with the perceived effort, makes the service seem more valuable. Field experiments in restaurants suggest transparency can work both ways: when cooks could see the customers they were serving, they felt their work was more appreciated and were more willing to put in effort.[^ch15-64][^ch15-65]
+When we see effort being made on our behalf, we feel a sense of reciprocity towards the provider, and that feeling, together with the perceived effort, makes the service seem more valuable. Field experiments in restaurants suggest transparency can work both ways: when cooks could see the customers they were serving, they felt their work was more appreciated and were more willing to put in effort.[^ch15-66][^ch15-67]
 
 ### The classic study
 
-Ryan Buell and Michael Norton, Management Science, 2011[^ch15-64]. Five experiments simulating online travel search and online dating websites, varying whether the site showed the work it was doing while users waited.
+Ryan Buell and Michael Norton, Management Science, 2011[^ch15-66]. Five experiments simulating online travel search and online dating websites, varying whether the site showed the work it was doing while users waited.
 
 - People could prefer websites with longer waits that signalled effort over websites returning identical results instantly.
 - Perceived provider effort and feelings of reciprocity together explained the higher valuation.
 
 ### What the research shows
 
-**Open kitchens.** Buell, Kim & Tsay, Management Science, 2017[^ch15-65] ‡. Two field experiments and two laboratory experiments. Letting customers see the cooks, and cooks see the customers, improved customer perceptions and also increased service quality and efficiency. *Why it matters:* Transparency isn't only a trick: it can make the service genuinely better.
+**Open kitchens.** Buell, Kim & Tsay, Management Science, 2017[^ch15-67] ‡. Two field experiments and two laboratory experiments. Letting customers see the cooks, and cooks see the customers, improved customer perceptions and also increased service quality and efficiency. *Why it matters:* Transparency isn't only a trick: it can make the service genuinely better.
 
-**Photos of fixed potholes.** Buell, Porter & Norton, Manufacturing & Service Operations Management, 2021[^ch15-66] ‡. Field data plus lab studies. Users who received photos of the city addressing their requests submitted 60% more requests, in 38% more categories, over the next 13 months. *Why it matters:* Showing the work builds trust and engagement beyond shopping.
+**Photos of fixed potholes.** Buell, Porter & Norton, Manufacturing & Service Operations Management, 2021[^ch15-68] ‡. Field data plus lab studies. Users who received photos of the city addressing their requests submitted 60% more requests, in 38% more categories, over the next 13 months. *Why it matters:* Showing the work builds trust and engagement beyond shopping.
 
-**Transparent trade-offs at a bank.** Buell & Choi, Management Science, 2025[^ch15-67] ‡. Large-scale field experiment with 393,036 customers. Showing each card's trade-offs did not change acquisition rates, but customers who then opened accounts spent 9.9% more per month and cancelled 20.5% less often. *Why it matters:* A related form of transparency (about trade-offs, not effort) can improve long-run customer relationships.
+**Transparent trade-offs at a bank.** Buell & Choi, Management Science, 2025[^ch15-69] ‡. Large-scale field experiment with 393,036 customers. Showing each card's trade-offs did not change acquisition rates, but customers who then opened accounts spent 9.9% more per month and cancelled 20.5% less often. *Why it matters:* A related form of transparency (about trade-offs, not effort) can improve long-run customer relationships.
 
 ### By the numbers
 
-- Opening up the kitchen raised customer-reported quality by 22.2% and cut throughput times by 19.2%[^ch15-65]
-- Residents who got photos of their reported problems being fixed submitted 60% more requests over the following 13 months[^ch15-66]
-- In a field experiment with 393,036 bank customers, transparency about trade-offs led to 9.9% higher monthly spending and 20.5% lower cancellation[^ch15-67]
+- Opening up the kitchen raised customer-reported quality by 22.2% and cut throughput times by 19.2%[^ch15-67]
+- Residents who got photos of their reported problems being fixed submitted 60% more requests over the following 13 months[^ch15-68]
+- In a field experiment with 393,036 bank customers, transparency about trade-offs led to 9.9% higher monthly spending and 20.5% lower cancellation[^ch15-69]
 
 ### It works best when
 
-- Transparency runs both ways (customers see the work and workers see the customers)[^ch15-65]
-- Users have previously found the provider at least moderately responsive[^ch15-66]
+- Transparency runs both ways (customers see the work and workers see the customers)[^ch15-67]
+- Users have previously found the provider at least moderately responsive[^ch15-68]
 
 ### It weakens or disappears when
 
-- Boundary conditions were explored in the original experiments; details require the full text[^ch15-64]
-- Trade-off transparency did not change how many customers signed up[^ch15-67]
+- Boundary conditions were explored in the original experiments; details require the full text[^ch15-66]
+- Trade-off transparency did not change how many customers signed up[^ch15-69]
 
 ### Myth vs. reality
 
-- **Myth:** Faster is always better for customers. **Reality:** People sometimes preferred a slower website that showed its work over one that returned identical results instantly.[^ch15-64]
+- **Myth:** Faster is always better for customers. **Reality:** People sometimes preferred a slower website that showed its work over one that returned identical results instantly.[^ch15-66]
 
 ### Where you'll see it
 
@@ -1124,46 +1133,46 @@ Gamification means adding game features such as points, levels, badges, leaderbo
 
 ### Why it happens
 
-Game elements can make progress visible, give quick feedback and add social comparison or teamwork. In learning research, adding a story (game fiction) and combining competition with collaboration were among the features linked to stronger effects on behaviour. Most explanations draw on self-determination theory: well-designed game elements can satisfy needs for competence and relatedness.[^ch15-68]
+Game elements can make progress visible, give quick feedback and add social comparison or teamwork. In learning research, adding a story (game fiction) and combining competition with collaboration were among the features linked to stronger effects on behaviour. Most explanations draw on self-determination theory: well-designed game elements can satisfy needs for competence and relatedness.[^ch15-70]
 
 ### The classic study
 
-Juho Hamari, Jonna Koivisto and Harri Sarsa, Hawaii International Conference on System Sciences, 2014[^ch15-69]. Reviewed peer-reviewed empirical studies on gamification, building a framework of game elements ('motivational affordances') and the outcomes they produce.
+Juho Hamari, Jonna Koivisto and Harri Sarsa, Hawaii International Conference on System Sciences, 2014[^ch15-71]. Reviewed peer-reviewed empirical studies on gamification, building a framework of game elements ('motivational affordances') and the outcomes they produce.
 
 - Gamification generally provides positive effects.
 - The effects depend greatly on the context in which it is implemented and on the users.
 
 ### What the research shows
 
-**Meta-analysis of gamified learning.** Sailer & Homner, Educational Psychology Review, 2020[^ch15-68] ‡. Random-effects meta-analysis. Small significant effects on cognitive (g = .49), motivational (g = .36) and behavioural learning outcomes (g = .25); only the cognitive effect was stable in high-rigour studies. *Why it matters:* Gamified learning helps a little, especially for what people learn.
+**Meta-analysis of gamified learning.** Sailer & Homner, Educational Psychology Review, 2020[^ch15-70] ‡. Random-effects meta-analysis. Small significant effects on cognitive (g = .49), motivational (g = .36) and behavioural learning outcomes (g = .25); only the cognitive effect was stable in high-rigour studies. *Why it matters:* Gamified learning helps a little, especially for what people learn.
 
-**Gamification and exercise.** Mazéas, Duclos, Pereira & Chalabaev, Journal of Medical Internet Research, 2022[^ch15-70] ‡. Meta-analysis of randomised controlled trials (16 studies, 2407 participants), with publication-bias analyses. Gamified interventions increased physical activity (g = 0.42), including compared with non-gamified interventions (g = 0.23); the effect was weaker at follow-up (g = 0.15). *Why it matters:* Fitness apps with game features beat plain versions, but the boost fades.
+**Gamification and exercise.** Mazéas, Duclos, Pereira & Chalabaev, Journal of Medical Internet Research, 2022[^ch15-72] ‡. Meta-analysis of randomised controlled trials (16 studies, 2407 participants), with publication-bias analyses. Gamified interventions increased physical activity (g = 0.42), including compared with non-gamified interventions (g = 0.23); the effect was weaker at follow-up (g = 0.15). *Why it matters:* Fitness apps with game features beat plain versions, but the boost fades.
 
-**Gamified versus plain health apps.** Nishi et al., eClinicalMedicine, 2024[^ch15-71] ‡. Systematic review and meta-analysis of controlled trials, GRADE assessment. Gamified apps produced slight improvements over non-gamified versions, including reductions in body weight (-0.70 kg) and body fat. *Why it matters:* The benefit is real but small.
+**Gamified versus plain health apps.** Nishi et al., eClinicalMedicine, 2024[^ch15-73] ‡. Systematic review and meta-analysis of controlled trials, GRADE assessment. Gamified apps produced slight improvements over non-gamified versions, including reductions in body weight (-0.70 kg) and body fat. *Why it matters:* The benefit is real but small.
 
-**Gamified brand communities.** Xi & Hamari, Journal of Business Research, 2020[^ch15-72] ‡. Survey of 824 consumers. Achievement and social-interaction game features were positively associated with emotional, cognitive and social brand engagement, which was associated with brand equity. *Why it matters:* Evidence from marketing, but correlational.
+**Gamified brand communities.** Xi & Hamari, Journal of Business Research, 2020[^ch15-74] ‡. Survey of 824 consumers. Achievement and social-interaction game features were positively associated with emotional, cognitive and social brand engagement, which was associated with brand equity. *Why it matters:* Evidence from marketing, but correlational.
 
 ### By the numbers
 
-- Across 16 randomised trials (2407 people), gamified interventions increased physical activity (g = 0.42), but the effect shrank at follow-up (g = 0.15)[^ch15-70]
-- Gamified learning had small effects on cognitive (g = .49), motivational (g = .36) and behavioural (g = .25) outcomes[^ch15-68]
-- Health apps with game features led to about 0.70 kg more weight loss than versions without[^ch15-71]
+- Across 16 randomised trials (2407 people), gamified interventions increased physical activity (g = 0.42), but the effect shrank at follow-up (g = 0.15)[^ch15-72]
+- Gamified learning had small effects on cognitive (g = .49), motivational (g = .36) and behavioural (g = .25) outcomes[^ch15-70]
+- Health apps with game features led to about 0.70 kg more weight loss than versions without[^ch15-73]
 
 ### It works best when
 
-- Game fiction (a story) and social interaction are included; competition combined with collaboration worked particularly well for behaviour[^ch15-68]
-- Compared with no intervention (g = 0.58) rather than with a non-gamified intervention (g = 0.23)[^ch15-70]
+- Game fiction (a story) and social interaction are included; competition combined with collaboration worked particularly well for behaviour[^ch15-70]
+- Compared with no intervention (g = 0.58) rather than with a non-gamified intervention (g = 0.23)[^ch15-72]
 
 ### It weakens or disappears when
 
-- Over the longer term: effects on physical activity were weaker at follow-up (g = 0.15)[^ch15-70]
-- Motivational and behavioural learning effects were less stable in more rigorous studies[^ch15-68]
+- Over the longer term: effects on physical activity were weaker at follow-up (g = 0.15)[^ch15-72]
+- Motivational and behavioural learning effects were less stable in more rigorous studies[^ch15-70]
 - In loyalty programmes, gamified versions produced non-monotonic motivation across stages, unlike conventional programmes[^ch15-10]
 
 ### Myth vs. reality
 
-- **Myth:** Gamification is just a novelty that wears off immediately. **Reality:** In exercise trials, a smaller effect persisted at follow-up (g = 0.15), which the authors argue is more than a novelty effect.[^ch15-70]
-- **Myth:** Adding points and badges reliably transforms engagement. **Reality:** Average effects are small and depend heavily on context, users and design.[^ch15-68][^ch15-69]
+- **Myth:** Gamification is just a novelty that wears off immediately. **Reality:** In exercise trials, a smaller effect persisted at follow-up (g = 0.15), which the authors argue is more than a novelty effect.[^ch15-72]
+- **Myth:** Adding points and badges reliably transforms engagement. **Reality:** Average effects are small and depend heavily on context, users and design.[^ch15-70][^ch15-71]
 
 ### Where you'll see it
 
@@ -1205,11 +1214,11 @@ Many apps track 'streaks': how many days in a row you've done something. Showing
 
 ### Why it happens
 
-Silverman and Barasch found that people treat keeping a logged streak alive as a goal in its own right. That's why the way past behaviour is displayed matters, not just the behaviour itself. Breaking the streak hurts motivation more when people blame themselves, and less when they can 'repair' it.[^ch15-73]
+Silverman and Barasch found that people treat keeping a logged streak alive as a goal in its own right. That's why the way past behaviour is displayed matters, not just the behaviour itself. Breaking the streak hurts motivation more when people blame themselves, and less when they can 'repair' it.[^ch15-75]
 
 ### The classic study
 
-Jackie Silverman and Alixandra Barasch, Journal of Consumer Research, 2023[^ch15-73]. Seven studies examining how seeing an intact or broken streak in a behaviour log affects whether people do the behaviour again.
+Jackie Silverman and Alixandra Barasch, Journal of Consumer Research, 2023[^ch15-75]. Seven studies examining how seeing an intact or broken streak in a behaviour log affects whether people do the behaviour again.
 
 - Highlighting intact streaks increased subsequent engagement relative to highlighting broken streaks.
 - The effect depended only on how behaviour was represented in the log, not on actual past behaviour.
@@ -1217,27 +1226,27 @@ Jackie Silverman and Alixandra Barasch, Journal of Consumer Research, 2023[^ch15
 
 ### What the research shows
 
-**Streak messages for 60,000 students (preprint).** Aulagnon, Cristia, Cueto & Malamud, NBER working paper, 2025[^ch15-74] ‡. Randomised field experiment with 60,000 students (not peer reviewed). Messages highlighting streaks significantly increased platform use compared with generic reminders and control, and improved maths achievement relative to control among 1,500 students who took an endline test. *Why it matters:* A large real-world test suggests streak messages can boost engagement, but this is a preprint (supporting evidence only).
+**Streak messages for 60,000 students (preprint).** Aulagnon, Cristia, Cueto & Malamud, NBER working paper, 2025[^ch15-76] ‡. Randomised field experiment with 60,000 students (not peer reviewed). Messages highlighting streaks significantly increased platform use compared with generic reminders and control, and improved maths achievement relative to control among 1,500 students who took an endline test. *Why it matters:* A large real-world test suggests streak messages can boost engagement, but this is a preprint (supporting evidence only).
 
-**The dark side of run streaking.** Ingalls et al., PLOS One, 2026[^ch15-75] ‡. Qualitative interviews with 17 runners. Some runners ran with injury to prolong the streak; ending it led to sadness, anger, disappointment and relief, sometimes a 'grieving process', amplified by high streak attachment. No long-term negative consequences were reported. *Why it matters:* Streaks can motivate, but attachment to them can backfire.
+**The dark side of run streaking.** Ingalls et al., PLOS One, 2026[^ch15-77] ‡. Qualitative interviews with 17 runners. Some runners ran with injury to prolong the streak; ending it led to sadness, anger, disappointment and relief, sometimes a 'grieving process', amplified by high streak attachment. No long-term negative consequences were reported. *Why it matters:* Streaks can motivate, but attachment to them can backfire.
 
 ### By the numbers
 
-- Across seven studies, highlighting intact (vs broken) streaks increased people's subsequent engagement in the behaviour[^ch15-73]
-- In interviews with 17 runners who ended streaks of 100+ days, some had run injured to keep the streak alive[^ch15-75]
+- Across seven studies, highlighting intact (vs broken) streaks increased people's subsequent engagement in the behaviour[^ch15-75]
+- In interviews with 17 runners who ended streaks of 100+ days, some had run injured to keep the streak alive[^ch15-77]
 
 ### It works best when
 
-- People attribute a break in the streak to themselves rather than external factors[^ch15-73]
-- People are highly attached to their streak (which also amplifies negative effects when it ends)[^ch15-75]
+- People attribute a break in the streak to themselves rather than external factors[^ch15-75]
+- People are highly attached to their streak (which also amplifies negative effects when it ends)[^ch15-77]
 
 ### It weakens or disappears when
 
-- People can 'repair' a broken streak[^ch15-73]
+- People can 'repair' a broken streak[^ch15-75]
 
 ### Myth vs. reality
 
-- **Myth:** Streaks only help; there's no downside. **Reality:** Seeing a broken streak reduces engagement relative to an intact one, and some runners ran injured to preserve a streak.[^ch15-73][^ch15-75]
+- **Myth:** Streaks only help; there's no downside. **Reality:** Seeing a broken streak reduces engagement relative to an intact one, and some runners ran injured to preserve a streak.[^ch15-75][^ch15-77]
 
 ### Where you'll see it
 
@@ -1280,11 +1289,11 @@ Tiered loyalty programmes give customers status. That status feels more exclusiv
 
 ### Why it happens
 
-Status is relative: it depends on who's above and below you. Adding a lower tier makes people at the top feel more elite, while letting more people into the top tier dilutes the feeling. Losing status is felt as a loss, and, consistent with prospect theory, losses weigh more than equivalent gains, so a demotion hurts loyalty more than a promotion helps it.[^ch15-76][^ch15-77]
+Status is relative: it depends on who's above and below you. Adding a lower tier makes people at the top feel more elite, while letting more people into the top tier dilutes the feeling. Losing status is felt as a loss, and, consistent with prospect theory, losses weigh more than equivalent gains, so a demotion hurts loyalty more than a promotion helps it.[^ch15-78][^ch15-79]
 
 ### The classic study
 
-Xavier Drèze and Joseph Nunes, Journal of Consumer Research, 2009[^ch15-76]. Studied how the number and size of tiers in a loyalty programme affect how much status customers feel.
+Xavier Drèze and Joseph Nunes, Journal of Consumer Research, 2009[^ch15-78]. Studied how the number and size of tiers in a loyalty programme affect how much status customers feel.
 
 - Increasing the number of people in the top tier diluted perceptions of status, while adding a lower tier enhanced it.
 - Tiers further down don't affect those at the top, but make the tier immediately above them feel more elite.
@@ -1292,31 +1301,31 @@ Xavier Drèze and Joseph Nunes, Journal of Consumer Research, 2009[^ch15-76]. St
 
 ### What the research shows
 
-**Does demotion jeopardise loyalty?.** Wagner, Hennig-Thurau & Rudolph, Journal of Marketing, 2009[^ch15-77] ‡. Two scenario experiments, a field study and an analytical model. Demoted customers had lower loyalty intentions than customers who had never been given preferred status; the field data confirmed the negative impact of demotion. *Why it matters:* Status programmes can push otherwise loyal customers away.
+**Does demotion jeopardise loyalty?.** Wagner, Hennig-Thurau & Rudolph, Journal of Marketing, 2009[^ch15-79] ‡. Two scenario experiments, a field study and an analytical model. Demoted customers had lower loyalty intentions than customers who had never been given preferred status; the field data confirmed the negative impact of demotion. *Why it matters:* Status programmes can push otherwise loyal customers away.
 
-**Demotion hurts the elite most.** Ramaseshan & Ouschan, Journal of Services Marketing, 2017[^ch15-78] ‡. Cross-sectional survey with multi-group structural equation modelling. The damaging effects of demotion on loyalty intentions and share of wallet were stronger for high-status than low-status customers. *Why it matters:* The higher you climb, the harder the fall.
+**Demotion hurts the elite most.** Ramaseshan & Ouschan, Journal of Services Marketing, 2017[^ch15-80] ‡. Cross-sectional survey with multi-group structural equation modelling. The damaging effects of demotion on loyalty intentions and share of wallet were stronger for high-status than low-status customers. *Why it matters:* The higher you climb, the harder the fall.
 
-**Do loyalty programmes work?.** Chen, Evanschitzky & Blut, Journal of Retailing, 2026[^ch15-79] ‡. Meta-analysis of 434 effect sizes from 78 independent samples comparing members and non-members. Membership was positively associated with outcomes at every stage of the customer journey, most strongly at the purchase stage; effectiveness depended on programme design and product type. *Why it matters:* Loyalty programmes are linked to more buying, though member/non-member comparisons can't fully separate cause from self-selection.
+**Do loyalty programmes work?.** Chen, Evanschitzky & Blut, Journal of Retailing, 2026[^ch15-81] ‡. Meta-analysis of 434 effect sizes from 78 independent samples comparing members and non-members. Membership was positively associated with outcomes at every stage of the customer journey, most strongly at the purchase stage; effectiveness depended on programme design and product type. *Why it matters:* Loyalty programmes are linked to more buying, though member/non-member comparisons can't fully separate cause from self-selection.
 
 ### By the numbers
 
-- Across 434 effect sizes from 78 samples, loyalty programme members showed better outcomes than non-members, most strongly at the purchase stage[^ch15-79]
-- Demoted customers were less loyal than customers who had never had preferred status[^ch15-77]
+- Across 434 effect sizes from 78 samples, loyalty programme members showed better outcomes than non-members, most strongly at the purchase stage[^ch15-81]
+- Demoted customers were less loyal than customers who had never had preferred status[^ch15-79]
 
 ### It works best when
 
-- The top tier is small and there is a tier below it[^ch15-76]
-- Tiers carry status-laden labels such as gold and silver[^ch15-76]
+- The top tier is small and there is a tier below it[^ch15-78]
+- Tiers carry status-laden labels such as gold and silver[^ch15-78]
 
 ### It weakens or disappears when
 
-- Too many customers are admitted to the top tier, diluting status[^ch15-76]
-- Customers are demoted, especially high-status ones[^ch15-77][^ch15-78]
-- Some programme design variables can attenuate the negative consequences of demotion (details need full text)[^ch15-77]
+- Too many customers are admitted to the top tier, diluting status[^ch15-78]
+- Customers are demoted, especially high-status ones[^ch15-79][^ch15-80]
+- Some programme design variables can attenuate the negative consequences of demotion (details need full text)[^ch15-79]
 
 ### Myth vs. reality
 
-- **Myth:** Status tiers can only add loyalty. **Reality:** Demotion can leave customers less loyal than if they had never been given status.[^ch15-77]
+- **Myth:** Status tiers can only add loyalty. **Reality:** Demotion can leave customers less loyal than if they had never been given status.[^ch15-79]
 
 ### Where you'll see it
 
@@ -1355,43 +1364,43 @@ The scarcity idea is that having too little (money, time, food) captures our att
 
 ### Why it happens
 
-The proposed mechanism is attention. When something is scarce, it grabs our focus: we engage more deeply with the immediate shortage, which can help in the moment but leads us to neglect other problems, such as the cost of borrowing. Mani and colleagues proposed that poverty-related worries use up mental resources, leaving less for other tasks. Whether this effect is robust is debated.[^ch15-80][^ch15-81]
+The proposed mechanism is attention. When something is scarce, it grabs our focus: we engage more deeply with the immediate shortage, which can help in the moment but leads us to neglect other problems, such as the cost of borrowing. Mani and colleagues proposed that poverty-related worries use up mental resources, leaving less for other tasks. Whether this effect is robust is debated.[^ch15-82][^ch15-83]
 
 ### The classic study
 
-Anandi Mani, Sendhil Mullainathan, Eldar Shafir and Jiaying Zhao, Science, 2013[^ch15-81]. Two studies. In one, shoppers were prompted to think about finances before doing cognitive tests. In the other, the same farmers were tested before harvest (when poor) and after harvest (when better off).
+Anandi Mani, Sendhil Mullainathan, Eldar Shafir and Jiaying Zhao, Science, 2013[^ch15-83]. Two studies. In one, shoppers were prompted to think about finances before doing cognitive tests. In the other, the same farmers were tested before harvest (when poor) and after harvest (when better off).
 
 - Thinking about finances reduced cognitive performance among poorer but not better-off participants.
 - The same farmers performed worse before harvest than after; the authors argued this was not explained by time, nutrition, work effort or stress.
 
 ### What the research shows
 
-**Reanalysis challenge.** Wicherts & Zand Scholten, Science, 2013 (comment)[^ch15-82] ‡. Reanalysis without dichotomising income. The reanalysis failed to corroborate the findings and pointed to spurious interactions due to ceiling effects from short, easy tests; the authors of the original replied that their results held with continuous income. *Why it matters:* The flagship result was contested from the start.
+**Reanalysis challenge.** Wicherts & Zand Scholten, Science, 2013 (comment)[^ch15-84] ‡. Reanalysis without dichotomising income. The reanalysis failed to corroborate the findings and pointed to spurious interactions due to ceiling effects from short, easy tests; the authors of the original replied that their results held with continuous income. *Why it matters:* The flagship result was contested from the start.
 
-**Payday experiment.** Carvalho, Meier & Wang, American Economic Review, 2016[^ch15-83] ‡. Random assignment to an online survey before or after payday. Before payday, people were more present-biased about money, but there were no differences in cognitive function, risk-taking, decision quality or heuristic judgments. *Why it matters:* A careful field test did not find the cognitive drop the scarcity theory predicts.
+**Payday experiment.** Carvalho, Meier & Wang, American Economic Review, 2016[^ch15-85] ‡. Random assignment to an online survey before or after payday. Before payday, people were more present-biased about money, but there were no differences in cognitive function, risk-taking, decision quality or heuristic judgments. *Why it matters:* A careful field test did not find the cognitive drop the scarcity theory predicts.
 
-**Replicating 20 scarcity studies.** O'Donnell et al., PNAS, 2021[^ch15-84] ‡. Empirical audit: replications of 20 studies of scarcity priming. Replicability varied considerably, with some strong successes and other undeniable failures. *Why it matters:* Some scarcity effects hold up; others don't. Treat sweeping claims with caution.
+**Replicating 20 scarcity studies.** O'Donnell et al., PNAS, 2021[^ch15-86] ‡. Empirical audit: replications of 20 studies of scarcity priming. Replicability varied considerably, with some strong successes and other undeniable failures. *Why it matters:* Some scarcity effects hold up; others don't. Treat sweeping claims with caution.
 
-**Four preregistered failures.** Antonoplis & Chen, Meta-Psychology, 2022[^ch15-85] ‡. Four preregistered studies (three experiments and one survey). Researchers consistently failed to show that scarcity increased the preference for familiar over unfamiliar things. *Why it matters:* Another scarcity prediction that didn't replicate.
+**Four preregistered failures.** Antonoplis & Chen, Meta-Psychology, 2022[^ch15-87] ‡. Four preregistered studies (three experiments and one survey). Researchers consistently failed to show that scarcity increased the preference for familiar over unfamiliar things. *Why it matters:* Another scarcity prediction that didn't replicate.
 
 ### By the numbers
 
-- An audit replicating 20 scarcity studies found 'some strong successes and other undeniable failures'[^ch15-84]
-- Low-income households surveyed just before payday showed no drop in cognitive function compared with those surveyed after[^ch15-83]
+- An audit replicating 20 scarcity studies found 'some strong successes and other undeniable failures'[^ch15-86]
+- Low-income households surveyed just before payday showed no drop in cognitive function compared with those surveyed after[^ch15-85]
 
 ### It works best when
 
-- Comparing the same people across natural cycles of income, as with farmers before vs after harvest (original study)[^ch15-81]
+- Comparing the same people across natural cycles of income, as with farmers before vs after harvest (original study)[^ch15-83]
 
 ### It weakens or disappears when
 
-- Comparing low-income households just before vs just after payday (no cognitive differences)[^ch15-83]
-- Income is treated as continuous in reanalysis; ceiling effects in easy tests may produce spurious interactions (disputed by the original authors)[^ch15-82][^ch15-86]
-- Predictions about scarcity polarising preferences for the familiar[^ch15-85]
+- Comparing low-income households just before vs just after payday (no cognitive differences)[^ch15-85]
+- Income is treated as continuous in reanalysis; ceiling effects in easy tests may produce spurious interactions (disputed by the original authors)[^ch15-84][^ch15-88]
+- Predictions about scarcity polarising preferences for the familiar[^ch15-87]
 
 ### Myth vs. reality
 
-- **Myth:** It's proven that poverty lowers IQ by a fixed number of points. **Reality:** The original findings were contested in reanalysis, a payday field experiment found no cognitive differences, and an audit of 20 replications found mixed results.[^ch15-82][^ch15-83][^ch15-84]
+- **Myth:** It's proven that poverty lowers IQ by a fixed number of points. **Reality:** The original findings were contested in reanalysis, a payday field experiment found no cognitive differences, and an audit of 20 replications found mixed results.[^ch15-84][^ch15-85][^ch15-86]
 
 ### Where you'll see it
 
@@ -1432,46 +1441,46 @@ We often want different things now than we wanted when we planned ahead: the des
 
 ### Why it happens
 
-Hoch and Loewenstein describe self-control as a tug-of-war between desire and willpower. Desire can spike suddenly, for example when a product is right in front of us, and temporarily override what we'd prefer in the long run. Baumeister proposed three causes of self-control failure: conflicting goals, failing to monitor our own behaviour, and depletion of a limited willpower 'resource'. The third idea, ego depletion, has not held up in large preregistered replications.[^ch15-87][^ch15-88][^ch15-89][^ch15-90]
+Hoch and Loewenstein describe self-control as a tug-of-war between desire and willpower. Desire can spike suddenly, for example when a product is right in front of us, and temporarily override what we'd prefer in the long run. Baumeister proposed three causes of self-control failure: conflicting goals, failing to monitor our own behaviour, and depletion of a limited willpower 'resource'. The third idea, ego depletion, has not held up in large preregistered replications.[^ch15-89][^ch15-90][^ch15-91][^ch15-92]
 
 ### The classic study
 
-Stephen Hoch and George Loewenstein, Journal of Consumer Research, 1991[^ch15-87]. Developed a decision-theoretic model of consumer impatience based on reference points, and described the tactics consumers use to control themselves.
+Stephen Hoch and George Loewenstein, Journal of Consumer Research, 1991[^ch15-89]. Developed a decision-theoretic model of consumer impatience based on reference points, and described the tactics consumers use to control themselves.
 
 - The model explains sudden increases in desire for a product that can temporarily override long-term preferences.
 - Self-control strategies fall into two classes: those that reduce desire, and those that overcome desire through willpower.
 
 ### What the research shows
 
-**Meta-analysis of impulse buying.** Iyer, Blut, Xiao & Grewal, Journal of the Academy of Marketing Science, 2020[^ch15-91] ‡. Meta-analysis of 231 samples and more than 75,000 consumers. Traits, motives, consumer resources (time, money) and marketing stimuli triggered impulse buying; self-control and mood mediated these effects, and many effects depended on the consumption context. *Why it matters:* Impulse buying comes from both who we are and what shops do.
+**Meta-analysis of impulse buying.** Iyer, Blut, Xiao & Grewal, Journal of the Academy of Marketing Science, 2020[^ch15-93] ‡. Meta-analysis of 231 samples and more than 75,000 consumers. Traits, motives, consumer resources (time, money) and marketing stimuli triggered impulse buying; self-control and mood mediated these effects, and many effects depended on the consumption context. *Why it matters:* Impulse buying comes from both who we are and what shops do.
 
-**Trait self-control predicts behaviour.** de Ridder et al., Personality and Social Psychology Review, 2012[^ch15-92] ‡. Meta-analysis of 102 studies (N = 32,648). Self-control had a small-to-medium positive effect on behaviour, stronger for automatic than controlled behaviour. *Why it matters:* People high in self-control may succeed through good habits rather than constant resistance.
+**Trait self-control predicts behaviour.** de Ridder et al., Personality and Social Psychology Review, 2012[^ch15-94] ‡. Meta-analysis of 102 studies (N = 32,648). Self-control had a small-to-medium positive effect on behaviour, stronger for automatic than controlled behaviour. *Why it matters:* People high in self-control may succeed through good habits rather than constant resistance.
 
-**Temptation bundling at the gym.** Milkman, Minson & Volpp, Management Science, 2014[^ch15-93] ‡. Field experiment: tempting audiobooks available only at the gym vs encouragement vs control. Gym visits initially rose 51% (full treatment) and 29% (intermediate) relative to control, though effects declined over time; 61% later chose to pay for gym-only audiobook access. *Why it matters:* Pairing a 'want' with a 'should' works, at least for a while.
+**Temptation bundling at the gym.** Milkman, Minson & Volpp, Management Science, 2014[^ch15-95] ‡. Field experiment: tempting audiobooks available only at the gym vs encouragement vs control. Gym visits initially rose 51% (full treatment) and 29% (intermediate) relative to control, though effects declined over time; 61% later chose to pay for gym-only audiobook access. *Why it matters:* Pairing a 'want' with a 'should' works, at least for a while.
 
-**Ego depletion fails to replicate.** Hagger et al., Perspectives on Psychological Science, 2016[^ch15-89] ‡. Registered Replication Report (N = 2,141). The ego-depletion effect was small with a confidence interval including zero (d = 0.04). *Why it matters:* The idea that willpower is a fuel tank that runs dry is not well supported.
+**Ego depletion fails to replicate.** Hagger et al., Perspectives on Psychological Science, 2016[^ch15-91] ‡. Registered Replication Report (N = 2,141). The ego-depletion effect was small with a confidence interval including zero (d = 0.04). *Why it matters:* The idea that willpower is a fuel tank that runs dry is not well supported.
 
 ### By the numbers
 
-- Making gripping audiobooks available only at the gym initially increased gym visits by 51%[^ch15-93]
-- A 23-lab replication (N = 2,141) found an ego-depletion effect of d = 0.04, indistinguishable from zero[^ch15-89]
-- A 36-lab preregistered test (N = 3,531) found a nonsignificant depletion effect (d = 0.06)[^ch15-90]
-- Impulse-buying meta-analysis: 231 samples, more than 75,000 consumers[^ch15-91]
+- Making gripping audiobooks available only at the gym initially increased gym visits by 51%[^ch15-95]
+- A 23-lab replication (N = 2,141) found an ego-depletion effect of d = 0.04, indistinguishable from zero[^ch15-91]
+- A 36-lab preregistered test (N = 3,531) found a nonsignificant depletion effect (d = 0.06)[^ch15-92]
+- Impulse-buying meta-analysis: 231 samples, more than 75,000 consumers[^ch15-93]
 
 ### It works best when
 
-- Self-control is linked to automatic behaviour (habits) rather than controlled behaviour[^ch15-92]
-- Temptations are bundled with 'should' behaviours, at least initially[^ch15-93]
+- Self-control is linked to automatic behaviour (habits) rather than controlled behaviour[^ch15-94]
+- Temptations are bundled with 'should' behaviours, at least initially[^ch15-95]
 
 ### It weakens or disappears when
 
-- Temptation bundling effects declined over time, particularly after a holiday break[^ch15-93]
-- Self-control is assumed to run out after prior effort: large preregistered replications found little or no ego-depletion effect[^ch15-89][^ch15-90]
+- Temptation bundling effects declined over time, particularly after a holiday break[^ch15-95]
+- Self-control is assumed to run out after prior effort: large preregistered replications found little or no ego-depletion effect[^ch15-91][^ch15-92]
 
 ### Myth vs. reality
 
-- **Myth:** Willpower is a limited resource that runs out after you use it (ego depletion). **Reality:** Two large multi-lab preregistered replications found effects close to zero (d = 0.04; d = 0.06).[^ch15-89][^ch15-90]
-- **Myth:** People with good self-control constantly resist temptation. **Reality:** Trait self-control was more strongly linked to automatic behaviour than controlled behaviour, consistent with good habits doing much of the work.[^ch15-92]
+- **Myth:** Willpower is a limited resource that runs out after you use it (ego depletion). **Reality:** Two large multi-lab preregistered replications found effects close to zero (d = 0.04; d = 0.06).[^ch15-91][^ch15-92]
+- **Myth:** People with good self-control constantly resist temptation. **Reality:** Trait self-control was more strongly linked to automatic behaviour than controlled behaviour, consistent with good habits doing much of the work.[^ch15-94]
 
 ### Where you'll see it
 
@@ -1515,11 +1524,11 @@ Licensing is when an earlier good choice (volunteering, a healthy meal, a green 
 
 ### Why it happens
 
-Khan and Dhar proposed that a virtuous act gives a temporary boost to our self-image. That boost reduces the guilt we would normally feel about an indulgent purchase, making the luxury easier to justify. Consistent with this, the effect weakened when people attributed the virtuous act to external pressure rather than to themselves.[^ch15-94]
+Khan and Dhar proposed that a virtuous act gives a temporary boost to our self-image. That boost reduces the guilt we would normally feel about an indulgent purchase, making the luxury easier to justify. Consistent with this, the effect weakened when people attributed the virtuous act to external pressure rather than to themselves.[^ch15-96]
 
 ### The classic study
 
-Uzma Khan and Ravi Dhar, Journal of Marketing Research, 2006[^ch15-94]. Five studies testing whether committing to a virtuous act changes subsequent choices between indulgent and practical options.
+Uzma Khan and Ravi Dhar, Journal of Marketing Research, 2006[^ch15-96]. Five studies testing whether committing to a virtuous act changes subsequent choices between indulgent and practical options.
 
 - A prior commitment to a virtuous act increased the choice of a more self-indulgent option.
 - The preference for the indulgence diminished when the virtuous act was attributed to an external motivation.
@@ -1527,34 +1536,34 @@ Uzma Khan and Ravi Dhar, Journal of Marketing Research, 2006[^ch15-94]. Five stu
 
 ### What the research shows
 
-**The meta-analysis.** Blanken, van de Ven & Zeelenberg, Personality and Social Psychology Bulletin, 2015[^ch15-95] ‡. Meta-analysis of 91 studies (7,397 participants). Average effect d = 0.31; published studies showed larger effects than unpublished ones; no evidence for theorised moderators. *Why it matters:* Even at face value, the effect is small.
+**The meta-analysis.** Blanken, van de Ven & Zeelenberg, Personality and Social Psychology Bulletin, 2015[^ch15-97] ‡. Meta-analysis of 91 studies (7,397 participants). Average effect d = 0.31; published studies showed larger effects than unpublished ones; no evidence for theorised moderators. *Why it matters:* Even at face value, the effect is small.
 
-**Correcting for publication bias.** Kuper & Bott, Meta-Psychology, 2019[^ch15-96] ‡. PET-PEESE and three-parameter selection model. Adjusted effect sizes fell to d = -0.05 (p = .64) and d = 0.18 (p = .002); the authors conclude the evidence for and size of moral licensing have likely been inflated by publication bias. *Why it matters:* After correcting for bias, the effect may be very small or absent.
+**Correcting for publication bias.** Kuper & Bott, Meta-Psychology, 2019[^ch15-98] ‡. PET-PEESE and three-parameter selection model. Adjusted effect sizes fell to d = -0.05 (p = .64) and d = 0.18 (p = .002); the authors conclude the evidence for and size of moral licensing have likely been inflated by publication bias. *Why it matters:* After correcting for bias, the effect may be very small or absent.
 
-**Three failed replications.** Blanken, van de Ven, Zeelenberg & Meijers, Social Psychology, 2014[^ch15-97] ‡. Three high-powered replications of Sachdeva et al. (2009), including N = 940 online. None confirmed the moral licensing effect on charitable donations and cooperation. *Why it matters:* A famous licensing study did not replicate.
+**Three failed replications.** Blanken, van de Ven, Zeelenberg & Meijers, Social Psychology, 2014[^ch15-99] ‡. Three high-powered replications of Sachdeva et al. (2009), including N = 940 online. None confirmed the moral licensing effect on charitable donations and cooperation. *Why it matters:* A famous licensing study did not replicate.
 
-**Visible carbon taxes.** Hartmann, Marcos & Barrutia, Global Environmental Change, 2023[^ch15-98] ‡. Four experiments and two pilots. Purchase intention was consistently higher when the carbon tax was salient, which the authors attribute to moral licensing: paying the tax boosted moral self-concept. *Why it matters:* Licensing could undercut policies meant to reduce consumption.
+**Visible carbon taxes.** Hartmann, Marcos & Barrutia, Global Environmental Change, 2023[^ch15-100] ‡. Four experiments and two pilots. Purchase intention was consistently higher when the carbon tax was salient, which the authors attribute to moral licensing: paying the tax boosted moral self-concept. *Why it matters:* Licensing could undercut policies meant to reduce consumption.
 
 ### By the numbers
 
-- A meta-analysis of 91 studies (7,397 participants) estimated the moral licensing effect at d = 0.31[^ch15-95]
-- After publication-bias correction, estimates fell to d = -0.05 (not significant) or d = 0.18[^ch15-96]
-- A replication with 940 online participants did not confirm a well-known moral licensing effect[^ch15-97]
+- A meta-analysis of 91 studies (7,397 participants) estimated the moral licensing effect at d = 0.31[^ch15-97]
+- After publication-bias correction, estimates fell to d = -0.05 (not significant) or d = 0.18[^ch15-98]
+- A replication with 940 online participants did not confirm a well-known moral licensing effect[^ch15-99]
 
 ### It works best when
 
-- The virtuous act is attributed to oneself, not to external motivation[^ch15-94]
-- People are concerned about climate change and less conservative (carbon-tax licensing)[^ch15-98]
-- Food choices after a justification cue, including a field setting at a take-out lunch place[^ch15-99]
+- The virtuous act is attributed to oneself, not to external motivation[^ch15-96]
+- People are concerned about climate change and less conservative (carbon-tax licensing)[^ch15-100]
+- Food choices after a justification cue, including a field setting at a take-out lunch place[^ch15-101]
 
 ### It weakens or disappears when
 
-- In unpublished studies and after publication-bias correction[^ch15-95][^ch15-96]
-- Culture moderates the effect (details need the full text)[^ch15-96]
+- In unpublished studies and after publication-bias correction[^ch15-97][^ch15-98]
+- Culture moderates the effect (details need the full text)[^ch15-98]
 
 ### Myth vs. reality
 
-- **Myth:** Doing good reliably makes people behave badly afterwards. **Reality:** The meta-analytic effect is small (d = 0.31) and shrinks substantially after correcting for publication bias; several replications failed.[^ch15-95][^ch15-96][^ch15-97]
+- **Myth:** Doing good reliably makes people behave badly afterwards. **Reality:** The meta-analytic effect is small (d = 0.31) and shrinks substantially after correcting for publication bias; several replications failed.[^ch15-97][^ch15-98][^ch15-99]
 
 ### Where you'll see it
 
@@ -1592,47 +1601,47 @@ Reactance is the push-back we feel when someone tries to restrict our choices or
 
 ### Why it happens
 
-We value our freedom to choose. When a message seems to threaten it, we react with a mix of anger and negative thoughts (counterarguments). Dillard and Shen showed this combination can be measured, and that it explains why threatening messages lose their persuasive power. Later meta-analyses confirmed that anger and counterarguing work together as one reactance state, and that both are linked to less persuasion.[^ch15-100][^ch15-101][^ch15-102]
+We value our freedom to choose. When a message seems to threaten it, we react with a mix of anger and negative thoughts (counterarguments). Dillard and Shen showed this combination can be measured, and that it explains why threatening messages lose their persuasive power. Later meta-analyses confirmed that anger and counterarguing work together as one reactance state, and that both are linked to less persuasion.[^ch15-102][^ch15-103][^ch15-104]
 
 ### The classic study
 
-James Dillard and Lijiang Shen, Communication Monographs, 2005[^ch15-100]. Two parallel studies with messages urging students to floss or to limit their drinking, testing four ways of conceptualising reactance.
+James Dillard and Lijiang Shen, Communication Monographs, 2005[^ch15-102]. Two parallel studies with messages urging students to floss or to limit their drinking, testing four ways of conceptualising reactance.
 
 - A combination of anger and negative thoughts fully mediated the effects of threats to freedom (and trait reactance) on attitudes and intentions.
 - Reactance, long thought to be unmeasurable, could be measured with self-report indices of anger and negative cognitions.
 
 ### What the research shows
 
-**Should ads be assertive?.** Chu, Liu & Gan, Journal of Advertising, 2026[^ch15-103] ‡. Meta-analysis of 142 samples with meta-analytic structural equation modelling. Assertive language increased perceived freedom threat (d = 0.72) and state reactance (d = 0.39), and had a small but significant negative effect on persuasion (d = −0.08), serially mediated by threat and reactance; nonprofit ads elicited stronger reactance than for-profit ads. *Why it matters:* Pushy ad copy backfires a little, and more so for charities.
+**Should ads be assertive?.** Chu, Liu & Gan, Journal of Advertising, 2026[^ch15-105] ‡. Meta-analysis of 142 samples with meta-analytic structural equation modelling. Assertive language increased perceived freedom threat (d = 0.72) and state reactance (d = 0.39), and had a small but significant negative effect on persuasion (d = −0.08), serially mediated by threat and reactance; nonprofit ads elicited stronger reactance than for-profit ads. *Why it matters:* Pushy ad copy backfires a little, and more so for charities.
 
-**Freedom-threatening language.** Li & Shi, Human Communication Research, 2026[^ch15-102] ‡. Meta-analyses of 33 studies and 146 effect sizes. High freedom-threatening language increased anger (r = .21), negative cognitions (r = .17) and reactance (r = .20); gain vs loss framing made no difference. Anger and negative cognitions were negatively associated with persuasion. *Why it matters:* It's the bossy tone, not whether a message stresses gains or losses, that triggers push-back.
+**Freedom-threatening language.** Li & Shi, Human Communication Research, 2026[^ch15-104] ‡. Meta-analyses of 33 studies and 146 effect sizes. High freedom-threatening language increased anger (r = .21), negative cognitions (r = .17) and reactance (r = .20); gain vs loss framing made no difference. Anger and negative cognitions were negatively associated with persuasion. *Why it matters:* It's the bossy tone, not whether a message stresses gains or losses, that triggers push-back.
 
-**Unwanted recommendations.** Fitzsimons & Lehmann, Marketing Science, 2004[^ch15-104] ‡. Four studies. Unsolicited advice contradicting consumers' initial impressions triggered reactance, leading consumers not only to ignore recommendations but to deliberately contradict them. *Why it matters:* Pushing a product someone has already doubted can drive them to the alternative.
+**Unwanted recommendations.** Fitzsimons & Lehmann, Marketing Science, 2004[^ch15-106] ‡. Four studies. Unsolicited advice contradicting consumers' initial impressions triggered reactance, leading consumers not only to ignore recommendations but to deliberately contradict them. *Why it matters:* Pushing a product someone has already doubted can drive them to the alternative.
 
-**Reactance to loyalty programmes.** Wendlandt & Schrader, Journal of Consumer Marketing, 2007[^ch15-105] ‡. 388 face-to-face interviews with an experimental manipulation of bonding types. Contractual bonds provoked reactance; economic bonds raised perceived utility up to a threshold beyond which reactance dominated. *Why it matters:* Locking customers in can create resentment.
+**Reactance to loyalty programmes.** Wendlandt & Schrader, Journal of Consumer Marketing, 2007[^ch15-107] ‡. 388 face-to-face interviews with an experimental manipulation of bonding types. Contractual bonds provoked reactance; economic bonds raised perceived utility up to a threshold beyond which reactance dominated. *Why it matters:* Locking customers in can create resentment.
 
 ### By the numbers
 
-- Across 142 samples, assertive ad language increased perceived freedom threat (d = 0.72) and slightly reduced persuasion (d = −0.08)[^ch15-103]
-- Freedom-threatening language increased reactance (r = .20) across 53 effect sizes; gain vs loss framing had no effect[^ch15-102]
-- A meta-analysis of 20 studies (N = 4,942) supported modelling reactance as intertwined anger and counterarguing[^ch15-101]
+- Across 142 samples, assertive ad language increased perceived freedom threat (d = 0.72) and slightly reduced persuasion (d = −0.08)[^ch15-105]
+- Freedom-threatening language increased reactance (r = .20) across 53 effect sizes; gain vs loss framing had no effect[^ch15-104]
+- A meta-analysis of 20 studies (N = 4,942) supported modelling reactance as intertwined anger and counterarguing[^ch15-103]
 
 ### It works best when
 
-- Language is assertive or freedom-threatening ('you must')[^ch15-103][^ch15-102]
-- The message comes from a nonprofit rather than a for-profit advertiser[^ch15-103]
-- Advice is unsolicited and contradicts the consumer's initial impression[^ch15-104]
-- Loyalty programmes rely on contractual bonds or very strong economic bonds[^ch15-105]
+- Language is assertive or freedom-threatening ('you must')[^ch15-105][^ch15-104]
+- The message comes from a nonprofit rather than a for-profit advertiser[^ch15-105]
+- Advice is unsolicited and contradicts the consumer's initial impression[^ch15-106]
+- Loyalty programmes rely on contractual bonds or very strong economic bonds[^ch15-107]
 
 ### It weakens or disappears when
 
-- Messages differ only in gain vs loss framing[^ch15-102]
-- Social-psychological bonds in loyalty programmes did not increase reactance[^ch15-105]
+- Messages differ only in gain vs loss framing[^ch15-104]
+- Social-psychological bonds in loyalty programmes did not increase reactance[^ch15-107]
 
 ### Myth vs. reality
 
-- **Myth:** Strong, assertive calls to action always sell harder. **Reality:** A meta-analysis of 142 advertising samples found assertive language slightly reduced persuasion, through increased freedom threat and reactance.[^ch15-103]
-- **Myth:** Loss-framed messages ('don't miss out') trigger reactance. **Reality:** Gain vs loss framing made no significant difference to anger, negative thoughts or reactance.[^ch15-102]
+- **Myth:** Strong, assertive calls to action always sell harder. **Reality:** A meta-analysis of 142 advertising samples found assertive language slightly reduced persuasion, through increased freedom threat and reactance.[^ch15-105]
+- **Myth:** Loss-framed messages ('don't miss out') trigger reactance. **Reality:** Gain vs loss framing made no significant difference to anger, negative thoughts or reactance.[^ch15-104]
 
 ### Where you'll see it
 
@@ -1671,42 +1680,42 @@ People who only fantasise about a goal tend to feel good but act less. Mental co
 
 ### Why it happens
 
-Contrasting the dream with the obstacle signals that action is needed, and people then commit strongly when success seems likely and let go when it does not. Fantasising alone, or dwelling only on reality, produces moderate commitment regardless of expectations.[^ch15-106][^ch15-107]
+Contrasting the dream with the obstacle signals that action is needed, and people then commit strongly when success seems likely and let go when it does not. Fantasising alone, or dwelling only on reality, produces moderate commitment regardless of expectations.[^ch15-108][^ch15-109]
 
 ### The classic study
 
-Oettingen, Pak & Schnetter, Journal of Personality and Social Psychology, 2001[^ch15-106]. Gabriele Oettingen, Hyeon-ju Pak and Karoline Schnetter ran four experiments in various life domains comparing mental contrasting with indulging in positive fantasies or only reflecting on reality.
+Oettingen, Pak & Schnetter, Journal of Personality and Social Psychology, 2001[^ch15-108]. Gabriele Oettingen, Hyeon-ju Pak and Karoline Schnetter ran four experiments in various life domains comparing mental contrasting with indulging in positive fantasies or only reflecting on reality.
 
 - Mental contrasting made goal commitment depend on expectations: strong commitment when expectations were favourable, weak when unfavourable.
 - Fantasy alone or reality alone produced moderate commitment regardless of expectations, measured in plans, feelings, effort and performance.
 
 ### What the research shows
 
-**Meta-analysis of MCII.** Wang, Wang & Gai, Frontiers in Psychology, 2021[^ch15-108]. Meta-analysis. MCII was effective for goal attainment with a small to medium effect (g = 0.336), stronger with experimenter-led interventions (g = 0.465) than with written materials (g = 0.277); publication bias means true effects may be smaller. *Why it matters:* A brief exercise with a real but modest effect.
+**Meta-analysis of MCII.** Wang, Wang & Gai, Frontiers in Psychology, 2021[^ch15-110]. Meta-analysis. MCII was effective for goal attainment with a small to medium effect (g = 0.336), stronger with experimenter-led interventions (g = 0.465) than with written materials (g = 0.277); publication bias means true effects may be smaller. *Why it matters:* A brief exercise with a real but modest effect.
 
-**Mental contrasting for health.** Cross & Sheffield, Health Psychology Review, 2019[^ch15-107]. Systematic review and meta-analysis. Mental contrasting had an adjusted g = 0.28 on health outcomes up to four weeks and g = 0.38 up to three months; adding implementation intentions did not clearly add benefit in the small subset tested. *Why it matters:* Works for health habits like diet and exercise, at least in the short term.
+**Mental contrasting for health.** Cross & Sheffield, Health Psychology Review, 2019[^ch15-109]. Systematic review and meta-analysis. Mental contrasting had an adjusted g = 0.28 on health outcomes up to four weeks and g = 0.38 up to three months; adding implementation intentions did not clearly add benefit in the small subset tested. *Why it matters:* Works for health habits like diet and exercise, at least in the short term.
 
-**Fighting unhealthy snacking.** Adriaanse et al., European Journal of Social Psychology, 2010[^ch15-109]. Randomised experiments. MCII reduced unhealthy snacking compared with control, and was more effective than mental contrasting or implementation intentions alone in Study 2. *Why it matters:* A concrete example: breaking a snacking habit.
+**Fighting unhealthy snacking.** Adriaanse et al., European Journal of Social Psychology, 2010[^ch15-111]. Randomised experiments. MCII reduced unhealthy snacking compared with control, and was more effective than mental contrasting or implementation intentions alone in Study 2. *Why it matters:* A concrete example: breaking a snacking habit.
 
 ### By the numbers
 
-- A meta-analysis of 15,907 participants found MCII improved goal attainment (g = 0.336)[^ch15-108]
-- For health behaviour, mental contrasting had an adjusted effect of g = 0.28 up to four weeks[^ch15-107]
+- A meta-analysis of 15,907 participants found MCII improved goal attainment (g = 0.336)[^ch15-110]
+- For health behaviour, mental contrasting had an adjusted effect of g = 0.28 up to four weeks[^ch15-109]
 
 ### It works best when
 
-- Delivered through interaction with an experimenter rather than written materials[^ch15-108]
-- Expectations of success are favourable[^ch15-106]
+- Delivered through interaction with an experimenter rather than written materials[^ch15-110]
+- Expectations of success are favourable[^ch15-108]
 
 ### It weakens or disappears when
 
-- Delivered through documents only[^ch15-108]
-- Publication bias may inflate estimates[^ch15-108]
+- Delivered through documents only[^ch15-110]
+- Publication bias may inflate estimates[^ch15-110]
 
 ### Myth vs. reality
 
-- **Myth:** Positive visualisation of your goal is the best way to achieve it. **Reality:** Fantasy alone produced only moderate commitment regardless of expectations; contrasting with reality made commitment track the chances of success.[^ch15-106]
-- **Myth:** WOOP works wonders. **Reality:** Meta-analytic effects are small to moderate and may be smaller after accounting for publication bias.[^ch15-108]
+- **Myth:** Positive visualisation of your goal is the best way to achieve it. **Reality:** Fantasy alone produced only moderate commitment regardless of expectations; contrasting with reality made commitment track the chances of success.[^ch15-108]
+- **Myth:** WOOP works wonders. **Reality:** Meta-analytic effects are small to moderate and may be smaller after accounting for publication bias.[^ch15-110]
 
 ### Where you'll see it
 
@@ -1743,37 +1752,37 @@ Messages saying your habits are risky can feel like an attack, so people dismiss
 
 ### Why it happens
 
-Self-affirmation theory holds that people want to see themselves as good and competent. A health warning threatens that image. Affirming the self in another domain restores a sense of worth, so the warning no longer needs to be rejected.[^ch15-110][^ch15-111]
+Self-affirmation theory holds that people want to see themselves as good and competent. A health warning threatens that image. Affirming the self in another domain restores a sense of worth, so the warning no longer needs to be rejected.[^ch15-112][^ch15-113]
 
 ### The classic study
 
-Sherman, Nelson & Steele, Personality and Social Psychology Bulletin, 2000[^ch15-110]. David Sherman, Leif Nelson and Claude Steele had women read an article linking caffeine to breast cancer, and sexually active students watch an AIDS education video, after a self-affirmation task or a control task.
+Sherman, Nelson & Steele, Personality and Social Psychology Bulletin, 2000[^ch15-112]. David Sherman, Leif Nelson and Claude Steele had women read an article linking caffeine to breast cancer, and sexually active students watch an AIDS education video, after a self-affirmation task or a control task.
 
 - Women for whom the caffeine article was highly relevant rejected it more, unless they had been affirmed, in which case they accepted it and intended to change.
 - Affirmed participants saw themselves at greater risk for HIV and purchased condoms more often than non-affirmed participants.
 
 ### What the research shows
 
-**Meta-analysis of 144 tests.** Epton et al., Health Psychology, 2015[^ch15-111]. Meta-analysis. Small but reliable effects on message acceptance (d = .17), intentions (d = .14) and behaviour (d = .32), holding across a range of health problems. *Why it matters:* A cheap add-on to health messages with a consistent, small benefit.
+**Meta-analysis of 144 tests.** Epton et al., Health Psychology, 2015[^ch15-113]. Meta-analysis. Small but reliable effects on message acceptance (d = .17), intentions (d = .14) and behaviour (d = .32), holding across a range of health problems. *Why it matters:* A cheap add-on to health messages with a consistent, small benefit.
 
-**Buying condoms.** Sherman, Nelson & Steele, Personality and Social Psychology Bulletin, 2000[^ch15-110]. Experiment with a purchase outcome. Affirmed participants purchased condoms more often than non-affirmed participants. *Why it matters:* The effect reached actual buying behaviour, not just attitudes.
+**Buying condoms.** Sherman, Nelson & Steele, Personality and Social Psychology Bulletin, 2000[^ch15-112]. Experiment with a purchase outcome. Affirmed participants purchased condoms more often than non-affirmed participants. *Why it matters:* The effect reached actual buying behaviour, not just attitudes.
 
 ### By the numbers
 
-- Across 144 experimental tests, self-affirmation increased health behaviour change (d = .32)[^ch15-111]
-- Effects on accepting the message were small (d = .17)[^ch15-111]
+- Across 144 experimental tests, self-affirmation increased health behaviour change (d = .32)[^ch15-113]
+- Effects on accepting the message were small (d = .17)[^ch15-113]
 
 ### It works best when
 
-- The health message is personally relevant and threatening[^ch15-110]
+- The health message is personally relevant and threatening[^ch15-112]
 
 ### It weakens or disappears when
 
-- Effects on message acceptance and intention are small (d = .17 and d = .14)[^ch15-111]
+- Effects on message acceptance and intention are small (d = .17 and d = .14)[^ch15-113]
 
 ### Myth vs. reality
 
-- **Myth:** Self-affirmation is a powerful persuasion trick. **Reality:** Meta-analytic effects are small, though comparable to other health-behaviour interventions.[^ch15-111]
+- **Myth:** Self-affirmation is a powerful persuasion trick. **Reality:** Meta-analytic effects are small, though comparable to other health-behaviour interventions.[^ch15-113]
 
 ### Where you'll see it
 
@@ -1811,43 +1820,43 @@ An economist argued in 1975 that car safety rules had not saved lives because dr
 
 ### Why it happens
 
-If people aim for a level of risk they are comfortable with, then extra protection could lead them to take more chances. Hedlund's review discusses the theory and evidence for and against it.[^ch15-112]
+If people aim for a level of risk they are comfortable with, then extra protection could lead them to take more chances. Hedlund's review discusses the theory and evidence for and against it.[^ch15-114]
 
 ### The classic study
 
-Peltzman, Journal of Political Economy, 1975[^ch15-113]. Sam Peltzman analysed US highway deaths before and after mandatory safety devices on cars.
+Peltzman, Journal of Political Economy, 1975[^ch15-115]. Sam Peltzman analysed US highway deaths before and after mandatory safety devices on cars.
 
 - Technological studies implied deaths would be 20 percent higher without the devices, but offsetting driver responses were virtually complete, so regulation had not decreased highway deaths.
 - Time-series data suggested some saving of occupants' lives at the expense of more pedestrian deaths and non-fatal accidents.
 
 ### What the research shows
 
-**Seatbelt laws and fatalities.** Houston & Richardson, Social Science Quarterly, 2007[^ch15-114]. Fixed-effects panel analysis. Contrary to risk compensation, both occupants and non-occupants were safer under mandatory seatbelt laws and higher belt use. *Why it matters:* Seatbelt laws do not appear to make drivers more dangerous to others.
+**Seatbelt laws and fatalities.** Houston & Richardson, Social Science Quarterly, 2007[^ch15-116]. Fixed-effects panel analysis. Contrary to risk compensation, both occupants and non-occupants were safer under mandatory seatbelt laws and higher belt use. *Why it matters:* Seatbelt laws do not appear to make drivers more dangerous to others.
 
-**Bicycle helmets.** Esmaeilikia, Radun, Grzebieta & Olivier, Transportation Research Part F: Traffic Psychology and Behaviour, 2019[^ch15-115]. Systematic review. 18 studies found no evidence that helmet use was associated with risky behaviour, three were mixed, and only two from the same lab supported risk compensation. *Why it matters:* Wearing a helmet does not make cyclists reckless.
+**Bicycle helmets.** Esmaeilikia, Radun, Grzebieta & Olivier, Transportation Research Part F: Traffic Psychology and Behaviour, 2019[^ch15-117]. Systematic review. 18 studies found no evidence that helmet use was associated with risky behaviour, three were mixed, and only two from the same lab supported risk compensation. *Why it matters:* Wearing a helmet does not make cyclists reckless.
 
-**HIV prevention pills.** Traeger et al., Clinical Infectious Diseases, 2018[^ch15-116]. Systematic review and meta-analysis. PrEP use was associated with increased rectal chlamydia (OR 1.59) and most studies showed more condomless sex among users. *Why it matters:* In some settings, people do compensate for added protection.
+**HIV prevention pills.** Traeger et al., Clinical Infectious Diseases, 2018[^ch15-118]. Systematic review and meta-analysis. PrEP use was associated with increased rectal chlamydia (OR 1.59) and most studies showed more condomless sex among users. *Why it matters:* In some settings, people do compensate for added protection.
 
-**Risky business.** Hedlund, Injury Prevention, 2000[^ch15-112]. Review. Surveys the history, theory and evidence for and against risk compensation and its relevance for injury prevention.
+**Risky business.** Hedlund, Injury Prevention, 2000[^ch15-114]. Review. Surveys the history, theory and evidence for and against risk compensation and its relevance for injury prevention.
 
 ### By the numbers
 
-- Of 23 studies on bicycle helmets, 18 found no link between helmet use and risky behaviour[^ch15-115]
-- PrEP use was linked to higher rectal chlamydia (odds ratio 1.59)[^ch15-116]
+- Of 23 studies on bicycle helmets, 18 found no link between helmet use and risky behaviour[^ch15-117]
+- PrEP use was linked to higher rectal chlamydia (odds ratio 1.59)[^ch15-118]
 
 ### It works best when
 
-- Protection directly lowers the perceived cost of a risky behaviour the person wants to do (e.g. condomless sex with PrEP)[^ch15-116]
+- Protection directly lowers the perceived cost of a risky behaviour the person wants to do (e.g. condomless sex with PrEP)[^ch15-118]
 
 ### It weakens or disappears when
 
-- Seatbelt laws: occupants and non-occupants were safer[^ch15-114]
-- Bicycle helmets: most studies find no association with risky behaviour[^ch15-115]
+- Seatbelt laws: occupants and non-occupants were safer[^ch15-116]
+- Bicycle helmets: most studies find no association with risky behaviour[^ch15-117]
 
 ### Myth vs. reality
 
-- **Myth:** Safety measures are pointless because people just take more risks. **Reality:** Seatbelt laws made both occupants and non-occupants safer, contrary to risk compensation.[^ch15-114]
-- **Myth:** Helmets make cyclists ride recklessly. **Reality:** A systematic review found little to no support for risk compensation among helmet wearers.[^ch15-115]
+- **Myth:** Safety measures are pointless because people just take more risks. **Reality:** Seatbelt laws made both occupants and non-occupants safer, contrary to risk compensation.[^ch15-116]
+- **Myth:** Helmets make cyclists ride recklessly. **Reality:** A systematic review found little to no support for risk compensation among helmet wearers.[^ch15-117]
 
 ### Where you'll see it
 
@@ -1885,105 +1894,107 @@ Peltzman, Journal of Political Economy, 1975[^ch15-113]. Sam Peltzman analysed U
 [^ch15-12]: Dai, H., Milkman, K. L., & Riis, J. (2015). Put Your Imperfections Behind You. Psychological Science, 26(12), 1927–1936. https://doi.org/10.1177/0956797615605818
 [^ch15-13]: Wang, X., Sheng, G., & Zhu, Y. (2026). Psychological effects of temporal landmarks: A meta-analysis of affective, cognitive, and self-regulatory processes. Acta Psychologica, 270, 107747. https://doi.org/10.1016/j.actpsy.2026.107747
 [^ch15-14]: Fast, I., Sobhan, S., Klaprat, N., George, T., Vik, N., Prowse, D., Collett, J., & McGavock, J. (2025). Urban cycling-specific active transportation behaviour is sensitive to the fresh start effect: triangulating observational evidence from real world data. International Journal of Behavioral Nutrition and Physical Activity, 22(1). https://doi.org/10.1186/s12966-025-01785-w
-[^ch15-15]: Masicampo, E. J., & Baumeister, R. F. (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. Journal of Personality and Social Psychology, 101(4), 667–683. https://doi.org/10.1037/a0024192
-[^ch15-16]: Ghibellini, R., & Meier, B. (2025). Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications, 12(1). https://doi.org/10.1057/s41599-025-05000-w
-[^ch15-17]: Ghibellini, R., & Meier, B. (2025). Hope of success relates to the memory for unsolved compared to solved anagrams. Quarterly Journal of Experimental Psychology, 78(7), 1274–1279. https://doi.org/10.1177/17470218241269310
-[^ch15-18]: Loewenstein, G. (1994). The psychology of curiosity: A review and reinterpretation. Psychological Bulletin, 116(1), 75–98. https://doi.org/10.1037/0033-2909.116.1.75
-[^ch15-19]: Kang, M. J., Hsu, M., Krajbich, I. M., Loewenstein, G., McClure, S. M., Wang, J. T.-y., & Camerer, C. F. (2009). The Wick in the Candle of Learning. Psychological Science, 20(8), 963–973. https://doi.org/10.1111/j.1467-9280.2009.02402.x
-[^ch15-20]: Hsee, C. K., & Ruan, B. (2016). The Pandora Effect. Psychological Science, 27(5), 659–666. https://doi.org/10.1177/0956797616631733
-[^ch15-21]: Mandler, T., Cziehso, G. P., Schaefers, T., Kupfer, A., & Mafael, A. (2024). This article is… Consumer reactions to unfinished teasers for digital content. Psychology & Marketing, 41(12), 2977–2991. https://doi.org/10.1002/mar.22098
-[^ch15-22]: Hüttl‐Maack, V., Sedghi, T. M., & Daume, J. M. (2024). Through rose‐tinted glasses: How inducing and resolving curiosity makes consumers less skeptical and improves their product evaluations. Journal of Consumer Psychology, 34(1), 92–100. https://doi.org/10.1002/jcpy.1369
-[^ch15-23]: Kovacheva, A., & Wiener, H. J. D. (2024). Let's speculate about it: When and why consumers want to discuss mystery products. Journal of Consumer Psychology, 34(3), 492–501. https://doi.org/10.1002/jcpy.1388
-[^ch15-24]: Shen, L., Fishbach, A., & Hsee, C. K. (2015). The Motivating-Uncertainty Effect: Uncertainty Increases Resource Investment in the Process of Reward Pursuit. Journal of Consumer Research, 41(5), 1301–1315. https://doi.org/10.1086/679418
-[^ch15-25]: Shen, L., Hsee, C. K., & Talloen, J. H. (2019). The Fun and Function of Uncertainty: Uncertain Incentives Reinforce Repetition Decisions. Journal of Consumer Research, 46(1), 69–81. https://doi.org/10.1093/jcr/ucy062
-[^ch15-26]: Garea, S. S., Drummond, A., Sauer, J. D., Hall, L. C., & Williams, M. N. (2021). Meta-analysis of the relationship between problem gambling, excessive gaming and loot box spending. International Gambling Studies, 21(3), 460–479. https://doi.org/10.1080/14459795.2021.1914705
-[^ch15-27]: Grady, A. K., Bowen, K. H., Hyde, A. T., Totsch, S. K., & Knight, D. C. (2016). Effect of continuous and partial reinforcement on the acquisition and extinction of human conditioned fear. Behavioral Neuroscience, 130(1), 36–43. https://doi.org/10.1037/bne0000121
-[^ch15-28]: Zendle, D., Meyer, R., & Over, H. (2019). Adolescents and loot boxes: links with problem gambling and motivations for purchase. Royal Society Open Science, 6(6), 190049. https://doi.org/10.1098/rsos.190049
-[^ch15-29]: Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670–679. https://doi.org/10.1037/amp0000059
-[^ch15-30]: Pool, E., Brosch, T., Delplanque, S., & Sander, D. (2015). Stress increases cue-triggered “wanting” for sweet reward in humans. Journal of Experimental Psychology: Animal Learning and Cognition, 41(2), 128–136. https://doi.org/10.1037/xan0000052
-[^ch15-31]: Litt, A., Khan, U., & Shiv, B. (2010). Lusting While Loathing. Psychological Science, 21(1), 118–125. https://doi.org/10.1177/0956797609355633
-[^ch15-32]: Loewenstein, G. (1987). Anticipation and the Valuation of Delayed Consumption. The Economic Journal, 97(387), 666. https://doi.org/10.2307/2232929
-[^ch15-33]: Chun, H. H., Diehl, K., & MacInnis, D. J. (2017). Savoring an Upcoming Experience Affects Ongoing and Remembered Consumption Enjoyment. Journal of Marketing, 81(3), 96–110. https://doi.org/10.1509/jm.15.0267
-[^ch15-34]: Kumar, A., Killingsworth, M. A., & Gilovich, T. (2014). Waiting for Merlot. Psychological Science, 25(10), 1924–1931. https://doi.org/10.1177/0956797614546556
-[^ch15-35]: Nawijn, J., Marchand, M. A., Veenhoven, R., & Vingerhoets, A. J. (2010). Vacationers Happier, but Most not Happier After a Holiday. Applied Research in Quality of Life, 5(1), 35–47. https://doi.org/10.1007/s11482-009-9091-9
-[^ch15-36]: Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78. https://doi.org/10.1037/0003-066x.55.1.68
-[^ch15-37]: Ng, J. Y. Y., Ntoumanis, N., Thøgersen-Ntoumani, C., Deci, E. L., Ryan, R. M., Duda, J. L., & Williams, G. C. (2012). Self-Determination Theory Applied to Health Contexts. Perspectives on Psychological Science, 7(4), 325–340. https://doi.org/10.1177/1745691612447309
-[^ch15-38]: Ntoumanis, N., Ng, J. Y., Prestwich, A., Quested, E., Hancox, J. E., Thøgersen-Ntoumani, C., Deci, E. L., Ryan, R. M., Lonsdale, C., & Williams, G. C. (2021). A meta-analysis of self-determination theory-informed intervention studies in the health domain: effects on motivation, health behavior, physical, and psychological health. Health Psychology Review, 15(2), 214–244. https://doi.org/10.1080/17437199.2020.1718529
-[^ch15-39]: Howard, J. L., Gagné, M., & Bureau, J. S. (2017). Testing a continuum structure of self-determined motivation: A meta-analysis. Psychological Bulletin, 143(12), 1346–1377. https://doi.org/10.1037/bul0000125
-[^ch15-40]: Lepper, M. R., Greene, D., & Nisbett, R. E. (1973). Undermining children's intrinsic interest with extrinsic reward: A test of the "overjustification" hypothesis. Journal of Personality and Social Psychology, 28(1), 129–137. https://doi.org/10.1037/h0035519
-[^ch15-41]: Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychological Bulletin, 125(6), 627–668. https://doi.org/10.1037/0033-2909.125.6.627
-[^ch15-42]: Cameron, J., & Pierce, W. D. (1994). Reinforcement, Reward, and Intrinsic Motivation: A Meta-Analysis. Review of Educational Research, 64(3), 363–423. https://doi.org/10.3102/00346543064003363
-[^ch15-43]: Khern-am-nuai, W., Kannan, K., & Ghasemkhani, H. (2018). Extrinsic versus Intrinsic Rewards for Contributing Reviews in an Online Platform. Information Systems Research, 29(4), 871–892. https://doi.org/10.1287/isre.2017.0750
-[^ch15-44]: Gneezy, U., & Rustichini, A. (2000). Pay Enough or Don't Pay at All*. Quarterly Journal of Economics, 115(3), 791–810. https://doi.org/10.1162/003355300554917
-[^ch15-45]: Cerasoli, C. P., Nicklin, J. M., & Ford, M. T. (2014). Intrinsic motivation and extrinsic incentives jointly predict performance: A 40-year meta-analysis. Psychological Bulletin, 140(4), 980–1008. https://doi.org/10.1037/a0035661
-[^ch15-46]: Lepper, M. R., Henderlong, J., & Gingras, I. (1999). Understanding the effects of extrinsic rewards on intrinsic motivation—Uses and abuses of meta-anlysis: Comment on Deci, Koestner, and Ryan (1999). Psychological Bulletin, 125(6), 669–676. https://doi.org/10.1037/0033-2909.125.6.669
-[^ch15-47]: Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. American Psychologist, 57(9), 705–717. https://doi.org/10.1037/0003-066x.57.9.705
-[^ch15-48]: Epton, T., Currie, S., & Armitage, C. J. (2017). Unique effects of setting goals on behavior change: Systematic review and meta-analysis. Journal of Consulting and Clinical Psychology, 85(12), 1182–1198. https://doi.org/10.1037/ccp0000260
-[^ch15-49]: Wood, R. E., Mento, A. J., & Locke, E. A. (1987). Task complexity as a moderator of goal effects: A meta-analysis. Journal of Applied Psychology, 72(3), 416–425. https://doi.org/10.1037/0021-9010.72.3.416
-[^ch15-50]: Dobronyi, C. R., Oreopoulos, P., & Petronijevic, U. (2019). Goal Setting, Academic Reminders, and College Success: A Large-Scale Field Experiment. Journal of Research on Educational Effectiveness, 12(1), 38–66. https://doi.org/10.1080/19345747.2018.1517849
-[^ch15-51]: Ordóñez, L. D., Schweitzer, M. E., Galinsky, A. D., & Bazerman, M. H. (2009). Goals Gone Wild: The Systematic Side Effects of Overprescribing Goal Setting. Academy of Management Perspectives, 23(1), 6–16. https://doi.org/10.5465/amp.2009.37007999
-[^ch15-52]: Wood, W., & Neal, D. T. (2007). A new look at habits and the habit-goal interface. Psychological Review, 114(4), 843–863. https://doi.org/10.1037/0033-295x.114.4.843
-[^ch15-53]: Wood, W., & Neal, D. T. (2009). The habitual consumer. Journal of Consumer Psychology, 19(4), 579–592. https://doi.org/10.1016/j.jcps.2009.08.003
-[^ch15-54]: Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998–1009. https://doi.org/10.1002/ejsp.674
-[^ch15-55]: Buyalskaya, A., Ho, H., Milkman, K. L., Li, X., Duckworth, A. L., & Camerer, C. (2023). What can machine learning teach us about habit formation? Evidence from exercise and hygiene. Proceedings of the National Academy of Sciences, 120(17). https://doi.org/10.1073/pnas.2216115120
-[^ch15-56]: Singh, B., Murphy, A., Maher, C., & Smith, A. E. (2024). Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants. Healthcare, 12(23), 2488. https://doi.org/10.3390/healthcare12232488
-[^ch15-57]: Camerer, C., Xin, Y., & Zhao, C. (2024). A neural autopilot theory of habit: Evidence from consumer purchases and social media use. Journal of the Experimental Analysis of Behavior, 121(1), 108–122. https://doi.org/10.1002/jeab.897
-[^ch15-58]: Gardner, B., de Bruijn, G.-J., & Lally, P. (2011). A Systematic Review and Meta-analysis of Applications of the Self-Report Habit Index to Nutrition and Physical Activity Behaviours. Annals of Behavioral Medicine, 42(2), 174–187. https://doi.org/10.1007/s12160-011-9282-0
-[^ch15-59]: Correction for Buyalskaya et al., What can machine learning teach us about habit formation? Evidence from exercise and hygiene. (2023). Proceedings of the National Academy of Sciences, 120(34). https://doi.org/10.1073/pnas.2312763120
-[^ch15-60]: Sarstedt, M., Neubert, D., & Barth, K. (2017). The IKEA Effect. A Conceptual Replication. Journal of Marketing Behavior, 2(4), 307–312. https://doi.org/10.1561/107.00000039
-[^ch15-61]: Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453–460. https://doi.org/10.1016/j.jcps.2011.08.002
-[^ch15-62]: Bühren, C., & Pleßner, M. (2023). IKEA vs Trophy effect – an experimental comparison. Journal of Consumer Marketing, 40(4), 493–505. https://doi.org/10.1108/jcm-09-2021-4881
-[^ch15-63]: Raghoebar, S., van Kleef, E., & de Vet, E. (2017). Self-crafting vegetable snacks: testing the IKEA-effect in children. British Food Journal, 119(6), 1301–1312. https://doi.org/10.1108/bfj-09-2016-0443
-[^ch15-64]: Buell, R. W., & Norton, M. I. (2011). The Labor Illusion: How Operational Transparency Increases Perceived Value. Management Science, 57(9), 1564–1579. https://doi.org/10.1287/mnsc.1110.1376
-[^ch15-65]: Buell, R. W., Kim, T., & Tsay, C.-J. (2017). Creating Reciprocal Value Through Operational Transparency. Management Science, 63(6), 1673–1695. https://doi.org/10.1287/mnsc.2015.2411
-[^ch15-66]: Buell, R. W., Porter, E., & Norton, M. I. (2021). Surfacing the Submerged State: Operational Transparency Increases Trust in and Engagement with Government. Manufacturing & Service Operations Management, 23(4), 781–802. https://doi.org/10.1287/msom.2020.0877
-[^ch15-67]: Buell, R. W., & Choi, M. (2025). Improving Customer Compatibility with Tradeoff Transparency. Management Science, 71(2), 1335–1355. https://doi.org/10.1287/mnsc.2024.4985
-[^ch15-68]: Sailer, M., & Homner, L. (2020). The Gamification of Learning: a Meta-analysis. Educational Psychology Review, 32(1), 77–112. https://doi.org/10.1007/s10648-019-09498-w
-[^ch15-69]: Hamari, J., Koivisto, J., & Sarsa, H. (2014). Does Gamification Work? -- A Literature Review of Empirical Studies on Gamification. 2014 47th Hawaii International Conference on System Sciences, 3025–3034. https://doi.org/10.1109/hicss.2014.377
-[^ch15-70]: Mazeas, A., Duclos, M., Pereira, B., & Chalabaev, A. (2022). Evaluating the Effectiveness of Gamification on Physical Activity: Systematic Review and Meta-analysis of Randomized Controlled Trials. Journal of Medical Internet Research, 24(1), e26779. https://doi.org/10.2196/26779
-[^ch15-71]: Nishi, S. K., Kavanagh, M. E., Ramboanga, K., Ayoub-Charette, S., Modol, S., Dias, G. M., Kendall, C. W., Sievenpiper, J. L., & Chiavaroli, L. (2024). Effect of digital health applications with or without gamification on physical activity and cardiometabolic risk factors: a systematic review and meta-analysis of randomized controlled trials. eClinicalMedicine, 76, 102798. https://doi.org/10.1016/j.eclinm.2024.102798
-[^ch15-72]: Xi, N., & Hamari, J. (2020). Does gamification affect brand engagement and equity? A study in online brand communities. Journal of Business Research, 109, 449–460. https://doi.org/10.1016/j.jbusres.2019.11.058
-[^ch15-73]: Silverman, J., & Barasch, A. (2023). On or Off Track: How (Broken) Streaks Affect Consumer Decisions. Journal of Consumer Research, 49(6), 1095–1117. https://doi.org/10.1093/jcr/ucac029
-[^ch15-74]: Aulagnon, R., Cristia, J., Cueto, S., & Malamud, O. (2025). Streaks to Success? The Effects of Highlighting Streaks on Student Effort and Learning. . https://doi.org/10.3386/w34173
-[^ch15-75]: Ingalls, E. E., Larade, N., Ozakinci, G., Tymowski-Gionet, G., Fleig, L., & Dombrowski, S. U. (2026). The dark side of streaking: Examining the backfire potential of run streaking in recreational runners who broke a long-term streak. PLOS One, 21(5), e0317254. https://doi.org/10.1371/journal.pone.0317254
-[^ch15-76]: Drèze, X., & Nunes, J. C. (2009). Feeling Superior: The Impact of Loyalty Program Structure on Consumers' Perceptions of Status. Journal of Consumer Research, 35(6), 890–905. https://doi.org/10.1086/593946
-[^ch15-77]: Wagner, T., Hennig-Thurau, T., & Rudolph, T. (2009). Does Customer Demotion Jeopardize Loyalty?. Journal of Marketing, 73(3), 69–85. https://doi.org/10.1509/jmkg.73.3.069
-[^ch15-78]: Ramaseshan, B., & Ouschan, R. (2017). Investigating status demotion in hierarchical loyalty programs. Journal of Services Marketing, 31(6), 650–661. https://doi.org/10.1108/jsm-11-2016-0377
-[^ch15-79]: Chen, R., Evanschitzky, H., & Blut, M. (2026). Understanding Loyalty Program Effectiveness across the Customer Journey: A Meta-Analysis. Journal of Retailing. https://doi.org/10.1016/j.jretai.2026.07.006
-[^ch15-80]: Shah, A. K., Mullainathan, S., & Shafir, E. (2012). Some Consequences of Having Too Little. Science, 338(6107), 682–685. https://doi.org/10.1126/science.1222426
-[^ch15-81]: Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty Impedes Cognitive Function. Science, 341(6149), 976–980. https://doi.org/10.1126/science.1238041
-[^ch15-82]: Wicherts, J. M., & Scholten, A. Z. (2013). Comment on “Poverty Impedes Cognitive Function”. Science, 342(6163), 1169–1169. https://doi.org/10.1126/science.1246680
-[^ch15-83]: Carvalho, L. S., Meier, S., & Wang, S. W. (2016). Poverty and Economic Decision-Making: Evidence from Changes in Financial Resources at Payday. American Economic Review, 106(2), 260–284. https://doi.org/10.1257/aer.20140481
-[^ch15-84]: O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., ... Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44). https://doi.org/10.1073/pnas.2103313118
-[^ch15-85]: Antonoplis, S., & Chen, S. (2022). Four Failures to Demonstrate that Scarcity Magnifies Preference for Familiarity. Meta-Psychology, 6. https://doi.org/10.15626/mp.2019.2162
-[^ch15-86]: Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Response to Comment on “Poverty Impedes Cognitive Function”. Science, 342(6163), 1169–1169. https://doi.org/10.1126/science.1246799
-[^ch15-87]: Hoch, S. J., & Loewenstein, G. F. (1991). Time-inconsistent Preferences and Consumer Self-Control. Journal of Consumer Research, 17(4), 492–507. https://doi.org/10.1086/208573
-[^ch15-88]: Baumeister, R. F. (2002). Yielding to Temptation: Self‐Control Failure, Impulsive Purchasing, and Consumer Behavior. Journal of Consumer Research, 28(4), 670–676. https://doi.org/10.1086/338209
-[^ch15-89]: Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., Anggono, C. O., Batailler, C., Birt, A. R., Brand, R., Brandt, M. J., Brewer, G., Bruyneel, S., Calvillo, D. P., Campbell, W. K., Cannon, P. R., Carlucci, M., Carruth, N. P., Cheung, T., Crowell, A., De Ridder, D. T. D., Dewitte, S., ... Zwienenberg, M. (2016). A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science, 11(4), 546–573. https://doi.org/10.1177/1745691616652873
-[^ch15-90]: Vohs, K. D., Schmeichel, B. J., Lohmann, S., Gronau, Q. F., Finley, A. J., Ainsworth, S. E., Alquist, J. L., Baker, M. D., Brizi, A., Bunyi, A., Butschek, G. J., Campbell, C., Capaldi, J., Cau, C., Chambers, H., Chatzisarantis, N. L. D., Christensen, W. J., Clay, S. L., Curtis, J., ... Albarracín, D. (2021). A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect. Psychological Science, 32(10), 1566–1581. https://doi.org/10.1177/0956797621989733
-[^ch15-91]: Iyer, G. R., Blut, M., Xiao, S. H., & Grewal, D. (2020). Impulse buying: a meta-analytic review. Journal of the Academy of Marketing Science, 48(3), 384–404. https://doi.org/10.1007/s11747-019-00670-w
-[^ch15-92]: de Ridder, D. T. D., Lensvelt-Mulders, G., Finkenauer, C., Stok, F. M., & Baumeister, R. F. (2012). Taking Stock of Self-Control. Personality and Social Psychology Review, 16(1), 76–99. https://doi.org/10.1177/1088868311418749
-[^ch15-93]: Milkman, K. L., Minson, J. A., & Volpp, K. G. M. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. Management Science, 60(2), 283–299. https://doi.org/10.1287/mnsc.2013.1784
-[^ch15-94]: Khan, U., & Dhar, R. (2006). Licensing Effect in Consumer Choice. Journal of Marketing Research, 43(2), 259–266. https://doi.org/10.1509/jmkr.43.2.259
-[^ch15-95]: Blanken, I., van de Ven, N., & Zeelenberg, M. (2015). A Meta-Analytic Review of Moral Licensing. Personality and Social Psychology Bulletin, 41(4), 540–558. https://doi.org/10.1177/0146167215572134
-[^ch15-96]: Kuper, N., & Bott, A. (2019). Has the evidence for moral licensing been inflated by publication bias?. Meta-Psychology, 3. https://doi.org/10.15626/mp.2018.878
-[^ch15-97]: Blanken, I., van de Ven, N., Zeelenberg, M., & Meijers, M. H. (2014). Three Attempts to Replicate the Moral Licensing Effect. Social Psychology, 45(3), 232–238. https://doi.org/10.1027/1864-9335/a000189
-[^ch15-98]: Hartmann, P., Marcos, A., & Barrutia, J. M. (2023). Carbon tax salience counteracts price effects through moral licensing. Global Environmental Change, 78, 102635. https://doi.org/10.1016/j.gloenvcha.2023.102635
-[^ch15-99]: Prinsen, S., Evers, C., & de Ridder, D. T. D. (2019). Justified indulgence: self-licensing effects on caloric consumption. Psychology & Health, 34(1), 24–43. https://doi.org/10.1080/08870446.2018.1508683
-[^ch15-100]: Dillard, J. P., & Shen, L. (2005). On the Nature of Reactance and its Role in Persuasive Health Communication. Communication Monographs, 72(2), 144–168. https://doi.org/10.1080/03637750500111815
-[^ch15-101]: Rains, S. A. (2013). The Nature of Psychological Reactance Revisited: A Meta-Analytic Review. Human Communication Research, 39(1), 47–73. https://doi.org/10.1111/j.1468-2958.2012.01443.x
-[^ch15-102]: Li, Z., & Shi, J. (2026). Message effects on psychological reactance: meta-analyses. Human Communication Research, 52(1), 38–52. https://doi.org/10.1093/hcr/hqaf016
-[^ch15-103]: Chu, T. H., Liu, D., & Gan, H. (2026). Should Ads Be Assertive? A Meta-Analytic Review of the Effects of Assertive Language on Perceived Freedom Threat, State Reactance, and Persuasion Outcomes. Journal of Advertising, 1–20. https://doi.org/10.1080/00913367.2026.2725644
-[^ch15-104]: Fitzsimons, G. J., & Lehmann, D. R. (2004). Reactance to Recommendations: When Unsolicited Advice Yields Contrary Responses. Marketing Science, 23(1), 82–94. https://doi.org/10.1287/mksc.1030.0033
-[^ch15-105]: Wendlandt, M., & Schrader, U. (2007). Consumer reactance against loyalty programs. Journal of Consumer Marketing, 24(5), 293–304. https://doi.org/10.1108/07363760710773111
-[^ch15-106]: Oettingen, G., Pak, H. J., & Schnetter, K. (2001). Self-regulation of goal-setting: Turning free fantasies about the future into binding goals. Journal of Personality and Social Psychology, 80(5), 736–753. https://doi.org/10.1037/0022-3514.80.5.736
-[^ch15-107]: Cross, A., & Sheffield, D. (2019). Mental contrasting for health behaviour change: a systematic review and meta-analysis of effects and moderator variables. Health Psychology Review, 13(2), 209–225. https://doi.org/10.1080/17437199.2019.1594332
-[^ch15-108]: Wang, G., Wang, Y., & Gai, X. (2021). A Meta-Analysis of the Effects of Mental Contrasting With Implementation Intentions on Goal Attainment. Frontiers in Psychology, 12. https://doi.org/10.3389/fpsyg.2021.565202
-[^ch15-109]: Adriaanse, M. A., Oettingen, G., Gollwitzer, P. M., Hennes, E. P., de Ridder, D. T. D., & de Wit, J. B. F. (2010). When planning is not enough: Fighting unhealthy snacking habits by mental contrasting with implementation intentions (MCII). European Journal of Social Psychology, 40(7), 1277–1293. https://doi.org/10.1002/ejsp.730
-[^ch15-110]: Sherman, D. A. K., Nelson, L. D., & Steele, C. M. (2000). Do Messages about Health Risks Threaten the Self? Increasing the Acceptance of Threatening Health Messages Via Self-Affirmation. Personality and Social Psychology Bulletin, 26(9), 1046–1058. https://doi.org/10.1177/01461672002611003
-[^ch15-111]: Epton, T., Harris, P. R., Kane, R., van Koningsbruggen, G. M., & Sheeran, P. (2015). The impact of self-affirmation on health-behavior change: A meta-analysis. Health Psychology, 34(3), 187–196. https://doi.org/10.1037/hea0000116
-[^ch15-112]: Hedlund, J. (2000). Risky business: safety regulations, risk compensation, and individual behavior. Injury Prevention, 6(2), 82–89. https://doi.org/10.1136/ip.6.2.82
-[^ch15-113]: Peltzman, S. (1975). The Effects of Automobile Safety Regulation. Journal of Political Economy, 83(4), 677–725. https://doi.org/10.1086/260352
-[^ch15-114]: Houston, D. J., & Richardson, L. E. (2007). Risk Compensation or Risk Reduction? Seatbelts, State Laws, and Traffic Fatalities*. Social Science Quarterly, 88(4), 913–936. https://doi.org/10.1111/j.1540-6237.2007.00510.x
-[^ch15-115]: Esmaeilikia, M., Radun, I., Grzebieta, R., & Olivier, J. (2019). Bicycle helmets and risky behaviour: A systematic review. Transportation Research Part F: Traffic Psychology and Behaviour, 60, 299–310. https://doi.org/10.1016/j.trf.2018.10.026
-[^ch15-116]: Traeger, M. W., Schroeder, S. E., Wright, E. J., Hellard, M. E., Cornelisse, V. J., Doyle, J. S., & Stoové, M. A. (2018). Effects of Pre-exposure Prophylaxis for the Prevention of Human Immunodeficiency Virus Infection on Sexual Risk Behavior in Men Who Have Sex With Men: A Systematic Review and Meta-analysis. Clinical Infectious Diseases, 67(5), 676–686. https://doi.org/10.1093/cid/ciy182
+[^ch15-15]: Beshears, J., Dai, H., Milkman, K. L., & Benartzi, S. (2021). Using fresh starts to nudge increased retirement savings. Organizational Behavior and Human Decision Processes, 167, 72–87. https://doi.org/10.1016/j.obhdp.2021.06.005
+[^ch15-16]: Masicampo, E. J., & Baumeister, R. F. (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. Journal of Personality and Social Psychology, 101(4), 667–683. https://doi.org/10.1037/a0024192
+[^ch15-17]: Ghibellini, R., & Meier, B. (2025). Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications, 12(1). https://doi.org/10.1057/s41599-025-05000-w
+[^ch15-18]: Ghibellini, R., & Meier, B. (2025). Hope of success relates to the memory for unsolved compared to solved anagrams. Quarterly Journal of Experimental Psychology, 78(7), 1274–1279. https://doi.org/10.1177/17470218241269310
+[^ch15-19]: Loewenstein, G. (1994). The psychology of curiosity: A review and reinterpretation. Psychological Bulletin, 116(1), 75–98. https://doi.org/10.1037/0033-2909.116.1.75
+[^ch15-20]: Kang, M. J., Hsu, M., Krajbich, I. M., Loewenstein, G., McClure, S. M., Wang, J. T.-y., & Camerer, C. F. (2009). The Wick in the Candle of Learning. Psychological Science, 20(8), 963–973. https://doi.org/10.1111/j.1467-9280.2009.02402.x
+[^ch15-21]: Hsee, C. K., & Ruan, B. (2016). The Pandora Effect. Psychological Science, 27(5), 659–666. https://doi.org/10.1177/0956797616631733
+[^ch15-22]: Mandler, T., Cziehso, G. P., Schaefers, T., Kupfer, A., & Mafael, A. (2024). This article is… Consumer reactions to unfinished teasers for digital content. Psychology & Marketing, 41(12), 2977–2991. https://doi.org/10.1002/mar.22098
+[^ch15-23]: Hüttl‐Maack, V., Sedghi, T. M., & Daume, J. M. (2024). Through rose‐tinted glasses: How inducing and resolving curiosity makes consumers less skeptical and improves their product evaluations. Journal of Consumer Psychology, 34(1), 92–100. https://doi.org/10.1002/jcpy.1369
+[^ch15-24]: Kovacheva, A., & Wiener, H. J. D. (2024). Let's speculate about it: When and why consumers want to discuss mystery products. Journal of Consumer Psychology, 34(3), 492–501. https://doi.org/10.1002/jcpy.1388
+[^ch15-25]: Shen, L., Fishbach, A., & Hsee, C. K. (2015). The Motivating-Uncertainty Effect: Uncertainty Increases Resource Investment in the Process of Reward Pursuit. Journal of Consumer Research, 41(5), 1301–1315. https://doi.org/10.1086/679418
+[^ch15-26]: Shen, L., Hsee, C. K., & Talloen, J. H. (2019). The Fun and Function of Uncertainty: Uncertain Incentives Reinforce Repetition Decisions. Journal of Consumer Research, 46(1), 69–81. https://doi.org/10.1093/jcr/ucy062
+[^ch15-27]: Garea, S. S., Drummond, A., Sauer, J. D., Hall, L. C., & Williams, M. N. (2021). Meta-analysis of the relationship between problem gambling, excessive gaming and loot box spending. International Gambling Studies, 21(3), 460–479. https://doi.org/10.1080/14459795.2021.1914705
+[^ch15-28]: Grady, A. K., Bowen, K. H., Hyde, A. T., Totsch, S. K., & Knight, D. C. (2016). Effect of continuous and partial reinforcement on the acquisition and extinction of human conditioned fear. Behavioral Neuroscience, 130(1), 36–43. https://doi.org/10.1037/bne0000121
+[^ch15-29]: Zendle, D., Meyer, R., & Over, H. (2019). Adolescents and loot boxes: links with problem gambling and motivations for purchase. Royal Society Open Science, 6(6), 190049. https://doi.org/10.1098/rsos.190049
+[^ch15-30]: Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670–679. https://doi.org/10.1037/amp0000059
+[^ch15-31]: Pool, E., Brosch, T., Delplanque, S., & Sander, D. (2015). Stress increases cue-triggered “wanting” for sweet reward in humans. Journal of Experimental Psychology: Animal Learning and Cognition, 41(2), 128–136. https://doi.org/10.1037/xan0000052
+[^ch15-32]: Berridge, K. C., & Robinson, T. E. (1998). What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?. Brain Research Reviews, 28(3), 309–369. https://doi.org/10.1016/s0165-0173(98)00019-8
+[^ch15-33]: Litt, A., Khan, U., & Shiv, B. (2010). Lusting While Loathing. Psychological Science, 21(1), 118–125. https://doi.org/10.1177/0956797609355633
+[^ch15-34]: Loewenstein, G. (1987). Anticipation and the Valuation of Delayed Consumption. The Economic Journal, 97(387), 666. https://doi.org/10.2307/2232929
+[^ch15-35]: Chun, H. H., Diehl, K., & MacInnis, D. J. (2017). Savoring an Upcoming Experience Affects Ongoing and Remembered Consumption Enjoyment. Journal of Marketing, 81(3), 96–110. https://doi.org/10.1509/jm.15.0267
+[^ch15-36]: Kumar, A., Killingsworth, M. A., & Gilovich, T. (2014). Waiting for Merlot. Psychological Science, 25(10), 1924–1931. https://doi.org/10.1177/0956797614546556
+[^ch15-37]: Nawijn, J., Marchand, M. A., Veenhoven, R., & Vingerhoets, A. J. (2010). Vacationers Happier, but Most not Happier After a Holiday. Applied Research in Quality of Life, 5(1), 35–47. https://doi.org/10.1007/s11482-009-9091-9
+[^ch15-38]: Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78. https://doi.org/10.1037/0003-066x.55.1.68
+[^ch15-39]: Ng, J. Y. Y., Ntoumanis, N., Thøgersen-Ntoumani, C., Deci, E. L., Ryan, R. M., Duda, J. L., & Williams, G. C. (2012). Self-Determination Theory Applied to Health Contexts. Perspectives on Psychological Science, 7(4), 325–340. https://doi.org/10.1177/1745691612447309
+[^ch15-40]: Ntoumanis, N., Ng, J. Y., Prestwich, A., Quested, E., Hancox, J. E., Thøgersen-Ntoumani, C., Deci, E. L., Ryan, R. M., Lonsdale, C., & Williams, G. C. (2021). A meta-analysis of self-determination theory-informed intervention studies in the health domain: effects on motivation, health behavior, physical, and psychological health. Health Psychology Review, 15(2), 214–244. https://doi.org/10.1080/17437199.2020.1718529
+[^ch15-41]: Howard, J. L., Gagné, M., & Bureau, J. S. (2017). Testing a continuum structure of self-determined motivation: A meta-analysis. Psychological Bulletin, 143(12), 1346–1377. https://doi.org/10.1037/bul0000125
+[^ch15-42]: Lepper, M. R., Greene, D., & Nisbett, R. E. (1973). Undermining children's intrinsic interest with extrinsic reward: A test of the "overjustification" hypothesis. Journal of Personality and Social Psychology, 28(1), 129–137. https://doi.org/10.1037/h0035519
+[^ch15-43]: Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychological Bulletin, 125(6), 627–668. https://doi.org/10.1037/0033-2909.125.6.627
+[^ch15-44]: Cameron, J., & Pierce, W. D. (1994). Reinforcement, Reward, and Intrinsic Motivation: A Meta-Analysis. Review of Educational Research, 64(3), 363–423. https://doi.org/10.3102/00346543064003363
+[^ch15-45]: Khern-am-nuai, W., Kannan, K., & Ghasemkhani, H. (2018). Extrinsic versus Intrinsic Rewards for Contributing Reviews in an Online Platform. Information Systems Research, 29(4), 871–892. https://doi.org/10.1287/isre.2017.0750
+[^ch15-46]: Gneezy, U., & Rustichini, A. (2000). Pay Enough or Don't Pay at All*. Quarterly Journal of Economics, 115(3), 791–810. https://doi.org/10.1162/003355300554917
+[^ch15-47]: Cerasoli, C. P., Nicklin, J. M., & Ford, M. T. (2014). Intrinsic motivation and extrinsic incentives jointly predict performance: A 40-year meta-analysis. Psychological Bulletin, 140(4), 980–1008. https://doi.org/10.1037/a0035661
+[^ch15-48]: Lepper, M. R., Henderlong, J., & Gingras, I. (1999). Understanding the effects of extrinsic rewards on intrinsic motivation—Uses and abuses of meta-anlysis: Comment on Deci, Koestner, and Ryan (1999). Psychological Bulletin, 125(6), 669–676. https://doi.org/10.1037/0033-2909.125.6.669
+[^ch15-49]: Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. American Psychologist, 57(9), 705–717. https://doi.org/10.1037/0003-066x.57.9.705
+[^ch15-50]: Epton, T., Currie, S., & Armitage, C. J. (2017). Unique effects of setting goals on behavior change: Systematic review and meta-analysis. Journal of Consulting and Clinical Psychology, 85(12), 1182–1198. https://doi.org/10.1037/ccp0000260
+[^ch15-51]: Wood, R. E., Mento, A. J., & Locke, E. A. (1987). Task complexity as a moderator of goal effects: A meta-analysis. Journal of Applied Psychology, 72(3), 416–425. https://doi.org/10.1037/0021-9010.72.3.416
+[^ch15-52]: Dobronyi, C. R., Oreopoulos, P., & Petronijevic, U. (2019). Goal Setting, Academic Reminders, and College Success: A Large-Scale Field Experiment. Journal of Research on Educational Effectiveness, 12(1), 38–66. https://doi.org/10.1080/19345747.2018.1517849
+[^ch15-53]: Ordóñez, L. D., Schweitzer, M. E., Galinsky, A. D., & Bazerman, M. H. (2009). Goals Gone Wild: The Systematic Side Effects of Overprescribing Goal Setting. Academy of Management Perspectives, 23(1), 6–16. https://doi.org/10.5465/amp.2009.37007999
+[^ch15-54]: Wood, W., & Neal, D. T. (2007). A new look at habits and the habit-goal interface. Psychological Review, 114(4), 843–863. https://doi.org/10.1037/0033-295x.114.4.843
+[^ch15-55]: Wood, W., & Neal, D. T. (2009). The habitual consumer. Journal of Consumer Psychology, 19(4), 579–592. https://doi.org/10.1016/j.jcps.2009.08.003
+[^ch15-56]: Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998–1009. https://doi.org/10.1002/ejsp.674
+[^ch15-57]: Buyalskaya, A., Ho, H., Milkman, K. L., Li, X., Duckworth, A. L., & Camerer, C. (2023). What can machine learning teach us about habit formation? Evidence from exercise and hygiene. Proceedings of the National Academy of Sciences, 120(17). https://doi.org/10.1073/pnas.2216115120
+[^ch15-58]: Singh, B., Murphy, A., Maher, C., & Smith, A. E. (2024). Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants. Healthcare, 12(23), 2488. https://doi.org/10.3390/healthcare12232488
+[^ch15-59]: Camerer, C., Xin, Y., & Zhao, C. (2024). A neural autopilot theory of habit: Evidence from consumer purchases and social media use. Journal of the Experimental Analysis of Behavior, 121(1), 108–122. https://doi.org/10.1002/jeab.897
+[^ch15-60]: Gardner, B., de Bruijn, G.-J., & Lally, P. (2011). A Systematic Review and Meta-analysis of Applications of the Self-Report Habit Index to Nutrition and Physical Activity Behaviours. Annals of Behavioral Medicine, 42(2), 174–187. https://doi.org/10.1007/s12160-011-9282-0
+[^ch15-61]: Correction for Buyalskaya et al., What can machine learning teach us about habit formation? Evidence from exercise and hygiene. (2023). Proceedings of the National Academy of Sciences, 120(34). https://doi.org/10.1073/pnas.2312763120
+[^ch15-62]: Sarstedt, M., Neubert, D., & Barth, K. (2017). The IKEA Effect. A Conceptual Replication. Journal of Marketing Behavior, 2(4), 307–312. https://doi.org/10.1561/107.00000039
+[^ch15-63]: Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453–460. https://doi.org/10.1016/j.jcps.2011.08.002
+[^ch15-64]: Bühren, C., & Pleßner, M. (2023). IKEA vs Trophy effect – an experimental comparison. Journal of Consumer Marketing, 40(4), 493–505. https://doi.org/10.1108/jcm-09-2021-4881
+[^ch15-65]: Raghoebar, S., van Kleef, E., & de Vet, E. (2017). Self-crafting vegetable snacks: testing the IKEA-effect in children. British Food Journal, 119(6), 1301–1312. https://doi.org/10.1108/bfj-09-2016-0443
+[^ch15-66]: Buell, R. W., & Norton, M. I. (2011). The Labor Illusion: How Operational Transparency Increases Perceived Value. Management Science, 57(9), 1564–1579. https://doi.org/10.1287/mnsc.1110.1376
+[^ch15-67]: Buell, R. W., Kim, T., & Tsay, C.-J. (2017). Creating Reciprocal Value Through Operational Transparency. Management Science, 63(6), 1673–1695. https://doi.org/10.1287/mnsc.2015.2411
+[^ch15-68]: Buell, R. W., Porter, E., & Norton, M. I. (2021). Surfacing the Submerged State: Operational Transparency Increases Trust in and Engagement with Government. Manufacturing & Service Operations Management, 23(4), 781–802. https://doi.org/10.1287/msom.2020.0877
+[^ch15-69]: Buell, R. W., & Choi, M. (2025). Improving Customer Compatibility with Tradeoff Transparency. Management Science, 71(2), 1335–1355. https://doi.org/10.1287/mnsc.2024.4985
+[^ch15-70]: Sailer, M., & Homner, L. (2020). The Gamification of Learning: a Meta-analysis. Educational Psychology Review, 32(1), 77–112. https://doi.org/10.1007/s10648-019-09498-w
+[^ch15-71]: Hamari, J., Koivisto, J., & Sarsa, H. (2014). Does Gamification Work? -- A Literature Review of Empirical Studies on Gamification. 2014 47th Hawaii International Conference on System Sciences, 3025–3034. https://doi.org/10.1109/hicss.2014.377
+[^ch15-72]: Mazeas, A., Duclos, M., Pereira, B., & Chalabaev, A. (2022). Evaluating the Effectiveness of Gamification on Physical Activity: Systematic Review and Meta-analysis of Randomized Controlled Trials. Journal of Medical Internet Research, 24(1), e26779. https://doi.org/10.2196/26779
+[^ch15-73]: Nishi, S. K., Kavanagh, M. E., Ramboanga, K., Ayoub-Charette, S., Modol, S., Dias, G. M., Kendall, C. W., Sievenpiper, J. L., & Chiavaroli, L. (2024). Effect of digital health applications with or without gamification on physical activity and cardiometabolic risk factors: a systematic review and meta-analysis of randomized controlled trials. eClinicalMedicine, 76, 102798. https://doi.org/10.1016/j.eclinm.2024.102798
+[^ch15-74]: Xi, N., & Hamari, J. (2020). Does gamification affect brand engagement and equity? A study in online brand communities. Journal of Business Research, 109, 449–460. https://doi.org/10.1016/j.jbusres.2019.11.058
+[^ch15-75]: Silverman, J., & Barasch, A. (2023). On or Off Track: How (Broken) Streaks Affect Consumer Decisions. Journal of Consumer Research, 49(6), 1095–1117. https://doi.org/10.1093/jcr/ucac029
+[^ch15-76]: Aulagnon, R., Cristia, J., Cueto, S., & Malamud, O. (2025). Streaks to Success? The Effects of Highlighting Streaks on Student Effort and Learning. . https://doi.org/10.3386/w34173
+[^ch15-77]: Ingalls, E. E., Larade, N., Ozakinci, G., Tymowski-Gionet, G., Fleig, L., & Dombrowski, S. U. (2026). The dark side of streaking: Examining the backfire potential of run streaking in recreational runners who broke a long-term streak. PLOS One, 21(5), e0317254. https://doi.org/10.1371/journal.pone.0317254
+[^ch15-78]: Drèze, X., & Nunes, J. C. (2009). Feeling Superior: The Impact of Loyalty Program Structure on Consumers' Perceptions of Status. Journal of Consumer Research, 35(6), 890–905. https://doi.org/10.1086/593946
+[^ch15-79]: Wagner, T., Hennig-Thurau, T., & Rudolph, T. (2009). Does Customer Demotion Jeopardize Loyalty?. Journal of Marketing, 73(3), 69–85. https://doi.org/10.1509/jmkg.73.3.069
+[^ch15-80]: Ramaseshan, B., & Ouschan, R. (2017). Investigating status demotion in hierarchical loyalty programs. Journal of Services Marketing, 31(6), 650–661. https://doi.org/10.1108/jsm-11-2016-0377
+[^ch15-81]: Chen, R., Evanschitzky, H., & Blut, M. (2026). Understanding Loyalty Program Effectiveness across the Customer Journey: A Meta-Analysis. Journal of Retailing. https://doi.org/10.1016/j.jretai.2026.07.006
+[^ch15-82]: Shah, A. K., Mullainathan, S., & Shafir, E. (2012). Some Consequences of Having Too Little. Science, 338(6107), 682–685. https://doi.org/10.1126/science.1222426
+[^ch15-83]: Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty Impedes Cognitive Function. Science, 341(6149), 976–980. https://doi.org/10.1126/science.1238041
+[^ch15-84]: Wicherts, J. M., & Scholten, A. Z. (2013). Comment on “Poverty Impedes Cognitive Function”. Science, 342(6163), 1169–1169. https://doi.org/10.1126/science.1246680
+[^ch15-85]: Carvalho, L. S., Meier, S., & Wang, S. W. (2016). Poverty and Economic Decision-Making: Evidence from Changes in Financial Resources at Payday. American Economic Review, 106(2), 260–284. https://doi.org/10.1257/aer.20140481
+[^ch15-86]: O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., ... Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44). https://doi.org/10.1073/pnas.2103313118
+[^ch15-87]: Antonoplis, S., & Chen, S. (2022). Four Failures to Demonstrate that Scarcity Magnifies Preference for Familiarity. Meta-Psychology, 6. https://doi.org/10.15626/mp.2019.2162
+[^ch15-88]: Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Response to Comment on “Poverty Impedes Cognitive Function”. Science, 342(6163), 1169–1169. https://doi.org/10.1126/science.1246799
+[^ch15-89]: Hoch, S. J., & Loewenstein, G. F. (1991). Time-inconsistent Preferences and Consumer Self-Control. Journal of Consumer Research, 17(4), 492–507. https://doi.org/10.1086/208573
+[^ch15-90]: Baumeister, R. F. (2002). Yielding to Temptation: Self‐Control Failure, Impulsive Purchasing, and Consumer Behavior. Journal of Consumer Research, 28(4), 670–676. https://doi.org/10.1086/338209
+[^ch15-91]: Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., Anggono, C. O., Batailler, C., Birt, A. R., Brand, R., Brandt, M. J., Brewer, G., Bruyneel, S., Calvillo, D. P., Campbell, W. K., Cannon, P. R., Carlucci, M., Carruth, N. P., Cheung, T., Crowell, A., De Ridder, D. T. D., Dewitte, S., ... Zwienenberg, M. (2016). A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science, 11(4), 546–573. https://doi.org/10.1177/1745691616652873
+[^ch15-92]: Vohs, K. D., Schmeichel, B. J., Lohmann, S., Gronau, Q. F., Finley, A. J., Ainsworth, S. E., Alquist, J. L., Baker, M. D., Brizi, A., Bunyi, A., Butschek, G. J., Campbell, C., Capaldi, J., Cau, C., Chambers, H., Chatzisarantis, N. L. D., Christensen, W. J., Clay, S. L., Curtis, J., ... Albarracín, D. (2021). A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect. Psychological Science, 32(10), 1566–1581. https://doi.org/10.1177/0956797621989733
+[^ch15-93]: Iyer, G. R., Blut, M., Xiao, S. H., & Grewal, D. (2020). Impulse buying: a meta-analytic review. Journal of the Academy of Marketing Science, 48(3), 384–404. https://doi.org/10.1007/s11747-019-00670-w
+[^ch15-94]: de Ridder, D. T. D., Lensvelt-Mulders, G., Finkenauer, C., Stok, F. M., & Baumeister, R. F. (2012). Taking Stock of Self-Control. Personality and Social Psychology Review, 16(1), 76–99. https://doi.org/10.1177/1088868311418749
+[^ch15-95]: Milkman, K. L., Minson, J. A., & Volpp, K. G. M. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. Management Science, 60(2), 283–299. https://doi.org/10.1287/mnsc.2013.1784
+[^ch15-96]: Khan, U., & Dhar, R. (2006). Licensing Effect in Consumer Choice. Journal of Marketing Research, 43(2), 259–266. https://doi.org/10.1509/jmkr.43.2.259
+[^ch15-97]: Blanken, I., van de Ven, N., & Zeelenberg, M. (2015). A Meta-Analytic Review of Moral Licensing. Personality and Social Psychology Bulletin, 41(4), 540–558. https://doi.org/10.1177/0146167215572134
+[^ch15-98]: Kuper, N., & Bott, A. (2019). Has the evidence for moral licensing been inflated by publication bias?. Meta-Psychology, 3. https://doi.org/10.15626/mp.2018.878
+[^ch15-99]: Blanken, I., van de Ven, N., Zeelenberg, M., & Meijers, M. H. (2014). Three Attempts to Replicate the Moral Licensing Effect. Social Psychology, 45(3), 232–238. https://doi.org/10.1027/1864-9335/a000189
+[^ch15-100]: Hartmann, P., Marcos, A., & Barrutia, J. M. (2023). Carbon tax salience counteracts price effects through moral licensing. Global Environmental Change, 78, 102635. https://doi.org/10.1016/j.gloenvcha.2023.102635
+[^ch15-101]: Prinsen, S., Evers, C., & de Ridder, D. T. D. (2019). Justified indulgence: self-licensing effects on caloric consumption. Psychology & Health, 34(1), 24–43. https://doi.org/10.1080/08870446.2018.1508683
+[^ch15-102]: Dillard, J. P., & Shen, L. (2005). On the Nature of Reactance and its Role in Persuasive Health Communication. Communication Monographs, 72(2), 144–168. https://doi.org/10.1080/03637750500111815
+[^ch15-103]: Rains, S. A. (2013). The Nature of Psychological Reactance Revisited: A Meta-Analytic Review. Human Communication Research, 39(1), 47–73. https://doi.org/10.1111/j.1468-2958.2012.01443.x
+[^ch15-104]: Li, Z., & Shi, J. (2026). Message effects on psychological reactance: meta-analyses. Human Communication Research, 52(1), 38–52. https://doi.org/10.1093/hcr/hqaf016
+[^ch15-105]: Chu, T. H., Liu, D., & Gan, H. (2026). Should Ads Be Assertive? A Meta-Analytic Review of the Effects of Assertive Language on Perceived Freedom Threat, State Reactance, and Persuasion Outcomes. Journal of Advertising, 1–20. https://doi.org/10.1080/00913367.2026.2725644
+[^ch15-106]: Fitzsimons, G. J., & Lehmann, D. R. (2004). Reactance to Recommendations: When Unsolicited Advice Yields Contrary Responses. Marketing Science, 23(1), 82–94. https://doi.org/10.1287/mksc.1030.0033
+[^ch15-107]: Wendlandt, M., & Schrader, U. (2007). Consumer reactance against loyalty programs. Journal of Consumer Marketing, 24(5), 293–304. https://doi.org/10.1108/07363760710773111
+[^ch15-108]: Oettingen, G., Pak, H. J., & Schnetter, K. (2001). Self-regulation of goal-setting: Turning free fantasies about the future into binding goals. Journal of Personality and Social Psychology, 80(5), 736–753. https://doi.org/10.1037/0022-3514.80.5.736
+[^ch15-109]: Cross, A., & Sheffield, D. (2019). Mental contrasting for health behaviour change: a systematic review and meta-analysis of effects and moderator variables. Health Psychology Review, 13(2), 209–225. https://doi.org/10.1080/17437199.2019.1594332
+[^ch15-110]: Wang, G., Wang, Y., & Gai, X. (2021). A Meta-Analysis of the Effects of Mental Contrasting With Implementation Intentions on Goal Attainment. Frontiers in Psychology, 12. https://doi.org/10.3389/fpsyg.2021.565202
+[^ch15-111]: Adriaanse, M. A., Oettingen, G., Gollwitzer, P. M., Hennes, E. P., de Ridder, D. T. D., & de Wit, J. B. F. (2010). When planning is not enough: Fighting unhealthy snacking habits by mental contrasting with implementation intentions (MCII). European Journal of Social Psychology, 40(7), 1277–1293. https://doi.org/10.1002/ejsp.730
+[^ch15-112]: Sherman, D. A. K., Nelson, L. D., & Steele, C. M. (2000). Do Messages about Health Risks Threaten the Self? Increasing the Acceptance of Threatening Health Messages Via Self-Affirmation. Personality and Social Psychology Bulletin, 26(9), 1046–1058. https://doi.org/10.1177/01461672002611003
+[^ch15-113]: Epton, T., Harris, P. R., Kane, R., van Koningsbruggen, G. M., & Sheeran, P. (2015). The impact of self-affirmation on health-behavior change: A meta-analysis. Health Psychology, 34(3), 187–196. https://doi.org/10.1037/hea0000116
+[^ch15-114]: Hedlund, J. (2000). Risky business: safety regulations, risk compensation, and individual behavior. Injury Prevention, 6(2), 82–89. https://doi.org/10.1136/ip.6.2.82
+[^ch15-115]: Peltzman, S. (1975). The Effects of Automobile Safety Regulation. Journal of Political Economy, 83(4), 677–725. https://doi.org/10.1086/260352
+[^ch15-116]: Houston, D. J., & Richardson, L. E. (2007). Risk Compensation or Risk Reduction? Seatbelts, State Laws, and Traffic Fatalities*. Social Science Quarterly, 88(4), 913–936. https://doi.org/10.1111/j.1540-6237.2007.00510.x
+[^ch15-117]: Esmaeilikia, M., Radun, I., Grzebieta, R., & Olivier, J. (2019). Bicycle helmets and risky behaviour: A systematic review. Transportation Research Part F: Traffic Psychology and Behaviour, 60, 299–310. https://doi.org/10.1016/j.trf.2018.10.026
+[^ch15-118]: Traeger, M. W., Schroeder, S. E., Wright, E. J., Hellard, M. E., Cornelisse, V. J., Doyle, J. S., & Stoové, M. A. (2018). Effects of Pre-exposure Prophylaxis for the Prevention of Human Immunodeficiency Virus Infection on Sexual Risk Behavior in Men Who Have Sex With Men: A Systematic Review and Meta-analysis. Clinical Infectious Diseases, 67(5), 676–686. https://doi.org/10.1093/cid/ciy182

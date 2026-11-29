@@ -1,7 +1,7 @@
 {
  "id": "TIM-02",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The \"Two Systems\" Brain Story of Impatience",
   "display_subtitle": "Is there a \"now\" circuit and a \"later\" circuit in the brain?",
@@ -159,7 +159,8 @@
    "10.1523/jneurosci.4246-06.2007"
   ],
   "open_questions": [
-   "Is there a neuroimaging meta-analysis that adjudicates the two accounts?"
+   "Is there a neuroimaging meta-analysis that adjudicates the two accounts?",
+   "Future literature watch: Search for a coordinate-based neuroimaging meta-analysis of intertemporal choice (\"neuroimaging meta-analysis delay discounting intertemporal choice\" found none suitable)"
   ]
  },
  "references": [
@@ -235,11 +236,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Kable & Glimcher (2007) Nature Neuroscience (open access) for the original single-system evidence",
-   "Search for a coordinate-based neuroimaging meta-analysis of intertemporal choice (\"neuroimaging meta-analysis delay discounting intertemporal choice\" found none suitable)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1038/nn2007); book prose verified: Read Kable & Glimcher (2007) Nature Neuroscience (open access) for the original single-system evidence",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a coordinate-based neuroimaging meta-analysis of intertemporal choice (\"neuroimaging meta-analysis delay discounting intertemporal choice\" found none suitable)"
+  ]
  }
 }

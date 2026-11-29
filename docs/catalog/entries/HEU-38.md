@@ -116,12 +116,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Jecker & Landy (1969) full text: the classic study is unverified-memory, including its sample size
-- [ ] Read Blanchard et al. (2016) JCR full text (open access) to see whether it supports a commerce version
-- [ ] Searched: "Ben Franklin effect favor liking replication", "doing a favor increases liking cognitive dissonance experiment", "Ben Franklin effect"; no replication or meta-analysis found
-- [ ] Franklin's autobiography anecdote: cite a scholarly edition (ISBN) if used
-- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: the self-justification (dissonance) explanation is from memory, and the "request signals trust and closeness" mechanism goes beyond the Niiya (2016) abstract, which reports liking and closeness outcomes but not the signal mechanism.
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

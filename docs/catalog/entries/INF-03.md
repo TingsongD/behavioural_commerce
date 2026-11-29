@@ -168,10 +168,4 @@ Copying others is a shortcut: if many people chose something, it's probably a re
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Cialdini, Reno & Kallgren (1990) and Allcott (2011) have no abstract in the tool: verify the focus-theory littering studies and the Opower energy effect from full text before citing specifics
-- [ ] Maier et al. (2022) abstract unavailable: confirm from full text how much of the nudging meta-analysis's 'decision information' (incl. social norms) effect remains after bias correction
-- [ ] Melnyk et al. (2022): extract the pooled effect size and any publication-bias analysis
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

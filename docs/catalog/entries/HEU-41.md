@@ -113,6 +113,7 @@ Possessions are a way of expressing identity. When we feel too similar to others
 **Open questions:**
 
 - Is there field evidence linking measured need for uniqueness to real purchases?
+- Future literature watch: Search for a meta-analysis of need-for-uniqueness effects on consumer behaviour
 
 ## Related terms
 
@@ -128,8 +129,4 @@ Possessions are a way of expressing identity. When we feel too similar to others
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a meta-analysis of need-for-uniqueness effects on consumer behaviour
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

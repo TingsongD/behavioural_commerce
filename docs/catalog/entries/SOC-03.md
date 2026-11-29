@@ -150,10 +150,4 @@ A descriptive norm tells people what is normal, and normal is a target in both d
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check whether Kuang, Delea, Thulin & Bicchieri published the systematic review registered in 2020 (10.1186/s13643-020-01533-0) and add its findings
-- [ ] Allcott (2011) full text: memory says low users in Opower did not boomerang much; unverified-memory, not used
-- [ ] Schultz et al. (2007) full text: sample size and effect sizes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

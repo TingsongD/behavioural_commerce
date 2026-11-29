@@ -84,7 +84,7 @@ Following experts is usually sensible: they often do know better. Bickman's unif
 ## By the numbers
 
 - In Milgram's original study, 26 participants obeyed fully and gave the highest shock [doi:10.1037/h0040525](https://doi.org/10.1037/h0040525)
-- A 2006 partial replication with seventy adults found obedience only slightly lower than Milgram's [doi:10.1037/a0010932](https://doi.org/10.1037/a0010932)
+- A partial replication with seventy adults found obedience only slightly lower than Milgram's 45 years earlier [doi:10.1037/a0010932](https://doi.org/10.1037/a0010932)
 - A meta-analysis of 46 studies (10,357 people) found celebrity endorsers did worse than quality seals or awards [doi:10.1007/s11747-016-0503-8](https://doi.org/10.1007/s11747-016-0503-8)
 
 ## When it works, and when it doesn't
@@ -147,6 +147,7 @@ Following experts is usually sensible: they often do know better. Bickman's unif
 
 - Do online 'expert' signals (badges, verified ticks) work like real-world authority symbols?
 - How much does authority still matter when trust in experts is low?
+- Future literature watch: Search for a field experiment testing expert endorsement on purchases
 
 ## Related terms
 
@@ -164,11 +165,4 @@ Following experts is usually sensible: they often do know better. Bickman's unif
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Wilson & Sherrell (1993) has no abstract in the tool: read the full text before citing its effect sizes for source expertise
-- [ ] Milgram (1963): the journal is flagged non-core in OpenAlex but it is the historic JASP (APA); add methodological critiques (e.g. Perry, Haslam) before the book retells the study
-- [ ] Search for a field experiment testing expert endorsement on purchases
-- [ ] [book 2026-11-11] Burger Milgram-replication year is given as 2006 in some text and 2009 in the reference; confirm against the paper and make them consistent.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

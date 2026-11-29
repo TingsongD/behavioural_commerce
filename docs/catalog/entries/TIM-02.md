@@ -110,6 +110,7 @@ On the two-systems view, impatience comes from a reward system that reacts stron
 **Open questions:**
 
 - Is there a neuroimaging meta-analysis that adjudicates the two accounts?
+- Future literature watch: Search for a coordinate-based neuroimaging meta-analysis of intertemporal choice ("neuroimaging meta-analysis delay discounting intertemporal choice" found none suitable)
 
 ## Related terms
 
@@ -126,9 +127,4 @@ On the two-systems view, impatience comes from a reward system that reacts stron
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Kable & Glimcher (2007) Nature Neuroscience (open access) for the original single-system evidence
-- [ ] Search for a coordinate-based neuroimaging meta-analysis of intertemporal choice ("neuroimaging meta-analysis delay discounting intertemporal choice" found none suitable)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

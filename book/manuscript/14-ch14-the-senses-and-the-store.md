@@ -862,9 +862,20 @@ Pictures and videos of food can trigger the brain's reward responses and craving
 
 Learning-based models treat cue reactivity and craving as conditioned responses: we learn that the sight of certain foods predicts reward, so seeing them triggers wanting.[^ch14-41]
 
+### The classic study
+
+Killgore et al., NeuroImage, 2003[^ch14-42]. fMRI study of 13 healthy normal-weight adult women viewing colour photographs of high-calorie foods, low-calorie foods, and nonedible dining utensils.
+
+- Both food categories activated bilateral amygdala and ventromedial prefrontal cortex.
+- High-calorie food images yielded significant activation in medial and dorsolateral prefrontal cortex, thalamus, hypothalamus, corpus callosum, and cerebellum.
+
 ### What the research shows
 
 **Craving predicts eating.** Boswell & Kober, Obesity Reviews, 2016[^ch14-41]. Meta-analysis. Food cue reactivity and craving had a medium effect on eating and weight outcomes (r = 0.33, about 11% of variance). Visual cues (pictures, videos) had effects similar to real food and stronger than smells.
+
+**Brain meta-analysis.** van der Laan, de Ridder, Viergever & Smeets, NeuroImage, 2011[^ch14-43]. Meta-analysis (ALE) of neural responses to visual food cues. Across three ALE meta-analyses (17 food-vs-nonfood studies), the most concurrent activations were in bilateral posterior fusiform gyrus, left lateral OFC, and left middle insula, with moderate cross-study concurrence (at most 41% of experiments).
+
+**Children and adolescents.** van Meer et al., NeuroImage, 2015[^ch14-44]. ALE meta-analysis. ALE meta-analyses of youth (8 studies) versus adults (16 studies) found overlapping appetitive-network clusters (left lateral OFC, bilateral fusiform gyrus) and indications that youth may recruit cognitive-control areas less consistently.
 
 ### By the numbers
 
@@ -949,3 +960,6 @@ Some jurisdictions restrict advertising of foods high in fat, sugar or salt, esp
 [^ch14-39]: Eelen, J., Dewitte, S., & Warlop, L. (2013). Situated embodied cognition: Monitoring orientation cues affects product evaluation and choice. Journal of Consumer Psychology, 23(4), 424–433. https://doi.org/10.1016/j.jcps.2013.04.004
 [^ch14-40]: van Kerckhove, A., & Pandelaere, M. (2018). Why Are You Swiping Right? The Impact of Product Orientation on Swiping Responses. Journal of Consumer Research. https://doi.org/10.1093/jcr/ucy013
 [^ch14-41]: Boswell, R. G., & Kober, H. (2016). Food cue reactivity and craving predict eating and weight gain: a meta‐analytic review. Obesity Reviews, 17(2), 159–177. https://doi.org/10.1111/obr.12354
+[^ch14-42]: Killgore, W. D., Young, A. D., Femia, L. A., Bogorodzki, P., Rogowska, J., & Yurgelun-Todd, D. A. (2003). Cortical and limbic activation during viewing of high- versus low-calorie foods. NeuroImage, 19(4), 1381–1394. https://doi.org/10.1016/s1053-8119(03)00191-5
+[^ch14-43]: van der Laan, L. N., de Ridder, D. T. D., Viergever, M. A., & Smeets, P. A. M. (2011). The first taste is always with the eyes: A meta-analysis on the neural correlates of processing visual food cues. NeuroImage, 55(1), 296–303. https://doi.org/10.1016/j.neuroimage.2010.11.055
+[^ch14-44]: van Meer, F., van der Laan, L. N., Adan, R. A. H., Viergever, M. A., & Smeets, P. A. M. (2015). What you see is what you eat: An ALE meta-analysis of the neural correlates of food viewing in children and adolescents. NeuroImage, 104, 35–43. https://doi.org/10.1016/j.neuroimage.2014.09.069

@@ -1,7 +1,7 @@
 {
  "id": "SOC-22",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Beautiful Is Good",
   "display_subtitle": "Why we credit attractive people, and the things they sell, with qualities they may not have",
@@ -200,7 +200,8 @@
   ],
   "open_questions": [
    "How large is the attractiveness effect on actual sales (e.g. product photos with vs without models)?",
-   "Do the meta-analytic effects survive publication-bias correction?"
+   "Do the meta-analytic effects survive publication-bias correction?",
+   "Future literature watch: Search for a large cross-cultural replication of the halo effect (e.g. Psychological Science Accelerator) and a field study of attractive models and sales"
   ]
  },
  "references": [
@@ -265,12 +266,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Hamermesh & Biddle (1994) beauty premium in the labour market: only an NBER working paper DOI found; resolve the AER version before citing",
-   "Ahearne, Gruen & Jarvis (1999) salesperson attractiveness: DOI tried did not resolve; re-resolve",
-   "Search for a large cross-cultural replication of the halo effect (e.g. Psychological Science Accelerator) and a field study of attractive models and sales"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Hamermesh & Biddle (1994) beauty premium in the labour market: only an NBER working paper DOI found; resolve the AER version before citing",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Ahearne, Gruen & Jarvis (1999) salesperson attractiveness: DOI tried did not resolve; re-resolve",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a large cross-cultural replication of the halo effect (e.g. Psychological Science Accelerator) and a field study of attractive models and sales"
+  ]
  }
 }

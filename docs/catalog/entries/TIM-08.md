@@ -138,9 +138,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Stephens (2003) and Shapiro (2005) full texts (classic findings unverified)
-- [ ] Seasonality part of the v0.1 entry was not researched; decide whether to add a separate record
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

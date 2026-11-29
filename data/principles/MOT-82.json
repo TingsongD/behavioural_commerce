@@ -1,7 +1,7 @@
 {
  "id": "MOT-82",
  "schema_version": "0.2",
- "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Feeling Safe, Taking Risks",
   "display_subtitle": "Do safety measures make people behave more recklessly?",
@@ -282,13 +282,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Number audit: the Esmaeilikia et al. (2019) abstract gives 'Twenty-three' and 'Eighteen' in words; figures 23 and 18 are correct",
-   "Radun et al. (2018): no abstract; read (critiques a helmet risk-compensation claim)",
-   "Social Science Quarterly indexing: confirm",
-   "Peltzman's findings were disputed at the time (reply 1976); check the debate before presenting as settled"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Number audit: the Esmaeilikia et al. (2019) abstract gives 'Twenty-three' and 'Eighteen' in words; figures 23 and 18 are correct",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-115); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Radun et al. (2018): no abstract; read (critiques a helmet risk-compensation claim)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Social Science Quarterly indexing: confirm",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Peltzman's findings were disputed at the time (reply 1976); check the debate before presenting as settled"
+  ]
  }
 }

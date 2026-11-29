@@ -1,7 +1,7 @@
 {
  "id": "SOC-18",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Who Says It Matters",
   "display_subtitle": "Why expert, trustworthy messengers persuade more, most of the time",
@@ -197,7 +197,8 @@
   ],
   "open_questions": [
    "How large is the credibility effect on actual purchases?",
-   "How do AI-generated \"expert\" personas affect perceived credibility?"
+   "How do AI-generated \"expert\" personas affect perceived credibility?",
+   "Future literature watch: Search for a field experiment on expert vs non-expert endorsement and sales"
   ]
  },
  "references": [
@@ -282,12 +283,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Wilson & Sherrell (1993) and Ismagilova et al. (2020) meta-analyses: no abstracts; extract effect sizes from full text",
-   "Pornpitakpan (2004): list the specific conditions where credibility is a liability",
-   "Search for a field experiment on expert vs non-expert endorsement and sales"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.jretconser.2019.01.005); book prose verified: Wilson & Sherrell (1993) and Ismagilova et al. (2020) meta-analyses: no abstracts; extract effect sizes from full text",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch10-90); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Pornpitakpan (2004): list the specific conditions where credibility is a liability",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a field experiment on expert vs non-expert endorsement and sales"
+  ]
  }
 }

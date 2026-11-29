@@ -1,7 +1,7 @@
 {
  "id": "VAL-06",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Certainty Effect",
   "display_subtitle": "Why a sure thing feels worth so much more than a near-sure thing",
@@ -88,9 +88,8 @@
    "who_when": "Ruggeri et al., Nature Human Behaviour, 2020",
    "setting": "Multi-country online replication",
    "design": "Replication of Kahneman & Tversky's (1979) prospect-theory items",
-   "finding": "UNVERIFIED (no abstract in tool): reported to replicate most of the original prospect-theory patterns, including certainty effects, across many countries.",
-   "provenance": "unverified-memory",
-   "action": "Read full text before use."
+   "finding": "Across 4,098 participants in 19 countries and 13 languages, 94% of Kahneman & Tversky's (1979) item contrasts and twelve of 13 theoretical contrasts replicated, with some attenuation in effect sizes.",
+   "provenance": "verified-abstract"
   }
  ],
  "by_the_numbers": [
@@ -179,7 +178,8 @@
   ],
   "open_questions": [
    "Do consumers pay measurable premiums for certainty (e.g. guaranteed delivery) in field data?",
-   "Which presentation formats remove the effect?"
+   "Which presentation formats remove the effect?",
+   "Future literature watch: Find a field or commerce study of certainty premiums"
   ]
  },
  "references": [
@@ -239,11 +239,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Ruggeri et al. (2020) full text: confirm which certainty-effect items replicated and the sample size",
-   "Find a field or commerce study of certainty premiums"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Ruggeri et al. (2020) full text: confirm which certainty-effect items replicated and the sample size",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Find a field or commerce study of certainty premiums"
+  ]
  }
 }

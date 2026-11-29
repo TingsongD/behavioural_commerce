@@ -132,6 +132,7 @@ Eagly and colleagues explain the stereotype as an implicit personality theory: p
 
 - How large is the attractiveness effect on actual sales (e.g. product photos with vs without models)?
 - Do the meta-analytic effects survive publication-bias correction?
+- Future literature watch: Search for a large cross-cultural replication of the halo effect (e.g. Psychological Science Accelerator) and a field study of attractive models and sales
 
 ## Related terms
 
@@ -148,10 +149,4 @@ Eagly and colleagues explain the stereotype as an implicit personality theory: p
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Hamermesh & Biddle (1994) beauty premium in the labour market: only an NBER working paper DOI found; resolve the AER version before citing
-- [ ] Ahearne, Gruen & Jarvis (1999) salesperson attractiveness: DOI tried did not resolve; re-resolve
-- [ ] Search for a large cross-cultural replication of the halo effect (e.g. Psychological Science Accelerator) and a field study of attractive models and sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -25,13 +25,12 @@ Oxytocin is involved in social bonding in other mammals, which inspired tests in
 
 **Kosfeld, Heinrichs, Zak, Fischbacher & Fehr, Nature, 2005** [doi:10.1038/nature03701](https://doi.org/10.1038/nature03701)
 
-**What they did:** UNVERIFIED (no abstract available): participants received intranasal oxytocin or placebo and played an investment "trust game".
+**What they did:** Administered intranasal oxytocin versus placebo to human participants playing social investment trust games and nonsocial risk games.
 
 **What they found:**
 
-- UNVERIFIED: reported that oxytocin increased investors' transfers (trust).
-
-Source check: ⚠️ *(unverified, not for publication)*
+- Intranasal oxytocin substantially increased investors' transfers in the social trust game.
+- The effect did not appear in a nonsocial risk control, indicating oxytocin altered willingness to accept social rather than general risk.
 
 ## Key studies
 
@@ -53,14 +52,14 @@ Source check: ⚠️ *(unverified, not for publication)*
 - **Finding:** Combined effect sizes did not differ from zero in any domain (biology, personality, social behavior, psychopathology, autism) or overall.
 - **Why it matters:** Rules out the two most-cited oxytocin-receptor SNPs as predictors of human social behavior.
 
-### The registered replication ⚠️ *(unverified, not for publication)*
+### The registered replication
 
 **Declerck, Boone, Pauwels, Vogt & Fehr, Nature Human Behaviour, 2020** [doi:10.1038/s41562-020-0878-x](https://doi.org/10.1038/s41562-020-0878-x)
 
 - **Setting:** Trust game
-- **Design:** Registered replication study
-- **Finding:** UNVERIFIED (no abstract): reported as finding no effect of oxytocin on trust in a large preregistered sample.
-- **Why it matters:** A co-author of the original study helped test it and (reportedly) found no effect.
+- **Design:** Double-blind placebo-controlled Registered Report (>95% statistical power) with minimal-social-contact and no-contact conditions
+- **Finding:** Found no effect of intranasal oxytocin on investors' trusting behaviour in the minimal-social-contact condition replicating Kosfeld et al. (2005).
+- **Why it matters:** A senior author of the 2005 study co-ran this preregistered replication and found no main trust boost.
 
 ## By the numbers
 
@@ -127,10 +126,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Declerck et al. (2020) (open access) and confirm the null result and sample size before citing
-- [ ] Read Kosfeld et al. (2005) for the original design
-- [ ] Walum, Waldman & Young (2016) has no abstract: confirm its power/methodology critique before citing
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

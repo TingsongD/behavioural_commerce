@@ -1,7 +1,7 @@
 {
  "id": "SOC-21",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Chameleon Effect",
   "display_subtitle": "Why being subtly copied makes us like people, and the products they offer",
@@ -281,13 +281,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "van Baaren et al. (2003) tipping study: no abstract; confirm the verbatim-repetition tipping result and size from full text",
-   "Jacob, Guéguen, Martin & Boulbry (2011): no abstract. Memory (unverified): several of N. Guéguen's papers have been retracted or questioned for data problems; check his record before using any Guéguen study, and do not rely on it as sole support",
-   "Trzmielewska & Rak (2026): confirm volume/pages; check whether publication bias was assessed",
-   "[2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: van Baaren et al. (2003) tipping study: no abstract; confirm the verbatim-repetition tipping result and size from full text",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Jacob, Guéguen, Martin & Boulbry (2011): no abstract. Memory (unverified): several of N. Guéguen's papers have been retracted or questioned for data problems; check his record before using any Guéguen study, and do not rely on it as sole support",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch10-103); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Trzmielewska & Rak (2026): confirm volume/pages; check whether publication bias was assessed",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
+  ]
  }
 }

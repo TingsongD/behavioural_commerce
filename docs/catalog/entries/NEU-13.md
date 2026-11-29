@@ -62,22 +62,22 @@ Human behavioral and economic traits follow what Chabris et al. (2015) call the 
 - **Finding:** Recent large-sample studies failed to find consistent associations between oxytocin-related genetic polymorphisms and human trust.
 - **Why it matters:** Confirms the genetic failure specifically inside the trust literature.
 
-### Million-person risk-tolerance GWAS ⚠️ *(unverified, not for publication)*
+### Million-person risk-tolerance GWAS
 
 **Karlsson Linnér et al., Nature Genetics, 2019** [doi:10.1038/s41588-018-0309-3](https://doi.org/10.1038/s41588-018-0309-3)
 
 - **Setting:** Genome-wide association study of risk tolerance and risky behaviors
 - **Design:** GWAS in over 1 million individuals
-- **Finding:** UNVERIFIED (no abstract returned by oa.py): title reports identifying hundreds of loci and shared genetic influences for risk tolerance and risky behaviors across over 1 million individuals.
+- **Finding:** Identified 124 lead SNPs across 99 general risk-tolerance loci in over 1 million individuals—every single lead SNP explaining less than 0.02% of variance (R²)—with zero enrichment for previously hypothesized candidate genes.
 - **Why it matters:** Illustrates the scale—over one million people—required to detect tiny polygenic risk signals.
 
-### Delay-discounting GWAS ⚠️ *(unverified, not for publication)*
+### Delay-discounting GWAS
 
 **Sanchez-Roige et al., Nature Neuroscience, 2018** [doi:10.1038/s41593-017-0032-x](https://doi.org/10.1038/s41593-017-0032-x)
 
 - **Setting:** Genome-wide association study of delay discounting
 - **Design:** GWAS in 23,217 adult research participants of European ancestry
-- **Finding:** UNVERIFIED (no abstract returned by oa.py): genome-wide association study of delay discounting in 23,217 adults.
+- **Finding:** Identified one genome-wide significant intronic locus in GPM6B (rs6528024, P = 2.40 × 10^-8) across 23,217 European-ancestry adults (abstract prints 23,127; full-text Methods and title confirm 23,217), with 12% SNP heritability.
 - **Why it matters:** Shows impatience is studied across the whole genome in tens of thousands of people rather than through single candidate genes.
 
 ## By the numbers
@@ -153,10 +153,4 @@ Human behavioral and economic traits follow what Chabris et al. (2015) call the 
 
 ## Fact-check status
 
-Retraction check: 2026-11-28 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Karlsson Linnér et al. (2019) full text (OA) to confirm exact locus count (124) and maximum per-SNP variance explained before quoting those specific numbers
-- [ ] Read Sanchez-Roige et al. (2018) full text (OA) to confirm exact SNP heritability estimate for delay discounting before quoting it
-- [ ] Read Benjamin et al. (2012) full text (OA) for exact sample sizes and per-trait SNP heritability estimates
+Retraction check: 2026-11-28 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

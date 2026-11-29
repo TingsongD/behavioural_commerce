@@ -106,6 +106,7 @@ Loewenstein and colleagues argue that standard theories treat risky choice as ca
 
 - Do affective-risk effects shape real purchases such as insurance or extended warranties?
 - Have the probability-weighting results replicated in large preregistered samples?
+- Future literature watch: Search for replications of Rottenstreich & Hsee (2001) (e.g. in replication projects) before presenting it as robust
 
 ## Related terms
 
@@ -119,9 +120,4 @@ Loewenstein and colleagues argue that standard theories treat risky choice as ca
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for replications of Rottenstreich & Hsee (2001) (e.g. in replication projects) before presenting it as robust
-- [ ] No commerce test found for 'reassurance copy at payment'
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

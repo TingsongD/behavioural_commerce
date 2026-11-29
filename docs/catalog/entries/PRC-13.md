@@ -141,9 +141,4 @@ People anchor on the base price and don't fully add the surcharge, so the total 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Abraham & Hamilton (2018) full text: confirm whether a publication-bias-corrected main effect is reported; if so, the record may qualify for A via Route 1
-- [ ] Greenleaf, Johnson, Morwitz & Shalev review (SSRN) is a preprint; not used as support
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

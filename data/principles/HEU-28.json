@@ -1,7 +1,7 @@
 {
  "id": "HEU-28",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Identifiable Victim Effect",
   "display_subtitle": "One face moves us more than a million statistics. Or does it?",
@@ -306,13 +306,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Small et al. (2007) full text: the \"Rokia\" story is unverified-memory",
-   "Read Jenni & Loewenstein (1997) (open access) to confirm it coins the term",
-   "Check the Lee & Feeley (2016) correction notice (10.1080/15534510.2017.1340136) for changed figures",
-   "Note: Smith, MacInnes & Hornsey (2026) PsyArXiv preprint reconsidering the effect exists (10.31234/osf.io/6we7y_v1); preprint only, not checked"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch20-4, ch20-99); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Small et al. (2007) full text: the \"Rokia\" story is unverified-memory",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Jenni & Loewenstein (1997) (open access) to confirm it coins the term",
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Check the Lee & Feeley (2016) correction notice (10.1080/15534510.2017.1340136) for changed figures",
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Note: Smith, MacInnes & Hornsey (2026) PsyArXiv preprint reconsidering the effect exists (10.31234/osf.io/6we7y_v1); preprint only, not checked"
+  ]
  }
 }

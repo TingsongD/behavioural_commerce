@@ -150,6 +150,7 @@ Round numbers are fluent: they are easy to read and remember, so they encourage 
 
 - Has the rounded price effect (feelings vs. cognition) been independently replicated?
 - Do precision effects hold for everyday retail prices, or mainly for large negotiated prices?
+- Future literature watch: Search for an independent replication of Wadhwa & Zhang (2015)
 
 ## Related terms
 
@@ -169,10 +170,4 @@ Round numbers are fluent: they are easy to read and remember, so they encourage 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for an independent replication of Wadhwa & Zhang (2015)
-- [ ] Read Thomas et al. (2010) full text for the size of the real-estate effect before quoting it
-- [ ] Leib, Kee, Loschelder & Roskes (2022) found the precision effect was driven by scale granularity rather than perceived competence; reconcile with Loschelder et al. (2016) if the book discusses mechanism
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

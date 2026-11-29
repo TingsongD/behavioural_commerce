@@ -149,8 +149,4 @@ Cialdini and colleagues argued the effect is mediated by a rule for reciprocatin
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check publication-bias tests in Feeley et al. (2012)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

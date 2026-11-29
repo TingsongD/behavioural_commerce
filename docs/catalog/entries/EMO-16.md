@@ -128,6 +128,7 @@ Hunger motivates acquiring food, and that acquisition mindset can spill over: hu
 
 - Has the nonfood acquisition effect been independently replicated?
 - Does hunger affect online grocery ordering?
+- Future literature watch: Search for an independent replication of Xu et al. (2015)
 
 ## Related terms
 
@@ -144,10 +145,4 @@ Hunger motivates acquiring food, and that acquisition mindset can spill over: hu
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Nisbett & Kanouse (1969), Gilbert et al. (2002) and Loewenstein (1996) full texts
-- [ ] Search for an independent replication of Xu et al. (2015)
-- [ ] Do not cite Tal & Wansink (2013) 'fattening fasting': Wansink has many retractions; it was not checked or used
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

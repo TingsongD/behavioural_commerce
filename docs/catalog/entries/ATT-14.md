@@ -112,6 +112,7 @@ Our eyes are drawn automatically to bright, high-contrast things, and the items 
 
 - How large is the salience bias at a real supermarket shelf?
 - Does it survive repeated purchase, when preferences are strong?
+- Future literature watch: Search for a field study of package salience on sales
 
 ## Related terms
 
@@ -128,9 +129,4 @@ Our eyes are drawn automatically to bright, high-contrast things, and the items 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Orquin & Mueller Loose (2013) has no abstract: read before citing
-- [ ] Search for a field study of package salience on sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

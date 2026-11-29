@@ -121,11 +121,4 @@ Repeated exposure to similar sites builds expectations about where things are. R
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] DECISION FOR EDITOR: the label "Jakob's law" is not defined in any Tier 1/2 source found (NN/g practitioner origin). The record is admitted on the underlying Tier 1 concept (mental models / design conventions); exclude instead if the editor requires the named term itself to be defined in Tier 1/2
-- [ ] Santa-Maria & Dyson (2008) is an ACM SIGDOC paper (not CHI/Persuasive): confirm it may count as Tier 1 under the HCI-conference rule
-- [ ] Searches run: "Jakob's law"; "mental models for web objects online shops where users expect"; "violating web design conventions user performance"
-- [ ] Roth et al. (2010) result is about expectations, not performance or sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

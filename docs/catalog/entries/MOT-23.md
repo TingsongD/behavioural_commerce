@@ -155,10 +155,4 @@ Hoch and Loewenstein describe self-control as a tug-of-war between desire and wi
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Ego depletion should be flagged for the Replication watchlist (grade D) if it is catalogued separately; check with the coordinator whether another batch owns it
-- [ ] Baumeister (2002) is cited for the three causes of self-control failure; its depletion component is contradicted by Hagger et al. (2016) and Vohs et al. (2021)
-- [ ] Read Iyer et al. (2020) full text (open access) for effect sizes of specific marketing stimuli before quoting
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

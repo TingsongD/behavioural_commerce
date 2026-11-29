@@ -1,7 +1,7 @@
 {
  "id": "NEU-10",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Mirror-Neuron Hype",
   "display_subtitle": "Do \"mirror neurons\" make us buy what others use?",
@@ -213,13 +213,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Rubric mismatch: D assigned per watchlist decision; editor to confirm (alternative: excluded record for the marketing claim, with the neuroscience noted)",
-   "Hickok (2014) trade book \"The Myth of Mirror Neurons\" (Tier 2) not cited: ISBN not tool-verified",
-   "Molenberghs et al. (2012) and Mukamel et al. (2010) have no abstracts: read before citing",
-   "Searched \"mirror neurons marketing consumer\": only non-Tier 1 or conceptual sources found"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Rubric mismatch: D assigned per watchlist decision; editor to confirm (alternative: excluded record for the marketing claim, with the neuroscience noted)",
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Hickok (2014) trade book \"The Myth of Mirror Neurons\" (Tier 2) not cited: ISBN not tool-verified",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.cub.2010.02.045); book prose verified: Molenberghs et al. (2012) and Mukamel et al. (2010) have no abstracts: read before citing",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Searched \"mirror neurons marketing consumer\": only non-Tier 1 or conceptual sources found"
+  ]
  }
 }

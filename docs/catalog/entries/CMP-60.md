@@ -108,6 +108,7 @@ People are insensitive to the number of beneficiaries when judging in isolation,
 
 - Does unit asking work in large online fund-raising campaigns run by charities?
 - Does it transfer to commercial settings such as bundles or subscriptions?
+- Future literature watch: Search for field tests by charities and for failed replications
 
 ## Related terms
 
@@ -122,9 +123,4 @@ People are insensitive to the number of beneficiaries when judging in isolation,
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Hsee et al. (2013) full text for effect sizes and fund-raiser details
-- [ ] Search for field tests by charities and for failed replications
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

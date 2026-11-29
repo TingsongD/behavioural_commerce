@@ -124,6 +124,7 @@ Pictures carry more distinctive visual detail than words, which gives memory mor
 
 - How big is the picture advantage for brand memory in real ad exposure (e.g. scrolling feeds)?
 - Does it carry through from memory to purchase?
+- Future literature watch: Search for a meta-analysis of picture superiority (searched "picture superiority" with meta filter; none found)
 
 ## Related terms
 
@@ -141,11 +142,4 @@ Pictures carry more distinctive visual detail than words, which gives memory mor
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Shepard (1967), Hockley (2008) and Weldon & Roediger (1987) have no abstracts: read full texts before citing findings
-- [ ] Search for a meta-analysis of picture superiority (searched "picture superiority" with meta filter; none found)
-- [ ] Confirm Paivio (1971) book details (ISBN) if dual-coding theory is described; not cited here
-- [ ] v0.1 grade A is not supported under the strict rubric
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

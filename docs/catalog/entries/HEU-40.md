@@ -118,10 +118,4 @@ When people are not processing carefully, a small weakness that follows lots of 
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Ein-Gar et al. (2012) full text: field-study details, products, effect sizes and the named mechanism
-- [ ] Read Eisend (2006) meta-analysis (no abstract)
-- [ ] Searched: "blemishing effect negative information replication", "blemishing effect"; no independent replication found
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

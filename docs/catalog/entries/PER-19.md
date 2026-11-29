@@ -144,9 +144,4 @@ People hold norms about how their information should flow. When ads reveal flows
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Aguirre et al. (2015) full text (open access) and White et al. (2008)
-- [ ] Gerber et al. (2018) privacy-paradox review (10.1016/j.cose.2018.04.002) checked but no abstract; consider adding after reading
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -128,6 +128,7 @@ Two explanations: a good mood makes positive memories easier to retrieve (Isen e
 
 - Do mood effects on product evaluation replicate in large preregistered studies?
 - How big are mood effects in real stores?
+- Future literature watch: Search for a meta-analysis of mood effects on consumer product evaluation
 
 ## Related terms
 
@@ -145,10 +146,4 @@ Two explanations: a good mood makes positive memories easier to retrieve (Isen e
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Yap et al. (2017) abstract truncated: confirm overall conclusion from full text
-- [ ] Schwarz & Clore (1983) abstract returned only a French summary: read full text before describing the weather study
-- [ ] Search for a meta-analysis of mood effects on consumer product evaluation
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

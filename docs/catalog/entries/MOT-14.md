@@ -163,11 +163,4 @@ When we repeat an action in the same context, our brain gradually links the cont
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] The 'median 66 days' from Lally et al. (2010) is not in the abstract: confirm in the full text (open access) before quoting; the 59–66-day median range is verified from Singh et al. (2024)
-- [ ] Buyalskaya et al. (2023) has a published correction (10.1073/pnas.2312763120) changing the gym estimate from 4–7 months to about 2–3 months (68–78 days); the original abstract still says 'months'. Use the corrected figure and check the corrected full text
-- [ ] Singh et al. (2024) is in MDPI Healthcare: confirm venue indexing and read the risk-of-bias assessment
-- [ ] Lally et al. (2010) print year: Crossref gives print 2010, issued 2009
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

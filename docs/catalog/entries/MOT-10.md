@@ -121,6 +121,7 @@ Standard economics says we should want good things as soon as possible. Loewenst
 
 - Do businesses that build anticipation (countdowns, pre-orders) actually raise satisfaction or only sales?
 - Is there a meta-analysis of savouring interventions?
+- Future literature watch: Search for a meta-analysis of savouring interventions
 
 ## Related terms
 
@@ -138,10 +139,4 @@ Standard economics says we should want good things as soon as possible. Loewenst
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Loewenstein (1987) survey examples (kiss from a film star, electric shock) are unverified-memory: check the full text before using
-- [ ] Mitchell et al. (1997) 'rosy view' has no abstract: read before citing for rosy anticipation
-- [ ] Search for a meta-analysis of savouring interventions
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

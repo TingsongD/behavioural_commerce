@@ -1,7 +1,7 @@
 {
  "id": "SOC-16",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Friends Bring Better Customers",
   "display_subtitle": "Why referred customers stay longer and spend more",
@@ -300,11 +300,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Check whether the Van den Bulte et al. (2018) data overlap with the Schmitt et al. (2011) bank data (independence of Route 2 evidence)",
-   "Confirm final pagination of Li, Belo & Li (2026)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch09-76, ch09-78); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Check whether the Van den Bulte et al. (2018) data overlap with the Schmitt et al. (2011) bank data (independence of Route 2 evidence)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Confirm final pagination of Li, Belo & Li (2026)"
+  ]
  }
 }

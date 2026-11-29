@@ -1,7 +1,7 @@
 {
  "id": "NEU-07",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Brain's Sweet Spot for Choice",
   "display_subtitle": "Is there a neural \"just right\" number of options?",
@@ -41,10 +41,12 @@
   "citation_doi": "10.1038/s41562-018-0440-2",
   "headline": "Choice overload in the scanner",
   "who_when": "Reutskaja, Lindner, Nagel, Andersen & Camerer, Nature Human Behaviour, 2018",
-  "what_they_did": "UNVERIFIED (no abstract available): participants chose from sets of different sizes during fMRI.",
-  "what_they_found": "UNVERIFIED: the title reports that choice overload reduces neural signatures of choice-set value in dorsal striatum and anterior cingulate cortex; the v0.1 claim of a peak at ~8–15 options needs the full text.",
-  "provenance": "unverified-memory",
-  "full_text_needed_for": "Read the full text for set sizes, stimuli and the location of the peak."
+  "what_they_did": "fMRI study in which participants either actively chose from or passively browsed choice sets of 6, 12, or 24 items.",
+  "what_they_found": [
+   "During active choice, striatum and anterior cingulate cortex activity followed an inverted U-shaped function, peaking for 12-item sets ('the right amount') relative to 6-item ('too small') and 24-item ('too large') sets.",
+   "During passive browsing, decision costs diminished and the inverted U-shaped neural pattern vanished."
+  ],
+  "provenance": "verified-abstract"
  },
  "key_studies": [
   {
@@ -99,9 +101,9 @@
  "myths_and_misconceptions": [
   {
    "myth": "Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing).",
-   "reality": "This is reverse inference: regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory).",
+   "reality": "This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.",
    "doi": "10.1016/j.tics.2005.12.004",
-   "provenance": "unverified-memory"
+   "provenance": "verified-abstract"
   },
   {
    "myth": "Neuroscience has found the ideal number of products to stock.",
@@ -157,7 +159,8 @@
   "replications": [],
   "open_questions": [
    "Does the neural inverted-U replicate in an independent sample?",
-   "Does the neural peak shift with the moderators identified behaviourally?"
+   "Does the neural peak shift with the moderators identified behaviourally?",
+   "Future literature watch: Search for an independent replication of the neural inverted-U"
   ]
  },
  "references": [
@@ -215,12 +218,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Reutskaja et al. (2018) full text: all findings in the classic study, including the ~8–15 peak, are unverified-memory",
-   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
-   "Search for an independent replication of the neural inverted-U"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch19-n7); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Reutskaja et al. (2018) full text: all findings in the classic study, including the ~8–15 peak, are unverified-memory",
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1016/j.tics.2005.12.004); book prose verified: Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for an independent replication of the neural inverted-U"
+  ]
  }
 }

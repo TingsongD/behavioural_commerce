@@ -115,6 +115,7 @@ Products can signal identity. If everyone has something, it no longer signals th
 
 - How large is the snob effect in real market demand, net of bandwagon effects?
 - When does popularity flip from attracting to repelling?
+- Future literature watch: Search for market-level demand estimates of snob effects (no Tier 1 study found with "snob effect luxury demand popularity empirical")
 
 ## Related terms
 
@@ -131,10 +132,4 @@ Products can signal identity. If everyone has something, it no longer signals th
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Leibenstein (1950) full text to quote his definition
-- [ ] Read Han et al. (2010) for field-experiment details before describing them
-- [ ] Search for market-level demand estimates of snob effects (no Tier 1 study found with "snob effect luxury demand popularity empirical")
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

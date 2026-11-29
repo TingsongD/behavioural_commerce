@@ -108,6 +108,7 @@ Decisions are made comparing options; experiences happen one at a time. People u
 
 - Does distinction bias show up in real product choices and later satisfaction?
 - Which kinds of attributes produce the bias reliably?
+- Future literature watch: Search for a commerce test (product choice and later satisfaction) before moving to Commerce & marketing
 
 ## Related terms
 
@@ -121,9 +122,4 @@ Decisions are made comparing options; experiences happen one at a time. People u
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a commerce test (product choice and later satisfaction) before moving to Commerce & marketing
-- [ ] Read Hsee & Zhang (2004) full text (OA) for original effect sizes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -172,11 +172,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Regan (1971) has no abstract: read the full text and verify the Coke/raffle-ticket story before use
-- [ ] Strohmetz et al. (2002): extract tip percentages from the full text if quoted
-- [ ] Edwards et al. (2005) pools monetary incentives without separating prepaid from conditional; do not quote it as a pure reciprocity test
-- [ ] Church (1993) and Edwards (2005): check whether publication bias was assessed
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

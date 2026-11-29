@@ -134,6 +134,7 @@ Like perceiving brightness or loudness, we sense differences in proportion to th
 
 - Does relative thinking survive in incentivised, real-purchase settings at scale?
 - Is there an empirical cut-off at which amount-off framing overtakes percentage-off?
+- Future literature watch: Search for a Many Labs replication of the jacket–calculator problem (not found with oa.py)
 
 ## Related terms
 
@@ -151,12 +152,4 @@ Like perceiving brightness or loudness, we sense differences in proportion to th
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Tversky & Kahneman (1981) full text before telling the jacket–calculator story
-- [ ] Berger (2013) 'Rule of 100' cited in v0.1: trade book, not checked; keep labelled editorial
-- [ ] Azar (2007) 'Relative thinking theory' (10.1016/j.socec.2005.12.014) has no abstract; read before citing as a definition
-- [ ] González et al. (2016, 10.1016/j.jbusres.2015.08.014) 'Amount off versus percentage off' has no abstract; read full text
-- [ ] Search for a Many Labs replication of the jacket–calculator problem (not found with oa.py)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -35,14 +35,16 @@ Antoine Bechara, Hanna Damasio, Daniel Tranel and Antonio Damasio, Science, 1997
 
 **What players really know.** Maia & McClelland, PNAS, 2004[^ch19-3]. Re-run of the task with more sensitive questioning about knowledge. Participants knew much more about the game than previously thought, and reported knowledge of the advantageous strategy more reliably than they behaved advantageously, undermining the claim that nonconscious markers guide choice before awareness. *Why it matters:* The key 'body knows first' finding may reflect how knowledge was measured.
 
-**A related bodily-feedback idea fails a big test.** Wagenmakers et al., Perspectives on Psychological Science, 2016[^ch19-4]. Registered Replication Report of the 'pen in mouth' facial-feedback study. The original study reported a 0.82-unit difference in cartoon funniness between 'smile' and 'pout' conditions; the 17 replications found 0.03 units. *Why it matters:* Another popular 'your body shapes your feelings' effect that shrank under rigorous testing. It tests facial feedback, not somatic markers directly.
+**The big critical review.** Dunn, Dalgleish & Lawrence, Neuroscience & Biobehavioral Reviews, 2006[^ch19-4]. Critical evaluation of the hypothesis and its evidence. Reviews Iowa Gambling Task, lesion, and neuroimaging data, concluding that cognitive penetrability of the reward schedule, psychophysiological ambiguity, and parsimonious alternatives leave the somatic marker hypothesis short of decisive causal support. *Why it matters:* The standard critical reference.
 
-**Facial feedback: small and variable.** Coles, Larsen & Lench, Psychological Bulletin, 2019[^ch19-5]. 286 effect sizes from 138 studies. Facial feedback has a significant but small effect on emotional experience, with publication bias detected for affective judgments. *Why it matters:* Body-to-feeling effects exist but are small; dramatic claims deserve caution.
+**A related bodily-feedback idea fails a big test.** Wagenmakers et al., Perspectives on Psychological Science, 2016[^ch19-5]. Registered Replication Report of the 'pen in mouth' facial-feedback study. The original study reported a 0.82-unit difference in cartoon funniness between 'smile' and 'pout' conditions; the 17 replications found 0.03 units. *Why it matters:* Another popular 'your body shapes your feelings' effect that shrank under rigorous testing. It tests facial feedback, not somatic markers directly.
+
+**Facial feedback: small and variable.** Coles, Larsen & Lench, Psychological Bulletin, 2019[^ch19-6]. 286 effect sizes from 138 studies. Facial feedback has a significant but small effect on emotional experience, with publication bias detected for affective judgments. *Why it matters:* Body-to-feeling effects exist but are small; dramatic claims deserve caution.
 
 ### By the numbers
 
-- In the facial-feedback Registered Replication Report the original 0.82-unit effect shrank to 0.03 units across 17 replications[^ch19-4]
-- A meta-analysis of 286 effect sizes from 138 studies found facial-feedback effects are small and variable[^ch19-5]
+- In the facial-feedback Registered Replication Report the original 0.82-unit effect shrank to 0.03 units across 17 replications[^ch19-5]
+- A meta-analysis of 286 effect sizes from 138 studies found facial-feedback effects are small and variable[^ch19-6]
 
 ### It works best when
 
@@ -55,7 +57,7 @@ Antoine Bechara, Hanna Damasio, Daniel Tranel and Antonio Damasio, Science, 1997
 ### Myth vs. reality
 
 - **Myth:** Your gut always knows the right answer before your head does. **Reality:** The evidence that healthy people choose well before they consciously know why was challenged: participants knew more about the game than first thought.[^ch19-3]
-- **Myth:** Smiling will make you happier, so a smile-inducing ad lifts your mood. **Reality:** A 17-lab replication of the famous pen-in-mouth study found essentially no effect (0.03 vs 0.82 units); a meta-analysis finds facial-feedback effects small and variable.[^ch19-4][^ch19-5]
+- **Myth:** Smiling will make you happier, so a smile-inducing ad lifts your mood. **Reality:** A 17-lab replication of the famous pen-in-mouth study found essentially no effect (0.03 vs 0.82 units); a meta-analysis finds facial-feedback effects small and variable.[^ch19-5][^ch19-6]
 
 ### Where you'll see it
 
@@ -91,42 +93,42 @@ A reward prediction error is the gap between what we expected and what we actual
 
 ### Why it happens
 
-Learning works by correcting mistakes. If something turns out better than expected, it's worth doing again; if it disappoints, adjust. Schultz, Dayan and Montague brought together evidence that dopamine neurons in primates fire in a way that signals these errors in prediction, matching mathematical models of learning. Human brain-imaging meta-analyses suggest the brain may encode two parts of the signal, whether an outcome was good or bad and how surprising it was, in partly separate networks.[^ch19-6][^ch19-7]
+Learning works by correcting mistakes. If something turns out better than expected, it's worth doing again; if it disappoints, adjust. Schultz, Dayan and Montague brought together evidence that dopamine neurons in primates fire in a way that signals these errors in prediction, matching mathematical models of learning. Human brain-imaging meta-analyses suggest the brain may encode two parts of the signal, whether an outcome was good or bad and how surprising it was, in partly separate networks.[^ch19-7][^ch19-8]
 
 ### The classic study
 
-Wolfram Schultz, Peter Dayan and P. Read Montague, Science, 1997[^ch19-6]. Brought together recordings from dopamine neurons in primates with computational theories of learning.
+Wolfram Schultz, Peter Dayan and P. Read Montague, Science, 1997[^ch19-7]. Brought together recordings from dopamine neurons in primates with computational theories of learning.
 
 - The fluctuating output of dopamine neurons apparently signals changes or errors in the predictions of future rewarding events.
 - These findings fit quantitative theories of adaptive control (temporal-difference learning).
 
 ### What the research shows
 
-**Meta-analysis of brainwave studies.** Sambrook & Goslin, Psychological Bulletin, 2015[^ch19-8] ‡. Meta-analysis measuring published waveforms directly ('great grand averages'). The feedback-related negativity responded strongly to both reward magnitude and likelihood, consistent with it encoding a reward prediction error. *Why it matters:* Evidence that humans show the same kind of prediction-error signal.
+**Meta-analysis of brainwave studies.** Sambrook & Goslin, Psychological Bulletin, 2015[^ch19-9] ‡. Meta-analysis measuring published waveforms directly ('great grand averages'). The feedback-related negativity responded strongly to both reward magnitude and likelihood, consistent with it encoding a reward prediction error. *Why it matters:* Evidence that humans show the same kind of prediction-error signal.
 
-**Good-or-bad versus surprise.** Fouragnan, Retzler & Philiastides, Human Brain Mapping, 2018[^ch19-7] ‡. Several meta-analyses of fMRI studies of reward prediction error. Positive-versus-negative outcomes engaged reward circuitry (ventral striatum, ventromedial prefrontal cortex); surprise was encoded in a largely distinct network. *Why it matters:* A 'surprise' and a 'pleasant surprise' are not quite the same thing in the brain.
+**Good-or-bad versus surprise.** Fouragnan, Retzler & Philiastides, Human Brain Mapping, 2018[^ch19-8] ‡. Several meta-analyses of fMRI studies of reward prediction error. Positive-versus-negative outcomes engaged reward circuitry (ventral striatum, ventromedial prefrontal cortex); surprise was encoded in a largely distinct network. *Why it matters:* A 'surprise' and a 'pleasant surprise' are not quite the same thing in the brain.
 
-**Happiness tracks expectations.** Rutledge, Skandali, Dayan & Dolan, PNAS, 2014[^ch19-9] ‡. Computational modelling of momentary happiness, with a large-scale replication. Momentary happiness was explained not by current earnings but by recent reward expectations and the prediction errors arising from them; the same influences accounted for striatal activity. *Why it matters:* Suggests why managing expectations matters for how good an outcome feels.
+**Happiness tracks expectations.** Rutledge, Skandali, Dayan & Dolan, PNAS, 2014[^ch19-10] ‡. Computational modelling of momentary happiness, with a large-scale replication. Momentary happiness was explained not by current earnings but by recent reward expectations and the prediction errors arising from them; the same influences accounted for striatal activity. *Why it matters:* Suggests why managing expectations matters for how good an outcome feels.
 
-**Labelling something a 'surprise' can backfire.** Schumacher, Goukens, Geyskens & Nielsen, Journal of Consumer Psychology, 2025[^ch19-10] ‡. 10 studies. Surprise labels boosted choice but could reduce actual consumption when the experience was not really different from usual, through a label–experience mismatch. *Why it matters:* Promising a surprise and failing to deliver one may be worse than saying nothing.
+**Labelling something a 'surprise' can backfire.** Schumacher, Goukens, Geyskens & Nielsen, Journal of Consumer Psychology, 2025[^ch19-11] ‡. 10 studies. Surprise labels boosted choice but could reduce actual consumption when the experience was not really different from usual, through a label–experience mismatch. *Why it matters:* Promising a surprise and failing to deliver one may be worse than saying nothing.
 
 ### By the numbers
 
-- A large-scale replication with 18,420 participants confirmed that happiness tracks recent expectations and prediction errors, not current earnings[^ch19-9]
-- Across 10 studies, labelling an ordinary experience a 'surprise' increased choice of it but could reduce how much people actually consumed[^ch19-10]
+- A large-scale replication with 18,420 participants confirmed that happiness tracks recent expectations and prediction errors, not current earnings[^ch19-10]
+- Across 10 studies, labelling an ordinary experience a 'surprise' increased choice of it but could reduce how much people actually consumed[^ch19-11]
 
 ### It works best when
 
-- Outcomes differ from expectations in both magnitude and likelihood[^ch19-8]
+- Outcomes differ from expectations in both magnitude and likelihood[^ch19-9]
 
 ### It weakens or disappears when
 
-- A promised surprise doesn't match the actual experience (label–experience mismatch), which can curtail consumption[^ch19-10]
+- A promised surprise doesn't match the actual experience (label–experience mismatch), which can curtail consumption[^ch19-11]
 
 ### Myth vs. reality
 
-- **Myth:** Dopamine is the brain's 'pleasure chemical'. **Reality:** The classic evidence links dopamine neuron firing to errors in predicting rewards, not to pleasure itself; see also the entry on wanting vs. liking.[^ch19-6]
-- **Myth:** 'Surprise and delight' always pays. **Reality:** No commerce study in this record tests 'over-delivering'; one set of 10 studies found that labelling an ordinary experience a surprise can reduce consumption.[^ch19-10]
+- **Myth:** Dopamine is the brain's 'pleasure chemical'. **Reality:** The classic evidence links dopamine neuron firing to errors in predicting rewards, not to pleasure itself; see also the entry on wanting vs. liking.[^ch19-7]
+- **Myth:** 'Surprise and delight' always pays. **Reality:** No commerce study in this record tests 'over-delivering'; one set of 10 studies found that labelling an ordinary experience a surprise can reduce consumption.[^ch19-11]
 
 ### Where you'll see it
 
@@ -164,27 +166,38 @@ In brain-scanning studies, activity in reward-related areas when people see a pr
 
 ### Why it happens
 
-Buying weighs anticipated pleasure against the pain of paying. Knutson et al. (2007) proposed that separate brain signals track product preference, excessive price and net value (from memory; no abstract available). Karmarkar et al. (2015) found that showing the price first changed medial prefrontal activity before purchase decisions, shifting evaluations toward monetary worth.[^ch19-11]
+Buying weighs anticipated pleasure against the pain of paying. Knutson et al. (2007) proposed that separate brain signals track product preference, excessive price and net value (from memory; no abstract available). Karmarkar et al. (2015) found that showing the price first changed medial prefrontal activity before purchase decisions, shifting evaluations toward monetary worth.[^ch19-12]
+
+### The classic study
+
+Knutson, Rick, Wimmer, Prelec & Loewenstein, Neuron, 2007[^ch19-13]. Event-related fMRI study examining how participants weighed product preference and price before making real purchasing decisions.
+
+- Product preference activated the nucleus accumbens, while excessive prices activated the insula and deactivated the mesial prefrontal cortex prior to the purchase decision.
+- Activity in each region independently predicted subsequent purchases above and beyond self-report variables.
 
 ### What the research shows
 
-**Price first or product first?.** Karmarkar, Shiv & Knutson, Journal of Marketing Research, 2015[^ch19-11]. Price shown before or after the product. Seeing the price first altered medial prefrontal activity before purchase decisions; product-first evaluations tracked desirability, price-first evaluations tracked monetary worth; price primacy can increase purchase of bargain products whose worth is easy to recognise. *Why it matters:* The order in which a shop shows product and price can change how you decide.
+**Price first or product first?.** Karmarkar, Shiv & Knutson, Journal of Marketing Research, 2015[^ch19-12]. Price shown before or after the product. Seeing the price first altered medial prefrontal activity before purchase decisions; product-first evaluations tracked desirability, price-first evaluations tracked monetary worth; price primacy can increase purchase of bargain products whose worth is easy to recognise. *Why it matters:* The order in which a shop shows product and price can change how you decide.
 
-**Crowdfunding decisions.** Genevsky, Yoon & Knutson, Journal of Neuroscience, 2017[^ch19-12]. fMRI with 30 participants, replicated in a second study. Both NAcc and MPFC activity predicted individual choices to fund, trial by trial. *Why it matters:* Independent support that these regions predict individual choices.
+**Crowdfunding decisions.** Genevsky, Yoon & Knutson, Journal of Neuroscience, 2017[^ch19-14]. fMRI with 30 participants, replicated in a second study. Both NAcc and MPFC activity predicted individual choices to fund, trial by trial. *Why it matters:* Independent support that these regions predict individual choices.
 
-**Choosing what to watch.** Tong, Acikalin, Genevsky, Shiv & Knutson, PNAS, 2020[^ch19-13]. fMRI. At video onset, increased NAcc and MPFC activity and decreased AIns activity predicted individual choices to watch. *Why it matters:* The same pattern (accumbens up, insula down) predicts choices beyond shopping.
+**Choosing what to watch.** Tong, Acikalin, Genevsky, Shiv & Knutson, PNAS, 2020[^ch19-15]. fMRI. At video onset, increased NAcc and MPFC activity and decreased AIns activity predicted individual choices to watch. *Why it matters:* The same pattern (accumbens up, insula down) predicts choices beyond shopping.
 
 ### By the numbers
 
-- In a crowdfunding study with 30 scanned participants, nucleus accumbens and medial prefrontal activity predicted individual funding choices[^ch19-12]
+- In a crowdfunding study with 30 scanned participants, nucleus accumbens and medial prefrontal activity predicted individual funding choices[^ch19-14]
 
 ### It works best when
 
-- Price is shown before the product and the product's worth is easy to recognise (price primacy increases bargain purchases)[^ch19-11]
+- Price is shown before the product and the product's worth is easy to recognise (price primacy increases bargain purchases)[^ch19-12]
 
 ### It weakens or disappears when
 
-- Product shown before price: evaluations track desirability rather than worth[^ch19-11]
+- Product shown before price: evaluations track desirability rather than worth[^ch19-12]
+
+### Myth vs. reality
+
+- **Myth:** Seeing a brain region "light up" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire). **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.[^ch19-16]
 
 ### Where you'll see it
 
@@ -220,26 +233,37 @@ In blind taste tests many people prefer Pepsi, but when they can see the labels,
 
 ### Why it happens
 
-Brand knowledge brings memories and associations that feed into how we value a product. Koenigs & Tranel (2008) concluded that the ventromedial prefrontal cortex is an important part of the brain machinery that translates commercial images into brand preferences.[^ch19-14]
+Brand knowledge brings memories and associations that feed into how we value a product. Koenigs & Tranel (2008) concluded that the ventromedial prefrontal cortex is an important part of the brain machinery that translates commercial images into brand preferences.[^ch19-17]
+
+### The classic study
+
+McClure, Li, Tomlin, Cypert, Montague & Montague, Neuron, 2004[^ch19-18]. Behavioural taste tests and fMRI experiments delivering Coca-Cola and Pepsi either anonymously or with brand cues.
+
+- In anonymous tastings, ventromedial prefrontal cortex activity correlated consistently with participants' behavioural preferences.
+- In brand-cued tastings, brand knowledge dramatically altered both expressed preferences and measured brain responses.
 
 ### What the research shows
 
-**Brain damage abolishes the brand effect.** Koenigs & Tranel, Social Cognitive and Affective Neuroscience, 2008[^ch19-14]. Patients with ventromedial prefrontal (VMPC) damage vs lesion and healthy comparison groups; blind and semi-blind tests. All groups preferred Pepsi blind. With brand information, comparison groups shifted toward Coke (the "Pepsi paradox"); VMPC patients kept preferring Pepsi. *Why it matters:* Shows brand effects depend on a particular brain system, not on taste alone.
+**Brain damage abolishes the brand effect.** Koenigs & Tranel, Social Cognitive and Affective Neuroscience, 2008[^ch19-17]. Patients with ventromedial prefrontal (VMPC) damage vs lesion and healthy comparison groups; blind and semi-blind tests. All groups preferred Pepsi blind. With brand information, comparison groups shifted toward Coke (the "Pepsi paradox"); VMPC patients kept preferring Pepsi. *Why it matters:* Shows brand effects depend on a particular brain system, not on taste alone.
 
-**Branding the brain.** Plassmann, Ramsøy & Milosavljevic, Journal of Consumer Psychology, 2012[^ch19-15]. Critical review of neuroscience research on brands. Reviews research applying neuroscience to brands, identifies critical issues in past work and how to address them. *Why it matters:* A balanced overview, including the field's limitations.
+**Branding the brain.** Plassmann, Ramsøy & Milosavljevic, Journal of Consumer Psychology, 2012[^ch19-19]. Critical review of neuroscience research on brands. Reviews research applying neuroscience to brands, identifies critical issues in past work and how to address them. *Why it matters:* A balanced overview, including the field's limitations.
 
 ### By the numbers
 
-- Patients with ventromedial prefrontal damage kept preferring Pepsi even when they could see the brands, unlike comparison groups[^ch19-14]
+- Patients with ventromedial prefrontal damage kept preferring Pepsi even when they could see the brands, unlike comparison groups[^ch19-17]
 
 ### It works best when
 
-- Brand information is available (semi-blind tests)[^ch19-14]
+- Brand information is available (semi-blind tests)[^ch19-17]
 
 ### It weakens or disappears when
 
-- The ventromedial prefrontal cortex is damaged[^ch19-14]
-- Taste tests are blind[^ch19-14]
+- The ventromedial prefrontal cortex is damaged[^ch19-17]
+- Taste tests are blind[^ch19-17]
+
+### Myth vs. reality
+
+- **Myth:** Seeing a brain region "light up" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire). **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.[^ch19-16]
 
 ### Where you'll see it
 
@@ -274,32 +298,33 @@ In a brain-scanning study people tasted the same wine labelled with different pr
 
 ### Why it happens
 
-Price creates expectations about quality, and expectations shape experience. Schmidt et al. (2017) found that the brain's valuation system, together with anterior prefrontal cortex, carries the effect of price cues on taste pleasantness.[^ch19-16][^ch19-17]
+Price creates expectations about quality, and expectations shape experience. Schmidt et al. (2017) found that the brain's valuation system, together with anterior prefrontal cortex, carries the effect of price cues on taste pleasantness.[^ch19-20][^ch19-21]
 
 ### The classic study
 
-Plassmann, O'Doherty, Shiv & Rangel, PNAS, 2008[^ch19-18]. Participants tasted wines in an fMRI scanner believing them to be different wines sold at different prices (in reality some were identical).
+Plassmann, O'Doherty, Shiv & Rangel, PNAS, 2008[^ch19-22]. Participants tasted wines in an fMRI scanner believing them to be different wines sold at different prices (in reality some were identical).
 
 - Increasing the stated price increased reported flavour pleasantness.
 - It also increased activity in medial orbitofrontal cortex, an area thought to encode experienced pleasantness.
 
 ### What the research shows
 
-**How price changes taste.** Schmidt, Skvortsova, Kullen, Weber & Plassmann, Scientific Reports, 2017[^ch19-16]. Identical wines with different price cues; multilevel mediation analysis. The brain's valuation system with anterior prefrontal cortex implemented the effect of price on taste pleasantness; sensitivity to monetary rewards moderated the effect. *Why it matters:* A conceptual replication that also explains who is most affected.
+**How price changes taste.** Schmidt, Skvortsova, Kullen, Weber & Plassmann, Scientific Reports, 2017[^ch19-20]. Identical wines with different price cues; multilevel mediation analysis. The brain's valuation system with anterior prefrontal cortex implemented the effect of price on taste pleasantness; sensitivity to monetary rewards moderated the effect. *Why it matters:* A conceptual replication that also explains who is most affected.
 
-**You get what you pay for.** Shiv, Carmon & Ariely, Journal of Marketing Research, 2005[^ch19-17]. Three experiments varying price paid. People who paid a discounted price for an energy drink solved fewer puzzles than those who paid the regular price; expectancies mediated the effect. *Why it matters:* Price can change real outcomes, not only pleasure.
+**You get what you pay for.** Shiv, Carmon & Ariely, Journal of Marketing Research, 2005[^ch19-21]. Three experiments varying price paid. People who paid a discounted price for an energy drink solved fewer puzzles than those who paid the regular price; expectancies mediated the effect. *Why it matters:* Price can change real outcomes, not only pleasure.
 
 ### By the numbers
 
-- Raising the stated price of a wine increased both reported pleasantness and medial orbitofrontal activity[^ch19-18]
+- Raising the stated price of a wine increased both reported pleasantness and medial orbitofrontal activity[^ch19-22]
 
 ### It works best when
 
-- People are more sensitive to monetary rewards[^ch19-16]
+- People are more sensitive to monetary rewards[^ch19-20]
 
 ### Myth vs. reality
 
-- **Myth:** Expensive wine really is better to everyone. **Reality:** The studies show expectations from price change experience; they do not show that pricier wine is objectively better.[^ch19-18]
+- **Myth:** Seeing a brain region "light up" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire). **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.[^ch19-16]
+- **Myth:** Expensive wine really is better to everyone. **Reality:** The studies show expectations from price change experience; they do not show that pricier wine is objectively better.[^ch19-22]
 
 ### Where you'll see it
 
@@ -336,41 +361,42 @@ In several studies, brain responses of a few dozen people to songs, ads, crowdfu
 
 ### Why it happens
 
-Knutson & Genevsky (2018) propose that affective components of choice, such as nucleus accumbens activity, generalise better across people than integrative components, so they forecast aggregate choice even when they are not the best predictors of individual choice.[^ch19-19]
+Knutson & Genevsky (2018) propose that affective components of choice, such as nucleus accumbens activity, generalise better across people than integrative components, so they forecast aggregate choice even when they are not the best predictors of individual choice.[^ch19-23]
 
 ### The classic study
 
-Berns & Moore, Journal of Consumer Psychology, 2012[^ch19-20]. Scanned a small group of adolescents listening to songs by largely unknown artists, then tracked the songs' sales for three years.
+Berns & Moore, Journal of Consumer Psychology, 2012[^ch19-24]. Scanned a small group of adolescents listening to songs by largely unknown artists, then tracked the songs' sales for three years.
 
 - Subjective likability ratings did not predict sales.
 - Ventral striatum activity correlated significantly with the number of units sold.
 
 ### What the research shows
 
-**Anti-smoking campaigns.** Falk, Berkman & Lieberman, Psychological Science, 2012[^ch19-21]. fMRI of smokers viewing three TV campaigns; outcome = change in call volume. Medial prefrontal activity predicted the population response; self-reports did not. *Why it matters:* Neural signals forecast a real population outcome.
+**Anti-smoking campaigns.** Falk, Berkman & Lieberman, Psychological Science, 2012[^ch19-25]. fMRI of smokers viewing three TV campaigns; outcome = change in call volume. Medial prefrontal activity predicted the population response; self-reports did not. *Why it matters:* Neural signals forecast a real population outcome.
 
-**TV ads and sales.** Venkatraman et al., Journal of Marketing Research, 2015[^ch19-22]. Six measurement methods compared against market-level advertising elasticities. fMRI measures explained the most variance in advertising elasticities beyond traditional measures; ventral striatum activity was the strongest predictor. *Why it matters:* The most direct marketing test: brain data added predictive value for ad sales response.
+**TV ads and sales.** Venkatraman et al., Journal of Marketing Research, 2015[^ch19-26]. Six measurement methods compared against market-level advertising elasticities. fMRI measures explained the most variance in advertising elasticities beyond traditional measures; ventral striatum activity was the strongest predictor. *Why it matters:* The most direct marketing test: brain data added predictive value for ad sales response.
 
-**Crowdfunding.** Genevsky, Yoon & Knutson, Journal of Neuroscience, 2017[^ch19-12]. fMRI (30 participants), replicated in a second study. Only NAcc activity forecast market funding outcomes weeks later; behavioural measures from the same sample did not. *Why it matters:* Brain data beat stated choices in forecasting the market.
+**Crowdfunding.** Genevsky, Yoon & Knutson, Journal of Neuroscience, 2017[^ch19-14]. fMRI (30 participants), replicated in a second study. Only NAcc activity forecast market funding outcomes weeks later; behavioural measures from the same sample did not. *Why it matters:* Brain data beat stated choices in forecasting the market.
 
-**YouTube views.** Tong et al., PNAS, 2020[^ch19-13]. fMRI; out-of-sample forecasts of YouTube view frequency and duration. Group NAcc (up) and AIns (down) activity at video onset forecast aggregate views and duration beyond conventional measures. *Why it matters:* Extends neuroforecasting to attention markets.
+**YouTube views.** Tong et al., PNAS, 2020[^ch19-15]. fMRI; out-of-sample forecasts of YouTube view frequency and duration. Group NAcc (up) and AIns (down) activity at video onset forecast aggregate views and duration beyond conventional measures. *Why it matters:* Extends neuroforecasting to attention markets.
 
 ### By the numbers
 
-- Song likability ratings did not predict sales, but ventral striatum activity did[^ch19-20]
-- Nucleus accumbens activity from 30 people forecast crowdfunding outcomes weeks later, while their stated choices did not[^ch19-12]
+- Song likability ratings did not predict sales, but ventral striatum activity did[^ch19-24]
+- Nucleus accumbens activity from 30 people forecast crowdfunding outcomes weeks later, while their stated choices did not[^ch19-14]
 
 ### It works best when
 
-- Signals reflect affective components such as nucleus accumbens activity[^ch19-19]
+- Signals reflect affective components such as nucleus accumbens activity[^ch19-23]
 
 ### It weakens or disappears when
 
-- Integrative choice signals (e.g. MPFC) predicted individual but not market choices[^ch19-12]
+- Integrative choice signals (e.g. MPFC) predicted individual but not market choices[^ch19-14]
 
 ### Myth vs. reality
 
-- **Myth:** Brain scans can tell you which product will be a hit. **Reality:** Evidence comes from a handful of small studies; neural signals added predictive power in some cases, not certainty.[^ch19-19]
+- **Myth:** Seeing a brain region "light up" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire). **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.[^ch19-16]
+- **Myth:** Brain scans can tell you which product will be a hit. **Reality:** Evidence comes from a handful of small studies; neural signals added predictive power in some cases, not certainty.[^ch19-23]
 
 ### Where you'll see it
 
@@ -404,11 +430,11 @@ Most people turn down a coin flip that could win £10 or lose £10. Brain scans 
 
 ### Why it happens
 
-Tom et al. (2007) found that the same reward-related areas that increased with potential gains decreased with potential losses, and that individual differences in this "neural loss aversion" predicted behavioural loss aversion. De Martino et al. (2010) proposed that the amygdala generates loss aversion by inhibiting potentially harmful actions.[^ch19-23][^ch19-24]
+Tom et al. (2007) found that the same reward-related areas that increased with potential gains decreased with potential losses, and that individual differences in this "neural loss aversion" predicted behavioural loss aversion. De Martino et al. (2010) proposed that the amygdala generates loss aversion by inhibiting potentially harmful actions.[^ch19-27][^ch19-28]
 
 ### The classic study
 
-Tom, Fox, Trepel & Poldrack, Science, 2007[^ch19-23]. Participants decided whether to accept 50/50 gambles offering a gain or a loss while in an fMRI scanner.
+Tom, Fox, Trepel & Poldrack, Science, 2007[^ch19-27]. Participants decided whether to accept 50/50 gambles offering a gain or a loss while in an fMRI scanner.
 
 - Many areas, including midbrain dopamine regions and their targets, increased activity as potential gains rose.
 - Potential losses were represented by decreasing activity in several of the same areas.
@@ -416,19 +442,25 @@ Tom, Fox, Trepel & Poldrack, Science, 2007[^ch19-23]. Participants decided wheth
 
 ### What the research shows
 
-**No amygdala, less loss aversion.** De Martino, Camerer & Adolphs, PNAS, 2010[^ch19-24]. Two rare individuals with bilateral amygdala lesions vs matched controls. Both patients responded normally to expected value and risk but showed a dramatic reduction in loss aversion. *Why it matters:* Suggests the amygdala is needed for loss aversion, though based on two people.
+**No amygdala, less loss aversion.** De Martino, Camerer & Adolphs, PNAS, 2010[^ch19-28]. Two rare individuals with bilateral amygdala lesions vs matched controls. Both patients responded normally to expected value and risk but showed a dramatic reduction in loss aversion. *Why it matters:* Suggests the amygdala is needed for loss aversion, though based on two people.
+
+**70 teams, one dataset.** Botvinik-Nezer et al., Nature, 2020[^ch19-29]. Many-analysts fMRI study with 70 independent research teams testing 9 ex-ante hypotheses. No two teams chose identical analysis workflows, resulting in sizeable variation in hypothesis-test conclusions despite correlated intermediate statistical maps, while meta-analytic aggregation across teams yielded consensus. *Why it matters:* A caution that brain findings on gains and losses can depend on how the data are analysed.
 
 ### By the numbers
 
-- Two people with amygdala damage showed a dramatic reduction in loss aversion while responding normally to expected value and risk[^ch19-24]
+- Two people with amygdala damage showed a dramatic reduction in loss aversion while responding normally to expected value and risk[^ch19-28]
 
 ### It works best when
 
-- Mixed 50/50 gambles with real gains and losses[^ch19-23]
+- Mixed 50/50 gambles with real gains and losses[^ch19-27]
 
 ### It weakens or disappears when
 
-- Amygdala is damaged (loss aversion much reduced)[^ch19-24]
+- Amygdala is damaged (loss aversion much reduced)[^ch19-28]
+
+### Myth vs. reality
+
+- **Myth:** Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing). **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.[^ch19-16]
 
 ### Where you'll see it
 
@@ -463,26 +495,32 @@ How do you choose between a snack, a gadget and cash? Brain-imaging studies find
 
 ### Why it happens
 
-To choose between different kinds of goods, the brain needs a shared scale. Chib et al. (2009) found a single area in vmPFC correlated with people's valuations of food, non-food consumables and monetary gambles, which they interpret as a common currency.[^ch19-25][^ch19-26]
+To choose between different kinds of goods, the brain needs a shared scale. Chib et al. (2009) found a single area in vmPFC correlated with people's valuations of food, non-food consumables and monetary gambles, which they interpret as a common currency.[^ch19-30][^ch19-31]
 
 ### The classic study
 
-Chib, Rangel, Shimojo & O'Doherty, Journal of Neuroscience, 2009[^ch19-25]. Participants made real purchasing decisions among food, non-food consumables and monetary gambles during fMRI.
+Chib, Rangel, Shimojo & O'Doherty, Journal of Neuroscience, 2009[^ch19-30]. Participants made real purchasing decisions among food, non-food consumables and monetary gambles during fMRI.
 
 - vmPFC activity correlated with participants' values for each category of good.
 - A single vmPFC area correlated with valuations for all categories, consistent with a "common currency".
 
 ### What the research shows
 
-**Mapping the value network.** Clithero & Rangel, Social Cognitive and Affective Neuroscience, 2014[^ch19-26]. Large meta-analysis of value computation. vmPFC, ventral striatum and posterior cingulate cortex were central to value computation across tasks, reward types and decision stages; there was a posterior-to-anterior gradient from concrete to abstract rewards. *Why it matters:* The common-currency idea holds across many studies, with some structure within it.
+**Mapping the value network.** Clithero & Rangel, Social Cognitive and Affective Neuroscience, 2014[^ch19-31]. Large meta-analysis of value computation. vmPFC, ventral striatum and posterior cingulate cortex were central to value computation across tasks, reward types and decision stages; there was a posterior-to-anterior gradient from concrete to abstract rewards. *Why it matters:* The common-currency idea holds across many studies, with some structure within it.
+
+**The valuation system.** Bartra, McGuire & Kable, NeuroImage, 2013[^ch19-32]. Quantitative coordinate-based meta-analysis of 206 published fMRI studies of subjective value. Ventromedial prefrontal cortex and anterior ventral striatum showed predominantly positive domain-general value signals across monetary and primary rewards, whereas anterior insula, dmPFC, dorsal striatum, and thalamus showed arousal/salience-like responses. *Why it matters:* A second, independent meta-analysis (details need full text).
 
 ### It works best when
 
-- Value is computed across reward modalities and decision stages[^ch19-26]
+- Value is computed across reward modalities and decision stages[^ch19-31]
 
 ### It weakens or disappears when
 
-- Abstract vs concrete rewards are represented along a gradient, not at one identical spot[^ch19-26]
+- Abstract vs concrete rewards are represented along a gradient, not at one identical spot[^ch19-31]
+
+### Myth vs. reality
+
+- **Myth:** Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing). **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.[^ch19-16]
 
 ### Where you'll see it
 
@@ -516,30 +554,38 @@ A brain-imaging study reported that activity in reward-related areas was highest
 
 ### Why it happens
 
-From memory (no abstract available): the proposal is that larger sets add potential value but also add cognitive cost, so the net value signal peaks at moderate sizes. Behaviourally, Chernev et al. (2015) found choice overload depends on set complexity, task difficulty, preference uncertainty and an effort-minimising goal.[^ch19-27]
+From memory (no abstract available): the proposal is that larger sets add potential value but also add cognitive cost, so the net value signal peaks at moderate sizes. Behaviourally, Chernev et al. (2015) found choice overload depends on set complexity, task difficulty, preference uncertainty and an effort-minimising goal.[^ch19-33]
+
+### The classic study
+
+Reutskaja, Lindner, Nagel, Andersen & Camerer, Nature Human Behaviour, 2018[^ch19-34]. fMRI study in which participants either actively chose from or passively browsed choice sets of 6, 12, or 24 items.
+
+- During active choice, striatum and anterior cingulate cortex activity followed an inverted U-shaped function, peaking for 12-item sets ('the right amount') relative to 6-item ('too small') and 24-item ('too large') sets.
+- During passive browsing, decision costs diminished and the inverted U-shaped neural pattern vanished.
 
 ### What the research shows
 
-**Too many options? Maybe not.** Scheibehenne, Greifeneder & Todd, Journal of Consumer Research, 2010[^ch19-28]. 63 conditions from 50 experiments (N = 5,036). The mean choice-overload effect was virtually zero, with considerable variance between studies; no sufficient conditions identified. *Why it matters:* Warns against assuming more choice always backfires.
+**Too many options? Maybe not.** Scheibehenne, Greifeneder & Todd, Journal of Consumer Research, 2010[^ch19-35]. 63 conditions from 50 experiments (N = 5,036). The mean choice-overload effect was virtually zero, with considerable variance between studies; no sufficient conditions identified. *Why it matters:* Warns against assuming more choice always backfires.
 
-**When it does happen.** Chernev, Böckenholt & Goodman, Journal of Consumer Psychology, 2015[^ch19-27]. 99 observations (N = 7,202). Four moderators — set complexity, task difficulty, preference uncertainty and an effort-minimising goal — reliably drive choice overload; with moderators included the overall effect was significant. *Why it matters:* Choice overload is real under specific conditions.
+**When it does happen.** Chernev, Böckenholt & Goodman, Journal of Consumer Psychology, 2015[^ch19-33]. 99 observations (N = 7,202). Four moderators — set complexity, task difficulty, preference uncertainty and an effort-minimising goal — reliably drive choice overload; with moderators included the overall effect was significant. *Why it matters:* Choice overload is real under specific conditions.
 
 ### By the numbers
 
-- A meta-analysis of 63 conditions from 50 experiments (N = 5,036) found a mean choice-overload effect of virtually zero[^ch19-28]
-- A later meta-analysis of 99 observations (N = 7,202) identified four moderators that reliably produce choice overload[^ch19-27]
+- A meta-analysis of 63 conditions from 50 experiments (N = 5,036) found a mean choice-overload effect of virtually zero[^ch19-35]
+- A later meta-analysis of 99 observations (N = 7,202) identified four moderators that reliably produce choice overload[^ch19-33]
 
 ### It works best when
 
-- Complex sets, difficult tasks, uncertain preferences and effort-minimising goals[^ch19-27]
+- Complex sets, difficult tasks, uncertain preferences and effort-minimising goals[^ch19-33]
 
 ### It weakens or disappears when
 
-- Across studies without these moderators, the average effect is near zero[^ch19-28]
+- Across studies without these moderators, the average effect is near zero[^ch19-35]
 
 ### Myth vs. reality
 
-- **Myth:** Neuroscience has found the ideal number of products to stock. **Reality:** Evidence comes from one fMRI study (details unverified), and behavioural meta-analyses show choice overload depends heavily on context.[^ch19-28]
+- **Myth:** Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing). **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.[^ch19-16]
+- **Myth:** Neuroscience has found the ideal number of products to stock. **Reality:** Evidence comes from one fMRI study (details unverified), and behavioural meta-analyses show choice overload depends heavily on context.[^ch19-35]
 
 ### Where you'll see it
 
@@ -573,40 +619,40 @@ On a slot machine, two cherries and a third just above the line pays the same as
 
 ### Why it happens
 
-Near-misses recruit striatal and insula circuitry that also responds to wins, which may signal 'you are getting close' even in a game of pure chance. The effect was stronger when players had personal control over the gamble.[^ch19-29]
+Near-misses recruit striatal and insula circuitry that also responds to wins, which may signal 'you are getting close' even in a game of pure chance. The effect was stronger when players had personal control over the gamble.[^ch19-36]
 
 ### The classic study
 
-Clark, Lawrence, Astley-Jones & Gray, Neuron, 2009[^ch19-29]. Luke Clark and colleagues had people play a simplified slot machine during brain scanning and rated how they felt after wins, near-misses and full misses.
+Clark, Lawrence, Astley-Jones & Gray, Neuron, 2009[^ch19-36]. Luke Clark and colleagues had people play a simplified slot machine during brain scanning and rated how they felt after wins, near-misses and full misses.
 
 - Near-misses were less pleasant than full misses but increased the desire to play, only when the player had control over arranging the gamble.
 - Near-misses recruited striatal and insula circuitry that also responded to wins; insula activity correlated with a measure of gambling propensity.
 
 ### What the research shows
 
-**Near-misses and persistence.** Kassinove & Schare, Psychology of Addictive Behaviors, 2001[^ch19-30]. Randomised factorial experiment. Near-misses increased persistence in play after wins stopped; a 30% near-miss rate produced the greatest persistence compared with 15% and 45%. A big early win had no significant effect. *Why it matters:* There is a 'sweet spot' frequency of near-misses.
+**Near-misses and persistence.** Kassinove & Schare, Psychology of Addictive Behaviors, 2001[^ch19-37]. Randomised factorial experiment. Near-misses increased persistence in play after wins stopped; a 30% near-miss rate produced the greatest persistence compared with 15% and 45%. A big early win had no significant effect. *Why it matters:* There is a 'sweet spot' frequency of near-misses.
 
-**Preregistered online replications.** Palmer, Ferrari & Clark, Psychology of Addictive Behaviors, 2024[^ch19-31]. Series of preregistered experiments. Near-misses increased motivation to continue, led to faster gambling and to larger bets compared with full misses; unexpectedly they were rated more positively. *Why it matters:* The effect holds in online gambling designs, not just old lab machines.
+**Preregistered online replications.** Palmer, Ferrari & Clark, Psychology of Addictive Behaviors, 2024[^ch19-38]. Series of preregistered experiments. Near-misses increased motivation to continue, led to faster gambling and to larger bets compared with full misses; unexpectedly they were rated more positively. *Why it matters:* The effect holds in online gambling designs, not just old lab machines.
 
-**Pathological gamblers' brains.** Habib & Dixon, Journal of the Experimental Analysis of Behavior, 2010[^ch19-32]. fMRI study. Near-misses activated win-related brain regions in pathological gamblers but loss-related regions in non-pathological gamblers. *Why it matters:* Near-misses may be especially potent for people with gambling problems.
+**Pathological gamblers' brains.** Habib & Dixon, Journal of the Experimental Analysis of Behavior, 2010[^ch19-39]. fMRI study. Near-misses activated win-related brain regions in pathological gamblers but loss-related regions in non-pathological gamblers. *Why it matters:* Near-misses may be especially potent for people with gambling problems.
 
 ### By the numbers
 
-- In an experiment with 180 students, a 30% near-miss rate produced the most persistent slot play[^ch19-30]
+- In an experiment with 180 students, a 30% near-miss rate produced the most persistent slot play[^ch19-37]
 
 ### It works best when
 
-- The player has personal control over arranging the gamble[^ch19-29]
-- Near-misses occur at a moderate rate (30% beat 15% and 45%)[^ch19-30]
-- Pathological gamblers[^ch19-32]
+- The player has personal control over arranging the gamble[^ch19-36]
+- Near-misses occur at a moderate rate (30% beat 15% and 45%)[^ch19-37]
+- Pathological gamblers[^ch19-39]
 
 ### It weakens or disappears when
 
-- Very frequent or very rare near-misses[^ch19-30]
+- Very frequent or very rare near-misses[^ch19-37]
 
 ### Myth vs. reality
 
-- **Myth:** A near-miss means a win is coming. **Reality:** Near-misses on slot machines are objectively equivalent to full misses; they are not reinforced with money.[^ch19-29]
+- **Myth:** A near-miss means a win is coming. **Reality:** Near-misses on slot machines are objectively equivalent to full misses; they are not reinforced with money.[^ch19-36]
 
 ### Where you'll see it
 
@@ -648,27 +694,33 @@ Brain-imaging studies find that social rewards, such as smiles, praise or "likes
 
 ### Why it happens
 
-The brain may use a shared "currency" to compare very different rewards. When people learned from social rewards (pictures of smiling or angry faces) or monetary rewards in otherwise identical tasks, the same areas of ventromedial prefrontal cortex tracked value and reward size, and the same striatal areas tracked prediction errors.[^ch19-33]
+The brain may use a shared "currency" to compare very different rewards. When people learned from social rewards (pictures of smiling or angry faces) or monetary rewards in otherwise identical tasks, the same areas of ventromedial prefrontal cortex tracked value and reward size, and the same striatal areas tracked prediction errors.[^ch19-40]
+
+### The classic study
+
+Keise Izuma, Daisuke Saito and Norihiro Sadato, Neuron, 2008[^ch19-41]. fMRI experiments with 19 participants involving monetary rewards and social rewards (acquiring a good reputation).
+
+- Acquiring a good social reputation robustly activated reward-related brain areas, notably the striatum, overlapping with regions activated by monetary rewards.
 
 ### What the research shows
 
-**Social and monetary reward learning overlap.** Lin, Adolphs & Rangel, Social Cognitive and Affective Neuroscience, 2012[^ch19-33] ‡. Two identical tasks with social or monetary rewards. Substantial overlap for all components of learning: common vmPFC areas for stimulus value and reward magnitude, and common striatal areas for prediction errors. *Why it matters:* Supports the idea of a shared reward currency for approval and money.
+**Social and monetary reward learning overlap.** Lin, Adolphs & Rangel, Social Cognitive and Affective Neuroscience, 2012[^ch19-40] ‡. Two identical tasks with social or monetary rewards. Substantial overlap for all components of learning: common vmPFC areas for stimulus value and reward magnitude, and common striatal areas for prediction errors. *Why it matters:* Supports the idea of a shared reward currency for approval and money.
 
-**Anticipating money vs approval.** Spreckelmeyer et al., Social Cognitive and Affective Neuroscience, 2009[^ch19-34] ‡. fMRI. Reward-system activation rose with reward level for both money and social approval. In men, money activated a wider mesolimbic network than social rewards; in women both activated identical regions. *Why it matters:* Approval is rewarding, but how much it matches money may differ between people.
+**Anticipating money vs approval.** Spreckelmeyer et al., Social Cognitive and Affective Neuroscience, 2009[^ch19-42] ‡. fMRI. Reward-system activation rose with reward level for both money and social approval. In men, money activated a wider mesolimbic network than social rewards; in women both activated identical regions. *Why it matters:* Approval is rewarding, but how much it matches money may differ between people.
 
-**The power of the like.** Sherman, Payton, Hernandez, Greenfield & Dapretto, Psychological Science, 2016[^ch19-35] ‡. fMRI. Adolescents were more likely to like photos shown with many likes; viewing photos with many likes engaged reward, social-cognition, imitation and attention regions. *Why it matters:* Shows the reward-and-conformity combination behind like counts.
+**The power of the like.** Sherman, Payton, Hernandez, Greenfield & Dapretto, Psychological Science, 2016[^ch19-43] ‡. fMRI. Adolescents were more likely to like photos shown with many likes; viewing photos with many likes engaged reward, social-cognition, imitation and attention regions. *Why it matters:* Shows the reward-and-conformity combination behind like counts.
 
 ### By the numbers
 
-- In an fMRI study of 16 men and 16 women, reward-system activation increased with reward level for both money and social approval[^ch19-34]
+- In an fMRI study of 16 men and 16 women, reward-system activation increased with reward level for both money and social approval[^ch19-42]
 
 ### It works best when
 
-- The approval is visible and quantified (many likes vs few)[^ch19-35]
+- The approval is visible and quantified (many likes vs few)[^ch19-43]
 
 ### It weakens or disappears when
 
-- In men, social reward engaged a narrower network than monetary reward[^ch19-34]
+- In men, social reward engaged a narrower network than monetary reward[^ch19-42]
 
 ### Myth vs. reality
 
@@ -714,31 +766,31 @@ When we find our opinion differs from everyone else's, brain regions involved in
 
 ### Why it happens
 
-One proposal is that the brain treats being out of step with the group like a mistake, using the same machinery that signals errors in learning. EEG evidence shows a conflict with a group opinion evokes a response resembling the "feedback-related negativity" linked to performance monitoring, followed by a later response reflecting the conforming adjustment.[^ch19-36]
+One proposal is that the brain treats being out of step with the group like a mistake, using the same machinery that signals errors in learning. EEG evidence shows a conflict with a group opinion evokes a response resembling the "feedback-related negativity" linked to performance monitoring, followed by a later response reflecting the conforming adjustment.[^ch19-44]
 
 ### What the research shows
 
-**Switching off conformity with TMS.** Klucharev, Munneke, Smidts & Fernández, Journal of Neuroscience, 2011[^ch19-37] ‡. Interventional experiment with sham and control-site stimulation. Transient downregulation of the posterior medial frontal cortex reduced both the extent and probability of conformal adjustments, compared with sham and a control site. *Why it matters:* The first evidence that this brain region plays a causal role in going along with the group.
+**Switching off conformity with TMS.** Klucharev, Munneke, Smidts & Fernández, Journal of Neuroscience, 2011[^ch19-45] ‡. Interventional experiment with sham and control-site stimulation. Transient downregulation of the posterior medial frontal cortex reduced both the extent and probability of conformal adjustments, compared with sham and a control site. *Why it matters:* The first evidence that this brain region plays a causal role in going along with the group.
 
-**Conflict signal in EEG.** Shestakova et al., Social Cognitive and Affective Neuroscience, 2013[^ch19-36] ‡. EEG (event-related potentials). A mismatch with group opinion triggered an error-like negative deflection peaking at 200 ms, followed by a later component (peaking at 380 ms) reflecting the conforming adjustment. *Why it matters:* The brain registers disagreement with the group within a fifth of a second.
+**Conflict signal in EEG.** Shestakova et al., Social Cognitive and Affective Neuroscience, 2013[^ch19-44] ‡. EEG (event-related potentials). A mismatch with group opinion triggered an error-like negative deflection peaking at 200 ms, followed by a later component (peaking at 380 ms) reflecting the conforming adjustment. *Why it matters:* The brain registers disagreement with the group within a fifth of a second.
 
-**Testing the learning hypothesis directly.** Levorsen, Ito, Suzuki & Izuma, Human Brain Mapping, 2021[^ch19-38] ‡. Univariate and multivoxel pattern analysis. Activation overlapped in pMFC, insula and striatum, but pattern analysis found no evidence of a shared mechanism: activation patterns for social conflict and prediction error were largely distinct. *Why it matters:* The tidy "conformity is just error-learning" story is not supported by a direct test.
+**Testing the learning hypothesis directly.** Levorsen, Ito, Suzuki & Izuma, Human Brain Mapping, 2021[^ch19-46] ‡. Univariate and multivoxel pattern analysis. Activation overlapped in pMFC, insula and striatum, but pattern analysis found no evidence of a shared mechanism: activation patterns for social conflict and prediction error were largely distinct. *Why it matters:* The tidy "conformity is just error-learning" story is not supported by a direct test.
 
 ### By the numbers
 
-- Conflict with a group opinion triggered an error-like brain response peaking at 200 ms, followed by a conformity-related response at 380 ms[^ch19-36]
+- Conflict with a group opinion triggered an error-like brain response peaking at 200 ms, followed by a conformity-related response at 380 ms[^ch19-44]
 
 ### It works best when
 
-- The posterior medial frontal cortex is functioning normally (downregulating it reduced conformity)[^ch19-37]
+- The posterior medial frontal cortex is functioning normally (downregulating it reduced conformity)[^ch19-45]
 
 ### It weakens or disappears when
 
-- Tested with multivoxel pattern analysis, social conflict and learning prediction-error signals were largely distinct[^ch19-38]
+- Tested with multivoxel pattern analysis, social conflict and learning prediction-error signals were largely distinct[^ch19-46]
 
 ### Myth vs. reality
 
-- **Myth:** Neuroscience has shown that conformity is the brain correcting an "error". **Reality:** Activation overlaps with error-learning regions, but a direct multivariate test found largely distinct patterns, so the shared-mechanism claim is unproven.[^ch19-38]
+- **Myth:** Neuroscience has shown that conformity is the brain correcting an "error". **Reality:** Activation overlaps with error-learning regions, but a direct multivariate test found largely distinct patterns, so the shared-mechanism claim is unproven.[^ch19-46]
 
 ### Where you'll see it
 
@@ -773,11 +825,11 @@ In 2004, researchers reported that brain areas linked to emotion and reward ligh
 
 ### Why it happens
 
-On the two-systems view, impatience comes from a reward system that reacts strongly to "now", competing with a deliberative system. On the rival view, one valuation network computes how much each option is worth to you, near or far, and impatience is just how steeply that value falls with delay.[^ch19-39][^ch19-40]
+On the two-systems view, impatience comes from a reward system that reacts strongly to "now", competing with a deliberative system. On the rival view, one valuation network computes how much each option is worth to you, near or far, and impatience is just how steeply that value falls with delay.[^ch19-47][^ch19-48]
 
 ### The classic study
 
-Samuel McClure, David Laibson, George Loewenstein and Jonathan Cohen, Science, 2004[^ch19-39]. Used fMRI while participants chose between monetary rewards available at different delays.
+Samuel McClure, David Laibson, George Loewenstein and Jonathan Cohen, Science, 2004[^ch19-47]. Used fMRI while participants chose between monetary rewards available at different delays.
 
 - Limbic areas linked to the midbrain dopamine system were preferentially activated by choices involving immediately available rewards.
 - Lateral prefrontal and posterior parietal cortex were engaged by all intertemporal choices regardless of delay.
@@ -785,23 +837,23 @@ Samuel McClure, David Laibson, George Loewenstein and Jonathan Cohen, Science, 2
 
 ### What the research shows
 
-**Juice now or juice later.** McClure, Ericson, Laibson, Loewenstein & Cohen, Journal of Neuroscience, 2007[^ch19-41]. Choices between small drinks delivered minutes apart. Extended the 2004 pattern to primary rewards: limbic activation was greater for choices involving an immediate reward, and relative activation predicted choice. *Why it matters:* Same team, same pattern with drinks instead of money.
+**Juice now or juice later.** McClure, Ericson, Laibson, Loewenstein & Cohen, Journal of Neuroscience, 2007[^ch19-49]. Choices between small drinks delivered minutes apart. Extended the 2004 pattern to primary rewards: limbic activation was greater for choices involving an immediate reward, and relative activation predicted choice. *Why it matters:* Same team, same pattern with drinks instead of money.
 
-**The challenge: a single valuation system.** Kable & Glimcher, Journal of Neurophysiology, 2010[^ch19-40]. Tests of the separate-systems hypothesis. Results were inconsistent with the separate-systems hypothesis: activity in ventral striatum, medial prefrontal and posterior cingulate cortex did not track whether an immediate reward was present, but correlated with the subjective value of both immediate and delayed rewards. Subjects did not necessarily show the predicted preference reversals. *Why it matters:* The tidy "impulsive brain vs rational brain" story is contested.
+**The challenge: a single valuation system.** Kable & Glimcher, Journal of Neurophysiology, 2010[^ch19-48]. Tests of the separate-systems hypothesis. Results were inconsistent with the separate-systems hypothesis: activity in ventral striatum, medial prefrontal and posterior cingulate cortex did not track whether an immediate reward was present, but correlated with the subjective value of both immediate and delayed rewards. Subjects did not necessarily show the predicted preference reversals. *Why it matters:* The tidy "impulsive brain vs rational brain" story is contested.
 
-**A common currency of value.** Peters & Büchel, Journal of Neuroscience, 2009[^ch19-42]. Comparison of valuation for delayed vs probabilistic rewards. Ventral striatum and orbitofrontal cortex coded subjective value regardless of whether rewards were delayed or risky, alongside some domain-specific regions. *Why it matters:* Supports a shared valuation network rather than a dedicated "now" system.
+**A common currency of value.** Peters & Büchel, Journal of Neuroscience, 2009[^ch19-50]. Comparison of valuation for delayed vs probabilistic rewards. Ventral striatum and orbitofrontal cortex coded subjective value regardless of whether rewards were delayed or risky, alongside some domain-specific regions. *Why it matters:* Supports a shared valuation network rather than a dedicated "now" system.
 
 ### It works best when
 
-- Comparing choices that include an immediate reward with choices between two delayed rewards (the McClure design)[^ch19-39][^ch19-41]
+- Comparing choices that include an immediate reward with choices between two delayed rewards (the McClure design)[^ch19-47][^ch19-49]
 
 ### It weakens or disappears when
 
-- Analyses that model each option's subjective value: reward-area activity tracks value for both immediate and delayed options[^ch19-40]
+- Analyses that model each option's subjective value: reward-area activity tracks value for both immediate and delayed options[^ch19-48]
 
 ### Myth vs. reality
 
-- **Myth:** Impulse buying is your "limbic brain" overpowering your "rational brain". **Reality:** The two-systems account is contested: other fMRI work found the same regions encode the value of both immediate and delayed rewards.[^ch19-40][^ch19-42]
+- **Myth:** Impulse buying is your "limbic brain" overpowering your "rational brain". **Reality:** The two-systems account is contested: other fMRI work found the same regions encode the value of both immediate and delayed rewards.[^ch19-48][^ch19-50]
 
 ### Where you'll see it
 
@@ -825,42 +877,50 @@ Samuel McClure, David Laibson, George Loewenstein and Jonathan Cohen, Science, 2
 [^ch19-1]: Damasio, A. R. (1996). The somatic marker hypothesis and the possible functions of the prefrontal cortex. Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences, 351(1346), 1413–1420. https://doi.org/10.1098/rstb.1996.0125
 [^ch19-2]: Bechara, A., Damasio, H., Tranel, D., & Damasio, A. R. (1997). Deciding Advantageously Before Knowing the Advantageous Strategy. Science, 275(5304), 1293–1295. https://doi.org/10.1126/science.275.5304.1293
 [^ch19-3]: Maia, T. V., & McClelland, J. L. (2004). A reexamination of the evidence for the somatic marker hypothesis: What participants really know in the Iowa gambling task. Proceedings of the National Academy of Sciences, 101(45), 16075–16080. https://doi.org/10.1073/pnas.0406666101
-[^ch19-4]: Wagenmakers, E.-J., Beek, T., Dijkhoff, L., Gronau, Q. F., Acosta, A., Adams, R. B., Albohn, D. N., Allard, E. S., Benning, S. D., Blouin-Hudon, E.-M., Bulnes, L. C., Caldwell, T. L., Calin-Jageman, R. J., Capaldi, C. A., Carfagno, N. S., Chasten, K. T., Cleeremans, A., Connell, L., DeCicco, J. M. ... Zwaan, R. A. (2016). Registered Replication Report. Perspectives on Psychological Science, 11(6), 917–928. https://doi.org/10.1177/1745691616674458
-[^ch19-5]: Coles, N. A., Larsen, J. T., & Lench, H. C. (2019). A meta-analysis of the facial feedback literature: Effects of facial feedback on emotional experience are small and variable. Psychological Bulletin, 145(6), 610–651. https://doi.org/10.1037/bul0000194
-[^ch19-6]: Schultz, W., Dayan, P., & Montague, P. R. (1997). A Neural Substrate of Prediction and Reward. Science, 275(5306), 1593–1599. https://doi.org/10.1126/science.275.5306.1593
-[^ch19-7]: Fouragnan, E., Retzler, C., & Philiastides, M. G. (2018). Separate neural representations of prediction error valence and surprise: Evidence from an fMRI meta‐analysis. Human Brain Mapping, 39(7), 2887–2906. https://doi.org/10.1002/hbm.24047
-[^ch19-8]: Sambrook, T. D., & Goslin, J. (2015). A neural reward prediction error revealed by a meta-analysis of ERPs using great grand averages. Psychological Bulletin, 141(1), 213–235. https://doi.org/10.1037/bul0000006
-[^ch19-9]: Rutledge, R. B., Skandali, N., Dayan, P., & Dolan, R. J. (2014). A computational and neural model of momentary subjective well-being. Proceedings of the National Academy of Sciences, 111(33), 12252–12257. https://doi.org/10.1073/pnas.1407535111
-[^ch19-10]: Schumacher, A., Goukens, C., Geyskens, K., & Nielsen, J. H. (2025). Revisiting surprise appeals: How surprise labeling curtails consumption. Journal of Consumer Psychology, 35(2), 238–259. https://doi.org/10.1002/jcpy.1419
-[^ch19-11]: Karmarkar, U. R., Shiv, B., & Knutson, B. (2015). Cost Conscious? The Neural and Behavioral Impact of Price Primacy on Decision Making. Journal of Marketing Research, 52(4), 467–481. https://doi.org/10.1509/jmr.13.0488
-[^ch19-12]: Genevsky, A., Yoon, C., & Knutson, B. (2017). When Brain Beats Behavior: Neuroforecasting Crowdfunding Outcomes. The Journal of Neuroscience, 37(36), 8625–8634. https://doi.org/10.1523/jneurosci.1633-16.2017
-[^ch19-13]: Tong, L. C., Acikalin, M. Y., Genevsky, A., Shiv, B., & Knutson, B. (2020). Brain activity forecasts video engagement in an internet attention market. Proceedings of the National Academy of Sciences, 117(12), 6936–6941. https://doi.org/10.1073/pnas.1905178117
-[^ch19-14]: Koenigs, M., & Tranel, D. (2008). Prefrontal cortex damage abolishes brand-cued changes in cola preference. Social Cognitive and Affective Neuroscience, 3(1), 1–6. https://doi.org/10.1093/scan/nsm032
-[^ch19-15]: Plassmann, H., Ramsøy, T. Z., & Milosavljevic, M. (2012). Branding the brain: A critical review and outlook. Journal of Consumer Psychology, 22(1), 18–36. https://doi.org/10.1016/j.jcps.2011.11.010
-[^ch19-16]: Schmidt, L., Skvortsova, V., Kullen, C., Weber, B., & Plassmann, H. (2017). How context alters value: The brain’s valuation and affective regulation system link price cues to experienced taste pleasantness. Scientific Reports, 7(1). https://doi.org/10.1038/s41598-017-08080-0
-[^ch19-17]: Shiv, B., Carmon, Z., & Ariely, D. (2005). Placebo Effects of Marketing Actions: Consumers May Get What They Pay For. Journal of Marketing Research, 42(4), 383–393. https://doi.org/10.1509/jmkr.2005.42.4.383
-[^ch19-18]: Plassmann, H., O'Doherty, J., Shiv, B., & Rangel, A. (2008). Marketing actions can modulate neural representations of experienced pleasantness. Proceedings of the National Academy of Sciences, 105(3), 1050–1054. https://doi.org/10.1073/pnas.0706929105
-[^ch19-19]: Knutson, B., & Genevsky, A. (2018). Neuroforecasting Aggregate Choice. Current Directions in Psychological Science, 27(2), 110–115. https://doi.org/10.1177/0963721417737877
-[^ch19-20]: Berns, G. S., & Moore, S. E. (2012). A neural predictor of cultural popularity. Journal of Consumer Psychology, 22(1), 154–160. https://doi.org/10.1016/j.jcps.2011.05.001
-[^ch19-21]: Falk, E. B., Berkman, E. T., & Lieberman, M. D. (2012). From Neural Responses to Population Behavior. Psychological Science, 23(5), 439–445. https://doi.org/10.1177/0956797611434964
-[^ch19-22]: Venkatraman, V., Dimoka, A., Pavlou, P. A., Vo, K., Hampton, W., Bollinger, B., Hershfield, H. E., Ishihara, M., & Winer, R. S. (2015). Predicting Advertising success beyond Traditional Measures: New Insights from Neurophysiological Methods and Market Response Modeling. Journal of Marketing Research, 52(4), 436–452. https://doi.org/10.1509/jmr.13.0593
-[^ch19-23]: Tom, S. M., Fox, C. R., Trepel, C., & Poldrack, R. A. (2007). The Neural Basis of Loss Aversion in Decision-Making Under Risk. Science, 315(5811), 515–518. https://doi.org/10.1126/science.1134239
-[^ch19-24]: De Martino, B., Camerer, C. F., & Adolphs, R. (2010). Amygdala damage eliminates monetary loss aversion. Proceedings of the National Academy of Sciences, 107(8), 3788–3792. https://doi.org/10.1073/pnas.0910230107
-[^ch19-25]: Chib, V. S., Rangel, A., Shimojo, S., & O'Doherty, J. P. (2009). Evidence for a Common Representation of Decision Values for Dissimilar Goods in Human Ventromedial Prefrontal Cortex. The Journal of Neuroscience, 29(39), 12315–12320. https://doi.org/10.1523/jneurosci.2575-09.2009
-[^ch19-26]: Clithero, J. A., & Rangel, A. (2014). Informatic parcellation of the network involved in the computation of subjective value. Social Cognitive and Affective Neuroscience, 9(9), 1289–1302. https://doi.org/10.1093/scan/nst106
-[^ch19-27]: Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta‐analysis. Journal of Consumer Psychology, 25(2), 333–358. https://doi.org/10.1016/j.jcps.2014.08.002
-[^ch19-28]: Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425. https://doi.org/10.1086/651235
-[^ch19-29]: Clark, L., Lawrence, A. J., Astley-Jones, F., & Gray, N. (2009). Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry. Neuron, 61(3), 481–490. https://doi.org/10.1016/j.neuron.2008.12.031
-[^ch19-30]: Kassinove, J. I., & Schare, M. L. (2001). Effects of the "near miss" and the "big win" on persistence at slot machine gambling. Psychology of Addictive Behaviors, 15(2), 155–158. https://doi.org/10.1037/0893-164x.15.2.155
-[^ch19-31]: Palmer, L., Ferrari, M. A., & Clark, L. (2024). The near-miss effect in online slot machine gambling: A series of conceptual replications. Psychology of Addictive Behaviors, 38(6), 716–727. https://doi.org/10.1037/adb0000999
-[^ch19-32]: Habib, R., & Dixon, M. R. (2010). NEUROBEHAVIORAL EVIDENCE FOR THE “NEAR‐MISS” EFFECT IN PATHOLOGICAL GAMBLERS. Journal of the Experimental Analysis of Behavior, 93(3), 313–328. https://doi.org/10.1901/jeab.2010.93-313
-[^ch19-33]: Lin, A., Adolphs, R., & Rangel, A. (2012). Social and monetary reward learning engage overlapping neural substrates. Social Cognitive and Affective Neuroscience, 7(3), 274–281. https://doi.org/10.1093/scan/nsr006
-[^ch19-34]: Spreckelmeyer, K. N., Krach, S., Kohls, G., Rademacher, L., Irmak, A., Konrad, K., Kircher, T., & Gründer, G. (2009). Anticipation of monetary and social reward differently activates mesolimbic brain structures in men and women. Social Cognitive and Affective Neuroscience, 4(2), 158–165. https://doi.org/10.1093/scan/nsn051
-[^ch19-35]: Sherman, L. E., Payton, A. A., Hernandez, L. M., Greenfield, P. M., & Dapretto, M. (2016). The Power of the <i>Like</i> in Adolescence: Effects of Peer Influence on Neural and Behavioral Responses to Social Media. Psychological Science, 27(7), 1027–1035. https://doi.org/10.1177/0956797616645673
-[^ch19-36]: Shestakova, A., Rieskamp, J., Tugin, S., Ossadtchi, A., Krutitskaya, J., & Klucharev, V. (2013). Electrophysiological precursors of social conformity. Social Cognitive and Affective Neuroscience, 8(7), 756–763. https://doi.org/10.1093/scan/nss064
-[^ch19-37]: Klucharev, V., Munneke, M. A. M., Smidts, A., & Fernández, G. (2011). Downregulation of the Posterior Medial Frontal Cortex Prevents Social Conformity. The Journal of Neuroscience, 31(33), 11934–11940. https://doi.org/10.1523/jneurosci.1869-11.2011
-[^ch19-38]: Levorsen, M., Ito, A., Suzuki, S., & Izuma, K. (2021). Testing the reinforcement learning hypothesis of social conformity. Human Brain Mapping, 42(5), 1328–1342. https://doi.org/10.1002/hbm.25296
-[^ch19-39]: McClure, S. M., Laibson, D. I., Loewenstein, G., & Cohen, J. D. (2004). Separate Neural Systems Value Immediate and Delayed Monetary Rewards. Science, 306(5695), 503–507. https://doi.org/10.1126/science.1100907
-[^ch19-40]: Kable, J. W., & Glimcher, P. W. (2010). An “As Soon As Possible” Effect in Human Intertemporal Decision Making: Behavioral Evidence and Neural Mechanisms. Journal of Neurophysiology, 103(5), 2513–2531. https://doi.org/10.1152/jn.00177.2009
-[^ch19-41]: McClure, S. M., Ericson, K. M., Laibson, D. I., Loewenstein, G., & Cohen, J. D. (2007). Time Discounting for Primary Rewards. The Journal of Neuroscience, 27(21), 5796–5804. https://doi.org/10.1523/jneurosci.4246-06.2007
-[^ch19-42]: Peters, J., & Büchel, C. (2009). Overlapping and Distinct Neural Systems Code for Subjective Value during Intertemporal and Risky Decision Making. The Journal of Neuroscience, 29(50), 15727–15734. https://doi.org/10.1523/jneurosci.3489-09.2009
+[^ch19-4]: Dunn, B. D., Dalgleish, T., & Lawrence, A. D. (2006). The somatic marker hypothesis: A critical evaluation. Neuroscience & Biobehavioral Reviews, 30(2), 239–271. https://doi.org/10.1016/j.neubiorev.2005.07.001
+[^ch19-5]: Wagenmakers, E.-J., Beek, T., Dijkhoff, L., Gronau, Q. F., Acosta, A., Adams, R. B., Albohn, D. N., Allard, E. S., Benning, S. D., Blouin-Hudon, E.-M., Bulnes, L. C., Caldwell, T. L., Calin-Jageman, R. J., Capaldi, C. A., Carfagno, N. S., Chasten, K. T., Cleeremans, A., Connell, L., DeCicco, J. M. ... Zwaan, R. A. (2016). Registered Replication Report. Perspectives on Psychological Science, 11(6), 917–928. https://doi.org/10.1177/1745691616674458
+[^ch19-6]: Coles, N. A., Larsen, J. T., & Lench, H. C. (2019). A meta-analysis of the facial feedback literature: Effects of facial feedback on emotional experience are small and variable. Psychological Bulletin, 145(6), 610–651. https://doi.org/10.1037/bul0000194
+[^ch19-7]: Schultz, W., Dayan, P., & Montague, P. R. (1997). A Neural Substrate of Prediction and Reward. Science, 275(5306), 1593–1599. https://doi.org/10.1126/science.275.5306.1593
+[^ch19-8]: Fouragnan, E., Retzler, C., & Philiastides, M. G. (2018). Separate neural representations of prediction error valence and surprise: Evidence from an fMRI meta‐analysis. Human Brain Mapping, 39(7), 2887–2906. https://doi.org/10.1002/hbm.24047
+[^ch19-9]: Sambrook, T. D., & Goslin, J. (2015). A neural reward prediction error revealed by a meta-analysis of ERPs using great grand averages. Psychological Bulletin, 141(1), 213–235. https://doi.org/10.1037/bul0000006
+[^ch19-10]: Rutledge, R. B., Skandali, N., Dayan, P., & Dolan, R. J. (2014). A computational and neural model of momentary subjective well-being. Proceedings of the National Academy of Sciences, 111(33), 12252–12257. https://doi.org/10.1073/pnas.1407535111
+[^ch19-11]: Schumacher, A., Goukens, C., Geyskens, K., & Nielsen, J. H. (2025). Revisiting surprise appeals: How surprise labeling curtails consumption. Journal of Consumer Psychology, 35(2), 238–259. https://doi.org/10.1002/jcpy.1419
+[^ch19-12]: Karmarkar, U. R., Shiv, B., & Knutson, B. (2015). Cost Conscious? The Neural and Behavioral Impact of Price Primacy on Decision Making. Journal of Marketing Research, 52(4), 467–481. https://doi.org/10.1509/jmr.13.0488
+[^ch19-13]: Knutson, B., Rick, S., Wimmer, G. E., Prelec, D., & Loewenstein, G. (2007). Neural Predictors of Purchases. Neuron, 53(1), 147–156. https://doi.org/10.1016/j.neuron.2006.11.010
+[^ch19-14]: Genevsky, A., Yoon, C., & Knutson, B. (2017). When Brain Beats Behavior: Neuroforecasting Crowdfunding Outcomes. The Journal of Neuroscience, 37(36), 8625–8634. https://doi.org/10.1523/jneurosci.1633-16.2017
+[^ch19-15]: Tong, L. C., Acikalin, M. Y., Genevsky, A., Shiv, B., & Knutson, B. (2020). Brain activity forecasts video engagement in an internet attention market. Proceedings of the National Academy of Sciences, 117(12), 6936–6941. https://doi.org/10.1073/pnas.1905178117
+[^ch19-16]: POLDRACK, R. (2006). Can cognitive processes be inferred from neuroimaging data?. Trends in Cognitive Sciences, 10(2), 59–63. https://doi.org/10.1016/j.tics.2005.12.004
+[^ch19-17]: Koenigs, M., & Tranel, D. (2008). Prefrontal cortex damage abolishes brand-cued changes in cola preference. Social Cognitive and Affective Neuroscience, 3(1), 1–6. https://doi.org/10.1093/scan/nsm032
+[^ch19-18]: McClure, S. M., Li, J., Tomlin, D., Cypert, K. S., Montague, L. M., & Montague, P. (2004). Neural Correlates of Behavioral Preference for Culturally Familiar Drinks. Neuron, 44(2), 379–387. https://doi.org/10.1016/j.neuron.2004.09.019
+[^ch19-19]: Plassmann, H., Ramsøy, T. Z., & Milosavljevic, M. (2012). Branding the brain: A critical review and outlook. Journal of Consumer Psychology, 22(1), 18–36. https://doi.org/10.1016/j.jcps.2011.11.010
+[^ch19-20]: Schmidt, L., Skvortsova, V., Kullen, C., Weber, B., & Plassmann, H. (2017). How context alters value: The brain’s valuation and affective regulation system link price cues to experienced taste pleasantness. Scientific Reports, 7(1). https://doi.org/10.1038/s41598-017-08080-0
+[^ch19-21]: Shiv, B., Carmon, Z., & Ariely, D. (2005). Placebo Effects of Marketing Actions: Consumers May Get What They Pay For. Journal of Marketing Research, 42(4), 383–393. https://doi.org/10.1509/jmkr.2005.42.4.383
+[^ch19-22]: Plassmann, H., O'Doherty, J., Shiv, B., & Rangel, A. (2008). Marketing actions can modulate neural representations of experienced pleasantness. Proceedings of the National Academy of Sciences, 105(3), 1050–1054. https://doi.org/10.1073/pnas.0706929105
+[^ch19-23]: Knutson, B., & Genevsky, A. (2018). Neuroforecasting Aggregate Choice. Current Directions in Psychological Science, 27(2), 110–115. https://doi.org/10.1177/0963721417737877
+[^ch19-24]: Berns, G. S., & Moore, S. E. (2012). A neural predictor of cultural popularity. Journal of Consumer Psychology, 22(1), 154–160. https://doi.org/10.1016/j.jcps.2011.05.001
+[^ch19-25]: Falk, E. B., Berkman, E. T., & Lieberman, M. D. (2012). From Neural Responses to Population Behavior. Psychological Science, 23(5), 439–445. https://doi.org/10.1177/0956797611434964
+[^ch19-26]: Venkatraman, V., Dimoka, A., Pavlou, P. A., Vo, K., Hampton, W., Bollinger, B., Hershfield, H. E., Ishihara, M., & Winer, R. S. (2015). Predicting Advertising success beyond Traditional Measures: New Insights from Neurophysiological Methods and Market Response Modeling. Journal of Marketing Research, 52(4), 436–452. https://doi.org/10.1509/jmr.13.0593
+[^ch19-27]: Tom, S. M., Fox, C. R., Trepel, C., & Poldrack, R. A. (2007). The Neural Basis of Loss Aversion in Decision-Making Under Risk. Science, 315(5811), 515–518. https://doi.org/10.1126/science.1134239
+[^ch19-28]: De Martino, B., Camerer, C. F., & Adolphs, R. (2010). Amygdala damage eliminates monetary loss aversion. Proceedings of the National Academy of Sciences, 107(8), 3788–3792. https://doi.org/10.1073/pnas.0910230107
+[^ch19-29]: Botvinik-Nezer, R., Holzmeister, F., Camerer, C. F., Dreber, A., Huber, J., Johannesson, M., Kirchler, M., Iwanir, R., Mumford, J. A., Adcock, R. A., Avesani, P., Baczkowski, B. M., Bajracharya, A., Bakst, L., Ball, S., Barilari, M., Bault, N., Beaton, D., Beitner, J., . . . Schonberg, T. (2020). Variability in the analysis of a single neuroimaging dataset by many teams. Nature, 582(7810), 84–88. https://doi.org/10.1038/s41586-020-2314-9
+[^ch19-30]: Chib, V. S., Rangel, A., Shimojo, S., & O'Doherty, J. P. (2009). Evidence for a Common Representation of Decision Values for Dissimilar Goods in Human Ventromedial Prefrontal Cortex. The Journal of Neuroscience, 29(39), 12315–12320. https://doi.org/10.1523/jneurosci.2575-09.2009
+[^ch19-31]: Clithero, J. A., & Rangel, A. (2014). Informatic parcellation of the network involved in the computation of subjective value. Social Cognitive and Affective Neuroscience, 9(9), 1289–1302. https://doi.org/10.1093/scan/nst106
+[^ch19-32]: Bartra, O., McGuire, J. T., & Kable, J. W. (2013). The valuation system: A coordinate-based meta-analysis of BOLD fMRI experiments examining neural correlates of subjective value. NeuroImage, 76, 412–427. https://doi.org/10.1016/j.neuroimage.2013.02.063
+[^ch19-33]: Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta‐analysis. Journal of Consumer Psychology, 25(2), 333–358. https://doi.org/10.1016/j.jcps.2014.08.002
+[^ch19-34]: Reutskaja, E., Lindner, A., Nagel, R., Andersen, R. A., & Camerer, C. F. (2018). Choice overload reduces neural signatures of choice set value in dorsal striatum and anterior cingulate cortex. Nature Human Behaviour, 2(12), 925–935. https://doi.org/10.1038/s41562-018-0440-2
+[^ch19-35]: Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425. https://doi.org/10.1086/651235
+[^ch19-36]: Clark, L., Lawrence, A. J., Astley-Jones, F., & Gray, N. (2009). Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry. Neuron, 61(3), 481–490. https://doi.org/10.1016/j.neuron.2008.12.031
+[^ch19-37]: Kassinove, J. I., & Schare, M. L. (2001). Effects of the "near miss" and the "big win" on persistence at slot machine gambling. Psychology of Addictive Behaviors, 15(2), 155–158. https://doi.org/10.1037/0893-164x.15.2.155
+[^ch19-38]: Palmer, L., Ferrari, M. A., & Clark, L. (2024). The near-miss effect in online slot machine gambling: A series of conceptual replications. Psychology of Addictive Behaviors, 38(6), 716–727. https://doi.org/10.1037/adb0000999
+[^ch19-39]: Habib, R., & Dixon, M. R. (2010). NEUROBEHAVIORAL EVIDENCE FOR THE “NEAR‐MISS” EFFECT IN PATHOLOGICAL GAMBLERS. Journal of the Experimental Analysis of Behavior, 93(3), 313–328. https://doi.org/10.1901/jeab.2010.93-313
+[^ch19-40]: Lin, A., Adolphs, R., & Rangel, A. (2012). Social and monetary reward learning engage overlapping neural substrates. Social Cognitive and Affective Neuroscience, 7(3), 274–281. https://doi.org/10.1093/scan/nsr006
+[^ch19-41]: Izuma, K., Saito, D. N., & Sadato, N. (2008). Processing of Social and Monetary Rewards in the Human Striatum. Neuron, 58(2), 284–294. https://doi.org/10.1016/j.neuron.2008.03.020
+[^ch19-42]: Spreckelmeyer, K. N., Krach, S., Kohls, G., Rademacher, L., Irmak, A., Konrad, K., Kircher, T., & Gründer, G. (2009). Anticipation of monetary and social reward differently activates mesolimbic brain structures in men and women. Social Cognitive and Affective Neuroscience, 4(2), 158–165. https://doi.org/10.1093/scan/nsn051
+[^ch19-43]: Sherman, L. E., Payton, A. A., Hernandez, L. M., Greenfield, P. M., & Dapretto, M. (2016). The Power of the <i>Like</i> in Adolescence: Effects of Peer Influence on Neural and Behavioral Responses to Social Media. Psychological Science, 27(7), 1027–1035. https://doi.org/10.1177/0956797616645673
+[^ch19-44]: Shestakova, A., Rieskamp, J., Tugin, S., Ossadtchi, A., Krutitskaya, J., & Klucharev, V. (2013). Electrophysiological precursors of social conformity. Social Cognitive and Affective Neuroscience, 8(7), 756–763. https://doi.org/10.1093/scan/nss064
+[^ch19-45]: Klucharev, V., Munneke, M. A. M., Smidts, A., & Fernández, G. (2011). Downregulation of the Posterior Medial Frontal Cortex Prevents Social Conformity. The Journal of Neuroscience, 31(33), 11934–11940. https://doi.org/10.1523/jneurosci.1869-11.2011
+[^ch19-46]: Levorsen, M., Ito, A., Suzuki, S., & Izuma, K. (2021). Testing the reinforcement learning hypothesis of social conformity. Human Brain Mapping, 42(5), 1328–1342. https://doi.org/10.1002/hbm.25296
+[^ch19-47]: McClure, S. M., Laibson, D. I., Loewenstein, G., & Cohen, J. D. (2004). Separate Neural Systems Value Immediate and Delayed Monetary Rewards. Science, 306(5695), 503–507. https://doi.org/10.1126/science.1100907
+[^ch19-48]: Kable, J. W., & Glimcher, P. W. (2010). An “As Soon As Possible” Effect in Human Intertemporal Decision Making: Behavioral Evidence and Neural Mechanisms. Journal of Neurophysiology, 103(5), 2513–2531. https://doi.org/10.1152/jn.00177.2009
+[^ch19-49]: McClure, S. M., Ericson, K. M., Laibson, D. I., Loewenstein, G., & Cohen, J. D. (2007). Time Discounting for Primary Rewards. The Journal of Neuroscience, 27(21), 5796–5804. https://doi.org/10.1523/jneurosci.4246-06.2007
+[^ch19-50]: Peters, J., & Büchel, C. (2009). Overlapping and Distinct Neural Systems Code for Subjective Value during Intertemporal and Risky Decision Making. The Journal of Neuroscience, 29(50), 15727–15734. https://doi.org/10.1523/jneurosci.3489-09.2009

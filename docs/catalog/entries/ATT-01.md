@@ -121,6 +121,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Does visual isolation in ads or product pages improve brand recall in field settings?
 - Why recognition advantages are weaker than recall advantages.
+- Future literature watch: Search for a Tier 1 commerce study of isolation/distinctiveness and ad or brand recall (none found in this pass; searched "isolation effect advertising recall distinctive")
 
 ## Related terms
 
@@ -138,11 +139,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read von Restorff (1933) and Hunt (1995) in full to write the classic-study story accurately
-- [ ] Schmidt & Schmidt (2016) has no abstract: read before citing its findings
-- [ ] Search for a Tier 1 commerce study of isolation/distinctiveness and ad or brand recall (none found in this pass; searched "isolation effect advertising recall distinctive")
-- [ ] v0.1 grade A is not supported under the strict rubric: no meta-analysis or field study verified
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

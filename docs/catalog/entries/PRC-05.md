@@ -146,10 +146,4 @@ We evaluate purchases using the prospect-theory value function, coding outcomes 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Li & Feldman (2025) full text: identify whether the 'beer on the beach' / transaction-utility problems replicated
-- [ ] Read Grewal, Monroe & Krishnan (1998) full text (no abstract) before using it
-- [ ] Read Thaler (1985) full text before quoting the beer-on-the-beach scenario
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

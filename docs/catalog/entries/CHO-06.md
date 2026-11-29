@@ -144,10 +144,4 @@ Attention is limited. When a cost isn't on the tag, many shoppers simply don't f
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Blake et al. (2021) for the size of the StubHub effects (abstract gives direction only)
-- [ ] Dertwinkel-Kalt, Köster & Sutter (2020, European Economic Review, 10.1016/j.euroecorev.2020.103593) is an online-shopping field experiment on price salience with no abstract available; read before citing
-- [ ] Confirm current drip-pricing regulations before print
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

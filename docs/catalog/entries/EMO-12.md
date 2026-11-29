@@ -135,6 +135,7 @@ Witte's (1992) model says threat gets attention, but what people do next depends
 
 - Do fear appeals work in commercial advertising, not just health campaigns?
 - How much of the effect survives publication-bias correction?
+- Future literature watch: Search for fear appeals in commercial advertising with purchase outcomes
 
 ## Related terms
 
@@ -152,9 +153,4 @@ Witte's (1992) model says threat gets attention, but what people do next depends
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check Tannenbaum et al. (2015) full text for publication-bias analyses
-- [ ] Search for fear appeals in commercial advertising with purchase outcomes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

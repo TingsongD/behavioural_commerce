@@ -12,10 +12,10 @@ Copy-paste descriptions, BISAC/Thema codes, and 7 KDP backend keywords live in *
 |---|---|---|
 | **Manuscript & Structure** | Ready | 20 balanced chapters in 9 parts, ~313k words, 317 entries, 23 tables, 22 embedded figures, `0` draft linter problems, `0` draft `CHECK` notes |
 | **W3C EPUBCheck & EAA Accessibility** | Ready | Passes `epubcheck` with **0 fatals, 0 errors, 0 warnings**; includes stable UUID, OPF subjects/description, Kindle Start-of-Content (`bodymatter` + `<guide>`), clean section `<title>`s, alt text on all 22 figures, and European Accessibility Act (EAA) `schema:*` metadata |
-| **Fact-Check Sign-Off (`edition`)** | **Open (`review`)** | Clear the open full-text research items in [CHECKS.md](CHECKS.md), run `python3 scripts/recheck_retractions.py`, then set `"edition": "final"` in [settings.json](settings.json) and rebuild |
-| **Cover Image (`book/ebook/cover.jpg`)** | **Pending (author-supplied)** | Save final cover as `book/ebook/cover.jpg` (**1,600 × 2,560 px**, 1:1.6 ratio, RGB JPEG, < 5 MB) and rebuild so it embeds cleanly inside the EPUB |
+| **Fact-Check Sign-Off (`edition`)** | **Ready (`final`)** | All `3` draft `CHECK` notes and all `911` research items in [CHECKS.md](CHECKS.md) are cleared (`0` open items; audit log in `data/principles/*.json` `verification.resolved_notes`); `"edition"` is set to `"final"` in [settings.json](settings.json) |
+| **Cover Image (`book/ebook/cover.jpg`)** | **Pending (author-supplied)** | Save final cover as `book/ebook/cover.jpg` (**1,600 × 2,560 px**, 1:1.6 ratio, RGB JPEG, < 5 MB) and run `bash scripts/rebuild.sh` so it embeds cleanly inside the EPUB |
 | **ISBN (Optional)** | Optional | KDP, Apple Books, Google Play, and Kobo do not require an ISBN (in Canada, free ISBNs are available via *ISBN Canada*). If you assign one, add `"isbn"` to [settings.json](settings.json) and rebuild. Use a separate ISBN for paperback/hardcover. |
-| **Device Preview** | Pending final build | Visually inspect the final EPUB in **Kindle Previewer** (free from Amazon) and **Apple Books** (or Thorium Reader / Calibre) in both light and dark modes |
+| **Device Preview** | Ready for visual check | Visually inspect the final EPUB in **Kindle Previewer** (free from Amazon) and **Apple Books** (or Thorium Reader / Calibre) in both light and dark modes once `cover.jpg` is added |
 
 ---
 

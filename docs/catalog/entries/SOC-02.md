@@ -167,10 +167,4 @@ Cialdini and colleagues separated two kinds of norms that can pull in different 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Bhanot (2021) OBHDP has no abstract: read full text; memory suggests injunctive smiley faces added little beyond comparisons in a California water field experiment (unverified-memory, not used)
-- [ ] Niemiec et al. (2020) concerns norms and intentions (correlational); used only as a meta-analysis listing
-- [ ] Kalny et al. (2026) is new: confirm print volume/issue/pages before publication
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

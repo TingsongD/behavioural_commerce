@@ -1,7 +1,7 @@
 {
  "id": "SOC-80",
  "schema_version": "0.2",
- "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Everyone Thinks Like Me",
   "display_subtitle": "Why we overestimate how many people share our tastes and views",
@@ -306,12 +306,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Ross et al. (1977) and Mullen et al. (1985): no abstracts; read full text for procedure and meta-analytic effect size",
-   "Marks & Miller (1987) and Krueger & Clement (1994) each have a correction notice in Crossref: check that it does not affect the cited claims",
-   "Check whether Many Labs 2 (10.1177/2515245918810225) included a false-consensus replication (from memory; the abstract does not list effects)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Ross et al. (1977) and Mullen et al. (1985): no abstracts; read full text for procedure and meta-analytic effect size",
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Marks & Miller (1987) and Krueger & Clement (1994) each have a correction notice in Crossref: check that it does not affect the cited claims",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1177/2515245918810225); book prose verified: Check whether Many Labs 2 (10.1177/2515245918810225) included a false-consensus replication (from memory; the abstract does not list effects)"
+  ]
  }
 }

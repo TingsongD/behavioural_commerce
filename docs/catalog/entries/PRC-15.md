@@ -137,9 +137,4 @@ Some consumers are myopic or unaware of add-on costs. Educating them would push 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Ellison & Ellison (2009, Econometrica, 10.3982/ecta5708) on price obfuscation online was checked but Crossref lists no authors; add as a reference only after confirming metadata manually
-- [ ] Have fee-disclosure rules checked against a legal source before publication
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

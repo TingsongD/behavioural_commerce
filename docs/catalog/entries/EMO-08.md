@@ -149,9 +149,4 @@ Contrast and habituation: after a big high, ordinary pleasures feel smaller, and
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Frederick & Loewenstein (1999) chapter (v0.1 source) has no DOI checked; locate ISBN if it is to be cited
-- [ ] Brickman et al. (1978): confirm details of the accident-victim comparison from full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

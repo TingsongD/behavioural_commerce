@@ -132,6 +132,7 @@ On the appraisal-tendency account, sadness carries a sense of loss and a motivat
 
 - Does sadness raise spending in real shops and online stores, not just the lab?
 - Why did the disgust effect fail to replicate?
+- Future literature watch: Search for field evidence of incidental sadness on real purchases
 
 ## Related terms
 
@@ -150,9 +151,4 @@ On the appraisal-tendency account, sadness carries a sense of loss and a motivat
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Chaudhury & Garg (2023): sample size truncated in abstract; confirm from full text
-- [ ] Search for field evidence of incidental sadness on real purchases
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

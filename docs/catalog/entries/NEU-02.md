@@ -25,13 +25,12 @@ Brand knowledge brings memories and associations that feed into how we value a p
 
 **McClure, Li, Tomlin, Cypert, Montague & Montague, Neuron, 2004** [doi:10.1016/j.neuron.2004.09.019](https://doi.org/10.1016/j.neuron.2004.09.019)
 
-**What they did:** UNVERIFIED (no abstract available): blind and branded cola taste tests during fMRI.
+**What they did:** Behavioural taste tests and fMRI experiments delivering Coca-Cola and Pepsi either anonymously or with brand cues.
 
 **What they found:**
 
-- UNVERIFIED: commonly reported as brand knowledge (especially for Coke) changing preferences and recruiting memory-related brain regions.
-
-Source check: ⚠️ *(unverified, not for publication)*
+- In anonymous tastings, ventromedial prefrontal cortex activity correlated consistently with participants' behavioural preferences.
+- In brand-cued tastings, brand knowledge dramatically altered both expressed preferences and measured brain responses.
 
 ## Key studies
 
@@ -71,7 +70,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 ## Myths and misconceptions
 
 - **Myth:** Seeing a brain region "light up" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire).  
-  **Reality:** This is reverse inference: most regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). Predicting behaviour from activity is a different, more defensible use. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004) ⚠️ *(unverified, not for publication)*
+  **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004)
 
 ## In everyday life
 
@@ -123,11 +122,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read McClure et al. (2004) full text: classic-study findings currently unverified-memory
-- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
-- [ ] Lesion study used small patient groups: confirm sample sizes from full text
-- [ ] Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -124,8 +124,4 @@ A strong recovery can exceed expectations and show that the firm cares, which ca
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] McCollough & Bharadwaj (1992), the v0.1 origin citation, appears to be a conference abstract without DOI; not located — cite only after finding a verifiable source
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

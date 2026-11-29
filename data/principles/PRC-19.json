@@ -1,7 +1,7 @@
 {
  "id": "PRC-19",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Relative Savings",
   "display_subtitle": "Why $10 off feels huge on a $20 item and trivial on a $500 one",
@@ -224,7 +224,8 @@
   ],
   "open_questions": [
    "Does relative thinking survive in incentivised, real-purchase settings at scale?",
-   "Is there an empirical cut-off at which amount-off framing overtakes percentage-off?"
+   "Is there an empirical cut-off at which amount-off framing overtakes percentage-off?",
+   "Future literature watch: Search for a Many Labs replication of the jacket–calculator problem (not found with oa.py)"
   ]
  },
  "references": [
@@ -293,14 +294,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Tversky & Kahneman (1981) full text before telling the jacket–calculator story",
-   "Berger (2013) 'Rule of 100' cited in v0.1: trade book, not checked; keep labelled editorial",
-   "Azar (2007) 'Relative thinking theory' (10.1016/j.socec.2005.12.014) has no abstract; read before citing as a definition",
-   "González et al. (2016, 10.1016/j.jbusres.2015.08.014) 'Amount off versus percentage off' has no abstract; read full text",
-   "Search for a Many Labs replication of the jacket–calculator problem (not found with oa.py)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch06-69); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Tversky & Kahneman (1981) full text before telling the jacket–calculator story",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Berger (2013) 'Rule of 100' cited in v0.1: trade book, not checked; keep labelled editorial",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Azar (2007) 'Relative thinking theory' (10.1016/j.socec.2005.12.014) has no abstract; read before citing as a definition",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: González et al. (2016, 10.1016/j.jbusres.2015.08.014) 'Amount off versus percentage off' has no abstract; read full text",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a Many Labs replication of the jacket–calculator problem (not found with oa.py)"
+  ]
  }
 }

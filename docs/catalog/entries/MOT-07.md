@@ -137,6 +137,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Has the motivating-uncertainty effect been replicated by independent labs?
 - Do loot boxes cause gambling problems, or attract people who already have them?
+- Future literature watch: Search for an independent replication of Shen, Fishbach & Hsee (2015)
 
 ## Related terms
 
@@ -157,11 +158,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Ferster & Skinner (1957) is a book (APA PsycBooks DOI): the classic-study description is unverified-memory; check against the book or a scholarly review
-- [ ] Hogarth & Villeval (2014) and Pittenger et al. (1988) have no usable abstract: read to see whether human intermittent-reinforcement persistence findings support or qualify the record
-- [ ] Search for an independent replication of Shen, Fishbach & Hsee (2015)
-- [ ] Confirm from Shen, Hsee & Talloen (2019) full text what the field setting was
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

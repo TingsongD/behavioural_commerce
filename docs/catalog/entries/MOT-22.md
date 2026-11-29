@@ -149,12 +149,4 @@ The proposed mechanism is attention. When something is scarce, it grabs our focu
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read O'Donnell et al. (2021) full text and its 2022 correction: which of the 20 studies replicated (including Shah et al. 2012 and Mani et al. 2013 paradigms, if included)
-- [ ] Shah, Mullainathan & Shafir (2019) self-replication has no abstract: read before citing
-- [ ] From memory (unverified): Shah et al. (2012) was among studies replicated in Camerer et al. (2018, Nature Human Behaviour, 10.1038/s41562-018-0399-z, metadata checked; abstract does not list the studies); check before citing
-- [ ] Mani et al. (2020, JACR) on payday is by the original authors; read to see how they reconcile it with Carvalho et al. (2016)
-- [ ] Triage listed O'Donnell et al. (2021) as a 'failed replication'; the verified abstract describes mixed results (some successes, some failures)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

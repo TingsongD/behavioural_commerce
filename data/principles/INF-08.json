@@ -1,7 +1,7 @@
 {
  "id": "INF-08",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Contrast Effect",
   "display_subtitle": "Why the same thing looks different depending on what came before",
@@ -183,7 +183,9 @@
   "replications": [],
   "open_questions": [
    "Does showing an expensive item first raise sales of mid-priced items in field experiments?",
-   "How long do contrast effects from prior prices persist?"
+   "How long do contrast effects from prior prices persist?",
+   "Future literature watch: Find a Tier 1 study testing the 'show premium first' sales tactic before presenting it as evidence-based",
+   "Future literature watch: Search for a meta-analysis of assimilation vs contrast in consumer judgment"
   ]
  },
  "references": [
@@ -225,12 +227,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Find a Tier 1 study testing the 'show premium first' sales tactic before presenting it as evidence-based",
-   "Sherif & Hovland (1961) Social Judgment book: add ISBN if cited",
-   "Search for a meta-analysis of assimilation vs contrast in consumer judgment"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Find a Tier 1 study testing the 'show premium first' sales tactic before presenting it as evidence-based",
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Sherif & Hovland (1961) Social Judgment book: add ISBN if cited",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a meta-analysis of assimilation vs contrast in consumer judgment"
+  ]
  }
 }

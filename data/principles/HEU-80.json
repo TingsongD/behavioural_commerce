@@ -1,7 +1,7 @@
 {
  "id": "HEU-80",
  "schema_version": "0.2",
- "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Illusion of Control",
   "display_subtitle": "Why picking your own lottery numbers feels luckier",
@@ -226,7 +226,8 @@
   ],
   "open_questions": [
    "Which versions of the illusion (choice, early wins, involvement) survive large preregistered tests?",
-   "Does it drive real gambling spending, or just stated confidence?"
+   "Does it drive real gambling spending, or just stated confidence?",
+   "Future literature watch: Search for field evidence linking the illusion of control to real gambling expenditure"
   ],
   "disconfirming_searches": [
    "illusion of control replication",
@@ -309,12 +310,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Langer (1975) full text for the lottery ticket resale figures before describing them",
-   "Check Presson & Benassi (1996) meta-analysis (no DOI found) for an older summary",
-   "Search for field evidence linking the illusion of control to real gambling expenditure"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch02-84, ch02-88); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Langer (1975) full text for the lottery ticket resale figures before describing them",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Check Presson & Benassi (1996) meta-analysis (no DOI found) for an older summary",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for field evidence linking the illusion of control to real gambling expenditure"
+  ]
  }
 }

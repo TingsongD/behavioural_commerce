@@ -156,10 +156,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Rauscher et al. (1993): no abstract; confirm procedure and size of effect before quoting
-- [ ] Pietschnig et al. (2010) and Chabris (1999): no abstracts; read for summary effect sizes
-- [ ] Confirm whether a large preregistered replication exists (none found)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

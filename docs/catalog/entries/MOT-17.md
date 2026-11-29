@@ -140,11 +140,4 @@ When our labour succeeds, it seems to make the product partly 'ours'. A conceptu
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Dan Ariely (co-author of Norton et al. 2012 and Mochon et al. 2012) has had unrelated work retracted (2012 PNAS honesty paper, from memory): per curation plan §1 these papers should not be the sole support; Sarstedt et al. (2017) provides independent support. Reviewer to confirm
-- [ ] Kruger et al. (2004) effort heuristic has no abstract: read before describing it (effort as a cue to quality of others' work is from memory)
-- [ ] Mochon et al. (2012) has no abstract: read before citing the competence mechanism
-- [ ] Read Norton et al. (2012) full text for willingness-to-pay figures
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

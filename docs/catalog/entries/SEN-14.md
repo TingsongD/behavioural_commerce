@@ -25,13 +25,12 @@ Learning-based models treat cue reactivity and craving as conditioned responses:
 
 **Killgore et al., NeuroImage, 2003** [doi:10.1016/s1053-8119(03)00191-5](https://doi.org/10.1016/s1053-8119(03)00191-5)
 
-**What they did:** fMRI study in which participants viewed images of high- versus low-calorie foods (per title).
+**What they did:** fMRI study of 13 healthy normal-weight adult women viewing colour photographs of high-calorie foods, low-calorie foods, and nonedible dining utensils.
 
 **What they found:**
 
-- UNVERIFIED (no abstract available): often reported as greater activation of reward-related cortical and limbic regions for high-calorie food images.
-
-Source check: ⚠️ *(unverified, not for publication)*
+- Both food categories activated bilateral amygdala and ventromedial prefrontal cortex.
+- High-calorie food images yielded significant activation in medial and dorsolateral prefrontal cortex, thalamus, hypothalamus, corpus callosum, and cerebellum.
 
 ## Key studies
 
@@ -45,21 +44,21 @@ Source check: ⚠️ *(unverified, not for publication)*
 - 📊 69 statistics, 45 reports, 3,292 participants
 - 📊 r = 0.33
 
-### Brain meta-analysis ⚠️ *(unverified, not for publication)*
+### Brain meta-analysis
 
 **van der Laan, de Ridder, Viergever & Smeets, NeuroImage, 2011** [doi:10.1016/j.neuroimage.2010.11.055](https://doi.org/10.1016/j.neuroimage.2010.11.055)
 
 - **Setting:** fMRI studies
 - **Design:** Meta-analysis (ALE) of neural responses to visual food cues
-- **Finding:** UNVERIFIED (no abstract available): meta-analysis of brain regions activated by viewing food images.
+- **Finding:** Across three ALE meta-analyses (17 food-vs-nonfood studies), the most concurrent activations were in bilateral posterior fusiform gyrus, left lateral OFC, and left middle insula, with moderate cross-study concurrence (at most 41% of experiments).
 
-### Children and adolescents ⚠️ *(unverified, not for publication)*
+### Children and adolescents
 
 **van Meer et al., NeuroImage, 2015** [doi:10.1016/j.neuroimage.2014.09.069](https://doi.org/10.1016/j.neuroimage.2014.09.069)
 
 - **Setting:** fMRI studies in youth
 - **Design:** ALE meta-analysis
-- **Finding:** UNVERIFIED (no abstract available): neural correlates of food viewing in children and adolescents.
+- **Finding:** ALE meta-analyses of youth (8 studies) versus adults (16 studies) found overlapping appetitive-network clusters (left lateral OFC, bilateral fusiform gyrus) and indications that youth may recruit cognitive-control areas less consistently.
 
 ## By the numbers
 
@@ -131,10 +130,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Killgore et al. (2003): no abstract; classic-study description is from memory and must be checked against the full text.
-- [ ] Read van der Laan et al. (2011) and van Meer et al. (2015) full texts (open access).
-- [ ] Section kept as Health: no Tier 1 commerce-setting study was checked; search for food-image effects on online food orders.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

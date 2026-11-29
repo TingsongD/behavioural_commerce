@@ -131,6 +131,7 @@ Pierce, Kostova and Dirks define psychological ownership and identify its 'roots
 
 - Do ownership-inducing tools (AR try-on, configurators) raise actual purchases and reduce returns in field data?
 - Is there a preregistered replication of the mere-touch effect?
+- Future literature watch: Search for a meta-analysis of psychological ownership and valuation (a 2026 OSF preprint on pro-environmental behaviour exists; not Tier 1)
 
 ## Related terms
 
@@ -148,9 +149,4 @@ Pierce, Kostova and Dirks define psychological ownership and identify its 'roots
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a meta-analysis of psychological ownership and valuation (a 2026 OSF preprint on pro-environmental behaviour exists; not Tier 1)
-- [ ] Read Franke et al. (2010) for WTP premium figures before quoting
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

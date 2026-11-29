@@ -148,10 +148,4 @@ Environmental psychology suggests surroundings trigger emotional reactions, such
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Kotler (1973) 'Atmospherics as a marketing tool' (Journal of Retailing) has no DOI found; confirm citation details by hand if the book names it as the origin.
-- [ ] Read the Roschk et al. (2017) full text (open access) for bias-correction results and exact effect sizes.
-- [ ] Turley & Milliman (2000) review (10.1016/s0148-2963(99)00010-7) and Donovan et al. (1994) (10.1016/0022-4359(94)90037-x) were verified as existing but have no abstract; not used as evidence.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

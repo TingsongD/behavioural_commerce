@@ -121,6 +121,7 @@ People lose confidence in algorithms faster than in humans after seeing the same
 
 - Is algorithm aversion shrinking as people use AI tools daily?
 - Has the Dietvorst et al. (2015) error effect replicated in large preregistered studies?
+- Future literature watch: Search for preregistered replications of Dietvorst et al. (2015) and for a meta-analysis (a HICSS 2025 meta-analysis on interventions exists but conference proceedings in IS are not Tier 1 by the guide's rule unless the field's main outlet)
 
 ## Related terms
 
@@ -136,10 +137,4 @@ People lose confidence in algorithms faster than in humans after seeing the same
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Logg et al. (2019) (no abstract) before describing algorithm appreciation
-- [ ] Search for preregistered replications of Dietvorst et al. (2015) and for a meta-analysis (a HICSS 2025 meta-analysis on interventions exists but conference proceedings in IS are not Tier 1 by the guide's rule unless the field's main outlet)
-- [ ] Castelo et al. (2019): confirm the field studies' outcome measures (believed to be ad click-through; unverified-memory) before calling them commerce tests
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

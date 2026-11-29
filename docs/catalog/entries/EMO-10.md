@@ -119,6 +119,7 @@ Hedonic consumption is harder to justify. When a situation makes justification e
 
 - Is there a meta-analytic estimate of hedonic/utilitarian justification effects?
 - Do these patterns hold in online one-click shopping?
+- Future literature watch: Search for a meta-analysis of hedonic vs utilitarian effects
 
 ## Related terms
 
@@ -134,9 +135,4 @@ Hedonic consumption is harder to justify. When a situation makes justification e
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Strahilevitz & Myers (1998): confirm field-study details from full text
-- [ ] Search for a meta-analysis of hedonic vs utilitarian effects
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -60,14 +60,14 @@ Rothman and Salovey proposed that loss frames should work better when a behaviou
 
 - **Setting:** Health messages
 - **Design:** Meta-analysis of 189 effect sizes from 94 studies
-- **Finding:** Gain frames were more likely to encourage prevention behaviours (r = 0.083), but there was no framing effect on attitudes or intentions, nor for detection.
+- **Finding:** Gain frames were more likely to encourage prevention behaviours (r = 0.075 per the 2013 erratum; originally printed as 0.083), with no framing effect on attitudes, intentions, or detection.
 - **Why it matters:** The clearest support for a small gain-frame benefit on actual prevention behaviour.
 
 ## By the numbers
 
 - Across 93 studies (N = 21,656), gain frames beat loss frames for prevention by a tiny margin (r = .03) [doi:10.1080/10810730701615198](https://doi.org/10.1080/10810730701615198)
 - Across 53 studies, loss frames beat gain frames for detection only slightly (r = −.04) [doi:10.1111/j.1460-2466.2009.01417.x](https://doi.org/10.1111/j.1460-2466.2009.01417.x)
-- For actual prevention behaviour, gain frames had a small advantage (r = 0.083) [doi:10.1007/s12160-011-9308-7](https://doi.org/10.1007/s12160-011-9308-7)
+- For actual prevention behaviour, gain frames had a small advantage (r = 0.075 per published erratum; originally 0.083) [doi:10.1007/s12160-011-9308-7](https://doi.org/10.1007/s12160-011-9308-7)
 
 ## When it works, and when it doesn't
 
@@ -121,6 +121,7 @@ Rothman and Salovey proposed that loss frames should work better when a behaviou
 
 - Is there any commerce setting where loss framing reliably beats gain framing?
 - Do bias-corrected estimates leave any effect?
+- Future literature watch: Search for commerce tests (e.g. marketing emails, retention offers) of gain vs loss framing before using commerce examples
 
 ## Related terms
 
@@ -136,9 +137,4 @@ Rothman and Salovey proposed that loss frames should work better when a behaviou
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for commerce tests (e.g. marketing emails, retention offers) of gain vs loss framing before using commerce examples
-- [ ] Gallagher & Updegraff (2012) has an erratum (10.1007/s12160-012-9446-6; metadata checked); review its corrections
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

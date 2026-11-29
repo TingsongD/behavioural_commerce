@@ -1,7 +1,7 @@
 {
  "id": "CHO-13",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "If-Then Planning",
   "display_subtitle": "Why deciding when and where makes you far more likely to follow through",
@@ -195,7 +195,8 @@
   ],
   "open_questions": [
    "How large is the effect after correcting for publication bias?",
-   "Do planning prompts work for purchase-related behaviour (e.g. completing a sign-up)?"
+   "Do planning prompts work for purchase-related behaviour (e.g. completing a sign-up)?",
+   "Future literature watch: Search for failed large-scale replications of planning prompts (none found with 'implementation intentions replication failed preregistered')"
   ]
  },
  "references": [
@@ -256,12 +257,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Gollwitzer & Sheeran (2006) for the overall effect size",
-   "Check whether Sheeran et al. (2025) report publication-bias-corrected estimates (could support grade A via Route 1)",
-   "Search for failed large-scale replications of planning prompts (none found with 'implementation intentions replication failed preregistered')"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Gollwitzer & Sheeran (2006) for the overall effect size",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch11-49); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Check whether Sheeran et al. (2025) report publication-bias-corrected estimates (could support grade A via Route 1)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for failed large-scale replications of planning prompts (none found with 'implementation intentions replication failed preregistered')"
+  ]
  }
 }

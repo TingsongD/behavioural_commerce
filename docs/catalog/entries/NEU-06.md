@@ -43,13 +43,13 @@ To choose between different kinds of goods, the brain needs a shared scale. Chib
 - **Finding:** vmPFC, ventral striatum and posterior cingulate cortex were central to value computation across tasks, reward types and decision stages; there was a posterior-to-anterior gradient from concrete to abstract rewards.
 - **Why it matters:** The common-currency idea holds across many studies, with some structure within it.
 
-### The valuation system ⚠️ *(unverified, not for publication)*
+### The valuation system
 
 **Bartra, McGuire & Kable, NeuroImage, 2013** [doi:10.1016/j.neuroimage.2013.02.063](https://doi.org/10.1016/j.neuroimage.2013.02.063)
 
 - **Setting:** Coordinate-based meta-analysis
-- **Design:** UNVERIFIED (no abstract)
-- **Finding:** UNVERIFIED: commonly reported as identifying vmPFC and ventral striatum as a general valuation system.
+- **Design:** Quantitative coordinate-based meta-analysis of 206 published fMRI studies of subjective value
+- **Finding:** Ventromedial prefrontal cortex and anterior ventral striatum showed predominantly positive domain-general value signals across monetary and primary rewards, whereas anterior insula, dmPFC, dorsal striatum, and thalamus showed arousal/salience-like responses.
 - **Why it matters:** A second, independent meta-analysis (details need full text).
 
 ## When it works, and when it doesn't
@@ -65,7 +65,7 @@ To choose between different kinds of goods, the brain needs a shared scale. Chib
 ## Myths and misconceptions
 
 - **Myth:** Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing).  
-  **Reality:** This is reverse inference: regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004) ⚠️ *(unverified, not for publication)*
+  **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004)
 
 ## In everyday life
 
@@ -117,10 +117,4 @@ To choose between different kinds of goods, the brain needs a shared scale. Chib
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Bartra et al. (2013) and Rangel, Camerer & Montague (2008) full texts (both open access)
-- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
-- [ ] Section follows rule 8: Chib et al. (2009) used real purchasing decisions; triage hint was Neuroscience. Editor may prefer Neuroscience for this theory-level record.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

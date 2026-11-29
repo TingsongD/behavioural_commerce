@@ -147,9 +147,4 @@ Tailored messages seem more relevant. A meta-analytic model found perceived rele
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Eckles et al. (2018) letter for specific arguments
-- [ ] Read Krebs et al. (2010) full text for computer-tailoring effect sizes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

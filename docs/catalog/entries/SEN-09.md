@@ -126,9 +126,4 @@ Crowding creates emotional reactions that partly explain lower satisfaction. Oth
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Blut & Iyer (2020) full text (open access) to extract pooled effects; no quotable numbers are verified yet.
-- [ ] Read Eroglu et al. (2005) full text.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

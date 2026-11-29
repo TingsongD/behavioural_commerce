@@ -143,11 +143,4 @@ Effort rises as the remaining distance to a goal shrinks (the goal-gradient). Fr
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Belli et al. (2022) meta-analysis full text (open access).
-- [ ] Taylor & Neslin (2005) (10.1016/j.jretai.2004.11.004) has no abstract; read before citing.
-- [ ] Sharp & Sharp (1997) (10.1016/s0167-8116(97)00022-0) has no abstract; often cited as finding weak loyalty effects; read before citing.
-- [ ] [audit 2026-11] Nunes & Drèze (2006) key_studies setting says "Field and lab", but the abstract does not say the studies were field studies; the grade route counts it as a field study. Confirm in the full text.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

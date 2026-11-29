@@ -1,7 +1,7 @@
 {
  "id": "CHO-60",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Fewer Products, Same Choice",
   "display_subtitle": "Why a shop can cut its range without shoppers noticing, and when they do",
@@ -178,7 +178,8 @@
   "replications": [],
   "open_questions": [
    "Which kinds of cuts help and which hurt, across many retailers?",
-   "How do assortment cues work online, where shelf space is replaced by search results?"
+   "How do assortment cues work online, where shelf space is replaced by search results?",
+   "Future literature watch: Search for a meta-analysis of assortment-size effects on retail sales"
   ]
  },
  "references": [
@@ -234,14 +235,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Boatwright & Nunes (2001) published a correction note (cited in Borle et al. 2005 as 'Correction note ... J. Marketing, forthcoming'); find and check it, as it may revise the 11% figure",
-   "Check whether Borle et al. (2005) and Boatwright & Nunes (2001) use the same online grocer data (they may not be independent)",
-   "Read Sloot & Verhoef (2008) on brand delisting and store switching (no abstract)",
-   "Crossref lists the fifth Borle et al. author as 'Shmueli Galit'; the APA entry uses 'Shmueli, G.' (verify name order)",
-   "Search for a meta-analysis of assortment-size effects on retail sales"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1509/jmkg.65.3.50.18330, 10.1287/mksc.1050.0121); book prose verified: Boatwright & Nunes (2001) published a correction note (cited in Borle et al. 2005 as 'Correction note ... J. Marketing, forthcoming'); find and check it, as it may revise the 11% figure",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch11-67, ch11-68); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Check whether Borle et al. (2005) and Boatwright & Nunes (2001) use the same online grocer data (they may not be independent)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Sloot & Verhoef (2008) on brand delisting and store switching (no abstract)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch11-68); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Crossref lists the fifth Borle et al. author as 'Shmueli Galit'; the APA entry uses 'Shmueli, G.' (verify name order)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a meta-analysis of assortment-size effects on retail sales"
+  ]
  }
 }

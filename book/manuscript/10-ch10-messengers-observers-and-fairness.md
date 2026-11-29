@@ -630,6 +630,8 @@ Gilovich, Medvec & Savitsky, Journal of Personality and Social Psychology, 2000[
 
 **Empathy neglect.** Epley, Savitsky & Gilovich, Journal of Personality and Social Psychology, 2002[^ch10-40]. Experiments. After a blunder, people overestimate how harshly they will be judged, because they neglect that observers can imagine being in their shoes and moderate their judgments. *Why it matters:* Others are kinder about your mistakes than you expect.
 
+**Social anxiety.** Brown & Stopa, Journal of Anxiety Disorders, 2007[^ch10-41]. Experiment. Participants performing a memory task under high social-evaluative conditions reported a stronger spotlight effect and more negative performance evaluations than under low social-evaluative conditions, while illusion-of-transparency levels did not differ between conditions.
+
 ### It works best when
 
 - Something about us is very salient to ourselves (vivid first-person experience)[^ch10-39]
@@ -677,34 +679,34 @@ The 'Hawthorne effect' is named after 1920s experiments at a factory near Chicag
 
 ### Why it happens
 
-When people know they are being watched or measured, they may try harder, behave more desirably or simply pay more attention to the behaviour in question. A systematic review found effects exist but that little can be known securely about their conditions, mechanisms or size.[^ch10-41]
+When people know they are being watched or measured, they may try harder, behave more desirably or simply pay more attention to the behaviour in question. A systematic review found effects exist but that little can be known securely about their conditions, mechanisms or size.[^ch10-42]
 
 ### The classic study
 
-Levitt & List, American Economic Journal: Applied Economics, 2011[^ch10-42]. Steven Levitt and John List located data from the first and most influential Hawthorne study, the Illumination Experiment, long thought destroyed, and analysed them formally for the first time.
+Levitt & List, American Economic Journal: Applied Economics, 2011[^ch10-43]. Steven Levitt and John List located data from the first and most influential Hawthorne study, the Illumination Experiment, long thought destroyed, and analysed them formally for the first time.
 
 - Existing descriptions of remarkable data patterns proved to be entirely fictional.
 - More subtle signs of possible Hawthorne effects were found, and a new way to test for them was proposed.
 
 ### What the research shows
 
-**Systematic review.** McCambridge, Witton & Elbourne, Journal of Clinical Epidemiology, 2014[^ch10-41]. Systematic review. Most studies reported some evidence of an effect of being studied, but methods were heterogeneous and biases likely; little can be known securely about conditions, mechanisms or magnitude. *Why it matters:* Being studied matters, but the 'Hawthorne effect' is not a precise, well-measured phenomenon.
+**Systematic review.** McCambridge, Witton & Elbourne, Journal of Clinical Epidemiology, 2014[^ch10-42]. Systematic review. Most studies reported some evidence of an effect of being studied, but methods were heterogeneous and biases likely; little can be known securely about conditions, mechanisms or magnitude. *Why it matters:* Being studied matters, but the 'Hawthorne effect' is not a precise, well-measured phenomenon.
 
-**Do baseline assessments bias trials?.** McCambridge, Butor-Bhavsar, Witton & Elbourne, PLoS ONE, 2011[^ch10-43]. Systematic review. Evidence that baseline research assessments themselves change behaviour was inconsistent, with sparse evidence of interactions with interventions. *Why it matters:* Even the narrower claim that being measured changes behaviour has inconsistent support.
+**Do baseline assessments bias trials?.** McCambridge, Butor-Bhavsar, Witton & Elbourne, PLoS ONE, 2011[^ch10-44]. Systematic review. Evidence that baseline research assessments themselves change behaviour was inconsistent, with sparse evidence of interactions with interventions. *Why it matters:* Even the narrower claim that being measured changes behaviour has inconsistent support.
 
 ### By the numbers
 
-- Analysis of the rediscovered Hawthorne illumination data found the famous dramatic patterns were 'entirely fictional'[^ch10-42]
+- Analysis of the rediscovered Hawthorne illumination data found the famous dramatic patterns were 'entirely fictional'[^ch10-43]
 
 ### It weakens or disappears when
 
-- When the original Hawthorne data are analysed formally, only subtle effects appear[^ch10-42]
-- Baseline assessments in applied trials showed inconsistent main effects[^ch10-43]
+- When the original Hawthorne data are analysed formally, only subtle effects appear[^ch10-43]
+- Baseline assessments in applied trials showed inconsistent main effects[^ch10-44]
 
 ### Myth vs. reality
 
-- **Myth:** At Hawthorne, productivity rose whatever the lighting, just because workers were watched. **Reality:** Levitt and List found that existing descriptions of remarkable data patterns were entirely fictional.[^ch10-42]
-- **Myth:** The Hawthorne effect is a well-measured, predictable effect. **Reality:** A systematic review concluded that little can be securely known about its conditions, mechanisms or magnitude.[^ch10-41]
+- **Myth:** At Hawthorne, productivity rose whatever the lighting, just because workers were watched. **Reality:** Levitt and List found that existing descriptions of remarkable data patterns were entirely fictional.[^ch10-43]
+- **Myth:** The Hawthorne effect is a well-measured, predictable effect. **Reality:** A systematic review concluded that little can be securely known about its conditions, mechanisms or magnitude.[^ch10-42]
 
 ### Where you'll see it
 
@@ -738,40 +740,40 @@ People clapping or shouting in groups put in less effort each than when alone. T
 
 ### Why it happens
 
-If no one can see what I contribute, and the outcome does not depend much on me, effort feels less worthwhile. Karau and Williams' Collective Effort Model explains loafing through expectancy-value logic: people work hard when they expect their effort to matter for outcomes they value.[^ch10-44]
+If no one can see what I contribute, and the outcome does not depend much on me, effort feels less worthwhile. Karau and Williams' Collective Effort Model explains loafing through expectancy-value logic: people work hard when they expect their effort to matter for outcomes they value.[^ch10-45]
 
 ### The classic study
 
-Latané, Williams & Harkins, Journal of Personality and Social Psychology, 1979[^ch10-45]. Bibb Latané, Kipling Williams and Stephen Harkins asked people to clap and shout as loudly as they could, alone or in groups.
+Latané, Williams & Harkins, Journal of Personality and Social Psychology, 1979[^ch10-46]. Bibb Latané, Kipling Williams and Stephen Harkins asked people to clap and shout as loudly as they could, alone or in groups.
 
 - People showed a sizable decrease in individual effort when performing in groups compared with alone.
 - The decrease came on top of losses due to poor coordination; the authors called it social loafing.
 
 ### What the research shows
 
-**78 studies.** Karau & Williams, Journal of Personality and Social Psychology, 1993[^ch10-44]. Meta-analysis. Social loafing is robust and generalises across tasks and populations. Evaluation potential, expectations of co-worker performance, task meaningfulness and culture had especially strong moderating effects. *Why it matters:* It is one of the most general findings about groups, and we know what reduces it.
+**78 studies.** Karau & Williams, Journal of Personality and Social Psychology, 1993[^ch10-45]. Meta-analysis. Social loafing is robust and generalises across tasks and populations. Evaluation potential, expectations of co-worker performance, task meaningfulness and culture had especially strong moderating effects. *Why it matters:* It is one of the most general findings about groups, and we know what reduces it.
 
-**Student group projects.** Aggarwal & O'Brien, Journal of Marketing Education, 2008[^ch10-46]. Survey study of project set-up factors. Social loafing increased with project scope and group size; multiple peer evaluations during the project reduced it. *Why it matters:* Smaller groups and regular peer feedback are practical fixes.
+**Student group projects.** Aggarwal & O'Brien, Journal of Marketing Education, 2008[^ch10-47]. Survey study of project set-up factors. Social loafing increased with project scope and group size; multiple peer evaluations during the project reduced it. *Why it matters:* Smaller groups and regular peer feedback are practical fixes.
 
 ### By the numbers
 
-- A meta-analysis of 78 studies found social loafing robust across tasks and populations[^ch10-44]
+- A meta-analysis of 78 studies found social loafing robust across tasks and populations[^ch10-45]
 
 ### It works best when
 
-- Individual contributions cannot be evaluated[^ch10-44]
-- The task feels meaningless[^ch10-44]
+- Individual contributions cannot be evaluated[^ch10-45]
+- The task feels meaningless[^ch10-45]
 
 ### It weakens or disappears when
 
-- Each person's contribution can be identified and evaluated[^ch10-44]
-- Groups are smaller and peers evaluate each other several times during a project[^ch10-46]
-- The task is meaningful[^ch10-44]
-- Culture: the effect varied with cultural background (details in full text)[^ch10-44]
+- Each person's contribution can be identified and evaluated[^ch10-45]
+- Groups are smaller and peers evaluate each other several times during a project[^ch10-47]
+- The task is meaningful[^ch10-45]
+- Culture: the effect varied with cultural background (details in full text)[^ch10-45]
 
 ### Myth vs. reality
 
-- **Myth:** Groups always work harder than individuals because of team spirit. **Reality:** On collective tasks, individuals generally put in less effort than when working alone, unless effort is identifiable or the task is meaningful.[^ch10-44]
+- **Myth:** Groups always work harder than individuals because of team spirit. **Reality:** On collective tasks, individuals generally put in less effort than when working alone, unless effort is identifiable or the task is meaningful.[^ch10-45]
 
 ### Where you'll see it
 
@@ -809,41 +811,41 @@ In classic experiments, people who believed others could also hear someone havin
 
 ### Why it happens
 
-When others are present, responsibility feels shared ('someone else will do it'), and people look to each other's calm reactions to judge whether help is needed. Darley and Latané found that personality measures did not predict helping; the presence of others did.[^ch10-47]
+When others are present, responsibility feels shared ('someone else will do it'), and people look to each other's calm reactions to judge whether help is needed. Darley and Latané found that personality measures did not predict helping; the presence of others did.[^ch10-48]
 
 ### The classic study
 
-Darley & Latane, Journal of Personality and Social Psychology, 1968[^ch10-47]. John Darley and Bibb Latané had participants overhear what seemed to be another participant having an epileptic seizure over an intercom. Participants believed they were alone, or that one or four others could also hear.
+Darley & Latane, Journal of Personality and Social Psychology, 1968[^ch10-48]. John Darley and Bibb Latané had participants overhear what seemed to be another participant having an epileptic seizure over an intercom. Participants believed they were alone, or that one or four others could also hear.
 
 - The presence of other bystanders reduced feelings of personal responsibility and slowed reporting of the emergency.
 - Personality and background measures generally did not predict helping.
 
 ### What the research shows
 
-**Meta-analysis, 1960s to 2010.** Fischer et al., Psychological Bulletin, 2011[^ch10-48]. Meta-analysis. Overall bystander effect g = -0.35. It was weaker when situations were dangerous, when a perpetrator was present, and when the costs of intervening were physical. *Why it matters:* The effect is real but moderate, and dangerous emergencies are an exception.
+**Meta-analysis, 1960s to 2010.** Fischer et al., Psychological Bulletin, 2011[^ch10-49]. Meta-analysis. Overall bystander effect g = -0.35. It was weaker when situations were dangerous, when a perpetrator was present, and when the costs of intervening were physical. *Why it matters:* The effect is real but moderate, and dangerous emergencies are an exception.
 
-**Real CCTV footage.** Philpot et al., American Psychologist, 2020[^ch10-49]. Systematic video analysis. In 9 of 10 public conflicts, at least one bystander, and typically several, did something to help; more bystanders meant a greater chance that someone intervened. *Why it matters:* Your chance of being helped in public is high, even if each individual is less likely to act.
+**Real CCTV footage.** Philpot et al., American Psychologist, 2020[^ch10-50]. Systematic video analysis. In 9 of 10 public conflicts, at least one bystander, and typically several, did something to help; more bystanders meant a greater chance that someone intervened. *Why it matters:* Your chance of being helped in public is high, even if each individual is less likely to act.
 
 ### By the numbers
 
-- Across 105 effect sizes, the bystander effect averaged g = -0.35[^ch10-48]
-- In 9 of 10 real public conflicts caught on camera, at least one bystander intervened[^ch10-49]
+- Across 105 effect sizes, the bystander effect averaged g = -0.35[^ch10-49]
+- In 9 of 10 real public conflicts caught on camera, at least one bystander intervened[^ch10-50]
 
 ### It works best when
 
-- The situation is not perceived as dangerous[^ch10-48]
-- No perpetrator is present[^ch10-48]
-- The costs of intervening are non-physical[^ch10-48]
+- The situation is not perceived as dangerous[^ch10-49]
+- No perpetrator is present[^ch10-49]
+- The costs of intervening are non-physical[^ch10-49]
 
 ### It weakens or disappears when
 
-- Dangerous emergencies, where bystanders can also provide physical support[^ch10-48]
-- Measured as 'will anyone help?' rather than 'will this individual help?': more bystanders raise the overall chance[^ch10-49]
+- Dangerous emergencies, where bystanders can also provide physical support[^ch10-49]
+- Measured as 'will anyone help?' rather than 'will this individual help?': more bystanders raise the overall chance[^ch10-50]
 
 ### Myth vs. reality
 
-- **Myth:** If something happens to you in a crowd, nobody will help. **Reality:** Real-world CCTV shows that in 9 of 10 public conflicts at least one bystander intervenes, and more bystanders make intervention more likely.[^ch10-49]
-- **Myth:** The bystander effect applies equally to every emergency. **Reality:** It is weaker in dangerous situations and when a perpetrator is present.[^ch10-48]
+- **Myth:** If something happens to you in a crowd, nobody will help. **Reality:** Real-world CCTV shows that in 9 of 10 public conflicts at least one bystander intervenes, and more bystanders make intervention more likely.[^ch10-50]
+- **Myth:** The bystander effect applies equally to every emergency. **Reality:** It is weaker in dangerous situations and when a perpetrator is present.[^ch10-49]
 
 ### Where you'll see it
 
@@ -880,21 +882,21 @@ If someone gives a speech they were told to give, we still tend to think it show
 
 ### Why it happens
 
-Gilbert and Malone identify four routes: we may not see the situational pressure, we may have unrealistic expectations of how people would behave in it, we may inflate how we categorise the behaviour, or we may start from a dispositional inference and fail to correct it fully.[^ch10-50]
+Gilbert and Malone identify four routes: we may not see the situational pressure, we may have unrealistic expectations of how people would behave in it, we may inflate how we categorise the behaviour, or we may start from a dispositional inference and fail to correct it fully.[^ch10-51]
 
 ### What the research shows
 
-**The correspondence bias.** Gilbert & Malone, Psychological Bulletin, 1995[^ch10-50]. Theoretical and empirical review. Describes the correspondence bias as one of the most fundamental phenomena in social psychology and sets out four mechanisms that produce distinct forms of it. *Why it matters:* Explains why the bias is so hard to avoid.
+**The correspondence bias.** Gilbert & Malone, Psychological Bulletin, 1995[^ch10-51]. Theoretical and empirical review. Describes the correspondence bias as one of the most fundamental phenomena in social psychology and sets out four mechanisms that produce distinct forms of it. *Why it matters:* Explains why the bias is so hard to avoid.
 
-**Not the same as the actor–observer effect.** Malle, Psychological Bulletin, 2006[^ch10-51]. Meta-analysis. The related claim that people explain their own behaviour by situations and others' by personality showed average effects near zero (d = -0.016 to d = 0.095). *Why it matters:* Over-reading character in others does not mean we always see ourselves as products of circumstance.
+**Not the same as the actor–observer effect.** Malle, Psychological Bulletin, 2006[^ch10-52]. Meta-analysis. The related claim that people explain their own behaviour by situations and others' by personality showed average effects near zero (d = -0.016 to d = 0.095). *Why it matters:* Over-reading character in others does not mean we always see ourselves as products of circumstance.
 
 ### By the numbers
 
-- A meta-analysis of 173 studies found essentially no general actor–observer asymmetry (average d from -0.016 to 0.095)[^ch10-51]
+- A meta-analysis of 173 studies found essentially no general actor–observer asymmetry (average d from -0.016 to 0.095)[^ch10-52]
 
 ### It works best when
 
-- Situational pressure is not visible to the observer (lack of awareness)[^ch10-50]
+- Situational pressure is not visible to the observer (lack of awareness)[^ch10-51]
 
 ### It weakens or disappears when
 
@@ -902,7 +904,7 @@ Gilbert and Malone identify four routes: we may not see the situational pressure
 
 ### Myth vs. reality
 
-- **Myth:** The fundamental attribution error means people always explain their own actions by situations and others' by personality. **Reality:** That is the actor–observer hypothesis, and a meta-analysis of 173 studies found no general asymmetry.[^ch10-51]
+- **Myth:** The fundamental attribution error means people always explain their own actions by situations and others' by personality. **Reality:** That is the actor–observer hypothesis, and a meta-analysis of 173 studies found no general asymmetry.[^ch10-52]
 
 ### Where you'll see it
 
@@ -939,40 +941,40 @@ In the ultimatum game, one person proposes how to split a sum and the other can 
 
 ### Why it happens
 
-Fehr and Schmidt showed that if some people care about equity, puzzling results such as rejected offers and costly punishment of free riders can be explained. Fehr and Gächter found that free riding triggers strong negative emotions, which make threats of punishment credible.[^ch10-52][^ch10-53]
+Fehr and Schmidt showed that if some people care about equity, puzzling results such as rejected offers and costly punishment of free riders can be explained. Fehr and Gächter found that free riding triggers strong negative emotions, which make threats of punishment credible.[^ch10-53][^ch10-54]
 
 ### The classic study
 
-Fehr & Schmidt, The Quarterly Journal of Economics, 1999[^ch10-52]. Ernst Fehr and Klaus Schmidt built a model in which some people dislike inequality, and used it to explain why people exploit bargaining power in competitive markets but not in bilateral bargaining, and why cooperation survives when free riders can be punished.
+Fehr & Schmidt, The Quarterly Journal of Economics, 1999[^ch10-53]. Ernst Fehr and Klaus Schmidt built a model in which some people dislike inequality, and used it to explain why people exploit bargaining power in competitive markets but not in bilateral bargaining, and why cooperation survives when free riders can be punished.
 
 - If some people care about equity, the puzzling evidence from markets, bargaining and cooperation games can be reconciled.
 - The economic environment determines whether fair or selfish types dominate behaviour.
 
 ### What the research shows
 
-**Ultimatum games worldwide.** Oosterbeek, Sloof & Van De Kuilen, Experimental Economics, 2004[^ch10-54]. Meta-analysis. Proposers offered on average 40% of the pie, and 16% of offers were rejected; rejection rates fell for larger pies and larger offers, and responder behaviour differed across regions. *Why it matters:* People reject 'free money' that feels unfair, in many countries.
+**Ultimatum games worldwide.** Oosterbeek, Sloof & Van De Kuilen, Experimental Economics, 2004[^ch10-55]. Meta-analysis. Proposers offered on average 40% of the pie, and 16% of offers were rejected; rejection rates fell for larger pies and larger offers, and responder behaviour differed across regions. *Why it matters:* People reject 'free money' that feels unfair, in many countries.
 
-**Paying to punish free riders.** Fehr & Gächter, American Economic Review, 2000[^ch10-53]. Experiment with and without costly punishment. Free riders were heavily punished even when punishment was costly; with a punishment option, almost complete cooperation was achieved and maintained. *Why it matters:* Fairness concerns can sustain cooperation without any formal enforcement.
+**Paying to punish free riders.** Fehr & Gächter, American Economic Review, 2000[^ch10-54]. Experiment with and without costly punishment. Free riders were heavily punished even when punishment was costly; with a punishment option, almost complete cooperation was achieved and maintained. *Why it matters:* Fairness concerns can sustain cooperation without any formal enforcement.
 
-**Survey of public goods experiments.** Chaudhuri, Experimental Economics, 2011[^ch10-55]. Selective review. Costly punishment, expressions of disapproval, advice and assortative matching can all sustain cooperation among conditional cooperators.
+**Survey of public goods experiments.** Chaudhuri, Experimental Economics, 2011[^ch10-56]. Selective review. Costly punishment, expressions of disapproval, advice and assortative matching can all sustain cooperation among conditional cooperators.
 
 ### By the numbers
 
-- Across 75 ultimatum-game results, proposers offered 40% of the pie on average and 16% of offers were rejected[^ch10-54]
+- Across 75 ultimatum-game results, proposers offered 40% of the pie on average and 16% of offers were rejected[^ch10-55]
 
 ### It works best when
 
-- Smaller stakes: rejection rates were lower for larger pies[^ch10-54]
-- Responders evaluate offers with the strategy method[^ch10-54]
+- Smaller stakes: rejection rates were lower for larger pies[^ch10-55]
+- Responders evaluate offers with the strategy method[^ch10-55]
 
 ### It weakens or disappears when
 
-- Larger offers and larger pies[^ch10-54]
-- Competitive markets, where fair types cannot change outcomes[^ch10-52]
+- Larger offers and larger pies[^ch10-55]
+- Competitive markets, where fair types cannot change outcomes[^ch10-53]
 
 ### Myth vs. reality
 
-- **Myth:** Economic experiments show people are purely selfish. **Reality:** Across 75 ultimatum-game results, 16% of offers were rejected even though rejecting meant getting nothing.[^ch10-54]
+- **Myth:** Economic experiments show people are purely selfish. **Reality:** Across 75 ultimatum-game results, 16% of offers were rejected even though rejecting meant getting nothing.[^ch10-55]
 
 ### Where you'll see it
 
@@ -1009,34 +1011,34 @@ In public goods experiments, a large share of people contribute more when they e
 
 ### Why it happens
 
-People dislike being the 'sucker' who pays while others free ride, and they treat others' behaviour as a cue to what is fair. Reviews show that conditional cooperators can sustain high contributions when free riders can be punished or disapproved of, but cooperation decays when they see others free ride.[^ch10-55]
+People dislike being the 'sucker' who pays while others free ride, and they treat others' behaviour as a cue to what is fair. Reviews show that conditional cooperators can sustain high contributions when free riders can be punished or disapproved of, but cooperation decays when they see others free ride.[^ch10-56]
 
 ### What the research shows
 
-**Survey of the literature.** Chaudhuri, Experimental Economics, 2011[^ch10-55]. Selective review. Many participants are conditional cooperators whose contributions track their beliefs about the average group contribution; punishment, disapproval, advice and assortative matching can sustain cooperation.
+**Survey of the literature.** Chaudhuri, Experimental Economics, 2011[^ch10-56]. Selective review. Many participants are conditional cooperators whose contributions track their beliefs about the average group contribution; punishment, disapproval, advice and assortative matching can sustain cooperation.
 
-**Public radio fundraising.** Shang & Croson, The Economic Journal, 2009[^ch10-56]. Randomised social-information treatments. Telling callers about a high previous contribution (90th to 95th percentile) raised contributions by 12% on average and up to 29% for first-time donors, without crowding out future giving. *Why it matters:* What others give shapes what we give, in real fundraising.
+**Public radio fundraising.** Shang & Croson, The Economic Journal, 2009[^ch10-57]. Randomised social-information treatments. Telling callers about a high previous contribution (90th to 95th percentile) raised contributions by 12% on average and up to 29% for first-time donors, without crowding out future giving. *Why it matters:* What others give shapes what we give, in real fundraising.
 
-**Limits of social information.** Croson & Shang, Economic Inquiry, 2013[^ch10-57]. Randomised field experiments. When the social information is too extreme, it stops influencing contributions. *Why it matters:* An implausible 'others gave this much' can backfire or be ignored.
+**Limits of social information.** Croson & Shang, Economic Inquiry, 2013[^ch10-58]. Randomised field experiments. When the social information is too extreme, it stops influencing contributions. *Why it matters:* An implausible 'others gave this much' can backfire or be ignored.
 
 ### By the numbers
 
-- Social information on a high previous gift raised public-radio donations by 12% on average[^ch10-56]
-- For first-time donors the increase was up to 29%[^ch10-56]
+- Social information on a high previous gift raised public-radio donations by 12% on average[^ch10-57]
+- For first-time donors the increase was up to 29%[^ch10-57]
 
 ### It works best when
 
-- The reference contribution is high but plausible (90th to 95th percentile)[^ch10-56]
-- First-time donors[^ch10-56]
-- Free riders can be punished or face disapproval[^ch10-55]
+- The reference contribution is high but plausible (90th to 95th percentile)[^ch10-57]
+- First-time donors[^ch10-57]
+- Free riders can be punished or face disapproval[^ch10-56]
 
 ### It weakens or disappears when
 
-- The social information is too extreme to be believable[^ch10-57]
+- The social information is too extreme to be believable[^ch10-58]
 
 ### Myth vs. reality
 
-- **Myth:** People are either selfish or generous, full stop. **Reality:** Many people's contributions depend on what they believe others contribute.[^ch10-55]
+- **Myth:** People are either selfish or generous, full stop. **Reality:** Many people's contributions depend on what they believe others contribute.[^ch10-56]
 
 ### Where you'll see it
 
@@ -1074,43 +1076,43 @@ Cause-related marketing links a company's donation to your purchase ('10p from e
 
 ### Why it happens
 
-Buying becomes partly an act of giving, which can feel good (economists call this 'warm glow') and ease guilt. In the meta-analysis, attitudinal effects hinge mostly on emotional attachment to the cause, and behaviour on emotional attachment and signals of sincerity (Schamp et al., 2023).[^ch10-58]
+Buying becomes partly an act of giving, which can feel good (economists call this 'warm glow') and ease guilt. In the meta-analysis, attitudinal effects hinge mostly on emotional attachment to the cause, and behaviour on emotional attachment and signals of sincerity (Schamp et al., 2023).[^ch10-59]
 
 ### The classic study
 
-P. Rajan Varadarajan and Anil Menon, Journal of Marketing, 1988[^ch10-59]. Outlined the concept of cause-related marketing, where it sits among non-profit marketing, promotion, philanthropy and CSR, and how both for-profit and non-profit organisations can benefit.
+P. Rajan Varadarajan and Anil Menon, Journal of Marketing, 1988[^ch10-60]. Outlined the concept of cause-related marketing, where it sits among non-profit marketing, promotion, philanthropy and CSR, and how both for-profit and non-profit organisations can benefit.
 
 - Defined cause-related marketing as a distinct marketing tool linking corporate giving and marketing strategy.
 
 ### What the research shows
 
-**The big meta-analysis.** Schamp, Heitmann, Bijmolt & Katzenstein, Journal of Marketing Research, 2023[^ch10-58]. Meta-analysis with multivariate meta-regression. Cause-related marketing had a moderate effect on attitudes (d = .458) and a weak effect on behaviour (d = .283), with high heterogeneity. Poor execution and communication of the donation appeal can even harm attitudes; the visual prominence of the donation was the most important single moderator for behaviour. *Why it matters:* The best summary of how well it works, and when it backfires.
+**The big meta-analysis.** Schamp, Heitmann, Bijmolt & Katzenstein, Journal of Marketing Research, 2023[^ch10-59]. Meta-analysis with multivariate meta-regression. Cause-related marketing had a moderate effect on attitudes (d = .458) and a weak effect on behaviour (d = .283), with high heterogeneity. Poor execution and communication of the donation appeal can even harm attitudes; the visual prominence of the donation was the most important single moderator for behaviour. *Why it matters:* The best summary of how well it works, and when it backfires.
 
-**Real supermarket sales.** Schamp, Heitmann, Peers & Leeflang, Journal of Marketing Research, 2024[^ch10-60]. Field analysis of retail sales. Promotions ran 11 weeks on average and donated 3.2% of price, yielding an average weekly sales lift of 4.9%. The impact could more than double for category leaders, brands priced below average, or categories with smaller assortments and less price dispersion. *Why it matters:* In real shops the effect is real but modest, and depends on being noticed.
+**Real supermarket sales.** Schamp, Heitmann, Peers & Leeflang, Journal of Marketing Research, 2024[^ch10-61]. Field analysis of retail sales. Promotions ran 11 weeks on average and donated 3.2% of price, yielding an average weekly sales lift of 4.9%. The impact could more than double for category leaders, brands priced below average, or categories with smaller assortments and less price dispersion. *Why it matters:* In real shops the effect is real but modest, and depends on being noticed.
 
-**The opera house ask.** Adena & Huck, European Economic Review, 2026[^ch10-61]. Two large field experiments with over 50,000 customers. A very pervasive donation ask briefly reduced ticket purchases by non-donors, but there was no effect on total revenue from tickets and donations in the short or long run. *Why it matters:* Asking customers to give at checkout is not free: pushy asks can briefly cost sales.
+**The opera house ask.** Adena & Huck, European Economic Review, 2026[^ch10-62]. Two large field experiments with over 50,000 customers. A very pervasive donation ask briefly reduced ticket purchases by non-donors, but there was no effect on total revenue from tickets and donations in the short or long run. *Why it matters:* Asking customers to give at checkout is not free: pushy asks can briefly cost sales.
 
 ### By the numbers
 
-- Meta-analysis of 237 studies: d = .458 on attitudes, d = .283 on behaviour[^ch10-58]
-- Across 63 real promotions, donating 3.2% of price lifted weekly sales by 4.9% on average[^ch10-60]
-- Two field experiments with over 50,000 opera customers found no effect on total revenue[^ch10-61]
+- Meta-analysis of 237 studies: d = .458 on attitudes, d = .283 on behaviour[^ch10-59]
+- Across 63 real promotions, donating 3.2% of price lifted weekly sales by 4.9% on average[^ch10-61]
+- Two field experiments with over 50,000 opera customers found no effect on total revenue[^ch10-62]
 
 ### It works best when
 
-- Consumers feel emotionally attached to the cause, and the offer signals sincerity[^ch10-58]
-- The donation is visually prominent[^ch10-58]
-- The brand is a category leader or priced below the category average; the category has a smaller assortment[^ch10-60]
+- Consumers feel emotionally attached to the cause, and the offer signals sincerity[^ch10-59]
+- The donation is visually prominent[^ch10-59]
+- The brand is a category leader or priced below the category average; the category has a smaller assortment[^ch10-61]
 
 ### It weakens or disappears when
 
-- The donation appeal is poorly executed or communicated (can harm attitudes)[^ch10-58]
-- Shoppers don't notice it at the point of sale or weren't already considering the brand[^ch10-60]
-- A very pervasive donation ask can briefly deter non-donors from buying[^ch10-61]
+- The donation appeal is poorly executed or communicated (can harm attitudes)[^ch10-59]
+- Shoppers don't notice it at the point of sale or weren't already considering the brand[^ch10-61]
+- A very pervasive donation ask can briefly deter non-donors from buying[^ch10-62]
 
 ### Myth vs. reality
 
-- **Myth:** Cause marketing dramatically boosts sales. **Reality:** In real retail data the average lift was 4.9% per week; the meta-analytic behavioural effect is weak (d = .283).[^ch10-60][^ch10-58]
+- **Myth:** Cause marketing dramatically boosts sales. **Reality:** In real retail data the average lift was 4.9% per week; the meta-analytic behavioural effect is weak (d = .283).[^ch10-61][^ch10-59]
 
 ### Where you'll see it
 
@@ -1180,24 +1182,25 @@ Vague or exaggerated donation claims can be misleading ('a portion of proceeds')
 [^ch10-38]: Northover, S. B., Pedersen, W. C., Cohen, A. B., & Andrews, P. W. (2017). Artificial surveillance cues do not increase generosity: two meta-analyses. Evolution and Human Behavior, 38(1), 144–153. https://doi.org/10.1016/j.evolhumbehav.2016.07.001
 [^ch10-39]: Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one's own actions and appearance. Journal of Personality and Social Psychology, 78(2), 211–222. https://doi.org/10.1037/0022-3514.78.2.211
 [^ch10-40]: Epley, N., Savitsky, K., & Gilovich, T. (2002). Empathy neglect: Reconciling the spotlight effect and the correspondence bias. Journal of Personality and Social Psychology, 83(2), 300–312. https://doi.org/10.1037/0022-3514.83.2.300
-[^ch10-41]: McCambridge, J., Witton, J., & Elbourne, D. R. (2014). Systematic review of the Hawthorne effect: New concepts are needed to study research participation effects. Journal of Clinical Epidemiology, 67(3), 267–277. https://doi.org/10.1016/j.jclinepi.2013.08.015
-[^ch10-42]: Levitt, S. D., & List, J. A. (2011). Was There Really a Hawthorne Effect at the Hawthorne Plant? An Analysis of the Original Illumination Experiments. American Economic Journal: Applied Economics, 3(1), 224–238. https://doi.org/10.1257/app.3.1.224
-[^ch10-43]: McCambridge, J., Butor-Bhavsar, K., Witton, J., & Elbourne, D. (2011). Can Research Assessments Themselves Cause Bias in Behaviour Change Trials? A Systematic Review of Evidence from Solomon 4-Group Studies. PLoS ONE, 6(10), e25223. https://doi.org/10.1371/journal.pone.0025223
-[^ch10-44]: Karau, S. J., & Williams, K. D. (1993). Social loafing: A meta-analytic review and theoretical integration. Journal of Personality and Social Psychology, 65(4), 681–706. https://doi.org/10.1037/0022-3514.65.4.681
-[^ch10-45]: Latané, B., Williams, K., & Harkins, S. (1979). Many hands make light the work: The causes and consequences of social loafing. Journal of Personality and Social Psychology, 37(6), 822–832. https://doi.org/10.1037/0022-3514.37.6.822
-[^ch10-46]: Aggarwal, P., & O'Brien, C. L. (2008). Social Loafing on Group Projects. Journal of Marketing Education, 30(3), 255–264. https://doi.org/10.1177/0273475308322283
-[^ch10-47]: Darley, J. M., & Latane, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology, 8(4, Pt.1), 377–383. https://doi.org/10.1037/h0025589
-[^ch10-48]: Fischer, P., Krueger, J. I., Greitemeyer, T., Vogrincic, C., Kastenmüller, A., Frey, D., Heene, M., Wicher, M., & Kainbacher, M. (2011). The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies. Psychological Bulletin, 137(4), 517–537. https://doi.org/10.1037/a0023304
-[^ch10-49]: Philpot, R., Liebst, L. S., Levine, M., Bernasco, W., & Lindegaard, M. R. (2020). Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts. American Psychologist, 75(1), 66–75. https://doi.org/10.1037/amp0000469
-[^ch10-50]: Gilbert, D. T., & Malone, P. S. (1995). The correspondence bias. Psychological Bulletin, 117(1), 21–38. https://doi.org/10.1037/0033-2909.117.1.21
-[^ch10-51]: Malle, B. F. (2006). The actor-observer asymmetry in attribution: A (surprising) meta-analysis. Psychological Bulletin, 132(6), 895–919. https://doi.org/10.1037/0033-2909.132.6.895
-[^ch10-52]: Fehr, E., & Schmidt, K. M. (1999). A Theory of Fairness, Competition, and Cooperation. The Quarterly Journal of Economics, 114(3), 817–868. https://doi.org/10.1162/003355399556151
-[^ch10-53]: Fehr, E., & Gächter, S. (2000). Cooperation and Punishment in Public Goods Experiments. American Economic Review, 90(4), 980–994. https://doi.org/10.1257/aer.90.4.980
-[^ch10-54]: Oosterbeek, H., Sloof, R., & Van De Kuilen, G. (2004). Cultural Differences in Ultimatum Game Experiments: Evidence from a Meta-Analysis. Experimental Economics, 7(2), 171–188. https://doi.org/10.1023/b:exec.0000026978.14316.74
-[^ch10-55]: Chaudhuri, A. (2011). Sustaining cooperation in laboratory public goods experiments: a selective survey of the literature. Experimental Economics, 14(1), 47–83. https://doi.org/10.1007/s10683-010-9257-1
-[^ch10-56]: Shang, J., & Croson, R. (2009). A Field Experiment in Charitable Contribution: The Impact of Social Information on the Voluntary Provision of Public Goods. The Economic Journal, 119(540), 1422–1439. https://doi.org/10.1111/j.1468-0297.2009.02267.x
-[^ch10-57]: Croson, R., & Shang, J. (2013). LIMITS OF THE EFFECT OF SOCIAL INFORMATION ON THE VOLUNTARY PROVISION OF PUBLIC GOODS: EVIDENCE FROM FIELD EXPERIMENTS. Economic Inquiry, 51(1), 473–477. https://doi.org/10.1111/j.1465-7295.2012.00468.x
-[^ch10-58]: Schamp, C., Heitmann, M., Bijmolt, T. H. A., & Katzenstein, R. (2023). The Effectiveness of Cause-Related Marketing: A Meta-Analysis on Consumer Responses. Journal of Marketing Research, 60(1), 189–215. https://doi.org/10.1177/00222437221109782
-[^ch10-59]: Varadarajan, P. R., & Menon, A. (1988). Cause-Related Marketing: A Coalignment of Marketing Strategy and Corporate Philanthropy. Journal of Marketing, 52(3), 58–74. https://doi.org/10.1177/002224298805200306
-[^ch10-60]: Schamp, C., Heitmann, M., Peers, Y., & Leeflang, P. S. H. (2024). Cause-Related Marketing as Sales Promotion. Journal of Marketing Research, 61(5), 955–974. https://doi.org/10.1177/00222437231200807
-[^ch10-61]: Adena, M., & Huck, S. (2026). The double-edged sword of facilitated giving: Field evidence on sales and donations. European Economic Review, 189, 105424. https://doi.org/10.1016/j.euroecorev.2026.105424
+[^ch10-41]: Brown, M. A., & Stopa, L. (2007). The spotlight effect and the illusion of transparency in social anxiety. Journal of Anxiety Disorders, 21(6), 804–819. https://doi.org/10.1016/j.janxdis.2006.11.006
+[^ch10-42]: McCambridge, J., Witton, J., & Elbourne, D. R. (2014). Systematic review of the Hawthorne effect: New concepts are needed to study research participation effects. Journal of Clinical Epidemiology, 67(3), 267–277. https://doi.org/10.1016/j.jclinepi.2013.08.015
+[^ch10-43]: Levitt, S. D., & List, J. A. (2011). Was There Really a Hawthorne Effect at the Hawthorne Plant? An Analysis of the Original Illumination Experiments. American Economic Journal: Applied Economics, 3(1), 224–238. https://doi.org/10.1257/app.3.1.224
+[^ch10-44]: McCambridge, J., Butor-Bhavsar, K., Witton, J., & Elbourne, D. (2011). Can Research Assessments Themselves Cause Bias in Behaviour Change Trials? A Systematic Review of Evidence from Solomon 4-Group Studies. PLoS ONE, 6(10), e25223. https://doi.org/10.1371/journal.pone.0025223
+[^ch10-45]: Karau, S. J., & Williams, K. D. (1993). Social loafing: A meta-analytic review and theoretical integration. Journal of Personality and Social Psychology, 65(4), 681–706. https://doi.org/10.1037/0022-3514.65.4.681
+[^ch10-46]: Latané, B., Williams, K., & Harkins, S. (1979). Many hands make light the work: The causes and consequences of social loafing. Journal of Personality and Social Psychology, 37(6), 822–832. https://doi.org/10.1037/0022-3514.37.6.822
+[^ch10-47]: Aggarwal, P., & O'Brien, C. L. (2008). Social Loafing on Group Projects. Journal of Marketing Education, 30(3), 255–264. https://doi.org/10.1177/0273475308322283
+[^ch10-48]: Darley, J. M., & Latane, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology, 8(4, Pt.1), 377–383. https://doi.org/10.1037/h0025589
+[^ch10-49]: Fischer, P., Krueger, J. I., Greitemeyer, T., Vogrincic, C., Kastenmüller, A., Frey, D., Heene, M., Wicher, M., & Kainbacher, M. (2011). The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies. Psychological Bulletin, 137(4), 517–537. https://doi.org/10.1037/a0023304
+[^ch10-50]: Philpot, R., Liebst, L. S., Levine, M., Bernasco, W., & Lindegaard, M. R. (2020). Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts. American Psychologist, 75(1), 66–75. https://doi.org/10.1037/amp0000469
+[^ch10-51]: Gilbert, D. T., & Malone, P. S. (1995). The correspondence bias. Psychological Bulletin, 117(1), 21–38. https://doi.org/10.1037/0033-2909.117.1.21
+[^ch10-52]: Malle, B. F. (2006). The actor-observer asymmetry in attribution: A (surprising) meta-analysis. Psychological Bulletin, 132(6), 895–919. https://doi.org/10.1037/0033-2909.132.6.895
+[^ch10-53]: Fehr, E., & Schmidt, K. M. (1999). A Theory of Fairness, Competition, and Cooperation. The Quarterly Journal of Economics, 114(3), 817–868. https://doi.org/10.1162/003355399556151
+[^ch10-54]: Fehr, E., & Gächter, S. (2000). Cooperation and Punishment in Public Goods Experiments. American Economic Review, 90(4), 980–994. https://doi.org/10.1257/aer.90.4.980
+[^ch10-55]: Oosterbeek, H., Sloof, R., & Van De Kuilen, G. (2004). Cultural Differences in Ultimatum Game Experiments: Evidence from a Meta-Analysis. Experimental Economics, 7(2), 171–188. https://doi.org/10.1023/b:exec.0000026978.14316.74
+[^ch10-56]: Chaudhuri, A. (2011). Sustaining cooperation in laboratory public goods experiments: a selective survey of the literature. Experimental Economics, 14(1), 47–83. https://doi.org/10.1007/s10683-010-9257-1
+[^ch10-57]: Shang, J., & Croson, R. (2009). A Field Experiment in Charitable Contribution: The Impact of Social Information on the Voluntary Provision of Public Goods. The Economic Journal, 119(540), 1422–1439. https://doi.org/10.1111/j.1468-0297.2009.02267.x
+[^ch10-58]: Croson, R., & Shang, J. (2013). LIMITS OF THE EFFECT OF SOCIAL INFORMATION ON THE VOLUNTARY PROVISION OF PUBLIC GOODS: EVIDENCE FROM FIELD EXPERIMENTS. Economic Inquiry, 51(1), 473–477. https://doi.org/10.1111/j.1465-7295.2012.00468.x
+[^ch10-59]: Schamp, C., Heitmann, M., Bijmolt, T. H. A., & Katzenstein, R. (2023). The Effectiveness of Cause-Related Marketing: A Meta-Analysis on Consumer Responses. Journal of Marketing Research, 60(1), 189–215. https://doi.org/10.1177/00222437221109782
+[^ch10-60]: Varadarajan, P. R., & Menon, A. (1988). Cause-Related Marketing: A Coalignment of Marketing Strategy and Corporate Philanthropy. Journal of Marketing, 52(3), 58–74. https://doi.org/10.1177/002224298805200306
+[^ch10-61]: Schamp, C., Heitmann, M., Peers, Y., & Leeflang, P. S. H. (2024). Cause-Related Marketing as Sales Promotion. Journal of Marketing Research, 61(5), 955–974. https://doi.org/10.1177/00222437231200807
+[^ch10-62]: Adena, M., & Huck, S. (2026). The double-edged sword of facilitated giving: Field evidence on sales and donations. European Economic Review, 189, 105424. https://doi.org/10.1016/j.euroecorev.2026.105424

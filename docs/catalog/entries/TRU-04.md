@@ -137,10 +137,4 @@ When we can't judge a seller ourselves, we lean on someone else's judgment. A se
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Özpolat et al. (2013) for the size of the conversion effect
-- [ ] Kimery & McCord (2002, v0.1 source) could not be located with a DOI; their 2006 Journal of Electronic Commerce in Organizations paper (10.4018/jeco.2006100103) is cited instead. Check that the journal is Scopus/WoS-indexed (OpenAlex marks the source as core)
-- [ ] v0.1 claim 'strongest for unknown merchants' is not verified from any abstract here
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

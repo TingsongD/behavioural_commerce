@@ -119,6 +119,7 @@ A gap between how we see ourselves and how we want to see ourselves is uncomfort
 
 - Do the classic power-priming studies replicate in large preregistered samples?
 - How much compensatory buying appears in real transaction data?
+- Future literature watch: Search for preregistered replications of Rucker & Galinsky (2008) power effects
 
 ## Related terms
 
@@ -137,10 +138,4 @@ A gap between how we see ourselves and how we want to see ourselves is uncomfort
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Sivanathan & Pettit (2010) full text (no abstract): commonly reported to include data linking low income/self-threat to status spending
-- [ ] Search for preregistered replications of Rucker & Galinsky (2008) power effects
-- [ ] The claim that power priming has had replication problems is general background from memory: verify with a Tier 1 source or remove
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

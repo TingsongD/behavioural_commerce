@@ -134,6 +134,7 @@ Game elements can make progress visible, give quick feedback and add social comp
 
 - Does gamification raise purchases or retention in randomised commerce field experiments?
 - Which specific game elements drive the effects?
+- Future literature watch: Search for a randomised field experiment of gamification on purchases or loyalty
 
 ## Related terms
 
@@ -155,11 +156,4 @@ Game elements can make progress visible, give quick feedback and add social comp
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Mazéas et al. (2022) full text: what did the publication-bias analyses show? If the effect survives correction, Route 1 to A may apply once a commerce field study is found
-- [ ] Nishi et al. (2024): the abstract's 'Findings' section is truncated; confirm the physical-activity result from the full text
-- [ ] Bai et al. (2020) and Tobon et al. (2020) have no abstract: read before citing
-- [ ] Search for a randomised field experiment of gamification on purchases or loyalty
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

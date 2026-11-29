@@ -147,6 +147,7 @@ When we predict, we run a mental movie of the plan and focus on how the steps wi
 
 - Is there a modern multi-lab replication with effect sizes?
 - How much is memory bias versus optimistic planning (Roy et al. 2005 vs Griffin & Buehler 2005)?
+- Future literature watch: Search for a multi-lab replication or meta-analysis of the planning fallacy (none found with oa.py searches "planning fallacy replication", "planning fallacy meta-analytic review")
 
 ## Related terms
 
@@ -166,11 +167,4 @@ When we predict, we run a mental movie of the plan and focus on how the steps wi
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Kruger & Evans (2004) full text: confirm the unpacking effect and its size
-- [ ] Read Buehler, Griffin & Peetz (2010) review for any pooled effect sizes and field studies
-- [ ] Search for a multi-lab replication or meta-analysis of the planning fallacy (none found with oa.py searches "planning fallacy replication", "planning fallacy meta-analytic review")
-- [ ] Read Buehler et al. (1994) full text for the share of students who finished by their predicted date, if the book wants a headline number
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

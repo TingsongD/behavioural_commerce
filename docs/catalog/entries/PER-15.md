@@ -131,9 +131,4 @@ Precise numbers are seen as more informative and scientific, which signals the a
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Locate Schindler & Yalch (2006) (v0.1 source) with oa.py resolve; not found in this session
-- [ ] Read Jerez-Fernandez et al. (2014) and Yalch & Elmore-Yalch (1984) full texts
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -122,8 +122,4 @@ Systematic processing takes effort, so people use it only when the task matters.
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Confirm from full text whether Chaiken & Maheswaran (1994) used a consumer product message; if so, section could move to Commerce & marketing
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

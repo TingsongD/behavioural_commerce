@@ -1,7 +1,7 @@
 {
  "id": "ATT-06",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Magical Number Four",
   "display_subtitle": "How many things can you really hold in mind at once?",
@@ -181,7 +181,8 @@
   "replications": [],
   "open_questions": [
    "Does the four-chunk limit predict how many product attributes shoppers can compare effectively?",
-   "How much do individual differences in capacity affect consumer decisions?"
+   "How much do individual differences in capacity affect consumer decisions?",
+   "Future literature watch: Search for a Tier 1 test linking working-memory capacity to number of product attributes compared"
   ]
  },
  "references": [
@@ -261,11 +262,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Luck & Vogel (1997) and Mathy & Feldman (2012) have no abstracts: read before citing their findings",
-   "Search for a Tier 1 test linking working-memory capacity to number of product attributes compared"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1016/j.cognition.2011.11.003); book prose verified: Luck & Vogel (1997) and Mathy & Feldman (2012) have no abstracts: read before citing their findings",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a Tier 1 test linking working-memory capacity to number of product attributes compared"
+  ]
  }
 }

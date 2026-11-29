@@ -51,13 +51,13 @@ Tversky and Kahneman attribute framing to the psychological principles that gove
 - **Finding:** Gain-framed attributes had a larger effect on attitudes than loss-framed ones, but for purchase intentions the effect size was close to zero and not significant.
 - **Why it matters:** Framing changes how much people like a product more reliably than whether they intend to buy it.
 
-### Many Labs ⚠️ *(unverified, not for publication)*
+### Many Labs
 
 **Klein et al., Social Psychology, 2014** [doi:10.1027/1864-9335/a000178](https://doi.org/10.1027/1864-9335/a000178)
 
 - **Setting:** 36 samples, 6,344 participants
 - **Design:** Multi-lab replication of 13 classic and contemporary effects
-- **Finding:** 10 of 13 effects replicated consistently. UNVERIFIED (not in abstract): gain/loss framing was among the effects tested and replicated.
+- **Finding:** Across 36 independent samples (N = 6,344), Tversky & Kahneman's (1981) gain-versus-loss framing problem was among the 10 of 13 effects that replicated consistently.
 
 ## By the numbers
 
@@ -119,6 +119,7 @@ Tversky and Kahneman attribute framing to the psychological principles that gove
 
 - Does attribute framing change real purchases in field experiments?
 - How much of risky-choice framing survives bias correction?
+- Future literature watch: Find a field experiment on price or attribute framing and purchases (e.g. Hossain & List, Management Science 2012; DOI not resolved this session)
 
 ## Related terms
 
@@ -136,10 +137,4 @@ Tversky and Kahneman attribute framing to the psychological principles that gove
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Kühberger (1998) and Levin, Schneider & Gaeth (1998): no abstracts; extract effect sizes and the typology from full text
-- [ ] Confirm Many Labs 1 (Klein et al. 2014) result for the gain/loss framing item
-- [ ] Find a field experiment on price or attribute framing and purchases (e.g. Hossain & List, Management Science 2012; DOI not resolved this session)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

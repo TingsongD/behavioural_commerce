@@ -121,6 +121,8 @@ Perception works by comparison. Hartzmark and Shue show the effect is an error o
 
 - Does showing an expensive item first raise sales of mid-priced items in field experiments?
 - How long do contrast effects from prior prices persist?
+- Future literature watch: Find a Tier 1 study testing the 'show premium first' sales tactic before presenting it as evidence-based
+- Future literature watch: Search for a meta-analysis of assimilation vs contrast in consumer judgment
 
 ## Related terms
 
@@ -135,10 +137,4 @@ Perception works by comparison. Hartzmark and Shue show the effect is an error o
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Find a Tier 1 study testing the 'show premium first' sales tactic before presenting it as evidence-based
-- [ ] Sherif & Hovland (1961) Social Judgment book: add ISBN if cited
-- [ ] Search for a meta-analysis of assimilation vs contrast in consumer judgment
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

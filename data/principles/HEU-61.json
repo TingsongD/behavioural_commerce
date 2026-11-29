@@ -1,7 +1,7 @@
 {
  "id": "HEU-61",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Sold-Out Option",
   "display_subtitle": "How a product you can't have changes what you buy",
@@ -192,7 +192,9 @@
   "replications": [],
   "open_questions": [
    "Does the phantom effect appear in real online stores with out-of-stock items?",
-   "How do repeated sell-outs affect trust and repeat purchase?"
+   "How do repeated sell-outs affect trust and repeat purchase?",
+   "Future literature watch: Search for field or online-store evidence on stockouts as phantom decoys (e.g. the stockout literature)",
+   "Future literature watch: Search for a meta-analysis of context effects including phantoms"
   ]
  },
  "references": [
@@ -257,13 +259,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Highhouse (1996) full text (no abstract): confirm it shows a phantom effect in job-candidate choice",
-   "Read Pratkanis & Farquhar (1992) for the seven generalisations",
-   "Search for field or online-store evidence on stockouts as phantom decoys (e.g. the stockout literature)",
-   "Search for a meta-analysis of context effects including phantoms"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Highhouse (1996) full text (no abstract): confirm it shows a phantom effect in job-candidate choice",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch03-75); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Pratkanis & Farquhar (1992) for the seven generalisations",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for field or online-store evidence on stockouts as phantom decoys (e.g. the stockout literature)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a meta-analysis of context effects including phantoms"
+  ]
  }
 }

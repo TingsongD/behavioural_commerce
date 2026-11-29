@@ -184,13 +184,4 @@ Cialdini, Reno and Kallgren (1990) argued that norms only steer behaviour when p
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Scheibehenne, Jamil & Wagenmakers (2016) full text: their pooled conclusion about towel reuse is unverified (memory: moderate evidence for a descriptive-norm effect across seven studies); also read Carlsson et al. (2017) critique and the authors' reply (10.1177/0956797617724426, not checked)
-- [ ] Allcott (2011) has no abstract in the tool: the often-quoted ~2% Opower saving is unverified-memory and not used
-- [ ] Abrahamse & Steg (2013) has no abstract: extract effect sizes for social-norm feedback from full text (OA)
-- [ ] Goldstein et al. (2008) full text needed for reuse rates by condition (memory: ~44% vs ~35%; unverified, not used)
-- [ ] Bohner & Schlüter (2014) has a correction notice (10.1371/journal.pone.0106606): check its content
-- [ ] Commerce-section assignment rests on Melnyk et al. (2022), Richter et al. (2018) supermarket study and the hotel studies; section_hint was 'Public policy & prosocial'
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

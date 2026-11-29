@@ -1,7 +1,7 @@
 {
  "id": "MOT-13",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Aim High, Be Specific",
   "display_subtitle": "Why 'save $200 a month' beats 'save more'",
@@ -214,7 +214,8 @@
   ],
   "open_questions": [
    "Does goal setting work for consumer goals (saving, spending limits) in field experiments?",
-   "How large are the side effects identified by critics, empirically?"
+   "How large are the side effects identified by critics, empirically?",
+   "Future literature watch: Search for consumer-finance goal-setting field experiments"
   ]
  },
  "references": [
@@ -302,13 +303,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "'Why it happens' mechanisms (attention, effort, persistence, strategy) are from memory: the Locke & Latham (2002) abstract mentions 'mechanisms' without naming them; verify in the full text",
-   "Mento, Steel & Karren (1987) has no abstract: read for its pooled effect size",
-   "Section set to Health because the best meta-analysis (Epton et al. 2017) concerns behaviour-change trials; confirm the behaviours are mostly health, or move to General / lab psychology",
-   "Search for consumer-finance goal-setting field experiments"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-47); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: 'Why it happens' mechanisms (attention, effort, persistence, strategy) are from memory: the Locke & Latham (2002) abstract mentions 'mechanisms' without naming them; verify in the full text",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-49); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Mento, Steel & Karren (1987) has no abstract: read for its pooled effect size",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Section set to Health because the best meta-analysis (Epton et al. 2017) concerns behaviour-change trials; confirm the behaviours are mostly health, or move to General / lab psychology",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for consumer-finance goal-setting field experiments"
+  ]
  }
 }

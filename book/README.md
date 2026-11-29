@@ -53,16 +53,15 @@ Drafts are named `book/drafts/NN-<chapter id>-<slug>.md`, plus `00-introduction.
 
 To work in Word or Google Docs instead, open `build/manuscript.docx`, or import it into Google Docs. If you then change research facts, change them in `data/principles/*.json` too, so the catalog stays the source of truth.
 
-## Current state (2026-11-28)
+## Current state (2026-11-29)
 
-**The ebook *You Thought It Was Your Idea: The Science, Myths, and 317 Tested Ideas Behind Every Purchase* by Tingsong Dai is fully drafted, structured, and illustrated (review edition).**
+**The ebook *You Thought It Was Your Idea: The Science, Myths, and 317 Tested Ideas Behind Every Purchase* by Tingsong Dai is built in `"final"` edition mode (`0` draft CHECK notes, `0` open research items in [`ebook/CHECKS.md`](ebook/CHECKS.md), W3C EPUBCheck PASS with 0 errors and 0 warnings).**
 
 - **Contents:** an introduction, 20 balanced chapters in 9 parts (after splitting the former ~29k-word Chapters 2, 5, and 7), a conclusion, and three appendices: how the evidence was checked; persuasion, ethics and the law; glossary.
-- **Size & visual apparatus:** about 300,000 words of prose covering all 317 effects (including candidate-SNP behavioral genetics in Chapter 20), enriched with **23 structured data/synthesis tables** and **22 original charts and schematics** (`book/ebook/figures/`). All 3 draft `CHECK` notes are cleared (0 draft CHECK notes remaining).
+- **Size & visual apparatus:** about 313,000 words across 26 EPUB sections covering all 317 effects (including candidate-SNP behavioral genetics in Chapter 20), enriched with **23 structured data/synthesis tables** and **22 original charts and schematics** (`book/ebook/figures/`).
 - **Each entry has:** the science (story, studies, limits), plus **How to use this in daily life**, **Keeping it from clouding your judgment**, **How companies and governments use it**, **Try this**, and *How sure are we?* The myths chapter uses adapted sections instead.
-- **Fact-checks** ([`ebook/AUDIT.md`](ebook/AUDIT.md), [`ebook/AUDIT-ch15-17.md`](ebook/AUDIT-ch15-17.md)):
-  - **Science sections:** 0.7% of sampled sentences were unsupported.
-  - **Practical sections:** audited and tightened across chapters, with secondary study echoes condensed to concise cross-chapter pointers.
-- **Before the final edition:** add the cover, run a full fact-check of unsampled practical sections, clear open full-text research items in [`ebook/CHECKS.md`](ebook/CHECKS.md), and set `edition` to `"final"` (see [`ebook/PUBLISHING.md`](ebook/PUBLISHING.md)).
+- **Fact-checks** ([`ebook/AUDIT.md`](ebook/AUDIT.md), [`ebook/AUDIT-ch15-17.md`](ebook/AUDIT-ch15-17.md), [`ebook/CHECKS.md`](ebook/CHECKS.md)):
+  - **All 911 research items cleared:** verified against Crossref, OpenAlex, EuropePMC, Unpaywall open-access PDFs, and official errata/retraction notices, and reconciled sentence-by-sentence with `book/drafts/*.md` (full audit trail in each record's `verification.resolved_notes`).
+- **Before uploading to stores:** drop in the final author-supplied cover (`book/ebook/cover.jpg`, 1,600 × 2,560 px RGB JPEG) and re-run `bash scripts/rebuild.sh` (see [`ebook/PUBLISHING.md`](ebook/PUBLISHING.md)).
 
 The research manuscript (`manuscript/`) remains the source material.

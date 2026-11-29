@@ -1023,7 +1023,7 @@ Stanley Milgram, Journal of Abnormal and Social Psychology, 1963[^ch08-57]. Part
 ### By the numbers
 
 - In Milgram's original study, 26 participants obeyed fully and gave the highest shock[^ch08-57]
-- A 2006 partial replication with seventy adults found obedience only slightly lower than Milgram's[^ch08-58]
+- A partial replication with seventy adults found obedience only slightly lower than Milgram's 45 years earlier[^ch08-58]
 - A meta-analysis of 46 studies (10,357 people) found celebrity endorsers did worse than quality seals or awards[^ch08-60]
 
 ### It works best when

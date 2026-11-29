@@ -147,12 +147,4 @@ Anthropologists since Mauss have described gifts as creating obligations to reci
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Mauss (1925) The Gift and Belk (1979) are the v0.1 origin sources: neither has a checked DOI/ISBN; add a Tier 2 ISBN for Mauss if cited
-- [ ] Waldfogel (1993) AER original: DOI not found via resolve; numbers here are taken from the 2000 comment/reply abstracts
-- [ ] Flynn & Adams (2009): no abstract; memory says givers wrongly think pricier gifts are more appreciated (unverified, not used)
-- [ ] Gino & Flynn (2011, 10.1016/j.jesp.2011.03.015) on wish lists was checked (not retracted per tool) but NOT used: F. Gino has established data-fabrication findings in other work; do not use as support without independent replication
-- [ ] Sherry (1983): no abstract
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

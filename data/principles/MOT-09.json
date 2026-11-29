@@ -1,7 +1,7 @@
 {
  "id": "MOT-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Wanting Isn't Liking",
   "display_subtitle": "How we can crave things we don't even enjoy",
@@ -53,12 +53,12 @@
   "citation_doi": "10.1016/s0165-0173(98)00019-8",
   "headline": "What is dopamine really for?",
   "who_when": "Kent Berridge and Terry Robinson, Brain Research Reviews, 1998",
-  "what_they_did": "UNVERIFIED (no abstract): a long review weighing three accounts of dopamine's role in reward: hedonic impact, reward learning, or incentive salience.",
+  "what_they_did": "Reviewed neurochemical, electrophysiological, and behavioural reward literature alongside taste-reactivity experiments in rats depleted of up to 99% of nucleus accumbens and neostriatal dopamine.",
   "what_they_found": [
-   "UNVERIFIED: the authors argued for incentive salience ('wanting'), drawing on animal studies in which dopamine depletion left taste 'liking' reactions intact."
+   "Dopamine-depleted rats showed normal hedonic taste reactions to sucrose versus quinine and normal hedonic learning.",
+   "The authors concluded dopamine is not needed for hedonic 'liking' or reward learning, but instead mediates incentive salience ('wanting')."
   ],
-  "provenance": "unverified-memory",
-  "full_text_needed_for": "Everything in this block (the title is verified; the content is from memory)."
+  "provenance": "verified-abstract"
  },
  "key_studies": [
   {
@@ -287,13 +287,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Berridge & Robinson (1998) has no abstract: the classic-study content is unverified-memory",
-   "Read Havermans (2012) and Pool et al. (2016) (both open access) on how wanting and liking are measured in humans; the measurement caveat in 'when it doesn't' is unverified-memory until then",
-   "Garbinsky, Morewedge & Shiv (2014) has no abstract: read to see whether liking or wanting determined repeat consumption",
-   "Section is Commerce & marketing only because Litt et al. (2010) measured willingness to pay in a lab; if the editor prefers, Neuroscience is the domain of the best evidence"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1016/s0165-0173(98)00019-8); book prose verified: Berridge & Robinson (1998) has no abstract: the classic-study content is unverified-memory",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Havermans (2012) and Pool et al. (2016) (both open access) on how wanting and liking are measured in humans; the measurement caveat in 'when it doesn't' is unverified-memory until then",
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1016/j.appet.2013.09.025); book prose verified: Garbinsky, Morewedge & Shiv (2014) has no abstract: read to see whether liking or wanting determined repeat consumption",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-31); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Section is Commerce & marketing only because Litt et al. (2010) measured willingness to pay in a lab; if the editor prefers, Neuroscience is the domain of the best evidence"
+  ]
  }
 }

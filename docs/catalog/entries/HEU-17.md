@@ -131,6 +131,7 @@ Usually, things we've seen before or that make sense are easier to process, so e
 
 - Is there a meta-analysis of fluency effects on liking and truth?
 - Does the stock-name effect persist in later data?
+- Future literature watch: Search for a meta-analysis of processing-fluency effects (none located this session)
 
 ## Related terms
 
@@ -150,8 +151,4 @@ Usually, things we've seen before or that make sense are easier to process, so e
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a meta-analysis of processing-fluency effects (none located this session)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

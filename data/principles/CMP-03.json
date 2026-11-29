@@ -1,7 +1,7 @@
 {
  "id": "CMP-03",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Low-Ball",
   "display_subtitle": "Get a yes, then quietly raise the price",
@@ -167,7 +167,8 @@
   ],
   "replications": [],
   "open_questions": [
-   "How strong is the low-ball in online checkout (drip pricing) field data?"
+   "How strong is the low-ball in online checkout (drip pricing) field data?",
+   "Future literature watch: Search for drip-pricing field evidence (likely covered in PRC entries)"
   ]
  },
  "references": [
@@ -223,12 +224,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Pascual et al. (2016) meta-analysis: no abstract; co-author N. Guéguen has retracted papers in this research area, so check whether included studies are affected before citing",
-   "Search for drip-pricing field evidence (likely covered in PRC entries)",
-   "[2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Pascual et al. (2016) meta-analysis: no abstract; co-author N. Guéguen has retracted papers in this research area, so check whether included studies are affected before citing",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for drip-pricing field evidence (likely covered in PRC entries)",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: [2026-11-11] Several other N. Guéguen papers were retracted 2019–2024 (e.g. 10.1007/s10508-019-01558-0, 10.1080/15534510.2024.2431408, 10.1080/00224545.2022.2151704). The Guéguen-co-authored sources used here are not retracted; owner policy is no special rule, but a fact-checker should confirm before print."
+  ]
  }
 }

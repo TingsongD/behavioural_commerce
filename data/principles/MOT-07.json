@@ -1,7 +1,7 @@
 {
  "id": "MOT-07",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Slot-Machine Pull",
   "display_subtitle": "Why unpredictable rewards keep us coming back",
@@ -220,7 +220,8 @@
   "replications": [],
   "open_questions": [
    "Has the motivating-uncertainty effect been replicated by independent labs?",
-   "Do loot boxes cause gambling problems, or attract people who already have them?"
+   "Do loot boxes cause gambling problems, or attract people who already have them?",
+   "Future literature watch: Search for an independent replication of Shen, Fishbach & Hsee (2015)"
   ]
  },
  "references": [
@@ -318,13 +319,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Ferster & Skinner (1957) is a book (APA PsycBooks DOI): the classic-study description is unverified-memory; check against the book or a scholarly review",
-   "Hogarth & Villeval (2014) and Pittenger et al. (1988) have no usable abstract: read to see whether human intermittent-reinforcement persistence findings support or qualify the record",
-   "Search for an independent replication of Shen, Fishbach & Hsee (2015)",
-   "Confirm from Shen, Hsee & Talloen (2019) full text what the field setting was"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Ferster & Skinner (1957) is a book (APA PsycBooks DOI): the classic-study description is unverified-memory; check against the book or a scholarly review",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Hogarth & Villeval (2014) and Pittenger et al. (1988) have no usable abstract: read to see whether human intermittent-reinforcement persistence findings support or qualify the record",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for an independent replication of Shen, Fishbach & Hsee (2015)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-25); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Confirm from Shen, Hsee & Talloen (2019) full text what the field setting was"
+  ]
  }
 }

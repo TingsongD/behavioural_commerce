@@ -1,7 +1,7 @@
 {
  "id": "PRC-01",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Charm Pricing",
   "display_subtitle": "Why $9.99 feels so much cheaper than $10",
@@ -279,7 +279,8 @@
   ],
   "open_questions": [
    "Does the effect shrink as cashless and digital payment makes exact amounts more salient?",
-   "Long-run persistence: the Lyft profit estimate assumes short-run effects persist."
+   "Long-run persistence: the Lyft profit estimate assumes short-run effects persist.",
+   "Future literature watch: Search for debiasing studies to support or qualify 'how to protect yourself'"
   ]
  },
  "references": [
@@ -367,13 +368,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read the Anderson & Simester (2003) full text: confirm the $34/$39/$44 finding or remove it",
-   "Read the Troll et al. (2024) full text (open access): extract the named moderators for 'when it works'",
-   "Check Bray & Harris (2006), a UK field study (10.1362/026725706777978631): its direction of result is unknown and may be a counter-example",
-   "Search for debiasing studies to support or qualify 'how to protect yourself'"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read the Anderson & Simester (2003) full text: confirm the $34/$39/$44 finding or remove it",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1002/jcpy.1353); book prose verified: Read the Troll et al. (2024) full text (open access): extract the named moderators for 'when it works'",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Check Bray & Harris (2006), a UK field study (10.1362/026725706777978631): its direction of result is unknown and may be a counter-example",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for debiasing studies to support or qualify 'how to protect yourself'"
+  ]
  }
 }

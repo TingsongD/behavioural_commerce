@@ -111,6 +111,7 @@ Self-affirmation theory holds that people want to see themselves as good and com
 
 - Do effects persist in large preregistered trials?
 - Does self-affirmation also lower resistance to commercial persuasion?
+- Future literature watch: Search for large preregistered self-affirmation replications (education literature has mixed results; not checked here)
 
 ## Related terms
 
@@ -124,10 +125,4 @@ Self-affirmation theory holds that people want to see themselves as good and com
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Section is 'Commerce & marketing' only because of the condom-purchase outcome (rule 8); editor may prefer 'Health'
-- [ ] Check Epton et al. (2015) for publication-bias analyses
-- [ ] Search for large preregistered self-affirmation replications (education literature has mixed results; not checked here)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

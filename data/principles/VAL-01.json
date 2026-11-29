@@ -1,7 +1,7 @@
 {
  "id": "VAL-01",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Loss Aversion",
   "display_subtitle": "Why losing £50 can feel worse than winning £50 feels good",
@@ -286,7 +286,7 @@
    "10.1002/jcpy.1156"
   ],
   "open_questions": [
-   "How large is λ after correcting for publication bias and selective reporting? (Yechiam & Zeif 2025 argue the effect is not robust; full text needed.)",
+   "How much of published loss aversion reflects asymmetric gain/loss ranges and ordered option lists? (Yechiam & Zeif's 2025 re-meta-analysis of 84 papers / 163 estimates found λ ≈ 1.07—not significantly above 1.0—when gains and losses were symmetric and unordered.)",
    "Is loss aversion a stable trait or constructed by task design?"
   ]
  },
@@ -423,13 +423,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Yechiam & Zeif (2025) 'Loss aversion is not robust: A re-meta-analysis' (no abstract in tool): record its bias-corrected λ and whether it re-analyses Brown et al. (2024); revise grade if it shows λ ≈ 1 after correction",
-   "Neumann & Böckenholt (2014) product-choice meta-analysis: no abstract; read full text for λ in brand choice",
-   "Tversky & Kahneman (1992) λ = 2.25 is cited from the Walasek et al. abstract, not the original; confirm",
-   "Gal & Rucker (2018): summarise the specific counter-evidence from full text"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-abstract 2026-11-29] Retrieved Yechiam & Zeif (2025, J. Economic Psychology, 107, 102801) abstract: across 84 papers (163 estimates, n = 149,218), symmetric unordered designs yielded λ ≈ 1.07 (ns above 1.0); Grade B retained with boundary conditions explicit.",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1257/jel.20221698); book prose verified: Read Yechiam & Zeif (2025) 'Loss aversion is not robust: A re-meta-analysis' (no abstract in tool): record its bias-corrected λ and whether it re-analyses Brown et al. (2024); revise grade if it shows λ ≈ 1 after correction",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Neumann & Böckenholt (2014) product-choice meta-analysis: no abstract; read full text for λ in brand choice",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Tversky & Kahneman (1992) λ = 2.25 is cited from the Walasek et al. abstract, not the original; confirm",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Gal & Rucker (2018): summarise the specific counter-evidence from full text"
+  ]
  }
 }

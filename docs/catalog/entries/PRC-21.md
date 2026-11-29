@@ -94,6 +94,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 **Open questions:**
 
 - How do shoppers actually interpret 'up to' claims, and how often do they buy at the headline discount?
+- Future literature watch: Search for recent independent tests of tensile claims (e.g. online sale banners)
 
 ## Related terms
 
@@ -108,9 +109,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Biswas & Burton (1993, 1994) full texts: all core findings are currently unverified
-- [ ] Search for recent independent tests of tensile claims (e.g. online sale banners)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

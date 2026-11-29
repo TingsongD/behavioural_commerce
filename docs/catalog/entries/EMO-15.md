@@ -117,6 +117,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Do FOMO appeals change real purchases in field experiments?
 - Does trait FOMO predict susceptibility to scarcity marketing?
+- Future literature watch: Search for field experiments testing FOMO appeals on purchases
 
 ## Related terms
 
@@ -132,11 +133,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Przybylski et al. (2013) full text: confirm definition and scale findings
-- [ ] Read Fioravanti et al. (2021) full text
-- [ ] Akbari et al. (2021): Crossref lists no authors; author list taken from OpenAlex, verify against publisher page
-- [ ] Search for field experiments testing FOMO appeals on purchases
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

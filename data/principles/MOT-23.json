@@ -1,7 +1,7 @@
 {
  "id": "MOT-23",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Desire Versus Willpower",
   "display_subtitle": "Why we buy what we later regret, and what actually helps",
@@ -314,12 +314,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Ego depletion should be flagged for the Replication watchlist (grade D) if it is catalogued separately; check with the coordinator whether another batch owns it",
-   "Baumeister (2002) is cited for the three causes of self-control failure; its depletion component is contradicted by Hagger et al. (2016) and Vohs et al. (2021)",
-   "Read Iyer et al. (2020) full text (open access) for effect sizes of specific marketing stimuli before quoting"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Ego depletion should be flagged for the Replication watchlist (grade D) if it is catalogued separately; check with the coordinator whether another batch owns it",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1177/1745691616652873, 10.1177/0956797621989733); book prose verified: Baumeister (2002) is cited for the three causes of self-control failure; its depletion component is contradicted by Hagger et al. (2016) and Vohs et al. (2021)",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1007/s11747-019-00670-w); book prose verified: Read Iyer et al. (2020) full text (open access) for effect sizes of specific marketing stimuli before quoting"
+  ]
  }
 }

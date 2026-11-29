@@ -124,6 +124,7 @@ Humans carry an old intuition that things which touch stay connected and pass on
 
 - Does the registered replication of celebrity contagion (Chan et al., in progress) reproduce the original effect?
 - How strong is negative contagion online, where products arrive sealed but may be returns?
+- Future literature watch: Search for a meta-analysis of contagion effects in consumer behaviour (none found with 'contagion effect consumer meta-analysis')
 
 ## Related terms
 
@@ -142,11 +143,4 @@ Humans carry an old intuition that things which touch stay connected and pass on
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Newman, Diesendruck & Bloom (2011) full text: the OpenAlex abstract is a JSTOR notice; confirm the contact-amount and sterilisation findings before use
-- [ ] Check the outcome of the registered replication of Newman et al. (2011) (Chan, Jin, Chen, Peng, Charlton & Feldman; PCI Registered Reports recommendation 10.24072/pci.rr.101842) and update the grade
-- [ ] Read Argo et al. (2006) full text for effect sizes and the number of studies
-- [ ] Search for a meta-analysis of contagion effects in consumer behaviour (none found with 'contagion effect consumer meta-analysis')
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

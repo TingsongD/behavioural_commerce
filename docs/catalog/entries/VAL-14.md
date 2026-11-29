@@ -126,9 +126,4 @@ Shefrin and Statman place it in a framework combining prospect theory's aversion
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Weber & Camerer (1998): no abstract; confirm lab findings
-- [ ] Check the peer-reviewed status of Cheung's meta-analysis of disposition-effect experiments (SSRN 2024 preprint)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

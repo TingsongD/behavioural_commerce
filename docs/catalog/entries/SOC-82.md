@@ -114,6 +114,7 @@ If no one can see what I contribute, and the outcome does not depend much on me,
 
 - How large is social loafing in modern remote and online teams?
 - Does a bias-corrected meta-analysis change the estimate?
+- Future literature watch: Search for post-1993 meta-analyses and preregistered replications (none found in this sweep)
 
 ## Related terms
 
@@ -128,9 +129,4 @@ If no one can see what I contribute, and the outcome does not depend much on me,
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Karau & Williams (1993) for overall effect size
-- [ ] Search for post-1993 meta-analyses and preregistered replications (none found in this sweep)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -112,6 +112,7 @@ A medium is easy to compare: 500 points looks better than 400. That simple compa
 
 - How strong is medium maximization in real loyalty-programme data?
 - Has the original effect been directly replicated?
+- Future literature watch: Search for field evidence or a direct replication of Hsee et al. (2003)
 
 ## Related terms
 
@@ -127,8 +128,4 @@ A medium is easy to compare: 500 points looks better than 400. That simple compa
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for field evidence or a direct replication of Hsee et al. (2003)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

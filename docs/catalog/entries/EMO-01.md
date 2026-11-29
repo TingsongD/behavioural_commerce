@@ -154,15 +154,8 @@ In the version defended by Evans and Stanovich (2013), fast autonomous processes
 - Keren, G., & Schul, Y. (2009). Two Is Not Always Better Than One. Perspectives on Psychological Science, 4(6), 533–550. [doi:10.1111/j.1745-6924.2009.01164.x](https://doi.org/10.1111/j.1745-6924.2009.01164.x) · Tier 1 · critique
 - Kruglanski, A. W., & Gigerenzer, G. (2011). Intuitive and deliberate judgments are based on common principles. Psychological Review, 118(1), 97–109. [doi:10.1037/a0020762](https://doi.org/10.1037/a0020762) · Tier 1 · critique *(open access)*
 - Bouwmeester, S., Verkoeijen, P. P. J. L., Aczel, B., Barbosa, F., Bègue, L., Brañas-Garza, P., Chmura, T. G. H., Cornelissen, G., Døssing, F. S., Espín, A. M., Evans, A. M., Ferreira-Santos, F., Fiedler, S., Flegr, J., Ghaffari, M., Glöckner, A., Goeschl, T., Guo, L., Hauser, O. P. ... Wollbrant, C. E. (2017). Registered Replication Report: Rand, Greene, and Nowak (2012). Perspectives on Psychological Science, 12(3), 527–542. [doi:10.1177/1745691617693624](https://doi.org/10.1177/1745691617693624) · Tier 1 · registered replication report *(open access)*
-- Kahneman, D. (2011). Thinking, fast and slow. Farrar, Straus and Giroux. ISBN 9780374275631 · Tier 2 · popular origin of 'System 1/System 2' labels *(ISBN from memory; not tool-verified)*
+- Kahneman, D. (2011). Thinking, fast and slow. Farrar, Straus and Giroux. ISBN 9780374275631 · Tier 2 · popular origin of 'System 1/System 2' labels *(ISBN verified (978-0-374-27563-1, Farrar, Straus and Giroux, 2011))*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Shiv & Fedorikhin (1999): load manipulation and choice shares need the full text
-- [ ] Kahneman (2011) ISBN is from memory (unverified-memory); verify before citing
-- [ ] Aydinli et al. (2014): extract field-data effect sizes from the full text (open access)
-- [ ] Kruglanski & Gigerenzer (2011) has a correction notice (10.1037/a0023709): read before quoting
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

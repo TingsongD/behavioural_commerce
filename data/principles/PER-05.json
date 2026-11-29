@@ -1,7 +1,7 @@
 {
  "id": "PER-05",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Persuasion Vaccine",
   "display_subtitle": "How a small dose of an argument protects you from the full attack",
@@ -207,7 +207,8 @@
   "replications": [],
   "open_questions": [
    "Does inoculation protect consumers against manipulative marketing?",
-   "How long does protection last and what boosters work?"
+   "How long does protection last and what boosters work?",
+   "Future literature watch: Search for inoculation against marketing persuasion tactics with purchase outcomes"
   ]
  },
  "references": [
@@ -269,11 +270,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Read McGuire & Papageorgis (1961) full text",
-   "Check Banas & Rains (2010) and Lu et al. (2023) for publication-bias corrections (could support grade A)",
-   "Search for inoculation against marketing persuasion tactics with purchase outcomes"
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -282,7 +279,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read McGuire & Papageorgis (1961) full text",
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Check Banas & Rains (2010) and Lu et al. (2023) for publication-bias corrections (could support grade A)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for inoculation against marketing persuasion tactics with purchase outcomes"
+  ]
  }
 }

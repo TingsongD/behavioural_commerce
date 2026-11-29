@@ -450,6 +450,10 @@ Many people would rather have $15 today than $20 in a month, yet would wait a mo
 
 **Danish field experiment.** Andersen, Harrison, Lau & Rutström, Economica, 2013[^ch12-29]. Experiment with real money. There is a statistically significant magnitude effect, but much smaller than claimed, and it appears only when controlling for unobserved individual differences. *Why it matters:* With real stakes and careful analysis, the magnitude effect is real but modest.
 
+**Discounting decreases with amount.** Green, Myerson & Mcfadden, Memory & Cognition, 1997[^ch12-30]. Choice experiments. Across hypothetical delayed rewards from $100 to $100,000, hyperbolic functions outperformed exponential discounting, and the discounting rate decreased as reward amount rose, levelling off near $25,000.
+
+**Amount effects for gains and losses.** Estle, Green, Myerson & Holt, Memory & Cognition, 2006[^ch12-31]. Choice experiments on temporal and probability discounting. Across four experiments, smaller delayed gains were discounted more steeply than larger ones, whereas amount had much smaller and less reliable effects on delayed losses, producing a gain-loss sign effect mainly at smaller amounts.
+
 ### It works best when
 
 - Outcomes are gains rather than losses (steeper discounting)[^ch12-28]
@@ -517,3 +521,5 @@ Many people would rather have $15 today than $20 in a month, yet would wait a mo
 [^ch12-27]: Frederick, S., Loewenstein, G., & O’donoghue, T. (2002). Time Discounting and Time Preference: A Critical Review. Journal of Economic Literature, 40(2), 351–401. https://doi.org/10.1257/jel.40.2.351
 [^ch12-28]: Hardisty, D. J., & Weber, E. U. (2009). Discounting future green: Money versus the environment. Journal of Experimental Psychology: General, 138(3), 329–340. https://doi.org/10.1037/a0016433
 [^ch12-29]: Andersen, S., Harrison, G. W., Lau, M. I., & Rutström, E. E. (2013). Discounting Behaviour and the Magnitude Effect: Evidence from a Field Experiment in Denmark. Economica, 80(320), 670–697. https://doi.org/10.1111/ecca.12028
+[^ch12-30]: Green, L., Myerson, J., & Mcfadden, E. (1997). Rate of temporal discounting decreases with amount of reward. Memory & Cognition, 25(5), 715–723. https://doi.org/10.3758/bf03211314
+[^ch12-31]: Estle, S. J., Green, L., Myerson, J., & Holt, D. D. (2006). Differential effects of amount on temporal and probability discounting of gains and losses. Memory & Cognition, 34(4), 914–928. https://doi.org/10.3758/bf03193437

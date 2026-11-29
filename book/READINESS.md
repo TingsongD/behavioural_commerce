@@ -2,326 +2,326 @@
 
 # Book Readiness Report
 
-**317 entries** in 20 chapters. **0** have no open fact-check items. Unverified material is left out of the manuscript automatically; the last column shows how much was left out of each entry. Status counts: ready 0, fact-check 285, thin 32.
+**317 entries** in 20 chapters. **215** have no open fact-check items. Unverified material is left out of the manuscript automatically; the last column shows how much was left out of each entry. Status counts: ready 215, fact-check 77, thin 25.
 
 Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in the manuscript, but items remain in the fact-check queue; **thin** = parts were left out as unverified, so the entry may need more research before it can carry a full section.
 
 | Chapter | ID | Entry | Grade | Open items | Left out | Status |
 |---|---|---|---|---|---|---|
-| Mental Shortcuts | HEU-01 | Anchoring | A | 5 | 0 | fact-check |
-| Mental Shortcuts | HEU-02 | The Availability Shortcut | B | 3 | 1 | fact-check |
-| Mental Shortcuts | HEU-03 | Judging by Resemblance | B | 3 | 0 | fact-check |
-| Mental Shortcuts | HEU-04 | Gut-Feeling Risk | B | 2 | 0 | fact-check |
-| Mental Shortcuts | HEU-05 | The Halo Effect | B | 4 | 0 | fact-check |
-| Mental Shortcuts | HEU-07 | The Decoy Effect | C | 4 | 0 | fact-check |
-| Mental Shortcuts | HEU-08 | The Middle Option | B | 3 | 0 | fact-check |
-| Mental Shortcuts | HEU-09 | Too Many Choices | C | 2 | 0 | fact-check |
-| Mental Shortcuts | HEU-11 | Less Is Better | B | 2 | 0 | fact-check |
-| Mental Shortcuts | HEU-12 | Side-by-Side vs. On Its Own | B | 2 | 0 | fact-check |
-| Mental Shortcuts | HEU-13 | Distinction Bias | C | 2 | 0 | fact-check |
-| Mental Shortcuts | HEU-14 | The Variety Trap | B | 1 | 0 | fact-check |
-| Mental Shortcuts | HEU-15 | The Mere Exposure Effect | B | 2 | 0 | fact-check |
-| Mental Shortcuts | HEU-16 | The Illusory Truth Effect | B | 3 | 1 | fact-check |
-| Mental Shortcuts | HEU-17 | Easy Feels True | B | 1 | 0 | fact-check |
-| Mental Shortcuts | HEU-18 | When Deciding Feels Hard | B | 1 | 0 | fact-check |
-| Mental Shortcuts | HEU-19 | Rhyme as Reason | B | 2 | 0 | fact-check |
-| Mental Shortcuts | HEU-20 | The Power of 'Because' | C | 3 | 0 | fact-check |
-| Mental Shortcuts | HEU-21 | Confirmation Bias | B | 1 | 0 | fact-check |
-| Mental Shortcuts | HEU-22 | Overconfidence and Optimism | A | 3 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | EMO-80 | Overestimating How Much It Will Hurt (or Help) | C | 4 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-26 | The Focusing Illusion | B | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-24 | Sunny-Day Shopping | A | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-25 | The Hot–Cold Empathy Gap | B | 4 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | TIM-80 | The End-of-History Illusion | C | 3 | 2 | thin |
-| Blind Spots About Ourselves and the Future | HEU-23 | The Planning Fallacy | B | 4 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-30 | Choice Blindness | B | 3 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-45 | Choice-Supportive Bias | B | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-37 | Hindsight Bias | B | 4 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-29 | The Curse of Knowledge | B | 3 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-83 | The Bias Blind Spot | B | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-82 | The Dunning–Kruger Effect | C | 3 | 2 | thin |
-| Blind Spots About Ourselves and the Future | HEU-84 | Taking Credit, Dodging Blame | B | 3 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-80 | The Illusion of Control | C | 3 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-81 | The Horoscope Effect | B | 4 | 3 | thin |
-| How We Judge Flaws, Status, and Labels | HEU-35 | The Ostrich Effect | B | 2 | 0 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-36 | Negativity Bias | B | 2 | 0 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-40 | The Blemishing Effect | C | 3 | 1 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-39 | The Pratfall Effect | C | 5 | 4 | thin |
-| How We Judge Flaws, Status, and Labels | HEU-63 | Less Is More Convincing | B | 3 | 2 | thin |
-| How We Judge Flaws, Status, and Labels | HEU-27 | Scope Insensitivity | C | 5 | 3 | thin |
-| How We Judge Flaws, Status, and Labels | HEU-61 | The Sold-Out Option | B | 4 | 0 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-41 | The Need to Be Different | B | 1 | 0 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-32 | The Snob Effect | B | 3 | 0 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-33 | The Veblen Effect | C | 4 | 0 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-44 | Brands as Shortcuts | B | 2 | 1 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-43 | The Country-of-Origin Effect | B | 4 | 4 | thin |
-| How We Judge Flaws, Status, and Labels | HEU-42 | Familiarity Bias | B | 3 | 0 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-60 | Touched by Others | B | 4 | 1 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-62 | Healthy Must Mean Boring | C | 3 | 1 | fact-check |
-| How We Judge Flaws, Status, and Labels | HEU-38 | The Ben Franklin Effect | C | 5 | 3 | thin |
-| How We Judge Flaws, Status, and Labels | HEU-85 | The Mozart Effect | C | 3 | 2 | thin |
-| Gains, Losses and Risk | VAL-01 | Loss Aversion | B | 4 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-02 | It's All Relative | A | 2 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-03 | The Endowment Effect | C | 3 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-04 | Psychological Ownership | B | 2 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-05 | Sticking With What We've Got | B | 3 | 1 | fact-check |
-| Gains, Losses and Risk | VAL-06 | The Certainty Effect | B | 2 | 1 | fact-check |
-| Gains, Losses and Risk | VAL-07 | Long Shots and Sure Things | B | 3 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-08 | The Framing Effect | B | 3 | 1 | fact-check |
-| Gains, Losses and Risk | VAL-09 | Gain vs Loss Messages | C | 2 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-10 | The Lure of Zero Risk | B | 3 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-11 | Fear of the Unknown | B | 2 | 1 | fact-check |
-| Gains, Losses and Risk | VAL-12 | Avoiding Regret | B | 2 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-13 | Harm by Doing vs Not Doing | B | 1 | 1 | fact-check |
-| Gains, Losses and Risk | VAL-14 | Selling Winners, Keeping Losers | A | 2 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-15 | Playing With the House's Money | B | 3 | 1 | fact-check |
-| Gains, Losses and Risk | VAL-60 | Smallest Debt First | C | 3 | 0 | fact-check |
-| Gains, Losses and Risk | VAL-80 | Checking Your Portfolio Too Often | C | 2 | 0 | fact-check |
-| Attention and Memory | ATT-01 | The Standout Effect | B | 4 | 2 | thin |
-| Attention and Memory | ATT-02 | A Picture Is Worth a Thousand Words | B | 4 | 1 | fact-check |
-| Attention and Memory | ATT-03 | The Peak–End Rule | B | 4 | 0 | fact-check |
-| Attention and Memory | ATT-04 | Duration Neglect | B | 3 | 0 | fact-check |
-| Attention and Memory | ATT-05 | Mental Overload | B | 3 | 0 | fact-check |
-| Attention and Memory | ATT-06 | The Magical Number Four | B | 2 | 0 | fact-check |
-| Attention and Memory | ATT-07 | Hick's Law | B | 2 | 0 | fact-check |
-| Attention and Memory | ATT-08 | Fitts's Law | B | 4 | 2 | thin |
-| Attention and Memory | ATT-09 | Familiar Design Conventions | C | 4 | 0 | fact-check |
-| Attention and Memory | ATT-10 | Beautiful Means Usable | B | 4 | 0 | fact-check |
-| Attention and Memory | ATT-11 | Banner Blindness | B | 2 | 0 | fact-check |
-| Attention and Memory | ATT-13 | Follow the Gaze | B | 3 | 0 | fact-check |
-| Attention and Memory | ATT-14 | Eye-Catching Packaging | B | 2 | 0 | fact-check |
-| Attention and Memory | ATT-15 | Look Longer, Like More | B | 2 | 1 | fact-check |
-| Attention and Memory | ATT-16 | Shelf Position | B | 3 | 0 | fact-check |
-| Attention and Memory | ATT-17 | Things That Belong Together | B | 3 | 2 | thin |
-| Attention and Memory | ATT-18 | The Invisible Gorilla | B | 3 | 0 | fact-check |
-| Attention and Memory | ATT-19 | Hearing Your Own Name | B | 2 | 0 | fact-check |
-| Attention and Memory | ATT-20 | It's All About Me | B | 2 | 0 | fact-check |
-| Attention and Memory | ATT-21 | Picture Yourself Using It | B | 2 | 0 | fact-check |
-| Attention and Memory | ATT-22 | Say It Concretely | C | 3 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-01 | Charm Pricing | A | 4 | 1 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-32 | What Price Endings Signal | C | 2 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-02 | Round vs. Precise Prices | B | 3 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-22 | How Prices Look | C | 2 | 1 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-60 | The Money Illusion | B | 3 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-04 | The Price in Your Head | A | 3 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-31 | Training Customers to Wait | B | 2 | 1 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-03 | You Get What You Pay For | B | 4 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-19 | Relative Savings | B | 5 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-20 | More for the Same | B | 2 | 1 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-21 | 'Up To 70% Off' | C | 2 | 2 | thin |
-| How Price Tags and Discounts Fool the Eye | PRC-05 | The Thrill of the Deal | B | 3 | 1 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-25 | Coupons and Promo Codes | B | 2 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-16 | The Power of Free | B | 4 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-17 | The Free-Shipping Threshold | B | 3 | 1 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-13 | Split Prices | B | 2 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-14 | Drip Pricing | B | 4 | 0 | fact-check |
-| How Price Tags and Discounts Fool the Eye | PRC-15 | Hidden Add-On Prices | A | 2 | 0 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-06 | Mental Accounting | A | 3 | 0 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-10 | The Denomination Effect | B | 2 | 0 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-11 | The Points Illusion | B | 1 | 0 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-07 | The Pain of Paying | B | 3 | 1 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-08 | The Credit Card Effect | C | 5 | 3 | thin |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-12 | Pennies a Day | B | 2 | 1 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-30 | Buy Now, Pay Later | B | 2 | 1 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-61 | The Minimum Payment Trap | A | 3 | 1 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-18 | Bundling | B | 2 | 0 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-09 | Use It or Lose It (Payment Depreciation) | B | 3 | 1 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-23 | The Flat-Rate Bias | A | 2 | 0 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-24 | Paying Not to Go to the Gym | B | 2 | 1 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-28 | Price Fairness | B | 3 | 2 | thin |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-29 | Surge Pricing Backlash | B | 3 | 1 | fact-check |
-| Mental Jars, Payment Pain, and Price Fairness | PRC-27 | Pay What You Want | A | 1 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-01 | Foot in the Door | C | 5 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-02 | Door in the Face | B | 1 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-03 | The Low-Ball | B | 3 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-04 | But Wait, There's More! | B | 2 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-05 | Even a Penny Helps | B | 3 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-06 | 'But You Are Free' | C | 3 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-07 | Disrupt Then Reframe | C | 2 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-08 | Living Up to a Label | C | 3 | 1 | fact-check |
-| The Classic Levers of Influence | CMP-09 | Asking Changes Doing | B | 2 | 0 | fact-check |
-| The Classic Levers of Influence | CMP-10 | Fear, Then Relief | C | 2 | 1 | fact-check |
-| The Classic Levers of Influence | CMP-60 | Ask for One First | B | 2 | 0 | fact-check |
-| The Classic Levers of Influence | INF-01 | Reciprocity | A | 4 | 1 | fact-check |
-| The Classic Levers of Influence | INF-02 | The Consistency Trap | B | 2 | 0 | fact-check |
-| The Classic Levers of Influence | INF-03 | Social Proof | A | 3 | 1 | fact-check |
-| The Classic Levers of Influence | INF-04 | The Power of Authority | B | 4 | 0 | fact-check |
-| The Classic Levers of Influence | INF-05 | The Liking Effect | B | 2 | 0 | fact-check |
-| The Classic Levers of Influence | INF-06 | Scarcity | B | 4 | 0 | fact-check |
-| The Classic Levers of Influence | INF-08 | The Contrast Effect | A | 3 | 0 | fact-check |
-| The Classic Levers of Influence | INF-09 | Setting the Scene | C | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-01 | Everybody's Doing It | A | 6 | 0 | fact-check |
-| The Crowd in Your Head | SOC-02 | What People Approve Of | C | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-03 | The Backfire of "Average" | B | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-04 | The Growing Trend | C | 4 | 1 | fact-check |
-| The Crowd in Your Head | SOC-84 | Everyone Else Seems Fine With It | B | 2 | 0 | fact-check |
-| The Crowd in Your Head | SOC-80 | Everyone Thinks Like Me | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-05 | Going Along with the Group | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-06 | Following the Crowd | A | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-10 | The Wisdom of Crowds | B | 4 | 1 | fact-check |
-| The Crowd in Your Head | SOC-07 | The Power of Stars | A | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-08 | Too Good to Be True | B | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-09 | The Loud Ones Write Reviews | A | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-11 | Us and Them | B | 5 | 0 | fact-check |
-| The Crowd in Your Head | SOC-12 | Buying Who We Are | B | 5 | 2 | thin |
-| The Crowd in Your Head | SOC-62 | Buy Local, Feel Loyal | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-14 | Showing Off | A | 2 | 0 | fact-check |
-| The Crowd in Your Head | SOC-15 | Why We Share | B | 2 | 0 | fact-check |
-| The Crowd in Your Head | SOC-16 | Friends Bring Better Customers | A | 2 | 0 | fact-check |
-| The Crowd in Your Head | SOC-24 | The Gift and the Debt | B | 5 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-17 | The One-Sided Friendship | B | 3 | 1 | fact-check |
-| Messengers, Observers, and Fairness | SOC-18 | Who Says It Matters | B | 3 | 1 | fact-check |
-| Messengers, Observers, and Fairness | SOC-19 | The Right Famous Face | B | 3 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-22 | Beautiful Is Good | B | 3 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-20 | The Sleeper Effect | C | 3 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-21 | The Chameleon Effect | B | 4 | 1 | fact-check |
-| Messengers, Observers, and Fairness | SOC-61 | The Product With a Face | B | 3 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-23 | Being Watched | C | 5 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-81 | The Spotlight Effect | C | 3 | 2 | thin |
-| Messengers, Observers, and Fairness | SOC-88 | The Hawthorne Effect | C | 2 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-82 | Social Loafing | B | 2 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-83 | The Bystander Effect | B | 3 | 1 | fact-check |
-| Messengers, Observers, and Fairness | SOC-85 | Blaming the Person, Not the Situation | B | 3 | 1 | fact-check |
-| Messengers, Observers, and Fairness | SOC-86 | Fair Shares | B | 2 | 0 | fact-check |
-| Messengers, Observers, and Fairness | SOC-87 | I'll Chip In If You Do | B | 2 | 2 | thin |
-| Messengers, Observers, and Fairness | SOC-60 | Buy One, Help One | B | 4 | 0 | fact-check |
-| Choice Architecture | CHO-01 | The Power of the Pre-Ticked Box | A | 5 | 0 | fact-check |
-| Choice Architecture | CHO-03 | Make Me Choose | B | 3 | 1 | fact-check |
-| Choice Architecture | CHO-04 | The Hassle Factor | A | 2 | 0 | fact-check |
-| Choice Architecture | CHO-05 | Sludge | B | 2 | 0 | fact-check |
-| Choice Architecture | CHO-06 | Out of Sight, Out of Budget | A | 3 | 0 | fact-check |
-| Choice Architecture | CHO-07 | First on the List | A | 2 | 0 | fact-check |
-| Choice Architecture | CHO-08 | First and Last Impressions | B | 6 | 3 | thin |
-| Choice Architecture | CHO-09 | Divide and Steer | B | 2 | 0 | fact-check |
-| Choice Architecture | CHO-10 | Keep It Simple | B | 2 | 0 | fact-check |
-| Choice Architecture | CHO-11 | Bite-Sized Steps | B | 3 | 1 | fact-check |
-| Choice Architecture | CHO-12 | Just a Reminder | A | 4 | 0 | fact-check |
-| Choice Architecture | CHO-13 | If-Then Planning | B | 3 | 1 | fact-check |
-| Choice Architecture | CHO-14 | Tying Yourself to the Mast | B | 2 | 0 | fact-check |
-| Choice Architecture | CHO-15 | Audiobooks Only at the Gym | B | 2 | 1 | fact-check |
-| Choice Architecture | CHO-16 | Seeing Your Own Numbers | A | 2 | 0 | fact-check |
-| Choice Architecture | CHO-17 | Keeping Up with the Neighbors | A | 2 | 0 | fact-check |
-| Choice Architecture | CHO-18 | Within Arm's Reach | B | 3 | 1 | fact-check |
-| Choice Architecture | CHO-60 | Fewer Products, Same Choice | C | 5 | 0 | fact-check |
-| Time, Deadlines and Urgency | TIM-01 | Present Bias | B | 3 | 0 | fact-check |
-| Time, Deadlines and Urgency | TIM-03 | The Deadline Effect | B | 5 | 0 | fact-check |
-| Time, Deadlines and Urgency | TIM-05 | Time vs. Money Framing | C | 3 | 1 | fact-check |
-| Time, Deadlines and Urgency | TIM-06 | The Psychology of Waiting | B | 4 | 0 | fact-check |
-| Time, Deadlines and Urgency | TIM-07 | Speed and Patience Online | B | 5 | 0 | fact-check |
-| Time, Deadlines and Urgency | TIM-08 | The Payday Effect | A | 2 | 2 | thin |
-| Time, Deadlines and Urgency | TIM-81 | Small Sums Can't Wait, Debts Can't Either | B | 3 | 4 | thin |
-| Emotion at the Till | EMO-01 | Fast Brain, Slow Brain | C | 4 | 0 | fact-check |
-| Emotion at the Till | EMO-03 | Fear Makes You Careful, Anger Makes You Bold | C | 1 | 0 | fact-check |
-| Emotion at the Till | EMO-04 | Sad Shoppers Pay More | B | 2 | 0 | fact-check |
-| Emotion at the Till | EMO-05 | Rose-Tinted Moods | C | 3 | 0 | fact-check |
-| Emotion at the Till | EMO-06 | Fired Up and Sharing | C | 2 | 0 | fact-check |
-| Emotion at the Till | EMO-07 | Retail Therapy | B | 2 | 0 | fact-check |
-| Emotion at the Till | EMO-08 | The Fading Thrill | B | 2 | 0 | fact-check |
-| Emotion at the Till | EMO-09 | Experiences Over Things | B | 2 | 0 | fact-check |
-| Emotion at the Till | EMO-10 | Fun Purchases Need an Excuse | B | 2 | 0 | fact-check |
-| Emotion at the Till | EMO-11 | Earning the Right to Indulge | B | 1 | 0 | fact-check |
-| Emotion at the Till | EMO-12 | Scare Tactics | B | 2 | 0 | fact-check |
-| Emotion at the Till | EMO-13 | Funny Ads | B | 2 | 2 | thin |
-| Emotion at the Till | EMO-14 | The Good Old Days Effect | B | 2 | 0 | fact-check |
-| Emotion at the Till | EMO-15 | FOMO | C | 4 | 2 | thin |
-| Emotion at the Till | EMO-16 | Never Shop Hungry | C | 3 | 3 | thin |
-| Emotion at the Till | EMO-60 | Shopping to Feel Whole | B | 3 | 0 | fact-check |
-| Emotion at the Till | EMO-61 | Spend It on Someone Else | B | 3 | 0 | fact-check |
-| Emotion at the Till | EMO-62 | The Lipstick Effect | B | 4 | 1 | fact-check |
-| The Senses and the Store | SEN-01 | Store Atmosphere | B | 3 | 0 | fact-check |
-| The Senses and the Store | SEN-02 | The Tempo Trick | C | 3 | 1 | fact-check |
-| The Senses and the Store | SEN-03 | Music That Matches | C | 4 | 2 | thin |
-| The Senses and the Store | SEN-04 | Scent Marketing | B | 2 | 0 | fact-check |
-| The Senses and the Store | SEN-05 | The Power of Touch | B | 2 | 0 | fact-check |
-| The Senses and the Store | SEN-06 | The Color of Money | B | 3 | 1 | fact-check |
-| The Senses and the Store | SEN-07 | When the Senses Cross Wires | B | 3 | 1 | fact-check |
-| The Senses and the Store | SEN-08 | Light and Warmth | C | 3 | 1 | fact-check |
-| The Senses and the Store | SEN-09 | Too Busy to Shop | B | 2 | 2 | thin |
-| The Senses and the Store | SEN-10 | The Long Way Round | B | 3 | 0 | fact-check |
-| The Senses and the Store | SEN-12 | Tall Glasses and Big Packs | B | 3 | 0 | fact-check |
-| The Senses and the Store | SEN-13 | Handle Facing Right | B | 2 | 0 | fact-check |
-| The Senses and the Store | SEN-14 | Eating With Your Eyes | B | 3 | 3 | thin |
-| Motivation, Rewards and Habits | MOT-01 | The Home-Stretch Push | B | 5 | 1 | fact-check |
-| Motivation, Rewards and Habits | MOT-02 | The Head-Start Trick | B | 3 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-03 | Focus on the Smaller Number | C | 4 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-04 | The Fresh Start Effect | B | 3 | 1 | fact-check |
-| Motivation, Rewards and Habits | MOT-05 | Unfinished Business | C | 5 | 1 | fact-check |
-| Motivation, Rewards and Habits | MOT-06 | The Curiosity Gap | B | 3 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-07 | The Slot-Machine Pull | B | 4 | 1 | fact-check |
-| Motivation, Rewards and Habits | MOT-09 | Wanting Isn't Liking | B | 4 | 1 | fact-check |
-| Motivation, Rewards and Habits | MOT-10 | The Joy of Looking Forward | B | 3 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-11 | Choice, Skill and Belonging | B | 2 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-12 | When Rewards Backfire | B | 4 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-13 | Aim High, Be Specific | B | 4 | 1 | fact-check |
-| Motivation, Rewards and Habits | MOT-14 | Creatures of Habit | B | 4 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-17 | The IKEA Effect | B | 4 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-18 | Show Your Work | B | 3 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-19 | Turning Life into a Game | B | 4 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-20 | Don't Break the Chain | C | 4 | 1 | fact-check |
-| Motivation, Rewards and Habits | MOT-21 | Gold, Silver and the Fear of Falling | B | 3 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-22 | The Scarcity Mindset | C | 5 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-23 | Desire Versus Willpower | B | 3 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-24 | I've Earned It | C | 3 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-25 | Don't Tell Me What to Do | B | 4 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-80 | Dream, Then Face the Obstacle | B | 2 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-81 | Feeling Secure Enough to Listen | B | 3 | 0 | fact-check |
-| Motivation, Rewards and Habits | MOT-82 | Feeling Safe, Taking Risks | C | 4 | 0 | fact-check |
-| Trust and Risk | TRU-01 | Putting Your Money Where Your Mouth Is | B | 2 | 0 | fact-check |
-| Trust and Risk | TRU-03 | No-Questions-Asked Returns | B | 4 | 1 | fact-check |
-| Trust and Risk | TRU-04 | The Little Padlock Badge | B | 3 | 1 | fact-check |
-| Trust and Risk | TRU-05 | First-Visit Trust | B | 2 | 0 | fact-check |
-| Trust and Risk | TRU-06 | Fear of the Unknown Product | B | 3 | 0 | fact-check |
-| Trust and Risk | TRU-07 | Show Your Workings | B | 2 | 0 | fact-check |
-| Trust and Risk | TRU-08 | The Recovery Bonus | C | 1 | 0 | fact-check |
-| Trust and Risk | TRU-09 | It's Not Just What You Get | B | 2 | 1 | fact-check |
-| Trust and Risk | TRU-10 | Gut Feelings About Risk | B | 2 | 0 | fact-check |
-| Trust and Risk | TRU-11 | Trusting the Machine | B | 3 | 1 | fact-check |
-| Loyalty and Keeping Customers | RET-02 | Throwing Good Money After Bad | B | 2 | 1 | fact-check |
-| Loyalty and Keeping Customers | RET-03 | Sticking With What You've Got | A | 1 | 1 | fact-check |
-| Loyalty and Keeping Customers | RET-04 | Points Make Prizes | B | 4 | 1 | fact-check |
-| Loyalty and Keeping Customers | RET-05 | The Gift Card in the Drawer | B | 2 | 0 | fact-check |
-| Loyalty and Keeping Customers | RET-06 | Surprise and Delight | C | 3 | 1 | fact-check |
-| Loyalty and Keeping Customers | RET-08 | Expectations Set the Bar | A | 2 | 0 | fact-check |
-| Loyalty and Keeping Customers | RET-09 | The Subscription You Forgot | B | 3 | 0 | fact-check |
-| Loyalty and Keeping Customers | RET-11 | Use It or Lose It | B | 2 | 0 | fact-check |
-| Loyalty and Keeping Customers | RET-60 | Double Jeopardy | A | 3 | 0 | fact-check |
-| How Messages Change Minds | PER-01 | Two Roads to Persuasion | B | 2 | 1 | fact-check |
-| How Messages Change Minds | PER-02 | Shortcut or Scrutiny | B | 1 | 0 | fact-check |
-| How Messages Change Minds | PER-03 | Spotting the Sales Pitch | B | 1 | 0 | fact-check |
-| How Messages Change Minds | PER-05 | The Persuasion Vaccine | B | 3 | 1 | fact-check |
-| How Messages Change Minds | PER-06 | Admitting the Downside | B | 2 | 1 | fact-check |
-| How Messages Change Minds | PER-07 | Lost in a Story | B | 1 | 0 | fact-check |
-| How Messages Change Minds | PER-08 | Go-Getters and Safe-Keepers | B | 2 | 1 | fact-check |
-| How Messages Change Minds | PER-09 | Messages That Feel Right | B | 2 | 0 | fact-check |
-| How Messages Change Minds | PER-10 | From Intention to Action | B | 1 | 0 | fact-check |
-| How Messages Change Minds | PER-11 | Useful and Easy | B | 2 | 2 | thin |
-| How Messages Change Minds | PER-13 | Suffering for It | C | 4 | 3 | thin |
-| How Messages Change Minds | PER-14 | Seen It Too Often | B | 2 | 0 | fact-check |
-| How Messages Change Minds | PER-15 | The Power of a Precise Number | C | 2 | 1 | fact-check |
-| How Messages Change Minds | PER-16 | Vivid Beats Dull, Sometimes | B | 2 | 1 | fact-check |
-| How Messages Change Minds | PER-17 | Asking Instead of Telling | C | 2 | 2 | thin |
-| How Messages Change Minds | PER-18 | Made Just for You | B | 2 | 0 | fact-check |
-| How Messages Change Minds | PER-19 | Helpful or Creepy? | B | 2 | 1 | fact-check |
-| How Messages Change Minds | PER-60 | Does Sex Sell? | B | 2 | 0 | fact-check |
-| How Messages Change Minds | PER-61 | Naming the Competitor | B | 3 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | EMO-02 | Gut Feelings | C | 2 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | MOT-08 | Better Than Expected | B | 3 | 0 | fact-check |
-| What Brain Scans Can and Can't Tell Us | NEU-01 | Your Brain at the Checkout | B | 4 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | NEU-02 | The Pepsi Paradox | B | 4 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | NEU-03 | The Price Tag Tastes Better | B | 4 | 0 | fact-check |
-| What Brain Scans Can and Can't Tell Us | NEU-04 | Brains That Predict Hits | B | 4 | 0 | fact-check |
-| What Brain Scans Can and Can't Tell Us | NEU-05 | Losses Hit the Brain Harder | B | 3 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | NEU-06 | The Brain's Common Currency | B | 3 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | NEU-07 | The Brain's Sweet Spot for Choice | C | 3 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | NEU-80 | So Close! | B | 4 | 0 | fact-check |
-| What Brain Scans Can and Can't Tell Us | SOC-25 | Likes Feel Like Money | B | 4 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | SOC-26 | The Brain's "You're Out of Step" Signal | C | 4 | 1 | fact-check |
-| What Brain Scans Can and Can't Tell Us | TIM-02 | The "Two Systems" Brain Story of Impatience | C | 2 | 0 | fact-check |
-| Famous Effects That Didn't Hold Up | HEU-28 | The Identifiable Victim Effect | D | 4 | 1 | fact-check |
-| Famous Effects That Didn't Hold Up | NEU-09 | The "Trust Hormone" Myth | D | 3 | 2 | thin |
-| Famous Effects That Didn't Hold Up | NEU-10 | The Mirror-Neuron Hype | D | 4 | 0 | fact-check |
-| Famous Effects That Didn't Hold Up | NEU-13 | The "Shopper Gene" and DNA-Marketing Myth | D | 3 | 2 | thin |
-| Famous Effects That Didn't Hold Up | PER-12 | The Itch of Inconsistency | D | 4 | 1 | fact-check |
-| Famous Effects That Didn't Hold Up | SOC-13 | "Be a Voter", Not "Vote" | D | 4 | 0 | fact-check |
-| Famous Effects That Didn't Hold Up | TIM-04 | Near and Far Thinking | D | 2 | 0 | fact-check |
-| Famous Effects That Didn't Hold Up | TIM-09 | Decision Deferral | D | 3 | 0 | fact-check |
+| Mental Shortcuts | HEU-01 | Anchoring | A | 0 | 0 | ready |
+| Mental Shortcuts | HEU-02 | The Availability Shortcut | B | 0 | 1 | fact-check |
+| Mental Shortcuts | HEU-03 | Judging by Resemblance | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-04 | Gut-Feeling Risk | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-05 | The Halo Effect | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-07 | The Decoy Effect | C | 0 | 0 | ready |
+| Mental Shortcuts | HEU-08 | The Middle Option | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-09 | Too Many Choices | C | 0 | 0 | ready |
+| Mental Shortcuts | HEU-11 | Less Is Better | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-12 | Side-by-Side vs. On Its Own | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-13 | Distinction Bias | C | 0 | 0 | ready |
+| Mental Shortcuts | HEU-14 | The Variety Trap | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-15 | The Mere Exposure Effect | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-16 | The Illusory Truth Effect | B | 0 | 1 | fact-check |
+| Mental Shortcuts | HEU-17 | Easy Feels True | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-18 | When Deciding Feels Hard | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-19 | Rhyme as Reason | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-20 | The Power of 'Because' | C | 0 | 0 | ready |
+| Mental Shortcuts | HEU-21 | Confirmation Bias | B | 0 | 0 | ready |
+| Mental Shortcuts | HEU-22 | Overconfidence and Optimism | A | 0 | 0 | ready |
+| Blind Spots About Ourselves and the Future | EMO-80 | Overestimating How Much It Will Hurt (or Help) | C | 0 | 1 | fact-check |
+| Blind Spots About Ourselves and the Future | HEU-26 | The Focusing Illusion | B | 0 | 0 | ready |
+| Blind Spots About Ourselves and the Future | HEU-24 | Sunny-Day Shopping | A | 0 | 0 | ready |
+| Blind Spots About Ourselves and the Future | HEU-25 | The Hot–Cold Empathy Gap | B | 0 | 1 | fact-check |
+| Blind Spots About Ourselves and the Future | TIM-80 | The End-of-History Illusion | C | 0 | 2 | thin |
+| Blind Spots About Ourselves and the Future | HEU-23 | The Planning Fallacy | B | 0 | 1 | fact-check |
+| Blind Spots About Ourselves and the Future | HEU-30 | Choice Blindness | B | 0 | 1 | fact-check |
+| Blind Spots About Ourselves and the Future | HEU-45 | Choice-Supportive Bias | B | 0 | 0 | ready |
+| Blind Spots About Ourselves and the Future | HEU-37 | Hindsight Bias | B | 0 | 1 | fact-check |
+| Blind Spots About Ourselves and the Future | HEU-29 | The Curse of Knowledge | B | 0 | 0 | ready |
+| Blind Spots About Ourselves and the Future | HEU-83 | The Bias Blind Spot | B | 0 | 0 | ready |
+| Blind Spots About Ourselves and the Future | HEU-82 | The Dunning–Kruger Effect | C | 0 | 2 | thin |
+| Blind Spots About Ourselves and the Future | HEU-84 | Taking Credit, Dodging Blame | B | 0 | 0 | ready |
+| Blind Spots About Ourselves and the Future | HEU-80 | The Illusion of Control | C | 0 | 0 | ready |
+| Blind Spots About Ourselves and the Future | HEU-81 | The Horoscope Effect | B | 0 | 3 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-35 | The Ostrich Effect | B | 0 | 0 | ready |
+| How We Judge Flaws, Status, and Labels | HEU-36 | Negativity Bias | B | 0 | 0 | ready |
+| How We Judge Flaws, Status, and Labels | HEU-40 | The Blemishing Effect | C | 0 | 1 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-39 | The Pratfall Effect | C | 0 | 4 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-63 | Less Is More Convincing | B | 0 | 1 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-27 | Scope Insensitivity | C | 0 | 3 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-61 | The Sold-Out Option | B | 0 | 0 | ready |
+| How We Judge Flaws, Status, and Labels | HEU-41 | The Need to Be Different | B | 0 | 0 | ready |
+| How We Judge Flaws, Status, and Labels | HEU-32 | The Snob Effect | B | 0 | 0 | ready |
+| How We Judge Flaws, Status, and Labels | HEU-33 | The Veblen Effect | C | 0 | 0 | ready |
+| How We Judge Flaws, Status, and Labels | HEU-44 | Brands as Shortcuts | B | 0 | 1 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-43 | The Country-of-Origin Effect | B | 0 | 4 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-42 | Familiarity Bias | B | 0 | 0 | ready |
+| How We Judge Flaws, Status, and Labels | HEU-60 | Touched by Others | B | 0 | 1 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-62 | Healthy Must Mean Boring | C | 0 | 0 | ready |
+| How We Judge Flaws, Status, and Labels | HEU-38 | The Ben Franklin Effect | C | 0 | 3 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-85 | The Mozart Effect | C | 0 | 2 | thin |
+| Gains, Losses and Risk | VAL-01 | Loss Aversion | B | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-02 | It's All Relative | A | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-03 | The Endowment Effect | C | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-04 | Psychological Ownership | B | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-05 | Sticking With What We've Got | B | 0 | 1 | fact-check |
+| Gains, Losses and Risk | VAL-06 | The Certainty Effect | B | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-07 | Long Shots and Sure Things | B | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-08 | The Framing Effect | B | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-09 | Gain vs Loss Messages | C | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-10 | The Lure of Zero Risk | B | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-11 | Fear of the Unknown | B | 0 | 1 | fact-check |
+| Gains, Losses and Risk | VAL-12 | Avoiding Regret | B | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-13 | Harm by Doing vs Not Doing | B | 0 | 1 | fact-check |
+| Gains, Losses and Risk | VAL-14 | Selling Winners, Keeping Losers | A | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-15 | Playing With the House's Money | B | 0 | 1 | fact-check |
+| Gains, Losses and Risk | VAL-60 | Smallest Debt First | C | 0 | 0 | ready |
+| Gains, Losses and Risk | VAL-80 | Checking Your Portfolio Too Often | C | 0 | 0 | ready |
+| Attention and Memory | ATT-01 | The Standout Effect | B | 0 | 2 | thin |
+| Attention and Memory | ATT-02 | A Picture Is Worth a Thousand Words | B | 0 | 1 | fact-check |
+| Attention and Memory | ATT-03 | The Peak–End Rule | B | 0 | 0 | ready |
+| Attention and Memory | ATT-04 | Duration Neglect | B | 0 | 0 | ready |
+| Attention and Memory | ATT-05 | Mental Overload | B | 0 | 0 | ready |
+| Attention and Memory | ATT-06 | The Magical Number Four | B | 0 | 0 | ready |
+| Attention and Memory | ATT-07 | Hick's Law | B | 0 | 0 | ready |
+| Attention and Memory | ATT-08 | Fitts's Law | B | 0 | 2 | thin |
+| Attention and Memory | ATT-09 | Familiar Design Conventions | C | 0 | 0 | ready |
+| Attention and Memory | ATT-10 | Beautiful Means Usable | B | 0 | 0 | ready |
+| Attention and Memory | ATT-11 | Banner Blindness | B | 0 | 0 | ready |
+| Attention and Memory | ATT-13 | Follow the Gaze | B | 0 | 0 | ready |
+| Attention and Memory | ATT-14 | Eye-Catching Packaging | B | 0 | 0 | ready |
+| Attention and Memory | ATT-15 | Look Longer, Like More | B | 0 | 1 | fact-check |
+| Attention and Memory | ATT-16 | Shelf Position | B | 0 | 0 | ready |
+| Attention and Memory | ATT-17 | Things That Belong Together | B | 0 | 1 | fact-check |
+| Attention and Memory | ATT-18 | The Invisible Gorilla | B | 0 | 0 | ready |
+| Attention and Memory | ATT-19 | Hearing Your Own Name | B | 0 | 0 | ready |
+| Attention and Memory | ATT-20 | It's All About Me | B | 0 | 0 | ready |
+| Attention and Memory | ATT-21 | Picture Yourself Using It | B | 0 | 0 | ready |
+| Attention and Memory | ATT-22 | Say It Concretely | C | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-01 | Charm Pricing | A | 0 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-32 | What Price Endings Signal | C | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-02 | Round vs. Precise Prices | B | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-22 | How Prices Look | C | 0 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-60 | The Money Illusion | B | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-04 | The Price in Your Head | A | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-31 | Training Customers to Wait | B | 0 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-03 | You Get What You Pay For | B | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-19 | Relative Savings | B | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-20 | More for the Same | B | 0 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-21 | 'Up To 70% Off' | C | 0 | 2 | thin |
+| How Price Tags and Discounts Fool the Eye | PRC-05 | The Thrill of the Deal | B | 0 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-25 | Coupons and Promo Codes | B | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-16 | The Power of Free | B | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-17 | The Free-Shipping Threshold | B | 0 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-13 | Split Prices | B | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-14 | Drip Pricing | B | 0 | 0 | ready |
+| How Price Tags and Discounts Fool the Eye | PRC-15 | Hidden Add-On Prices | A | 0 | 0 | ready |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-06 | Mental Accounting | A | 0 | 0 | ready |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-10 | The Denomination Effect | B | 0 | 0 | ready |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-11 | The Points Illusion | B | 0 | 0 | ready |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-07 | The Pain of Paying | B | 0 | 0 | ready |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-08 | The Credit Card Effect | C | 0 | 3 | thin |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-12 | Pennies a Day | B | 0 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-30 | Buy Now, Pay Later | B | 0 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-61 | The Minimum Payment Trap | A | 0 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-18 | Bundling | B | 0 | 0 | ready |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-09 | Use It or Lose It (Payment Depreciation) | B | 0 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-23 | The Flat-Rate Bias | A | 0 | 0 | ready |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-24 | Paying Not to Go to the Gym | B | 0 | 0 | ready |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-28 | Price Fairness | B | 0 | 2 | thin |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-29 | Surge Pricing Backlash | B | 0 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-27 | Pay What You Want | A | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-01 | Foot in the Door | C | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-02 | Door in the Face | B | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-03 | The Low-Ball | B | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-04 | But Wait, There's More! | B | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-05 | Even a Penny Helps | B | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-06 | 'But You Are Free' | C | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-07 | Disrupt Then Reframe | C | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-08 | Living Up to a Label | C | 0 | 1 | fact-check |
+| The Classic Levers of Influence | CMP-09 | Asking Changes Doing | B | 0 | 0 | ready |
+| The Classic Levers of Influence | CMP-10 | Fear, Then Relief | C | 0 | 1 | fact-check |
+| The Classic Levers of Influence | CMP-60 | Ask for One First | B | 0 | 0 | ready |
+| The Classic Levers of Influence | INF-01 | Reciprocity | A | 0 | 1 | fact-check |
+| The Classic Levers of Influence | INF-02 | The Consistency Trap | B | 0 | 0 | ready |
+| The Classic Levers of Influence | INF-03 | Social Proof | A | 0 | 1 | fact-check |
+| The Classic Levers of Influence | INF-04 | The Power of Authority | B | 0 | 0 | ready |
+| The Classic Levers of Influence | INF-05 | The Liking Effect | B | 0 | 0 | ready |
+| The Classic Levers of Influence | INF-06 | Scarcity | B | 0 | 0 | ready |
+| The Classic Levers of Influence | INF-08 | The Contrast Effect | A | 0 | 0 | ready |
+| The Classic Levers of Influence | INF-09 | Setting the Scene | C | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-01 | Everybody's Doing It | A | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-02 | What People Approve Of | C | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-03 | The Backfire of "Average" | B | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-04 | The Growing Trend | C | 0 | 1 | fact-check |
+| The Crowd in Your Head | SOC-84 | Everyone Else Seems Fine With It | B | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-80 | Everyone Thinks Like Me | B | 0 | 1 | fact-check |
+| The Crowd in Your Head | SOC-05 | Going Along with the Group | B | 0 | 1 | fact-check |
+| The Crowd in Your Head | SOC-06 | Following the Crowd | A | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-10 | The Wisdom of Crowds | B | 0 | 1 | fact-check |
+| The Crowd in Your Head | SOC-07 | The Power of Stars | A | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-08 | Too Good to Be True | B | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-09 | The Loud Ones Write Reviews | A | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-11 | Us and Them | B | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-12 | Buying Who We Are | B | 0 | 2 | thin |
+| The Crowd in Your Head | SOC-62 | Buy Local, Feel Loyal | B | 0 | 1 | fact-check |
+| The Crowd in Your Head | SOC-14 | Showing Off | A | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-15 | Why We Share | B | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-16 | Friends Bring Better Customers | A | 0 | 0 | ready |
+| The Crowd in Your Head | SOC-24 | The Gift and the Debt | B | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-17 | The One-Sided Friendship | B | 0 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-18 | Who Says It Matters | B | 0 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-19 | The Right Famous Face | B | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-22 | Beautiful Is Good | B | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-20 | The Sleeper Effect | C | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-21 | The Chameleon Effect | B | 0 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-61 | The Product With a Face | B | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-23 | Being Watched | C | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-81 | The Spotlight Effect | C | 0 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-88 | The Hawthorne Effect | C | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-82 | Social Loafing | B | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-83 | The Bystander Effect | B | 0 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-85 | Blaming the Person, Not the Situation | B | 0 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-86 | Fair Shares | B | 0 | 0 | ready |
+| Messengers, Observers, and Fairness | SOC-87 | I'll Chip In If You Do | B | 0 | 2 | thin |
+| Messengers, Observers, and Fairness | SOC-60 | Buy One, Help One | B | 0 | 0 | ready |
+| Choice Architecture | CHO-01 | The Power of the Pre-Ticked Box | A | 0 | 0 | ready |
+| Choice Architecture | CHO-03 | Make Me Choose | B | 0 | 0 | ready |
+| Choice Architecture | CHO-04 | The Hassle Factor | A | 0 | 0 | ready |
+| Choice Architecture | CHO-05 | Sludge | B | 0 | 0 | ready |
+| Choice Architecture | CHO-06 | Out of Sight, Out of Budget | A | 0 | 0 | ready |
+| Choice Architecture | CHO-07 | First on the List | A | 0 | 0 | ready |
+| Choice Architecture | CHO-08 | First and Last Impressions | B | 0 | 2 | thin |
+| Choice Architecture | CHO-09 | Divide and Steer | B | 0 | 0 | ready |
+| Choice Architecture | CHO-10 | Keep It Simple | B | 0 | 0 | ready |
+| Choice Architecture | CHO-11 | Bite-Sized Steps | B | 0 | 1 | fact-check |
+| Choice Architecture | CHO-12 | Just a Reminder | A | 0 | 0 | ready |
+| Choice Architecture | CHO-13 | If-Then Planning | B | 0 | 1 | fact-check |
+| Choice Architecture | CHO-14 | Tying Yourself to the Mast | B | 0 | 0 | ready |
+| Choice Architecture | CHO-15 | Audiobooks Only at the Gym | B | 0 | 0 | ready |
+| Choice Architecture | CHO-16 | Seeing Your Own Numbers | A | 0 | 0 | ready |
+| Choice Architecture | CHO-17 | Keeping Up with the Neighbors | A | 0 | 0 | ready |
+| Choice Architecture | CHO-18 | Within Arm's Reach | B | 0 | 0 | ready |
+| Choice Architecture | CHO-60 | Fewer Products, Same Choice | C | 0 | 0 | ready |
+| Time, Deadlines and Urgency | TIM-01 | Present Bias | B | 0 | 0 | ready |
+| Time, Deadlines and Urgency | TIM-03 | The Deadline Effect | B | 0 | 0 | ready |
+| Time, Deadlines and Urgency | TIM-05 | Time vs. Money Framing | C | 0 | 1 | fact-check |
+| Time, Deadlines and Urgency | TIM-06 | The Psychology of Waiting | B | 0 | 0 | ready |
+| Time, Deadlines and Urgency | TIM-07 | Speed and Patience Online | B | 0 | 0 | ready |
+| Time, Deadlines and Urgency | TIM-08 | The Payday Effect | A | 0 | 2 | thin |
+| Time, Deadlines and Urgency | TIM-81 | Small Sums Can't Wait, Debts Can't Either | B | 0 | 2 | thin |
+| Emotion at the Till | EMO-01 | Fast Brain, Slow Brain | C | 0 | 0 | ready |
+| Emotion at the Till | EMO-03 | Fear Makes You Careful, Anger Makes You Bold | C | 0 | 0 | ready |
+| Emotion at the Till | EMO-04 | Sad Shoppers Pay More | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-05 | Rose-Tinted Moods | C | 0 | 0 | ready |
+| Emotion at the Till | EMO-06 | Fired Up and Sharing | C | 0 | 0 | ready |
+| Emotion at the Till | EMO-07 | Retail Therapy | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-08 | The Fading Thrill | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-09 | Experiences Over Things | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-10 | Fun Purchases Need an Excuse | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-11 | Earning the Right to Indulge | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-12 | Scare Tactics | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-13 | Funny Ads | B | 0 | 2 | thin |
+| Emotion at the Till | EMO-14 | The Good Old Days Effect | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-15 | FOMO | C | 0 | 2 | thin |
+| Emotion at the Till | EMO-16 | Never Shop Hungry | C | 0 | 3 | thin |
+| Emotion at the Till | EMO-60 | Shopping to Feel Whole | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-61 | Spend It on Someone Else | B | 0 | 0 | ready |
+| Emotion at the Till | EMO-62 | The Lipstick Effect | B | 0 | 1 | fact-check |
+| The Senses and the Store | SEN-01 | Store Atmosphere | B | 0 | 0 | ready |
+| The Senses and the Store | SEN-02 | The Tempo Trick | C | 0 | 1 | fact-check |
+| The Senses and the Store | SEN-03 | Music That Matches | C | 0 | 2 | thin |
+| The Senses and the Store | SEN-04 | Scent Marketing | B | 0 | 0 | ready |
+| The Senses and the Store | SEN-05 | The Power of Touch | B | 0 | 0 | ready |
+| The Senses and the Store | SEN-06 | The Color of Money | B | 0 | 1 | fact-check |
+| The Senses and the Store | SEN-07 | When the Senses Cross Wires | B | 0 | 1 | fact-check |
+| The Senses and the Store | SEN-08 | Light and Warmth | C | 0 | 1 | fact-check |
+| The Senses and the Store | SEN-09 | Too Busy to Shop | B | 0 | 2 | thin |
+| The Senses and the Store | SEN-10 | The Long Way Round | B | 0 | 0 | ready |
+| The Senses and the Store | SEN-12 | Tall Glasses and Big Packs | B | 0 | 0 | ready |
+| The Senses and the Store | SEN-13 | Handle Facing Right | B | 0 | 0 | ready |
+| The Senses and the Store | SEN-14 | Eating With Your Eyes | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-01 | The Home-Stretch Push | B | 0 | 1 | fact-check |
+| Motivation, Rewards and Habits | MOT-02 | The Head-Start Trick | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-03 | Focus on the Smaller Number | C | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-04 | The Fresh Start Effect | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-05 | Unfinished Business | C | 0 | 1 | fact-check |
+| Motivation, Rewards and Habits | MOT-06 | The Curiosity Gap | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-07 | The Slot-Machine Pull | B | 0 | 1 | fact-check |
+| Motivation, Rewards and Habits | MOT-09 | Wanting Isn't Liking | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-10 | The Joy of Looking Forward | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-11 | Choice, Skill and Belonging | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-12 | When Rewards Backfire | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-13 | Aim High, Be Specific | B | 0 | 1 | fact-check |
+| Motivation, Rewards and Habits | MOT-14 | Creatures of Habit | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-17 | The IKEA Effect | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-18 | Show Your Work | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-19 | Turning Life into a Game | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-20 | Don't Break the Chain | C | 0 | 1 | fact-check |
+| Motivation, Rewards and Habits | MOT-21 | Gold, Silver and the Fear of Falling | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-22 | The Scarcity Mindset | C | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-23 | Desire Versus Willpower | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-24 | I've Earned It | C | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-25 | Don't Tell Me What to Do | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-80 | Dream, Then Face the Obstacle | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-81 | Feeling Secure Enough to Listen | B | 0 | 0 | ready |
+| Motivation, Rewards and Habits | MOT-82 | Feeling Safe, Taking Risks | C | 0 | 0 | ready |
+| Trust and Risk | TRU-01 | Putting Your Money Where Your Mouth Is | B | 0 | 0 | ready |
+| Trust and Risk | TRU-03 | No-Questions-Asked Returns | B | 0 | 1 | fact-check |
+| Trust and Risk | TRU-04 | The Little Padlock Badge | B | 0 | 1 | fact-check |
+| Trust and Risk | TRU-05 | First-Visit Trust | B | 0 | 0 | ready |
+| Trust and Risk | TRU-06 | Fear of the Unknown Product | B | 0 | 0 | ready |
+| Trust and Risk | TRU-07 | Show Your Workings | B | 0 | 0 | ready |
+| Trust and Risk | TRU-08 | The Recovery Bonus | C | 0 | 0 | ready |
+| Trust and Risk | TRU-09 | It's Not Just What You Get | B | 0 | 1 | fact-check |
+| Trust and Risk | TRU-10 | Gut Feelings About Risk | B | 0 | 0 | ready |
+| Trust and Risk | TRU-11 | Trusting the Machine | B | 0 | 1 | fact-check |
+| Loyalty and Keeping Customers | RET-02 | Throwing Good Money After Bad | B | 0 | 1 | fact-check |
+| Loyalty and Keeping Customers | RET-03 | Sticking With What You've Got | A | 0 | 1 | fact-check |
+| Loyalty and Keeping Customers | RET-04 | Points Make Prizes | B | 0 | 1 | fact-check |
+| Loyalty and Keeping Customers | RET-05 | The Gift Card in the Drawer | B | 0 | 0 | ready |
+| Loyalty and Keeping Customers | RET-06 | Surprise and Delight | C | 0 | 1 | fact-check |
+| Loyalty and Keeping Customers | RET-08 | Expectations Set the Bar | A | 0 | 0 | ready |
+| Loyalty and Keeping Customers | RET-09 | The Subscription You Forgot | B | 0 | 0 | ready |
+| Loyalty and Keeping Customers | RET-11 | Use It or Lose It | B | 0 | 0 | ready |
+| Loyalty and Keeping Customers | RET-60 | Double Jeopardy | A | 0 | 0 | ready |
+| How Messages Change Minds | PER-01 | Two Roads to Persuasion | B | 0 | 1 | fact-check |
+| How Messages Change Minds | PER-02 | Shortcut or Scrutiny | B | 0 | 0 | ready |
+| How Messages Change Minds | PER-03 | Spotting the Sales Pitch | B | 0 | 0 | ready |
+| How Messages Change Minds | PER-05 | The Persuasion Vaccine | B | 0 | 1 | fact-check |
+| How Messages Change Minds | PER-06 | Admitting the Downside | B | 0 | 1 | fact-check |
+| How Messages Change Minds | PER-07 | Lost in a Story | B | 0 | 0 | ready |
+| How Messages Change Minds | PER-08 | Go-Getters and Safe-Keepers | B | 0 | 1 | fact-check |
+| How Messages Change Minds | PER-09 | Messages That Feel Right | B | 0 | 0 | ready |
+| How Messages Change Minds | PER-10 | From Intention to Action | B | 0 | 0 | ready |
+| How Messages Change Minds | PER-11 | Useful and Easy | B | 0 | 2 | thin |
+| How Messages Change Minds | PER-13 | Suffering for It | C | 0 | 1 | fact-check |
+| How Messages Change Minds | PER-14 | Seen It Too Often | B | 0 | 0 | ready |
+| How Messages Change Minds | PER-15 | The Power of a Precise Number | C | 0 | 1 | fact-check |
+| How Messages Change Minds | PER-16 | Vivid Beats Dull, Sometimes | B | 0 | 1 | fact-check |
+| How Messages Change Minds | PER-17 | Asking Instead of Telling | C | 0 | 2 | thin |
+| How Messages Change Minds | PER-18 | Made Just for You | B | 0 | 0 | ready |
+| How Messages Change Minds | PER-19 | Helpful or Creepy? | B | 0 | 1 | fact-check |
+| How Messages Change Minds | PER-60 | Does Sex Sell? | B | 0 | 0 | ready |
+| How Messages Change Minds | PER-61 | Naming the Competitor | B | 0 | 1 | fact-check |
+| What Brain Scans Can and Can't Tell Us | EMO-02 | Gut Feelings | C | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | MOT-08 | Better Than Expected | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | NEU-01 | Your Brain at the Checkout | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | NEU-02 | The Pepsi Paradox | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | NEU-03 | The Price Tag Tastes Better | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | NEU-04 | Brains That Predict Hits | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | NEU-05 | Losses Hit the Brain Harder | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | NEU-06 | The Brain's Common Currency | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | NEU-07 | The Brain's Sweet Spot for Choice | C | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | NEU-80 | So Close! | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | SOC-25 | Likes Feel Like Money | B | 0 | 0 | ready |
+| What Brain Scans Can and Can't Tell Us | SOC-26 | The Brain's "You're Out of Step" Signal | C | 0 | 1 | fact-check |
+| What Brain Scans Can and Can't Tell Us | TIM-02 | The "Two Systems" Brain Story of Impatience | C | 0 | 0 | ready |
+| Famous Effects That Didn't Hold Up | HEU-28 | The Identifiable Victim Effect | D | 0 | 1 | fact-check |
+| Famous Effects That Didn't Hold Up | NEU-09 | The "Trust Hormone" Myth | D | 0 | 0 | ready |
+| Famous Effects That Didn't Hold Up | NEU-10 | The Mirror-Neuron Hype | D | 0 | 0 | ready |
+| Famous Effects That Didn't Hold Up | NEU-13 | The "Shopper Gene" and DNA-Marketing Myth | D | 0 | 0 | ready |
+| Famous Effects That Didn't Hold Up | PER-12 | The Itch of Inconsistency | D | 0 | 1 | fact-check |
+| Famous Effects That Didn't Hold Up | SOC-13 | "Be a Voter", Not "Vote" | D | 0 | 0 | ready |
+| Famous Effects That Didn't Hold Up | TIM-04 | Near and Far Thinking | D | 0 | 0 | ready |
+| Famous Effects That Didn't Hold Up | TIM-09 | Decision Deferral | D | 0 | 0 | ready |

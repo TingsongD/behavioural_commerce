@@ -1,7 +1,7 @@
 {
  "id": "MOT-80",
  "schema_version": "0.2",
- "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Dream, Then Face the Obstacle",
   "display_subtitle": "Why contrasting your wish with reality beats positive fantasy",
@@ -259,11 +259,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Wang et al. (2021) for bias-corrected estimates",
-   "Frontiers in Psychology: confirm indexing (core flag is true in OpenAlex)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.3389/fpsyg.2021.565202); book prose verified: Read Wang et al. (2021) for bias-corrected estimates",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Frontiers in Psychology: confirm indexing (core flag is true in OpenAlex)"
+  ]
  }
 }

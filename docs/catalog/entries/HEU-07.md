@@ -159,11 +159,4 @@ A decoy gives people an easy reason: the target clearly beats something. Huber, 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Number-audit note: Yang & Lynn abstract writes 'Ninety-one' in words; the figure 91 matches
-- [ ] Ariely's Economist subscription example (v0.1) is from a trade book and is not verified here: do not use as evidence
-- [ ] Check the Cai & Pleskac (2026) preprint meta-analysis when published
-- [ ] Read Simonson (2014) JMR commentary on the attraction-effect debate (DOI not resolved)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

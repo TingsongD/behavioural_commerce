@@ -131,6 +131,7 @@ The idea comes from behaviourism: animals expend more effort as they approach a 
 
 - Has the café-card acceleration been replicated with large-scale loyalty data from other retailers?
 - When does the 'middle slump' outweigh the final push in real programmes?
+- Future literature watch: Search for independent large-scale loyalty-programme replications (none verified in this pass)
 
 ## Related terms
 
@@ -150,12 +151,4 @@ The idea comes from behaviourism: animals expend more effort as they approach a 
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Kivetz et al. (2006) full text (open access): extract sample sizes and the size of the purchase acceleration before quoting any figure
-- [ ] Cryder, Loewenstein & Seltman (2013) has no abstract in Crossref/OpenAlex: read the full text to confirm the charity goal-gradient finding (currently unverified-memory)
-- [ ] Hull (1932) has no abstract: the description of the animal finding is taken from the Kivetz et al. (2006) abstract; confirm against Hull's full text if the book describes the maze studies
-- [ ] Harkin et al. (2016) is about progress monitoring in general, not the goal gradient; keep its number only as context
-- [ ] Search for independent large-scale loyalty-programme replications (none verified in this pass)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

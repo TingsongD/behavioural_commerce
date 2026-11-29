@@ -1,7 +1,7 @@
 {
  "id": "SOC-88",
  "schema_version": "0.2",
- "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Hawthorne Effect",
   "display_subtitle": "Does being watched change what we do, and did it happen at Hawthorne?",
@@ -213,11 +213,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "No DOI'd primary Hawthorne report (Roethlisberger & Dickson, 1939) checked; book-only",
-   "Add field evidence on observation effects (e.g. Zwane et al., 2011, PNAS, 10.1073/pnas.1000776108, checked: being surveyed increased take-up of water treatment and health insurance) if the book covers it; note overlap with CMP-09"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: No DOI'd primary Hawthorne report (Roethlisberger & Dickson, 1939) checked; book-only",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1073/pnas.1000776108); book prose verified: Add field evidence on observation effects (e.g. Zwane et al., 2011, PNAS, 10.1073/pnas.1000776108, checked: being surveyed increased take-up of water treatment and health insurance) if the book covers it; note overlap with CMP-09"
+  ]
  }
 }

@@ -126,9 +126,4 @@ Instalment prices make a purchase look smaller ('$25' rather than '$100'), lower
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Di Maggio, Katz & Williams (2022) is NBER working paper w30508 (checked; not peer-reviewed); check whether a journal version has since been published before citing
-- [ ] Read Berg et al. (2025, JFE) full text (no abstract)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

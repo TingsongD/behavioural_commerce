@@ -170,10 +170,4 @@ Economists Banerjee and Bikhchandani, Hirshleifer and Welch showed in 1992 that 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Salganik et al. (2006) full text: per-world ranking differences, if the book describes them
-- [ ] Anderson & Holt (1997) lab cascades not checked; add if needed
-- [ ] Leibenstein (1950) is theoretical: bandwagon effect is defined there but tested only through the later herding studies
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

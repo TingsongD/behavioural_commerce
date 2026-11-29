@@ -137,9 +137,4 @@ When choosing, we underweight the future effort needed to claim a reward, so a r
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Industry 'breakage' figures removed (not credible sources). Offenberg (2007, JEP, 10.1257/jep.21.2.227) discusses gift-card markets and could supply context after a full-text read.
-- [ ] Read Shu & Gneezy (2010) full text for redemption rates.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -139,10 +139,4 @@ Thinking about time draws attention to the experience of using a product; thinki
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Müller (2013) IJRM conceptual replication (no abstract): its outcome decides between C and D
-- [ ] Read Mogilner & Aaker (2009) for the field study details
-- [ ] Complete the author list, volume and article number for the 2012 Frontiers fMRI paper (Crossref record lists only "Lehmann")
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

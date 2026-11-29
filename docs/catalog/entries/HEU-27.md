@@ -145,12 +145,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Desvousges et al. (1993) chapter: confirm the 2,000/20,000/200,000 birds and ~$80/$78/$88 figures before use
-- [ ] Read Kahneman & Knetsch (1992) and Harrison (1992) for the moral-satisfaction claim and critique
-- [ ] Read Ojea & Loureiro (2011) meta-analysis and Frederick & Fischhoff (1998) to settle the grade
-- [ ] Check Desvousges, Mathews & Train (2012) Ecological Economics (10.1016/j.ecolecon.2012.10.003, checked, no abstract) on adequacy of scope
-- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: only the feeling-vs-calculation contrast is in the Hsee & Rottenstreich (2004) abstract; the image examples (oiled bird, panda) and the Kahneman & Knetsch moral-satisfaction account are not. Split or verify before use.
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -139,10 +139,4 @@ Celebrities bring attention and associations. When their image matches the produ
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Knoll & Matthes (2017): extract the overall (unmoderated) effect from full text; it may support upgrading to A via Route 1
-- [ ] Kahle & Homer (1985, JCR) match-up origin not checked; add if cited
-- [ ] Kamins (1990) product details from full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

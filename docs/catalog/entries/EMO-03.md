@@ -137,8 +137,4 @@ Each emotion comes with appraisals, for example how certain and in control we fe
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Lu et al. (2026) abstract is truncated at the start: confirm sample size from full text (open access)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

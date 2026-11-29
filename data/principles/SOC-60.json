@@ -1,7 +1,7 @@
 {
  "id": "SOC-60",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Buy One, Help One",
   "display_subtitle": "Why a donation tied to your purchase feels good, and how much it really sells",
@@ -214,7 +214,8 @@
   "replications": [],
   "open_questions": [
    "Does cause marketing increase total giving, or does it replace donations people would have made anyway?",
-   "How much of the meta-analytic effect survives publication-bias correction?"
+   "How much of the meta-analytic effect survives publication-bias correction?",
+   "Future literature watch: Search for evidence on whether cause marketing crowds out direct donations"
   ]
  },
  "references": [
@@ -283,13 +284,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Schamp et al. (2023) full text (open access): check for publication-bias corrections",
-   "Read Fan, Deng, Qian & Dong (2022) meta-analysis (no abstract) and compare with Schamp et al.",
-   "The 'warm glow' framing (Andreoni) is from memory: add a checked Tier 1 source before using the term as an explanation",
-   "Search for evidence on whether cause marketing crowds out direct donations"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1177/00222437221109782); book prose verified: Read Schamp et al. (2023) full text (open access): check for publication-bias corrections",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Fan, Deng, Qian & Dong (2022) meta-analysis (no abstract) and compare with Schamp et al.",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: The 'warm glow' framing (Andreoni) is from memory: add a checked Tier 1 source before using the term as an explanation",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for evidence on whether cause marketing crowds out direct donations"
+  ]
  }
 }

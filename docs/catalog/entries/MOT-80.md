@@ -139,9 +139,4 @@ Contrasting the dream with the obstacle signals that action is needed, and peopl
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Wang et al. (2021) for bias-corrected estimates
-- [ ] Frontiers in Psychology: confirm indexing (core flag is true in OpenAlex)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

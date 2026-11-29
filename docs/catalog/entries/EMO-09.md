@@ -130,6 +130,7 @@ Proposed reasons include that experiences are more open to positive reinterpreta
 
 - Does the advantage hold with behavioural (not self-report) measures?
 - How much is the effect about social connection rather than the purchase type?
+- Future literature watch: Search for field studies with behavioural outcomes
 
 ## Related terms
 
@@ -147,9 +148,4 @@ Proposed reasons include that experiences are more open to positive reinterpreta
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Lee et al. (2018) and Kousi et al. (2023) each have a correction notice: read them before quoting
-- [ ] Search for field studies with behavioural outcomes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

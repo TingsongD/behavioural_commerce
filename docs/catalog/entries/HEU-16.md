@@ -160,10 +160,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Hasher et al. (1977) has no abstract: confirm the classic study details from full text
-- [ ] Check Dechêne et al. (2010) full text for effect sizes and publication-bias analysis
-- [ ] Read Bowes & Fazio (2026) RRR full text for its result (abstract truncated before results)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

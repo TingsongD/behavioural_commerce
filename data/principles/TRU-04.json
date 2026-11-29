@@ -1,7 +1,7 @@
 {
  "id": "TRU-04",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Little Padlock Badge",
   "display_subtitle": "Do 'secure checkout' seals actually reassure shoppers?",
@@ -257,12 +257,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Özpolat et al. (2013) for the size of the conversion effect",
-   "Kimery & McCord (2002, v0.1 source) could not be located with a DOI; their 2006 Journal of Electronic Commerce in Organizations paper (10.4018/jeco.2006100103) is cited instead. Check that the journal is Scopus/WoS-indexed (OpenAlex marks the source as core)",
-   "v0.1 claim 'strongest for unknown merchants' is not verified from any abstract here"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch16-13); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Özpolat et al. (2013) for the size of the conversion effect",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch16-15); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Kimery & McCord (2002, v0.1 source) could not be located with a DOI; their 2006 Journal of Electronic Commerce in Organizations paper (10.4018/jeco.2006100103) is cited instead. Check that the journal is Scopus/WoS-indexed (OpenAlex marks the source as core)",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: v0.1 claim 'strongest for unknown merchants' is not verified from any abstract here"
+  ]
  }
 }

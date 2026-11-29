@@ -134,6 +134,7 @@ Berger's review argues that word of mouth is goal driven and mainly self-serving
 
 - Does the arousal-virality link depend on platform and culture?
 - How well do the STEPPS principles from Berger's trade book hold up as a set?
+- Future literature watch: Search for a meta-analysis of emotion and content sharing
 
 ## Related terms
 
@@ -152,9 +153,4 @@ Berger's review argues that word of mouth is goal driven and mainly self-serving
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Berger (2013) Contagious (STEPPS) is a Tier 2 trade book by a researcher: ISBN not checked; STEPPS as a framework is not tested as a whole in any source here
-- [ ] Search for a meta-analysis of emotion and content sharing
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

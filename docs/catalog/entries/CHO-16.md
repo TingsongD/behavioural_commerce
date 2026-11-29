@@ -143,9 +143,4 @@ Feedback makes invisible behaviour visible and draws attention to it. Kluger and
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Allcott (2011, Journal of Public Economics) has no abstract available: confirm the ~2% Opower energy reduction from full text before quoting it (v0.1 figure)
-- [ ] Opower reports combine personal feedback with social comparison; the book should not attribute effects to feedback alone
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

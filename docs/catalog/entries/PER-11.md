@@ -142,9 +142,4 @@ People weigh expected benefits against effort. Davis (1989) found ease of use ma
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read King & He (2006) and Legris et al. (2003) full texts
-- [ ] Gefen et al. (2003) abstract truncated: confirm trust finding from full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

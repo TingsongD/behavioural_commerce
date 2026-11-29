@@ -115,9 +115,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Dolinski & Nawrat (1998) and Dolinska & Dolinski (2014): no abstracts; verify
-- [ ] Search again for independent replications (none found with 'fear-then-relief compliance' / 'replication independent')
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

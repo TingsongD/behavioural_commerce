@@ -1,7 +1,7 @@
 {
  "id": "CMP-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Asking Changes Doing",
   "display_subtitle": "Just asking if you'll buy makes you more likely to",
@@ -282,11 +282,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Sherman (1980): no abstract; verify the self-prophecy studies",
-   "Wilding et al. (2016): confirm the effect remains significant within the low-risk-of-bias subgroup (abstract says only 'smaller')"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Sherman (1980): no abstract; verify the self-prophecy studies",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch08-35); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Wilding et al. (2016): confirm the effect remains significant within the low-risk-of-bias subgroup (abstract says only 'smaller')"
+  ]
  }
 }

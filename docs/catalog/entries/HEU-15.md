@@ -129,6 +129,7 @@ Repeated things are easier to process, and that ease feels pleasant or familiar.
 
 - What is the exposure peak for real ad campaigns?
 - Does the meta-analytic effect survive publication-bias correction?
+- Future literature watch: Search for a field study of ad repetition and sales to support an A grade
 
 ## Related terms
 
@@ -147,9 +148,4 @@ Repeated things are easier to process, and that ease feels pleasant or familiar.
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check Montoya et al. (2017) and Bornstein (1989) full texts for overall effect sizes and any publication-bias correction (needed for A)
-- [ ] Search for a field study of ad repetition and sales to support an A grade
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

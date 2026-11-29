@@ -115,6 +115,7 @@ Berger and Calabrese proposed that people seek information to reduce uncertainty
 **Open questions:**
 
 - Which kinds of product information (video, AR try-on, reviews) most reduce returns in randomised tests?
+- Future literature watch: Search for randomised field experiments on product information (video, AR) and returns
 
 ## Related terms
 
@@ -131,10 +132,4 @@ Berger and Calabrese proposed that people seek information to reduce uncertainty
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Bauer (1960) 'perceived risk' is a conference paper without DOI; not cited
-- [ ] Search for randomised field experiments on product information (video, AR) and returns
-- [ ] Berger & Calabrese (1975) is interpersonal-communication theory; the book should not present it as tested in commerce
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

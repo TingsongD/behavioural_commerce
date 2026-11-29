@@ -143,9 +143,4 @@ Admitting a drawback signals honesty, so the source seems more credible (attribu
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Eisend (2006) full text for advertising-specific effect sizes
-- [ ] Allen (1991): OpenAlex marks the venue as not core; confirm indexing
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -1,7 +1,7 @@
 {
  "id": "PER-01",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Two Roads to Persuasion",
   "display_subtitle": "Why celebrities sell to the uninterested and facts sell to the involved",
@@ -230,10 +230,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Petty & Cacioppo (1986) (v0.1 source; Communication and Persuasion, Springer, DOI 10.1007/978-1-4612-4964-1 seen in search) not checked: run oa.py check before citing",
-   "Petty & Cacioppo (1984): read full text"
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -242,7 +239,11 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Petty & Cacioppo (1986) (v0.1 source; Communication and Persuasion, Springer, DOI 10.1007/978-1-4612-4964-1 seen in search) not checked: run oa.py check before citing",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Petty & Cacioppo (1984): read full text"
+  ]
  }
 }

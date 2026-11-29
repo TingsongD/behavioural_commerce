@@ -120,6 +120,7 @@ Judging quality takes effort and knowledge. A brand we know, linked in memory wi
 
 - Is there a meta-analysis of brand-name effects on perceived quality?
 - Does informing shoppers about equivalence reduce the brand premium in a field experiment?
+- Future literature watch: Search for a meta-analysis of brand name and price-quality effects (e.g. Rao & Monroe 1989, JMR) and check it
 
 ## Related terms
 
@@ -135,9 +136,4 @@ Judging quality takes effort and knowledge. A brand we know, linked in memory wi
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Erdem & Swait (1998) full text
-- [ ] Search for a meta-analysis of brand name and price-quality effects (e.g. Rao & Monroe 1989, JMR) and check it
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

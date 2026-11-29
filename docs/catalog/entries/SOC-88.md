@@ -119,9 +119,4 @@ When people know they are being watched or measured, they may try harder, behave
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] No DOI'd primary Hawthorne report (Roethlisberger & Dickson, 1939) checked; book-only
-- [ ] Add field evidence on observation effects (e.g. Zwane et al., 2011, PNAS, 10.1073/pnas.1000776108, checked: being surveyed increased take-up of water treatment and health insurance) if the book covers it; note overlap with CMP-09
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -111,6 +111,7 @@ Naming a well-known rival invites people to process the message and puts the spo
 
 - Do the 1990s findings hold for digital and social media comparison ads?
 - How do comparative claims by influencers compare with brand ads?
+- Future literature watch: Search for a newer meta-analysis or field study of comparative ads
 
 ## Related terms
 
@@ -125,10 +126,4 @@ Naming a well-known rival invites people to process the message and puts the spo
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Grewal et al. (1997) full text for effect sizes and number of studies
-- [ ] Find the original definition/first empirical study of comparative advertising (e.g. Prasad 1976 or Wilson 1976, not checked)
-- [ ] Search for a newer meta-analysis or field study of comparative ads
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

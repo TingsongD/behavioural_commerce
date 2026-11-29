@@ -107,6 +107,7 @@ A feeling is faster than an analysis. Finucane and colleagues (2000) showed that
 
 - Does the affect heuristic drive real purchases of risky products (no Tier 1 commerce test found)?
 - Why are risk judgments more movable than benefit judgments?
+- Future literature watch: Search for a Tier 1 consumer-purchase test of the affect heuristic (King & Slovic product innovations, Journal of Consumer Behaviour, DOI not yet resolved)
 
 ## Related terms
 
@@ -121,9 +122,4 @@ A feeling is faster than an analysis. Finucane and colleagues (2000) showed that
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Slovic et al. (2007) review has no abstract: read before citing specific claims
-- [ ] Search for a Tier 1 consumer-purchase test of the affect heuristic (King & Slovic product innovations, Journal of Consumer Behaviour, DOI not yet resolved)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

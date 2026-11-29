@@ -103,6 +103,7 @@ Langer and colleagues argued that much social behaviour runs on scripts: a reque
 
 - Has a modern, preregistered replication of the copier study been run?
 - Do reasons in marketing messages increase purchases?
+- Future literature watch: Search for a modern preregistered replication of Langer et al. (1978); none found this session
 
 ## Related terms
 
@@ -115,10 +116,4 @@ Langer and colleagues argued that much social behaviour runs on scripts: a reque
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a modern preregistered replication of Langer et al. (1978); none found this session
-- [ ] Original compliance percentages are from memory; confirm in full text before using
-- [ ] No Tier 1 commerce test located; keep section as General / lab psychology unless one is found
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

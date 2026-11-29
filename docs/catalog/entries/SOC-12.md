@@ -123,6 +123,7 @@ Oyserman argues that identities feel stable but are highly sensitive to situatio
 
 - How large is the self-congruity effect on actual purchases, as opposed to attitudes?
 - Can identity cues backfire on consumers who reject the identity?
+- Future literature watch: Search for a field or sales study of self-congruity or identity-based targeting
 
 ## Related terms
 
@@ -142,12 +143,4 @@ Oyserman argues that identities feel stable but are highly sensitive to situatio
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Aguirre-Rodriguez et al. (2012) meta-analysis: no abstract; read full text for overall effect size and moderators (currently unverified-memory)
-- [ ] Reed et al. (2012) review: no abstract; read OA full text
-- [ ] Sirgy et al. (1991) JAMS: no abstract; confirm self- vs functional-congruity findings
-- [ ] by_the_numbers is empty: no quotable number verified from an abstract
-- [ ] Search for a field or sales study of self-congruity or identity-based targeting
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

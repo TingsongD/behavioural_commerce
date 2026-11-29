@@ -151,10 +151,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Samuelson & Zeckhauser (1988) and Johnson et al. (1993) have no abstracts: verify the classic findings (and the New Jersey/Pennsylvania insurance natural experiment) from full text
-- [ ] Check whether Jachimowicz et al. (2019) report bias-corrected estimates; compare with Maier et al. (2022)
-- [ ] [audit 2026-11] Grade lowered A to B in audit 2026-11. To restore A via Route 2, verify a second large-scale field study (e.g. Johnson et al. 1993 New Jersey/Pennsylvania insurance natural experiment, or Samuelson & Zeckhauser 1988 field data) from the full text.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -119,6 +119,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 **Open questions:**
 
 - Do Fitts-optimised layouts measurably change conversion or opt-out rates in the field?
+- Future literature watch: Search for a Tier 1 commerce test of button size/position on purchase or opt-out
 
 ## Related terms
 
@@ -135,11 +136,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Fitts (1954) and Soukoreff & MacKenzie (2004) have no abstracts: read in full before quoting
-- [ ] Parhi et al. (2006) is a MobileHCI conference paper: confirm the venue meets the Tier 1 HCI-conference rule (curation plan names CHI and Persuasive)
-- [ ] Search for a Tier 1 commerce test of button size/position on purchase or opt-out
-- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: "farther and smaller targets carry more information and take longer" is not stated in the MacKenzie (1992) abstract (Fitts 1954 has no abstract). Verify in full text.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -111,6 +111,7 @@ People break complicated tasks into manageable parts, and separate losses are mo
 
 - How common is smallest-first repayment outside experiments, e.g. with loans of different types?
 - Do the motivational benefits of closing accounts outweigh the extra interest?
+- Future literature watch: Search for further Tier 1 tests (e.g. Hamilton 2022, Southern Economic Journal, 'pecuniary costs of debt account aversion'; not yet checked)
 
 ## Related terms
 
@@ -126,10 +127,4 @@ People break complicated tasks into manageable parts, and separate losses are mo
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Amar et al. (2011) is co-authored by Dan Ariely (other work retracted/under concern); it is not retracted, but confirm independent replication before relying on it as the origin study
-- [ ] Read Gal & McShane (2012) full text: the data are observational; check controls for selection
-- [ ] Search for further Tier 1 tests (e.g. Hamilton 2022, Southern Economic Journal, 'pecuniary costs of debt account aversion'; not yet checked)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

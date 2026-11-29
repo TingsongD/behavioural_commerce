@@ -117,6 +117,7 @@ Mandel and Johnson argue primes make selected attributes focal. For novices, the
 
 - Does the Mandel & Johnson web-background effect replicate in a preregistered study?
 - Which priming effects survive large multi-lab replications?
+- Future literature watch: Search for a preregistered replication of Mandel & Johnson (2002)
 
 ## Related terms
 
@@ -130,10 +131,4 @@ Mandel and Johnson argue primes make selected attributes focal. For novices, the
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Cialdini (2016) Pre-Suasion: add ISBN (Tier 2) if cited as the naming source
-- [ ] Search for a preregistered replication of Mandel & Johnson (2002)
-- [ ] Check Many Labs priming items (e.g. Many Labs 2, 10.1177/2515245918810225; metadata checked, items not yet reviewed) for relevant failed priming replications
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

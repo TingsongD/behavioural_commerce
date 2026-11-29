@@ -103,6 +103,8 @@ Feeling responsible for a deal adds a non-economic reward: pride and a sense of 
 
 - Do visible promo-code fields reduce conversion? A Tier 1 test is needed.
 - Do smart-shopper feelings persist with auto-applied discounts?
+- Future literature watch: Search for Tier 1 evidence on promo-code field leakage at online checkout before including it in the book
+- Future literature watch: Search for replications of Schindler (1998)
 
 ## Related terms
 
@@ -117,9 +119,4 @@ Feeling responsible for a deal adds a non-economic reward: pride and a sense of 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for Tier 1 evidence on promo-code field leakage at online checkout before including it in the book
-- [ ] Search for replications of Schindler (1998)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

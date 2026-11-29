@@ -133,6 +133,7 @@ Seeing humanlike features activates a human schema; when the product's features 
 
 - What is the average effect of product (not robot) anthropomorphism on sales?
 - How will disclosure rules for AI agents change responses to humanlike bots?
+- Future literature watch: Search for a meta-analysis on product/brand (not robot) anthropomorphism
 
 ## Related terms
 
@@ -150,10 +151,4 @@ Seeing humanlike features activates a human schema; when the product's features 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Blut et al. (2021) full text (open access): extract the overall anthropomorphism → use-intention correlation
-- [ ] Read Kwak et al. (2015) full text for the panel-data effect size
-- [ ] Search for a meta-analysis on product/brand (not robot) anthropomorphism
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

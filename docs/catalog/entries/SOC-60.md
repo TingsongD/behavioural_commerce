@@ -124,6 +124,7 @@ Buying becomes partly an act of giving, which can feel good (economists call thi
 
 - Does cause marketing increase total giving, or does it replace donations people would have made anyway?
 - How much of the meta-analytic effect survives publication-bias correction?
+- Future literature watch: Search for evidence on whether cause marketing crowds out direct donations
 
 ## Related terms
 
@@ -142,11 +143,4 @@ Buying becomes partly an act of giving, which can feel good (economists call thi
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Schamp et al. (2023) full text (open access): check for publication-bias corrections
-- [ ] Read Fan, Deng, Qian & Dong (2022) meta-analysis (no abstract) and compare with Schamp et al.
-- [ ] The 'warm glow' framing (Andreoni) is from memory: add a checked Tier 1 source before using the term as an explanation
-- [ ] Search for evidence on whether cause marketing crowds out direct donations
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

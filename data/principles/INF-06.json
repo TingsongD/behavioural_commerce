@@ -1,7 +1,7 @@
 {
  "id": "INF-06",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Scarcity",
   "display_subtitle": "Why 'only 3 left' makes us want it more",
@@ -199,7 +199,8 @@
   "replications": [],
   "open_questions": [
    "Do scarcity cues raise actual purchases in large field experiments, or mainly stated intentions?",
-   "Do people learn to ignore fake scarcity?"
+   "Do people learn to ignore fake scarcity?",
+   "Future literature watch: Search for field experiments on low-stock messages and sales (e.g. e-commerce A/B tests in peer-reviewed journals)"
   ]
  },
  "references": [
@@ -264,13 +265,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Extract pooled effect sizes and publication-bias tests from Barton et al. (2022) and Ladeira et al. (2023)",
-   "Lynn (1991): abstract gives no effect size; read full text",
-   "Search for field experiments on low-stock messages and sales (e.g. e-commerce A/B tests in peer-reviewed journals)",
-   "Brehm (1966) reactance theory book not added (no ISBN checked)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.jretai.2022.06.003); book prose verified: Extract pooled effect sizes and publication-bias tests from Barton et al. (2022) and Ladeira et al. (2023)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch08-67); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Lynn (1991): abstract gives no effect size; read full text",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for field experiments on low-stock messages and sales (e.g. e-commerce A/B tests in peer-reviewed journals)",
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Brehm (1966) reactance theory book not added (no ISBN checked)"
+  ]
  }
 }

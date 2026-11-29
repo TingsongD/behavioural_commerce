@@ -161,9 +161,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Arkes & Blumer (1985): no abstract; the theatre-ticket story is from memory and must be checked against the full text before use.
-- [ ] Read Roth et al. (2015) full text (open access) for the effect size and any bias correction.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

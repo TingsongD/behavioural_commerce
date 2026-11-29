@@ -117,11 +117,4 @@ Gallese et al. (1996) proposed that mirror neurons form a system for matching ob
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Rubric mismatch: D assigned per watchlist decision; editor to confirm (alternative: excluded record for the marketing claim, with the neuroscience noted)
-- [ ] Hickok (2014) trade book "The Myth of Mirror Neurons" (Tier 2) not cited: ISBN not tool-verified
-- [ ] Molenberghs et al. (2012) and Mukamel et al. (2010) have no abstracts: read before citing
-- [ ] Searched "mirror neurons marketing consumer": only non-Tier 1 or conceptual sources found
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

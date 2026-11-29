@@ -145,11 +145,4 @@ Attractiveness works like a halo: Tractinsky et al. (2000) compared it to the wa
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Wang, Minor & Wei (2011, Journal of Retailing) — no abstract: if it shows aesthetics affect shopping outcomes, move section to Commerce & marketing
-- [ ] Read Schlamann et al. (2026) full text (open access) for moderators
-- [ ] Hassenzahl & Monk (2010) abstract truncated in our record: confirm their main conclusion (beauty-usability link via goodness) from full text
-- [ ] Section set to General / lab psychology, not the triage hint (Commerce & marketing), because no commerce finding was verified
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

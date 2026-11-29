@@ -1090,6 +1090,8 @@ Wagemans, Elder, Kubovy, Palmer, Peterson, Singh & von der Heydt, Psychological 
 
 **The modern synthesis.** Wagemans et al., Psychological Bulletin, 2012[^ch05-55]. Integrated review of behavioural and neural evidence. Grouping principles shape contour integration and completion; figure–ground organisation relates to shape and depth perception. *Why it matters:* Shows the principles are an active area of vision science, not just design folklore.
 
+**Common region.** Palmer, Cognitive Psychology, 1992[^ch05-56]. Perceptual grouping demonstrations analogous to Wertheimer's displays. Proposes 'common region'—elements located within a shared spatial boundary are grouped together—capable of overcoming proximity and similarity and operating after depth perception. *Why it matters:* The principle behind putting price and button in one card.
+
 ### It works best when
 
 - Elements share proximity, similarity or a common region (classical and new principles)[^ch05-55]
@@ -1141,39 +1143,39 @@ We feel we see everything in front of us, but we only really see what we attend 
 
 ### Why it happens
 
-Perception depends on attention. Rensink et al. (1997) concluded that observers never form a complete, detailed representation of their surroundings and that attention is needed to perceive change. Simons & Chabris (1999) found noticing depends on how similar the unexpected object is to attended items and how demanding the main task is.[^ch05-56][^ch05-57]
+Perception depends on attention. Rensink et al. (1997) concluded that observers never form a complete, detailed representation of their surroundings and that attention is needed to perceive change. Simons & Chabris (1999) found noticing depends on how similar the unexpected object is to attended items and how demanding the main task is.[^ch05-57][^ch05-58]
 
 ### The classic study
 
-Daniel Simons and Christopher Chabris, Perception, 1999[^ch05-57]. Built on classic divided-attention studies: participants monitored events in a dynamic video while an unexpected object or event occurred.
+Daniel Simons and Christopher Chabris, Perception, 1999[^ch05-58]. Built on classic divided-attention studies: participants monitored events in a dynamic video while an unexpected object or event occurred.
 
 - The likelihood of noticing the unexpected object depended on its similarity to the attended objects and on how hard the monitoring task was.
 - Spatial closeness of the unexpected object to attended locations did not seem to matter: people attend to objects and events, not locations.
 
 ### What the research shows
 
-**The flicker paradigm.** Rensink, O'Regan & Clark, Psychological Science, 1997[^ch05-56]. Original and modified scenes alternated with brief blank fields. Identifying even large, repeated changes became extremely difficult; it was faster with a verbal cue and for objects of central interest. *Why it matters:* We do not store a detailed picture of what we see.
+**The flicker paradigm.** Rensink, O'Regan & Clark, Psychological Science, 1997[^ch05-57]. Original and modified scenes alternated with brief blank fields. Identifying even large, repeated changes became extremely difficult; it was faster with a verbal cue and for objects of central interest. *Why it matters:* We do not store a detailed picture of what we see.
 
-**The unicycling clown.** Hyman, Boss, Wise, McKenzie & Caggiano, Applied Cognitive Psychology, 2010[^ch05-58]. Field observation comparing cell-phone users with other walkers. Cell-phone users walked more slowly, changed direction more often, and were less likely to notice an unusual activity on their route (a unicycling clown). *Why it matters:* Inattentional blindness happens in everyday life, not only in the lab.
+**The unicycling clown.** Hyman, Boss, Wise, McKenzie & Caggiano, Applied Cognitive Psychology, 2010[^ch05-59]. Field observation comparing cell-phone users with other walkers. Cell-phone users walked more slowly, changed direction more often, and were less likely to notice an unusual activity on their route (a unicycling clown). *Why it matters:* Inattentional blindness happens in everyday life, not only in the lab.
 
 ### By the numbers
 
-- People talking on a cell phone were less likely to notice a unicycling clown on their walking route[^ch05-58]
+- People talking on a cell phone were less likely to notice a unicycling clown on their walking route[^ch05-59]
 
 ### It works best when
 
-- The main task is demanding[^ch05-57]
-- The unexpected object is dissimilar to what is being attended[^ch05-57]
-- Attention is divided by a phone conversation[^ch05-58]
+- The main task is demanding[^ch05-58]
+- The unexpected object is dissimilar to what is being attended[^ch05-58]
+- Attention is divided by a phone conversation[^ch05-59]
 
 ### It weakens or disappears when
 
-- A verbal cue points to the change[^ch05-56]
-- The changed object is of central interest in the scene[^ch05-56]
+- A verbal cue points to the change[^ch05-57]
+- The changed object is of central interest in the scene[^ch05-57]
 
 ### Myth vs. reality
 
-- **Myth:** If something is big and in plain view, people will see it. **Reality:** Even large, repeated changes are extremely hard to spot without attention, and unexpected objects are often missed during demanding tasks.[^ch05-56]
+- **Myth:** If something is big and in plain view, people will see it. **Reality:** Even large, repeated changes are extremely hard to spot without attention, and unexpected objects are often missed during demanding tasks.[^ch05-57]
 
 ### Where you'll see it
 
@@ -1213,41 +1215,41 @@ At a noisy party you can follow one conversation and ignore the rest, yet someti
 
 ### Why it happens
 
-We can filter out unattended speech, but the filter is not complete for very important signals. Wood & Cowan (1995) found that people who noticed their name in an ignored channel showed attention shifts right after it, suggesting they briefly monitored that channel.[^ch05-59][^ch05-60]
+We can filter out unattended speech, but the filter is not complete for very important signals. Wood & Cowan (1995) found that people who noticed their name in an ignored channel showed attention shifts right after it, suggesting they briefly monitored that channel.[^ch05-60][^ch05-61]
 
 ### The classic study
 
-Neville Moray, Quarterly Journal of Experimental Psychology, 1959[^ch05-61]. Participants repeated aloud (shadowed) a message in one ear while another message played in the other ear.
+Neville Moray, Quarterly Journal of Experimental Psychology, 1959[^ch05-62]. Participants repeated aloud (shadowed) a message in one ear while another message played in the other ear.
 
 - People could report almost none of the content of the rejected message.
 - Even a short list of words repeated many times left no trace on a recognition test.
 
 ### What the research shows
 
-**Two speakers, two ears.** Cherry, Journal of the Acoustical Society of America, 1953[^ch05-59]. Objective experiments presenting two speech messages. Studied how listeners separate and recognise one message among two, using continuous speech. *Why it matters:* The origin of the "cocktail party problem".
+**Two speakers, two ears.** Cherry, Journal of the Acoustical Society of America, 1953[^ch05-60]. Objective experiments presenting two speech messages. Studied how listeners separate and recognise one message among two, using continuous speech. *Why it matters:* The origin of the "cocktail party problem".
 
-**The legend, re-tested.** Wood & Cowan, JEP: Learning, Memory, and Cognition, 1995[^ch05-60]. Direct replication with improved controls. Only 34.6% of participants recalled hearing their name in the ignored channel; only they showed attention shifts, lasting about two items after the name. *Why it matters:* Your name breaks through for only about a third of people.
+**The legend, re-tested.** Wood & Cowan, JEP: Learning, Memory, and Cognition, 1995[^ch05-61]. Direct replication with improved controls. Only 34.6% of participants recalled hearing their name in the ignored channel; only they showed attention shifts, lasting about two items after the name. *Why it matters:* Your name breaks through for only about a third of people.
 
-**Your name in the subject line.** Sahni, Wheeler & Chintagunta, Marketing Science, 2018[^ch05-62]. Randomised field experiments with millions of recipients. Adding the recipient's name to the subject line raised the probability of opening by 20% (9.05% to 10.80%), sales leads by 31% (0.39% to 0.51%), and cut unsubscribes by 17% (1.2% to 1.0%). *Why it matters:* Personal cues work in real marketing, though the mechanism here is extra processing effort, not necessarily the cocktail-party effect itself.
+**Your name in the subject line.** Sahni, Wheeler & Chintagunta, Marketing Science, 2018[^ch05-63]. Randomised field experiments with millions of recipients. Adding the recipient's name to the subject line raised the probability of opening by 20% (9.05% to 10.80%), sales leads by 31% (0.39% to 0.51%), and cut unsubscribes by 17% (1.2% to 1.0%). *Why it matters:* Personal cues work in real marketing, though the mechanism here is extra processing effort, not necessarily the cocktail-party effect itself.
 
 ### By the numbers
 
-- Only 34.6% of participants recalled hearing their own name in an ignored audio channel[^ch05-60]
-- Adding the recipient's name to an email subject line raised opens by 20% (from 9.05% to 10.80%)[^ch05-62]
-- The same personalisation increased sales leads by 31% and reduced unsubscribes by 17%[^ch05-62]
+- Only 34.6% of participants recalled hearing their own name in an ignored audio channel[^ch05-61]
+- Adding the recipient's name to an email subject line raised opens by 20% (from 9.05% to 10.80%)[^ch05-63]
+- The same personalisation increased sales leads by 31% and reduced unsubscribes by 17%[^ch05-63]
 
 ### It works best when
 
-- The cue is one's own name[^ch05-60]
-- Email subject lines in marketing campaigns[^ch05-62]
+- The cue is one's own name[^ch05-61]
+- Email subject lines in marketing campaigns[^ch05-63]
 
 ### It weakens or disappears when
 
-- Most listeners (about two-thirds) did not notice their name in the ignored channel[^ch05-60]
+- Most listeners (about two-thirds) did not notice their name in the ignored channel[^ch05-61]
 
 ### Myth vs. reality
 
-- **Myth:** Everyone always hears their own name across a noisy room. **Reality:** In a controlled replication only about a third of people noticed their name in the ignored channel.[^ch05-60]
+- **Myth:** Everyone always hears their own name across a noisy room. **Reality:** In a controlled replication only about a third of people noticed their name in the ignored channel.[^ch05-61]
 
 ### Where you'll see it
 
@@ -1282,40 +1284,40 @@ If you ask "does this word describe me?" you will remember the word better than 
 
 ### Why it happens
 
-The self is a well-developed, often-used mental structure, so linking new information to it promotes elaboration and organisation (Symons & Johnson, 1997).[^ch05-63]
+The self is a well-developed, often-used mental structure, so linking new information to it promotes elaboration and organisation (Symons & Johnson, 1997).[^ch05-64]
 
 ### The classic study
 
-Rogers, Kuiper & Kirker, Journal of Personality and Social Psychology, 1977[^ch05-64]. Participants rated adjectives under structural, phonemic, semantic or self-reference tasks, then were surprised with a recall test.
+Rogers, Kuiper & Kirker, Journal of Personality and Social Psychology, 1977[^ch05-65]. Participants rated adjectives under structural, phonemic, semantic or self-reference tasks, then were surprised with a recall test.
 
 - Adjectives rated under the self-reference task were recalled best, in two experiments.
 - The self appeared to act as a powerful organiser of incoming information.
 
 ### What the research shows
 
-**The meta-analysis.** Symons & Johnson, Psychological Bulletin, 1997[^ch05-63]. Quantitative review. Confirmed a self-reference memory advantage over semantic and other-referent encoding; smaller when compared with other-referent encoding or with tasks that already promote organisation and elaboration. *Why it matters:* The memory effect is robust, and strongest against shallow comparison tasks.
+**The meta-analysis.** Symons & Johnson, Psychological Bulletin, 1997[^ch05-64]. Quantitative review. Confirmed a self-reference memory advantage over semantic and other-referent encoding; smaller when compared with other-referent encoding or with tasks that already promote organisation and elaboration. *Why it matters:* The memory effect is robust, and strongest against shallow comparison tasks.
 
-**Self-referencing in ad copy.** Burnkrant & Unnava, Journal of Consumer Research, 1995[^ch05-65]. Two experiments varying copywriting to increase self-referencing. Self-referencing increased message elaboration and could increase persuasion when arguments were strong; combined with other elaboration-boosting factors, the benefit was moderated or reversed. *Why it matters:* Personal copy helps only if the arguments are good, and can backfire.
+**Self-referencing in ad copy.** Burnkrant & Unnava, Journal of Consumer Research, 1995[^ch05-66]. Two experiments varying copywriting to increase self-referencing. Self-referencing increased message elaboration and could increase persuasion when arguments were strong; combined with other elaboration-boosting factors, the benefit was moderated or reversed. *Why it matters:* Personal copy helps only if the arguments are good, and can backfire.
 
-**Narrative vs analytical.** Escalas, Journal of Consumer Research, 2007[^ch05-66]. Two experiments using mental simulation as narrative self-referencing. Narrative self-referencing persuades via transportation, so weak arguments hurt less; analytical self-referencing makes strong arguments more persuasive than weak ones. Ad scepticism moderates transportation. *Why it matters:* Stories about "you" can make weak claims slip through.
+**Narrative vs analytical.** Escalas, Journal of Consumer Research, 2007[^ch05-67]. Two experiments using mental simulation as narrative self-referencing. Narrative self-referencing persuades via transportation, so weak arguments hurt less; analytical self-referencing makes strong arguments more persuasive than weak ones. Ad scepticism moderates transportation. *Why it matters:* Stories about "you" can make weak claims slip through.
 
 ### By the numbers
 
-- A meta-analysis confirmed that self-referent encoding yields better memory than semantic and other-referent encoding[^ch05-63]
+- A meta-analysis confirmed that self-referent encoding yields better memory than semantic and other-referent encoding[^ch05-64]
 
 ### It works best when
 
-- Ad arguments are strong[^ch05-65]
-- Comparison is with shallow semantic encoding[^ch05-63]
+- Ad arguments are strong[^ch05-66]
+- Comparison is with shallow semantic encoding[^ch05-64]
 
 ### It weakens or disappears when
 
-- Self-referencing is combined with other elaboration-enhancing factors (benefit moderated or reversed)[^ch05-65]
-- Comparison is with other-referent encoding (smaller effect)[^ch05-63]
+- Self-referencing is combined with other elaboration-enhancing factors (benefit moderated or reversed)[^ch05-66]
+- Comparison is with other-referent encoding (smaller effect)[^ch05-64]
 
 ### Myth vs. reality
 
-- **Myth:** Making an ad personal always makes it more persuasive. **Reality:** Self-referencing raised persuasion only with strong arguments, and could reverse when combined with other elaboration boosters.[^ch05-65]
+- **Myth:** Making an ad personal always makes it more persuasive. **Reality:** Self-referencing raised persuasion only with strong arguments, and could reverse when combined with other elaboration boosters.[^ch05-66]
 
 ### Where you'll see it
 
@@ -1352,11 +1354,11 @@ When an ad invites you to imagine yourself using a product, or simply shows a mu
 
 ### Why it happens
 
-Seeing an object can trigger a mental simulation of interacting with it, similar to actually doing so (Elder & Krishna, 2012). Escalas (2004) proposes that ad-encouraged mental simulation persuades through narrative transportation: absorption in a story, with strong feelings and less critical thought.[^ch05-67][^ch05-68]
+Seeing an object can trigger a mental simulation of interacting with it, similar to actually doing so (Elder & Krishna, 2012). Escalas (2004) proposes that ad-encouraged mental simulation persuades through narrative transportation: absorption in a story, with strong feelings and less critical thought.[^ch05-68][^ch05-69]
 
 ### The classic study
 
-Ryan Elder and Aradhna Krishna, Journal of Consumer Research, 2012[^ch05-67]. Four studies varied how products were depicted in ads, such as orienting a product toward or away from the participant's dominant hand.
+Ryan Elder and Aradhna Krishna, Journal of Consumer Research, 2012[^ch05-68]. Four studies varied how products were depicted in ads, such as orienting a product toward or away from the participant's dominant hand.
 
 - Depictions that facilitated embodied mental simulation increased purchase intentions.
 - Occupying the perceptual resources needed for simulation reduced the effect.
@@ -1364,26 +1366,26 @@ Ryan Elder and Aradhna Krishna, Journal of Consumer Research, 2012[^ch05-67]. Fo
 
 ### What the research shows
 
-**Imagine yourself in the product.** Escalas, Journal of Advertising, 2004[^ch05-68]. Experiment on ad-encouraged mental simulation. Mental simulation improved ad attitudes and brand evaluations via narrative transportation, which involves strong feelings and little critical thought. *Why it matters:* Imagining use works through absorption, not argument.
+**Imagine yourself in the product.** Escalas, Journal of Advertising, 2004[^ch05-69]. Experiment on ad-encouraged mental simulation. Mental simulation improved ad attitudes and brand evaluations via narrative transportation, which involves strong feelings and little critical thought. *Why it matters:* Imagining use works through absorption, not argument.
 
-**Handles and the hand you use.** Eelen, Dewitte & Warlop, Journal of Consumer Psychology, 2013[^ch05-69]. Three studies on orientation cues. People prefer products whose handle points to the hand used for grasping, but mainly when they monitor situational constraints; when that monitoring is impaired, the preference weakens. *Why it matters:* The orientation trick depends on the situation, not just handedness.
+**Handles and the hand you use.** Eelen, Dewitte & Warlop, Journal of Consumer Psychology, 2013[^ch05-70]. Three studies on orientation cues. People prefer products whose handle points to the hand used for grasping, but mainly when they monitor situational constraints; when that monitoring is impaired, the preference weakens. *Why it matters:* The orientation trick depends on the situation, not just handedness.
 
-**When stories outrun arguments.** Escalas, Journal of Consumer Research, 2007[^ch05-66]. Two experiments on mental simulation as narrative self-referencing. When viewers are transported by narrative thoughts, weak ad arguments do not reduce persuasion; ad scepticism moderates transportation. *Why it matters:* Imagining can make weak claims more convincing.
+**When stories outrun arguments.** Escalas, Journal of Consumer Research, 2007[^ch05-67]. Two experiments on mental simulation as narrative self-referencing. When viewers are transported by narrative thoughts, weak ad arguments do not reduce persuasion; ad scepticism moderates transportation. *Why it matters:* Imagining can make weak claims more convincing.
 
 ### It works best when
 
-- The product is positive (pleasant to imagine using)[^ch05-67]
-- People have free perceptual resources to simulate[^ch05-67]
-- Viewers are not sceptical of ads[^ch05-66]
+- The product is positive (pleasant to imagine using)[^ch05-68]
+- People have free perceptual resources to simulate[^ch05-68]
+- Viewers are not sceptical of ads[^ch05-67]
 
 ### It weakens or disappears when
 
-- The product is negatively valenced: simulation lowers purchase intentions[^ch05-67]
-- Monitoring of situational constraints is impaired[^ch05-69]
+- The product is negatively valenced: simulation lowers purchase intentions[^ch05-68]
+- Monitoring of situational constraints is impaired[^ch05-70]
 
 ### Myth vs. reality
 
-- **Myth:** Turning a product toward the viewer's right hand always boosts sales. **Reality:** Effects depend on resources for simulation, on product valence and on situational monitoring; they were measured as intentions, not sales.[^ch05-67]
+- **Myth:** Turning a product toward the viewer's right hand always boosts sales. **Reality:** Effects depend on resources for simulation, on product valence and on situational monitoring; they were measured as intentions, not sales.[^ch05-68]
 
 ### Where you'll see it
 
@@ -1419,40 +1421,40 @@ Ryan Elder and Aradhna Krishna, Journal of Consumer Research, 2012[^ch05-67]. Fo
 
 ### Why it happens
 
-Packard & Berger (2021) found that customers infer that employees who speak concretely are listening, attending to and understanding their needs. For chatbots, concrete language made the bot seem competent and boosted consumers' sense of their own competence (Jiménez-Barreto et al., 2023).[^ch05-70][^ch05-71]
+Packard & Berger (2021) found that customers infer that employees who speak concretely are listening, attending to and understanding their needs. For chatbots, concrete language made the bot seem competent and boosted consumers' sense of their own competence (Jiménez-Barreto et al., 2023).[^ch05-71][^ch05-72]
 
 ### The classic study
 
-Grant Packard and Jonah Berger, Journal of Consumer Research, 2021[^ch05-70]. Five studies, including text analysis of over 1,000 real consumer–employee interactions in two field contexts, plus experiments.
+Grant Packard and Jonah Berger, Journal of Consumer Research, 2021[^ch05-71]. Five studies, including text analysis of over 1,000 real consumer–employee interactions in two field contexts, plus experiments.
 
 - Customers were more satisfied, more willing to purchase, and purchased more when employees spoke concretely.
 - The effect occurred because customers inferred the employee was listening.
 
 ### What the research shows
 
-**Concrete customer service.** Packard & Berger, Journal of Consumer Research, 2021[^ch05-70]. Five studies. Concrete employee language increased satisfaction, purchase intentions and purchases, via perceived listening. *Why it matters:* A simple language change with measured purchase effects.
+**Concrete customer service.** Packard & Berger, Journal of Consumer Research, 2021[^ch05-71]. Five studies. Concrete employee language increased satisfaction, purchase intentions and purchases, via perceived listening. *Why it matters:* A simple language change with measured purchase effects.
 
-**Concrete chatbots.** Jiménez-Barreto, Rubio & Molinillo, Journal of Interactive Marketing, 2023[^ch05-71]. Three experiments. Concrete chatbot language made chatbots seem competent and reinforced consumers' self-competence, boosting satisfaction, willingness to use the chatbot and perceived shopping efficiency. *Why it matters:* The effect extends to automated service.
+**Concrete chatbots.** Jiménez-Barreto, Rubio & Molinillo, Journal of Interactive Marketing, 2023[^ch05-72]. Three experiments. Concrete chatbot language made chatbots seem competent and reinforced consumers' self-competence, boosting satisfaction, willingness to use the chatbot and perceived shopping efficiency. *Why it matters:* The effect extends to automated service.
 
-**Does concrete mean true? Not reliably.** Henderson, Vallée-Tourangeau & Simons, Collabra: Psychology, 2019[^ch05-72]. Two high-powered replications of Hansen & Wänke (2010), in person and online. Effects of concrete wording on truth judgements were much smaller than the original (dz = 0.08 and 0.11, confidence intervals including zero); the pattern was inconsistent with the original study. *Why it matters:* Be cautious: one popular concreteness claim did not survive replication.
+**Does concrete mean true? Not reliably.** Henderson, Vallée-Tourangeau & Simons, Collabra: Psychology, 2019[^ch05-73]. Two high-powered replications of Hansen & Wänke (2010), in person and online. Effects of concrete wording on truth judgements were much smaller than the original (dz = 0.08 and 0.11, confidence intervals including zero); the pattern was inconsistent with the original study. *Why it matters:* Be cautious: one popular concreteness claim did not survive replication.
 
 ### By the numbers
 
-- Text analysis covered over 1,000 real consumer–employee interactions[^ch05-70]
-- A preregistered replication found the effect of concrete wording on truth judgements was only dz = 0.08 (in person) and 0.11 (online)[^ch05-72]
+- Text analysis covered over 1,000 real consumer–employee interactions[^ch05-71]
+- A preregistered replication found the effect of concrete wording on truth judgements was only dz = 0.08 (in person) and 0.11 (online)[^ch05-73]
 
 ### It works best when
 
-- Customer-service conversations where concreteness signals listening[^ch05-70]
-- Chatbot service interactions[^ch05-71]
+- Customer-service conversations where concreteness signals listening[^ch05-71]
+- Chatbot service interactions[^ch05-72]
 
 ### It weakens or disappears when
 
-- Judging whether trivia statements are true (preregistered replication failed)[^ch05-72]
+- Judging whether trivia statements are true (preregistered replication failed)[^ch05-73]
 
 ### Myth vs. reality
 
-- **Myth:** Concrete wording makes any claim seem more believable. **Reality:** A preregistered replication of the "linguistic truth effect" found effects much smaller than the original, with intervals including zero.[^ch05-72]
+- **Myth:** Concrete wording makes any claim seem more believable. **Reality:** A preregistered replication of the "linguistic truth effect" found effects much smaller than the original, with intervals including zero.[^ch05-73]
 
 ### Where you'll see it
 
@@ -1530,20 +1532,21 @@ Grant Packard and Jonah Berger, Journal of Consumer Research, 2021[^ch05-70]. Fi
 [^ch05-53]: Venema, T. A., Kroese, F. M., De Vet, E., & De Ridder, D. T. (2019). The One that I Want: Strong personal preferences render the center-stage nudge redundant. Food Quality and Preference, 78, 103744. https://doi.org/10.1016/j.foodqual.2019.103744
 [^ch05-54]: van Kleef, E., Otten, K., & van Trijp, H. C. (2012). Healthy snacks at the checkout counter: A lab and field study on the impact of shelf arrangement and assortment structure on consumer choices. BMC Public Health, 12(1). https://doi.org/10.1186/1471-2458-12-1072
 [^ch05-55]: Wagemans, J., Elder, J. H., Kubovy, M., Palmer, S. E., Peterson, M. A., Singh, M., & von der Heydt, R. (2012). A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure–ground organization. Psychological Bulletin, 138(6), 1172–1217. https://doi.org/10.1037/a0029333
-[^ch05-56]: Rensink, R. A., O'Regan, J. K., & Clark, J. J. (1997). To See or not to See: The Need for Attention to Perceive Changes in Scenes. Psychological Science, 8(5), 368–373. https://doi.org/10.1111/j.1467-9280.1997.tb00427.x
-[^ch05-57]: Simons, D. J., & Chabris, C. F. (1999). Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events. Perception, 28(9), 1059–1074. https://doi.org/10.1068/p281059
-[^ch05-58]: Hyman, I. E., Boss, S. M., Wise, B. M., McKenzie, K. E., & Caggiano, J. M. (2010). Did you see the unicycling clown? Inattentional blindness while walking and talking on a cell phone. Applied Cognitive Psychology, 24(5), 597–607. https://doi.org/10.1002/acp.1638
-[^ch05-59]: Cherry, E. C. (1953). Some Experiments on the Recognition of Speech, with One and with Two Ears. The Journal of the Acoustical Society of America, 25(5), 975–979. https://doi.org/10.1121/1.1907229
-[^ch05-60]: Wood, N., & Cowan, N. (1995). The cocktail party phenomenon revisited: How frequent are attention shifts to one's name in an irrelevant auditory channel?. Journal of Experimental Psychology: Learning, Memory, and Cognition, 21(1), 255–260. https://doi.org/10.1037/0278-7393.21.1.255
-[^ch05-61]: Moray, N. (1959). Attention in Dichotic Listening: Affective Cues and the Influence of Instructions. Quarterly Journal of Experimental Psychology, 11(1), 56–60. https://doi.org/10.1080/17470215908416289
-[^ch05-62]: Sahni, N. S., Wheeler, S. C., & Chintagunta, P. (2018). Personalization in Email Marketing: The Role of Noninformative Advertising Content. Marketing Science, 37(2), 236–258. https://doi.org/10.1287/mksc.2017.1066
-[^ch05-63]: Symons, C. S., & Johnson, B. T. (1997). The self-reference effect in memory: A meta-analysis. Psychological Bulletin, 121(3), 371–394. https://doi.org/10.1037/0033-2909.121.3.371
-[^ch05-64]: Rogers, T. B., Kuiper, N. A., & Kirker, W. S. (1977). Self-reference and the encoding of personal information. Journal of Personality and Social Psychology, 35(9), 677–688. https://doi.org/10.1037/0022-3514.35.9.677
-[^ch05-65]: Burnkrant, R. E., & Unnava, H. R. (1995). Effects of Self-Referencing on Persuasion. Journal of Consumer Research, 22(1), 17. https://doi.org/10.1086/209432
-[^ch05-66]: Escalas, J. E. (2007). Self‐Referencing and Persuasion: Narrative Transportation versus Analytical Elaboration. Journal of Consumer Research, 33(4), 421–429. https://doi.org/10.1086/510216
-[^ch05-67]: Elder, R. S., & Krishna, A. (2012). The “Visual Depiction Effect” in Advertising: Facilitating Embodied Mental Simulation through Product Orientation. Journal of Consumer Research, 38(6), 988–1003. https://doi.org/10.1086/661531
-[^ch05-68]: Escalas, J. E. (2004). IMAGINE YOURSELF IN THE PRODUCT : Mental Simulation, Narrative Transportation, and Persuasion. Journal of Advertising, 33(2), 37–48. https://doi.org/10.1080/00913367.2004.10639163
-[^ch05-69]: Eelen, J., Dewitte, S., & Warlop, L. (2013). Situated embodied cognition: Monitoring orientation cues affects product evaluation and choice. Journal of Consumer Psychology, 23(4), 424–433. https://doi.org/10.1016/j.jcps.2013.04.004
-[^ch05-70]: Packard, G., & Berger, J. (2021). How Concrete Language Shapes Customer Satisfaction. Journal of Consumer Research, 47(5), 787–806. https://doi.org/10.1093/jcr/ucaa038
-[^ch05-71]: Jiménez-Barreto, J., Rubio, N., & Molinillo, S. (2023). How Chatbot Language Shapes Consumer Perceptions: The Role of Concreteness and Shared Competence. Journal of Interactive Marketing, 58(4), 380–399. https://doi.org/10.1177/10949968231177618
-[^ch05-72]: Henderson, E. L., Vallée-Tourangeau, F., & Simons, D. J. (2019). The Effect of Concrete Wording on Truth Judgements: A Preregistered Replication and Extension of Hansen & Wänke (). Collabra: Psychology, 5(1). https://doi.org/10.1525/collabra.192
+[^ch05-56]: Palmer, S. E. (1992). Common region: A new principle of perceptual grouping. Cognitive Psychology, 24(3), 436–447. https://doi.org/10.1016/0010-0285(92)90014-s
+[^ch05-57]: Rensink, R. A., O'Regan, J. K., & Clark, J. J. (1997). To See or not to See: The Need for Attention to Perceive Changes in Scenes. Psychological Science, 8(5), 368–373. https://doi.org/10.1111/j.1467-9280.1997.tb00427.x
+[^ch05-58]: Simons, D. J., & Chabris, C. F. (1999). Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events. Perception, 28(9), 1059–1074. https://doi.org/10.1068/p281059
+[^ch05-59]: Hyman, I. E., Boss, S. M., Wise, B. M., McKenzie, K. E., & Caggiano, J. M. (2010). Did you see the unicycling clown? Inattentional blindness while walking and talking on a cell phone. Applied Cognitive Psychology, 24(5), 597–607. https://doi.org/10.1002/acp.1638
+[^ch05-60]: Cherry, E. C. (1953). Some Experiments on the Recognition of Speech, with One and with Two Ears. The Journal of the Acoustical Society of America, 25(5), 975–979. https://doi.org/10.1121/1.1907229
+[^ch05-61]: Wood, N., & Cowan, N. (1995). The cocktail party phenomenon revisited: How frequent are attention shifts to one's name in an irrelevant auditory channel?. Journal of Experimental Psychology: Learning, Memory, and Cognition, 21(1), 255–260. https://doi.org/10.1037/0278-7393.21.1.255
+[^ch05-62]: Moray, N. (1959). Attention in Dichotic Listening: Affective Cues and the Influence of Instructions. Quarterly Journal of Experimental Psychology, 11(1), 56–60. https://doi.org/10.1080/17470215908416289
+[^ch05-63]: Sahni, N. S., Wheeler, S. C., & Chintagunta, P. (2018). Personalization in Email Marketing: The Role of Noninformative Advertising Content. Marketing Science, 37(2), 236–258. https://doi.org/10.1287/mksc.2017.1066
+[^ch05-64]: Symons, C. S., & Johnson, B. T. (1997). The self-reference effect in memory: A meta-analysis. Psychological Bulletin, 121(3), 371–394. https://doi.org/10.1037/0033-2909.121.3.371
+[^ch05-65]: Rogers, T. B., Kuiper, N. A., & Kirker, W. S. (1977). Self-reference and the encoding of personal information. Journal of Personality and Social Psychology, 35(9), 677–688. https://doi.org/10.1037/0022-3514.35.9.677
+[^ch05-66]: Burnkrant, R. E., & Unnava, H. R. (1995). Effects of Self-Referencing on Persuasion. Journal of Consumer Research, 22(1), 17. https://doi.org/10.1086/209432
+[^ch05-67]: Escalas, J. E. (2007). Self‐Referencing and Persuasion: Narrative Transportation versus Analytical Elaboration. Journal of Consumer Research, 33(4), 421–429. https://doi.org/10.1086/510216
+[^ch05-68]: Elder, R. S., & Krishna, A. (2012). The “Visual Depiction Effect” in Advertising: Facilitating Embodied Mental Simulation through Product Orientation. Journal of Consumer Research, 38(6), 988–1003. https://doi.org/10.1086/661531
+[^ch05-69]: Escalas, J. E. (2004). IMAGINE YOURSELF IN THE PRODUCT : Mental Simulation, Narrative Transportation, and Persuasion. Journal of Advertising, 33(2), 37–48. https://doi.org/10.1080/00913367.2004.10639163
+[^ch05-70]: Eelen, J., Dewitte, S., & Warlop, L. (2013). Situated embodied cognition: Monitoring orientation cues affects product evaluation and choice. Journal of Consumer Psychology, 23(4), 424–433. https://doi.org/10.1016/j.jcps.2013.04.004
+[^ch05-71]: Packard, G., & Berger, J. (2021). How Concrete Language Shapes Customer Satisfaction. Journal of Consumer Research, 47(5), 787–806. https://doi.org/10.1093/jcr/ucaa038
+[^ch05-72]: Jiménez-Barreto, J., Rubio, N., & Molinillo, S. (2023). How Chatbot Language Shapes Consumer Perceptions: The Role of Concreteness and Shared Competence. Journal of Interactive Marketing, 58(4), 380–399. https://doi.org/10.1177/10949968231177618
+[^ch05-73]: Henderson, E. L., Vallée-Tourangeau, F., & Simons, D. J. (2019). The Effect of Concrete Wording on Truth Judgements: A Preregistered Replication and Extension of Hansen & Wänke (). Collabra: Psychology, 5(1). https://doi.org/10.1525/collabra.192

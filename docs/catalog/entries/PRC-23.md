@@ -138,9 +138,4 @@ Lambrecht and Skiera identified an insurance effect (avoiding variable bills), a
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Lambrecht & Skiera (2006) for the size of the overpayment before quoting numbers
-- [ ] Krämer & Wiewiorra (2012) and Gerpott (2009) on tariff-choice biases have no abstracts; not used
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

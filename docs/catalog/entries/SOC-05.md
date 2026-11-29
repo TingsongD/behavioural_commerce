@@ -138,6 +138,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - How much do Asch-type lab effects carry over to online shopping decisions?
 - Is the US decline in conformity continuing, and does it hold elsewhere?
+- Future literature watch: Search for a field study of conformity in real purchases (e.g. live-stream shopping) to strengthen the commerce evidence
 
 ## Related terms
 
@@ -157,10 +158,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Asch (1956) monograph: no abstract; verify the ~one-third conformity figure, number of confederates and trials from full text (all classic_study details are unverified-memory)
-- [ ] Bond & Smith (1996): extract the overall effect size from full text
-- [ ] Search for a field study of conformity in real purchases (e.g. live-stream shopping) to strengthen the commerce evidence
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

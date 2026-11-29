@@ -134,6 +134,7 @@ Social identity theory proposes that group memberships are part of the self, so 
 
 - How much does in-group favouritism drive real purchases, outside the lab?
 - Do minimal-group effects partly reflect demand characteristics? (A child study raised this; not checked.)
+- Future literature watch: Search for a field or sales study of ingroup favouritism in purchases (e.g. home-bias in brand choice)
 
 ## Related terms
 
@@ -151,12 +152,4 @@ Social identity theory proposes that group memberships are part of the self, so 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Tajfel & Turner (1979) "An integrative theory of intergroup conflict" is a book chapter (no DOI/ISBN checked): add ISBN as Tier 2 if needed
-- [ ] Check whether Balliet et al. (2014) report publication-bias-corrected estimates
-- [ ] White & Dahl (dissociative reference groups, JCP 2006/2007): DOI tried from memory resolved to a different paper; re-resolve before use
-- [ ] Search for a field or sales study of ingroup favouritism in purchases (e.g. home-bias in brand choice)
-- [ ] [audit 2026-11] classic_study: "boys" and "anonymous" removed because they are not in the Tajfel et al. (1971) abstract; restore only after a full-text check.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

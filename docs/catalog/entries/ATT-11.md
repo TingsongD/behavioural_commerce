@@ -133,6 +133,7 @@ Users learn which parts of a page are likely to be irrelevant and steer attentio
 
 - How does banner blindness translate into ad recall and sales in the field?
 - Is it changing with mobile layouts and native ads?
+- Future literature watch: Search for a field study linking banner position to click-through or sales
 
 ## Related terms
 
@@ -149,9 +150,4 @@ Users learn which parts of a page are likely to be irrelevant and steer attentio
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Benway & Lane (1998) "Internetworking" newsletter is not peer-reviewed; the HFES proceedings paper (Benway, 1998) is used instead
-- [ ] Search for a field study linking banner position to click-through or sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

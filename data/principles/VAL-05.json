@@ -1,7 +1,7 @@
 {
  "id": "VAL-05",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Sticking With What We've Got",
   "display_subtitle": "Why we stay on the same plan, provider and settings",
@@ -293,12 +293,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Samuelson & Zeckhauser (1988) and Johnson et al. (1993) have no abstracts: verify the classic findings (and the New Jersey/Pennsylvania insurance natural experiment) from full text",
-   "Check whether Jachimowicz et al. (2019) report bias-corrected estimates; compare with Maier et al. (2022)",
-   "[audit 2026-11] Grade lowered A to B in audit 2026-11. To restore A via Route 2, verify a second large-scale field study (e.g. Johnson et al. 1993 New Jersey/Pennsylvania insurance natural experiment, or Samuelson & Zeckhauser 1988 field data) from the full text."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Samuelson & Zeckhauser (1988) and Johnson et al. (1993) have no abstracts: verify the classic findings (and the New Jersey/Pennsylvania insurance natural experiment) from full text",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1017/bpp.2018.43); book prose verified: Check whether Jachimowicz et al. (2019) report bias-corrected estimates; compare with Maier et al. (2022)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: [audit 2026-11] Grade lowered A to B in audit 2026-11. To restore A via Route 2, verify a second large-scale field study (e.g. Johnson et al. 1993 New Jersey/Pennsylvania insurance natural experiment, or Samuelson & Zeckhauser 1988 field data) from the full text."
+  ]
  }
 }

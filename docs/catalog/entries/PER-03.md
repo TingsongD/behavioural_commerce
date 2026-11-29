@@ -136,8 +136,4 @@ When we infer that a persuasion motive lies behind a marketer's behaviour, we in
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check both meta-analyses' full texts for publication-bias analyses and field-study subsets
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

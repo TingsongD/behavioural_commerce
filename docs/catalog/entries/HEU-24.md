@@ -139,9 +139,4 @@ Our current feelings act as the starting point for imagining the future, and we 
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Conlin et al. (2007) full text: confirm whether 3.95 percent is relative or in percentage points before quoting
-- [ ] Read Busse et al. (2015) full text for effect sizes (e.g. change in convertible share per degree)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

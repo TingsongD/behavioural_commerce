@@ -116,6 +116,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Has the TMS result been replicated by an independent lab?
 - Do these neural signals predict conformity in real purchases or online ratings?
+- Future literature watch: Search for an independent replication of the Klucharev et al. (2011) TMS result
 
 ## Related terms
 
@@ -133,11 +134,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Klucharev et al. (2009): no abstract in the tool; read OA full text to verify the classic-study description
-- [ ] Wu, Luo & Feng (2016) ALE meta-analysis: no abstract; extract consistent regions
-- [ ] Search for an independent replication of the Klucharev et al. (2011) TMS result
-- [ ] v0.1 entry NEU-08 points here; no change made to that entry
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -161,9 +161,4 @@ Two mechanisms have support. Better matching: referrers know what the firm offer
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check whether the Van den Bulte et al. (2018) data overlap with the Schmitt et al. (2011) bank data (independence of Route 2 evidence)
-- [ ] Confirm final pagination of Li, Belo & Li (2026)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

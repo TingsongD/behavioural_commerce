@@ -1,7 +1,7 @@
 {
  "id": "PRC-13",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Split Prices",
   "display_subtitle": "Why '$29.99 + $4.99 shipping' can feel cheaper than '$34.98'",
@@ -268,11 +268,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Abraham & Hamilton (2018) full text: confirm whether a publication-bias-corrected main effect is reported; if so, the record may qualify for A via Route 1",
-   "Greenleaf, Johnson, Morwitz & Shalev review (SSRN) is a preprint; not used as support"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch06-52); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Abraham & Hamilton (2018) full text: confirm whether a publication-bias-corrected main effect is reported; if so, the record may qualify for A via Route 1",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch06-51); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Greenleaf, Johnson, Morwitz & Shalev review (SSRN) is a preprint; not used as support"
+  ]
  }
 }

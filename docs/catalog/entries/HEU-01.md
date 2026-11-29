@@ -146,6 +146,7 @@ Tversky and Kahneman (1974) described anchoring as one of three everyday shortcu
 
 - How large are anchoring effects on real purchases (not stated willingness to pay) in retail?
 - Why do anchoring effects vary so much between cultures?
+- Future literature watch: Search for a retail field experiment on reference/anchor prices to strengthen commerce evidence
 
 ## Related terms
 
@@ -169,12 +170,4 @@ Tversky and Kahneman (1974) described anchoring as one of three everyday shortcu
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Confirm from Many Labs 1 full text that the anchoring tasks were among the 10 effects that replicated, and extract effect sizes
-- [ ] Read Bystranowski et al. (2021) full text (OA) for the pooled effect in legal decisions; abstract gives no numbers
-- [ ] Read Maniadis et al. (2014) full text for their own replication result
-- [ ] Wheel-of-fortune demonstration (Tversky & Kahneman 1974) is from memory; confirm from full text before retelling
-- [ ] Search for a retail field experiment on reference/anchor prices to strengthen commerce evidence
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

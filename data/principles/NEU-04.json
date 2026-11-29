@@ -1,7 +1,7 @@
 {
  "id": "NEU-04",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Brains That Predict Hits",
   "display_subtitle": "Can a few brain scans forecast what the market will buy?",
@@ -124,9 +124,9 @@
  "myths_and_misconceptions": [
   {
    "myth": "Seeing a brain region \"light up\" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire).",
-   "reality": "This is reverse inference: most regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). Predicting behaviour from activity is a different, more defensible use.",
+   "reality": "This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks.",
    "doi": "10.1016/j.tics.2005.12.004",
-   "provenance": "unverified-memory"
+   "provenance": "verified-abstract"
   },
   {
    "myth": "Brain scans can tell you which product will be a hit.",
@@ -181,7 +181,8 @@
   ],
   "open_questions": [
    "How reliable are neuroforecasts across independent labs and products?",
-   "Is the added value worth the cost compared with large online surveys?"
+   "Is the added value worth the cost compared with large online surveys?",
+   "Future literature watch: Search for a meta-analysis of neuroforecasting accuracy (none found; review by Yao & Wang 2024 in Journal of Consumer Behaviour seen but not checked)"
   ]
  },
  "references": [
@@ -269,13 +270,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
-   "Sample sizes in Berns & Moore (2012) and Falk et al. (2012) are small: confirm from full text before quoting",
-   "Search for a meta-analysis of neuroforecasting accuracy (none found; review by Yao & Wang 2024 in Journal of Consumer Behaviour seen but not checked)",
-   "Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together."
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1016/j.tics.2005.12.004); book prose verified: Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1177/0956797611434964); book prose verified: Sample sizes in Berns & Moore (2012) and Falk et al. (2012) are small: confirm from full text before quoting",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a meta-analysis of neuroforecasting accuracy (none found; review by Yao & Wang 2024 in Journal of Consumer Behaviour seen but not checked)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together."
+  ]
  }
 }

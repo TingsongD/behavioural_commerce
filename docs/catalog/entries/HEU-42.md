@@ -132,10 +132,4 @@ What we know feels less risky. But there is a rival explanation: local investors
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Benartzi (2001) attributes company-stock allocations to excessive extrapolation, not only familiarity; check full text before presenting as familiarity evidence
-- [ ] French & Poterba (1991) home-bias paper not resolved to a DOI; add if cited
-- [ ] Read Dlugosch et al. (2023) experiment (open access) on familiarity heuristics
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

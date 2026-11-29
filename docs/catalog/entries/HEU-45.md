@@ -104,6 +104,7 @@ When we try to remember which option had which feature, we fill gaps using what 
 
 - Does choice-supportive memory occur for real purchases and shape repeat buying?
 - Independent replications outside the original lab group?
+- Future literature watch: Search for a direct, independent preregistered replication of Mather, Shafir & Johnson (2000) (a 2019 dissertation by Lind asks "a robust phenomenon?"; not peer reviewed)
 
 ## Related terms
 
@@ -119,9 +120,4 @@ When we try to remember which option had which feature, we fill gaps using what 
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Henkel & Mather (2007) full text (no abstract)
-- [ ] Search for a direct, independent preregistered replication of Mather, Shafir & Johnson (2000) (a 2019 dissertation by Lind asks "a robust phenomenon?"; not peer reviewed)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

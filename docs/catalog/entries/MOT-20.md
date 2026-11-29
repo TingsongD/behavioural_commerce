@@ -137,11 +137,4 @@ Silverman and Barasch found that people treat keeping a logged streak alive as a
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Triage cites Silverman & Barasch (2023): verified as Journal of Consumer Research 49(6), print 2023 (issued online 2022)
-- [ ] Silverman, Barasch & Small (2023, OBHDP) has no abstract: read before use
-- [ ] Check whether Aulagnon et al. (Peru streaks RCT) has been published in a peer-reviewed journal; if so, re-grade (possibly B)
-- [ ] Confirm from Silverman & Barasch full text whether any of the seven studies used field app data
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

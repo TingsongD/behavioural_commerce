@@ -143,9 +143,4 @@ Pleasant scents can trigger emotional reactions that colour later judgments. Bos
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Roschk et al. (2017) full text for scent-specific effect sizes.
-- [ ] Read Spangenberg et al. (1996) full text for which outcomes changed.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

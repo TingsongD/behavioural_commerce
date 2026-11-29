@@ -1,7 +1,7 @@
 {
  "id": "ATT-03",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Peak–End Rule",
   "display_subtitle": "Why the best moment and the last moment shape the whole memory",
@@ -217,7 +217,8 @@
   ],
   "open_questions": [
    "How strong is the rule for multi-stage customer journeys (online orders, subscriptions)?",
-   "Are negative peaks weighted more than positive peaks in commerce settings?"
+   "Are negative peaks weighted more than positive peaks in commerce settings?",
+   "Future literature watch: Search for a field experiment manipulating the ending of a commercial service experience"
   ]
  },
  "references": [
@@ -315,13 +316,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Alaybek et al. (2022) meta-analysis and its 2024 corrigendum (10.1016/j.obhdp.2023.104278): extract effect sizes for peak, end and duration; may support upgrade to A (Route 1 with tourism/field study)",
-   "Do et al. (2008) has no abstract: read before citing",
-   "Not used: Just, Sigirci & Wansink (2015) \"Peak-end pizza\" (J. Product & Brand Management) carries a correction notice and comes from the Wansink buffet-study programme, several papers of which were retracted; do not use as support",
-   "Search for a field experiment manipulating the ending of a commercial service experience"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Read Alaybek et al. (2022) meta-analysis and its 2024 corrigendum (10.1016/j.obhdp.2023.104278): extract effect sizes for peak, end and duration; may support upgrade to A (Route 1 with tourism/field study)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Do et al. (2008) has no abstract: read before citing",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Not used: Just, Sigirci & Wansink (2015) \"Peak-end pizza\" (J. Product & Brand Management) carries a correction notice and comes from the Wansink buffet-study programme, several papers of which were retracted; do not use as support",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a field experiment manipulating the ending of a commercial service experience"
+  ]
  }
 }

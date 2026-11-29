@@ -141,6 +141,7 @@ People judge prices relative to a reference point rather than in absolute terms.
 
 - How do online price-history tools change reference-price effects?
 - How large are the effects of fake 'was' prices in real retail sales data?
+- Future literature watch: Search for recent field evidence on fictitious reference pricing (e.g. outlet stores) before writing the ethics section
 
 ## Related terms
 
@@ -160,10 +161,4 @@ People judge prices relative to a reference point rather than in absolute terms.
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Compeau & Grewal (1998) full text for meta-analytic effect sizes before quoting numbers
-- [ ] Mazumdar, Raj & Sinha (2005) review: extract the main boundary conditions from full text
-- [ ] Search for recent field evidence on fictitious reference pricing (e.g. outlet stores) before writing the ethics section
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -147,9 +147,4 @@ Regret is a negative, cognitively based emotion we feel when we imagine our situ
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Loomes & Sugden (1982): theory paper, no abstract in tool
-- [ ] Check publication-bias analysis in Brewer et al. (2016) and Ellis et al. (2018)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

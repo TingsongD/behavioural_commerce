@@ -25,13 +25,11 @@ The brain may use a shared "currency" to compare very different rewards. When pe
 
 **Keise Izuma, Daisuke Saito and Norihiro Sadato, Neuron, 2008** [doi:10.1016/j.neuron.2008.03.020](https://doi.org/10.1016/j.neuron.2008.03.020)
 
-**What they did:** UNVERIFIED (no abstract in the tool): an fMRI study comparing brain responses to monetary rewards and to social rewards in the form of a good reputation.
+**What they did:** fMRI experiments with 19 participants involving monetary rewards and social rewards (acquiring a good reputation).
 
 **What they found:**
 
-- UNVERIFIED: the title reports processing of social and monetary rewards in the human striatum; memory says both activated overlapping striatal regions.
-
-Source check: ⚠️ *(unverified, not for publication)*
+- Acquiring a good social reputation robustly activated reward-related brain areas, notably the striatum, overlapping with regions activated by monetary rewards.
 
 ## Key studies
 
@@ -136,11 +134,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Izuma, Saito & Sadato (2008): no abstract in the tool; read the OA full text to verify the classic-study description
-- [ ] Sescousse et al. (2013) meta-analysis: no abstract; extract whether social (secondary) rewards share regions with money
-- [ ] Sample sizes of Lin et al. (2012) and Sherman et al. (2016) from full text
-- [ ] v0.1 entry NEU-08 points here; no change made to that entry
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

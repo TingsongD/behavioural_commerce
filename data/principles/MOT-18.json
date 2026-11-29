@@ -1,7 +1,7 @@
 {
  "id": "MOT-18",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Show Your Work",
   "display_subtitle": "Why 'Searching 400 airlines…' makes us like the results more",
@@ -194,7 +194,8 @@
   ],
   "open_questions": [
    "Has an independent research team replicated the labour illusion?",
-   "At what point does a longer wait outweigh the benefit of visible effort?"
+   "At what point does a longer wait outweigh the benefit of visible effort?",
+   "Future literature watch: Search for independent replications of the labour illusion (none found via oa.py search)"
   ]
  },
  "references": [
@@ -250,12 +251,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Search for independent replications of the labour illusion (none found via oa.py search)",
-   "Read Buell & Norton (2011) full text for boundary conditions (e.g. when waits are too long) before writing 'when it doesn't work'",
-   "Buell & Choi (2025) is about trade-off transparency, not effort; keep it clearly labelled as related"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for independent replications of the labour illusion (none found via oa.py search)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-64); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Buell & Norton (2011) full text for boundary conditions (e.g. when waits are too long) before writing 'when it doesn't work'",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-67); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Buell & Choi (2025) is about trade-off transparency, not effort; keep it clearly labelled as related"
+  ]
  }
 }

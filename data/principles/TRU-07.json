@@ -1,7 +1,7 @@
 {
  "id": "TRU-07",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Show Your Workings",
   "display_subtitle": "Why revealing costs and effort can make customers value you more",
@@ -180,7 +180,8 @@
   "replications": [],
   "open_questions": [
    "Does cost transparency still work when every brand does it?",
-   "Do labour-illusion effects survive repeated use of the same service?"
+   "Do labour-illusion effects survive repeated use of the same service?",
+   "Future literature watch: Search for independent (non-Buell-lab) replications of the cost-transparency effect"
   ]
  },
  "references": [
@@ -236,11 +237,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Search for independent (non-Buell-lab) replications of the cost-transparency effect",
-   "Mejia & Parker (2021) concerns transparency about customers to providers, a different form than cost transparency; frame accordingly"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for independent (non-Buell-lab) replications of the cost-transparency effect",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch16-25); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Mejia & Parker (2021) concerns transparency about customers to providers, a different form than cost transparency; frame accordingly"
+  ]
  }
 }

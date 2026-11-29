@@ -138,6 +138,7 @@ In everyday life, choosing, practising and paying attention really do improve re
 
 - Which versions of the illusion (choice, early wins, involvement) survive large preregistered tests?
 - Does it drive real gambling spending, or just stated confidence?
+- Future literature watch: Search for field evidence linking the illusion of control to real gambling expenditure
 
 ## Related terms
 
@@ -156,10 +157,4 @@ In everyday life, choosing, practising and paying attention really do improve re
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Langer (1975) full text for the lottery ticket resale figures before describing them
-- [ ] Check Presson & Benassi (1996) meta-analysis (no DOI found) for an older summary
-- [ ] Search for field evidence linking the illusion of control to real gambling expenditure
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

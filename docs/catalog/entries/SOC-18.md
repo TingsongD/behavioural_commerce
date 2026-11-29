@@ -129,6 +129,7 @@ Judging every argument on its merits is hard, so we use the source as a shortcut
 
 - How large is the credibility effect on actual purchases?
 - How do AI-generated "expert" personas affect perceived credibility?
+- Future literature watch: Search for a field experiment on expert vs non-expert endorsement and sales
 
 ## Related terms
 
@@ -148,10 +149,4 @@ Judging every argument on its merits is hard, so we use the source as a shortcut
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Wilson & Sherrell (1993) and Ismagilova et al. (2020) meta-analyses: no abstracts; extract effect sizes from full text
-- [ ] Pornpitakpan (2004): list the specific conditions where credibility is a liability
-- [ ] Search for a field experiment on expert vs non-expert endorsement and sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

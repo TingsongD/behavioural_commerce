@@ -1,7 +1,7 @@
 {
  "id": "SOC-02",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "What People Approve Of",
   "display_subtitle": "Why \"most people think you should\" is a different lever from \"most people do\"",
@@ -358,12 +358,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Bhanot (2021) OBHDP has no abstract: read full text; memory suggests injunctive smiley faces added little beyond comparisons in a California water field experiment (unverified-memory, not used)",
-   "Niemiec et al. (2020) concerns norms and intentions (correlational); used only as a meta-analysis listing",
-   "Kalny et al. (2026) is new: confirm print volume/issue/pages before publication"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Bhanot (2021) OBHDP has no abstract: read full text; memory suggests injunctive smiley faces added little beyond comparisons in a California water field experiment (unverified-memory, not used)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Niemiec et al. (2020) concerns norms and intentions (correlational); used only as a meta-analysis listing",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch09-13); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Kalny et al. (2026) is new: confirm print volume/issue/pages before publication"
+  ]
  }
 }

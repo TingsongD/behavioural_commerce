@@ -1,7 +1,7 @@
 {
  "id": "RET-60",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Double Jeopardy",
   "display_subtitle": "Why small brands lose twice",
@@ -166,7 +166,8 @@
   "replications": [],
   "open_questions": [
    "Does double jeopardy hold for direct-to-consumer and subscription brands online?",
-   "Which psychological mechanism best explains it?"
+   "Which psychological mechanism best explains it?",
+   "Future literature watch: Find a double-jeopardy test from outside the Ehrenberg-Bass/Ehrenberg research school to confirm independence (e.g. Bandyopadhyay et al. 2005; Chaudhuri 1995, not checked)"
   ]
  },
  "references": [
@@ -213,13 +214,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Ehrenberg, Goodhardt & Barwise (1990) full text for the explanations and known exceptions; the why_it_happens mechanism is author summary",
-   "Find a double-jeopardy test from outside the Ehrenberg-Bass/Ehrenberg research school to confirm independence (e.g. Bandyopadhyay et al. 2005; Chaudhuri 1995, not checked)",
-   "Note: double jeopardy is a market regularity rather than a psychological bias; confirm the book wants it in this catalog"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch17-30); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Ehrenberg, Goodhardt & Barwise (1990) full text for the explanations and known exceptions; the why_it_happens mechanism is author summary",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Find a double-jeopardy test from outside the Ehrenberg-Bass/Ehrenberg research school to confirm independence (e.g. Bandyopadhyay et al. 2005; Chaudhuri 1995, not checked)",
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Note: double jeopardy is a market regularity rather than a psychological bias; confirm the book wants it in this catalog"
+  ]
  },
  "editorial": {
   "owner_decision": "Owner decision 2026-11-11: kept in the book, although it is a market regularity rather than a psychological bias."

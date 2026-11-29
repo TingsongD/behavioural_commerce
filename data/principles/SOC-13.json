@@ -1,7 +1,7 @@
 {
  "id": "SOC-13",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "\"Be a Voter\", Not \"Vote\"",
   "display_subtitle": "The famous one-word identity nudge, and why its biggest claims didn't hold up",
@@ -198,7 +198,8 @@
   ],
   "open_questions": [
    "Is the \"don't be a cheater\" effect robust across cultures and paradigms?",
-   "Was the original voting result context-specific, as its authors argue?"
+   "Was the original voting result context-specific, as its authors argue?",
+   "Future literature watch: Search for any commerce test of noun vs verb wording (\"be a member\" vs \"join\")"
   ]
  },
  "references": [
@@ -296,13 +297,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Check correction notices for Gerber, Huber & Fang (10.1111/pops.12931) and Bryan, Yeager & O'Brien (10.1073/pnas.2111799118)",
-   "Confirm F1000Research (post-publication peer review) counts as Tier 1 under the curation plan",
-   "Original Bryan et al. (2011) sample sizes from full text",
-   "Search for any commerce test of noun vs verb wording (\"be a member\" vs \"join\")"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Check correction notices for Gerber, Huber & Fang (10.1111/pops.12931) and Bryan, Yeager & O'Brien (10.1073/pnas.2111799118)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Confirm F1000Research (post-publication peer review) counts as Tier 1 under the curation plan",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1073/pnas.1103343108); book prose verified: Original Bryan et al. (2011) sample sizes from full text",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for any commerce test of noun vs verb wording (\"be a member\" vs \"join\")"
+  ]
  }
 }

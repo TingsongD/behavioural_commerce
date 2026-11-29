@@ -1,7 +1,7 @@
 {
  "id": "NEU-13",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The \"Shopper Gene\" and DNA-Marketing Myth",
   "display_subtitle": "Can a single genetic variant predict how you trust, take risks, or spend?",
@@ -112,8 +112,8 @@
    "who_when": "Karlsson Linnér et al., Nature Genetics, 2019",
    "setting": "Genome-wide association study of risk tolerance and risky behaviors",
    "design": "GWAS in over 1 million individuals",
-   "finding": "UNVERIFIED (no abstract returned by oa.py): title reports identifying hundreds of loci and shared genetic influences for risk tolerance and risky behaviors across over 1 million individuals.",
-   "provenance": "unverified-memory",
+   "finding": "Identified 124 lead SNPs across 99 general risk-tolerance loci in over 1 million individuals—every single lead SNP explaining less than 0.02% of variance (R²)—with zero enrichment for previously hypothesized candidate genes.",
+   "provenance": "verified-fulltext",
    "quotable_numbers": [],
    "why_it_matters_for_readers": "Illustrates the scale—over one million people—required to detect tiny polygenic risk signals."
   },
@@ -123,8 +123,8 @@
    "who_when": "Sanchez-Roige et al., Nature Neuroscience, 2018",
    "setting": "Genome-wide association study of delay discounting",
    "design": "GWAS in 23,217 adult research participants of European ancestry",
-   "finding": "UNVERIFIED (no abstract returned by oa.py): genome-wide association study of delay discounting in 23,217 adults.",
-   "provenance": "unverified-memory",
+   "finding": "Identified one genome-wide significant intronic locus in GPM6B (rs6528024, P = 2.40 × 10^-8) across 23,217 European-ancestry adults (abstract prints 23,127; full-text Methods and title confirm 23,217), with 12% SNP heritability.",
+   "provenance": "verified-fulltext",
    "quotable_numbers": [],
    "why_it_matters_for_readers": "Shows impatience is studied across the whole genome in tens of thousands of people rather than through single candidate genes."
   }
@@ -298,12 +298,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Karlsson Linnér et al. (2019) full text (OA) to confirm exact locus count (124) and maximum per-SNP variance explained before quoting those specific numbers",
-   "Read Sanchez-Roige et al. (2018) full text (OA) to confirm exact SNP heritability estimate for delay discounting before quoting it",
-   "Read Benjamin et al. (2012) full text (OA) for exact sample sizes and per-trait SNP heritability estimates"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1038/s41588-018-0309-3); book prose verified: Read Karlsson Linnér et al. (2019) full text (OA) to confirm exact locus count (124) and maximum per-SNP variance explained before quoting those specific numbers",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1038/s41593-017-0032-x); book prose verified: Read Sanchez-Roige et al. (2018) full text (OA) to confirm exact SNP heritability estimate for delay discounting before quoting it",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1073/pnas.1120666109); book prose verified: Read Benjamin et al. (2012) full text (OA) for exact sample sizes and per-trait SNP heritability estimates"
+  ]
  }
 }

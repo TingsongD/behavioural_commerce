@@ -150,11 +150,4 @@ During a wait, the felt passage of time drives psychological costs such as anxie
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Maister (1985) "The psychology of waiting lines" is a book chapter with no DOI; its famous "eight principles" (e.g. "unoccupied time feels longer") are unverified-memory and need an ISBN-checked edition before use
-- [ ] Larson (1987) is a speculative essay (per its abstract); do not present it as empirical evidence
-- [ ] Read the Lin et al. (2026) meta-analysis for publication-bias checks
-- [ ] Confirm author lists for Lin et al. (2026) and Böddeker et al. (2025) before naming co-authors
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

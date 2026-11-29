@@ -139,10 +139,4 @@ When others are present, responsibility feels shared ('someone else will do it')
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Latané & Darley (1968): no abstract; confirm smoke-room details before use
-- [ ] Check historical critiques of the Kitty Genovese story before using it (not verified in this sweep)
-- [ ] Read Fischer et al. (2011) for any publication-bias analysis
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

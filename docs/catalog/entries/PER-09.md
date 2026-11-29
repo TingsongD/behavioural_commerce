@@ -117,6 +117,7 @@ Fit creates a feeling of rightness. People misattribute it to the message, so it
 
 - How large is the fit effect after bias correction?
 - Does fit raise conversions in field experiments?
+- Future literature watch: Search for preregistered replications of regulatory fit persuasion effects
 
 ## Related terms
 
@@ -132,9 +133,4 @@ Fit creates a feeling of rightness. People misattribute it to the message, so it
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Motyka et al. (2014) full text for effect sizes and publication-bias checks
-- [ ] Search for preregistered replications of regulatory fit persuasion effects
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

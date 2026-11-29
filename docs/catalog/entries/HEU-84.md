@@ -126,10 +126,4 @@ Explaining good outcomes by our own abilities and bad ones by outside factors pr
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Identify and check an origin study (e.g. Miller & Ross, 1975, Psychological Bulletin)
-- [ ] Search consumer attribution studies (e.g. Folkes, 1984) for a commerce link
-- [ ] Read Mezulis et al. (2004) for publication-bias analyses
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

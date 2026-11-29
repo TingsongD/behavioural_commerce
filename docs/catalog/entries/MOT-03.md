@@ -117,6 +117,7 @@ Each new step looks bigger when it's compared with a small number. Going from 2 
 
 - Has the small-area effect been directly replicated with preregistration?
 - How do the small-area effect and construal level interact?
+- Future literature watch: Search for a direct preregistered replication of the small-area hypothesis
 
 ## Related terms
 
@@ -134,11 +135,4 @@ Each new step looks bigger when it's compared with a small number. Going from 2 
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Koo & Fishbach (2012) full text: confirm study settings (a sushi-restaurant loyalty card field study is recalled from memory, unverified) and effect sizes
-- [ ] Toyama (2022, Personality and Individual Differences) has no abstract available: read it to see whether it supports or conflicts with the small-area hypothesis
-- [ ] Hwang & Choi (2026): confirm from full text which frame (to-go or to-date) helped at advanced stages
-- [ ] Search for a direct preregistered replication of the small-area hypothesis
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

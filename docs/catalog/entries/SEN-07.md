@@ -142,10 +142,4 @@ The brain combines information from all the senses into one experience, so chang
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Spence (2011) full text (open access) for the definition.
-- [ ] Piqueras-Fiszman & Spence (2011) colour–flavour packaging study (10.1016/j.appet.2011.07.012) has no abstract; read before citing.
-- [ ] Read Zampini & Spence (2004) full text for sample size.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

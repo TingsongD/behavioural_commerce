@@ -118,6 +118,7 @@ Packard & Berger (2021) found that customers infer that employees who speak conc
 
 - Has the customer-satisfaction effect been independently replicated?
 - Is the classic memory concreteness effect (Paivio) robust in consumer settings?
+- Future literature watch: Grade may rise to B if an independent replication of Packard & Berger (2021) is found
 
 ## Related terms
 
@@ -132,10 +133,4 @@ Packard & Berger (2021) found that customers infer that employees who speak conc
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Find and verify a Tier 1 DOI for Paivio's concreteness/dual-coding memory work if the memory effect is described
-- [ ] Hansen & Wänke (2010) original DOI did not resolve (10.1177/0146167210383380); locate before citing
-- [ ] Grade may rise to B if an independent replication of Packard & Berger (2021) is found
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -146,6 +146,7 @@ We read numbers from left to right and start forming an impression of their size
 
 - Does the effect shrink as cashless and digital payment makes exact amounts more salient?
 - Long-run persistence: the Lyft profit estimate assumes short-run effects persist.
+- Future literature watch: Search for debiasing studies to support or qualify 'how to protect yourself'
 
 ## Related terms
 
@@ -166,11 +167,4 @@ We read numbers from left to right and start forming an impression of their size
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read the Anderson & Simester (2003) full text: confirm the $34/$39/$44 finding or remove it
-- [ ] Read the Troll et al. (2024) full text (open access): extract the named moderators for 'when it works'
-- [ ] Check Bray & Harris (2006), a UK field study (10.1362/026725706777978631): its direction of result is unknown and may be a counter-example
-- [ ] Search for debiasing studies to support or qualify 'how to protect yourself'
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -118,9 +118,4 @@ We compare percentages at face value and don't do the maths about the base. A bi
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] The myth example (50% vs 33%) is the author's arithmetic illustration; confirm Chen et al. (2012) used comparable stimuli before attributing it
-- [ ] Read Chen, Monroe & Lou (1998) full text (no abstract)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

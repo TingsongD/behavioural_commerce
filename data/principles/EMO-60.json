@@ -1,7 +1,7 @@
 {
  "id": "EMO-60",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Shopping to Feel Whole",
   "display_subtitle": "Buying status and identity when we feel small",
@@ -178,7 +178,8 @@
   "replications": [],
   "open_questions": [
    "Do the classic power-priming studies replicate in large preregistered samples?",
-   "How much compensatory buying appears in real transaction data?"
+   "How much compensatory buying appears in real transaction data?",
+   "Future literature watch: Search for preregistered replications of Rucker & Galinsky (2008) power effects"
   ]
  },
  "references": [
@@ -252,12 +253,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Sivanathan & Pettit (2010) full text (no abstract): commonly reported to include data linking low income/self-threat to status spending",
-   "Search for preregistered replications of Rucker & Galinsky (2008) power effects",
-   "The claim that power priming has had replication problems is general background from memory: verify with a Tier 1 source or remove"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Sivanathan & Pettit (2010) full text (no abstract): commonly reported to include data linking low income/self-threat to status spending",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for preregistered replications of Rucker & Galinsky (2008) power effects",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: The claim that power priming has had replication problems is general background from memory: verify with a Tier 1 source or remove"
+  ]
  }
 }

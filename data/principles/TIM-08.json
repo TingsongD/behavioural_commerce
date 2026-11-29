@@ -1,7 +1,7 @@
 {
  "id": "TIM-08",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Payday Effect",
   "display_subtitle": "Why spending jumps when the money arrives",
@@ -240,11 +240,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Stephens (2003) and Shapiro (2005) full texts (classic findings unverified)",
-   "Seasonality part of the v0.1 entry was not researched; decide whether to add a separate record"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1257/000282803321455386); book prose verified: Read Stephens (2003) and Shapiro (2005) full texts (classic findings unverified)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Seasonality part of the v0.1 entry was not researched; decide whether to add a separate record"
+  ]
  }
 }

@@ -155,11 +155,4 @@ We value our freedom to choose. When a message seems to threaten it, we react wi
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Brehm (1966) original book has no DOI in Crossref: if cited, use ISBN after checking; Brehm & Brehm (1981) chapter DOI is verified but publisher/subtitle are from memory
-- [ ] Rains (2013): Crossref abstract reads 'N = s4,942' (typo); confirm N = 4,942 from the full text
-- [ ] Bertini & Aydinli (2020) has no abstract: read before citing
-- [ ] PER-04 merged here; data/excluded/PER-04.json already records the merge
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

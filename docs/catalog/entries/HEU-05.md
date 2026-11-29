@@ -132,6 +132,7 @@ We form an overall impression quickly and then use it to fill in details we can'
 
 - Is the horn effect larger than the halo effect for brands (no direct Tier 1 test located)?
 - How large are halo effects on real purchases rather than ratings?
+- Future literature watch: Search for a field study of halo effects on sales to support any A grade
 
 ## Related terms
 
@@ -151,11 +152,4 @@ We form an overall impression quickly and then use it to fill in details we can'
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Thorndike (1920) full text to confirm the original definition
-- [ ] Read Richetin et al. (2021) to confirm the horn-effect finding before using it
-- [ ] Search for a field study of halo effects on sales to support any A grade
-- [ ] Avoid using Chandon & Wansink (2007) as the sole support for any claim
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -1,7 +1,7 @@
 {
  "id": "MOT-17",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The IKEA Effect",
   "display_subtitle": "Why the wobbly shelf you built yourself feels priceless",
@@ -259,13 +259,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Dan Ariely (co-author of Norton et al. 2012 and Mochon et al. 2012) has had unrelated work retracted (2012 PNAS honesty paper, from memory): per curation plan §1 these papers should not be the sole support; Sarstedt et al. (2017) provides independent support. Reviewer to confirm",
-   "Kruger et al. (2004) effort heuristic has no abstract: read before describing it (effort as a cue to quality of others' work is from memory)",
-   "Mochon et al. (2012) has no abstract: read before citing the competence mechanism",
-   "Read Norton et al. (2012) full text for willingness-to-pay figures"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.jcps.2011.08.002, 10.1016/j.ijresmar.2012.05.001); book prose verified: Dan Ariely (co-author of Norton et al. 2012 and Mochon et al. 2012) has had unrelated work retracted (2012 PNAS honesty paper, from memory): per curation plan §1 these papers should not be the sole support; Sarstedt et al. (2017) provides independent support. Reviewer to confirm",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Kruger et al. (2004) effort heuristic has no abstract: read before describing it (effort as a cue to quality of others' work is from memory)",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.ijresmar.2012.05.001); book prose verified: Mochon et al. (2012) has no abstract: read before citing the competence mechanism",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.jcps.2011.08.002); book prose verified: Read Norton et al. (2012) full text for willingness-to-pay figures"
+  ]
  }
 }

@@ -44,13 +44,13 @@ Tom et al. (2007) found that the same reward-related areas that increased with p
 - **Finding:** Both patients responded normally to expected value and risk but showed a dramatic reduction in loss aversion.
 - **Why it matters:** Suggests the amygdala is needed for loss aversion, though based on two people.
 
-### 70 teams, one dataset ⚠️ *(unverified, not for publication)*
+### 70 teams, one dataset
 
 **Botvinik-Nezer et al., Nature, 2020** [doi:10.1038/s41586-020-2314-9](https://doi.org/10.1038/s41586-020-2314-9)
 
 - **Setting:** Mixed-gambles fMRI dataset analysed by many teams
-- **Design:** Many-analysts study
-- **Finding:** UNVERIFIED (no abstract): commonly reported that independent teams testing the same gain/loss hypotheses reached substantially different conclusions because of analytic choices.
+- **Design:** Many-analysts fMRI study with 70 independent research teams testing 9 ex-ante hypotheses
+- **Finding:** No two teams chose identical analysis workflows, resulting in sizeable variation in hypothesis-test conclusions despite correlated intermediate statistical maps, while meta-analytic aggregation across teams yielded consensus.
 - **Why it matters:** A caution that brain findings on gains and losses can depend on how the data are analysed.
 
 ## By the numbers
@@ -70,7 +70,7 @@ Tom et al. (2007) found that the same reward-related areas that increased with p
 ## Myths and misconceptions
 
 - **Myth:** Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing).  
-  **Reality:** This is reverse inference: regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004) ⚠️ *(unverified, not for publication)*
+  **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004)
 
 ## In everyday life
 
@@ -121,10 +121,4 @@ Tom et al. (2007) found that the same reward-related areas that increased with p
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Botvinik-Nezer et al. (2020) (open access): summarise which loss-related hypotheses were consistently supported; may lower grade to C
-- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
-- [ ] Tom et al. (2007) did not report amygdala effects in the abstract; do not claim amygdala involvement from that study
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

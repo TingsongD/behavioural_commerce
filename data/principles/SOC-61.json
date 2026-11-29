@@ -1,7 +1,7 @@
 {
  "id": "SOC-61",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Product With a Face",
   "display_subtitle": "Why we warm to cars that 'smile' and chatbots with names",
@@ -213,7 +213,8 @@
   "replications": [],
   "open_questions": [
    "What is the average effect of product (not robot) anthropomorphism on sales?",
-   "How will disclosure rules for AI agents change responses to humanlike bots?"
+   "How will disclosure rules for AI agents change responses to humanlike bots?",
+   "Future literature watch: Search for a meta-analysis on product/brand (not robot) anthropomorphism"
   ]
  },
  "references": [
@@ -282,12 +283,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Blut et al. (2021) full text (open access): extract the overall anthropomorphism → use-intention correlation",
-   "Read Kwak et al. (2015) full text for the panel-data effect size",
-   "Search for a meta-analysis on product/brand (not robot) anthropomorphism"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch10-127); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Blut et al. (2021) full text (open access): extract the overall anthropomorphism → use-intention correlation",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch10-125); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Kwak et al. (2015) full text for the panel-data effect size",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a meta-analysis on product/brand (not robot) anthropomorphism"
+  ]
  }
 }

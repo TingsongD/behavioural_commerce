@@ -122,6 +122,7 @@ Specifying the moment of action in advance means the situation itself triggers t
 
 - How large is the effect after correcting for publication bias?
 - Do planning prompts work for purchase-related behaviour (e.g. completing a sign-up)?
+- Future literature watch: Search for failed large-scale replications of planning prompts (none found with 'implementation intentions replication failed preregistered')
 
 ## Related terms
 
@@ -137,10 +138,4 @@ Specifying the moment of action in advance means the situation itself triggers t
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Gollwitzer & Sheeran (2006) for the overall effect size
-- [ ] Check whether Sheeran et al. (2025) report publication-bias-corrected estimates (could support grade A via Route 1)
-- [ ] Search for failed large-scale replications of planning prompts (none found with 'implementation intentions replication failed preregistered')
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -140,9 +140,4 @@ Shoppers form expectations from what they see. Frequent or deep discounts lower 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read DelVecchio et al. (2006) meta-analysis full text (no abstract)
-- [ ] Mela et al. (1997) and Jedidi et al. (1999) share authors and data type; treat as one line of evidence when writing
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

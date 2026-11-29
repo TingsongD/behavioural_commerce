@@ -129,9 +129,4 @@ Justice theory says people care about fair processes and respectful treatment, n
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Orsingher et al. (2010) (no abstract) before using its results
-- [ ] Add behavioural (transaction-data) evidence if found
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

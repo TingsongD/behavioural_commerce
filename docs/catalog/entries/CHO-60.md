@@ -113,6 +113,7 @@ Counting options is effortful, so people use shortcuts: is my favourite here, an
 
 - Which kinds of cuts help and which hurt, across many retailers?
 - How do assortment cues work online, where shelf space is replaced by search results?
+- Future literature watch: Search for a meta-analysis of assortment-size effects on retail sales
 
 ## Related terms
 
@@ -129,12 +130,4 @@ Counting options is effortful, so people use shortcuts: is my favourite here, an
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Boatwright & Nunes (2001) published a correction note (cited in Borle et al. 2005 as 'Correction note ... J. Marketing, forthcoming'); find and check it, as it may revise the 11% figure
-- [ ] Check whether Borle et al. (2005) and Boatwright & Nunes (2001) use the same online grocer data (they may not be independent)
-- [ ] Read Sloot & Verhoef (2008) on brand delisting and store switching (no abstract)
-- [ ] Crossref lists the fifth Borle et al. author as 'Shmueli Galit'; the APA entry uses 'Shmueli, G.' (verify name order)
-- [ ] Search for a meta-analysis of assortment-size effects on retail sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -88,20 +88,29 @@ Oxytocin was nicknamed the "trust hormone" after a study in which people given a
 
 Oxytocin is involved in social bonding in other mammals, which inspired tests in humans. Nave et al. (2015) concluded that the cumulative evidence does not provide robust support that human trust is reliably associated with or caused by oxytocin.[^ch20-7]
 
+### The classic study
+
+Kosfeld, Heinrichs, Zak, Fischbacher & Fehr, Nature, 2005[^ch20-8]. Administered intranasal oxytocin versus placebo to human participants playing social investment trust games and nonsocial risk games.
+
+- Intranasal oxytocin substantially increased investors' transfers in the social trust game.
+- The effect did not appear in a nonsocial risk control, indicating oxytocin altered willingness to accept social rather than general risk.
+
 ### What the research shows
 
 **Does oxytocin increase trust?.** Nave, Camerer & McCullough, Perspectives on Psychological Science, 2015[^ch20-7]. Review of intranasal, plasma and genetic studies. The intranasal finding has not replicated well; plasma oxytocin measures are flawed; large studies failed to find consistent genetic associations with trust. *Why it matters:* The best summary of why the "trust hormone" story collapsed.
 
-**Meta-analysis of OXTR SNPs.** Bakermans-Kranenburg & van IJzendoorn, Psychiatric Genetics, 2014[^ch20-8]. 82 effect sizes across 48 studies of OXTR rs53576 (N = 17,559) and 34 of OXTR rs2254298 (N = 13,547). Combined effect sizes did not differ from zero in any domain (biology, personality, social behavior, psychopathology, autism) or overall. *Why it matters:* Rules out the two most-cited oxytocin-receptor SNPs as predictors of human social behavior.
+**Meta-analysis of OXTR SNPs.** Bakermans-Kranenburg & van IJzendoorn, Psychiatric Genetics, 2014[^ch20-9]. 82 effect sizes across 48 studies of OXTR rs53576 (N = 17,559) and 34 of OXTR rs2254298 (N = 13,547). Combined effect sizes did not differ from zero in any domain (biology, personality, social behavior, psychopathology, autism) or overall. *Why it matters:* Rules out the two most-cited oxytocin-receptor SNPs as predictors of human social behavior.
+
+**The registered replication.** Declerck, Boone, Pauwels, Vogt & Fehr, Nature Human Behaviour, 2020[^ch20-10]. Double-blind placebo-controlled Registered Report (>95% statistical power) with minimal-social-contact and no-contact conditions. Found no effect of intranasal oxytocin on investors' trusting behaviour in the minimal-social-contact condition replicating Kosfeld et al. (2005). *Why it matters:* A senior author of the 2005 study co-ran this preregistered replication and found no main trust boost.
 
 ### By the numbers
 
-- Meta-analyses of 82 effect sizes for OXTR rs53576 (N = 17 559, as printed in the abstract) and OXTR rs2254298 (N = 13 547) found combined effects indistinguishable from zero[^ch20-8]
+- Meta-analyses of 82 effect sizes for OXTR rs53576 (N = 17 559, as printed in the abstract) and OXTR rs2254298 (N = 13 547) found combined effects indistinguishable from zero[^ch20-9]
 
 ### It weakens or disappears when
 
 - Simplest intranasal-oxytocin → trust tests did not replicate well[^ch20-7]
-- OXTR candidate SNPs (rs53576 and rs2254298) show zero combined effect in meta-analysis[^ch20-8]
+- OXTR candidate SNPs (rs53576 and rs2254298) show zero combined effect in meta-analysis[^ch20-9]
 
 ### Myth vs. reality
 
@@ -139,11 +148,11 @@ In the 1990s scientists found neurons in monkeys that fire both when the monkey 
 
 ### Why it happens
 
-Gallese et al. (1996) proposed that mirror neurons form a system for matching observation and execution of actions. Hickok (2009) argues there is no monkey evidence directly testing the action-understanding theory, and that human evidence makes a strong case against it.[^ch20-9][^ch20-10]
+Gallese et al. (1996) proposed that mirror neurons form a system for matching observation and execution of actions. Hickok (2009) argues there is no monkey evidence directly testing the action-understanding theory, and that human evidence makes a strong case against it.[^ch20-11][^ch20-12]
 
 ### The classic study
 
-Gallese, Fadiga, Fogassi & Rizzolatti, Brain, 1996[^ch20-9]. Recorded 532 neurons in area F5 of two macaque monkeys during performed and observed actions.
+Gallese, Fadiga, Fogassi & Rizzolatti, Brain, 1996[^ch20-11]. Recorded 532 neurons in area F5 of two macaque monkeys during performed and observed actions.
 
 - 92 neurons ("mirror neurons") fired both when the monkey performed an action and when it observed a similar action.
 - They required an agent interacting with an object; seeing the agent or the object alone did not work.
@@ -151,21 +160,21 @@ Gallese, Fadiga, Fogassi & Rizzolatti, Brain, 1996[^ch20-9]. Recorded 532 neuron
 
 ### What the research shows
 
-**The mirror-neuron system.** Rizzolatti & Craighero, Annual Review of Neuroscience, 2004[^ch20-11]. Review of monkey and human evidence. Argues the mirror-neuron mechanism plays a fundamental role in action understanding and imitation. *Why it matters:* The strong pro-mirror-neuron position.
+**The mirror-neuron system.** Rizzolatti & Craighero, Annual Review of Neuroscience, 2004[^ch20-13]. Review of monkey and human evidence. Argues the mirror-neuron mechanism plays a fundamental role in action understanding and imitation. *Why it matters:* The strong pro-mirror-neuron position.
 
-**Eight problems.** Hickok, Journal of Cognitive Neuroscience, 2009[^ch20-10]. Examination of the evidence for the action-understanding theory. There is no monkey evidence directly testing the theory, and human evidence makes a strong case against it. *Why it matters:* The main scientific critique.
+**Eight problems.** Hickok, Journal of Cognitive Neuroscience, 2009[^ch20-12]. Examination of the evidence for the action-understanding theory. There is no monkey evidence directly testing the theory, and human evidence makes a strong case against it. *Why it matters:* The main scientific critique.
 
 ### By the numbers
 
-- Of 532 recorded neurons in two monkeys, 92 had mirror properties[^ch20-9]
+- Of 532 recorded neurons in two monkeys, 92 had mirror properties[^ch20-11]
 
 ### It weakens or disappears when
 
-- Claims that mirror neurons explain action understanding lack direct monkey tests and conflict with human evidence[^ch20-10]
+- Claims that mirror neurons explain action understanding lack direct monkey tests and conflict with human evidence[^ch20-12]
 
 ### Myth vs. reality
 
-- **Myth:** Mirror neurons make consumers buy what they see others enjoying. **Reality:** No Tier 1 study testing this marketing claim was found; even the mirror-neuron theory of action understanding is contested.[^ch20-10]
+- **Myth:** Mirror neurons make consumers buy what they see others enjoying. **Reality:** No Tier 1 study testing this marketing claim was found; even the mirror-neuron theory of action understanding is contested.[^ch20-12]
 
 ### Where you'll see it
 
@@ -199,11 +208,11 @@ Single-nucleotide polymorphisms—SNPs, pronounced 'snips'—are one-letter vari
 
 ### Why it happens
 
-Human behavioral and economic traits follow what Chabris et al. (2015) call the Fourth Law of Behavior Genetics: a typical human behavioral trait is associated with very many genetic variants, each accounting for a very small percentage of behavioral variability. Earlier candidate-gene studies tested a single SNP in small samples, producing dramatically underpowered analyses and high false-discovery rates (Benjamin et al., 2012).[^ch20-12][^ch20-13]
+Human behavioral and economic traits follow what Chabris et al. (2015) call the Fourth Law of Behavior Genetics: a typical human behavioral trait is associated with very many genetic variants, each accounting for a very small percentage of behavioral variability. Earlier candidate-gene studies tested a single SNP in small samples, producing dramatically underpowered analyses and high false-discovery rates (Benjamin et al., 2012).[^ch20-14][^ch20-15]
 
 ### The classic study
 
-Daniel J. Benjamin, David Cesarini, Matthijs J. H. M. van der Loos, Christopher T. Dawes, Philipp D. Koellinger, Patrik K. E. Magnusson, Christopher F. Chabris, Dalton Conley, David Laibson, Magnus Johannesson & Peter M. Visscher, PNAS, 2012[^ch20-13]. Analyzed dense single-nucleotide polymorphism (SNP) data alongside economic preferences, political preferences, and educational attainment using SNP-heritability, genome-wide association (GWAS), and prediction analyses.
+Daniel J. Benjamin, David Cesarini, Matthijs J. H. M. van der Loos, Christopher T. Dawes, Philipp D. Koellinger, Patrik K. E. Magnusson, Christopher F. Chabris, Dalton Conley, David Laibson, Magnus Johannesson & Peter M. Visscher, PNAS, 2012[^ch20-15]. Analyzed dense single-nucleotide polymorphism (SNP) data alongside economic preferences, political preferences, and educational attainment using SNP-heritability, genome-wide association (GWAS), and prediction analyses.
 
 - Dense SNP arrays could in principle explain roughly half of the narrow heritability estimated in twin and family studies.
 - Economic and political preferences have a polygenic architecture, with heritable variation spread across many genes of small effect.
@@ -211,26 +220,30 @@ Daniel J. Benjamin, David Cesarini, Matthijs J. H. M. van der Loos, Christopher 
 
 ### What the research shows
 
-**No 'sociability gene' in OXTR SNPs.** Bakermans-Kranenburg & van IJzendoorn, Psychiatric Genetics, 2014[^ch20-8]. Meta-analyses of 82 pertinent effect sizes across five domains: 48 for OXTR rs53576 (N = 17,559) and 34 for OXTR rs2254298 (N = 13,547). Combined effect sizes for OXTR rs53576 and rs2254298 did not differ from zero in any of the five domains (biology, personality, social behavior, psychopathology, autism) or across all domains combined. *Why it matters:* Shows that the two most intensively studied 'trust and sociability' SNPs explain essentially none of human social behavior.
+**No 'sociability gene' in OXTR SNPs.** Bakermans-Kranenburg & van IJzendoorn, Psychiatric Genetics, 2014[^ch20-9]. Meta-analyses of 82 pertinent effect sizes across five domains: 48 for OXTR rs53576 (N = 17,559) and 34 for OXTR rs2254298 (N = 13,547). Combined effect sizes for OXTR rs53576 and rs2254298 did not differ from zero in any of the five domains (biology, personality, social behavior, psychopathology, autism) or across all domains combined. *Why it matters:* Shows that the two most intensively studied 'trust and sociability' SNPs explain essentially none of human social behavior.
 
-**The Fourth Law of Behavior Genetics.** Chabris, Lee, Cesarini, Benjamin & Laibson, Current Directions in Psychological Science, 2015[^ch20-12]. Review of molecular DNA association studies across behavioral traits. Proposes that a typical human behavioral trait is associated with very many genetic variants, each accounting for a very small percentage of variability—explaining why candidate-gene studies failed to robustly replicate and why extremely large GWAS samples are required. *Why it matters:* Explains in one clear law why single-SNP personality or shopping tests cannot work.
+**The Fourth Law of Behavior Genetics.** Chabris, Lee, Cesarini, Benjamin & Laibson, Current Directions in Psychological Science, 2015[^ch20-14]. Review of molecular DNA association studies across behavioral traits. Proposes that a typical human behavioral trait is associated with very many genetic variants, each accounting for a very small percentage of variability—explaining why candidate-gene studies failed to robustly replicate and why extremely large GWAS samples are required. *Why it matters:* Explains in one clear law why single-SNP personality or shopping tests cannot work.
 
 **Oxytocin genes and trust fail large checks.** Nave, Camerer & McCullough, Perspectives on Psychological Science, 2015[^ch20-7]. Review across three lines of human oxytocin research. Recent large-sample studies failed to find consistent associations between oxytocin-related genetic polymorphisms and human trust. *Why it matters:* Confirms the genetic failure specifically inside the trust literature.
 
+**Million-person risk-tolerance GWAS.** Karlsson Linnér et al., Nature Genetics, 2019[^ch20-16]. GWAS in over 1 million individuals. Identified 124 lead SNPs across 99 general risk-tolerance loci in over 1 million individuals—every single lead SNP explaining less than 0.02% of variance (R²)—with zero enrichment for previously hypothesized candidate genes. *Why it matters:* Illustrates the scale—over one million people—required to detect tiny polygenic risk signals.
+
+**Delay-discounting GWAS.** Sanchez-Roige et al., Nature Neuroscience, 2018[^ch20-17]. GWAS in 23,217 adult research participants of European ancestry. Identified one genome-wide significant intronic locus in GPM6B (rs6528024, P = 2.40 × 10^-8) across 23,217 European-ancestry adults (abstract prints 23,127; full-text Methods and title confirm 23,217), with 12% SNP heritability. *Why it matters:* Shows impatience is studied across the whole genome in tens of thousands of people rather than through single candidate genes.
+
 ### By the numbers
 
-- Across 82 effect sizes—48 for OXTR rs53576 (N = 17 559, as printed in the abstract) and 34 for OXTR rs2254298 (N = 13 547)—combined effects on social behavior and related domains did not differ from zero[^ch20-8]
-- Dense SNP arrays could in principle explain roughly half of the narrow heritability estimated by twin studies for economic and political preferences, spread across many variants of small effect[^ch20-13]
+- Across 82 effect sizes—48 for OXTR rs53576 (N = 17 559, as printed in the abstract) and 34 for OXTR rs2254298 (N = 13 547)—combined effects on social behavior and related domains did not differ from zero[^ch20-9]
+- Dense SNP arrays could in principle explain roughly half of the narrow heritability estimated by twin studies for economic and political preferences, spread across many variants of small effect[^ch20-15]
 
 ### It weakens or disappears when
 
-- Single candidate SNPs (such as OXTR rs53576 and rs2254298) are tested in large meta-analyses: combined effects do not differ from zero[^ch20-8]
-- Small-sample genetic association studies of economic preferences suffer from severe underpowering and high false-discovery rates[^ch20-13]
+- Single candidate SNPs (such as OXTR rs53576 and rs2254298) are tested in large meta-analyses: combined effects do not differ from zero[^ch20-9]
+- Small-sample genetic association studies of economic preferences suffer from severe underpowering and high false-discovery rates[^ch20-15]
 
 ### Myth vs. reality
 
-- **Myth:** A single 'trust gene' or 'risk gene' (SNP) predicts how someone shops, trusts brands, or handles money. **Reality:** Behavioral traits and economic preferences are highly polygenic, with very many genetic variants each accounting for a very small fraction of variability; classic candidate-gene studies largely failed to replicate.[^ch20-12][^ch20-13]
-- **Myth:** The OXTR rs53576 or rs2254298 SNP reliably predicts human social behavior or trust. **Reality:** Meta-analyses across 82 effect sizes (N = 17 559 for rs53576; N = 13 547 for rs2254298) found combined effect sizes indistinguishable from zero.[^ch20-8]
+- **Myth:** A single 'trust gene' or 'risk gene' (SNP) predicts how someone shops, trusts brands, or handles money. **Reality:** Behavioral traits and economic preferences are highly polygenic, with very many genetic variants each accounting for a very small fraction of variability; classic candidate-gene studies largely failed to replicate.[^ch20-14][^ch20-15]
+- **Myth:** The OXTR rs53576 or rs2254298 SNP reliably predicts human social behavior or trust. **Reality:** Meta-analyses across 82 effect sizes (N = 17 559 for rs53576; N = 13 547 for rs2254298) found combined effect sizes indistinguishable from zero.[^ch20-9]
 
 ### Where you'll see it
 
@@ -270,38 +283,38 @@ Cognitive dissonance is the discomfort of inconsistency: doing something that cl
 
 ### Why it happens
 
-The theory proposes that after a choice, everything favouring the rejected option is dissonant with the choice, and the closer the options, the greater the dissonance, so people make the chosen option seem better and the rejected one worse (Brehm, 1956). In consumer settings, dissonance after purchase has both cognitive and emotional components (Sweeney et al., 2000).[^ch20-14][^ch20-15]
+The theory proposes that after a choice, everything favouring the rejected option is dissonant with the choice, and the closer the options, the greater the dissonance, so people make the chosen option seem better and the rejected one worse (Brehm, 1956). In consumer settings, dissonance after purchase has both cognitive and emotional components (Sweeney et al., 2000).[^ch20-18][^ch20-19]
 
 ### What the research shows
 
-**The 39-lab replication.** Vaidis et al., Advances in Methods and Practices in Psychological Science, 2024[^ch20-16]. Multilab constructive replication of the induced-compliance paradigm (N = 4,898). The core hypothesis was not supported: no significant attitude difference after a counter-attitudinal essay under high vs low choice. Writing a counter-attitudinal essay did shift attitudes compared with a neutral essay. *Why it matters:* The flagship dissonance paradigm did not replicate.
+**The 39-lab replication.** Vaidis et al., Advances in Methods and Practices in Psychological Science, 2024[^ch20-20]. Multilab constructive replication of the induced-compliance paradigm (N = 4,898). The core hypothesis was not supported: no significant attitude difference after a counter-attitudinal essay under high vs low choice. Writing a counter-attitudinal essay did shift attitudes compared with a neutral essay. *Why it matters:* The flagship dissonance paradigm did not replicate.
 
-**The free-choice paradigm flaw.** Chen & Risen, Journal of Personality and Social Psychology, 2010[^ch20-17]. Re-examined the free-choice ('spreading of alternatives') paradigm. The paradigm will measure spreading of alternatives even if preferences remain perfectly stable; experiments showed spreading even when it could not have been caused by choice. *Why it matters:* Questions decades of evidence that choosing makes us like the chosen option more.
+**The free-choice paradigm flaw.** Chen & Risen, Journal of Personality and Social Psychology, 2010[^ch20-21]. Re-examined the free-choice ('spreading of alternatives') paradigm. The paradigm will measure spreading of alternatives even if preferences remain perfectly stable; experiments showed spreading even when it could not have been caused by choice. *Why it matters:* Questions decades of evidence that choosing makes us like the chosen option more.
 
-**Changeable decisions are less satisfying.** Gilbert & Ebert, Journal of Personality and Social Psychology, 2002[^ch20-18]. Experiments on reversible vs irreversible choices of prints. Students who could change their minds liked their prints less, because reversibility impaired post-decisional processes that normally promote satisfaction; most still wanted the option to change. *Why it matters:* A post-purchase angle: lenient returns may reduce satisfaction.
+**Changeable decisions are less satisfying.** Gilbert & Ebert, Journal of Personality and Social Psychology, 2002[^ch20-22]. Experiments on reversible vs irreversible choices of prints. Students who could change their minds liked their prints less, because reversibility impaired post-decisional processes that normally promote satisfaction; most still wanted the option to change. *Why it matters:* A post-purchase angle: lenient returns may reduce satisfaction.
 
-**Measuring buyer's remorse.** Sweeney, Hausknecht & Soutar, Psychology and Marketing, 2000[^ch20-15]. Scale development. Developed a 22-item scale for cognitive dissonance immediately after purchase, with cognitive and emotional components. *Why it matters:* Defines post-purchase dissonance for consumer research (RET-01).
+**Measuring buyer's remorse.** Sweeney, Hausknecht & Soutar, Psychology and Marketing, 2000[^ch20-19]. Scale development. Developed a 22-item scale for cognitive dissonance immediately after purchase, with cognitive and emotional components. *Why it matters:* Defines post-purchase dissonance for consumer research (RET-01).
 
-**Slack-filled packaging.** Wilkins, Beckenuyte & Butt, European Journal of Marketing, 2016[^ch20-19]. Image-based study of chocolate package fill. Higher pack-fill expectations were linked to post-purchase dissonance, which was linked to lower repurchase intentions and more negative post-purchase behaviours. *Why it matters:* Post-purchase dissonance can hurt brands.
+**Slack-filled packaging.** Wilkins, Beckenuyte & Butt, European Journal of Marketing, 2016[^ch20-23]. Image-based study of chocolate package fill. Higher pack-fill expectations were linked to post-purchase dissonance, which was linked to lower repurchase intentions and more negative post-purchase behaviours. *Why it matters:* Post-purchase dissonance can hurt brands.
 
 ### By the numbers
 
-- A replication across 39 labs in 19 countries (N = 4,898) did not support the core induced-compliance prediction[^ch20-16]
-- A 22-item scale measures post-purchase dissonance[^ch20-15]
+- A replication across 39 labs in 19 countries (N = 4,898) did not support the core induced-compliance prediction[^ch20-20]
+- A 22-item scale measures post-purchase dissonance[^ch20-19]
 
 ### It works best when
 
-- Decisions are irreversible, allowing post-decisional processes to work[^ch20-18]
+- Decisions are irreversible, allowing post-decisional processes to work[^ch20-22]
 
 ### It weakens or disappears when
 
-- Induced compliance with high vs low choice: the multilab replication found no difference[^ch20-16]
-- Free-choice paradigm evidence may be an artefact of measurement[^ch20-17]
+- Induced compliance with high vs low choice: the multilab replication found no difference[^ch20-20]
+- Free-choice paradigm evidence may be an artefact of measurement[^ch20-21]
 
 ### Myth vs. reality
 
-- **Myth:** The '$1 vs $20' experiment proves dissonance changes attitudes. **Reality:** A 39-lab replication of the induced-compliance paradigm failed to support the core prediction.[^ch20-16]
-- **Myth:** Choosing something automatically makes you like it more. **Reality:** The classic free-choice evidence can arise even when preferences don't change.[^ch20-17]
+- **Myth:** The '$1 vs $20' experiment proves dissonance changes attitudes. **Reality:** A 39-lab replication of the induced-compliance paradigm failed to support the core prediction.[^ch20-20]
+- **Myth:** Choosing something automatically makes you like it more. **Reality:** The classic free-choice evidence can arise even when preferences don't change.[^ch20-21]
 
 ### Where you'll see it
 
@@ -338,43 +351,43 @@ The idea is that wording a request as an identity ("be a helper", "be a voter") 
 
 ### Why it happens
 
-The proposed mechanism is that people are continually managing their self-concepts, seeking to claim valued identities (being a voter) and avoid undesirable ones (being a cheater). A noun makes the behaviour seem diagnostic of who you are.[^ch20-20][^ch20-21]
+The proposed mechanism is that people are continually managing their self-concepts, seeking to claim valued identities (being a voter) and avoid undesirable ones (being a cheater). A noun makes the behaviour seem diagnostic of who you are.[^ch20-24][^ch20-25]
 
 ### The classic study
 
-Christopher Bryan, Gregory Walton, Todd Rogers and Carol Dweck, PNAS, 2011[^ch20-20]. Three randomised experiments varied survey wording to frame voting as an identity ("being a voter") or as a behaviour ("voting"), and two measured turnout in US statewide elections using official records.
+Christopher Bryan, Gregory Walton, Todd Rogers and Carol Dweck, PNAS, 2011[^ch20-24]. Three randomised experiments varied survey wording to frame voting as an identity ("being a voter") or as a behaviour ("voting"), and two measured turnout in US statewide elections using official records.
 
 - The identity phrasing significantly increased interest in registering to vote (experiment 1).
 - It increased turnout in two statewide elections (experiments 2 and 3), by 11–14 percentage points according to later replicators' summary.
 
 ### What the research shows
 
-**Large field replication.** Gerber, Huber, Biggers & Hendry, PNAS, 2016[^ch20-22] ‡. Large-scale field experiment replicating and extending the original design. No statistically significant difference in turnout between noun and verb wording (point estimate about zero), versus the 11 to 14 point gain reported originally. Both were less effective than a short standard get-out-the-vote message. *Why it matters:* The headline effect vanished in a far larger test.
+**Large field replication.** Gerber, Huber, Biggers & Hendry, PNAS, 2016[^ch20-26] ‡. Large-scale field experiment replicating and extending the original design. No statistically significant difference in turnout between noun and verb wording (point estimate about zero), versus the 11 to 14 point gain reported originally. Both were less effective than a short standard get-out-the-vote message. *Why it matters:* The headline effect vanished in a far larger test.
 
-**Second replication in a competitive election.** Gerber, Huber & Fang, Political Psychology, 2018[^ch20-23] ‡. Large-scale replication field experiment. No evidence that the wording change increases turnout; invoking the self does not appear to consistently increase turnout. *Why it matters:* A second large failure, designed to answer the original authors' objections.
+**Second replication in a competitive election.** Gerber, Huber & Fang, Political Psychology, 2018[^ch20-27] ‡. Large-scale replication field experiment. No evidence that the wording change increases turnout; invoking the self does not appear to consistently increase turnout. *Why it matters:* A second large failure, designed to answer the original authors' objections.
 
-**The original authors' critique of replications.** Bryan, Yeager & O'Brien, PNAS, 2019[^ch20-24] ‡. Re-analysis. Argues that flexibility in replication design and analysis ("replicator degrees of freedom") can make a finding appear not to replicate when it did. *Why it matters:* The debate is not fully closed, but the burden of proof now lies with the effect.
+**The original authors' critique of replications.** Bryan, Yeager & O'Brien, PNAS, 2019[^ch20-28] ‡. Re-analysis. Argues that flexibility in replication design and analysis ("replicator degrees of freedom") can make a finding appear not to replicate when it did. *Why it matters:* The debate is not fully closed, but the burden of proof now lies with the effect.
 
-**"Don't be a cheater".** Bryan, Adams & Monin, Journal of Experimental Psychology: General, 2013[^ch20-21] ‡. Three experiments. People told "please don't be a cheater" showed no evidence of cheating, while those told "please don't cheat" claimed significantly more money. *Why it matters:* The negative-identity version, which a registered replication in Japan reported reproducing (see below).
+**"Don't be a cheater".** Bryan, Adams & Monin, Journal of Experimental Psychology: General, 2013[^ch20-25] ‡. Three experiments. People told "please don't be a cheater" showed no evidence of cheating, while those told "please don't cheat" claimed significantly more money. *Why it matters:* The negative-identity version, which a registered replication in Japan reported reproducing (see below).
 
-**Registered replication in Japan.** Guo, Liu, Yang, Mo, Zhong & Yamada, F1000Research, 2020[^ch20-25] ‡. Registered report; Experiment 1 with 768 participants in three conditions. Reported a successful replication of the "cheater" versus "cheat" result in Experiment 1. *Why it matters:* The cheating version may be more robust than the voting version; it needs further independent tests.
+**Registered replication in Japan.** Guo, Liu, Yang, Mo, Zhong & Yamada, F1000Research, 2020[^ch20-29] ‡. Registered report; Experiment 1 with 768 participants in three conditions. Reported a successful replication of the "cheater" versus "cheat" result in Experiment 1. *Why it matters:* The cheating version may be more robust than the voting version; it needs further independent tests.
 
 ### By the numbers
 
-- Original studies reported 11 to 14 percentage points higher turnout with "voter" wording; a large field replication found a difference of about zero[^ch20-22]
-- A registered replication of the "don't be a cheater" effect in Japan tested 768 participants[^ch20-25]
+- Original studies reported 11 to 14 percentage points higher turnout with "voter" wording; a large field replication found a difference of about zero[^ch20-26]
+- A registered replication of the "don't be a cheater" effect in Japan tested 768 participants[^ch20-29]
 
 ### It works best when
 
-- Possibly for avoiding a negative identity (cheating) rather than claiming a positive one (voting); one registered replication supports the cheater effect[^ch20-25]
+- Possibly for avoiding a negative identity (cheating) rather than claiming a positive one (voting); one registered replication supports the cheater effect[^ch20-29]
 
 ### It weakens or disappears when
 
-- In large-scale voter-turnout field experiments, including a competitive election[^ch20-22][^ch20-23]
+- In large-scale voter-turnout field experiments, including a competitive election[^ch20-26][^ch20-27]
 
 ### Myth vs. reality
 
-- **Myth:** Changing "vote" to "be a voter" boosts turnout by over 10 points. **Reality:** Two large field replications found no effect; a standard short get-out-the-vote message did better.[^ch20-22][^ch20-23]
+- **Myth:** Changing "vote" to "be a voter" boosts turnout by over 10 points. **Reality:** Two large field replications found no effect; a standard short get-out-the-vote message did better.[^ch20-26][^ch20-27]
 - **Myth:** "Be a member" instead of "join" will lift sign-ups. **Reality:** No Tier 1 commerce test of noun-versus-verb wording was found for this record; the voting evidence that inspired the idea did not replicate.
 
 ### Where you'll see it
@@ -412,11 +425,11 @@ Construal level theory says that the further away something is (in time, space, 
 
 ### Why it happens
 
-According to the theory, we have fewer concrete details about distant things, so we rely on abstract, stable features that change less over distance. Whether distance reliably causes abstraction is now in doubt.[^ch20-26][^ch20-27]
+According to the theory, we have fewer concrete details about distant things, so we rely on abstract, stable features that change less over distance. Whether distance reliably causes abstraction is now in doubt.[^ch20-30][^ch20-31]
 
 ### The classic study
 
-Nira Liberman and Yaacov Trope, Journal of Personality and Social Psychology, 1998[^ch20-28]. Five studies on how people construe and choose near- versus distant-future activities, including a real choice of academic assignments varying in difficulty and interest.
+Nira Liberman and Yaacov Trope, Journal of Personality and Social Psychology, 1998[^ch20-32]. Five studies on how people construe and choose near- versus distant-future activities, including a real choice of academic assignments varying in difficulty and interest.
 
 - Distant-future activities were construed at a higher level than near-future ones (Study 1).
 - Decisions about distant activities were more influenced by desirability, and less by feasibility.
@@ -424,31 +437,31 @@ Nira Liberman and Yaacov Trope, Journal of Personality and Social Psychology, 19
 
 ### What the research shows
 
-**The 27-country registered replication (CLIMR).** Calderon, Mac Giolla, Ask et al., Advances in Methods and Practices in Psychological Science, 2026[^ch20-29]. Registered Report: four multi-lab tests (temporal, spatial, social, likelihood). Effects of distance on construal were tiny or absent: temporal d = 0.08 (original d = 0.92), spatial d = 0.04 (original d = 0.55), likelihood d = 0.03, and a social-distance effect in the wrong direction that disappeared after controlling for a valence confound. The authors conclude this presents a critical challenge for the theory. *Why it matters:* A cornerstone claim used across marketing did not hold up in the largest test to date.
+**The 27-country registered replication (CLIMR).** Calderon, Mac Giolla, Ask et al., Advances in Methods and Practices in Psychological Science, 2026[^ch20-33]. Registered Report: four multi-lab tests (temporal, spatial, social, likelihood). Effects of distance on construal were tiny or absent: temporal d = 0.08 (original d = 0.92), spatial d = 0.04 (original d = 0.55), likelihood d = 0.03, and a social-distance effect in the wrong direction that disappeared after controlling for a valence confound. The authors conclude this presents a critical challenge for the theory. *Why it matters:* A cornerstone claim used across marketing did not hold up in the largest test to date.
 
-**The theorists respond.** Liberman & Levit-Mor, Advances in Methods and Practices in Psychological Science, 2026[^ch20-27]. Critique of the replication. Argues the replication fell short of standards (inattentive and non-native participants, translations, weak or confounded manipulations), and reports a reanalysis and a new study showing an effect of temporal distance on construal level. *Why it matters:* The debate is live; the original authors stand by the theory.
+**The theorists respond.** Liberman & Levit-Mor, Advances in Methods and Practices in Psychological Science, 2026[^ch20-31]. Critique of the replication. Argues the replication fell short of standards (inattentive and non-native participants, translations, weak or confounded manipulations), and reports a reanalysis and a new study showing an effect of temporal distance on construal level. *Why it matters:* The debate is live; the original authors stand by the theory.
 
-**The earlier meta-analyses.** Soderberg, Callahan, Kochersberger, Amit & Ledgerwood, Psychological Bulletin, 2015[^ch20-30]. Two meta-analyses. Found a reliable, medium-sized effect of psychological distance on abstraction and its downstream consequences, replicating across time, researchers and settings. *Why it matters:* Before the multi-lab test, the published literature looked strong; the contrast is itself a lesson.
+**The earlier meta-analyses.** Soderberg, Callahan, Kochersberger, Amit & Ledgerwood, Psychological Bulletin, 2015[^ch20-34]. Two meta-analyses. Found a reliable, medium-sized effect of psychological distance on abstraction and its downstream consequences, replicating across time, researchers and settings. *Why it matters:* Before the multi-lab test, the published literature looked strong; the contrast is itself a lesson.
 
-**Failed replication: likelihood.** Calderon, Mac Giolla, Ask & Granhag, JPSP, 2020[^ch20-31]. Replication of Wakslak et al. (2006). Both failed to find an effect of likelihood on construal level; a meta-analytic summary showed effect sizes declining as samples got larger. *Why it matters:* An early warning sign.
+**Failed replication: likelihood.** Calderon, Mac Giolla, Ask & Granhag, JPSP, 2020[^ch20-35]. Replication of Wakslak et al. (2006). Both failed to find an effect of likelihood on construal level; a meta-analytic summary showed effect sizes declining as samples got larger. *Why it matters:* An early warning sign.
 
 ### By the numbers
 
-- In a 27-country registered replication with 11,775 participants, the temporal-distance effect was d = 0.08, versus d = 0.92 in the original study[^ch20-29]
-- Earlier meta-analyses of 267 experiments had reported a reliable medium-sized effect[^ch20-30]
+- In a 27-country registered replication with 11,775 participants, the temporal-distance effect was d = 0.08, versus d = 0.92 in the original study[^ch20-33]
+- Earlier meta-analyses of 267 experiments had reported a reliable medium-sized effect[^ch20-34]
 
 ### It works best when
 
-- Larger differences between near and distant time points and measures that tap both abstract and concrete features (meta-analytic moderators)[^ch20-30]
+- Larger differences between near and distant time points and measures that tap both abstract and concrete features (meta-analytic moderators)[^ch20-34]
 
 ### It weakens or disappears when
 
-- Large registered multi-lab tests across 27 countries[^ch20-29]
-- Likelihood as a distance: failed close replications[^ch20-31]
+- Large registered multi-lab tests across 27 countries[^ch20-33]
+- Likelihood as a distance: failed close replications[^ch20-35]
 
 ### Myth vs. reality
 
-- **Myth:** It is well established that marketing for later purchases should stress "why" and for immediate purchases "how". **Reality:** The core distance-abstraction effect was tiny or absent in a 27-country registered replication; marketing applications built on it are unproven.[^ch20-29]
+- **Myth:** It is well established that marketing for later purchases should stress "why" and for immediate purchases "how". **Reality:** The core distance-abstraction effect was tiny or absent in a 27-country registered replication; marketing applications built on it are unproven.[^ch20-33]
 
 ### Where you'll see it
 
@@ -482,43 +495,43 @@ Classic studies found that when two options each have pros and cons, people are 
 
 ### Why it happens
 
-The proposed explanation is that conflict is unpleasant, and postponing avoids having to give something up. People may also defer because the decision feels important, which is a separate reason that does not depend on conflict.[^ch20-32][^ch20-33]
+The proposed explanation is that conflict is unpleasant, and postponing avoids having to give something up. People may also defer because the decision feels important, which is a separate reason that does not depend on conflict.[^ch20-36][^ch20-37]
 
 ### The classic study
 
-Amos Tversky and Eldar Shafir, Psychological Science, 1992[^ch20-32]. Several studies compared how often people deferred a decision, searched for new alternatives or took the default when the offered set was enlarged or improved.
+Amos Tversky and Eldar Shafir, Psychological Science, 1992[^ch20-36]. Several studies compared how often people deferred a decision, searched for new alternatives or took the default when the offered set was enlarged or improved.
 
 - The tendency to defer, search or choose the default could increase when the offered set was enlarged or improved, contrary to value maximization.
 
 ### What the research shows
 
-**40 replications cast doubt.** Evangelidis, Levav & Simonson, Management Science, 2023[^ch20-34]. 40 well-powered direct and conceptual replications (total n = 26,703). The results cast doubt on the replicability of prior research linking decision conflict to choice deferral, including Tversky & Shafir (1992), Dhar (1997) and Luce (1998). *Why it matters:* One of the textbook findings of consumer psychology did not replicate at scale.
+**40 replications cast doubt.** Evangelidis, Levav & Simonson, Management Science, 2023[^ch20-38]. 40 well-powered direct and conceptual replications (total n = 26,703). The results cast doubt on the replicability of prior research linking decision conflict to choice deferral, including Tversky & Shafir (1992), Dhar (1997) and Luce (1998). *Why it matters:* One of the textbook findings of consumer psychology did not replicate at scale.
 
-**Important decisions get deferred.** Krijnen, Zeelenberg & Breugelmans, Judgment and Decision Making, 2015[^ch20-33]. Manipulating decision importance and choice-set composition. People deferred important decisions more than unimportant ones, independent of choice-set composition and potential conflict, even when deferring was costly; the exception was when one option clearly dominated. *Why it matters:* We may postpone because a choice feels important, not because it is hard.
+**Important decisions get deferred.** Krijnen, Zeelenberg & Breugelmans, Judgment and Decision Making, 2015[^ch20-37]. Manipulating decision importance and choice-set composition. People deferred important decisions more than unimportant ones, independent of choice-set composition and potential conflict, even when deferring was costly; the exception was when one option clearly dominated. *Why it matters:* We may postpone because a choice feels important, not because it is hard.
 
-**Choice overload meta-analysis.** Scheibehenne, Greifeneder & Todd, Journal of Consumer Research, 2010[^ch20-35]. Meta-analysis. The mean effect of more options on choice outcomes (including motivation to choose) was virtually zero, with considerable variance between studies. *Why it matters:* Related "too much choice makes us walk away" claims are also weak on average.
+**Choice overload meta-analysis.** Scheibehenne, Greifeneder & Todd, Journal of Consumer Research, 2010[^ch20-39]. Meta-analysis. The mean effect of more options on choice outcomes (including motivation to choose) was virtually zero, with considerable variance between studies. *Why it matters:* Related "too much choice makes us walk away" claims are also weak on average.
 
-**When overload does happen.** Chernev, Böckenholt & Goodman, Journal of Consumer Psychology, 2015[^ch20-36]. Meta-analysis. Choice overload, measured among other things by choice deferral, is more likely with complex choice sets, difficult tasks, uncertain preferences and an effort-minimising goal. *Why it matters:* Deferral can happen under specific conditions, not as a general rule.
+**When overload does happen.** Chernev, Böckenholt & Goodman, Journal of Consumer Psychology, 2015[^ch20-40]. Meta-analysis. Choice overload, measured among other things by choice deferral, is more likely with complex choice sets, difficult tasks, uncertain preferences and an effort-minimising goal. *Why it matters:* Deferral can happen under specific conditions, not as a general rule.
 
 ### By the numbers
 
-- 40 well-powered replications with a total of 26,703 participants cast doubt on the link between decision conflict and choice deferral[^ch20-34]
-- A meta-analysis of 50 experiments (N = 5,036) found a mean choice-overload effect of virtually zero[^ch20-35]
+- 40 well-powered replications with a total of 26,703 participants cast doubt on the link between decision conflict and choice deferral[^ch20-38]
+- A meta-analysis of 50 experiments (N = 5,036) found a mean choice-overload effect of virtually zero[^ch20-39]
 
 ### It works best when
 
-- The decision feels important (independent of conflict)[^ch20-33]
-- Choice sets are complex, tasks difficult, preferences uncertain (choice-overload moderators)[^ch20-36]
+- The decision feels important (independent of conflict)[^ch20-37]
+- Choice sets are complex, tasks difficult, preferences uncertain (choice-overload moderators)[^ch20-40]
 
 ### It weakens or disappears when
 
-- Experimental manipulations of trade-off conflict alone, in large replications[^ch20-34]
-- One option clearly dominates[^ch20-33]
+- Experimental manipulations of trade-off conflict alone, in large replications[^ch20-38]
+- One option clearly dominates[^ch20-37]
 
 ### Myth vs. reality
 
-- **Myth:** Adding a second attractive option makes shoppers more likely to walk away (Tversky & Shafir, 1992; Dhar, 1997). **Reality:** 40 well-powered replications (n = 26,703) cast doubt on this link.[^ch20-34]
-- **Myth:** More choice always paralyses shoppers. **Reality:** On average the choice-overload effect is close to zero; it appears only under specific conditions.[^ch20-35][^ch20-36]
+- **Myth:** Adding a second attractive option makes shoppers more likely to walk away (Tversky & Shafir, 1992; Dhar, 1997). **Reality:** 40 well-powered replications (n = 26,703) cast doubt on this link.[^ch20-38]
+- **Myth:** More choice always paralyses shoppers. **Reality:** On average the choice-overload effect is close to zero; it appears only under specific conditions.[^ch20-39][^ch20-40]
 
 ### Where you'll see it
 
@@ -542,55 +555,55 @@ Amos Tversky and Eldar Shafir, Psychological Science, 1992[^ch20-32]. Several st
 
 ## More famous findings that didn't hold up
 
-**Willpower as a battery that runs down** (failed replication). The idea that self-control is a fuel tank that empties after use was hugely popular. But two very large, pre-planned studies across dozens of labs found effects close to zero. Feeling tired is real; a simple "willpower runs out" law is not supported.[^ch20-37][^ch20-38][^ch20-39]
+**Willpower as a battery that runs down** (failed replication). The idea that self-control is a fuel tank that empties after use was hugely popular. But two very large, pre-planned studies across dozens of labs found effects close to zero. Feeling tired is real; a simple "willpower runs out" law is not supported.[^ch20-41][^ch20-42][^ch20-43]
 
-**Sugar as a willpower top-up** (failed replication). A 2007 study suggested a sugary drink could restore self-control. Later experiments did not find this, and a statistical review of the whole literature found the evidence weak and likely inflated by selective publication. There is no good reason to reach for sugar to boost willpower.[^ch20-40][^ch20-41][^ch20-42]
+**Sugar as a willpower top-up** (failed replication). A 2007 study suggested a sugary drink could restore self-control. Later experiments did not find this, and a statistical review of the whole literature found the evidence weak and likely inflated by selective publication. There is no good reason to reach for sugar to boost willpower.[^ch20-44][^ch20-45][^ch20-46]
 
-**Signing first to keep people honest** (retracted). A famous study claimed that signing an honesty pledge at the top of a form, rather than the bottom, made people cheat less, and some governments adopted it. A large replication by the original team found no effect, and the paper was retracted in 2021. Moving the signature line is not a proven honesty fix.[^ch20-43][^ch20-44][^ch20-45]
+**Signing first to keep people honest** (retracted). A famous study claimed that signing an honesty pledge at the top of a form, rather than the bottom, made people cheat less, and some governments adopted it. A large replication by the original team found no effect, and the paper was retracted in 2021. Moving the signature line is not a proven honesty fix.[^ch20-47][^ch20-48][^ch20-49]
 
-**Bottomless soup bowls and other mindless-eating studies** (retracted). Brian Wansink's Cornell lab produced many catchy findings about how plates, labels and moods change what we eat. After outside researchers found impossible numbers in his papers, many were retracted, including the "Elmo sticker" school-lunch study and a study claiming hungry shoppers buy more calories. Treat any finding from this lab as unproven unless someone else has replicated it.[^ch20-46][^ch20-47][^ch20-48][^ch20-49]
+**Bottomless soup bowls and other mindless-eating studies** (retracted). Brian Wansink's Cornell lab produced many catchy findings about how plates, labels and moods change what we eat. After outside researchers found impossible numbers in his papers, many were retracted, including the "Elmo sticker" school-lunch study and a study claiming hungry shoppers buy more calories. Treat any finding from this lab as unproven unless someone else has replicated it.[^ch20-50][^ch20-51][^ch20-52][^ch20-53]
 
-**Thinking about money makes you selfish** (failed replication). Early studies claimed that merely seeing money made people more self-reliant and less helpful. Large replication efforts mostly found nothing, and a review of 246 experiments found the published record was likely inflated by publication bias. Showing money imagery is unlikely to change how people behave.[^ch20-50][^ch20-51][^ch20-52][^ch20-53]
+**Thinking about money makes you selfish** (failed replication). Early studies claimed that merely seeing money made people more self-reliant and less helpful. Large replication efforts mostly found nothing, and a review of 246 experiments found the published record was likely inflated by publication bias. Showing money imagery is unlikely to change how people behave.[^ch20-54][^ch20-55][^ch20-56][^ch20-57]
 
-**A warm drink makes you see people as warmer** (failed replication). A 2008 study reported that holding a hot coffee made people judge a stranger as "warmer". Bigger, more careful repeats found no such effect. Serving warm drinks will not make customers like you more.[^ch20-54][^ch20-55][^ch20-56]
+**A warm drink makes you see people as warmer** (failed replication). A 2008 study reported that holding a hot coffee made people judge a stranger as "warmer". Bigger, more careful repeats found no such effect. Serving warm drinks will not make customers like you more.[^ch20-58][^ch20-59][^ch20-60]
 
-**Reading "old" words makes you walk slower** (failed replication). A classic study said people walked more slowly after reading words linked to old age. When timing was automated, the effect disappeared, and it came back only when the experimenters expected it. The finding likely reflected researcher expectations, not hidden mind control.[^ch20-57][^ch20-58]
+**Reading "old" words makes you walk slower** (failed replication). A classic study said people walked more slowly after reading words linked to old age. When timing was automated, the effect disappeared, and it came back only when the experimenters expected it. The finding likely reflected researcher expectations, not hidden mind control.[^ch20-61][^ch20-62]
 
-**Power poses** (failed replication). The idea that standing like a superhero for two minutes changes your hormones and makes you bolder became one of the most-watched TED talks. A larger replication found no hormone or risk-taking effects, and the study's first author later said she no longer believes the effects are real. Posture may slightly change how confident you feel, but not your biology.[^ch20-59][^ch20-60][^ch20-61][^ch20-62]
+**Power poses** (failed replication). The idea that standing like a superhero for two minutes changes your hormones and makes you bolder became one of the most-watched TED talks. A larger replication found no hormone or risk-taking effects, and the study's first author later said she no longer believes the effects are real. Posture may slightly change how confident you feel, but not your biology.[^ch20-63][^ch20-64][^ch20-65][^ch20-66]
 
-**Smiling makes you happier** (small effect). The famous pen-in-the-mouth study, where holding a pen in your teeth made cartoons seem funnier, did not replicate in 17 labs. Broader reviews suggest moving your face can nudge your mood a little, but the effect is small and depends on the situation. Forcing a smile is not a reliable mood switch.[^ch20-63][^ch20-64][^ch20-65][^ch20-66][^ch20-67]
+**Smiling makes you happier** (small effect). The famous pen-in-the-mouth study, where holding a pen in your teeth made cartoons seem funnier, did not replicate in 17 labs. Broader reviews suggest moving your face can nudge your mood a little, but the effect is small and depends on the situation. Forcing a smile is not a reliable mood switch.[^ch20-67][^ch20-68][^ch20-69][^ch20-70][^ch20-71]
 
-**Too many choices** (contested). The famous jam study found shoppers were more likely to buy when offered 6 jams rather than 24. When researchers pooled many studies, the average effect was close to zero, though overload does seem to appear when choices are complex, hard to compare, or people do not know what they want. More options are not automatically bad, but confusing ones can be.[^ch20-68][^ch20-35][^ch20-36]
+**Too many choices** (contested). The famous jam study found shoppers were more likely to buy when offered 6 jams rather than 24. When researchers pooled many studies, the average effect was close to zero, though overload does seem to appear when choices are complex, hard to compare, or people do not know what they want. More options are not automatically bad, but confusing ones can be.[^ch20-72][^ch20-39][^ch20-40]
 
-**The decoy option** (contested). Adding a clearly worse "decoy" option can make a similar option look better in lab studies with neat number tables. When products are shown with pictures or tasted for real, the effect often vanishes. It is real in tidy comparisons but much weaker in everyday shopping than often claimed.[^ch20-69][^ch20-70][^ch20-71][^ch20-72]
+**The decoy option** (contested). Adding a clearly worse "decoy" option can make a similar option look better in lab studies with neat number tables. When products are shown with pictures or tasted for real, the effect often vanishes. It is real in tidy comparisons but much weaker in everyday shopping than often claimed.[^ch20-73][^ch20-74][^ch20-75][^ch20-76]
 
-**Remembering unfinished tasks** (failed replication). The popular claim that we remember unfinished tasks better than finished ones has been hard to replicate, and a 2025 review of the research found no general memory advantage. What does hold up is a tendency to want to go back and finish what was interrupted. Cliffhangers may pull you back, but not because you remember them better.[^ch20-73][^ch20-74]
+**Remembering unfinished tasks** (failed replication). The popular claim that we remember unfinished tasks better than finished ones has been hard to replicate, and a 2025 review of the research found no general memory advantage. What does hold up is a tendency to want to go back and finish what was interrupted. Cliffhangers may pull you back, but not because you remember them better.[^ch20-77][^ch20-78]
 
-**Hungry judges** (contested). A widely shared study claimed parole judges grant far fewer requests just before lunch, as if hunger drove justice. Critics showed the pattern could come from how cases were scheduled and how long favourable rulings take. It is a weak basis for claims about "decision fatigue".[^ch20-75][^ch20-76][^ch20-77]
+**Hungry judges** (contested). A widely shared study claimed parole judges grant far fewer requests just before lunch, as if hunger drove justice. Critics showed the pattern could come from how cases were scheduled and how long favourable rulings take. It is a weak basis for claims about "decision fatigue".[^ch20-79][^ch20-80][^ch20-81]
 
-**Money worries drain brainpower** (contested). A 2013 study suggested that thinking about money troubles temporarily lowers poorer people's thinking performance. A later project re-ran 20 studies from this research area and found a mixed picture: some held up, others clearly did not. Financial stress plausibly takes a mental toll, but the size and reach of the effect are still debated.[^ch20-78][^ch20-79]
+**Money worries drain brainpower** (contested). A 2013 study suggested that thinking about money troubles temporarily lowers poorer people's thinking performance. A later project re-ran 20 studies from this research area and found a mixed picture: some held up, others clearly did not. Financial stress plausibly takes a mental toll, but the size and reach of the effect are still debated.[^ch20-82][^ch20-83]
 
-**The "trust hormone"** (failed replication). A 2005 study made oxytocin famous as the "trust hormone" after a nasal spray seemed to make people trust strangers with money. Later reviews and a registered replication did not find reliable effects. Claims that marketing can "release oxytocin" to build trust have no solid basis.[^ch20-80][^ch20-7][^ch20-81]
+**The "trust hormone"** (failed replication). A 2005 study made oxytocin famous as the "trust hormone" after a nasal spray seemed to make people trust strangers with money. Later reviews and a registered replication did not find reliable effects. Claims that marketing can "release oxytocin" to build trust have no solid basis.[^ch20-8][^ch20-7][^ch20-10]
 
-**Wearing red makes you more attractive** (contested). A 2008 study found men rated women as more attractive when shown in red. A careful replication found almost no effect, while a pooled analysis found a small effect that varies a lot and seems to shrink in newer, pre-planned studies. Red is no reliable attraction trick.[^ch20-82][^ch20-83][^ch20-84]
+**Wearing red makes you more attractive** (contested). A 2008 study found men rated women as more attractive when shown in red. A careful replication found almost no effect, while a pooled analysis found a small effect that varies a lot and seems to shrink in newer, pre-planned studies. Red is no reliable attraction trick.[^ch20-84][^ch20-85][^ch20-86]
 
-**"Be a voter", not "go vote"** (failed replication). A study found that asking people about "being a voter" rather than "voting" raised turnout. A much larger field experiment found no difference at all. Identity wording is appealing but not a proven lever.[^ch20-20][^ch20-22]
+**"Be a voter", not "go vote"** (failed replication). A study found that asking people about "being a voter" rather than "voting" raised turnout. A much larger field experiment found no difference at all. Identity wording is appealing but not a proven lever.[^ch20-24][^ch20-26]
 
-**"Most guests reuse their towels"** (contested). Hotel signs saying "most guests reuse their towels" beat standard green messages in the original US study. A German replication found any sign helped, but the "most guests" wording was no better than the standard appeal. Social norms can work, but a particular script is not guaranteed to.[^ch20-85][^ch20-86][^ch20-87]
+**"Most guests reuse their towels"** (contested). Hotel signs saying "most guests reuse their towels" beat standard green messages in the original US study. A German replication found any sign helped, but the "most guests" wording was no better than the standard appeal. Social norms can work, but a particular script is not guaranteed to.[^ch20-87][^ch20-88][^ch20-89]
 
-**How well do nudges really work?** (small effect). A big 2022 review suggested nudges have a moderate effect on behaviour. Re-analyses that adjust for unpublished null results find much smaller, possibly zero, average effects, and real-world government trials average about a 1.4 percentage-point improvement. Nudges can help, but usually modestly, so test before assuming they work.[^ch20-88][^ch20-89][^ch20-90][^ch20-91]
+**How well do nudges really work?** (small effect). A big 2022 review suggested nudges have a moderate effect on behaviour. Re-analyses that adjust for unpublished null results find much smaller, possibly zero, average effects, and real-world government trials average about a 1.4 percentage-point improvement. Nudges can help, but usually modestly, so test before assuming they work.[^ch20-90][^ch20-91][^ch20-92][^ch20-93]
 
-**Heavy things feel more important** (failed replication). Studies suggested that holding a heavy clipboard made people judge things as more important. Later attempts, including a pre-registered repeat of the original, found no effect and signs that only positive results had been published. Heavier packaging or menus are not a proven way to signal value.[^ch20-92][^ch20-93][^ch20-94]
+**Heavy things feel more important** (failed replication). Studies suggested that holding a heavy clipboard made people judge things as more important. Later attempts, including a pre-registered repeat of the original, found no effect and signs that only positive results had been published. Heavier packaging or menus are not a proven way to signal value.[^ch20-94][^ch20-95][^ch20-96]
 
-**"Sleep on it" for complex choices** (failed replication). A 2006 study claimed people made better complex purchases, like cars, after being distracted instead of thinking carefully. Larger tests and a pooled analysis found no such advantage. Taking a break is fine, but distraction does not beat careful thought.[^ch20-95][^ch20-96][^ch20-97]
+**"Sleep on it" for complex choices** (failed replication). A 2006 study claimed people made better complex purchases, like cars, after being distracted instead of thinking carefully. Larger tests and a pooled analysis found no such advantage. Taking a break is fine, but distraction does not beat careful thought.[^ch20-97][^ch20-98][^ch20-99]
 
-**Setting your own deadlines to beat procrastination** (retracted). A well-known 2002 study by Dan Ariely and Klaus Wertenbroch suggested people pay to impose deadlines on themselves and that evenly spaced deadlines improve performance. In 2026 the paper was retracted, and an independent replication found deadline changes made little difference. Deadlines may still help some people, but this study can no longer be cited as proof.[^ch20-98][^ch20-99][^ch20-100]
+**Setting your own deadlines to beat procrastination** (retracted). A well-known 2002 study by Dan Ariely and Klaus Wertenbroch suggested people pay to impose deadlines on themselves and that evenly spaced deadlines improve performance. In 2026 the paper was retracted, and an independent replication found deadline changes made little difference. Deadlines may still help some people, but this study can no longer be cited as proof.[^ch20-100][^ch20-101][^ch20-102]
 
-**Distance makes thinking more abstract** (failed replication). Construal level theory says things that feel far away in time, space or social distance are thought about more abstractly. A 2026 project with nearly 12,000 people in 27 countries found effects far smaller than the originals, mostly close to zero. Marketing advice built on "near vs far" framing should be treated as unproven.[^ch20-28][^ch20-29][^ch20-101]
+**Distance makes thinking more abstract** (failed replication). Construal level theory says things that feel far away in time, space or social distance are thought about more abstractly. A 2026 project with nearly 12,000 people in 27 countries found effects far smaller than the originals, mostly close to zero. Marketing advice built on "near vs far" framing should be treated as unproven.[^ch20-32][^ch20-33][^ch20-103]
 
-**Hard trade-offs make people put off choosing** (failed replication). A classic idea is that when options involve hard trade-offs, people delay deciding altogether. A 2023 project ran 40 large replications and found little support for this. Simplifying choices may still help, but "conflict makes people walk away" is not reliably shown.[^ch20-32][^ch20-34]
+**Hard trade-offs make people put off choosing** (failed replication). A classic idea is that when options involve hard trade-offs, people delay deciding altogether. A 2023 project ran 40 large replications and found little support for this. Simplifying choices may still help, but "conflict makes people walk away" is not reliably shown.[^ch20-36][^ch20-38]
 
-**One face moves us more than many numbers** (contested). Charities often feature a single named child because studies suggested people give more to one identifiable victim than to statistics. A 2024 pre-registered replication found no such effect and signs of publication bias, though it used hypothetical rather than real donations. The effect may be weaker or narrower than widely believed.[^ch20-102][^ch20-4]
+**One face moves us more than many numbers** (contested). Charities often feature a single named child because studies suggested people give more to one identifiable victim than to statistics. A 2024 pre-registered replication found no such effect and signs of publication bias, though it used hypothetical rather than real donations. The effect may be weaker or narrower than widely believed.[^ch20-104][^ch20-4]
 
 
 [^ch20-1]: Kogut, T., & Ritov, I. (2005). The “identified victim” effect: an identified group, or just a single individual? Journal of Behavioral Decision Making, 18(3), 157–167. https://doi.org/10.1002/bdm.492
@@ -600,98 +613,100 @@ Amos Tversky and Eldar Shafir, Psychological Science, 1992[^ch20-32]. Several st
 [^ch20-5]: Majumder, R., Tai, Y. L., Ziano, I., & Feldman, G. (2024). Revisiting the impact of singularity on the Identified Victim Effect: Replication and extension of Kogut and Ritov (2005a) Study 2. Judgment and Decision Making, 19. https://doi.org/10.1017/jdm.2024.31
 [^ch20-6]: Lesner, T. H., & Rasmussen, O. D. (2014). The identifiable victim effect in charitable giving: evidence from a natural field experiment. Applied Economics, 46(36), 4409–4430. https://doi.org/10.1080/00036846.2014.962226
 [^ch20-7]: Nave, G., Camerer, C., & McCullough, M. (2015). Does Oxytocin Increase Trust in Humans? A Critical Review of Research. Perspectives on Psychological Science, 10(6), 772–789. https://doi.org/10.1177/1745691615600138
-[^ch20-8]: Bakermans-Kranenburg, M. J., & van IJzendoorn, M. H. (2014). A sociability gene? Meta-analysis of oxytocin receptor genotype effects in humans. Psychiatric Genetics, 24(2), 45–51. https://doi.org/10.1097/ypg.0b013e3283643684
-[^ch20-9]: Gallese, V., Fadiga, L., Fogassi, L., & Rizzolatti, G. (1996). Action recognition in the premotor cortex. Brain, 119(2), 593–609. https://doi.org/10.1093/brain/119.2.593
-[^ch20-10]: Hickok, G. (2009). Eight Problems for the Mirror Neuron Theory of Action Understanding in Monkeys and Humans. Journal of Cognitive Neuroscience, 21(7), 1229–1243. https://doi.org/10.1162/jocn.2009.21189
-[^ch20-11]: Rizzolatti, G., & Craighero, L. (2004). THE MIRROR-NEURON SYSTEM. Annual Review of Neuroscience, 27(1), 169–192. https://doi.org/10.1146/annurev.neuro.27.070203.144230
-[^ch20-12]: Chabris, C. F., Lee, J. J., Cesarini, D., Benjamin, D. J., & Laibson, D. I. (2015). The Fourth Law of Behavior Genetics. Current Directions in Psychological Science, 24(4), 304–312. https://doi.org/10.1177/0963721415580430
-[^ch20-13]: Benjamin, D. J., Cesarini, D., van der Loos, M. J. H. M., Dawes, C. T., Koellinger, P. D., Magnusson, P. K. E., Chabris, C. F., Conley, D., Laibson, D., Johannesson, M., & Visscher, P. M. (2012). The genetic architecture of economic and political preferences. Proceedings of the National Academy of Sciences, 109(21), 8026–8031. https://doi.org/10.1073/pnas.1120666109
-[^ch20-14]: Brehm, J. W. (1956). Postdecision changes in the desirability of alternatives. The Journal of Abnormal and Social Psychology, 52(3), 384–389. https://doi.org/10.1037/h0041006
-[^ch20-15]: Sweeney, J. C., Hausknecht, D., & Soutar, G. N. (2000). Cognitive dissonance after purchase: A multidimensional scale. Psychology and Marketing, 17(5), 369–385. https://doi.org/10.1002/(sici)1520-6793(200005)17:5<369::aid-mar1>3.0.co;2-g
-[^ch20-16]: Vaidis, D. C., Sleegers, W. W. A., van Leeuwen, F., DeMarree, K. G., Sætrevik, B., Ross, R. M., Schmidt, K., Protzko, J., Morvinski, C., Ghasemi, O., Roberts, A. J., Stone, J., Bran, A., Gourdon-Kanhukamwe, A., Gunsoy, C., Moussaoui, L. S., Smith, A. R., Nugier, A., Fayant, M.-P. ... Priolo, D. (2024). A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance. Advances in Methods and Practices in Psychological Science, 7(1). https://doi.org/10.1177/25152459231213375
-[^ch20-17]: Chen, M. K., & Risen, J. L. (2010). How choice affects and reflects preferences: Revisiting the free-choice paradigm. Journal of Personality and Social Psychology, 99(4), 573–594. https://doi.org/10.1037/a0020217
-[^ch20-18]: Gilbert, D. T., & Ebert, J. E. J. (2002). Decisions and revisions: The affective forecasting of changeable outcomes. Journal of Personality and Social Psychology, 82(4), 503–514. https://doi.org/10.1037/0022-3514.82.4.503
-[^ch20-19]: Wilkins, S., Beckenuyte, C., & Butt, M. M. (2016). Consumers’ behavioural intentions after experiencing deception or cognitive dissonance caused by deceptive packaging, package downsizing or slack filling. European Journal of Marketing, 50(1/2), 213–235. https://doi.org/10.1108/ejm-01-2014-0036
-[^ch20-20]: Bryan, C. J., Walton, G. M., Rogers, T., & Dweck, C. S. (2011). Motivating voter turnout by invoking the self. Proceedings of the National Academy of Sciences, 108(31), 12653–12656. https://doi.org/10.1073/pnas.1103343108
-[^ch20-21]: Bryan, C. J., Adams, G. S., & Monin, B. (2013). When cheating would make you a cheater: Implicating the self prevents unethical behavior. Journal of Experimental Psychology: General, 142(4), 1001–1005. https://doi.org/10.1037/a0030655
-[^ch20-22]: Gerber, A. S., Huber, G. A., Biggers, D. R., & Hendry, D. J. (2016). A field experiment shows that subtle linguistic cues might not affect voter behavior. Proceedings of the National Academy of Sciences, 113(26), 7112–7117. https://doi.org/10.1073/pnas.1513727113
-[^ch20-23]: Gerber, A., Huber, G., & Fang, A. (2018). Do Subtle Linguistic Interventions Priming a Social Identity as a Voter Have Outsized Effects on Voter Turnout? Evidence From a New Replication Experiment. Political Psychology, 39(4), 925–938. https://doi.org/10.1111/pops.12446
-[^ch20-24]: Bryan, C. J., Yeager, D. S., & O’Brien, J. M. (2019). Replicator degrees of freedom allow publication of misleading failures to replicate. Proceedings of the National Academy of Sciences, 116(51), 25535–25545. https://doi.org/10.1073/pnas.1910951116
-[^ch20-25]: Guo, W., Liu, H., Yang, J., Mo, Y., Zhong, C., & Yamada, Y. (2020). Stage 2 Registered Report: How subtle linguistic cues prevent unethical behaviors. F1000Research, 9, 996. https://doi.org/10.12688/f1000research.25573.2
-[^ch20-26]: Trope, Y., & Liberman, N. (2003). Temporal construal. Psychological Review, 110(3), 403–421. https://doi.org/10.1037/0033-295x.110.3.403
-[^ch20-27]: Liberman, N., & Levit-Mor, O. (2026). The Effect of Psychological Distance on Level of Construal: What Can Be Learned From the Failed Replication by the Construal Level International Multilab Replication? Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459261428024
-[^ch20-28]: Liberman, N., & Trope, Y. (1998). The role of feasibility and desirability considerations in near and distant future decisions: A test of temporal construal theory. Journal of Personality and Social Psychology, 75(1), 5–18. https://doi.org/10.1037/0022-3514.75.1.5
-[^ch20-29]: Calderon, S., Mac Giolla, E., Ask, K., Adler, S. J., Agerström, J., Akpınar, B., Albayrak, N., Alparone, F. R., Amin, S., Aquino, A., Bachet, M., Baisile, B., Bausenhart, K. M., Beylat, M., Bialobrzeska, O., Bloomfield, E. C., Boecker, L., Bonora, M., Brady, S. T., . . . Luke, T. J. (2026). Effects of Psychological Distance on Mental Abstraction: A Registered Report of Four Tests of Construal-Level Theory. Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459251401177
-[^ch20-30]: Soderberg, C. K., Callahan, S. P., Kochersberger, A. O., Amit, E., & Ledgerwood, A. (2015). The effects of psychological distance on abstraction: Two meta-analyses. Psychological Bulletin, 141(3), 525–548. https://doi.org/10.1037/bul0000005
-[^ch20-31]: Calderon, S., Mac Giolla, E., Ask, K., & Granhag, P. A. (2020). Subjective likelihood and the construal level of future events: A replication study of Wakslak, Trope, Liberman, and Alony (2006). Journal of Personality and Social Psychology, 119(5), e27–e37. https://doi.org/10.1037/pspa0000214
-[^ch20-32]: Tversky, A., & Shafir, E. (1992). Choice under Conflict: The Dynamics of Deferred Decision. Psychological Science, 3(6), 358–361. https://doi.org/10.1111/j.1467-9280.1992.tb00047.x
-[^ch20-33]: Krijnen, J. M. T., Zeelenberg, M., & Breugelmans, S. M. (2015). Decision importance as a cue for deferral. Judgment and Decision Making, 10(5), 407–415. https://doi.org/10.1017/s1930297500005556
-[^ch20-34]: Evangelidis, I., Levav, J., & Simonson, I. (2023). A Reexamination of the Impact of Decision Conflict on Choice Deferral. Management Science, 69(5), 2691–2712. https://doi.org/10.1287/mnsc.2022.4484
-[^ch20-35]: Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425. https://doi.org/10.1086/651235
-[^ch20-36]: Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta‐analysis. Journal of Consumer Psychology, 25(2), 333–358. https://doi.org/10.1016/j.jcps.2014.08.002
-[^ch20-37]: Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource?. Journal of Personality and Social Psychology, 74(5), 1252–1265. https://doi.org/10.1037/0022-3514.74.5.1252
-[^ch20-38]: Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., Anggono, C. O., Batailler, C., Birt, A. R., Brand, R., Brandt, M. J., Brewer, G., Bruyneel, S., Calvillo, D. P., Campbell, W. K., Cannon, P. R., Carlucci, M., Carruth, N. P., Cheung, T., Crowell, A., De Ridder, D. T. D., Dewitte, S., ... Zwienenberg, M. (2016). A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science, 11(4), 546–573. https://doi.org/10.1177/1745691616652873
-[^ch20-39]: Vohs, K. D., Schmeichel, B. J., Lohmann, S., Gronau, Q. F., Finley, A. J., Ainsworth, S. E., Alquist, J. L., Baker, M. D., Brizi, A., Bunyi, A., Butschek, G. J., Campbell, C., Capaldi, J., Cau, C., Chambers, H., Chatzisarantis, N. L. D., Christensen, W. J., Clay, S. L., Curtis, J., ... Albarracín, D. (2021). A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect. Psychological Science, 32(10), 1566–1581. https://doi.org/10.1177/0956797621989733
-[^ch20-40]: Gailliot, M. T., Baumeister, R. F., DeWall, C. N., Maner, J. K., Plant, E. A., Tice, D. M., Brewer, L. E., & Schmeichel, B. J. (2007). Self-control relies on glucose as a limited energy source: Willpower is more than a metaphor. Journal of Personality and Social Psychology, 92(2), 325–336. https://doi.org/10.1037/0022-3514.92.2.325
-[^ch20-41]: Lange, F., & Eggert, F. (2014). Sweet delusion. Glucose drinks fail to counteract ego depletion. Appetite, 75, 54–63. https://doi.org/10.1016/j.appet.2013.12.020
-[^ch20-42]: Vadillo, M. A., Gold, N., & Osman, M. (2016). The Bitter Truth About Sugar and Willpower. Psychological Science, 27(9), 1207–1214. https://doi.org/10.1177/0956797616654911
-[^ch20-43]: Shu, L. L., Mazar, N., Gino, F., Ariely, D., & Bazerman, M. H. (2012). Signing at the beginning makes ethics salient and decreases dishonest self-reports in comparison to signing at the end. Proceedings of the National Academy of Sciences, 109(38), 15197–15200. https://doi.org/10.1073/pnas.1209746109 (Retracted.)
-[^ch20-44]: Kristal, A. S., Whillans, A. V., Bazerman, M. H., Gino, F., Shu, L. L., Mazar, N., & Ariely, D. (2020). Signing at the beginning versus at the end does not decrease dishonesty. Proceedings of the National Academy of Sciences, 117(13), 7103–7107. https://doi.org/10.1073/pnas.1911695117
-[^ch20-45]: Proceedings of the National Academy of Sciences. (2021). Retraction for Shu et al., Signing at the beginning makes ethics salient and decreases dishonest self-reports in comparison to signing at the end. Proceedings of the National Academy of Sciences, 118(38). https://doi.org/10.1073/pnas.2115397118 (Retracted.)
-[^ch20-46]: Wansink, B., Just, D. R., & Payne, C. R. (2012). Can Branding Improve School Lunches?. Archives of Pediatrics & Adolescent Medicine, 166(10), 967. https://doi.org/10.1001/archpediatrics.2012.999 (Retracted.)
-[^ch20-47]: van der Zee, T., Anaya, J., & Brown, N. J. L. (2017). Statistical heartburn: an attempt to digest four pizza publications from the Cornell Food and Brand Lab. BMC Nutrition, 3(1). https://doi.org/10.1186/s40795-017-0167-x
-[^ch20-48]: Tal, A., & Wansink, B. (2013). RETRACTED: Fattening Fasting: Hungry Grocery Shoppers Buy More Calories, Not More Food. JAMA Internal Medicine, 173(12), 1146. https://doi.org/10.1001/jamainternmed.2013.650 (Retracted.)
-[^ch20-49]: Wansink, B., Painter, J. E., & North, J. (2005). Bottomless bowls: Why visual cues of portion size may influence intake. Obesity Research, 13(1), 93–100. https://doi.org/10.1038/oby.2005.12
-[^ch20-50]: Vohs, K. D., Mead, N. L., & Goode, M. R. (2006). The Psychological Consequences of Money. Science, 314(5802), 1154–1156. https://doi.org/10.1126/science.1132491
-[^ch20-51]: Rohrer, D., Pashler, H., & Harris, C. R. (2015). Do subtle reminders of money change people’s political views?. Journal of Experimental Psychology: General, 144(4), e73–e85. https://doi.org/10.1037/xge0000058
-[^ch20-52]: Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Bahník, Š., Bernstein, M. J., Bocian, K., Brandt, M. J., Brooks, B., Brumbaugh, C. C., Cemalcilar, Z., Chandler, J., Cheong, W., Davis, W. E., Devos, T., Eisner, M., Frankowska, N., Furrow, D., Galliani, E. M., ... Nosek, B. A. (2014). Investigating Variation in Replicability. Social Psychology, 45(3), 142–152. https://doi.org/10.1027/1864-9335/a000178
-[^ch20-53]: Lodder, P., Ong, H. H., Grasman, R. P. P. P., & Wicherts, J. M. (2019). A comprehensive meta-analysis of money priming. Journal of Experimental Psychology: General, 148(4), 688–712. https://doi.org/10.1037/xge0000570
-[^ch20-54]: Williams, L. E., & Bargh, J. A. (2008). Experiencing Physical Warmth Promotes Interpersonal Warmth. Science, 322(5901), 606–607. https://doi.org/10.1126/science.1162548
-[^ch20-55]: Lynott, D., Corker, K. S., Wortman, J., Connell, L., Donnellan, M. B., Lucas, R. E., & O’Brien, K. (2014). Replication of “Experiencing Physical Warmth Promotes Interpersonal Warmth” by. Social Psychology, 45(3), 216–222. https://doi.org/10.1027/1864-9335/a000187
-[^ch20-56]: Chabris, C. F., Heck, P. R., Mandart, J., Benjamin, D. J., & Simons, D. J. (2019). No Evidence That Experiencing Physical Warmth Promotes Interpersonal Warmth. Social Psychology, 50(2), 127–132. https://doi.org/10.1027/1864-9335/a000361
-[^ch20-57]: Bargh, J. A., Chen, M., & Burrows, L. (1996). Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action. Journal of Personality and Social Psychology, 71(2), 230–244. https://doi.org/10.1037/0022-3514.71.2.230
-[^ch20-58]: Doyen, S., Klein, O., Pichon, C., & Cleeremans, A. (2012). Behavioral Priming: It's All in the Mind, but Whose Mind?. PLoS ONE, 7(1), e29081. https://doi.org/10.1371/journal.pone.0029081
-[^ch20-59]: Carney, D. R., Cuddy, A. J. C., & Yap, A. J. (2010). Power posing: Brief nonverbal displays affect neuroendocrine levels and risk tolerance. Psychological Science, 21(10), 1363–1368. https://doi.org/10.1177/0956797610383437
-[^ch20-60]: Ranehill, E., Dreber, A., Johannesson, M., Leiberg, S., Sul, S., & Weber, R. A. (2015). Assessing the Robustness of Power Posing. Psychological Science, 26(5), 653–656. https://doi.org/10.1177/0956797614553946
-[^ch20-61]: Simmons, J. P., & Simonsohn, U. (2017). Power posing: P-curving the evidence. Psychological Science, 28(5), 687–693. https://doi.org/10.1177/0956797616658563
-[^ch20-62]: Cuddy, A. J. C., Schultz, S. J., & Fosse, N. E. (2018). P-curving a more comprehensive body of research on postural feedback reveals clear evidential value for power-posing effects. Psychological Science, 29(4), 656–666. https://doi.org/10.1177/0956797617746749
-[^ch20-63]: Strack, F., Martin, L. L., & Stepper, S. (1988). Inhibiting and facilitating conditions of the human smile: A nonobtrusive test of the facial feedback hypothesis. Journal of Personality and Social Psychology, 54(5), 768–777. https://doi.org/10.1037/0022-3514.54.5.768
-[^ch20-64]: Wagenmakers, E.-J., Beek, T., Dijkhoff, L., Gronau, Q. F., Acosta, A., Adams, R. B., Albohn, D. N., Allard, E. S., Benning, S. D., Blouin-Hudon, E.-M., Bulnes, L. C., Caldwell, T. L., Calin-Jageman, R. J., Capaldi, C. A., Carfagno, N. S., Chasten, K. T., Cleeremans, A., Connell, L., DeCicco, J. M. ... Zwaan, R. A. (2016). Registered Replication Report. Perspectives on Psychological Science, 11(6), 917–928. https://doi.org/10.1177/1745691616674458
-[^ch20-65]: Noah, T., Schul, Y., & Mayo, R. (2018). When both the original study and its failed replication are correct: Feeling observed eliminates the facial-feedback effect. Journal of Personality and Social Psychology, 114(5), 657–664. https://doi.org/10.1037/pspa0000121
-[^ch20-66]: Coles, N. A., Larsen, J. T., & Lench, H. C. (2019). A meta-analysis of the facial feedback literature: Effects of facial feedback on emotional experience are small and variable. Psychological Bulletin, 145(6), 610–651. https://doi.org/10.1037/bul0000194
-[^ch20-67]: Coles, N. A., March, D. S., Marmolejo-Ramos, F., Larsen, J. T., Arinze, N. C., Ndukaihe, I. L. G., Willis, M. L., Foroni, F., Reggev, N., Mokady, A., Forscher, P. S., Hunter, J. F., Kaminski, G., Yüvrük, E., Kapucu, A., Nagy, T., Hajdu, N., Tejada, J., Freitag, R. M. K., . . . Liuzza, M. T. (2022). A multi-lab test of the facial feedback hypothesis by the Many Smiles Collaboration. Nature Human Behaviour, 6(12), 1731–1742. https://doi.org/10.1038/s41562-022-01458-9
-[^ch20-68]: Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? Journal of Personality and Social Psychology, 79(6), 995–1006. https://doi.org/10.1037/0022-3514.79.6.995
-[^ch20-69]: Huber, J., Payne, J. W., & Puto, C. (1982). Adding Asymmetrically Dominated Alternatives: Violations of Regularity and the Similarity Hypothesis. Journal of Consumer Research, 9(1), 90. https://doi.org/10.1086/208899
-[^ch20-70]: Frederick, S., Lee, L., & Baskin, E. (2014). The Limits of Attraction. Journal of Marketing Research, 51(4), 487–507. https://doi.org/10.1509/jmr.12.0061
-[^ch20-71]: Yang, S., & Lynn, M. (2014). More Evidence Challenging the Robustness and Usefulness of the Attraction Effect. Journal of Marketing Research, 51(4), 508–513. https://doi.org/10.1509/jmr.14.0020
-[^ch20-72]: Huber, J., Payne, J. W., & Puto, C. P. (2014). Let's be Honest about the Attraction Effect. Journal of Marketing Research, 51(4), 520–525. https://doi.org/10.1509/jmr.14.0208
-[^ch20-73]: Zeigarnik, B. (1927). Das Behalten erledigter und unerledigter Handlungen [part III of 'Untersuchungen zur Handlungs- und Affektpsychologie', ed. K. Lewin]. Psychologische Forschung, 9(1), 1–85. https://doi.org/10.1007/bf02409755
-[^ch20-74]: Ghibellini, R., & Meier, B. (2025). Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications, 12(1). https://doi.org/10.1057/s41599-025-05000-w
-[^ch20-75]: Danziger, S., Levav, J., & Avnaim-Pesso, L. (2011). Extraneous factors in judicial decisions. Proceedings of the National Academy of Sciences, 108(17), 6889–6892. https://doi.org/10.1073/pnas.1018033108
-[^ch20-76]: Weinshall-Margel, K., & Shapard, J. (2011). Overlooked factors in the analysis of parole decisions. Proceedings of the National Academy of Sciences, 108(42). https://doi.org/10.1073/pnas.1110910108
-[^ch20-77]: Glöckner, A. (2016). The irrational hungry judge effect revisited: Simulations reveal that the magnitude of the effect is overestimated. Judgment and Decision Making, 11(6), 601–610. https://doi.org/10.1017/s1930297500004812
-[^ch20-78]: Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty Impedes Cognitive Function. Science, 341(6149), 976–980. https://doi.org/10.1126/science.1238041
-[^ch20-79]: O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., ... Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44). https://doi.org/10.1073/pnas.2103313118
-[^ch20-80]: Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., & Fehr, E. (2005). Oxytocin increases trust in humans. Nature, 435(7042), 673–676. https://doi.org/10.1038/nature03701
-[^ch20-81]: Declerck, C. H., Boone, C., Pauwels, L., Vogt, B., & Fehr, E. (2020). A registered replication study on oxytocin and trust. Nature Human Behaviour, 4(6), 646–655. https://doi.org/10.1038/s41562-020-0878-x
-[^ch20-82]: Elliot, A. J., & Niesta, D. (2008). Romantic red: Red enhances men's attraction to women. Journal of Personality and Social Psychology, 95(5), 1150–1164. https://doi.org/10.1037/0022-3514.95.5.1150
-[^ch20-83]: Lehmann, G. K., & Calin-Jageman, R. J. (2017). Is red really romantic? A replication of Elliot & Niesta (2008). Social Psychology, 48(3), 174–183. https://doi.org/10.1027/1864-9335/a000296
-[^ch20-84]: Lehmann, G. K., Elliot, A. J., & Calin-Jageman, R. J. (2018). Meta-Analysis of the Effect of Red on Perceived Attractiveness. Evolutionary Psychology, 16(4). https://doi.org/10.1177/1474704918802412
-[^ch20-85]: Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A Room with a Viewpoint: Using Social Norms to Motivate Environmental Conservation in Hotels. Journal of Consumer Research, 35(3), 472–482. https://doi.org/10.1086/586910
-[^ch20-86]: Bohner, G., & Schlüter, L. E. (2014). A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests' Towel Reuse Behavior. PLoS ONE, 9(8), e104086. https://doi.org/10.1371/journal.pone.0104086
-[^ch20-87]: Scheibehenne, B., Jamil, T., & Wagenmakers, E.-J. (2016). Bayesian evidence synthesis can reconcile seemingly inconsistent results: The case of hotel towel reuse. Psychological Science, 27(7), 1043–1046. https://doi.org/10.1177/0956797616644081
-[^ch20-88]: Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T. (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(1), e2107346118. https://doi.org/10.1073/pnas.2107346118
-[^ch20-89]: Maier, M., Bartoš, F., Stanley, T. D., Shanks, D. R., Harris, A. J. L., & Wagenmakers, E.-J. (2022). No evidence for nudging after adjusting for publication bias. Proceedings of the National Academy of Sciences, 119(31), e2200300119. https://doi.org/10.1073/pnas.2200300119
-[^ch20-90]: DellaVigna, S., & Linos, E. (2022). RCTs to Scale: Comprehensive Evidence From Two Nudge Units. Econometrica, 90(1), 81–116. https://doi.org/10.3982/ecta18709
-[^ch20-91]:  (2022). Correction for Mertens et al., The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(19), e2204059119. https://doi.org/10.1073/pnas.2204059119
-[^ch20-92]: Ackerman, J. M., Nocera, C. C., & Bargh, J. A. (2010). Incidental Haptic Sensations Influence Social Judgments and Decisions. Science, 328(5986), 1712–1715. https://doi.org/10.1126/science.1189993
-[^ch20-93]: Rabelo, A. L. A., Keller, V. N., Pilati, R., & Wicherts, J. M. (2015). No Effect of Weight on Judgments of Importance in the Moral Domain and Evidence of Publication Bias from a Meta-Analysis. PLOS ONE, 10(8), e0134808. https://doi.org/10.1371/journal.pone.0134808
-[^ch20-94]: Beek, T. F., Matzke, D., Pinto, Y., Rotteveel, M., Gierholz, A., Selker, R., Sasiadek, A., Steingroever, H., Jostmann, N., & Wagenmakers, E. (2017). Incidental Haptic Sensations May Not Influence Social Judgments: A Purely Confirmatory Replication Attempt of Study 1 by Ackerman, Nocera, &amp; Bargh (2010). https://doi.org/10.31234/osf.io/2avns
-[^ch20-95]: Dijksterhuis, A., Bos, M. W., Nordgren, L. F., & van Baaren, R. B. (2006). On Making the Right Choice: The Deliberation-Without-Attention Effect. Science, 311(5763), 1005–1007. https://doi.org/10.1126/science.1121629
-[^ch20-96]: Nieuwenstein, M. R., Wierenga, T., Morey, R. D., Wicherts, J. M., Blom, T. N., Wagenmakers, E., & van Rijn, H. (2015). On making the right choice: A meta-analysis and large-scale replication attempt of the unconscious thought advantage. Judgment and Decision Making, 10(1), 1–17. https://doi.org/10.1017/s1930297500003144
-[^ch20-97]: Nieuwenstein, M., & van Rijn, H. (2012). The unconscious thought advantage: Further replication failures from a search for confirmatory evidence. Judgment and Decision Making, 7(6), 779–798. https://doi.org/10.1017/s1930297500003338
-[^ch20-98]: Ariely, D., & Wertenbroch, K. (2002). Procrastination, Deadlines, and Performance: Self-Control by Precommitment. Psychological Science, 13(3), 219–224. https://doi.org/10.1111/1467-9280.00441 (Retracted.)
-[^ch20-99]: Retraction: Procrastination, deadlines, and performance: Self-control by precommitment. (2026). Psychological Science, 37(9), 665. https://doi.org/10.1177/09567976261488042 (Retracted.)
-[^ch20-100]: Hyndman, K., & Bisin, A. (2026). Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”. Psychological Science, 37(8), 557–571. https://doi.org/10.1177/09567976261460772
-[^ch20-101]: Heo, I., & Jeon, M. (2026). Rethinking the Evaluation of Psychological Theories: A Commentary on Calderon et al.’s Registered Replication Report. Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459261440485
-[^ch20-102]: Small, D. A., Loewenstein, G., & Slovic, P. (2007). Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims. Organizational Behavior and Human Decision Processes, 102(2), 143–153. https://doi.org/10.1016/j.obhdp.2006.01.005
+[^ch20-8]: Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., & Fehr, E. (2005). Oxytocin increases trust in humans. Nature, 435(7042), 673–676. https://doi.org/10.1038/nature03701
+[^ch20-9]: Bakermans-Kranenburg, M. J., & van IJzendoorn, M. H. (2014). A sociability gene? Meta-analysis of oxytocin receptor genotype effects in humans. Psychiatric Genetics, 24(2), 45–51. https://doi.org/10.1097/ypg.0b013e3283643684
+[^ch20-10]: Declerck, C. H., Boone, C., Pauwels, L., Vogt, B., & Fehr, E. (2020). A registered replication study on oxytocin and trust. Nature Human Behaviour, 4(6), 646–655. https://doi.org/10.1038/s41562-020-0878-x
+[^ch20-11]: Gallese, V., Fadiga, L., Fogassi, L., & Rizzolatti, G. (1996). Action recognition in the premotor cortex. Brain, 119(2), 593–609. https://doi.org/10.1093/brain/119.2.593
+[^ch20-12]: Hickok, G. (2009). Eight Problems for the Mirror Neuron Theory of Action Understanding in Monkeys and Humans. Journal of Cognitive Neuroscience, 21(7), 1229–1243. https://doi.org/10.1162/jocn.2009.21189
+[^ch20-13]: Rizzolatti, G., & Craighero, L. (2004). THE MIRROR-NEURON SYSTEM. Annual Review of Neuroscience, 27(1), 169–192. https://doi.org/10.1146/annurev.neuro.27.070203.144230
+[^ch20-14]: Chabris, C. F., Lee, J. J., Cesarini, D., Benjamin, D. J., & Laibson, D. I. (2015). The Fourth Law of Behavior Genetics. Current Directions in Psychological Science, 24(4), 304–312. https://doi.org/10.1177/0963721415580430
+[^ch20-15]: Benjamin, D. J., Cesarini, D., van der Loos, M. J. H. M., Dawes, C. T., Koellinger, P. D., Magnusson, P. K. E., Chabris, C. F., Conley, D., Laibson, D., Johannesson, M., & Visscher, P. M. (2012). The genetic architecture of economic and political preferences. Proceedings of the National Academy of Sciences, 109(21), 8026–8031. https://doi.org/10.1073/pnas.1120666109
+[^ch20-16]: Karlsson Linnér, R., Biroli, P., Kong, E., Meddens, S. F. W., Wedow, R., Fontana, M. A., ... & Beauchamp, J. P. (2019). Genome-wide association analyses of risk tolerance and risky behaviors in over 1 million individuals identify hundreds of loci and shared genetic influences. Nature Genetics, 51(2), 245–257. https://doi.org/10.1038/s41588-018-0309-3
+[^ch20-17]: Sanchez-Roige, S., Fontanillas, P., Elson, S. L., Pandit, A., Schmidt, E. M., Foerster, J. R., Abecasis, G. R., Gray, J. C., de Wit, H., Davis, L. K., MacKillop, J., & Palmer, A. A. (2018). Genome-wide association study of delay discounting in 23,217 adult research participants of European ancestry. Nature Neuroscience, 21(1), 16–18. https://doi.org/10.1038/s41593-017-0032-x
+[^ch20-18]: Brehm, J. W. (1956). Postdecision changes in the desirability of alternatives. The Journal of Abnormal and Social Psychology, 52(3), 384–389. https://doi.org/10.1037/h0041006
+[^ch20-19]: Sweeney, J. C., Hausknecht, D., & Soutar, G. N. (2000). Cognitive dissonance after purchase: A multidimensional scale. Psychology and Marketing, 17(5), 369–385. https://doi.org/10.1002/(sici)1520-6793(200005)17:5<369::aid-mar1>3.0.co;2-g
+[^ch20-20]: Vaidis, D. C., Sleegers, W. W. A., van Leeuwen, F., DeMarree, K. G., Sætrevik, B., Ross, R. M., Schmidt, K., Protzko, J., Morvinski, C., Ghasemi, O., Roberts, A. J., Stone, J., Bran, A., Gourdon-Kanhukamwe, A., Gunsoy, C., Moussaoui, L. S., Smith, A. R., Nugier, A., Fayant, M.-P. ... Priolo, D. (2024). A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance. Advances in Methods and Practices in Psychological Science, 7(1). https://doi.org/10.1177/25152459231213375
+[^ch20-21]: Chen, M. K., & Risen, J. L. (2010). How choice affects and reflects preferences: Revisiting the free-choice paradigm. Journal of Personality and Social Psychology, 99(4), 573–594. https://doi.org/10.1037/a0020217
+[^ch20-22]: Gilbert, D. T., & Ebert, J. E. J. (2002). Decisions and revisions: The affective forecasting of changeable outcomes. Journal of Personality and Social Psychology, 82(4), 503–514. https://doi.org/10.1037/0022-3514.82.4.503
+[^ch20-23]: Wilkins, S., Beckenuyte, C., & Butt, M. M. (2016). Consumers’ behavioural intentions after experiencing deception or cognitive dissonance caused by deceptive packaging, package downsizing or slack filling. European Journal of Marketing, 50(1/2), 213–235. https://doi.org/10.1108/ejm-01-2014-0036
+[^ch20-24]: Bryan, C. J., Walton, G. M., Rogers, T., & Dweck, C. S. (2011). Motivating voter turnout by invoking the self. Proceedings of the National Academy of Sciences, 108(31), 12653–12656. https://doi.org/10.1073/pnas.1103343108
+[^ch20-25]: Bryan, C. J., Adams, G. S., & Monin, B. (2013). When cheating would make you a cheater: Implicating the self prevents unethical behavior. Journal of Experimental Psychology: General, 142(4), 1001–1005. https://doi.org/10.1037/a0030655
+[^ch20-26]: Gerber, A. S., Huber, G. A., Biggers, D. R., & Hendry, D. J. (2016). A field experiment shows that subtle linguistic cues might not affect voter behavior. Proceedings of the National Academy of Sciences, 113(26), 7112–7117. https://doi.org/10.1073/pnas.1513727113
+[^ch20-27]: Gerber, A., Huber, G., & Fang, A. (2018). Do Subtle Linguistic Interventions Priming a Social Identity as a Voter Have Outsized Effects on Voter Turnout? Evidence From a New Replication Experiment. Political Psychology, 39(4), 925–938. https://doi.org/10.1111/pops.12446
+[^ch20-28]: Bryan, C. J., Yeager, D. S., & O’Brien, J. M. (2019). Replicator degrees of freedom allow publication of misleading failures to replicate. Proceedings of the National Academy of Sciences, 116(51), 25535–25545. https://doi.org/10.1073/pnas.1910951116
+[^ch20-29]: Guo, W., Liu, H., Yang, J., Mo, Y., Zhong, C., & Yamada, Y. (2020). Stage 2 Registered Report: How subtle linguistic cues prevent unethical behaviors. F1000Research, 9, 996. https://doi.org/10.12688/f1000research.25573.2
+[^ch20-30]: Trope, Y., & Liberman, N. (2003). Temporal construal. Psychological Review, 110(3), 403–421. https://doi.org/10.1037/0033-295x.110.3.403
+[^ch20-31]: Liberman, N., & Levit-Mor, O. (2026). The Effect of Psychological Distance on Level of Construal: What Can Be Learned From the Failed Replication by the Construal Level International Multilab Replication? Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459261428024
+[^ch20-32]: Liberman, N., & Trope, Y. (1998). The role of feasibility and desirability considerations in near and distant future decisions: A test of temporal construal theory. Journal of Personality and Social Psychology, 75(1), 5–18. https://doi.org/10.1037/0022-3514.75.1.5
+[^ch20-33]: Calderon, S., Mac Giolla, E., Ask, K., Adler, S. J., Agerström, J., Akpınar, B., Albayrak, N., Alparone, F. R., Amin, S., Aquino, A., Bachet, M., Baisile, B., Bausenhart, K. M., Beylat, M., Bialobrzeska, O., Bloomfield, E. C., Boecker, L., Bonora, M., Brady, S. T., . . . Luke, T. J. (2026). Effects of Psychological Distance on Mental Abstraction: A Registered Report of Four Tests of Construal-Level Theory. Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459251401177
+[^ch20-34]: Soderberg, C. K., Callahan, S. P., Kochersberger, A. O., Amit, E., & Ledgerwood, A. (2015). The effects of psychological distance on abstraction: Two meta-analyses. Psychological Bulletin, 141(3), 525–548. https://doi.org/10.1037/bul0000005
+[^ch20-35]: Calderon, S., Mac Giolla, E., Ask, K., & Granhag, P. A. (2020). Subjective likelihood and the construal level of future events: A replication study of Wakslak, Trope, Liberman, and Alony (2006). Journal of Personality and Social Psychology, 119(5), e27–e37. https://doi.org/10.1037/pspa0000214
+[^ch20-36]: Tversky, A., & Shafir, E. (1992). Choice under Conflict: The Dynamics of Deferred Decision. Psychological Science, 3(6), 358–361. https://doi.org/10.1111/j.1467-9280.1992.tb00047.x
+[^ch20-37]: Krijnen, J. M. T., Zeelenberg, M., & Breugelmans, S. M. (2015). Decision importance as a cue for deferral. Judgment and Decision Making, 10(5), 407–415. https://doi.org/10.1017/s1930297500005556
+[^ch20-38]: Evangelidis, I., Levav, J., & Simonson, I. (2023). A Reexamination of the Impact of Decision Conflict on Choice Deferral. Management Science, 69(5), 2691–2712. https://doi.org/10.1287/mnsc.2022.4484
+[^ch20-39]: Scheibehenne, B., Greifeneder, R., & Todd, P. M. (2010). Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload. Journal of Consumer Research, 37(3), 409–425. https://doi.org/10.1086/651235
+[^ch20-40]: Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta‐analysis. Journal of Consumer Psychology, 25(2), 333–358. https://doi.org/10.1016/j.jcps.2014.08.002
+[^ch20-41]: Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource?. Journal of Personality and Social Psychology, 74(5), 1252–1265. https://doi.org/10.1037/0022-3514.74.5.1252
+[^ch20-42]: Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., Anggono, C. O., Batailler, C., Birt, A. R., Brand, R., Brandt, M. J., Brewer, G., Bruyneel, S., Calvillo, D. P., Campbell, W. K., Cannon, P. R., Carlucci, M., Carruth, N. P., Cheung, T., Crowell, A., De Ridder, D. T. D., Dewitte, S., ... Zwienenberg, M. (2016). A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science, 11(4), 546–573. https://doi.org/10.1177/1745691616652873
+[^ch20-43]: Vohs, K. D., Schmeichel, B. J., Lohmann, S., Gronau, Q. F., Finley, A. J., Ainsworth, S. E., Alquist, J. L., Baker, M. D., Brizi, A., Bunyi, A., Butschek, G. J., Campbell, C., Capaldi, J., Cau, C., Chambers, H., Chatzisarantis, N. L. D., Christensen, W. J., Clay, S. L., Curtis, J., ... Albarracín, D. (2021). A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect. Psychological Science, 32(10), 1566–1581. https://doi.org/10.1177/0956797621989733
+[^ch20-44]: Gailliot, M. T., Baumeister, R. F., DeWall, C. N., Maner, J. K., Plant, E. A., Tice, D. M., Brewer, L. E., & Schmeichel, B. J. (2007). Self-control relies on glucose as a limited energy source: Willpower is more than a metaphor. Journal of Personality and Social Psychology, 92(2), 325–336. https://doi.org/10.1037/0022-3514.92.2.325
+[^ch20-45]: Lange, F., & Eggert, F. (2014). Sweet delusion. Glucose drinks fail to counteract ego depletion. Appetite, 75, 54–63. https://doi.org/10.1016/j.appet.2013.12.020
+[^ch20-46]: Vadillo, M. A., Gold, N., & Osman, M. (2016). The Bitter Truth About Sugar and Willpower. Psychological Science, 27(9), 1207–1214. https://doi.org/10.1177/0956797616654911
+[^ch20-47]: Shu, L. L., Mazar, N., Gino, F., Ariely, D., & Bazerman, M. H. (2012). Signing at the beginning makes ethics salient and decreases dishonest self-reports in comparison to signing at the end. Proceedings of the National Academy of Sciences, 109(38), 15197–15200. https://doi.org/10.1073/pnas.1209746109 (Retracted.)
+[^ch20-48]: Kristal, A. S., Whillans, A. V., Bazerman, M. H., Gino, F., Shu, L. L., Mazar, N., & Ariely, D. (2020). Signing at the beginning versus at the end does not decrease dishonesty. Proceedings of the National Academy of Sciences, 117(13), 7103–7107. https://doi.org/10.1073/pnas.1911695117
+[^ch20-49]: Proceedings of the National Academy of Sciences. (2021). Retraction for Shu et al., Signing at the beginning makes ethics salient and decreases dishonest self-reports in comparison to signing at the end. Proceedings of the National Academy of Sciences, 118(38). https://doi.org/10.1073/pnas.2115397118 (Retracted.)
+[^ch20-50]: Wansink, B., Just, D. R., & Payne, C. R. (2012). Can Branding Improve School Lunches?. Archives of Pediatrics & Adolescent Medicine, 166(10), 967. https://doi.org/10.1001/archpediatrics.2012.999 (Retracted.)
+[^ch20-51]: van der Zee, T., Anaya, J., & Brown, N. J. L. (2017). Statistical heartburn: an attempt to digest four pizza publications from the Cornell Food and Brand Lab. BMC Nutrition, 3(1). https://doi.org/10.1186/s40795-017-0167-x
+[^ch20-52]: Tal, A., & Wansink, B. (2013). RETRACTED: Fattening Fasting: Hungry Grocery Shoppers Buy More Calories, Not More Food. JAMA Internal Medicine, 173(12), 1146. https://doi.org/10.1001/jamainternmed.2013.650 (Retracted.)
+[^ch20-53]: Wansink, B., Painter, J. E., & North, J. (2005). Bottomless bowls: Why visual cues of portion size may influence intake. Obesity Research, 13(1), 93–100. https://doi.org/10.1038/oby.2005.12
+[^ch20-54]: Vohs, K. D., Mead, N. L., & Goode, M. R. (2006). The Psychological Consequences of Money. Science, 314(5802), 1154–1156. https://doi.org/10.1126/science.1132491
+[^ch20-55]: Rohrer, D., Pashler, H., & Harris, C. R. (2015). Do subtle reminders of money change people’s political views?. Journal of Experimental Psychology: General, 144(4), e73–e85. https://doi.org/10.1037/xge0000058
+[^ch20-56]: Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Bahník, Š., Bernstein, M. J., Bocian, K., Brandt, M. J., Brooks, B., Brumbaugh, C. C., Cemalcilar, Z., Chandler, J., Cheong, W., Davis, W. E., Devos, T., Eisner, M., Frankowska, N., Furrow, D., Galliani, E. M., ... Nosek, B. A. (2014). Investigating Variation in Replicability. Social Psychology, 45(3), 142–152. https://doi.org/10.1027/1864-9335/a000178
+[^ch20-57]: Lodder, P., Ong, H. H., Grasman, R. P. P. P., & Wicherts, J. M. (2019). A comprehensive meta-analysis of money priming. Journal of Experimental Psychology: General, 148(4), 688–712. https://doi.org/10.1037/xge0000570
+[^ch20-58]: Williams, L. E., & Bargh, J. A. (2008). Experiencing Physical Warmth Promotes Interpersonal Warmth. Science, 322(5901), 606–607. https://doi.org/10.1126/science.1162548
+[^ch20-59]: Lynott, D., Corker, K. S., Wortman, J., Connell, L., Donnellan, M. B., Lucas, R. E., & O’Brien, K. (2014). Replication of “Experiencing Physical Warmth Promotes Interpersonal Warmth” by. Social Psychology, 45(3), 216–222. https://doi.org/10.1027/1864-9335/a000187
+[^ch20-60]: Chabris, C. F., Heck, P. R., Mandart, J., Benjamin, D. J., & Simons, D. J. (2019). No Evidence That Experiencing Physical Warmth Promotes Interpersonal Warmth. Social Psychology, 50(2), 127–132. https://doi.org/10.1027/1864-9335/a000361
+[^ch20-61]: Bargh, J. A., Chen, M., & Burrows, L. (1996). Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action. Journal of Personality and Social Psychology, 71(2), 230–244. https://doi.org/10.1037/0022-3514.71.2.230
+[^ch20-62]: Doyen, S., Klein, O., Pichon, C., & Cleeremans, A. (2012). Behavioral Priming: It's All in the Mind, but Whose Mind?. PLoS ONE, 7(1), e29081. https://doi.org/10.1371/journal.pone.0029081
+[^ch20-63]: Carney, D. R., Cuddy, A. J. C., & Yap, A. J. (2010). Power posing: Brief nonverbal displays affect neuroendocrine levels and risk tolerance. Psychological Science, 21(10), 1363–1368. https://doi.org/10.1177/0956797610383437
+[^ch20-64]: Ranehill, E., Dreber, A., Johannesson, M., Leiberg, S., Sul, S., & Weber, R. A. (2015). Assessing the Robustness of Power Posing. Psychological Science, 26(5), 653–656. https://doi.org/10.1177/0956797614553946
+[^ch20-65]: Simmons, J. P., & Simonsohn, U. (2017). Power posing: P-curving the evidence. Psychological Science, 28(5), 687–693. https://doi.org/10.1177/0956797616658563
+[^ch20-66]: Cuddy, A. J. C., Schultz, S. J., & Fosse, N. E. (2018). P-curving a more comprehensive body of research on postural feedback reveals clear evidential value for power-posing effects. Psychological Science, 29(4), 656–666. https://doi.org/10.1177/0956797617746749
+[^ch20-67]: Strack, F., Martin, L. L., & Stepper, S. (1988). Inhibiting and facilitating conditions of the human smile: A nonobtrusive test of the facial feedback hypothesis. Journal of Personality and Social Psychology, 54(5), 768–777. https://doi.org/10.1037/0022-3514.54.5.768
+[^ch20-68]: Wagenmakers, E.-J., Beek, T., Dijkhoff, L., Gronau, Q. F., Acosta, A., Adams, R. B., Albohn, D. N., Allard, E. S., Benning, S. D., Blouin-Hudon, E.-M., Bulnes, L. C., Caldwell, T. L., Calin-Jageman, R. J., Capaldi, C. A., Carfagno, N. S., Chasten, K. T., Cleeremans, A., Connell, L., DeCicco, J. M. ... Zwaan, R. A. (2016). Registered Replication Report. Perspectives on Psychological Science, 11(6), 917–928. https://doi.org/10.1177/1745691616674458
+[^ch20-69]: Noah, T., Schul, Y., & Mayo, R. (2018). When both the original study and its failed replication are correct: Feeling observed eliminates the facial-feedback effect. Journal of Personality and Social Psychology, 114(5), 657–664. https://doi.org/10.1037/pspa0000121
+[^ch20-70]: Coles, N. A., Larsen, J. T., & Lench, H. C. (2019). A meta-analysis of the facial feedback literature: Effects of facial feedback on emotional experience are small and variable. Psychological Bulletin, 145(6), 610–651. https://doi.org/10.1037/bul0000194
+[^ch20-71]: Coles, N. A., March, D. S., Marmolejo-Ramos, F., Larsen, J. T., Arinze, N. C., Ndukaihe, I. L. G., Willis, M. L., Foroni, F., Reggev, N., Mokady, A., Forscher, P. S., Hunter, J. F., Kaminski, G., Yüvrük, E., Kapucu, A., Nagy, T., Hajdu, N., Tejada, J., Freitag, R. M. K., . . . Liuzza, M. T. (2022). A multi-lab test of the facial feedback hypothesis by the Many Smiles Collaboration. Nature Human Behaviour, 6(12), 1731–1742. https://doi.org/10.1038/s41562-022-01458-9
+[^ch20-72]: Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? Journal of Personality and Social Psychology, 79(6), 995–1006. https://doi.org/10.1037/0022-3514.79.6.995
+[^ch20-73]: Huber, J., Payne, J. W., & Puto, C. (1982). Adding Asymmetrically Dominated Alternatives: Violations of Regularity and the Similarity Hypothesis. Journal of Consumer Research, 9(1), 90. https://doi.org/10.1086/208899
+[^ch20-74]: Frederick, S., Lee, L., & Baskin, E. (2014). The Limits of Attraction. Journal of Marketing Research, 51(4), 487–507. https://doi.org/10.1509/jmr.12.0061
+[^ch20-75]: Yang, S., & Lynn, M. (2014). More Evidence Challenging the Robustness and Usefulness of the Attraction Effect. Journal of Marketing Research, 51(4), 508–513. https://doi.org/10.1509/jmr.14.0020
+[^ch20-76]: Huber, J., Payne, J. W., & Puto, C. P. (2014). Let's be Honest about the Attraction Effect. Journal of Marketing Research, 51(4), 520–525. https://doi.org/10.1509/jmr.14.0208
+[^ch20-77]: Zeigarnik, B. (1927). Das Behalten erledigter und unerledigter Handlungen [part III of 'Untersuchungen zur Handlungs- und Affektpsychologie', ed. K. Lewin]. Psychologische Forschung, 9(1), 1–85. https://doi.org/10.1007/bf02409755
+[^ch20-78]: Ghibellini, R., & Meier, B. (2025). Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications, 12(1). https://doi.org/10.1057/s41599-025-05000-w
+[^ch20-79]: Danziger, S., Levav, J., & Avnaim-Pesso, L. (2011). Extraneous factors in judicial decisions. Proceedings of the National Academy of Sciences, 108(17), 6889–6892. https://doi.org/10.1073/pnas.1018033108
+[^ch20-80]: Weinshall-Margel, K., & Shapard, J. (2011). Overlooked factors in the analysis of parole decisions. Proceedings of the National Academy of Sciences, 108(42). https://doi.org/10.1073/pnas.1110910108
+[^ch20-81]: Glöckner, A. (2016). The irrational hungry judge effect revisited: Simulations reveal that the magnitude of the effect is overestimated. Judgment and Decision Making, 11(6), 601–610. https://doi.org/10.1017/s1930297500004812
+[^ch20-82]: Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty Impedes Cognitive Function. Science, 341(6149), 976–980. https://doi.org/10.1126/science.1238041
+[^ch20-83]: O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., ... Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44). https://doi.org/10.1073/pnas.2103313118
+[^ch20-84]: Elliot, A. J., & Niesta, D. (2008). Romantic red: Red enhances men's attraction to women. Journal of Personality and Social Psychology, 95(5), 1150–1164. https://doi.org/10.1037/0022-3514.95.5.1150
+[^ch20-85]: Lehmann, G. K., & Calin-Jageman, R. J. (2017). Is red really romantic? A replication of Elliot & Niesta (2008). Social Psychology, 48(3), 174–183. https://doi.org/10.1027/1864-9335/a000296
+[^ch20-86]: Lehmann, G. K., Elliot, A. J., & Calin-Jageman, R. J. (2018). Meta-Analysis of the Effect of Red on Perceived Attractiveness. Evolutionary Psychology, 16(4). https://doi.org/10.1177/1474704918802412
+[^ch20-87]: Goldstein, N. J., Cialdini, R. B., & Griskevicius, V. (2008). A Room with a Viewpoint: Using Social Norms to Motivate Environmental Conservation in Hotels. Journal of Consumer Research, 35(3), 472–482. https://doi.org/10.1086/586910
+[^ch20-88]: Bohner, G., & Schlüter, L. E. (2014). A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests' Towel Reuse Behavior. PLoS ONE, 9(8), e104086. https://doi.org/10.1371/journal.pone.0104086
+[^ch20-89]: Scheibehenne, B., Jamil, T., & Wagenmakers, E.-J. (2016). Bayesian evidence synthesis can reconcile seemingly inconsistent results: The case of hotel towel reuse. Psychological Science, 27(7), 1043–1046. https://doi.org/10.1177/0956797616644081
+[^ch20-90]: Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T. (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(1), e2107346118. https://doi.org/10.1073/pnas.2107346118
+[^ch20-91]: Maier, M., Bartoš, F., Stanley, T. D., Shanks, D. R., Harris, A. J. L., & Wagenmakers, E.-J. (2022). No evidence for nudging after adjusting for publication bias. Proceedings of the National Academy of Sciences, 119(31), e2200300119. https://doi.org/10.1073/pnas.2200300119
+[^ch20-92]: DellaVigna, S., & Linos, E. (2022). RCTs to Scale: Comprehensive Evidence From Two Nudge Units. Econometrica, 90(1), 81–116. https://doi.org/10.3982/ecta18709
+[^ch20-93]:  (2022). Correction for Mertens et al., The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. Proceedings of the National Academy of Sciences, 119(19), e2204059119. https://doi.org/10.1073/pnas.2204059119
+[^ch20-94]: Ackerman, J. M., Nocera, C. C., & Bargh, J. A. (2010). Incidental Haptic Sensations Influence Social Judgments and Decisions. Science, 328(5986), 1712–1715. https://doi.org/10.1126/science.1189993
+[^ch20-95]: Rabelo, A. L. A., Keller, V. N., Pilati, R., & Wicherts, J. M. (2015). No Effect of Weight on Judgments of Importance in the Moral Domain and Evidence of Publication Bias from a Meta-Analysis. PLOS ONE, 10(8), e0134808. https://doi.org/10.1371/journal.pone.0134808
+[^ch20-96]: Beek, T. F., Matzke, D., Pinto, Y., Rotteveel, M., Gierholz, A., Selker, R., Sasiadek, A., Steingroever, H., Jostmann, N., & Wagenmakers, E. (2017). Incidental Haptic Sensations May Not Influence Social Judgments: A Purely Confirmatory Replication Attempt of Study 1 by Ackerman, Nocera, &amp; Bargh (2010). https://doi.org/10.31234/osf.io/2avns
+[^ch20-97]: Dijksterhuis, A., Bos, M. W., Nordgren, L. F., & van Baaren, R. B. (2006). On Making the Right Choice: The Deliberation-Without-Attention Effect. Science, 311(5763), 1005–1007. https://doi.org/10.1126/science.1121629
+[^ch20-98]: Nieuwenstein, M. R., Wierenga, T., Morey, R. D., Wicherts, J. M., Blom, T. N., Wagenmakers, E., & van Rijn, H. (2015). On making the right choice: A meta-analysis and large-scale replication attempt of the unconscious thought advantage. Judgment and Decision Making, 10(1), 1–17. https://doi.org/10.1017/s1930297500003144
+[^ch20-99]: Nieuwenstein, M., & van Rijn, H. (2012). The unconscious thought advantage: Further replication failures from a search for confirmatory evidence. Judgment and Decision Making, 7(6), 779–798. https://doi.org/10.1017/s1930297500003338
+[^ch20-100]: Ariely, D., & Wertenbroch, K. (2002). Procrastination, Deadlines, and Performance: Self-Control by Precommitment. Psychological Science, 13(3), 219–224. https://doi.org/10.1111/1467-9280.00441 (Retracted.)
+[^ch20-101]: Retraction: Procrastination, deadlines, and performance: Self-control by precommitment. (2026). Psychological Science, 37(9), 665. https://doi.org/10.1177/09567976261488042 (Retracted.)
+[^ch20-102]: Hyndman, K., & Bisin, A. (2026). Replication of “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”. Psychological Science, 37(8), 557–571. https://doi.org/10.1177/09567976261460772
+[^ch20-103]: Heo, I., & Jeon, M. (2026). Rethinking the Evaluation of Psychological Theories: A Commentary on Calderon et al.’s Registered Replication Report. Advances in Methods and Practices in Psychological Science, 9(2). https://doi.org/10.1177/25152459261440485
+[^ch20-104]: Small, D. A., Loewenstein, G., & Slovic, P. (2007). Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims. Organizational Behavior and Human Decision Processes, 102(2), 143–153. https://doi.org/10.1016/j.obhdp.2006.01.005

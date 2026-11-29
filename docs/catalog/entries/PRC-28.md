@@ -150,10 +150,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Locate and check Kahneman, Knetsch & Thaler (1986, American Economic Review 76(4)) 'Fairness as a constraint on profit seeking'; Crossref did not return it
-- [ ] Read Tarrahi, Eisend & Dost (2016) meta-analysis full text (no abstract) for effect sizes
-- [ ] Read Anderson & Simester (2010, QJE) full text (no abstract)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

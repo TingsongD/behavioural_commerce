@@ -122,6 +122,7 @@ Working memory is a small mental workspace. Miller (1956) described severe limit
 
 - Does the four-chunk limit predict how many product attributes shoppers can compare effectively?
 - How much do individual differences in capacity affect consumer decisions?
+- Future literature watch: Search for a Tier 1 test linking working-memory capacity to number of product attributes compared
 
 ## Related terms
 
@@ -139,9 +140,4 @@ Working memory is a small mental workspace. Miller (1956) described severe limit
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Luck & Vogel (1997) and Mathy & Feldman (2012) have no abstracts: read before citing their findings
-- [ ] Search for a Tier 1 test linking working-memory capacity to number of product attributes compared
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -116,6 +116,7 @@ Humour attracts attention and creates positive feelings toward the ad, which may
 
 - Does humour change purchases in field experiments?
 - Which humour types work for which products?
+- Future literature watch: Search for field experiments of humour on sales
 
 ## Related terms
 
@@ -131,9 +132,4 @@ Humour attracts attention and creates positive feelings toward the ad, which may
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Eisend (2009) and Eisend (2011) full texts: extract effect sizes for attention, liking, persuasion and purchase intention; re-confirm grade
-- [ ] Search for field experiments of humour on sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

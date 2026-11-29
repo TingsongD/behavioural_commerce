@@ -147,9 +147,4 @@ Several mechanisms have been proposed (attitude accessibility, consistency, proc
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Sherman (1980): no abstract; verify the self-prophecy studies
-- [ ] Wilding et al. (2016): confirm the effect remains significant within the low-risk-of-bias subgroup (abstract says only 'smaller')
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -140,6 +140,7 @@ People hold both nominal and real representations of money, and the nominal one 
 
 - Does money illusion strengthen in high-inflation periods, when the stakes are larger?
 - Do card terminals and apps that show home-currency prices remove the face-value effect?
+- Future literature watch: Search for a field test of face-value effects in actual tourist spending
 
 ## Related terms
 
@@ -160,10 +161,4 @@ People hold both nominal and real representations of money, and the nominal one 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Shafir, Diamond & Tversky (1997) full text for the survey scenarios and percentages before quoting any
-- [ ] Read Raghubir, Morwitz & Santana (2012) (no abstract) on how tourists convert currencies
-- [ ] Search for a field test of face-value effects in actual tourist spending
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

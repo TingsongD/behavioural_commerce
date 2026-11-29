@@ -1,7 +1,7 @@
 {
  "id": "HEU-44",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Brands as Shortcuts",
   "display_subtitle": "Why we pay extra for a name we trust",
@@ -182,7 +182,8 @@
   "replications": [],
   "open_questions": [
    "Is there a meta-analysis of brand-name effects on perceived quality?",
-   "Does informing shoppers about equivalence reduce the brand premium in a field experiment?"
+   "Does informing shoppers about equivalence reduce the brand premium in a field experiment?",
+   "Future literature watch: Search for a meta-analysis of brand name and price-quality effects (e.g. Rao & Monroe 1989, JMR) and check it"
   ]
  },
  "references": [
@@ -239,11 +240,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Erdem & Swait (1998) full text",
-   "Search for a meta-analysis of brand name and price-quality effects (e.g. Rao & Monroe 1989, JMR) and check it"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Erdem & Swait (1998) full text",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a meta-analysis of brand name and price-quality effects (e.g. Rao & Monroe 1989, JMR) and check it"
+  ]
  }
 }

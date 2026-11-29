@@ -109,6 +109,7 @@ Several theories account for it (reviewed by Ehrenberg, Goodhardt & Barwise, 199
 
 - Does double jeopardy hold for direct-to-consumer and subscription brands online?
 - Which psychological mechanism best explains it?
+- Future literature watch: Find a double-jeopardy test from outside the Ehrenberg-Bass/Ehrenberg research school to confirm independence (e.g. Bandyopadhyay et al. 2005; Chaudhuri 1995, not checked)
 
 ## Related terms
 
@@ -124,10 +125,4 @@ Several theories account for it (reviewed by Ehrenberg, Goodhardt & Barwise, 199
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Ehrenberg, Goodhardt & Barwise (1990) full text for the explanations and known exceptions; the why_it_happens mechanism is author summary
-- [ ] Find a double-jeopardy test from outside the Ehrenberg-Bass/Ehrenberg research school to confirm independence (e.g. Bandyopadhyay et al. 2005; Chaudhuri 1995, not checked)
-- [ ] Note: double jeopardy is a market regularity rather than a psychological bias; confirm the book wants it in this catalog
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

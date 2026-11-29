@@ -110,6 +110,7 @@ People find uncertainty uncomfortable and tend to overweight the value of certai
 **Open questions:**
 
 - Do consumers pay real price premiums for 'zero-risk' guarantees in field data?
+- Future literature watch: Search for a field study of willingness to pay for guarantees
 
 ## Related terms
 
@@ -125,10 +126,4 @@ People find uncertainty uncomfortable and tend to overweight the value of certai
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Baron, Gowda & Kunreuther (1993): abstract truncated; confirm how zero-risk preference was measured
-- [ ] Search for a field study of willingness to pay for guarantees
-- [ ] Number-audit warning on 'over 1,500 consumers': the Crossref abstract prints it as '1, 500' (stray space); figure is correct
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -44,13 +44,13 @@ Early items get more rehearsal and attention, so they are stored more durably; t
 - **Finding:** The first wine tasted had a large advantage in the final choice; participants knowledgeable about wine showed a recency effect in longer sequences.
 - **Why it matters:** Order shapes product preferences, not just memory.
 
-### Song contests and figure skating ⚠️ *(unverified, not for publication)*
+### Song contests and figure skating
 
 **Wändi Bruine de Bruin, Acta Psychologica, 2005** [doi:10.1016/j.actpsy.2004.08.005](https://doi.org/10.1016/j.actpsy.2004.08.005)
 
 - **Setting:** Eurovision Song Contest and figure-skating judging
 - **Design:** Analysis of real competition scores
-- **Finding:** UNVERIFIED (no abstract available): reported that later performers receive higher scores.
+- **Finding:** Ratings increased linearly with serial position under both end-of-sequence judging (Eurovision Song Contest) and step-by-step judging (Eurovision and World/European Figure Skating Contests).
 - **Why it matters:** Shows order effects in expert real-world judgments.
 
 ### Two memory stores ⚠️ *(unverified, not for publication)*
@@ -119,6 +119,7 @@ Early items get more rehearsal and attention, so they are stored more durably; t
 
 - When does primacy versus recency dominate in real purchase sequences (e.g. scrolling product feeds)?
 - Does serial position in recall translate into what people buy?
+- Future literature watch: Search for a meta-analysis of serial-position effects in recall to support an A grade
 
 ## Related terms
 
@@ -134,13 +135,4 @@ Early items get more rehearsal and attention, so they are stored more durably; t
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Murdock (1962) abstract is truncated in OpenAlex; read the full text
-- [ ] Read Bruine de Bruin (2005) and Glanzer & Cunitz (1966) before using their findings
-- [ ] Philp & Mantonakis (2020, 10.1016/j.jbusres.2020.02.035) has no abstract: read for boundary conditions on order effects in consumer choice
-- [ ] Search for a meta-analysis of serial-position effects in recall to support an A grade
-- [ ] [audit 2026-11] why_it_happens downgraded to unverified-memory: the rehearsal/short-term-memory mechanism and the "first option sets the standard" account are not stated in the Murdock (1962) or Mantonakis et al. (2009) abstracts; verify in full text (e.g. Glanzer & Cunitz 1966) before use.
-- [ ] [audit 2026-11] classic_study.what_they_did rewritten: the earlier text (participants "heard" lists and recalled "in any order") is not in the truncated Murdock (1962) abstract; confirm the procedure in the full text before restoring detail.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

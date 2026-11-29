@@ -138,10 +138,4 @@ Warm colours tend to be arousing and cool colours calming. Colours also carry le
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Puccinelli et al. (2013) full text; its own abstract was unavailable and the classic-study summary is taken from the replication's abstract.
-- [ ] Read Labrecque & Milne (2012) full text before using brand-personality claims.
-- [ ] Note: Szocs et al. (2025) shares an author (Biswas) with a Wansink co-authored paper; not itself flagged.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

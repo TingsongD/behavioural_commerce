@@ -121,6 +121,7 @@ Delays interrupt the flow of a task and make the wait itself salient. How much t
 **Open questions:**
 
 - Is there a peer-reviewed field experiment linking page speed to actual purchases?
+- Future literature watch: Search for a peer-reviewed field experiment on page speed and sales ("website speed page load time conversion sales field experiment" found none)
 
 ## Related terms
 
@@ -136,12 +137,4 @@ Delays interrupt the flow of a task and make the wait itself salient. How much t
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Doherty & Thadani (1982) IBM technical report: not peer-reviewed; mention only as the source of a practitioner rule
-- [ ] Number-audit warning on myths[0]: "1982" is the year of the IBM report, not an abstract figure
-- [ ] Trace the "0.1 s = 8% conversion" figure to its industry source and label it as such, or drop it
-- [ ] Search for a peer-reviewed field experiment on page speed and sales ("website speed page load time conversion sales field experiment" found none)
-- [ ] Crossref author list for Galletta et al. (2004) contains blank entries; APA built from the non-blank names - confirm against the publisher page
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

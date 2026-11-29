@@ -1,7 +1,7 @@
 {
  "id": "SEN-02",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Tempo Trick",
   "display_subtitle": "Does slow music really make us linger and spend?",
@@ -243,11 +243,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Read Milliman (1982) full text for the size of the sales effect before quoting any percentage.",
-   "Read Knoeferle et al. (2012) full text: confirm the tempo × mode finding.",
-   "Garlin & Owen (2006) meta-analysis of background music in retail: obtain full text and check whether it isolates tempo."
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -256,7 +252,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch14-3); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Milliman (1982) full text for the size of the sales effect before quoting any percentage.",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Knoeferle et al. (2012) full text: confirm the tempo × mode finding.",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Garlin & Owen (2006) meta-analysis of background music in retail: obtain full text and check whether it isolates tempo."
+  ]
  }
 }

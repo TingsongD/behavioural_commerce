@@ -119,9 +119,4 @@ We judge others by their behaviour but judge ourselves by our inner thoughts, wh
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check the preregistered replication preprint of Pronin et al. (2002) (PsyArXiv 10.31234/osf.io/gavh9) once peer reviewed
-- [ ] Read Scopelliti et al. (2015) for effect sizes
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

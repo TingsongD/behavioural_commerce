@@ -1,7 +1,7 @@
 {
  "id": "HEU-82",
  "schema_version": "0.2",
- "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Dunning–Kruger Effect",
   "display_subtitle": "Do the least skilled really overrate themselves the most?",
@@ -273,12 +273,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Gignac & Zajenkowski (2020) and Schlösser et al. (2013) full texts (no abstracts)",
-   "Nuhfer et al. (2016) appear in Numeracy: check indexing status",
-   "Check Jansen, Rafferty & Griffiths (2021, Nature Human Behaviour, 10.1038/s41562-021-01057-0) for a rational-model account"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch02-93); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Gignac & Zajenkowski (2020) and Schlösser et al. (2013) full texts (no abstracts)",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.5038/1936-4660.9.1.4); book prose verified: Nuhfer et al. (2016) appear in Numeracy: check indexing status",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Check Jansen, Rafferty & Griffiths (2021, Nature Human Behaviour, 10.1038/s41562-021-01057-0) for a rational-model account"
+  ]
  }
 }

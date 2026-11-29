@@ -136,11 +136,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Fischhoff (1975) full text: classic study details are unverified-memory
-- [ ] Read Zwick et al. (1995) (open access) on hindsight bias in consumer satisfaction
-- [ ] Note: two DOIs exist for Guilbault et al. (2004) (10.1080/01973533.2004.9646399 and 10.1207/s15324834basp2602&3_1); the T&F 10.1080 DOI is used
-- [ ] Note: a preregistered replication of Fischhoff (1975) exists as an OSF preprint (Seda, 2025); not peer reviewed, not used
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

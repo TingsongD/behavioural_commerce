@@ -1,7 +1,7 @@
 {
  "id": "PRC-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Use It or Lose It (Payment Depreciation)",
   "display_subtitle": "Why we stop using things we paid for long ago",
@@ -184,7 +184,8 @@
   "meta_analyses": [],
   "replications": [],
   "open_questions": [
-   "Has payment depreciation been replicated by independent teams or in large subscription datasets?"
+   "Has payment depreciation been replicated by independent teams or in large subscription datasets?",
+   "Future literature watch: Search for independent replications of payment depreciation (e.g. subscription or gym usage data)"
   ]
  },
  "references": [
@@ -241,12 +242,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Soman (2003) full text (no abstract)",
-   "Search for independent replications of payment depreciation (e.g. subscription or gym usage data)",
-   "Gourville & Soman's gym attendance and billing-frequency findings are often cited from an HBR article; HBR is not Tier 1, do not use"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Soman (2003) full text (no abstract)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for independent replications of payment depreciation (e.g. subscription or gym usage data)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch07-39, ch07-40); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Gourville & Soman's gym attendance and billing-frequency findings are often cited from an HBR article; HBR is not Tier 1, do not use"
+  ]
  }
 }

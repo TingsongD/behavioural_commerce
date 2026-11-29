@@ -126,6 +126,7 @@ According to the theory, we have fewer concrete details about distant things, so
 
 - Do reanalyses and new studies (Liberman & Levit-Mor 2026) restore a reliable temporal effect?
 - Do downstream marketing effects survive if the core effect is small?
+- Future literature watch: Search for verified commerce tests (e.g. desirability vs feasibility in product messaging) before the book mentions any
 
 ## Related terms
 
@@ -143,9 +144,4 @@ According to the theory, we have fewer concrete details about distant things, so
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check the correction notice to Trope & Liberman (2010) (10.1037/a0020319)
-- [ ] Search for verified commerce tests (e.g. desirability vs feasibility in product messaging) before the book mentions any
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

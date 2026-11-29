@@ -152,10 +152,4 @@ Loewenstein argued that curiosity is a kind of deprivation: once we notice that 
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] No meta-analysis of curiosity/information-gap effects found; search again (e.g. 'curiosity information seeking meta-analysis')
-- [ ] Read Kang et al. (2009) for sample sizes before quoting any figure
-- [ ] No field study of curiosity marketing verified; check whether any exist before claiming real-world sales effects
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

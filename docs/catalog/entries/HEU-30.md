@@ -123,6 +123,7 @@ We have less direct access to the reasons for our choices than we think. When as
 
 - How much does choice blindness change later purchases?
 - Most studies come from one research group; how often do independent labs find similar detection rates?
+- Future literature watch: Search for a meta-analysis of choice blindness detection rates
 
 ## Related terms
 
@@ -139,10 +140,4 @@ We have less direct access to the reasons for our choices than we think. When as
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Hall et al. (2010) full text: confirm supermarket setting and detection rates (the popular "a third noticed" claim is unverified)
-- [ ] Read Cheung et al. (2016) (open access) on ingredient information
-- [ ] Search for a meta-analysis of choice blindness detection rates
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

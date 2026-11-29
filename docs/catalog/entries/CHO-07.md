@@ -151,9 +151,4 @@ Looking at options takes effort, so people examine the top of a list first and o
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Miller & Krosnick (1998) has no usable abstract; read before quoting its ballot-order magnitudes
-- [ ] Dayan & Bar-Hillel (2011): check whether 'up to twice as popular' refers to the real-restaurant study or the lab study
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

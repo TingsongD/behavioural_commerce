@@ -88,7 +88,7 @@ Knutson & Genevsky (2018) propose that affective components of choice, such as n
 ## Myths and misconceptions
 
 - **Myth:** Seeing a brain region "light up" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire).  
-  **Reality:** This is reverse inference: most regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). Predicting behaviour from activity is a different, more defensible use. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004) ⚠️ *(unverified, not for publication)*
+  **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004)
 - **Myth:** Brain scans can tell you which product will be a hit.  
   **Reality:** Evidence comes from a handful of small studies; neural signals added predictive power in some cases, not certainty. [doi:10.1177/0963721417737877](https://doi.org/10.1177/0963721417737877) *(editorial)*
 
@@ -126,6 +126,7 @@ Knutson & Genevsky (2018) propose that affective components of choice, such as n
 
 - How reliable are neuroforecasts across independent labs and products?
 - Is the added value worth the cost compared with large online surveys?
+- Future literature watch: Search for a meta-analysis of neuroforecasting accuracy (none found; review by Yao & Wang 2024 in Journal of Consumer Behaviour seen but not checked)
 
 ## Related terms
 
@@ -143,11 +144,4 @@ Knutson & Genevsky (2018) propose that affective components of choice, such as n
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
-- [ ] Sample sizes in Berns & Moore (2012) and Falk et al. (2012) are small: confirm from full text before quoting
-- [ ] Search for a meta-analysis of neuroforecasting accuracy (none found; review by Yao & Wang 2024 in Journal of Consumer Behaviour seen but not checked)
-- [ ] Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

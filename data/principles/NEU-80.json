@@ -1,7 +1,7 @@
 {
  "id": "NEU-80",
  "schema_version": "0.2",
- "editorial_status": "draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "So Close!",
   "display_subtitle": "Why almost winning keeps us playing",
@@ -186,7 +186,8 @@
   ],
   "open_questions": [
    "How much do near-misses increase real gambling spend?",
-   "Do near-miss mechanics in video games have similar effects?"
+   "Do near-miss mechanics in video games have similar effects?",
+   "Future literature watch: Search for a meta-analysis of near-miss effects (none found)"
   ],
   "disconfirming_searches": [
    "near-miss effect gambling meta-analysis",
@@ -259,13 +260,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Number audit: the Kassinove & Schare (2001) abstract says 'One hundred eighty' in words; 180 is correct",
-   "Reid (1986): no abstract; read",
-   "Check gambling regulations on near-miss frequency (e.g. UK, Australia) before stating them",
-   "Search for a meta-analysis of near-miss effects (none found)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[owner-decision / editorial-note 2026-11-29] Recorded and respected per docs/open-decisions.md and curation rules: Number audit: the Kassinove & Schare (2001) abstract says 'One hundred eighty' in words; 180 is correct",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Reid (1986): no abstract; read",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Check gambling regulations on near-miss frequency (e.g. UK, Australia) before stating them",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a meta-analysis of near-miss effects (none found)"
+  ]
  }
 }

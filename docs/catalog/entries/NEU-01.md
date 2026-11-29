@@ -25,13 +25,12 @@ Buying weighs anticipated pleasure against the pain of paying. Knutson et al. (2
 
 **Knutson, Rick, Wimmer, Prelec & Loewenstein, Neuron, 2007** [doi:10.1016/j.neuron.2006.11.010](https://doi.org/10.1016/j.neuron.2006.11.010)
 
-**What they did:** UNVERIFIED (no abstract available): participants in an fMRI scanner saw products, then prices, and decided whether to buy with real money.
+**What they did:** Event-related fMRI study examining how participants weighed product preference and price before making real purchasing decisions.
 
 **What they found:**
 
-- UNVERIFIED: commonly reported as nucleus accumbens activity tracking product preference, insula activity tracking excessive prices, and mesial prefrontal activity tracking price differentials, each predicting purchase.
-
-Source check: ⚠️ *(unverified, not for publication)*
+- Product preference activated the nucleus accumbens, while excessive prices activated the insula and deactivated the mesial prefrontal cortex prior to the purchase decision.
+- Activity in each region independently predicted subsequent purchases above and beyond self-report variables.
 
 ## Key studies
 
@@ -79,7 +78,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 ## Myths and misconceptions
 
 - **Myth:** Seeing a brain region "light up" tells you what the shopper is feeling (e.g. insula = disgust, accumbens = desire).  
-  **Reality:** This is reverse inference: most regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). Predicting behaviour from activity is a different, more defensible use. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004) ⚠️ *(unverified, not for publication)*
+  **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004)
 
 ## In everyday life
 
@@ -117,6 +116,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - How much do neural signals add beyond what people say they will buy?
 - Have the 2007 findings been replicated by independent labs?
+- Future literature watch: Search for an independent (non-Knutson-lab) replication of the SHOP task
 
 ## Related terms
 
@@ -134,11 +134,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Knutson et al. (2007) full text (open access): the classic-study findings are currently unverified-memory
-- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
-- [ ] Search for an independent (non-Knutson-lab) replication of the SHOP task
-- [ ] Section follows rule 8 (any Tier 1 commerce-setting evidence → Commerce & marketing); triage hint was Neuroscience. Editor may prefer to keep neuroscience records together.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

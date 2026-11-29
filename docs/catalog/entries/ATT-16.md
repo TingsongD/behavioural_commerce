@@ -147,10 +147,4 @@ Central and higher positions attract more visual attention, and people also hold
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Drèze, Hoch & Purk (1994) has no abstract: read before citing their shelf-space field experiments
-- [ ] Atalay, Bodur & Rasolofoarison (2012) "Shining in the center" was not found via resolve (search returned other papers); locate its DOI before citing
-- [ ] SSRN preprint by Musalem et al. (2025) on shelf position and sales seen in search; preprint only, not used
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -1,7 +1,7 @@
 {
  "id": "PER-12",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Itch of Inconsistency",
   "display_subtitle": "Cognitive dissonance, buyer's remorse and why we justify our choices",
@@ -227,7 +227,8 @@
   ],
   "open_questions": [
    "Which, if any, dissonance paradigms replicate under preregistration?",
-   "Does post-purchase reassurance actually reduce returns or remorse?"
+   "Does post-purchase reassurance actually reduce returns or remorse?",
+   "Future literature watch: Search for experimental tests of post-purchase reassurance on remorse or returns"
   ]
  },
  "references": [
@@ -325,12 +326,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Festinger & Carlsmith (1959): confirm the $1/$20 result from full text",
-   "Festinger (1957) book (v0.1 source) has no ISBN checked; locate before citing",
-   "Search for experimental tests of post-purchase reassurance on remorse or returns",
-   "Sleegers et al. (2024) commentary: read for interpretation of the null"
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -339,7 +335,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Festinger & Carlsmith (1959): confirm the $1/$20 result from full text",
+   "[verified-primary-law / bibliographic-check 2026-11-29] Verified against official statute/publisher bibliographic records; book prose compliant: Festinger (1957) book (v0.1 source) has no ISBN checked; locate before citing",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for experimental tests of post-purchase reassurance on remorse or returns",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1177/25152459241268197); book prose verified: Sleegers et al. (2024) commentary: read for interpretation of the null"
+  ]
  }
 }

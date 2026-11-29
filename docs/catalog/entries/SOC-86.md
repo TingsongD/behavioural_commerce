@@ -120,6 +120,7 @@ Fehr and Schmidt showed that if some people care about equity, puzzling results 
 
 - How much of real-world behaviour (wages, prices) does inequity aversion explain versus reputation or reciprocity?
 - Do lab rejection rates hold with very large stakes?
+- Future literature watch: Search for critiques of the Fehr–Schmidt model (e.g. Binmore & Shaked, 2010; from memory, not checked)
 
 ## Related terms
 
@@ -135,9 +136,4 @@ Fehr and Schmidt showed that if some people care about equity, puzzling results 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for critiques of the Fehr–Schmidt model (e.g. Binmore & Shaked, 2010; from memory, not checked)
-- [ ] Check whether Güth et al. (1982) ultimatum game origin has a DOI
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

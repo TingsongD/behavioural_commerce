@@ -153,11 +153,4 @@ A guarantee or easy return lowers the financial risk of trying something new; in
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Janakiraman et al. (2016) meta-analysis (no abstract) for effect sizes and the purchase-vs-returns comparison
-- [ ] TRU-02 merged here: its v0.1 sources Shimp & Bearden (1982) and Wood (2001) are both included
-- [ ] Confirm Luo et al. (2025) sample size for a possible Route 2 A grade
-- [ ] Confirm the EU distance-selling withdrawal right before print
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

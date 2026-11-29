@@ -54,13 +54,13 @@ People learn from experience and culture that 'treat' foods tend to be rich and 
 - **Finding:** Parents who believe tasty food is unhealthy were more likely to use extrinsic rewards to get children to eat healthily, which backfired: rewards increased children's unhealthy food consumption and, in turn, body mass index.
 - **Why it matters:** The belief has consequences beyond our own plate.
 
-### The French exception ⚠️ *(unverified, not for publication)*
+### The French exception
 
 **Werle, Trendel & Ardito, Food Quality and Preference, 2013** [doi:10.1016/j.foodqual.2012.07.007](https://doi.org/10.1016/j.foodqual.2012.07.007)
 
 - **Setting:** French consumers
-- **Design:** Experiment (abstract unavailable)
-- **Finding:** UNVERIFIED (no abstract). The title reports a 'healthy = tasty' intuition among French consumers, the reverse of the US finding.
+- **Design:** Two studies (implicit associations and lab taste test) with French consumers
+- **Finding:** French consumers implicitly linked healthy food with tastiness (the reverse of US findings), and rated a neutral food labelled healthy as tastier, more pleasurable, and higher quality than when labelled unhealthy.
 - **Why it matters:** Suggests the belief is cultural, not built in.
 
 ### Dutch families on a budget
@@ -134,6 +134,7 @@ People learn from experience and culture that 'treat' foods tend to be rich and 
 
 - Is the intuition mainly American, or does it appear widely once measured implicitly?
 - Does it respond to changing food environments, as the ecological view suggests?
+- Future literature watch: Search for a meta-analysis or multi-site test of the intuition (none found with 'unhealthy = tasty intuition meta-analysis')
 
 ## Related terms
 
@@ -152,10 +153,4 @@ People learn from experience and culture that 'treat' foods tend to be rich and 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Werle, Trendel & Ardito (2013) full text (no abstract): confirm the reversed French intuition
-- [ ] Read Haasova & Florack (2019) full text (no abstract) for the ecological account cited in why_it_happens
-- [ ] Search for a meta-analysis or multi-site test of the intuition (none found with 'unhealthy = tasty intuition meta-analysis')
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -142,10 +142,4 @@ Status is relative: it depends on who's above and below you. Adding a lower tier
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Arbore & Estes (2013, grocery), Viswanathan et al. (2022, status effect in a multi-tier programme) and Belli et al. (2022, meta-analysis) have no abstract: read (two are open access) and add findings
-- [ ] Chen et al. (2026) Journal of Retailing has no volume/pages yet in Crossref; update the reference when assigned
-- [ ] Read Wagner et al. (2009) for the field study's industry and effect size
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

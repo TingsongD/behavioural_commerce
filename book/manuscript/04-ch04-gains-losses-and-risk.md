@@ -412,6 +412,8 @@ Daniel Kahneman and Amos Tversky, Econometrica, 1979[^ch04-1]. Asked people to c
 
 **Choice vs. price vs. happiness.** Schneider & Shor, Journal of Behavioral Decision Making, 2017[^ch04-29]. Common-ratio choices elicited by choice, pricing and happiness ratings. The Allais pattern was the most common choice, but modal prices maximised expected value, and none of the 158 respondents showed the pattern in all three tasks. *Why it matters:* Shows the effect is task-dependent.
 
+**19-country replication.** Ruggeri et al., Nature Human Behaviour, 2020[^ch04-30]. Replication of Kahneman & Tversky's (1979) prospect-theory items. Across 4,098 participants in 19 countries and 13 languages, 94% of Kahneman & Tversky's (1979) item contrasts and twelve of 13 theoretical contrasts replicated, with some attenuation in effect sizes.
+
 ### By the numbers
 
 - A re-analysis of 14,909 observations found the common-ratio effect depends systematically on experimental design[^ch04-28]
@@ -474,21 +476,21 @@ Daniel Kahneman and Amos Tversky, Econometrica, 1979[^ch04-1]. Developed prospec
 
 ### What the research shows
 
-**Insurance deductibles.** Barseghyan, Molinari, O'Donoghue & Teitelbaum, American Economic Review, 2013[^ch04-30]. Structural model estimated on real deductible choices. Probability distortions, especially substantial overweighting of small probabilities, play an important role in explaining aversion to risk in deductible choices, and loss aversion or disappointment aversion alone cannot explain them. *Why it matters:* Shows probability weighting in real purchase decisions.
+**Insurance deductibles.** Barseghyan, Molinari, O'Donoghue & Teitelbaum, American Economic Review, 2013[^ch04-31]. Structural model estimated on real deductible choices. Probability distortions, especially substantial overweighting of small probabilities, play an important role in explaining aversion to risk in deductible choices, and loss aversion or disappointment aversion alone cannot explain them. *Why it matters:* Shows probability weighting in real purchase decisions.
 
-**Annual Review.** Fehr-Duda & Epper, Annual Review of Economics, 2012[^ch04-31]. Review. A large body of evidence shows risk preferences depend nonlinearly on probabilities, and this appears in financial, insurance and betting markets (e.g. the long-shot bias, buying small-scale insurance at exorbitant prices). *Why it matters:* Links the lab finding to real markets.
+**Annual Review.** Fehr-Duda & Epper, Annual Review of Economics, 2012[^ch04-32]. Review. A large body of evidence shows risk preferences depend nonlinearly on probabilities, and this appears in financial, insurance and betting markets (e.g. the long-shot bias, buying small-scale insurance at exorbitant prices). *Why it matters:* Links the lab finding to real markets.
 
 ### It works best when
 
-- Small probabilities (substantial overweighting in insurance choices)[^ch04-30]
+- Small probabilities (substantial overweighting in insurance choices)[^ch04-31]
 
 ### It weakens or disappears when
 
-- Insensitivity to changes in probability was only mild in insurance data[^ch04-30]
+- Insensitivity to changes in probability was only mild in insurance data[^ch04-31]
 
 ### Myth vs. reality
 
-- **Myth:** People who buy low-deductible insurance are just very risk averse. **Reality:** Insurance data suggest overweighting of small probabilities plays an important role.[^ch04-30]
+- **Myth:** People who buy low-deductible insurance are just very risk averse. **Reality:** Insurance data suggest overweighting of small probabilities plays an important role.[^ch04-31]
 
 ### Where you'll see it
 
@@ -531,37 +533,39 @@ A framing effect happens when two descriptions that mean exactly the same thing 
 
 ### Why it happens
 
-Tversky and Kahneman attribute framing to the psychological principles that govern how decision problems, probabilities and outcomes are perceived, comparing it to how changing perspective changes the appearance of an object.[^ch04-32]
+Tversky and Kahneman attribute framing to the psychological principles that govern how decision problems, probabilities and outcomes are perceived, comparing it to how changing perspective changes the appearance of an object.[^ch04-33]
 
 ### The classic study
 
-Amos Tversky and Daniel Kahneman, Science, 1981[^ch04-32]. Presented the same decision problems (about money and about human lives) in different frames.
+Amos Tversky and Daniel Kahneman, Science, 1981[^ch04-33]. Presented the same decision problems (about money and about human lives) in different frames.
 
 - Reframing the same problem produced predictable reversals of preference, for hypothetical and real monetary outcomes and for questions about lives.
 
 ### What the research shows
 
-**Lean vs fat beef.** Levin & Gaeth, Journal of Consumer Research, 1988[^ch04-33]. Experiment with '75% lean' vs '25% fat' labels, before and after tasting. Beef labelled '75% lean' was rated more favourably than beef labelled '25% fat', but the effect shrank once people actually tasted it. *Why it matters:* The textbook commerce example, with a built-in limit: experience dilutes framing.
+**Lean vs fat beef.** Levin & Gaeth, Journal of Consumer Research, 1988[^ch04-34]. Experiment with '75% lean' vs '25% fat' labels, before and after tasting. Beef labelled '75% lean' was rated more favourably than beef labelled '25% fat', but the effect shrank once people actually tasted it. *Why it matters:* The textbook commerce example, with a built-in limit: experience dilutes framing.
 
-**Food framing meta-analysis.** Dolgopolova, Li, Pirhonen & Roosen, Bio-based and Applied Economics, 2022[^ch04-34]. Meta-analysis of attribute-framing studies. Gain-framed attributes had a larger effect on attitudes than loss-framed ones, but for purchase intentions the effect size was close to zero and not significant. *Why it matters:* Framing changes how much people like a product more reliably than whether they intend to buy it.
+**Food framing meta-analysis.** Dolgopolova, Li, Pirhonen & Roosen, Bio-based and Applied Economics, 2022[^ch04-35]. Meta-analysis of attribute-framing studies. Gain-framed attributes had a larger effect on attitudes than loss-framed ones, but for purchase intentions the effect size was close to zero and not significant. *Why it matters:* Framing changes how much people like a product more reliably than whether they intend to buy it.
+
+**Many Labs.** Klein et al., Social Psychology, 2014[^ch04-36]. Multi-lab replication of 13 classic and contemporary effects. Across 36 independent samples (N = 6,344), Tversky & Kahneman's (1981) gain-versus-loss framing problem was among the 10 of 13 effects that replicated consistently.
 
 ### By the numbers
 
-- Beef labelled '75% lean' was rated more favourably than the same beef labelled '25% fat'[^ch04-33]
+- Beef labelled '75% lean' was rated more favourably than the same beef labelled '25% fat'[^ch04-34]
 
 ### It works best when
 
-- Before people have direct experience of the product[^ch04-33]
-- When attitudes are measured rather than intentions[^ch04-34]
+- Before people have direct experience of the product[^ch04-34]
+- When attitudes are measured rather than intentions[^ch04-35]
 
 ### It weakens or disappears when
 
-- After tasting or using the product[^ch04-33]
-- For purchase intentions (effect close to zero in a food meta-analysis)[^ch04-34]
+- After tasting or using the product[^ch04-34]
+- For purchase intentions (effect close to zero in a food meta-analysis)[^ch04-35]
 
 ### Myth vs. reality
 
-- **Myth:** Clever framing reliably boosts sales. **Reality:** In food studies, attribute framing changed attitudes but its effect on purchase intentions was close to zero.[^ch04-34]
+- **Myth:** Clever framing reliably boosts sales. **Reality:** In food studies, attribute framing changed attitudes but its effect on purchase intentions was close to zero.[^ch04-35]
 
 ### Where you'll see it
 
@@ -600,43 +604,43 @@ A message can stress the benefits of doing something ('exercise and you'll feel 
 
 ### Why it happens
 
-Rothman and Salovey proposed that loss frames should work better when a behaviour feels risky (such as screening that might find illness) and gain frames when it feels safe (prevention).[^ch04-35]
+Rothman and Salovey proposed that loss frames should work better when a behaviour feels risky (such as screening that might find illness) and gain frames when it feels safe (prevention).[^ch04-37]
 
 ### The classic study
 
-Alexander Rothman and Peter Salovey, Psychological Bulletin, 1997[^ch04-35]. Reviewed research on framed health messages and proposed a theory of when gains or losses should work better.
+Alexander Rothman and Peter Salovey, Psychological Bulletin, 1997[^ch04-37]. Reviewed research on framed health messages and proposed a theory of when gains or losses should work better.
 
 - Empirical findings on loss-framed messages were inconsistent.
 - Effectiveness was proposed to depend on whether the behaviour detects illness or affirms health.
 
 ### What the research shows
 
-**Prevention messages.** O'Keefe & Jensen, Journal of Health Communication, 2007[^ch04-36]. Meta-analysis of 93 studies (N = 21,656). Gain frames were statistically more persuasive but the difference was tiny (r = .03) and driven by dental hygiene; no differences for safer sex, skin cancer prevention or diet. *Why it matters:* A gain-frame advantage that barely exists.
+**Prevention messages.** O'Keefe & Jensen, Journal of Health Communication, 2007[^ch04-38]. Meta-analysis of 93 studies (N = 21,656). Gain frames were statistically more persuasive but the difference was tiny (r = .03) and driven by dental hygiene; no differences for safer sex, skin cancer prevention or diet. *Why it matters:* A gain-frame advantage that barely exists.
 
-**Detection messages.** O'Keefe & Jensen, Journal of Communication, 2009[^ch04-37]. Meta-analysis of 53 studies (N = 9,145). Loss frames were only slightly more persuasive (r = −.04), with an advantage only for breast cancer detection. *Why it matters:* Loss frames are not a magic bullet for screening either.
+**Detection messages.** O'Keefe & Jensen, Journal of Communication, 2009[^ch04-39]. Meta-analysis of 53 studies (N = 9,145). Loss frames were only slightly more persuasive (r = −.04), with an advantage only for breast cancer detection. *Why it matters:* Loss frames are not a magic bullet for screening either.
 
-**Behaviour, not just attitudes.** Gallagher & Updegraff, Annals of Behavioral Medicine, 2012[^ch04-38]. Meta-analysis of 189 effect sizes from 94 studies. Gain frames were more likely to encourage prevention behaviours (r = 0.083), but there was no framing effect on attitudes or intentions, nor for detection. *Why it matters:* The clearest support for a small gain-frame benefit on actual prevention behaviour.
+**Behaviour, not just attitudes.** Gallagher & Updegraff, Annals of Behavioral Medicine, 2012[^ch04-40]. Meta-analysis of 189 effect sizes from 94 studies. Gain frames were more likely to encourage prevention behaviours (r = 0.075 per the 2013 erratum; originally printed as 0.083), with no framing effect on attitudes, intentions, or detection. *Why it matters:* The clearest support for a small gain-frame benefit on actual prevention behaviour.
 
 ### By the numbers
 
-- Across 93 studies (N = 21,656), gain frames beat loss frames for prevention by a tiny margin (r = .03)[^ch04-36]
-- Across 53 studies, loss frames beat gain frames for detection only slightly (r = −.04)[^ch04-37]
-- For actual prevention behaviour, gain frames had a small advantage (r = 0.083)[^ch04-38]
+- Across 93 studies (N = 21,656), gain frames beat loss frames for prevention by a tiny margin (r = .03)[^ch04-38]
+- Across 53 studies, loss frames beat gain frames for detection only slightly (r = −.04)[^ch04-39]
+- For actual prevention behaviour, gain frames had a small advantage (r = 0.075 per published erratum; originally 0.083)[^ch04-40]
 
 ### It works best when
 
-- Prevention behaviours measured as behaviour (gain frames)[^ch04-38]
-- Dental hygiene messages (gain frames)[^ch04-36]
-- Breast cancer detection (loss frames)[^ch04-37]
+- Prevention behaviours measured as behaviour (gain frames)[^ch04-40]
+- Dental hygiene messages (gain frames)[^ch04-38]
+- Breast cancer detection (loss frames)[^ch04-39]
 
 ### It weakens or disappears when
 
-- Attitudes and intentions show no framing difference[^ch04-38]
-- Most other prevention and detection topics show no significant difference[^ch04-36][^ch04-37]
+- Attitudes and intentions show no framing difference[^ch04-40]
+- Most other prevention and detection topics show no significant difference[^ch04-38][^ch04-39]
 
 ### Myth vs. reality
 
-- **Myth:** Loss-framed messages are more persuasive because losses loom larger. **Reality:** Meta-analyses find tiny differences: a slight gain-frame edge for prevention (r = .03) and a slight loss-frame edge for detection (r = −.04).[^ch04-36][^ch04-37]
+- **Myth:** Loss-framed messages are more persuasive because losses loom larger. **Reality:** Meta-analyses find tiny differences: a slight gain-frame edge for prevention (r = .03) and a slight loss-frame edge for detection (r = −.04).[^ch04-38][^ch04-39]
 
 ### Where you'll see it
 
@@ -670,11 +674,11 @@ Zero-risk bias is a preference for eliminating a risk completely, even when redu
 
 ### Why it happens
 
-People find uncertainty uncomfortable and tend to overweight the value of certainty, so a zero-risk option feels uniquely attractive even when it leads to a worse overall outcome.[^ch04-39]
+People find uncertainty uncomfortable and tend to overweight the value of certainty, so a zero-risk option feels uniquely attractive even when it leads to a worse overall outcome.[^ch04-41]
 
 ### The classic study
 
-W. Kip Viscusi, Wesley Magat and Joel Huber, RAND Journal of Economics, 1987[^ch04-40]. Asked over 1,500 consumers what they would pay to reduce health risks from using an insecticide and a toilet bowl cleaner.
+W. Kip Viscusi, Wesley Magat and Joel Huber, RAND Journal of Economics, 1987[^ch04-42]. Asked over 1,500 consumers what they would pay to reduce health risks from using an insecticide and a toilet bowl cleaner.
 
 - Consumers showed a certainty premium for totally eliminating one risk.
 - There was no strong evidence of additional certainty premiums for eliminating multiple risks.
@@ -682,27 +686,27 @@ W. Kip Viscusi, Wesley Magat and Joel Huber, RAND Journal of Economics, 1987[^ch
 
 ### What the research shows
 
-**Measuring the bias.** Schneider, Streicher, Lermer, Sachs & Frey, Zeitschrift für Psychologie, 2017[^ch04-39]. Four studies comparing task formats, decision types and domains. The zero-risk bias was persistent across methods but highly sensitive to context: more common in abstract than concrete tasks, uncorrelated across domains, and dependent on whether the zero-risk option seemed appropriate. *Why it matters:* The bias is real but depends on the situation.
+**Measuring the bias.** Schneider, Streicher, Lermer, Sachs & Frey, Zeitschrift für Psychologie, 2017[^ch04-41]. Four studies comparing task formats, decision types and domains. The zero-risk bias was persistent across methods but highly sensitive to context: more common in abstract than concrete tasks, uncorrelated across domains, and dependent on whether the zero-risk option seemed appropriate. *Why it matters:* The bias is real but depends on the situation.
 
-**Hazardous waste.** Baron, Gowda & Kunreuther, Risk Analysis, 1993[^ch04-41]. Mailed questionnaire with simplified cases. Most respondents cared more about polluters paying than about deterrence or future benefit, even to the extent of wanting 'harmless' waste sites cleaned up. *Why it matters:* Shows a pull toward eliminating risks that hardly matter.
+**Hazardous waste.** Baron, Gowda & Kunreuther, Risk Analysis, 1993[^ch04-43]. Mailed questionnaire with simplified cases. Most respondents cared more about polluters paying than about deterrence or future benefit, even to the extent of wanting 'harmless' waste sites cleaned up. *Why it matters:* Shows a pull toward eliminating risks that hardly matter.
 
 ### By the numbers
 
-- Over 1,500 consumers showed a certainty premium for eliminating a product risk entirely[^ch04-40]
+- Over 1,500 consumers showed a certainty premium for eliminating a product risk entirely[^ch04-42]
 
 ### It works best when
 
-- Abstract rather than concrete tasks[^ch04-39]
-- Eliminating a single risk completely[^ch04-40]
+- Abstract rather than concrete tasks[^ch04-41]
+- Eliminating a single risk completely[^ch04-42]
 
 ### It weakens or disappears when
 
-- Eliminating multiple risks (no strong extra premium)[^ch04-40]
-- When the zero-risk option seems inappropriate for the decision[^ch04-39]
+- Eliminating multiple risks (no strong extra premium)[^ch04-42]
+- When the zero-risk option seems inappropriate for the decision[^ch04-41]
 
 ### Myth vs. reality
 
-- **Myth:** Zero-risk bias is a stable personality trait. **Reality:** Choices of zero-risk options did not correlate across tasks, suggesting strong effects of decision domain.[^ch04-39]
+- **Myth:** Zero-risk bias is a stable personality trait. **Reality:** Choices of zero-risk options did not correlate across tasks, suggesting strong effects of decision domain.[^ch04-41]
 
 ### Where you'll see it
 
@@ -739,35 +743,35 @@ Ambiguity aversion is our dislike of not knowing the odds. People prefer a bet w
 
 ### Why it happens
 
-Ellsberg distinguished uncertainties that are not risks. In consumer settings, Lenkovskaya and Sweldens argue numerical cognition explains much of the bias: the midpoint of a range feels closer to its upper bound, so precise values look better than ranges with the same average.[^ch04-42][^ch04-43]
+Ellsberg distinguished uncertainties that are not risks. In consumer settings, Lenkovskaya and Sweldens argue numerical cognition explains much of the bias: the midpoint of a range feels closer to its upper bound, so precise values look better than ranges with the same average.[^ch04-44][^ch04-45]
 
 ### What the research shows
 
-**Established brands.** Muthukrishnan, Wathieu & Xu, Management Science, 2009[^ch04-44]. Five experiments. Ambiguity aversion correlated with preferring established (even dominated) brands, and making ambiguity salient increased that preference. *Why it matters:* Explains part of the pull of big brands.
+**Established brands.** Muthukrishnan, Wathieu & Xu, Management Science, 2009[^ch04-46]. Five experiments. Ambiguity aversion correlated with preferring established (even dominated) brands, and making ambiguity salient increased that preference. *Why it matters:* Explains part of the pull of big brands.
 
-**Household portfolios.** Dimmock, Kouwenberg, Mitchell & Peijnenburg, Journal of Financial Economics, 2016[^ch04-45]. Ellsberg-urn questions linked to real portfolios. Ambiguity aversion was associated with lower stock market participation, smaller stock shares, less foreign stock, more own-company stock, and selling stocks in the financial crisis. *Why it matters:* Links a lab measure to real financial decisions.
+**Household portfolios.** Dimmock, Kouwenberg, Mitchell & Peijnenburg, Journal of Financial Economics, 2016[^ch04-47]. Ellsberg-urn questions linked to real portfolios. Ambiguity aversion was associated with lower stock market participation, smaller stock shares, less foreign stock, more own-company stock, and selling stocks in the financial crisis. *Why it matters:* Links a lab measure to real financial decisions.
 
-**Ranges vs precise numbers.** Lenkovskaya & Sweldens, Journal of Consumer Research, 2025[^ch04-43]. 34 experiments (N = 10,634). Ambiguity aversion toward ranges is explained by number-line compression and left-digit effects, and should decrease around larger numbers. *Why it matters:* Directly relevant to 'from £X' and 'save up to' pricing.
+**Ranges vs precise numbers.** Lenkovskaya & Sweldens, Journal of Consumer Research, 2025[^ch04-45]. 34 experiments (N = 10,634). Ambiguity aversion toward ranges is explained by number-line compression and left-digit effects, and should decrease around larger numbers. *Why it matters:* Directly relevant to 'from £X' and 'save up to' pricing.
 
-**Learning about the paradox.** Jia, Furlong, Gao, Santos & Levy, PLOS ONE, 2020[^ch04-46]. Intervention experiment. Learning about the Ellsberg paradox reduced, but did not abolish, ambiguity aversion. *Why it matters:* Knowing about the bias helps, a bit.
+**Learning about the paradox.** Jia, Furlong, Gao, Santos & Levy, PLOS ONE, 2020[^ch04-48]. Intervention experiment. Learning about the Ellsberg paradox reduced, but did not abolish, ambiguity aversion. *Why it matters:* Knowing about the bias helps, a bit.
 
 ### By the numbers
 
-- 34 experiments with 10,634 people tie ambiguity aversion to how we perceive numbers[^ch04-43]
+- 34 experiments with 10,634 people tie ambiguity aversion to how we perceive numbers[^ch04-45]
 
 ### It works best when
 
-- Ambiguity is made salient, or people expect others to evaluate their choices[^ch04-44]
-- Ranges at lower numbers (compression of the mental number line)[^ch04-43]
+- Ambiguity is made salient, or people expect others to evaluate their choices[^ch04-46]
+- Ranges at lower numbers (compression of the mental number line)[^ch04-45]
 
 ### It weakens or disappears when
 
-- After learning about the Ellsberg paradox[^ch04-46]
-- Around greater numbers[^ch04-43]
+- After learning about the Ellsberg paradox[^ch04-48]
+- Around greater numbers[^ch04-45]
 
 ### Myth vs. reality
 
-- **Myth:** Explaining the bias makes it go away. **Reality:** Learning about the Ellsberg paradox reduced but did not abolish ambiguity aversion.[^ch04-46]
+- **Myth:** Explaining the bias makes it go away. **Reality:** Learning about the Ellsberg paradox reduced but did not abolish ambiguity aversion.[^ch04-48]
 
 ### Where you'll see it
 
@@ -805,42 +809,42 @@ Regret aversion is the tendency to make choices that protect us from future regr
 
 ### Why it happens
 
-Regret is a negative, cognitively based emotion we feel when we imagine our situation would have been better had we chosen differently. Its anticipation depends heavily on whether we expect to find out how the rejected option turned out.[^ch04-47]
+Regret is a negative, cognitively based emotion we feel when we imagine our situation would have been better had we chosen differently. Its anticipation depends heavily on whether we expect to find out how the rejected option turned out.[^ch04-49]
 
 ### The classic study
 
-Itamar Simonson, Journal of Consumer Research, 1992[^ch04-48]. Three studies asking consumers to anticipate how they'd feel if they made the wrong decision.
+Itamar Simonson, Journal of Consumer Research, 1992[^ch04-50]. Three studies asking consumers to anticipate how they'd feel if they made the wrong decision.
 
 - Anticipating regret made consumers more likely to buy an item on sale now rather than wait for a better sale.
 - It also made them more likely to prefer a higher-priced, well-known brand over a cheaper, lesser-known one.
 
 ### What the research shows
 
-**Coupon expiry dates.** Inman & McAlister, Journal of Marketing Research, 1994[^ch04-49]. Redemption model with an expiration effect. Consistent with regret theory, redemptions showed a second peak just before the expiration date. *Why it matters:* Field data on regret-driven shopping.
+**Coupon expiry dates.** Inman & McAlister, Journal of Marketing Research, 1994[^ch04-51]. Redemption model with an expiration effect. Consistent with regret theory, redemptions showed a second peak just before the expiration date. *Why it matters:* Field data on regret-driven shopping.
 
-**Health behaviour meta-analysis.** Brewer, DeFrank & Gilkey, Health Psychology, 2016[^ch04-50]. Meta-analysis of 81 studies (n = 45,618). Anticipated regret was associated with intentions (r = .50) and behaviour (r = .29); inaction regret predicted stronger intentions and behaviour. *Why it matters:* Regret is one of the strongest emotional predictors of behaviour.
+**Health behaviour meta-analysis.** Brewer, DeFrank & Gilkey, Health Psychology, 2016[^ch04-52]. Meta-analysis of 81 studies (n = 45,618). Anticipated regret was associated with intentions (r = .50) and behaviour (r = .29); inaction regret predicted stronger intentions and behaviour. *Why it matters:* Regret is one of the strongest emotional predictors of behaviour.
 
-**Intervention meta-analysis.** Ellis et al., Annals of Behavioral Medicine, 2018[^ch04-51]. Meta-analysis of 133 effect sizes from 37 publications (N = 72,020). Interventions targeting anticipated regret and affect changed behaviour (d = 0.29) immediately afterwards, but effects on intentions and regret did not last to follow-up. *Why it matters:* Prompting regret works in experiments, but effects may be short-lived.
+**Intervention meta-analysis.** Ellis et al., Annals of Behavioral Medicine, 2018[^ch04-53]. Meta-analysis of 133 effect sizes from 37 publications (N = 72,020). Interventions targeting anticipated regret and affect changed behaviour (d = 0.29) immediately afterwards, but effects on intentions and regret did not last to follow-up. *Why it matters:* Prompting regret works in experiments, but effects may be short-lived.
 
-**Expected feedback.** Marcel Zeelenberg, Journal of Behavioral Decision Making, 1999[^ch04-47]. Review of studies. Whether people expect to learn the outcome of the rejected option strongly influences choices, and anticipated regret can promote risk-averse or risk-seeking choices. *Why it matters:* Regret can push in either direction.
+**Expected feedback.** Marcel Zeelenberg, Journal of Behavioral Decision Making, 1999[^ch04-49]. Review of studies. Whether people expect to learn the outcome of the rejected option strongly influences choices, and anticipated regret can promote risk-averse or risk-seeking choices. *Why it matters:* Regret can push in either direction.
 
 ### By the numbers
 
-- Across 81 studies (n = 45,618), anticipated regret correlated .29 with health behaviour[^ch04-50]
-- Regret-focused interventions changed behaviour by d = 0.29 across 37 publications[^ch04-51]
+- Across 81 studies (n = 45,618), anticipated regret correlated .29 with health behaviour[^ch04-52]
+- Regret-focused interventions changed behaviour by d = 0.29 across 37 publications[^ch04-53]
 
 ### It works best when
 
-- People expect to learn the outcome of the option they rejected[^ch04-47]
-- Inaction regret (regret for not acting)[^ch04-50]
+- People expect to learn the outcome of the option they rejected[^ch04-49]
+- Inaction regret (regret for not acting)[^ch04-52]
 
 ### It weakens or disappears when
 
-- At later follow-up, intervention effects on intentions and regret did not persist[^ch04-51]
+- At later follow-up, intervention effects on intentions and regret did not persist[^ch04-53]
 
 ### Myth vs. reality
 
-- **Myth:** Regret always makes people play it safe. **Reality:** Anticipated regret can promote risk-seeking as well as risk-averse choices, depending on expected feedback.[^ch04-47]
+- **Myth:** Regret always makes people play it safe. **Reality:** Anticipated regret can promote risk-seeking as well as risk-averse choices, depending on expected feedback.[^ch04-49]
 
 ### Where you'll see it
 
@@ -882,38 +886,38 @@ Omission bias is the tendency to see harm from action as worse than equal harm f
 
 ### Why it happens
 
-Spranca, Minsk and Baron describe it as overgeneralising a useful heuristic: people often judge that omissions don't cause outcomes, and normally omissions differ from commissions in physical movement and in other causes being present.[^ch04-52]
+Spranca, Minsk and Baron describe it as overgeneralising a useful heuristic: people often judge that omissions don't cause outcomes, and normally omissions differ from commissions in physical movement and in other causes being present.[^ch04-54]
 
 ### The classic study
 
-Ilana Ritov and Jonathan Baron, Journal of Behavioral Decision Making, 1990[^ch04-53]. Asked participants whether they would vaccinate a hypothetical child when the vaccine itself could cause death.
+Ilana Ritov and Jonathan Baron, Journal of Behavioral Decision Making, 1990[^ch04-55]. Asked participants whether they would vaccinate a hypothetical child when the vaccine itself could cause death.
 
 - People were reluctant to vaccinate even when death from the vaccine was much less likely than death from the disease.
 - Reluctance increased when there was an unidentifiable 'risk group' for vaccine death.
 
 ### What the research shows
 
-**Preregistered meta-analysis.** Yeung, Yay & Feldman, PSPB, 2022[^ch04-54]. Preregistered meta-analysis of 21 samples (13 articles, 49 effects). Overall effect g = 0.45, stronger for morality and blame than for decisions; effects persisted after most publication-bias adjustments, though tests were mixed. *Why it matters:* The bias survives bias correction, but the evidence base is small.
+**Preregistered meta-analysis.** Yeung, Yay & Feldman, PSPB, 2022[^ch04-56]. Preregistered meta-analysis of 21 samples (13 articles, 49 effects). Overall effect g = 0.45, stronger for morality and blame than for decisions; effects persisted after most publication-bias adjustments, though tests were mixed. *Why it matters:* The bias survives bias correction, but the evidence base is small.
 
-**Omission and commission.** Spranca, Minsk & Baron, JESP, 1991[^ch04-52]. Scenarios contrasting omissions and commissions with equal intentions and consequences. Harmful omissions were often rated less immoral than harmful commissions; a few participants would accept greater harm to avoid acting. *Why it matters:* Defines the bias.
+**Omission and commission.** Spranca, Minsk & Baron, JESP, 1991[^ch04-54]. Scenarios contrasting omissions and commissions with equal intentions and consequences. Harmful omissions were often rated less immoral than harmful commissions; a few participants would accept greater harm to avoid acting. *Why it matters:* Defines the bias.
 
 ### By the numbers
 
-- A preregistered meta-analysis found an omission bias effect of g = 0.45[^ch04-54]
+- A preregistered meta-analysis found an omission bias effect of g = 0.45[^ch04-56]
 
 ### It works best when
 
-- Moral and blame judgments rather than decisions[^ch04-54]
-- When there is an unidentifiable risk group for harm from acting[^ch04-53]
+- Moral and blame judgments rather than decisions[^ch04-56]
+- When there is an unidentifiable risk group for harm from acting[^ch04-55]
 
 ### It weakens or disappears when
 
-- Decisions show weaker effects than judgments[^ch04-54]
-- No reverse effect for good outcomes[^ch04-52]
+- Decisions show weaker effects than judgments[^ch04-56]
+- No reverse effect for good outcomes[^ch04-54]
 
 ### Myth vs. reality
 
-- **Myth:** Omission bias is equally strong in what people do as in how they judge others. **Reality:** Effects are stronger for morality and blame judgments than for decisions.[^ch04-54]
+- **Myth:** Omission bias is equally strong in what people do as in how they judge others. **Reality:** Effects are stronger for morality and blame judgments than for decisions.[^ch04-56]
 
 ### Where you'll see it
 
@@ -948,36 +952,36 @@ The disposition effect is the habit of selling winners too early and holding los
 
 ### Why it happens
 
-Shefrin and Statman place it in a framework combining prospect theory's aversion to realising losses with mental accounting, regret aversion and self-control.[^ch04-55]
+Shefrin and Statman place it in a framework combining prospect theory's aversion to realising losses with mental accounting, regret aversion and self-control.[^ch04-57]
 
 ### The classic study
 
-Hersh Shefrin and Meir Statman, Journal of Finance, 1985[^ch04-55]. Proposed a theoretical framework and examined evidence on when investors realise gains and losses.
+Hersh Shefrin and Meir Statman, Journal of Finance, 1985[^ch04-57]. Proposed a theoretical framework and examined evidence on when investors realise gains and losses.
 
 - Tax considerations alone cannot explain observed patterns of loss and gain realisation.
 - The concentration of loss realisations in December is not consistent with fully rational behaviour.
 
 ### What the research shows
 
-**10,000 brokerage accounts.** Terrance Odean, Journal of Finance, 1998[^ch04-56]. Analysis of trading records for 10,000 accounts. Investors strongly preferred realising winners to losers; this was not explained by rebalancing or trading costs, was not justified by later performance, and lowered after-tax returns. *Why it matters:* The classic large-scale demonstration.
+**10,000 brokerage accounts.** Terrance Odean, Journal of Finance, 1998[^ch04-58]. Analysis of trading records for 10,000 accounts. Investors strongly preferred realising winners to losers; this was not explained by rebalancing or trading costs, was not justified by later performance, and lowered after-tax returns. *Why it matters:* The classic large-scale demonstration.
 
-**The Finnish stock market.** Grinblatt & Keloharju, Journal of Finance, 2001[^ch04-57]. Logit regressions of buying and selling over two years. Investors were reluctant to realise losses, alongside tax-loss selling and effects of past returns and price highs/lows. *Why it matters:* An independent replication in a different country with full-market data.
+**The Finnish stock market.** Grinblatt & Keloharju, Journal of Finance, 2001[^ch04-59]. Logit regressions of buying and selling over two years. Investors were reluctant to realise losses, alongside tax-loss selling and effects of past returns and price highs/lows. *Why it matters:* An independent replication in a different country with full-market data.
 
 ### By the numbers
 
-- Across 10,000 brokerage accounts, investors strongly preferred selling winners over losers[^ch04-56]
+- Across 10,000 brokerage accounts, investors strongly preferred selling winners over losers[^ch04-58]
 
 ### It works best when
 
-- Outside December, when tax-loss motives are weaker[^ch04-56]
+- Outside December, when tax-loss motives are weaker[^ch04-58]
 
 ### It weakens or disappears when
 
-- In December, tax-motivated selling of losers increases[^ch04-56][^ch04-57]
+- In December, tax-motivated selling of losers increases[^ch04-58][^ch04-59]
 
 ### Myth vs. reality
 
-- **Myth:** Holding losers is smart because they bounce back. **Reality:** In Odean's data, the preference for selling winners was not justified by subsequent portfolio performance.[^ch04-56]
+- **Myth:** Holding losers is smart because they bounce back. **Reality:** In Odean's data, the preference for selling winners was not justified by subsequent portfolio performance.[^ch04-58]
 
 ### Where you'll see it
 
@@ -1015,35 +1019,35 @@ The house-money effect is the tendency to take bigger risks or spend more loosel
 
 ### Why it happens
 
-Thaler and Johnson propose an editing rule for how people combine prior outcomes with new choices: prior gains cushion later losses, so risk feels cheaper.[^ch04-58]
+Thaler and Johnson propose an editing rule for how people combine prior outcomes with new choices: prior gains cushion later losses, so risk feels cheaper.[^ch04-60]
 
 ### The classic study
 
-Richard Thaler and Eric Johnson, Management Science, 1990[^ch04-58]. Real-money experiments on how prior gains and losses affect later risky choices.
+Richard Thaler and Eric Johnson, Management Science, 1990[^ch04-60]. Real-money experiments on how prior gains and losses affect later risky choices.
 
 - Prior gains increased risk seeking (the house-money effect).
 - After losses, options offering a chance to break even were especially attractive.
 
 ### What the research shows
 
-**Meta-analysis.** Kasumi Dan, Frontiers in Psychology, 2025[^ch04-59]. Random-effects meta-analysis (57 continuous and 18 binary effect sizes). Confirmed a low-to-moderate house-money effect (g = 0.37) with high heterogeneity; it was strong in controlled experiments but weaker closer to real-world settings, declined with publication year, and showed slight publication bias. *Why it matters:* Real, but smaller outside the lab than the classic story suggests.
+**Meta-analysis.** Kasumi Dan, Frontiers in Psychology, 2025[^ch04-61]. Random-effects meta-analysis (57 continuous and 18 binary effect sizes). Confirmed a low-to-moderate house-money effect (g = 0.37) with high heterogeneity; it was strong in controlled experiments but weaker closer to real-world settings, declined with publication year, and showed slight publication bias. *Why it matters:* Real, but smaller outside the lab than the classic story suggests.
 
 ### By the numbers
 
-- A meta-analysis of 36 studies found a low-to-moderate house-money effect (g = 0.37)[^ch04-59]
+- A meta-analysis of 36 studies found a low-to-moderate house-money effect (g = 0.37)[^ch04-61]
 
 ### It works best when
 
-- Controlled experiments; student samples; Asian regions (continuous outcomes)[^ch04-59]
+- Controlled experiments; student samples; Asian regions (continuous outcomes)[^ch04-61]
 
 ### It weakens or disappears when
 
-- Settings closer to the real world[^ch04-59]
-- More recent studies (effect sizes declined with publication year)[^ch04-59]
+- Settings closer to the real world[^ch04-61]
+- More recent studies (effect sizes declined with publication year)[^ch04-61]
 
 ### Myth vs. reality
 
-- **Myth:** Everyone blows windfalls. **Reality:** The meta-analytic effect is low-to-moderate and weaker in real-world settings.[^ch04-59]
+- **Myth:** Everyone blows windfalls. **Reality:** The meta-analytic effect is low-to-moderate and weaker in real-world settings.[^ch04-61]
 
 ### Where you'll see it
 
@@ -1084,39 +1088,39 @@ The money-saving rule is simple: pay down the debt with the highest interest rat
 
 ### Why it happens
 
-People break complicated tasks into manageable parts, and separate losses are most distressing, so eliminating a whole loan gives a sense of tangible progress (Amar et al., 2011). In field data, closing accounts predicted getting out of debt (Gal & McShane, 2012), which may be why the habit feels right.[^ch04-60][^ch04-61]
+People break complicated tasks into manageable parts, and separate losses are most distressing, so eliminating a whole loan gives a sense of tangible progress (Amar et al., 2011). In field data, closing accounts predicted getting out of debt (Gal & McShane, 2012), which may be why the habit feels right.[^ch04-62][^ch04-63]
 
 ### The classic study
 
-Moty Amar, Dan Ariely, Shahar Ayal, Cynthia Cryder and Scott Rick, Journal of Marketing Research, 2011[^ch04-60]. Four experiments with an incentive-compatible debt-management game in which participants held several debts and chose how to repay them.
+Moty Amar, Dan Ariely, Shahar Ayal, Cynthia Cryder and Scott Rick, Journal of Marketing Research, 2011[^ch04-62]. Four experiments with an incentive-compatible debt-management game in which participants held several debts and chose how to repay them.
 
 - Participants consistently paid off small debts first, even though larger debts had higher interest rates.
 - Restricting the ability to fully pay off small debts, and highlighting accumulated interest, helped them reduce total debt faster.
 
 ### What the research shows
 
-**Debt settlement data.** Gal & McShane, Journal of Marketing Research, 2012[^ch04-61]. Field data analysis. Closing debt accounts predicted eliminating debt regardless of the dollar balance of the closed accounts, while the dollar balance closed did not predict success once the fraction of accounts closed was controlled for. *Why it matters:* Suggests 'small victories' may motivate people, so the bias is not purely costly.
+**Debt settlement data.** Gal & McShane, Journal of Marketing Research, 2012[^ch04-63]. Field data analysis. Closing debt accounts predicted eliminating debt regardless of the dollar balance of the closed accounts, while the dollar balance closed did not predict success once the fraction of accounts closed was controlled for. *Why it matters:* Suggests 'small victories' may motivate people, so the bias is not purely costly.
 
-**What people actually do.** Gathergood, Mahoney, Stewart & Weber, American Economic Review, 2019[^ch04-62]. Field data analysis. Repayments were not allocated to the higher-interest card. Instead they matched the share of balances on each card (a balance-matching heuristic), which captured more than half of the predictable variation in repayments. *Why it matters:* In real card data, people's main error looks like balance matching rather than smallest-first.
+**What people actually do.** Gathergood, Mahoney, Stewart & Weber, American Economic Review, 2019[^ch04-64]. Field data analysis. Repayments were not allocated to the higher-interest card. Instead they matched the share of balances on each card (a balance-matching heuristic), which captured more than half of the predictable variation in repayments. *Why it matters:* In real card data, people's main error looks like balance matching rather than smallest-first.
 
 ### By the numbers
 
-- In four experiments, participants repaid small debts first even when larger debts carried higher interest[^ch04-60]
-- A balance-matching rule captured more than half of the predictable variation in real card repayments[^ch04-62]
+- In four experiments, participants repaid small debts first even when larger debts carried higher interest[^ch04-62]
+- A balance-matching rule captured more than half of the predictable variation in real card repayments[^ch04-64]
 
 ### It works best when
 
-- People can completely pay off small debts (restricting that reduced the bias in experiments)[^ch04-60]
+- People can completely pay off small debts (restricting that reduced the bias in experiments)[^ch04-62]
 
 ### It weakens or disappears when
 
-- Attention is drawn to the interest each debt has accumulated[^ch04-60]
-- In real multi-card data, repayments followed balance matching rather than smallest-first[^ch04-62]
+- Attention is drawn to the interest each debt has accumulated[^ch04-62]
+- In real multi-card data, repayments followed balance matching rather than smallest-first[^ch04-64]
 
 ### Myth vs. reality
 
-- **Myth:** Paying the smallest debt first is always a mistake. **Reality:** It costs interest, but field data suggest closing accounts predicts getting out of debt, possibly through motivation.[^ch04-61]
-- **Myth:** Most people use the 'debt snowball' with their credit cards. **Reality:** In linked credit card data, repayments mostly matched balance shares instead.[^ch04-62]
+- **Myth:** Paying the smallest debt first is always a mistake. **Reality:** It costs interest, but field data suggest closing accounts predicts getting out of debt, possibly through motivation.[^ch04-63]
+- **Myth:** Most people use the 'debt snowball' with their credit cards. **Reality:** In linked credit card data, repayments mostly matched balance shares instead.[^ch04-64]
 
 ### Where you'll see it
 
@@ -1152,39 +1156,39 @@ Over long periods, shares usually beat safe assets, but over short periods they 
 
 ### Why it happens
 
-Over a short window, a risky investment has a high chance of showing a loss; over a long window, gains usually outweigh losses. Benartzi and Thaler combined loss aversion with frequent evaluation and found it could explain why investors demand a large premium for holding stocks, if they evaluate portfolios about once a year.[^ch04-63]
+Over a short window, a risky investment has a high chance of showing a loss; over a long window, gains usually outweigh losses. Benartzi and Thaler combined loss aversion with frequent evaluation and found it could explain why investors demand a large premium for holding stocks, if they evaluate portfolios about once a year.[^ch04-65]
 
 ### The classic study
 
-Benartzi & Thaler, The Quarterly Journal of Economics, 1995[^ch04-63]. Shlomo Benartzi and Richard Thaler used simulations to ask what evaluation period would make loss-averse investors indifferent between stocks and bonds, given the historical equity premium.
+Benartzi & Thaler, The Quarterly Journal of Economics, 1995[^ch04-65]. Shlomo Benartzi and Richard Thaler used simulations to ask what evaluation period would make loss-averse investors indifferent between stocks and bonds, given the historical equity premium.
 
 - Stocks have outperformed bonds by a surprisingly large margin; myopic loss aversion offers an explanation.
 - The size of the equity premium is consistent with prospect theory parameters if investors evaluate their portfolios annually.
 
 ### What the research shows
 
-**The evaluation-period experiment.** Gneezy & Potters, The Quarterly Journal of Economics, 1997[^ch04-64]. Experiment varying feedback frequency. The more frequently returns were evaluated, the more risk averse investors became. *Why it matters:* Looking less often led to more (rewarded) risk-taking.
+**The evaluation-period experiment.** Gneezy & Potters, The Quarterly Journal of Economics, 1997[^ch04-66]. Experiment varying feedback frequency. The more frequently returns were evaluated, the more risk averse investors became. *Why it matters:* Looking less often led to more (rewarded) risk-taking.
 
-**Learning from experience.** Thaler, Tversky, Kahneman & Schwartz, The Quarterly Journal of Economics, 1997[^ch04-65]. Experiment. Investors who got the most frequent feedback took the least risk and earned the least money; eliminating losses increased risk-taking. *Why it matters:* More information, seen too often, can make you poorer.
+**Learning from experience.** Thaler, Tversky, Kahneman & Schwartz, The Quarterly Journal of Economics, 1997[^ch04-67]. Experiment. Investors who got the most frequent feedback took the least risk and earned the least money; eliminating losses increased risk-taking. *Why it matters:* More information, seen too often, can make you poorer.
 
-**Professional traders.** Haigh & List, The Journal of Finance, 2005[^ch04-66]. Experiment. Traders showed behaviour consistent with myopic loss aversion to a greater extent than students. *Why it matters:* Expertise does not cure it.
+**Professional traders.** Haigh & List, The Journal of Finance, 2005[^ch04-68]. Experiment. Traders showed behaviour consistent with myopic loss aversion to a greater extent than students. *Why it matters:* Expertise does not cure it.
 
-**A more realistic test.** Beshears, Choi, Laibson & Madrian, The Review of Financial Studies, 2017[^ch04-67]. Large experiment with realistic features. Aggregating information (less frequent or portfolio-level returns, long-horizon distributions) did not affect total equity investment when the environment was more realistic; earlier aggregation effects were not robust to changes in the return distribution or a multi-day delay. *Why it matters:* Simply showing people less frequent returns may not change real investment choices.
+**A more realistic test.** Beshears, Choi, Laibson & Madrian, The Review of Financial Studies, 2017[^ch04-69]. Large experiment with realistic features. Aggregating information (less frequent or portfolio-level returns, long-horizon distributions) did not affect total equity investment when the environment was more realistic; earlier aggregation effects were not robust to changes in the return distribution or a multi-day delay. *Why it matters:* Simply showing people less frequent returns may not change real investment choices.
 
 ### It works best when
 
-- Feedback on returns is frequent[^ch04-64]
-- Payoffs include possible losses[^ch04-65]
-- Professional traders in the lab[^ch04-66]
+- Feedback on returns is frequent[^ch04-66]
+- Payoffs include possible losses[^ch04-67]
+- Professional traders in the lab[^ch04-68]
 
 ### It weakens or disappears when
 
-- A more realistic investment setting with delayed realisations and different return distributions[^ch04-67]
+- A more realistic investment setting with delayed realisations and different return distributions[^ch04-69]
 
 ### Myth vs. reality
 
-- **Myth:** Showing savers their returns less often is a proven way to boost long-term investing. **Reality:** In a more realistic experiment, information aggregation did not affect total equity investment.[^ch04-67]
-- **Myth:** Professionals don't show this bias. **Reality:** Chicago Board of Trade traders showed it more than students did.[^ch04-66]
+- **Myth:** Showing savers their returns less often is a proven way to boost long-term investing. **Reality:** In a more realistic experiment, information aggregation did not affect total equity investment.[^ch04-69]
+- **Myth:** Professionals don't show this bias. **Reality:** Chicago Board of Trade traders showed it more than students did.[^ch04-68]
 
 ### Where you'll see it
 
@@ -1239,41 +1243,43 @@ Benartzi & Thaler, The Quarterly Journal of Economics, 1995[^ch04-63]. Shlomo Be
 [^ch04-27]: Hartman, R. S., Doane, M. J., & Woo, C. K. (1991). Consumer Rationality and the Status Quo. The Quarterly Journal of Economics, 106(1), 141–162. https://doi.org/10.2307/2937910
 [^ch04-28]: Blavatskyy, P., Panchenko, V., & Ortmann, A. (2023). How common is the common-ratio effect?. Experimental Economics, 26(2), 253–272. https://doi.org/10.1007/s10683-022-09761-y
 [^ch04-29]: Schneider, M., & Shor, M. (2017). The Common Ratio Effect in Choice, Pricing, and Happiness Tasks. Journal of Behavioral Decision Making, 30(4), 976–986. https://doi.org/10.1002/bdm.2017
-[^ch04-30]: Barseghyan, L., Molinari, F., O'Donoghue, T., & Teitelbaum, J. C. (2013). The Nature of Risk Preferences: Evidence from Insurance Choices. American Economic Review, 103(6), 2499–2529. https://doi.org/10.1257/aer.103.6.2499
-[^ch04-31]: Fehr-Duda, H., & Epper, T. (2012). Probability and Risk: Foundations and Economic Implications of Probability-Dependent Risk Preferences. Annual Review of Economics, 4(1), 567–593. https://doi.org/10.1146/annurev-economics-080511-110950
-[^ch04-32]: Tversky, A., & Kahneman, D. (1981). The Framing of Decisions and the Psychology of Choice. Science, 211(4481), 453–458. https://doi.org/10.1126/science.7455683
-[^ch04-33]: Levin, I. P., & Gaeth, G. J. (1988). How Consumers are Affected by the Framing of Attribute Information Before and After Consuming the Product. Journal of Consumer Research, 15(3), 374. https://doi.org/10.1086/209174
-[^ch04-34]: Dolgopolova, I., Li, B., Pirhonen, H., & Roosen, J. (2022). The effect of attribute framing on consumers’ attitudes and intentions toward food: A Meta-analysis. Bio-based and Applied Economics, 10(4), 253–264. https://doi.org/10.36253/bae-11511
-[^ch04-35]: Rothman, A. J., & Salovey, P. (1997). Shaping perceptions to motivate healthy behavior: The role of message framing. Psychological Bulletin, 121(1), 3–19. https://doi.org/10.1037/0033-2909.121.1.3
-[^ch04-36]: O'Keefe, D. J., & Jensen, J. D. (2007). The Relative Persuasiveness of Gain-Framed Loss-Framed Messages for Encouraging Disease Prevention Behaviors: A Meta-Analytic Review. Journal of Health Communication, 12(7), 623–644. https://doi.org/10.1080/10810730701615198
-[^ch04-37]: O'Keefe, D. J., & Jensen, J. D. (2009). The Relative Persuasiveness of Gain-Framed and Loss-Framed Messages for Encouraging Disease Detection Behaviors: A Meta-Analytic Review. Journal of Communication, 59(2), 296–316. https://doi.org/10.1111/j.1460-2466.2009.01417.x
-[^ch04-38]: Gallagher, K. M., & Updegraff, J. A. (2012). Health Message Framing Effects on Attitudes, Intentions, and Behavior: A Meta-analytic Review. Annals of Behavioral Medicine, 43(1), 101–116. https://doi.org/10.1007/s12160-011-9308-7
-[^ch04-39]: Schneider, E., Streicher, B., Lermer, E., Sachs, R., & Frey, D. (2017). Measuring the Zero-Risk Bias. Zeitschrift für Psychologie, 225(1), 31–44. https://doi.org/10.1027/2151-2604/a000284
-[^ch04-40]: Viscusi, W. K., Magat, W. A., & Huber, J. (1987). An Investigation of the Rationality of Consumer Valuations of Multiple Health Risks. The RAND Journal of Economics, 18(4), 465. https://doi.org/10.2307/2555636
-[^ch04-41]: Baron, J., Gowda, R., & Kunreuther, H. (1993). Attitudes Toward Managing Hazardous Waste: What Should Be Cleaned Up and Who Should Pay for It?. Risk Analysis, 13(2), 183–192. https://doi.org/10.1111/j.1539-6924.1993.tb01068.x
-[^ch04-42]: Ellsberg, D. (1961). Risk, Ambiguity, and the Savage Axioms. The Quarterly Journal of Economics, 75(4), 643. https://doi.org/10.2307/1884324
-[^ch04-43]: Lenkovskaya, M., & Sweldens, S. (2025). How Numerical Cognition Explains Ambiguity Aversion. Journal of Consumer Research, 51(6), 1120–1143. https://doi.org/10.1093/jcr/ucae041
-[^ch04-44]: Muthukrishnan, A. V., Wathieu, L., & Xu, A. J. (2009). Ambiguity Aversion and the Preference for Established Brands. Management Science, 55(12), 1933–1941. https://doi.org/10.1287/mnsc.1090.1087
-[^ch04-45]: Dimmock, S. G., Kouwenberg, R., Mitchell, O. S., & Peijnenburg, K. (2016). Ambiguity aversion and household portfolio choice puzzles: Empirical evidence. Journal of Financial Economics, 119(3), 559–577. https://doi.org/10.1016/j.jfineco.2016.01.003
-[^ch04-46]: Jia, R., Furlong, E., Gao, S., Santos, L. R., & Levy, I. (2020). Learning about the Ellsberg Paradox reduces, but does not abolish, ambiguity aversion. PLOS ONE, 15(3), e0228782. https://doi.org/10.1371/journal.pone.0228782
-[^ch04-47]: Zeelenberg, M. (1999). Anticipated regret, expected feedback and behavioral decision making. Journal of Behavioral Decision Making, 12(2), 93–106. https://doi.org/10.1002/(sici)1099-0771(199906)12:2<93::aid-bdm311>3.0.co;2-s
-[^ch04-48]: Simonson, I. (1992). The Influence of Anticipating Regret and Responsibility on Purchase Decisions. Journal of Consumer Research, 19(1), 105. https://doi.org/10.1086/209290
-[^ch04-49]: Inman, J. J., & McAlister, L. (1994). Do Coupon Expiration Dates Affect Consumer Behavior? Journal of Marketing Research, 31(3), 423–428. https://doi.org/10.1177/002224379403100310
-[^ch04-50]: Brewer, N. T., DeFrank, J. T., & Gilkey, M. B. (2016). Anticipated regret and health behavior: A meta-analysis. Health Psychology, 35(11), 1264–1275. https://doi.org/10.1037/hea0000294
-[^ch04-51]: Ellis, E. M., Elwyn, G., Nelson, W. L., Scalia, P., Kobrin, S. C., & Ferrer, R. A. (2018). Interventions to Engage Affective Forecasting in Health-Related Decision Making: A Meta-Analysis. Annals of Behavioral Medicine, 52(2), 157–174. https://doi.org/10.1093/abm/kax024
-[^ch04-52]: Spranca, M., Minsk, E., & Baron, J. (1991). Omission and commission in judgment and choice. Journal of Experimental Social Psychology, 27(1), 76–105. https://doi.org/10.1016/0022-1031(91)90011-t
-[^ch04-53]: Ritov, I., & Baron, J. (1990). Reluctance to vaccinate: Omission bias and ambiguity. Journal of Behavioral Decision Making, 3(4), 263–277. https://doi.org/10.1002/bdm.3960030404
-[^ch04-54]: Yeung, S. K., Yay, T., & Feldman, G. (2022). Action and Inaction in Moral Judgments and Decisions: Meta-Analysis of Omission Bias Omission-Commission Asymmetries. Personality and Social Psychology Bulletin, 48(10), 1499–1515. https://doi.org/10.1177/01461672211042315
-[^ch04-55]: Shefrin, H., & Statman, M. (1985). The Disposition to Sell Winners Too Early and Ride Losers Too Long: Theory and Evidence. The Journal of Finance, 40(3), 777–790. https://doi.org/10.1111/j.1540-6261.1985.tb05002.x
-[^ch04-56]: Odean, T. (1998). Are Investors Reluctant to Realize Their Losses?. The Journal of Finance, 53(5), 1775–1798. https://doi.org/10.1111/0022-1082.00072
-[^ch04-57]: Grinblatt, M., & Keloharju, M. (2001). What Makes Investors Trade?. The Journal of Finance, 56(2), 589–616. https://doi.org/10.1111/0022-1082.00338
-[^ch04-58]: Thaler, R. H., & Johnson, E. J. (1990). Gambling with the House Money and Trying to Break Even: The Effects of Prior Outcomes on Risky Choice. Management Science, 36(6), 643–660. https://doi.org/10.1287/mnsc.36.6.643
-[^ch04-59]: Dan, K. (2025). The role of mental accounting in risk-taking and spending: a meta-analysis of the house-money effect. Frontiers in Psychology, 16. https://doi.org/10.3389/fpsyg.2025.1549626
-[^ch04-60]: Amar, M., Ariely, D., Ayal, S., Cryder, C. E., & Rick, S. I. (2011). Winning the Battle but Losing the War: The Psychology of Debt Management. Journal of Marketing Research, 48(SPL), S38–S50. https://doi.org/10.1509/jmkr.48.spl.s38
-[^ch04-61]: Gal, D., & McShane, B. B. (2012). Can Small Victories Help Win the War? Evidence from Consumer Debt Management. Journal of Marketing Research, 49(4), 487–501. https://doi.org/10.1509/jmr.11.0272
-[^ch04-62]: Gathergood, J., Mahoney, N., Stewart, N., & Weber, J. (2019). How Do Individuals Repay Their Debt? The Balance-Matching Heuristic. American Economic Review, 109(3), 844–875. https://doi.org/10.1257/aer.20180288
-[^ch04-63]: Benartzi, S., & Thaler, R. H. (1995). Myopic Loss Aversion and the Equity Premium Puzzle. The Quarterly Journal of Economics, 110(1), 73–92. https://doi.org/10.2307/2118511
-[^ch04-64]: Gneezy, U., & Potters, J. (1997). An Experiment on Risk Taking and Evaluation Periods. The Quarterly Journal of Economics, 112(2), 631–645. https://doi.org/10.1162/003355397555217
-[^ch04-65]: Thaler, R. H., Tversky, A., Kahneman, D., & Schwartz, A. (1997). The Effect of Myopia and Loss Aversion on Risk Taking: An Experimental Test. The Quarterly Journal of Economics, 112(2), 647–661. https://doi.org/10.1162/003355397555226
-[^ch04-66]: Haigh, M. S., & List, J. A. (2005). Do Professional Traders Exhibit Myopic Loss Aversion? An Experimental Analysis. The Journal of Finance, 60(1), 523–534. https://doi.org/10.1111/j.1540-6261.2005.00737.x
-[^ch04-67]: Beshears, J., Choi, J. J., Laibson, D., & Madrian, B. C. (2017). Does Aggregated Returns Disclosure Increase Portfolio Risk Taking? The Review of Financial Studies, 30(6), 1971–2005. https://doi.org/10.1093/rfs/hhw086
+[^ch04-30]: Ruggeri, K., Alí, S., Berge, M. L., Bertoldo, G., Bjørndal, L. D., Cortijos-Bernabeu, A., Davison, C., Demić, E., Esteban-Serna, C., Friedemann, M., Gibson, S. P., Jarke, H., Karakasheva, R., Khorrami, P. R., Kveder, J., Andersen, T. L., Lofthus, I. S., McGill, L., Nieto, A. E., ... Folke, T. (2020). Replicating patterns of prospect theory for decision under risk. Nature Human Behaviour, 4(6), 622–633. https://doi.org/10.1038/s41562-020-0886-x
+[^ch04-31]: Barseghyan, L., Molinari, F., O'Donoghue, T., & Teitelbaum, J. C. (2013). The Nature of Risk Preferences: Evidence from Insurance Choices. American Economic Review, 103(6), 2499–2529. https://doi.org/10.1257/aer.103.6.2499
+[^ch04-32]: Fehr-Duda, H., & Epper, T. (2012). Probability and Risk: Foundations and Economic Implications of Probability-Dependent Risk Preferences. Annual Review of Economics, 4(1), 567–593. https://doi.org/10.1146/annurev-economics-080511-110950
+[^ch04-33]: Tversky, A., & Kahneman, D. (1981). The Framing of Decisions and the Psychology of Choice. Science, 211(4481), 453–458. https://doi.org/10.1126/science.7455683
+[^ch04-34]: Levin, I. P., & Gaeth, G. J. (1988). How Consumers are Affected by the Framing of Attribute Information Before and After Consuming the Product. Journal of Consumer Research, 15(3), 374. https://doi.org/10.1086/209174
+[^ch04-35]: Dolgopolova, I., Li, B., Pirhonen, H., & Roosen, J. (2022). The effect of attribute framing on consumers’ attitudes and intentions toward food: A Meta-analysis. Bio-based and Applied Economics, 10(4), 253–264. https://doi.org/10.36253/bae-11511
+[^ch04-36]: Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Bahník, Š., Bernstein, M. J., Bocian, K., Brandt, M. J., Brooks, B., Brumbaugh, C. C., Cemalcilar, Z., Chandler, J., Cheong, W., Davis, W. E., Devos, T., Eisner, M., Frankowska, N., Furrow, D., Galliani, E. M., ... Nosek, B. A. (2014). Investigating Variation in Replicability. Social Psychology, 45(3), 142–152. https://doi.org/10.1027/1864-9335/a000178
+[^ch04-37]: Rothman, A. J., & Salovey, P. (1997). Shaping perceptions to motivate healthy behavior: The role of message framing. Psychological Bulletin, 121(1), 3–19. https://doi.org/10.1037/0033-2909.121.1.3
+[^ch04-38]: O'Keefe, D. J., & Jensen, J. D. (2007). The Relative Persuasiveness of Gain-Framed Loss-Framed Messages for Encouraging Disease Prevention Behaviors: A Meta-Analytic Review. Journal of Health Communication, 12(7), 623–644. https://doi.org/10.1080/10810730701615198
+[^ch04-39]: O'Keefe, D. J., & Jensen, J. D. (2009). The Relative Persuasiveness of Gain-Framed and Loss-Framed Messages for Encouraging Disease Detection Behaviors: A Meta-Analytic Review. Journal of Communication, 59(2), 296–316. https://doi.org/10.1111/j.1460-2466.2009.01417.x
+[^ch04-40]: Gallagher, K. M., & Updegraff, J. A. (2012). Health Message Framing Effects on Attitudes, Intentions, and Behavior: A Meta-analytic Review. Annals of Behavioral Medicine, 43(1), 101–116. https://doi.org/10.1007/s12160-011-9308-7
+[^ch04-41]: Schneider, E., Streicher, B., Lermer, E., Sachs, R., & Frey, D. (2017). Measuring the Zero-Risk Bias. Zeitschrift für Psychologie, 225(1), 31–44. https://doi.org/10.1027/2151-2604/a000284
+[^ch04-42]: Viscusi, W. K., Magat, W. A., & Huber, J. (1987). An Investigation of the Rationality of Consumer Valuations of Multiple Health Risks. The RAND Journal of Economics, 18(4), 465. https://doi.org/10.2307/2555636
+[^ch04-43]: Baron, J., Gowda, R., & Kunreuther, H. (1993). Attitudes Toward Managing Hazardous Waste: What Should Be Cleaned Up and Who Should Pay for It?. Risk Analysis, 13(2), 183–192. https://doi.org/10.1111/j.1539-6924.1993.tb01068.x
+[^ch04-44]: Ellsberg, D. (1961). Risk, Ambiguity, and the Savage Axioms. The Quarterly Journal of Economics, 75(4), 643. https://doi.org/10.2307/1884324
+[^ch04-45]: Lenkovskaya, M., & Sweldens, S. (2025). How Numerical Cognition Explains Ambiguity Aversion. Journal of Consumer Research, 51(6), 1120–1143. https://doi.org/10.1093/jcr/ucae041
+[^ch04-46]: Muthukrishnan, A. V., Wathieu, L., & Xu, A. J. (2009). Ambiguity Aversion and the Preference for Established Brands. Management Science, 55(12), 1933–1941. https://doi.org/10.1287/mnsc.1090.1087
+[^ch04-47]: Dimmock, S. G., Kouwenberg, R., Mitchell, O. S., & Peijnenburg, K. (2016). Ambiguity aversion and household portfolio choice puzzles: Empirical evidence. Journal of Financial Economics, 119(3), 559–577. https://doi.org/10.1016/j.jfineco.2016.01.003
+[^ch04-48]: Jia, R., Furlong, E., Gao, S., Santos, L. R., & Levy, I. (2020). Learning about the Ellsberg Paradox reduces, but does not abolish, ambiguity aversion. PLOS ONE, 15(3), e0228782. https://doi.org/10.1371/journal.pone.0228782
+[^ch04-49]: Zeelenberg, M. (1999). Anticipated regret, expected feedback and behavioral decision making. Journal of Behavioral Decision Making, 12(2), 93–106. https://doi.org/10.1002/(sici)1099-0771(199906)12:2<93::aid-bdm311>3.0.co;2-s
+[^ch04-50]: Simonson, I. (1992). The Influence of Anticipating Regret and Responsibility on Purchase Decisions. Journal of Consumer Research, 19(1), 105. https://doi.org/10.1086/209290
+[^ch04-51]: Inman, J. J., & McAlister, L. (1994). Do Coupon Expiration Dates Affect Consumer Behavior? Journal of Marketing Research, 31(3), 423–428. https://doi.org/10.1177/002224379403100310
+[^ch04-52]: Brewer, N. T., DeFrank, J. T., & Gilkey, M. B. (2016). Anticipated regret and health behavior: A meta-analysis. Health Psychology, 35(11), 1264–1275. https://doi.org/10.1037/hea0000294
+[^ch04-53]: Ellis, E. M., Elwyn, G., Nelson, W. L., Scalia, P., Kobrin, S. C., & Ferrer, R. A. (2018). Interventions to Engage Affective Forecasting in Health-Related Decision Making: A Meta-Analysis. Annals of Behavioral Medicine, 52(2), 157–174. https://doi.org/10.1093/abm/kax024
+[^ch04-54]: Spranca, M., Minsk, E., & Baron, J. (1991). Omission and commission in judgment and choice. Journal of Experimental Social Psychology, 27(1), 76–105. https://doi.org/10.1016/0022-1031(91)90011-t
+[^ch04-55]: Ritov, I., & Baron, J. (1990). Reluctance to vaccinate: Omission bias and ambiguity. Journal of Behavioral Decision Making, 3(4), 263–277. https://doi.org/10.1002/bdm.3960030404
+[^ch04-56]: Yeung, S. K., Yay, T., & Feldman, G. (2022). Action and Inaction in Moral Judgments and Decisions: Meta-Analysis of Omission Bias Omission-Commission Asymmetries. Personality and Social Psychology Bulletin, 48(10), 1499–1515. https://doi.org/10.1177/01461672211042315
+[^ch04-57]: Shefrin, H., & Statman, M. (1985). The Disposition to Sell Winners Too Early and Ride Losers Too Long: Theory and Evidence. The Journal of Finance, 40(3), 777–790. https://doi.org/10.1111/j.1540-6261.1985.tb05002.x
+[^ch04-58]: Odean, T. (1998). Are Investors Reluctant to Realize Their Losses?. The Journal of Finance, 53(5), 1775–1798. https://doi.org/10.1111/0022-1082.00072
+[^ch04-59]: Grinblatt, M., & Keloharju, M. (2001). What Makes Investors Trade?. The Journal of Finance, 56(2), 589–616. https://doi.org/10.1111/0022-1082.00338
+[^ch04-60]: Thaler, R. H., & Johnson, E. J. (1990). Gambling with the House Money and Trying to Break Even: The Effects of Prior Outcomes on Risky Choice. Management Science, 36(6), 643–660. https://doi.org/10.1287/mnsc.36.6.643
+[^ch04-61]: Dan, K. (2025). The role of mental accounting in risk-taking and spending: a meta-analysis of the house-money effect. Frontiers in Psychology, 16. https://doi.org/10.3389/fpsyg.2025.1549626
+[^ch04-62]: Amar, M., Ariely, D., Ayal, S., Cryder, C. E., & Rick, S. I. (2011). Winning the Battle but Losing the War: The Psychology of Debt Management. Journal of Marketing Research, 48(SPL), S38–S50. https://doi.org/10.1509/jmkr.48.spl.s38
+[^ch04-63]: Gal, D., & McShane, B. B. (2012). Can Small Victories Help Win the War? Evidence from Consumer Debt Management. Journal of Marketing Research, 49(4), 487–501. https://doi.org/10.1509/jmr.11.0272
+[^ch04-64]: Gathergood, J., Mahoney, N., Stewart, N., & Weber, J. (2019). How Do Individuals Repay Their Debt? The Balance-Matching Heuristic. American Economic Review, 109(3), 844–875. https://doi.org/10.1257/aer.20180288
+[^ch04-65]: Benartzi, S., & Thaler, R. H. (1995). Myopic Loss Aversion and the Equity Premium Puzzle. The Quarterly Journal of Economics, 110(1), 73–92. https://doi.org/10.2307/2118511
+[^ch04-66]: Gneezy, U., & Potters, J. (1997). An Experiment on Risk Taking and Evaluation Periods. The Quarterly Journal of Economics, 112(2), 631–645. https://doi.org/10.1162/003355397555217
+[^ch04-67]: Thaler, R. H., Tversky, A., Kahneman, D., & Schwartz, A. (1997). The Effect of Myopia and Loss Aversion on Risk Taking: An Experimental Test. The Quarterly Journal of Economics, 112(2), 647–661. https://doi.org/10.1162/003355397555226
+[^ch04-68]: Haigh, M. S., & List, J. A. (2005). Do Professional Traders Exhibit Myopic Loss Aversion? An Experimental Analysis. The Journal of Finance, 60(1), 523–534. https://doi.org/10.1111/j.1540-6261.2005.00737.x
+[^ch04-69]: Beshears, J., Choi, J. J., Laibson, D., & Madrian, B. C. (2017). Does Aggregated Returns Disclosure Increase Portfolio Risk Taking? The Review of Financial Studies, 30(6), 1971–2005. https://doi.org/10.1093/rfs/hhw086

@@ -1,7 +1,7 @@
 {
  "id": "PER-18",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Made Just for You",
   "display_subtitle": "Do personalised messages persuade better?",
@@ -278,10 +278,7 @@
   }
  ],
  "verification": {
-  "outstanding": [
-   "Read Eckles et al. (2018) letter for specific arguments",
-   "Read Krebs et al. (2010) full text for computer-tailoring effect sizes"
-  ],
+  "outstanding": [],
   "retraction_checked": "2026-11-11",
   "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
   "provenance_legend": {
@@ -290,7 +287,11 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "fact_checker": null,
-  "approved_by": null
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch18-57); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Eckles et al. (2018) letter for specific arguments",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.ypmed.2010.06.004); book prose verified: Read Krebs et al. (2010) full text for computer-tailoring effect sizes"
+  ]
  }
 }

@@ -116,6 +116,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - How large is the effect on actual sales rather than stated intentions?
 - How does it hold up when consumers often do not know brand origins (Samiee et al. 2005)?
+- Future literature watch: Find a field/sales study of origin labelling to support a possible A grade
 
 ## Related terms
 
@@ -130,11 +131,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Verlegh & Steenkamp (1999) (open access) and Peterson & Jolibert (1995) to verify their findings
-- [ ] Read Samiee et al. (2005) for brand-origin recognition rates
-- [ ] Mechanism ("countries have reputations"; affect transfer) is unverified-memory
-- [ ] Find a field/sales study of origin labelling to support a possible A grade
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

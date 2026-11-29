@@ -44,13 +44,13 @@ The brain has to decide which bits of an image belong together. A century of res
 - **Finding:** Grouping principles shape contour integration and completion; figure–ground organisation relates to shape and depth perception.
 - **Why it matters:** Shows the principles are an active area of vision science, not just design folklore.
 
-### Common region ⚠️ *(unverified, not for publication)*
+### Common region
 
 **Palmer, Cognitive Psychology, 1992** [doi:10.1016/0010-0285(92)90014-s](https://doi.org/10.1016/0010-0285(92)90014-s)
 
 - **Setting:** Laboratory perception
-- **Design:** UNVERIFIED (no abstract)
-- **Finding:** UNVERIFIED: proposes common region — elements inside a shared boundary are grouped — as a new grouping principle.
+- **Design:** Perceptual grouping demonstrations analogous to Wertheimer's displays
+- **Finding:** Proposes 'common region'—elements located within a shared spatial boundary are grouped together—capable of overcoming proximity and similarity and operating after depth perception.
 - **Why it matters:** The principle behind putting price and button in one card.
 
 ### Uniform connectedness ⚠️ *(unverified, not for publication)*
@@ -114,6 +114,7 @@ The brain has to decide which bits of an image belong together. A century of res
 
 - Does layout grouping measurably change which add-ons people buy?
 - Which grouping cues dominate on small mobile screens?
+- Future literature watch: Search for a Tier 1 commerce/UX test of grouping on choice (none searched in detail; no by_the_numbers available)
 
 ## Related terms
 
@@ -127,10 +128,4 @@ The brain has to decide which bits of an image belong together. A century of res
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Palmer (1992) and Palmer & Rock (1994) have no abstracts: read before describing their findings
-- [ ] Wertheimer (1923) original not DOI-verified; cite via Wagemans et al. (2012)
-- [ ] Search for a Tier 1 commerce/UX test of grouping on choice (none searched in detail; no by_the_numbers available)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

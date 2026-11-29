@@ -254,6 +254,8 @@ Drazen Prelec and George Loewenstein, Marketing Science, 1998[^ch07-15]. Propose
 
 **Credit cards in the scanner.** Banker, Dunfield, Huang & Prelec, Scientific Reports, 2021[^ch07-18]. Participants bought items with their own credit card or cash while scanned. Credit-card purchases were associated with strong activation of the striatum (a reward area) unrelated to price, suggesting cards may 'step on the gas' rather than only 'release the brakes' of payment pain. *Why it matters:* Challenges the simple idea that cards work only by numbing the pain.
 
+**Neural predictors of purchases.** Knutson, Rick, Wimmer, Prelec & Loewenstein, Neuron, 2007[^ch07-19]. Event-related fMRI shopping experiment. Product preference activated the nucleus accumbens, while excessive prices activated the insula and deactivated the mesial prefrontal cortex prior to choice, independently predicting purchases. *Why it matters:* Provides the neural basis often cited for the 'pain of paying', subject to reverse-inference caveats.
+
 ### It works best when
 
 - Situations that amplify the pain of paying make tightwad–spendthrift differences largest[^ch07-16]
@@ -314,25 +316,25 @@ Cards separate the moment of buying from the moment of paying, and they don't in
 
 ### What the research shows
 
-**Monopoly money.** Raghubir & Srivastava, Journal of Experimental Psychology: Applied, 2008[^ch07-19]. Four studies varying payment mode. Consumers were willing to spend more when a credit-card logo was present; the effect weakened when people estimated expenses item by item. People also spent more with scrip than with the same face value of cash. *Why it matters:* Supports the idea that the form of payment, not just its cost, changes spending.
+**Monopoly money.** Raghubir & Srivastava, Journal of Experimental Psychology: Applied, 2008[^ch07-20]. Four studies varying payment mode. Consumers were willing to spend more when a credit-card logo was present; the effect weakened when people estimated expenses item by item. People also spent more with scrip than with the same face value of cash. *Why it matters:* Supports the idea that the form of payment, not just its cost, changes spending.
 
-**A failed replication of Feinberg.** Hunt, Chatterjee, Florsheim & Kernan, Psychological Reports, 1990[^ch07-20]. Replicated Feinberg's (1986) procedure. No main effect of a credit card's presence on spending was found, even among highly materialistic subjects. The authors note their small sample as a possible reason. *Why it matters:* An early sign that the card-cue effect is not guaranteed.
+**A failed replication of Feinberg.** Hunt, Chatterjee, Florsheim & Kernan, Psychological Reports, 1990[^ch07-21]. Replicated Feinberg's (1986) procedure. No main effect of a credit card's presence on spending was found, even among highly materialistic subjects. The authors note their small sample as a possible reason. *Why it matters:* An early sign that the card-cue effect is not guaranteed.
 
 **Credit cards and the brain's reward system.** Banker, Dunfield, Huang & Prelec, Scientific Reports, 2021[^ch07-18]. Participants purchased items with their own credit card or cash while scanned. Credit-card purchases were associated with strong striatal activation unrelated to price; reward activation only weakly predicted cash purchases. *Why it matters:* Suggests a mechanism beyond reduced pain.
 
 ### It works best when
 
-- A credit-card logo or cue is present during the spending decision[^ch07-19]
-- People estimate expenses holistically rather than item by item[^ch07-19]
+- A credit-card logo or cue is present during the spending decision[^ch07-20]
+- People estimate expenses holistically rather than item by item[^ch07-20]
 
 ### It weakens or disappears when
 
-- A direct replication of the card-cue effect found no main effect[^ch07-20]
-- Decomposing expenses item by item attenuated the credit-card effect[^ch07-19]
+- A direct replication of the card-cue effect found no main effect[^ch07-21]
+- Decomposing expenses item by item attenuated the credit-card effect[^ch07-20]
 
 ### Myth vs. reality
 
-- **Myth:** People pay twice as much with a credit card. **Reality:** The 'double' figure comes from one small auction study by Prelec and Simester whose details could not be verified here; at least one replication of the related card-cue effect found no effect.[^ch07-20]
+- **Myth:** People pay twice as much with a credit card. **Reality:** The 'double' figure comes from one small auction study by Prelec and Simester whose details could not be verified here; at least one replication of the related card-cue effect found no effect.[^ch07-21]
 - **Myth:** The card effect is only about numbing the pain of paying. **Reality:** Brain imaging suggests cards also engage reward circuitry.[^ch07-18]
 
 ### Where you'll see it
@@ -371,26 +373,26 @@ Cards separate the moment of buying from the moment of paying, and they don't in
 
 ### Why it happens
 
-A per-day amount leads people to imagine the many small benefits they'll get over time, rather than one large outlay against one benefit. For goods where the first few uses are especially valuable, this can make the deal feel better.[^ch07-21]
+A per-day amount leads people to imagine the many small benefits they'll get over time, rather than one large outlay against one benefit. For goods where the first few uses are especially valuable, this can make the deal feel better.[^ch07-22]
 
 ### What the research shows
 
-**Periodic pricing and benefits.** Atlas & Bartels, Journal of Consumer Research, 2018[^ch07-21]. Eight lab experiments and a field test. Framing a contract's cost as many small payments led people to consider many smaller benefits, increasing perceived benefits and purchase likelihood, especially when the first units of a product are valued most. *Why it matters:* Shows the per-day trick works by changing how we picture the benefits.
+**Periodic pricing and benefits.** Atlas & Bartels, Journal of Consumer Research, 2018[^ch07-22]. Eight lab experiments and a field test. Framing a contract's cost as many small payments led people to consider many smaller benefits, increasing perceived benefits and purchase likelihood, especially when the first units of a product are valued most. *Why it matters:* Shows the per-day trick works by changing how we picture the benefits.
 
-**Instalment prices and BNPL.** Ashby, Sharifi, Yao & Ang, Journal of Retailing, 2025[^ch07-22]. Studied instalment price displays (e.g. '4 payments of $25'). Showing instalment prices with buy-now-pay-later lowered perceived expensiveness and increased spending; it did not affect spending with other payment modes. *Why it matters:* A modern relative of pennies-a-day framing at checkout.
+**Instalment prices and BNPL.** Ashby, Sharifi, Yao & Ang, Journal of Retailing, 2025[^ch07-23]. Studied instalment price displays (e.g. '4 payments of $25'). Showing instalment prices with buy-now-pay-later lowered perceived expensiveness and increased spending; it did not affect spending with other payment modes. *Why it matters:* A modern relative of pennies-a-day framing at checkout.
 
 ### It works best when
 
-- The first few units of a product are valued much more than additional units[^ch07-21]
-- The instalment price is presented with a BNPL payment option[^ch07-22]
+- The first few units of a product are valued much more than additional units[^ch07-22]
+- The instalment price is presented with a BNPL payment option[^ch07-23]
 
 ### It weakens or disappears when
 
-- Instalment framing did not change spending when paying by other modes[^ch07-22]
+- Instalment framing did not change spending when paying by other modes[^ch07-23]
 
 ### Myth vs. reality
 
-- **Myth:** Splitting a price into small installments boosts spending regardless of how the customer pays. **Reality:** Showing installment prices lowered perceived expensiveness and increased spending with buy-now-pay-later, but did not affect spending with other payment modes.[^ch07-22]
+- **Myth:** Splitting a price into small installments boosts spending regardless of how the customer pays. **Reality:** Showing installment prices lowered perceived expensiveness and increased spending with buy-now-pay-later, but did not affect spending with other payment modes.[^ch07-23]
 
 ### Where you'll see it
 
@@ -432,11 +434,11 @@ Buy now, pay later lets shoppers split a purchase into a few interest-free payme
 
 ### Why it happens
 
-Instalment prices make a purchase look smaller ('$25' rather than '$100'), lowering perceived expensiveness. Deferring payment also loosens the link between buying and paying.[^ch07-22]
+Instalment prices make a purchase look smaller ('$25' rather than '$100'), lowering perceived expensiveness. Deferring payment also loosens the link between buying and paying.[^ch07-23]
 
 ### The classic study
 
-Rhys Ashby, Shahin Sharifi, Jun Yao and Lawrence Ang, Journal of Retailing, 2025[^ch07-22]. Combined purchase transaction data with a series of experiments comparing BNPL with other payment modes.
+Rhys Ashby, Shahin Sharifi, Jun Yao and Lawrence Ang, Journal of Retailing, 2025[^ch07-23]. Combined purchase transaction data with a series of experiments comparing BNPL with other payment modes.
 
 - BNPL increased spending, even compared with credit cards.
 - Showing instalment prices (e.g. '4 payments of $25') drove the increased BNPL spending, but did not affect spending with other payment modes.
@@ -444,24 +446,24 @@ Rhys Ashby, Shahin Sharifi, Jun Yao and Lawrence Ang, Journal of Retailing, 2025
 
 ### What the research shows
 
-**BNPL and financial health.** deHaan, Kim, Lourie & Zhu, Management Science, 2024[^ch07-23]. Banking data for 10.6 million consumers with an instrumental-variable strategy. New BNPL users experienced rapid increases in bank overdraft charges and credit-card interest and fees compared with non-users, consistent with BNPL facilitating overborrowing. *Why it matters:* The spending boost may come at a cost to users' finances.
+**BNPL and financial health.** deHaan, Kim, Lourie & Zhu, Management Science, 2024[^ch07-24]. Banking data for 10.6 million consumers with an instrumental-variable strategy. New BNPL users experienced rapid increases in bank overdraft charges and credit-card interest and fees compared with non-users, consistent with BNPL facilitating overborrowing. *Why it matters:* The spending boost may come at a cost to users' finances.
 
 ### By the numbers
 
-- New BNPL users in banking data for 10.6 million consumers saw rapid increases in overdraft charges and credit-card fees[^ch07-23]
+- New BNPL users in banking data for 10.6 million consumers saw rapid increases in overdraft charges and credit-card fees[^ch07-24]
 
 ### It works best when
 
-- The instalment price is displayed[^ch07-22]
-- More instalments or a smaller first instalment[^ch07-22]
+- The instalment price is displayed[^ch07-23]
+- More instalments or a smaller first instalment[^ch07-23]
 
 ### It weakens or disappears when
 
-- Instalment price displays did not affect spending with other payment modes[^ch07-22]
+- Instalment price displays did not affect spending with other payment modes[^ch07-23]
 
 ### Myth vs. reality
 
-- **Myth:** BNPL is free money because there's no interest. **Reality:** Large banking-data analysis links new BNPL use to rapid increases in overdraft charges and credit-card interest and fees.[^ch07-23]
+- **Myth:** BNPL is free money because there's no interest. **Reality:** Large banking-data analysis links new BNPL use to rapid increases in overdraft charges and credit-card interest and fees.[^ch07-24]
 
 ### Where you'll see it
 
@@ -502,41 +504,41 @@ Card statements must show a minimum payment. It was meant to protect people, but
 
 ### Why it happens
 
-The minimum is the most prominent number on the statement and acts as a psychological anchor (Stewart, 2009). Autopaying the minimum also draws attention away from the balance due, so people neglect larger repayments (Sakaguchi et al., 2022).[^ch07-24][^ch07-25]
+The minimum is the most prominent number on the statement and acts as a psychological anchor (Stewart, 2009). Autopaying the minimum also draws attention away from the balance due, so people neglect larger repayments (Sakaguchi et al., 2022).[^ch07-25][^ch07-26]
 
 ### The classic study
 
-Neil Stewart, Psychological Science, 2009[^ch07-24]. A survey of 248 UK credit-card holders plus an experiment that manipulated whether minimum-repayment information was shown.
+Neil Stewart, Psychological Science, 2009[^ch07-25]. A survey of 248 UK credit-card holders plus an experiment that manipulated whether minimum-repayment information was shown.
 
 - In the survey, minimum repayment size was strongly correlated with actual repayment size.
 - In the experiment, including minimum-repayment information causally lowered repayments.
 
 ### What the research shows
 
-**Autopay the minimum.** Sakaguchi, Stewart, Gathergood, Adams, Guttman-Kenney, Hayes & Hunt, Journal of Marketing Research, 2022[^ch07-25]. Field data analysis and an experiment. After setting the minimum automatic repayment as the default, people stopped making the occasional larger repayments they made before; about 8% of all interest ever paid was due to this effect. Prompts for full repayment produced large counter-effects in an experiment. *Why it matters:* A real-world measure of what the minimum payment costs.
+**Autopay the minimum.** Sakaguchi, Stewart, Gathergood, Adams, Guttman-Kenney, Hayes & Hunt, Journal of Marketing Research, 2022[^ch07-26]. Field data analysis and an experiment. After setting the minimum automatic repayment as the default, people stopped making the occasional larger repayments they made before; about 8% of all interest ever paid was due to this effect. Prompts for full repayment produced large counter-effects in an experiment. *Why it matters:* A real-world measure of what the minimum payment costs.
 
-**The debt puzzle.** Vihriälä, Review of Economics and Statistics, 2025[^ch07-26]. Field data and a natural experiment. People who regularly paid at or near the minimum accounted for 59% of individual co-holding of high-cost debt and low-yield savings, suggesting anchoring to the minimum contributes to the puzzle. *Why it matters:* Explains why people keep paying interest while holding savings.
+**The debt puzzle.** Vihriälä, Review of Economics and Statistics, 2025[^ch07-27]. Field data and a natural experiment. People who regularly paid at or near the minimum accounted for 59% of individual co-holding of high-cost debt and low-yield savings, suggesting anchoring to the minimum contributes to the puzzle. *Why it matters:* Explains why people keep paying interest while holding savings.
 
-**Round numbers and the minimum.** Sakaguchi, Gathergood & Stewart, Management Science, 2026[^ch07-27]. Natural experiment using minimum payments as a floor. Half of manual payments were at a small set of round numbers; when the minimum just ruled out a round number, payments at the next round number jumped by 15%–20%. Rounding-based nudges could deliver interest savings of up to 40%. *Why it matters:* Small presentation choices around the minimum have big effects.
+**Round numbers and the minimum.** Sakaguchi, Gathergood & Stewart, Management Science, 2026[^ch07-28]. Natural experiment using minimum payments as a floor. Half of manual payments were at a small set of round numbers; when the minimum just ruled out a round number, payments at the next round number jumped by 15%–20%. Rounding-based nudges could deliver interest savings of up to 40%. *Why it matters:* Small presentation choices around the minimum have big effects.
 
 ### By the numbers
 
-- About 8% of all credit card interest ever paid was due to people autopaying only the minimum[^ch07-25]
-- Near-minimum payers accounted for 59% of co-holding of card debt and savings[^ch07-26]
-- Half of manual card payments were at a small set of round-number values[^ch07-27]
+- About 8% of all credit card interest ever paid was due to people autopaying only the minimum[^ch07-26]
+- Near-minimum payers accounted for 59% of co-holding of card debt and savings[^ch07-27]
+- Half of manual card payments were at a small set of round-number values[^ch07-28]
 
 ### It works best when
 
-- Minimum-payment information is shown at the moment of payment[^ch07-25]
-- The minimum is set as an automatic repayment default[^ch07-25]
+- Minimum-payment information is shown at the moment of payment[^ch07-26]
+- The minimum is set as an automatic repayment default[^ch07-26]
 
 ### It weakens or disappears when
 
-- A prompt for full repayment, or asking low payers to pay more, offsets the effect (experiment)[^ch07-25]
+- A prompt for full repayment, or asking low payers to pay more, offsets the effect (experiment)[^ch07-26]
 
 ### Myth vs. reality
 
-- **Myth:** Paying the minimum keeps your card debt under control. **Reality:** Repayments anchored on the minimum are lower and cost more interest; autopaying the minimum accounted for about 8% of all interest paid in UK data.[^ch07-25]
+- **Myth:** Paying the minimum keeps your card debt under control. **Reality:** Repayments anchored on the minimum are lower and cost more interest; autopaying the minimum accounted for about 8% of all interest paid in UK data.[^ch07-26]
 
 ### Where you'll see it
 
@@ -579,11 +581,11 @@ A bundle combines several products for one price. How the saving is shown matter
 
 ### Why it happens
 
-When many items share one price, the cost of each is blurred. That can make the deal look better and also means skipping one item doesn't feel like wasting money.[^ch07-28][^ch07-29]
+When many items share one price, the cost of each is blurred. That can make the deal look better and also means skipping one item doesn't feel like wasting money.[^ch07-29][^ch07-30]
 
 ### The classic study
 
-Dilip Soman and John Gourville, Journal of Marketing Research, 2001[^ch07-29]. Two lab studies, a field study of theatre ticket holders, and a final study on why bundling reduces attention to sunk costs.
+Dilip Soman and John Gourville, Journal of Marketing Research, 2001[^ch07-30]. Two lab studies, a field study of theatre ticket holders, and a final study on why bundling reduces attention to sunk costs.
 
 - A four-day ski pass, compared with four one-day tickets, made people less likely to ski on the final day.
 - Multi-performance ticket holders were more likely to skip a given show than single-ticket holders.
@@ -591,18 +593,18 @@ Dilip Soman and John Gourville, Journal of Marketing Research, 2001[^ch07-29]. T
 
 ### What the research shows
 
-**Perceived savings on bundles.** Yadav & Monroe, Journal of Marketing Research, 1993[^ch07-28]. Experiment separating item-level and bundle-level savings. Additional savings offered on the bundle had a greater relative impact on perceived transaction value than savings on individual items. *Why it matters:* How a bundle discount is shown changes how good it feels.
+**Perceived savings on bundles.** Yadav & Monroe, Journal of Marketing Research, 1993[^ch07-29]. Experiment separating item-level and bundle-level savings. Additional savings offered on the bundle had a greater relative impact on perceived transaction value than savings on individual items. *Why it matters:* How a bundle discount is shown changes how good it feels.
 
-**A synthesis of bundling.** Stremersch & Tellis, Journal of Marketing, 2002[^ch07-30]. Conceptual synthesis. Defined bundling terms, classified bundling strategies, gave rules for their legality and proposed 12 propositions on when each is optimal. *Why it matters:* The standard map of bundling strategies, including legal limits.
+**A synthesis of bundling.** Stremersch & Tellis, Journal of Marketing, 2002[^ch07-31]. Conceptual synthesis. Defined bundling terms, classified bundling strategies, gave rules for their legality and proposed 12 propositions on when each is optimal. *Why it matters:* The standard map of bundling strategies, including legal limits.
 
 ### It works best when
 
-- Savings are shown on the bundle as a whole[^ch07-28]
-- Consumption of the bundle is spread over time or across many events[^ch07-29]
+- Savings are shown on the bundle as a whole[^ch07-29]
+- Consumption of the bundle is spread over time or across many events[^ch07-30]
 
 ### Myth vs. reality
 
-- **Myth:** A bundle is always a win for the buyer. **Reality:** Bundling reduces attention to what each part cost and can lead people to use less of what they paid for.[^ch07-29]
+- **Myth:** A bundle is always a win for the buyer. **Reality:** Bundling reduces attention to what each part cost and can lead people to use less of what they paid for.[^ch07-30]
 
 ### Where you'll see it
 
@@ -640,37 +642,37 @@ Right after we pay for something, we feel we must use it so the money isn't wast
 
 ### Why it happens
 
-We mentally track costs and benefits until a transaction is 'closed'. When costs come long before benefits, we gradually adapt to the cost, so it carries less weight. When one payment covers many benefits, we can't easily assign part of the cost to each benefit, so skipping one doesn't register as a loss.[^ch07-31][^ch07-29]
+We mentally track costs and benefits until a transaction is 'closed'. When costs come long before benefits, we gradually adapt to the cost, so it carries less weight. When one payment covers many benefits, we can't easily assign part of the cost to each benefit, so skipping one doesn't register as a loss.[^ch07-32][^ch07-30]
 
 ### The classic study
 
-John Gourville and Dilip Soman, Journal of Consumer Research, 1998[^ch07-31]. A series of experiments on prepaid consumer transactions where costs come well before benefits.
+John Gourville and Dilip Soman, Journal of Consumer Research, 1998[^ch07-32]. A series of experiments on prepaid consumer transactions where costs come well before benefits.
 
 - Consumers gradually adapt to a past cost, which decreases its sunk-cost impact on using a pending benefit.
 - Evidence was found across a range of consumer transactions.
 
 ### What the research shows
 
-**Ski passes and theatre tickets.** Soman & Gourville, Journal of Marketing Research, 2001[^ch07-29]. Four studies including a field study of theatre ticket holders. A bundled four-day ski pass, compared with four one-day tickets, decreased the likelihood of skiing on the final day. In the field, multi-performance ticket holders were more likely to skip a given performance than single-ticket holders. *Why it matters:* Season tickets and bundles make no-shows more likely.
+**Ski passes and theatre tickets.** Soman & Gourville, Journal of Marketing Research, 2001[^ch07-30]. Four studies including a field study of theatre ticket holders. A bundled four-day ski pass, compared with four one-day tickets, decreased the likelihood of skiing on the final day. In the field, multi-performance ticket holders were more likely to skip a given performance than single-ticket holders. *Why it matters:* Season tickets and bundles make no-shows more likely.
 
 **The theory behind coupling.** Prelec & Loewenstein, Marketing Science, 1998[^ch07-15]. Formal model. Coupling is the degree to which consumption calls to mind thoughts of payment, and vice versa; some financing methods weaken coupling while cash produces tight coupling. *Why it matters:* Provides the theoretical basis for why timing and form of payment matter.
 
 ### By the numbers
 
-- A four-day bundled ski pass reduced the likelihood of skiing on the final day compared with four one-day tickets[^ch07-29]
+- A four-day bundled ski pass reduced the likelihood of skiing on the final day compared with four one-day tickets[^ch07-30]
 
 ### It works best when
 
-- Costs are paid well before the benefit is consumed[^ch07-31]
-- A single price covers multiple benefits (bundling)[^ch07-29]
+- Costs are paid well before the benefit is consumed[^ch07-32]
+- A single price covers multiple benefits (bundling)[^ch07-30]
 
 ### It weakens or disappears when
 
-- Close in time to the payment, sunk costs still drive usage[^ch07-31]
+- Close in time to the payment, sunk costs still drive usage[^ch07-32]
 
 ### Myth vs. reality
 
-- **Myth:** Prepaying always makes people use what they bought. **Reality:** The pull of a prepayment fades with time, and bundled prepayments reduce usage of individual parts.[^ch07-31][^ch07-29]
+- **Myth:** Prepaying always makes people use what they bought. **Reality:** The pull of a prepayment fades with time, and bundled prepayments reduce usage of individual parts.[^ch07-32][^ch07-30]
 
 ### Where you'll see it
 
@@ -708,11 +710,11 @@ Given the choice between 'unlimited for a fixed fee' and 'pay for what you use',
 
 ### Why it happens
 
-Lambrecht and Skiera identified an insurance effect (avoiding variable bills), a taxi-meter effect (the pain of paying per use), and an overestimation effect (expecting to use more). An alternative account says flat-rate choices can come from rational learning plus switching costs, not misjudgment.[^ch07-32][^ch07-33]
+Lambrecht and Skiera identified an insurance effect (avoiding variable bills), a taxi-meter effect (the pain of paying per use), and an overestimation effect (expecting to use more). An alternative account says flat-rate choices can come from rational learning plus switching costs, not misjudgment.[^ch07-33][^ch07-34]
 
 ### The classic study
 
-Anja Lambrecht and Bernd Skiera, Journal of Marketing Research, 2006[^ch07-32]. Four empirical analyses based on three data sets of consumers' tariff choices.
+Anja Lambrecht and Bernd Skiera, Journal of Marketing Research, 2006[^ch07-33]. Four empirical analyses based on three data sets of consumers' tariff choices.
 
 - The flat-rate bias was more important, regular and persistent than the opposite pay-per-use bias.
 - Insurance, taxi-meter and overestimation effects led to the flat-rate bias.
@@ -720,30 +722,30 @@ Anja Lambrecht and Bernd Skiera, Journal of Marketing Research, 2006[^ch07-32]. 
 
 ### What the research shows
 
-**A rational explanation?.** Goettler & Clay, Journal of Marketing Research, 2011[^ch07-33]. Bayesian learning model estimated on tariff and usage data. Consumers choosing flat-rate contracts tended to under-use them, but a learning model with switching costs explained this without behavioural misjudgment. Predicted revenues increased by 20% when the per-use tariff was dropped. *Why it matters:* The pattern is real; whether it is a 'bias' is debated.
+**A rational explanation?.** Goettler & Clay, Journal of Marketing Research, 2011[^ch07-34]. Bayesian learning model estimated on tariff and usage data. Consumers choosing flat-rate contracts tended to under-use them, but a learning model with switching costs explained this without behavioural misjudgment. Predicted revenues increased by 20% when the per-use tariff was dropped. *Why it matters:* The pattern is real; whether it is a 'bias' is debated.
 
-**Usage estimations.** Nunes, Journal of Marketing Research, 2000[^ch07-34]. Descriptive model of usage estimation. Consumers habitually overestimate the likelihood of using enough to justify a flat fee, and the misperception depends on the perceived range of usage. *Why it matters:* Overestimating future use pushes people to flat rates.
+**Usage estimations.** Nunes, Journal of Marketing Research, 2000[^ch07-35]. Descriptive model of usage estimation. Consumers habitually overestimate the likelihood of using enough to justify a flat fee, and the misperception depends on the perceived range of usage. *Why it matters:* Overestimating future use pushes people to flat rates.
 
-**Local telephone service.** Train, McFadden & Ben-Akiva, RAND Journal of Economics, 1987[^ch07-35]. Nested logit model of calling patterns and service choice. Raising usage charges had a negligible effect on revenues because enough households subscribed to, or switched to, flat-rate service. *Why it matters:* Early field evidence of the pull of flat-rate plans.
+**Local telephone service.** Train, McFadden & Ben-Akiva, RAND Journal of Economics, 1987[^ch07-36]. Nested logit model of calling patterns and service choice. Raising usage charges had a negligible effect on revenues because enough households subscribed to, or switched to, flat-rate service. *Why it matters:* Early field evidence of the pull of flat-rate plans.
 
 ### By the numbers
 
-- At an online grocer, dropping the pay-per-use option was predicted to raise revenue by 20% as more customers chose and stayed on the flat rate[^ch07-33]
+- At an online grocer, dropping the pay-per-use option was predicted to raise revenue by 20% as more customers chose and stayed on the flat rate[^ch07-34]
 
 ### It works best when
 
-- Bills are variable and consumers want insurance against high bills[^ch07-32]
-- Paying per use triggers a 'taxi-meter' feeling[^ch07-32]
-- Consumers overestimate their usage[^ch07-34]
-- The product is new, so consumers are uncertain about their own utility[^ch07-33]
+- Bills are variable and consumers want insurance against high bills[^ch07-33]
+- Paying per use triggers a 'taxi-meter' feeling[^ch07-33]
+- Consumers overestimate their usage[^ch07-35]
+- The product is new, so consumers are uncertain about their own utility[^ch07-34]
 
 ### It weakens or disappears when
 
-- When switching costs are low, learning lets consumers correct over-optimistic flat-rate choices[^ch07-33]
+- When switching costs are low, learning lets consumers correct over-optimistic flat-rate choices[^ch07-34]
 
 ### Myth vs. reality
 
-- **Myth:** Choosing a flat rate is always irrational. **Reality:** The flat-rate bias can be explained by learning and switching costs, and consumers who show it are often satisfied and don't churn.[^ch07-33][^ch07-32]
+- **Myth:** Choosing a flat rate is always irrational. **Reality:** The flat-rate bias can be explained by learning and switching costs, and consumers who show it are often satisfied and don't churn.[^ch07-34][^ch07-33]
 
 ### Where you'll see it
 
@@ -782,11 +784,11 @@ When people choose a contract, they tend to overestimate how often they'll use i
 
 ### Why it happens
 
-The leading explanation is overconfidence about future self-control or efficiency: people partly naive about their present bias expect to go more than they will, and also overestimate how promptly they'll cancel auto-renewing contracts.[^ch07-36][^ch07-37]
+The leading explanation is overconfidence about future self-control or efficiency: people partly naive about their present bias expect to go more than they will, and also overestimate how promptly they'll cancel auto-renewing contracts.[^ch07-37][^ch07-38]
 
 ### The classic study
 
-Stefano DellaVigna and Ulrike Malmendier, American Economic Review, 2006[^ch07-36]. Analysed contract choices and day-to-day attendance of 7,752 members of three US health clubs over three years.
+Stefano DellaVigna and Ulrike Malmendier, American Economic Review, 2006[^ch07-37]. Analysed contract choices and day-to-day attendance of 7,752 members of three US health clubs over three years.
 
 - Members choosing a flat monthly fee of over $70 attended on average 4.3 times a month, paying more than $17 per expected visit when a 10-visit pass cost $10 per visit.
 - On average these users forgo savings of $600 during their membership.
@@ -795,25 +797,27 @@ Stefano DellaVigna and Ulrike Malmendier, American Economic Review, 2006[^ch07-3
 
 ### What the research shows
 
-**Over-predicting attendance.** Acland & Levy, Management Science, 2015[^ch07-37]. Field intervention plus elicited predictions of future attendance. Subjects greatly over-predicted their future attendance, consistent with partial naiveté about present bias; attendance rose after the intervention (habit formation), which subjects did not predict. *Why it matters:* Direct evidence that people overestimate how often they'll go.
+**Over-predicting attendance.** Acland & Levy, Management Science, 2015[^ch07-38]. Field intervention plus elicited predictions of future attendance. Subjects greatly over-predicted their future attendance, consistent with partial naiveté about present bias; attendance rose after the intervention (habit formation), which subjects did not predict. *Why it matters:* Direct evidence that people overestimate how often they'll go.
 
-**Usage estimation model.** Nunes, Journal of Marketing Research, 2000[^ch07-34]. Descriptive model. Consumers habitually overestimate the likelihood of using enough to justify a flat fee. *Why it matters:* The same overestimation in marketing research.
+**Incentives for new gym members.** Carrera, Royer, Stehr & Sydnor, Journal of Health Economics, 2018[^ch07-39]. Randomised controlled trial with 690 new fitness-facility members. Modest incentives ($30, $60, or a $30 physical item for 9 visits over 6 weeks) had only small effects during the 6-week incentive period and no effect on post-incentive attendance trajectories; new members showed substantial overconfidence about future visits. *Why it matters:* Shows overconfidence among new gym members and how hard it is to buy lasting exercise habits.
+
+**Usage estimation model.** Nunes, Journal of Marketing Research, 2000[^ch07-35]. Descriptive model. Consumers habitually overestimate the likelihood of using enough to justify a flat fee. *Why it matters:* The same overestimation in marketing research.
 
 ### By the numbers
 
-- 7,752 gym members tracked over three years[^ch07-36]
-- Members on a $70+ monthly contract attended 4.3 times a month, paying over $17 per expected visit vs. $10 with a 10-visit pass[^ch07-36]
-- On average, these members forgo $600 in savings over their membership[^ch07-36]
-- Monthly members were 17 percent more likely than annual members to stay enrolled beyond one year[^ch07-36]
+- 7,752 gym members tracked over three years[^ch07-37]
+- Members on a $70+ monthly contract attended 4.3 times a month, paying over $17 per expected visit vs. $10 with a 10-visit pass[^ch07-37]
+- On average, these members forgo $600 in savings over their membership[^ch07-37]
+- Monthly members were 17 percent more likely than annual members to stay enrolled beyond one year[^ch07-37]
 
 ### It works best when
 
-- Contracts renew automatically (cancellation delays)[^ch07-36]
-- People are asked to predict future attendance in advance[^ch07-37]
+- Contracts renew automatically (cancellation delays)[^ch07-37]
+- People are asked to predict future attendance in advance[^ch07-38]
 
 ### Myth vs. reality
 
-- **Myth:** People who buy gym memberships are just lazy. **Reality:** The evidence points to overconfidence about future self-control: people expect to go much more than they do.[^ch07-36][^ch07-37]
+- **Myth:** People who buy gym memberships are just lazy. **Reality:** The evidence points to overconfidence about future self-control: people expect to go much more than they do.[^ch07-37][^ch07-38]
 
 ### Where you'll see it
 
@@ -855,33 +859,33 @@ Customers judge whether a price is fair, often by comparing it with past prices,
 
 ### Why it happens
 
-People hold norms about what sellers are entitled to: a reference price and a reference profit. Prices seen as exploiting buyers, or as treating similar customers differently without good reason, are judged unfair and trigger anger and reduced purchasing. A recent account frames fairness as a moral judgment about potential harm.[^ch07-38][^ch07-39]
+People hold norms about what sellers are entitled to: a reference price and a reference profit. Prices seen as exploiting buyers, or as treating similar customers differently without good reason, are judged unfair and trigger anger and reduced purchasing. A recent account frames fairness as a moral judgment about potential harm.[^ch07-40][^ch07-41]
 
 ### What the research shows
 
-**Plus-size premium pricing.** Anderson & Simester, Marketing Science, 2008[^ch07-40]. Large-scale field test of premium prices for larger sizes. Customers buying large sizes reacted unfavourably to paying more than customers for small sizes, perceived the premium as unfair, and premium pricing led to a 6% to 8% decrease in gross profits. *Why it matters:* Perceived unfairness costs real money.
+**Plus-size premium pricing.** Anderson & Simester, Marketing Science, 2008[^ch07-42]. Large-scale field test of premium prices for larger sizes. Customers buying large sizes reacted unfavourably to paying more than customers for small sizes, perceived the premium as unfair, and premium pricing led to a 6% to 8% decrease in gross profits. *Why it matters:* Perceived unfairness costs real money.
 
-**A framework for price fairness.** Xia, Monroe & Cox, Journal of Marketing, 2004[^ch07-38]. Conceptual integration. Integrated the theoretical foundations of fairness perceptions and summarised empirical findings, identifying gaps and managerial guidelines. *Why it matters:* The standard map of the field.
+**A framework for price fairness.** Xia, Monroe & Cox, Journal of Marketing, 2004[^ch07-40]. Conceptual integration. Integrated the theoretical foundations of fairness perceptions and summarised empirical findings, identifying gaps and managerial guidelines. *Why it matters:* The standard map of the field.
 
-**Painful prices: the moral harm model.** Campbell, Pomerance & Carter, Journal of Consumer Research, 2026[^ch07-39]. Tested a model of price fairness as moral judgment. Price fairness perceptions arise from inferred harm and depend on consumer vulnerability, product welfare impact and firm price strategy; results show when unchanged prices, increases and decreases are seen as unfair, and when differential prices are seen as fairer than equal ones. *Why it matters:* Explains why the same price change can feel fair in one context and unfair in another.
+**Painful prices: the moral harm model.** Campbell, Pomerance & Carter, Journal of Consumer Research, 2026[^ch07-41]. Tested a model of price fairness as moral judgment. Price fairness perceptions arise from inferred harm and depend on consumer vulnerability, product welfare impact and firm price strategy; results show when unchanged prices, increases and decreases are seen as unfair, and when differential prices are seen as fairer than equal ones. *Why it matters:* Explains why the same price change can feel fair in one context and unfair in another.
 
 ### By the numbers
 
-- Charging more for larger clothing sizes reduced the catalogue firm's gross profits by 6% to 8%[^ch07-40]
+- Charging more for larger clothing sizes reduced the catalogue firm's gross profits by 6% to 8%[^ch07-42]
 
 ### It works best when
 
-- Customers pay more than others for what they see as the same product[^ch07-40]
-- Consumers are vulnerable or the product affects their welfare (higher inferred harm)[^ch07-39]
+- Customers pay more than others for what they see as the same product[^ch07-42]
+- Consumers are vulnerable or the product affects their welfare (higher inferred harm)[^ch07-41]
 
 ### It weakens or disappears when
 
-- Differential prices can be seen as fairer than equal prices in some contexts[^ch07-39]
+- Differential prices can be seen as fairer than equal prices in some contexts[^ch07-41]
 
 ### Myth vs. reality
 
-- **Myth:** Customers only care about the price level, not about fairness. **Reality:** In a large field test, a premium seen as unfair reduced demand and cut gross profits by 6% to 8%.[^ch07-40]
-- **Myth:** Equal prices for everyone are always seen as fairest. **Reality:** A recent eight-study model finds differential prices are sometimes perceived as fairer than equal prices.[^ch07-39]
+- **Myth:** Customers only care about the price level, not about fairness. **Reality:** In a large field test, a premium seen as unfair reduced demand and cut gross profits by 6% to 8%.[^ch07-42]
+- **Myth:** Equal prices for everyone are always seen as fairest. **Reality:** A recent eight-study model finds differential prices are sometimes perceived as fairer than equal prices.[^ch07-41]
 
 ### Where you'll see it
 
@@ -923,37 +927,37 @@ Dynamic and personalised pricing mean the price depends on who you are, when you
 
 ### Why it happens
 
-People compare their price with what others paid. When the difference seems arbitrary, outside their control or intentional, it violates fairness norms and reduces satisfaction and support for the brand.[^ch07-41][^ch07-42]
+People compare their price with what others paid. When the difference seems arbitrary, outside their control or intentional, it violates fairness norms and reduces satisfaction and support for the brand.[^ch07-43][^ch07-44]
 
 ### The classic study
 
-Kelly Haws and William Bearden, Journal of Consumer Research, 2006[^ch07-41]. Three studies of seller-, consumer-, time- and auction-based price differences.
+Kelly Haws and William Bearden, Journal of Consumer Research, 2006[^ch07-43]. Three studies of seller-, consumer-, time- and auction-based price differences.
 
 - Price differences from dynamic pricing practices reduced perceived fairness and purchase satisfaction.
 
 ### What the research shows
 
-**Demographic targeting.** Shaddy, Friedman & Toubia, Journal of Consumer Research, 2026[^ch07-42]. Fourteen experiments, 13 supplemental studies and two Facebook A/B tests. When consumers learned or inferred that targeting was based on demographic characteristics, fairness perceptions and brand support suffered relative to broad advertising; relevance, controllability and lower perceived intentionality reduced the effect. *Why it matters:* Being singled out feels unfair, even in advertising.
+**Demographic targeting.** Shaddy, Friedman & Toubia, Journal of Consumer Research, 2026[^ch07-44]. Fourteen experiments, 13 supplemental studies and two Facebook A/B tests. When consumers learned or inferred that targeting was based on demographic characteristics, fairness perceptions and brand support suffered relative to broad advertising; relevance, controllability and lower perceived intentionality reduced the effect. *Why it matters:* Being singled out feels unfair, even in advertising.
 
-**Size-based price premiums.** Anderson & Simester, Marketing Science, 2008[^ch07-40]. Large-scale field test. Customers paying a premium for larger sizes perceived it as unfair and bought less; gross profits fell by 6% to 8%. *Why it matters:* Differential pricing that customers can see can backfire in the field.
+**Size-based price premiums.** Anderson & Simester, Marketing Science, 2008[^ch07-42]. Large-scale field test. Customers paying a premium for larger sizes perceived it as unfair and bought less; gross profits fell by 6% to 8%. *Why it matters:* Differential pricing that customers can see can backfire in the field.
 
 ### By the numbers
 
-- Facebook A/B tests with 513,151 people showed demographic targeting reduced fairness perceptions and brand support[^ch07-42]
-- A visible size-based price premium cut a retailer's gross profits by 6% to 8%[^ch07-40]
+- Facebook A/B tests with 513,151 people showed demographic targeting reduced fairness perceptions and brand support[^ch07-44]
+- A visible size-based price premium cut a retailer's gross profits by 6% to 8%[^ch07-42]
 
 ### It works best when
 
-- Targeting is based on attributes that seem irrelevant or uncontrollable[^ch07-42]
-- Price differences are visible to customers[^ch07-40]
+- Targeting is based on attributes that seem irrelevant or uncontrollable[^ch07-44]
+- Price differences are visible to customers[^ch07-42]
 
 ### It weakens or disappears when
 
-- Targeting criteria are relevant to preferences, controllable by consumers or seen as unintentional[^ch07-42]
+- Targeting criteria are relevant to preferences, controllable by consumers or seen as unintentional[^ch07-44]
 
 ### Myth vs. reality
 
-- **Myth:** Customers accept dynamic pricing because airlines have always done it. **Reality:** Price differences from dynamic pricing reduce perceived fairness and satisfaction in experiments.[^ch07-41]
+- **Myth:** Customers accept dynamic pricing because airlines have always done it. **Reality:** Price differences from dynamic pricing reduce perceived fairness and satisfaction in experiments.[^ch07-43]
 
 ### Where you'll see it
 
@@ -994,37 +998,37 @@ Under pay-what-you-want, customers can pay any amount, including nothing. Field 
 
 ### Why it happens
 
-Fairness, reciprocity and self-image concerns lead people to pay more than zero. Paying too little feels bad, which can discourage some from buying. Linking payments to charity gives customers a way to express social concerns.[^ch07-43][^ch07-44]
+Fairness, reciprocity and self-image concerns lead people to pay more than zero. Paying too little feels bad, which can discourage some from buying. Linking payments to charity gives customers a way to express social concerns.[^ch07-45][^ch07-46]
 
 ### The classic study
 
-Ju-Young Kim, Martin Natter and Martin Spann, Journal of Marketing, 2009[^ch07-43]. Three field studies of businesses using pay-what-you-want pricing.
+Ju-Young Kim, Martin Natter and Martin Spann, Journal of Marketing, 2009[^ch07-45]. Three field studies of businesses using pay-what-you-want pricing.
 
 - Prices paid were significantly greater than zero.
 - PWYW could even increase seller revenues.
 
 ### What the research shows
 
-**Souvenir photos and charity.** Gneezy, Gneezy, Nelson & Brown, Science, 2010[^ch07-45]. Field experiment crossing fixed vs. PWYW price with and without a charity component. At a fixed price a charity component only slightly increased demand, but combining PWYW with a charity component was substantially more profitable. *Why it matters:* PWYW plus a good cause can work well.
+**Souvenir photos and charity.** Gneezy, Gneezy, Nelson & Brown, Science, 2010[^ch07-47]. Field experiment crossing fixed vs. PWYW price with and without a charity component. At a fixed price a charity component only slightly increased demand, but combining PWYW with a charity component was substantially more profitable. *Why it matters:* PWYW plus a good cause can work well.
 
-**Why some people don't buy.** Gneezy, Gneezy, Riener & Nelson, PNAS, 2012[^ch07-44]. Compared PWYW with fixed low prices. Fewer consumers often chose to buy under PWYW than at a fixed low price, driven by identity and self-image concerns about paying less than the appropriate price. *Why it matters:* PWYW has a hidden cost: some people opt out.
+**Why some people don't buy.** Gneezy, Gneezy, Riener & Nelson, PNAS, 2012[^ch07-46]. Compared PWYW with fixed low prices. Fewer consumers often chose to buy under PWYW than at a fixed low price, driven by identity and self-image concerns about paying less than the appropriate price. *Why it matters:* PWYW has a hidden cost: some people opt out.
 
 ### By the numbers
 
-- A field experiment with 113,047 participants found PWYW plus a charity component was substantially more profitable than either alone[^ch07-45]
+- A field experiment with 113,047 participants found PWYW plus a charity component was substantially more profitable than either alone[^ch07-47]
 
 ### It works best when
 
-- Part of the payment goes to charity[^ch07-45]
+- Part of the payment goes to charity[^ch07-47]
 
 ### It weakens or disappears when
 
-- Self-image concerns: some customers opt out rather than pay too little[^ch07-44]
+- Self-image concerns: some customers opt out rather than pay too little[^ch07-46]
 
 ### Myth vs. reality
 
-- **Myth:** If you let people pay what they want, they'll pay nothing. **Reality:** In three field studies prices paid were significantly greater than zero.[^ch07-43]
-- **Myth:** PWYW always attracts more buyers. **Reality:** In three field experiments, fewer people often bought under PWYW than at a fixed low price.[^ch07-44]
+- **Myth:** If you let people pay what they want, they'll pay nothing. **Reality:** In three field studies prices paid were significantly greater than zero.[^ch07-45]
+- **Myth:** PWYW always attracts more buyers. **Reality:** In three field experiments, fewer people often bought under PWYW than at a fixed low price.[^ch07-46]
 
 ### Where you'll see it
 
@@ -1067,30 +1071,32 @@ Ju-Young Kim, Martin Natter and Martin Spann, Journal of Marketing, 2009[^ch07-4
 [^ch07-16]: Rick, S. I., Cryder, C. E., & Loewenstein, G. (2008). Tightwads and Spendthrifts. Journal of Consumer Research, 34(6), 767–782. https://doi.org/10.1086/523285
 [^ch07-17]: Shah, A. M., Eisenkraft, N., Bettman, J. R., & Chartrand, T. L. (2016). “Paper or Plastic?”: How We Pay Influences Post-Transaction Connection. Journal of Consumer Research, 42(5), 688–708. https://doi.org/10.1093/jcr/ucv056
 [^ch07-18]: Banker, S., Dunfield, D., Huang, A., & Prelec, D. (2021). Neural mechanisms of credit card spending. Scientific Reports, 11(1). https://doi.org/10.1038/s41598-021-83488-3
-[^ch07-19]: Raghubir, P., & Srivastava, J. (2008). Monopoly money: The effect of payment coupling and form on spending behavior. Journal of Experimental Psychology: Applied, 14(3), 213–225. https://doi.org/10.1037/1076-898x.14.3.213
-[^ch07-20]: Hunt, J. M., Chatterjee, A., Florsheim, R. A., & Kernan, J. B. (1990). Credit Cards as Spending-Facilitating Stimuli: A Test and Extension of Feinberg's Conditioning Hypothesis. Psychological Reports, 67(1), 323–330. https://doi.org/10.2466/pr0.1990.67.1.323
-[^ch07-21]: Atlas, S. A., & Bartels, D. M. (2018). Periodic Pricing and Perceived Contract Benefits. Journal of Consumer Research. https://doi.org/10.1093/jcr/ucx127
-[^ch07-22]: Ashby, R., Sharifi, S., Yao, J., & Ang, L. (2025). The influence of the buy-now-pay-later payment mode on consumer spending decisions. Journal of Retailing, 101(1), 103–119. https://doi.org/10.1016/j.jretai.2025.01.003
-[^ch07-23]: deHaan, E., Kim, J., Lourie, B., & Zhu, C. (2024). Buy Now Pay (Pain?) Later. Management Science, 70(8), 5586–5598. https://doi.org/10.1287/mnsc.2022.03266
-[^ch07-24]: Stewart, N. (2009). The Cost of Anchoring on Credit-Card Minimum Repayments. Psychological Science, 20(1), 39–41. https://doi.org/10.1111/j.1467-9280.2008.02255.x
-[^ch07-25]: Sakaguchi, H., Stewart, N., Gathergood, J., Adams, P., Guttman-Kenney, B., Hayes, L., & Hunt, S. (2022). Default Effects of Credit Card Minimum Payments. Journal of Marketing Research, 59(4), 775–796. https://doi.org/10.1177/00222437211070589
-[^ch07-26]: Vihriälä, E. (2025). Intra-Household Frictions, Anchoring, and the Credit Card Debt Puzzle. Review of Economics and Statistics, 107(2), 510–522. https://doi.org/10.1162/rest_a_01264
-[^ch07-27]: Sakaguchi, H., Gathergood, J., & Stewart, N. (2026). Round Number Preferences and Left-Digit Bias: Evidence from Credit Card Repayments. Management Science, 72(5), 4385–4397. https://doi.org/10.1287/mnsc.2020.01995
-[^ch07-28]: Yadav, M. S., & Monroe, K. B. (1993). How Buyers Perceive Savings in a Bundle Price: An Examination of a Bundle's Transaction Value. Journal of Marketing Research, 30(3), 350–358. https://doi.org/10.1177/002224379303000306
-[^ch07-29]: Soman, D., & Gourville, J. T. (2001). Transaction Decoupling: How Price Bundling Affects the Decision to Consume. Journal of Marketing Research, 38(1), 30–44. https://doi.org/10.1509/jmkr.38.1.30.18828
-[^ch07-30]: Stremersch, S., & Tellis, G. J. (2002). Strategic Bundling of Products and Prices: A New Synthesis for Marketing. Journal of Marketing, 66(1), 55–72. https://doi.org/10.1509/jmkg.66.1.55.18455
-[^ch07-31]: Gourville, J. T., & Soman, D. (1998). Payment Depreciation: the Behavioral Effects of Temporally Separating Payments From Consumption. Journal of Consumer Research, 25(2), 160–174. https://doi.org/10.1086/209533
-[^ch07-32]: Lambrecht, A., & Skiera, B. (2006). Paying Too Much and Being Happy about It: Existence, Causes, and Consequences of Tariff-Choice Biases. Journal of Marketing Research, 43(2), 212–223. https://doi.org/10.1509/jmkr.43.2.212
-[^ch07-33]: Goettler, R. L., & Clay, K. (2011). Tariff Choice with Consumer Learning and Switching Costs. Journal of Marketing Research, 48(4), 633–652. https://doi.org/10.1509/jmkr.48.4.633
-[^ch07-34]: Nunes, J. C. (2000). A Cognitive Model of People's Usage Estimations. Journal of Marketing Research, 37(4), 397–409. https://doi.org/10.1509/jmkr.37.4.397.18788
-[^ch07-35]: Train, K. E., McFadden, D. L., & Ben-Akiva, M. (1987). The Demand for Local Telephone Service: A Fully Discrete Model of Residential Calling Patterns and Service Choices. The RAND Journal of Economics, 18(1), 109. https://doi.org/10.2307/2555538
-[^ch07-36]: Della Vigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review, 96(3), 694–719. https://doi.org/10.1257/aer.96.3.694
-[^ch07-37]: Acland, D., & Levy, M. R. (2015). Naiveté, Projection Bias, and Habit Formation in Gym Attendance. Management Science, 61(1), 146–160. https://doi.org/10.1287/mnsc.2014.2091
-[^ch07-38]: Xia, L., Monroe, K. B., & Cox, J. L. (2004). The Price is Unfair! A Conceptual Framework of Price Fairness Perceptions. Journal of Marketing, 68(4), 1–15. https://doi.org/10.1509/jmkg.68.4.1.42733
-[^ch07-39]: Campbell, M. C., Pomerance, J., & Carter, E. L. P. (2026). Painful Prices: The Moral Harm Model of Price Fairness. Journal of Consumer Research, 53(3), 444–466. https://doi.org/10.1093/jcr/ucaf045
-[^ch07-40]: Anderson, E. T., & Simester, D. I. (2008). Research Note—Does Demand Fall When Customers Perceive That Prices Are Unfair? The Case of Premium Pricing for Large Sizes. Marketing Science, 27(3), 492–500. https://doi.org/10.1287/mksc.1070.0323
-[^ch07-41]: Haws, K. L., & Bearden, W. O. (2006). Dynamic Pricing and Consumer Fairness Perceptions. Journal of Consumer Research, 33(3), 304–311. https://doi.org/10.1086/508435
-[^ch07-42]: Shaddy, F., Friedman, E. M. S., & Toubia, O. (2026). Fairness Perceptions in Demographic Targeting. Journal of Consumer Research, 53(1), 22–47. https://doi.org/10.1093/jcr/ucaf048
-[^ch07-43]: Kim, J.-Y., Natter, M., & Spann, M. (2009). Pay what you Want: A New Participative Pricing Mechanism. Journal of Marketing, 73(1), 44–58. https://doi.org/10.1509/jmkg.73.1.044
-[^ch07-44]: Gneezy, A., Gneezy, U., Riener, G., & Nelson, L. D. (2012). Pay-what-you-want, identity, and self-signaling in markets. Proceedings of the National Academy of Sciences, 109(19), 7236–7240. https://doi.org/10.1073/pnas.1120893109
-[^ch07-45]: Gneezy, A., Gneezy, U., Nelson, L. D., & Brown, A. (2010). Shared Social Responsibility: A Field Experiment in Pay-What-You-Want Pricing and Charitable Giving. Science, 329(5989), 325–327. https://doi.org/10.1126/science.1186744
+[^ch07-19]: Knutson, B., Rick, S., Wimmer, G. E., Prelec, D., & Loewenstein, G. (2007). Neural Predictors of Purchases. Neuron, 53(1), 147–156. https://doi.org/10.1016/j.neuron.2006.11.010
+[^ch07-20]: Raghubir, P., & Srivastava, J. (2008). Monopoly money: The effect of payment coupling and form on spending behavior. Journal of Experimental Psychology: Applied, 14(3), 213–225. https://doi.org/10.1037/1076-898x.14.3.213
+[^ch07-21]: Hunt, J. M., Chatterjee, A., Florsheim, R. A., & Kernan, J. B. (1990). Credit Cards as Spending-Facilitating Stimuli: A Test and Extension of Feinberg's Conditioning Hypothesis. Psychological Reports, 67(1), 323–330. https://doi.org/10.2466/pr0.1990.67.1.323
+[^ch07-22]: Atlas, S. A., & Bartels, D. M. (2018). Periodic Pricing and Perceived Contract Benefits. Journal of Consumer Research. https://doi.org/10.1093/jcr/ucx127
+[^ch07-23]: Ashby, R., Sharifi, S., Yao, J., & Ang, L. (2025). The influence of the buy-now-pay-later payment mode on consumer spending decisions. Journal of Retailing, 101(1), 103–119. https://doi.org/10.1016/j.jretai.2025.01.003
+[^ch07-24]: deHaan, E., Kim, J., Lourie, B., & Zhu, C. (2024). Buy Now Pay (Pain?) Later. Management Science, 70(8), 5586–5598. https://doi.org/10.1287/mnsc.2022.03266
+[^ch07-25]: Stewart, N. (2009). The Cost of Anchoring on Credit-Card Minimum Repayments. Psychological Science, 20(1), 39–41. https://doi.org/10.1111/j.1467-9280.2008.02255.x
+[^ch07-26]: Sakaguchi, H., Stewart, N., Gathergood, J., Adams, P., Guttman-Kenney, B., Hayes, L., & Hunt, S. (2022). Default Effects of Credit Card Minimum Payments. Journal of Marketing Research, 59(4), 775–796. https://doi.org/10.1177/00222437211070589
+[^ch07-27]: Vihriälä, E. (2025). Intra-Household Frictions, Anchoring, and the Credit Card Debt Puzzle. Review of Economics and Statistics, 107(2), 510–522. https://doi.org/10.1162/rest_a_01264
+[^ch07-28]: Sakaguchi, H., Gathergood, J., & Stewart, N. (2026). Round Number Preferences and Left-Digit Bias: Evidence from Credit Card Repayments. Management Science, 72(5), 4385–4397. https://doi.org/10.1287/mnsc.2020.01995
+[^ch07-29]: Yadav, M. S., & Monroe, K. B. (1993). How Buyers Perceive Savings in a Bundle Price: An Examination of a Bundle's Transaction Value. Journal of Marketing Research, 30(3), 350–358. https://doi.org/10.1177/002224379303000306
+[^ch07-30]: Soman, D., & Gourville, J. T. (2001). Transaction Decoupling: How Price Bundling Affects the Decision to Consume. Journal of Marketing Research, 38(1), 30–44. https://doi.org/10.1509/jmkr.38.1.30.18828
+[^ch07-31]: Stremersch, S., & Tellis, G. J. (2002). Strategic Bundling of Products and Prices: A New Synthesis for Marketing. Journal of Marketing, 66(1), 55–72. https://doi.org/10.1509/jmkg.66.1.55.18455
+[^ch07-32]: Gourville, J. T., & Soman, D. (1998). Payment Depreciation: the Behavioral Effects of Temporally Separating Payments From Consumption. Journal of Consumer Research, 25(2), 160–174. https://doi.org/10.1086/209533
+[^ch07-33]: Lambrecht, A., & Skiera, B. (2006). Paying Too Much and Being Happy about It: Existence, Causes, and Consequences of Tariff-Choice Biases. Journal of Marketing Research, 43(2), 212–223. https://doi.org/10.1509/jmkr.43.2.212
+[^ch07-34]: Goettler, R. L., & Clay, K. (2011). Tariff Choice with Consumer Learning and Switching Costs. Journal of Marketing Research, 48(4), 633–652. https://doi.org/10.1509/jmkr.48.4.633
+[^ch07-35]: Nunes, J. C. (2000). A Cognitive Model of People's Usage Estimations. Journal of Marketing Research, 37(4), 397–409. https://doi.org/10.1509/jmkr.37.4.397.18788
+[^ch07-36]: Train, K. E., McFadden, D. L., & Ben-Akiva, M. (1987). The Demand for Local Telephone Service: A Fully Discrete Model of Residential Calling Patterns and Service Choices. The RAND Journal of Economics, 18(1), 109. https://doi.org/10.2307/2555538
+[^ch07-37]: Della Vigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review, 96(3), 694–719. https://doi.org/10.1257/aer.96.3.694
+[^ch07-38]: Acland, D., & Levy, M. R. (2015). Naiveté, Projection Bias, and Habit Formation in Gym Attendance. Management Science, 61(1), 146–160. https://doi.org/10.1287/mnsc.2014.2091
+[^ch07-39]: Carrera, M., Royer, H., Stehr, M., & Sydnor, J. (2018). Can financial incentives help people trying to establish new habits? Experimental evidence with new gym members. Journal of Health Economics, 58, 202–214. https://doi.org/10.1016/j.jhealeco.2018.02.010
+[^ch07-40]: Xia, L., Monroe, K. B., & Cox, J. L. (2004). The Price is Unfair! A Conceptual Framework of Price Fairness Perceptions. Journal of Marketing, 68(4), 1–15. https://doi.org/10.1509/jmkg.68.4.1.42733
+[^ch07-41]: Campbell, M. C., Pomerance, J., & Carter, E. L. P. (2026). Painful Prices: The Moral Harm Model of Price Fairness. Journal of Consumer Research, 53(3), 444–466. https://doi.org/10.1093/jcr/ucaf045
+[^ch07-42]: Anderson, E. T., & Simester, D. I. (2008). Research Note—Does Demand Fall When Customers Perceive That Prices Are Unfair? The Case of Premium Pricing for Large Sizes. Marketing Science, 27(3), 492–500. https://doi.org/10.1287/mksc.1070.0323
+[^ch07-43]: Haws, K. L., & Bearden, W. O. (2006). Dynamic Pricing and Consumer Fairness Perceptions. Journal of Consumer Research, 33(3), 304–311. https://doi.org/10.1086/508435
+[^ch07-44]: Shaddy, F., Friedman, E. M. S., & Toubia, O. (2026). Fairness Perceptions in Demographic Targeting. Journal of Consumer Research, 53(1), 22–47. https://doi.org/10.1093/jcr/ucaf048
+[^ch07-45]: Kim, J.-Y., Natter, M., & Spann, M. (2009). Pay what you Want: A New Participative Pricing Mechanism. Journal of Marketing, 73(1), 44–58. https://doi.org/10.1509/jmkg.73.1.044
+[^ch07-46]: Gneezy, A., Gneezy, U., Riener, G., & Nelson, L. D. (2012). Pay-what-you-want, identity, and self-signaling in markets. Proceedings of the National Academy of Sciences, 109(19), 7236–7240. https://doi.org/10.1073/pnas.1120893109
+[^ch07-47]: Gneezy, A., Gneezy, U., Nelson, L. D., & Brown, A. (2010). Shared Social Responsibility: A Field Experiment in Pay-What-You-Want Pricing and Charitable Giving. Science, 329(5989), 325–327. https://doi.org/10.1126/science.1186744

@@ -133,6 +133,7 @@ Khan and Dhar proposed that a virtuous act gives a temporary boost to our self-i
 
 - Is there a reliable licensing effect in consumer purchases once publication bias is accounted for?
 - Does culture or observation by others moderate it?
+- Future literature watch: Search for licensing effects in real purchase data (none verified)
 
 ## Related terms
 
@@ -150,10 +151,4 @@ Khan and Dhar proposed that a virtuous act gives a temporary boost to our self-i
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Khan & Dhar (2006) scenarios (volunteering, designer jeans vs vacuum cleaner) are unverified-memory: check the full text
-- [ ] Urban et al. (2019) has no abstract: confirm details from the full text (open access)
-- [ ] Search for licensing effects in real purchase data (none verified)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

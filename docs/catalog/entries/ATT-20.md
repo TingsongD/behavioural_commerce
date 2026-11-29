@@ -119,6 +119,7 @@ The self is a well-developed, often-used mental structure, so linking new inform
 
 - Does self-referencing copy change real purchases in field tests?
 - Has the 1997 meta-analysis been updated with bias correction?
+- Future literature watch: Search for an updated meta-analysis of the self-reference effect with publication-bias correction
 
 ## Related terms
 
@@ -135,9 +136,4 @@ The self is a well-developed, often-used mental structure, so linking new inform
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Symons & Johnson (1997) full text for the overall effect size (not in abstract)
-- [ ] Search for an updated meta-analysis of the self-reference effect with publication-bias correction
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

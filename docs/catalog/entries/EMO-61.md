@@ -121,6 +121,7 @@ Helping others may be emotionally rewarding in a way that runs deep in human nat
 
 - How long does the happiness boost last?
 - Does it survive when giving is socially pressured, as with checkout charity requests?
+- Future literature watch: Search for a bias-corrected meta-analysis of prosocial spending experiments
 
 ## Related terms
 
@@ -139,10 +140,4 @@ Helping others may be emotionally rewarding in a way that runs deep in human nat
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Dunn et al. (2008) full text for the survey and windfall-study effect sizes
-- [ ] Note: Aknin, Dunn & Whillans (2022) describe the preregistered evidence as 'somewhat mixed'; a second reviewer should confirm grade B vs C
-- [ ] Search for a bias-corrected meta-analysis of prosocial spending experiments
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

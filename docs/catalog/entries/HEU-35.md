@@ -127,6 +127,7 @@ Information is not just useful; it makes us feel things. Looking at a loss hurts
 
 - Does the ostrich effect apply to bills and subscriptions (not tested in Tier 1 here)?
 - Who is an ostrich and who is a meerkat?
+- Future literature watch: Search for Tier 1 tests of the ostrich effect on bills or subscriptions
 
 ## Related terms
 
@@ -144,9 +145,4 @@ Information is not just useful; it makes us feel things. Looking at a loss hurts
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Karlsson et al. (2009) full text for data and effect size
-- [ ] Search for Tier 1 tests of the ostrich effect on bills or subscriptions
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

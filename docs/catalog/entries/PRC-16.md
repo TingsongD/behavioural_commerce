@@ -129,6 +129,7 @@ A zero price seems to trigger positive feelings, so people act as if 'free' adds
 
 - Is there a meta-analysis or preregistered replication of the original chocolate paradigm?
 - When does 'free' beat an equivalent discount?
+- Future literature watch: Search for a preregistered direct replication of Shampanier et al. (2007)
 
 ## Related terms
 
@@ -145,11 +146,4 @@ A zero price seems to trigger positive feelings, so people act as if 'free' adds
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a preregistered direct replication of Shampanier et al. (2007)
-- [ ] Baumbach (2016, 10.1016/j.ijresmar.2016.01.009) and Hossain & Saini (2015, 10.1016/j.ijresmar.2015.10.001) test the zero-price effect but have no abstract; read full texts
-- [ ] Nicolau (2012, Marketing Letters, 10.1007/s11002-012-9169-2) compares zero-price vs relative thinking; no abstract
-- [ ] Check whether any expression of concern affects Shampanier, Mazar & Ariely (2007); none found in Crossref notices
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

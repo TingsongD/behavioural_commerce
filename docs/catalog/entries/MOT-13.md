@@ -134,6 +134,7 @@ Locke and Latham describe goals as working through a few mechanisms: they direct
 
 - Does goal setting work for consumer goals (saving, spending limits) in field experiments?
 - How large are the side effects identified by critics, empirically?
+- Future literature watch: Search for consumer-finance goal-setting field experiments
 
 ## Related terms
 
@@ -153,11 +154,4 @@ Locke and Latham describe goals as working through a few mechanisms: they direct
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] 'Why it happens' mechanisms (attention, effort, persistence, strategy) are from memory: the Locke & Latham (2002) abstract mentions 'mechanisms' without naming them; verify in the full text
-- [ ] Mento, Steel & Karren (1987) has no abstract: read for its pooled effect size
-- [ ] Section set to Health because the best meta-analysis (Epton et al. 2017) concerns behaviour-change trials; confirm the behaviours are mostly health, or move to General / lab psychology
-- [ ] Search for consumer-finance goal-setting field experiments
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

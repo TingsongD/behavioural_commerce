@@ -135,6 +135,7 @@ A large number of reviews signals popularity, and shoppers treat it as social ev
 
 - Does the 4.2–4.5 inverted U replicate across categories and sites?
 - Why do the two meta-analyses disagree about volume and valence?
+- Future literature watch: "Near-perfect scores seem fake" as a mechanism is untested in these sources; search for a Tier 1 test of perceived manipulation
 
 ## Related terms
 
@@ -154,10 +155,4 @@ A large number of reviews signals popularity, and shoppers treat it as social ev
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Spiegel Research Center (2017) industry report removed as a source; the 4.2–4.5 claim is now cited to Maslowska, Malthouse & Bernritter (2017) only. Read full text to confirm the claim and check whether the inverted U appears in all four categories
-- [ ] Maslowska, Malthouse & Viswanathan (2017, DSS; the v0.1 source) has no abstract in the tool: read full text for its review-exposure and price moderators
-- [ ] "Near-perfect scores seem fake" as a mechanism is untested in these sources; search for a Tier 1 test of perceived manipulation
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

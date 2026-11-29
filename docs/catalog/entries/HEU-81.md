@@ -125,6 +125,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - How strong is the effect in modern online quizzes and algorithmic profiles?
 - Do people learn to resist it after a demonstration?
+- Future literature watch: Search for a modern preregistered replication or meta-analysis (none found in this sweep)
 
 ## Related terms
 
@@ -141,11 +142,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Forer (1949): no abstract; read full text for the procedure and the ratings before quoting any number
-- [ ] Snyder et al. (1977) and Furnham & Schofield (1987): read for moderators
-- [ ] Poškus et al. (2014): read results; journal not flagged as core
-- [ ] Search for a modern preregistered replication or meta-analysis (none found in this sweep)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

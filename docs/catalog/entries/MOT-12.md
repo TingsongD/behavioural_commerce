@@ -133,6 +133,7 @@ One explanation, from self-perception theory, is that we infer our own motives f
 
 - Do the meta-analytic effects survive modern publication-bias correction?
 - How common is crowding out in commerce settings such as paid reviews or loyalty schemes?
+- Future literature watch: Search for a recent bias-corrected meta-analysis of the undermining effect
 
 ## Related terms
 
@@ -152,11 +153,4 @@ One explanation, from self-perception theory, is that we infer our own motives f
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Classic-study details (felt-tip markers, 'Good Player Award', preschool) are unverified-memory: check Lepper et al. (1973) full text
-- [ ] Eisenberger, Pierce & Cameron (1999) comment has no abstract: read to summarise the critique accurately
-- [ ] Read Gneezy & Rustichini (2000) full text (open access) for the exact tasks before describing them
-- [ ] Search for a recent bias-corrected meta-analysis of the undermining effect
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

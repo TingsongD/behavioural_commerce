@@ -714,27 +714,35 @@ In a famous experiment, women who went through an embarrassing 'initiation' to j
 
 Dissonance theory: knowing you suffered for something that turned out to be dull creates inconsistency, which is resolved by valuing it more (Aronson & Mills, 1959). Alternative accounts exist, such as within-trial contrast (Alessandri et al., 2008, title), and effort can also be valued in its own right (Inzlicht et al., 2018).[^ch18-39]
 
+### The classic study
+
+Elliot Aronson and Judson Mills, Journal of Abnormal and Social Psychology, 1959[^ch18-39]. Tested three initiation conditions before joining a group: reading embarrassing material aloud before a group, reading mildly embarrassing material, or no reading.
+
+- Participants who underwent the severe embarrassing-reading initiation evaluated the group more favourably afterward, supporting the effort-justification hypothesis.
+
 ### What the research shows
 
-**The IKEA effect.** Norton, Mochon & Ariely, Journal of Consumer Psychology, 2012[^ch18-40]. Four studies. People valued self-made products more, seeing amateurish creations as similar in value to experts'; the effect dissipated when creations were destroyed or not completed. *Why it matters:* A related consumer effect; the authors frame it in terms of successful completion rather than dissonance (see MOT-17).
+**The effort paradox.** Inzlicht, Shenhav & Olivola, Trends in Cognitive Sciences, 2018[^ch18-40]. Review of effort as both costly and valued. Reviews extensive behavioural and neural evidence for the 'effort paradox': although organisms normally avoid physical and cognitive effort as costly, effort can also add reward value to outcomes and be chosen in its own right.
 
-**Dissonance paradigms under scrutiny.** Vaidis et al., Advances in Methods and Practices in Psychological Science, 2024[^ch18-41]. Multilab replication of the induced-compliance paradigm. The core dissonance prediction was not supported, raising concerns about the robustness of classic dissonance studies. *Why it matters:* Effort justification relies on the same theory; it has not itself been tested at scale.
+**The IKEA effect.** Norton, Mochon & Ariely, Journal of Consumer Psychology, 2012[^ch18-41]. Four studies. People valued self-made products more, seeing amateurish creations as similar in value to experts'; the effect dissipated when creations were destroyed or not completed. *Why it matters:* A related consumer effect; the authors frame it in terms of successful completion rather than dissonance (see MOT-17).
+
+**Dissonance paradigms under scrutiny.** Vaidis et al., Advances in Methods and Practices in Psychological Science, 2024[^ch18-42]. Multilab replication of the induced-compliance paradigm. The core dissonance prediction was not supported, raising concerns about the robustness of classic dissonance studies. *Why it matters:* Effort justification relies on the same theory; it has not itself been tested at scale.
 
 ### By the numbers
 
-- A 39-lab replication of a different classic dissonance paradigm failed, raising doubts about the theory behind effort justification[^ch18-41]
+- A 39-lab replication of a different classic dissonance paradigm failed, raising doubts about the theory behind effort justification[^ch18-42]
 
 ### It works best when
 
-- Effort leads to successful completion (for the related IKEA effect)[^ch18-40]
+- Effort leads to successful completion (for the related IKEA effect)[^ch18-41]
 
 ### It weakens or disappears when
 
-- Creations are destroyed or not completed (IKEA effect dissipated)[^ch18-40]
+- Creations are destroyed or not completed (IKEA effect dissipated)[^ch18-41]
 
 ### Myth vs. reality
 
-- **Myth:** Making customers work harder always makes them value you more. **Reality:** The classic evidence is small-sample lab work; the underlying dissonance theory's flagship paradigm failed a multilab replication.[^ch18-39][^ch18-41]
+- **Myth:** Making customers work harder always makes them value you more. **Reality:** The classic evidence is small-sample lab work; the underlying dissonance theory's flagship paradigm failed a multilab replication.[^ch18-39][^ch18-42]
 
 ### Where you'll see it
 
@@ -769,11 +777,11 @@ Repetition helps at first: people process the message more fully and get familia
 
 ### Why it happens
 
-In Cacioppo and Petty's (1979) experiments, counter-arguing first fell and then rose with repetition, while topic-irrelevant thinking increased, and attitudes followed those thoughts.[^ch18-42]
+In Cacioppo and Petty's (1979) experiments, counter-arguing first fell and then rose with repetition, while topic-irrelevant thinking increased, and attitudes followed those thoughts.[^ch18-43]
 
 ### The classic study
 
-John Cacioppo and Richard Petty, Journal of Personality and Social Psychology, 1979[^ch18-42]. Two experiments in which people heard a persuasive communication zero, one, three or five times, then rated agreement and listed thoughts and recalled arguments.
+John Cacioppo and Richard Petty, Journal of Personality and Social Psychology, 1979[^ch18-43]. Two experiments in which people heard a persuasive communication zero, one, three or five times, then rated agreement and listed thoughts and recalled arguments.
 
 - Agreement first increased, then decreased as exposures increased, regardless of the position advocated.
 - Counter-arguing first decreased, then increased; topic-irrelevant thinking increased with exposure.
@@ -781,31 +789,31 @@ John Cacioppo and Richard Petty, Journal of Personality and Social Psychology, 1
 
 ### What the research shows
 
-**How many exposures?.** Schmidt & Eisend, Journal of Advertising, 2015[^ch18-43]. Meta-analysis of advertising repetition experiments. Maximum attitude was reached at approximately ten exposures, while recall increased linearly and did not level off before the eighth exposure; low involvement and spaced exposures enhanced attitude effects; effects decayed over time. *Why it matters:* The best estimate of 'effective frequency'.
+**How many exposures?.** Schmidt & Eisend, Journal of Advertising, 2015[^ch18-44]. Meta-analysis of advertising repetition experiments. Maximum attitude was reached at approximately ten exposures, while recall increased linearly and did not level off before the eighth exposure; low involvement and spaced exposures enhanced attitude effects; effects decayed over time. *Why it matters:* The best estimate of 'effective frequency'.
 
-**Mere exposure re-examined.** Montoya, Horton, Vevea, Citkowicz & Lauber, Psychological Bulletin, 2017[^ch18-44]. 268 curve estimates from 81 articles. Repeated exposure showed a positive slope and negative quadratic effect consistent with an inverted-U shaped curve for liking. *Why it matters:* The same rise-then-fall pattern appears for simple stimuli.
+**Mere exposure re-examined.** Montoya, Horton, Vevea, Citkowicz & Lauber, Psychological Bulletin, 2017[^ch18-45]. 268 curve estimates from 81 articles. Repeated exposure showed a positive slope and negative quadratic effect consistent with an inverted-U shaped curve for liking. *Why it matters:* The same rise-then-fall pattern appears for simple stimuli.
 
-**Wear-in and wear-out review.** Pechmann & Stewart, Current Issues and Research in Advertising, 1988[^ch18-45]. Critical review of advertising repetition research. Many apparently contradictory findings about repetition are complementary once studies are grouped by methods and measures. *Why it matters:* Explains why the repetition literature looked confusing.
+**Wear-in and wear-out review.** Pechmann & Stewart, Current Issues and Research in Advertising, 1988[^ch18-46]. Critical review of advertising repetition research. Many apparently contradictory findings about repetition are complementary once studies are grouped by methods and measures. *Why it matters:* Explains why the repetition literature looked confusing.
 
 ### By the numbers
 
-- Ad attitudes peak at approximately ten exposures in experiments; recall keeps rising through at least eight[^ch18-43]
-- A meta-analysis of 268 curve estimates from 81 articles found an inverted-U relationship between exposure and liking[^ch18-44]
+- Ad attitudes peak at approximately ten exposures in experiments; recall keeps rising through at least eight[^ch18-44]
+- A meta-analysis of 268 curve estimates from 81 articles found an inverted-U relationship between exposure and liking[^ch18-45]
 
 ### It works best when
 
-- Involvement is low and exposures are spaced (for brand attitude)[^ch18-43]
-- Exposures are embedded and massed (for recall)[^ch18-43]
+- Involvement is low and exposures are spaced (for brand attitude)[^ch18-44]
+- Exposures are embedded and massed (for recall)[^ch18-44]
 
 ### It weakens or disappears when
 
-- Too many exposures: agreement declined as counter-arguing rose[^ch18-42]
-- Time passes after exposure: repetition effects decay[^ch18-43]
+- Too many exposures: agreement declined as counter-arguing rose[^ch18-43]
+- Time passes after exposure: repetition effects decay[^ch18-44]
 
 ### Myth vs. reality
 
-- **Myth:** One or two exposures are enough; more is wasted. **Reality:** The meta-analysis supports the 'repetitionists': attitudes peaked around ten exposures in experiments.[^ch18-43]
-- **Myth:** More repetition always helps. **Reality:** Agreement first rose then fell with repeated exposure.[^ch18-42]
+- **Myth:** One or two exposures are enough; more is wasted. **Reality:** The meta-analysis supports the 'repetitionists': attitudes peaked around ten exposures in experiments.[^ch18-44]
+- **Myth:** More repetition always helps. **Reality:** Agreement first rose then fell with repeated exposure.[^ch18-43]
 
 ### Where you'll see it
 
@@ -842,37 +850,37 @@ Specific, precise numbers ('reduces energy use by 23.7%') can sound more scienti
 
 ### Why it happens
 
-Precise numbers are seen as more informative and scientific, which signals the advertiser's competence (Xie & Kronrod, 2012).[^ch18-46]
+Precise numbers are seen as more informative and scientific, which signals the advertiser's competence (Xie & Kronrod, 2012).[^ch18-47]
 
 ### The classic study
 
-Guang-Xin Xie and Ann Kronrod, Journal of Advertising, 2012[^ch18-46]. Four experiments testing how numerical precision in green advertising claims affects perceived company competence.
+Guang-Xin Xie and Ann Kronrod, Journal of Advertising, 2012[^ch18-47]. Four experiments testing how numerical precision in green advertising claims affects perceived company competence.
 
 - Consumers low in advertising scepticism saw companies as more competent when shown precise numbers.
 - Highly sceptical consumers were less affected, unless they knew little about the topic.
 
 ### What the research shows
 
-**No precision effect for citizens.** Olsen, Journal of Behavioral Public Administration, 2018[^ch18-47]. Set of experiments (n = 1,505). No convincing evidence of a precision effect: citizens' evaluations of performance numbers were largely unaffected by roundness or precision. *Why it matters:* The effect may not generalise.
+**No precision effect for citizens.** Olsen, Journal of Behavioral Public Administration, 2018[^ch18-48]. Set of experiments (n = 1,505). No convincing evidence of a precision effect: citizens' evaluations of performance numbers were largely unaffected by roundness or precision. *Why it matters:* The effect may not generalise.
 
-**Numbers and the route to persuasion.** Yalch & Elmore-Yalch, Journal of Consumer Research, 1984[^ch18-48]. Tested a message quantification strategy. Tested hypotheses about the effects of quantifying a message on persuasion (results not in abstract). *Why it matters:* An early consumer study of numbers in messages.
+**Numbers and the route to persuasion.** Yalch & Elmore-Yalch, Journal of Consumer Research, 1984[^ch18-49]. Tested a message quantification strategy. Tested hypotheses about the effects of quantifying a message on persuasion (results not in abstract). *Why it matters:* An early consumer study of numbers in messages.
 
 ### By the numbers
 
-- A set of experiments with 1,505 people found no convincing precision effect for public-sector performance numbers[^ch18-47]
+- A set of experiments with 1,505 people found no convincing precision effect for public-sector performance numbers[^ch18-48]
 
 ### It works best when
 
-- Consumers are low in advertising scepticism, or sceptical but uninformed about the topic[^ch18-46]
+- Consumers are low in advertising scepticism, or sceptical but uninformed about the topic[^ch18-47]
 
 ### It weakens or disappears when
 
-- Consumers are highly sceptical and knowledgeable[^ch18-46]
-- Political-administrative performance numbers[^ch18-47]
+- Consumers are highly sceptical and knowledgeable[^ch18-47]
+- Political-administrative performance numbers[^ch18-48]
 
 ### Myth vs. reality
 
-- **Myth:** Precise numbers always make claims more believable. **Reality:** The effect depended on scepticism in advertising experiments and was absent in a public-sector test.[^ch18-46][^ch18-47]
+- **Myth:** Precise numbers always make claims more believable. **Reality:** The effect depended on scepticism in advertising experiments and was absent in a public-sector test.[^ch18-47][^ch18-48]
 
 ### Where you'll see it
 
@@ -912,32 +920,32 @@ Vivid information, emotionally interesting, concrete and imagery-provoking, is a
 
 ### Why it happens
 
-Vividness may increase supportive thinking about a message when it illustrates the core claim (Guadagno et al., 2011), but vivid elements that are off-point can interfere with understanding (Frey & Eagly, 1993).[^ch18-49][^ch18-50]
+Vividness may increase supportive thinking about a message when it illustrates the core claim (Guadagno et al., 2011), but vivid elements that are off-point can interfere with understanding (Frey & Eagly, 1993).[^ch18-50][^ch18-51]
 
 ### What the research shows
 
-**The meta-analysis.** Blondé & Girandola, Social Influence, 2016[^ch18-51]. 27 articles, k = 43, N = 7,575. Vividness had a small-to-medium effect on attitudes (d = .31) and behavioural intention (d = .39), moderated by memory recall, cognitive elaboration and topic valence. *Why it matters:* Suggests the effect is real but modest.
+**The meta-analysis.** Blondé & Girandola, Social Influence, 2016[^ch18-52]. 27 articles, k = 43, N = 7,575. Vividness had a small-to-medium effect on attitudes (d = .31) and behavioural intention (d = .39), moderated by memory recall, cognitive elaboration and topic valence. *Why it matters:* Suggests the effect is real but modest.
 
-**Vividness can backfire.** Frey & Eagly, Journal of Personality and Social Psychology, 1993[^ch18-50]. Messages on two social issues under low vs high attentional constraint. When messages were encountered incidentally, vivid messages were less memorable and less persuasive than pallid ones; when attention was required, vividness had no impact. *Why it matters:* Colourful language can get in the way.
+**Vividness can backfire.** Frey & Eagly, Journal of Personality and Social Psychology, 1993[^ch18-51]. Messages on two social issues under low vs high attentional constraint. When messages were encountered incidentally, vivid messages were less memorable and less persuasive than pallid ones; when attention was required, vividness had no impact. *Why it matters:* Colourful language can get in the way.
 
-**Vivid where it counts.** Guadagno, Rhoads & Sagarin, Personality and Social Psychology Bulletin, 2011[^ch18-49]. Two experiments vivifying central vs non-central features. Superior persuasion appeared only when the central thesis was vivified, mediated by supportive elaboration; off-thesis vividness undercut persuasion. *Why it matters:* Practical guidance: make the main point vivid, not the decoration.
+**Vivid where it counts.** Guadagno, Rhoads & Sagarin, Personality and Social Psychology Bulletin, 2011[^ch18-50]. Two experiments vivifying central vs non-central features. Superior persuasion appeared only when the central thesis was vivified, mediated by supportive elaboration; off-thesis vividness undercut persuasion. *Why it matters:* Practical guidance: make the main point vivid, not the decoration.
 
 ### By the numbers
 
-- Across 43 effects (N = 7,575), vivid messages had a small-to-medium persuasive advantage (d = .31 for attitudes)[^ch18-51]
+- Across 43 effects (N = 7,575), vivid messages had a small-to-medium persuasive advantage (d = .31 for attitudes)[^ch18-52]
 
 ### It works best when
 
-- Vividness illustrates the central thesis[^ch18-49]
+- Vividness illustrates the central thesis[^ch18-50]
 
 ### It weakens or disappears when
 
-- Messages are encountered incidentally and vivid elements distract[^ch18-50]
-- Vividness is applied to non-central features[^ch18-49]
+- Messages are encountered incidentally and vivid elements distract[^ch18-51]
+- Vividness is applied to non-central features[^ch18-50]
 
 ### Myth vs. reality
 
-- **Myth:** A vivid testimonial always beats statistics. **Reality:** Vividness helped only when it targeted the central point, and could reduce persuasion when off-point.[^ch18-49][^ch18-50]
+- **Myth:** A vivid testimonial always beats statistics. **Reality:** Vividness helped only when it targeted the central point, and could reduce persuasion when off-point.[^ch18-50][^ch18-51]
 
 ### Where you'll see it
 
@@ -972,11 +980,11 @@ Rhetorical questions may lead people to process a message more carefully. Whethe
 
 ### Why it happens
 
-When the rhetorical form is subtle, it can enhance elaboration of the arguments; when salient, it directs attention to the source and its motives (Ahluwalia & Burnkrant, 2004).[^ch18-52]
+When the rhetorical form is subtle, it can enhance elaboration of the arguments; when salient, it directs attention to the source and its motives (Ahluwalia & Burnkrant, 2004).[^ch18-53]
 
 ### The classic study
 
-Rohini Ahluwalia and Robert Burnkrant, Journal of Consumer Research, 2004[^ch18-52]. Two experiments testing when rhetorical questions in ads increase argument processing versus attention to the source.
+Rohini Ahluwalia and Robert Burnkrant, Journal of Consumer Research, 2004[^ch18-53]. Two experiments testing when rhetorical questions in ads increase argument processing versus attention to the source.
 
 - Rhetorical questions enhanced argument elaboration when the rhetorical format was low in salience.
 - When the format was highly salient, attention shifted to the message source.
@@ -984,25 +992,25 @@ Rohini Ahluwalia and Robert Burnkrant, Journal of Consumer Research, 2004[^ch18-
 
 ### What the research shows
 
-**Question headlines get clicks.** Lai & Farbrot, Social Influence, 2014[^ch18-53]. Two field experiments. Question headlines generated more readership than declarative headlines; self-referencing question headlines did best; effects varied by topic. *Why it matters:* Field evidence on attention, not persuasion.
+**Question headlines get clicks.** Lai & Farbrot, Social Influence, 2014[^ch18-54]. Two field experiments. Question headlines generated more readership than declarative headlines; self-referencing question headlines did best; effects varied by topic. *Why it matters:* Field evidence on attention, not persuasion.
 
 ### By the numbers
 
-- Two field experiments found question headlines generated more readership than statements[^ch18-53]
+- Two field experiments found question headlines generated more readership than statements[^ch18-54]
 
 ### It works best when
 
-- The rhetorical format is subtle (low salience)[^ch18-52]
-- Question headlines include self-referencing cues[^ch18-53]
+- The rhetorical format is subtle (low salience)[^ch18-53]
+- Question headlines include self-referencing cues[^ch18-54]
 
 ### It weakens or disappears when
 
-- The rhetorical format is highly salient, shifting attention to the source[^ch18-52]
-- Effects of question headlines vary across topics[^ch18-53]
+- The rhetorical format is highly salient, shifting attention to the source[^ch18-53]
+- Effects of question headlines vary across topics[^ch18-54]
 
 ### Myth vs. reality
 
-- **Myth:** Asking a question in your ad always makes it more persuasive. **Reality:** Effects depend on how salient the device is; salient rhetorical questions direct attention to the persuader.[^ch18-52]
+- **Myth:** Asking a question in your ad always makes it more persuasive. **Reality:** Effects depend on how salient the device is; salient rhetorical questions direct attention to the persuader.[^ch18-53]
 
 ### Where you'll see it
 
@@ -1037,44 +1045,44 @@ Tailoring means adapting a message to a person's characteristics, behaviour or p
 
 ### Why it happens
 
-Tailored messages seem more relevant. A meta-analytic model found perceived relevance, not perceived intrusiveness, explained the persuasiveness of personalised ads (Yeo et al., 2025).[^ch18-54]
+Tailored messages seem more relevant. A meta-analytic model found perceived relevance, not perceived intrusiveness, explained the persuasiveness of personalised ads (Yeo et al., 2025).[^ch18-55]
 
 ### The classic study
 
-Seth Noar, Christina Benac and Melissa Harris, Psychological Bulletin, 2007[^ch18-55]. Meta-analysis of 57 studies (N = 58,454) of tailored print health behaviour change interventions.
+Seth Noar, Christina Benac and Melissa Harris, Psychological Bulletin, 2007[^ch18-56]. Meta-analysis of 57 studies (N = 58,454) of tailored print health behaviour change interventions.
 
 - The weighted mean effect of tailoring on health behaviour change was r = .074.
 - Effects were moderated by comparison condition, behaviour, population, materials, number of contacts, follow-up length and what was tailored.
 
 ### What the research shows
 
-**Psychological targeting.** Matz, Kosinski, Nave & Stillwell, PNAS, 2017[^ch18-56]. Three field experiments reaching over 3.5 million people. Ads matched to extraversion or openness resulted in up to 40% more clicks and up to 50% more purchases than mismatched or unpersonalised ads. *Why it matters:* Vivid large-scale result, but see the critique.
+**Psychological targeting.** Matz, Kosinski, Nave & Stillwell, PNAS, 2017[^ch18-57]. Three field experiments reaching over 3.5 million people. Ads matched to extraversion or openness resulted in up to 40% more clicks and up to 50% more purchases than mismatched or unpersonalised ads. *Why it matters:* Vivid large-scale result, but see the critique.
 
-**A methodological critique.** Eckles, Gordon & Johnson, PNAS, 2018[^ch18-57]. Letter on the Matz et al. study. Argues field studies of psychologically targeted ads face threats to internal validity (abstract is a pointer only; arguments need full text). *Why it matters:* Platform ad delivery can confound such experiments.
+**A methodological critique.** Eckles, Gordon & Johnson, PNAS, 2018[^ch18-58]. Letter on the Matz et al. study. Argues field studies of psychologically targeted ads face threats to internal validity (abstract is a pointer only; arguments need full text). *Why it matters:* Platform ad delivery can confound such experiments.
 
-**Retargeting: what, when and where.** Bleier & Eisenbeiss, Marketing Science, 2015[^ch18-58]. Two large-scale field experiments and two lab experiments. Personalisation can substantially enhance banner effectiveness, especially early in the purchase process; highly personalised banners lose effectiveness quickly ('overpersonalization'); view-through gains depend on the website context. *Why it matters:* Shows personalisation's benefits are conditional.
+**Retargeting: what, when and where.** Bleier & Eisenbeiss, Marketing Science, 2015[^ch18-59]. Two large-scale field experiments and two lab experiments. Personalisation can substantially enhance banner effectiveness, especially early in the purchase process; highly personalised banners lose effectiveness quickly ('overpersonalization'); view-through gains depend on the website context. *Why it matters:* Shows personalisation's benefits are conditional.
 
-**Advertising meta-analysis.** Yeo, Chu & Li, Journal of Advertising Research, 2025[^ch18-54]. 53 experimental studies. Personalised advertising was generally more effective than generic advertising for overall persuasion, attitudes and intentions; perceived relevance explained the effect. *Why it matters:* The current best estimate for ads.
+**Advertising meta-analysis.** Yeo, Chu & Li, Journal of Advertising Research, 2025[^ch18-55]. 53 experimental studies. Personalised advertising was generally more effective than generic advertising for overall persuasion, attitudes and intentions; perceived relevance explained the effect. *Why it matters:* The current best estimate for ads.
 
 ### By the numbers
 
-- Tailored health print materials: r = .074 across 57 studies and 58,454 people[^ch18-55]
-- Personality-matched Facebook ads produced up to 40% more clicks and up to 50% more purchases (contested)[^ch18-56]
-- A meta-analysis of 53 experiments found personalised ads more persuasive than generic ones[^ch18-54]
+- Tailored health print materials: r = .074 across 57 studies and 58,454 people[^ch18-56]
+- Personality-matched Facebook ads produced up to 40% more clicks and up to 50% more purchases (contested)[^ch18-57]
+- A meta-analysis of 53 experiments found personalised ads more persuasive than generic ones[^ch18-55]
 
 ### It works best when
 
-- The consumer is early in the purchase process and has just visited the store[^ch18-58]
-- The personalised message is perceived as relevant[^ch18-54]
+- The consumer is early in the purchase process and has just visited the store[^ch18-59]
+- The personalised message is perceived as relevant[^ch18-55]
 
 ### It weakens or disappears when
 
-- Highly personalised banners shown long after the last visit lose effectiveness[^ch18-58]
-- Personalised ads on motive-incongruent websites reduced view-through[^ch18-58]
+- Highly personalised banners shown long after the last visit lose effectiveness[^ch18-59]
+- Personalised ads on motive-incongruent websites reduced view-through[^ch18-59]
 
 ### Myth vs. reality
 
-- **Myth:** Personality-targeted ads are a proven mass-manipulation tool. **Reality:** The headline field study has been challenged on internal validity, and average tailoring effects are often small.[^ch18-57][^ch18-55]
+- **Myth:** Personality-targeted ads are a proven mass-manipulation tool. **Reality:** The headline field study has been challenged on internal validity, and average tailoring effects are often small.[^ch18-58][^ch18-56]
 
 ### Where you'll see it
 
@@ -1115,41 +1123,41 @@ Companies need data to personalise, but customers who care about privacy are les
 
 ### Why it happens
 
-People hold norms about how their information should flow. When ads reveal flows that violate these norms, such as data obtained from other websites or inferred by the firm, privacy concern outweighs the desire for personalisation (Kim et al., 2019). Perceived control over personal information makes personalised ads more acceptable (Tucker, 2014).[^ch18-59][^ch18-60]
+People hold norms about how their information should flow. When ads reveal flows that violate these norms, such as data obtained from other websites or inferred by the firm, privacy concern outweighs the desire for personalisation (Kim et al., 2019). Perceived control over personal information makes personalised ads more acceptable (Tucker, 2014).[^ch18-60][^ch18-61]
 
 ### The classic study
 
-Naveen Farag Awad and M. S. Krishnan, MIS Quarterly, 2006[^ch18-61]. Surveyed over 400 online consumers about information transparency and willingness to be profiled for personalisation.
+Naveen Farag Awad and M. S. Krishnan, MIS Quarterly, 2006[^ch18-62]. Surveyed over 400 online consumers about information transparency and willingness to be profiled for personalisation.
 
 - Customers who desire greater information transparency are less willing to be profiled online.
 - Firms face a dilemma: the consumers who most value transparency features are least willing to participate in personalisation.
 
 ### What the research shows
 
-**Privacy controls double clicks.** Tucker, Journal of Marketing Research, 2014[^ch18-60]. Randomised field experiment spanning a privacy-policy change. Before the change, personalised ads did not perform particularly well; after users gained more control over their personal information, they were nearly twice as likely to click on personalised ads. *Why it matters:* Control, not less personalisation, made the difference.
+**Privacy controls double clicks.** Tucker, Journal of Marketing Research, 2014[^ch18-61]. Randomised field experiment spanning a privacy-policy change. Before the change, personalised ads did not perform particularly well; after users gained more control over their personal information, they were nearly twice as likely to click on personalised ads. *Why it matters:* Control, not less personalisation, made the difference.
 
-**Why am I seeing this ad?.** Kim, Barasz & John, Journal of Consumer Research, 2019[^ch18-59]. Studies of ad transparency. Revealing unacceptable information flows reduced ad effectiveness; on a trusted platform, revealing acceptable flows increased effectiveness, including in field studies. *Why it matters:* Transparency helps or hurts depending on what it reveals.
+**Why am I seeing this ad?.** Kim, Barasz & John, Journal of Consumer Research, 2019[^ch18-60]. Studies of ad transparency. Revealing unacceptable information flows reduced ad effectiveness; on a trusted platform, revealing acceptable flows increased effectiveness, including in field studies. *Why it matters:* Transparency helps or hurts depending on what it reveals.
 
-**EU privacy rules and ad effectiveness.** Goldfarb & Tucker, Management Science, 2011[^ch18-62]. 3.3 million survey takers exposed to 9,596 campaigns. After EU privacy regulation restricted data use, display advertising became far less effective at changing stated purchase intent, relative to other countries. *Why it matters:* Shows personalisation's value is real, which is why the trade-off matters.
+**EU privacy rules and ad effectiveness.** Goldfarb & Tucker, Management Science, 2011[^ch18-63]. 3.3 million survey takers exposed to 9,596 campaigns. After EU privacy regulation restricted data use, display advertising became far less effective at changing stated purchase intent, relative to other countries. *Why it matters:* Shows personalisation's value is real, which is why the trade-off matters.
 
 ### By the numbers
 
-- After a social network gave users more privacy control, they were nearly twice as likely to click personalised ads[^ch18-60]
-- EU privacy rules reduced display-ad effectiveness, based on 3.3 million survey takers and 9,596 campaigns[^ch18-62]
+- After a social network gave users more privacy control, they were nearly twice as likely to click personalised ads[^ch18-61]
+- EU privacy rules reduced display-ad effectiveness, based on 3.3 million survey takers and 9,596 campaigns[^ch18-63]
 
 ### It works best when
 
-- Users perceive control over their personal information[^ch18-60]
-- The platform is trusted and information flows are acceptable[^ch18-59]
+- Users perceive control over their personal information[^ch18-61]
+- The platform is trusted and information flows are acceptable[^ch18-60]
 
 ### It weakens or disappears when
 
-- Ads reveal information obtained from other sites or inferred by the firm[^ch18-59]
-- Consumers who value information transparency are less willing to be profiled[^ch18-61]
+- Ads reveal information obtained from other sites or inferred by the firm[^ch18-60]
+- Consumers who value information transparency are less willing to be profiled[^ch18-62]
 
 ### Myth vs. reality
 
-- **Myth:** People say they care about privacy but don't act on it, so it doesn't matter to marketers. **Reality:** Field evidence shows privacy control and transparency measurably change how people respond to personalised ads.[^ch18-60][^ch18-59]
+- **Myth:** People say they care about privacy but don't act on it, so it doesn't matter to marketers. **Reality:** Field evidence shows privacy control and transparency measurably change how people respond to personalised ads.[^ch18-61][^ch18-60]
 
 ### Where you'll see it
 
@@ -1189,11 +1197,11 @@ The old slogan says sex sells. Two meta-analyses of advertising experiments sugg
 
 ### Why it happens
 
-Sexual cues are emotionally arousing and grab attention, which demands cognitive resources and can leave less for processing the brand (Lull & Bushman, 2015). The ad is remembered; the brand isn't (Wirtz, Sparks & Zimbres, 2018).[^ch18-63][^ch18-64]
+Sexual cues are emotionally arousing and grab attention, which demands cognitive resources and can leave less for processing the brand (Lull & Bushman, 2015). The ad is remembered; the brand isn't (Wirtz, Sparks & Zimbres, 2018).[^ch18-64][^ch18-65]
 
 ### The classic study
 
-Robert Lull and Brad Bushman, Psychological Bulletin, 2015[^ch18-63]. Meta-analysed 53 experiments with 8,489 participants on sexual and violent media and ads and their effects on brand memory, brand attitudes and buying intentions.
+Robert Lull and Brad Bushman, Psychological Bulletin, 2015[^ch18-64]. Meta-analysed 53 experiments with 8,489 participants on sexual and violent media and ads and their effects on brand memory, brand attitudes and buying intentions.
 
 - Brands advertised with sexual ads were evaluated less favourably than brands in neutral ads.
 - There were no significant effects of sexual ads on memory or buying intentions.
@@ -1202,29 +1210,29 @@ Robert Lull and Brad Bushman, Psychological Bulletin, 2015[^ch18-63]. Meta-analy
 
 ### What the research shows
 
-**Ad memory up, brand memory flat.** Wirtz, Sparks & Zimbres, International Journal of Advertising, 2018[^ch18-64]. Meta-analysis. Sexual appeals increased ad recognition and recall (d = .38) but not brand recognition and recall (d = .09). They had no effect on attitude to the ad overall (d = −0.07), a small negative effect on brand attitude (d = −.22) and no effect on purchase intention (d = .01). Men rated sexy ads more positively (d = .27) and women more negatively (d = −.38). *Why it matters:* Gives precise numbers for the 'sex sells' myth.
+**Ad memory up, brand memory flat.** Wirtz, Sparks & Zimbres, International Journal of Advertising, 2018[^ch18-65]. Meta-analysis. Sexual appeals increased ad recognition and recall (d = .38) but not brand recognition and recall (d = .09). They had no effect on attitude to the ad overall (d = −0.07), a small negative effect on brand attitude (d = −.22) and no effect on purchase intention (d = .01). Men rated sexy ads more positively (d = .27) and women more negatively (d = −.38). *Why it matters:* Gives precise numbers for the 'sex sells' myth.
 
-**The sex-and-violence meta-analysis.** Lull & Bushman, Psychological Bulletin, 2015[^ch18-63]. Meta-analysis. Sexual ads lowered brand evaluations and had no significant effect on memory or buying intentions; more intense sexual content was worse. Congruent media and ad content (e.g. a violent ad in a violent programme) improved memory and buying intentions. *Why it matters:* An independent meta-analysis reaching the same conclusion.
+**The sex-and-violence meta-analysis.** Lull & Bushman, Psychological Bulletin, 2015[^ch18-64]. Meta-analysis. Sexual ads lowered brand evaluations and had no significant effect on memory or buying intentions; more intense sexual content was worse. Congruent media and ad content (e.g. a violent ad in a violent programme) improved memory and buying intentions. *Why it matters:* An independent meta-analysis reaching the same conclusion.
 
 ### By the numbers
 
-- Sexy ads: ad recall up (d = .38), brand recall flat (d = .09), purchase intention unchanged (d = .01)[^ch18-64]
-- Small negative effect of sexual appeals on brand attitude (d = −.22)[^ch18-64]
-- Meta-analysis of 53 experiments and 8,489 participants: sex and violence never helped ad effectiveness[^ch18-63]
+- Sexy ads: ad recall up (d = .38), brand recall flat (d = .09), purchase intention unchanged (d = .01)[^ch18-65]
+- Small negative effect of sexual appeals on brand attitude (d = −.22)[^ch18-65]
+- Meta-analysis of 53 experiments and 8,489 participants: sex and violence never helped ad effectiveness[^ch18-64]
 
 ### It works best when
 
-- Outcome is memory for the ad itself (not the brand)[^ch18-64]
-- Audience is male (more positive ad evaluations)[^ch18-64]
+- Outcome is memory for the ad itself (not the brand)[^ch18-65]
+- Audience is male (more positive ad evaluations)[^ch18-65]
 
 ### It weakens or disappears when
 
-- Audience is female (more negative ad evaluations)[^ch18-64]
-- Sexual content is more intense[^ch18-63]
+- Audience is female (more negative ad evaluations)[^ch18-65]
+- Sexual content is more intense[^ch18-64]
 
 ### Myth vs. reality
 
-- **Myth:** Sex sells. **Reality:** Across experiments, sexual appeals did not raise purchase intention (d = .01) and slightly lowered brand attitudes (d = −.22).[^ch18-64]
+- **Myth:** Sex sells. **Reality:** Across experiments, sexual appeals did not raise purchase intention (d = .01) and slightly lowered brand attitudes (d = −.22).[^ch18-65]
 
 ### Where you'll see it
 
@@ -1265,11 +1273,11 @@ Comparative ads ('our phone lasts longer than Brand X') tend to work better than
 
 ### Why it happens
 
-Naming a well-known rival invites people to process the message and puts the sponsor in the same frame as the leader, while the obvious self-interest of the comparison lowers trust in the source (Grewal et al., 1997; mechanisms need the full text).[^ch18-65]
+Naming a well-known rival invites people to process the message and puts the sponsor in the same frame as the leader, while the obvious self-interest of the comparison lowers trust in the source (Grewal et al., 1997; mechanisms need the full text).[^ch18-66]
 
 ### The classic study
 
-Dhruv Grewal, Sukumar Kavanoor, Edward Fern, Carolyn Costley and James Barnes, Journal of Marketing, 1997[^ch18-65]. Meta-analysis of research on comparative versus non-comparative advertising, after mixed findings in earlier reviews.
+Dhruv Grewal, Sukumar Kavanoor, Edward Fern, Carolyn Costley and James Barnes, Journal of Marketing, 1997[^ch18-66]. Meta-analysis of research on comparative versus non-comparative advertising, after mixed findings in earlier reviews.
 
 - Comparative ads were more effective at generating attention, message and brand awareness, message processing, favourable brand attitudes, purchase intentions and purchase behaviours.
 - They evoked lower source believability and a less favourable attitude to the ad.
@@ -1277,24 +1285,24 @@ Dhruv Grewal, Sukumar Kavanoor, Edward Fern, Carolyn Costley and James Barnes, J
 
 ### What the research shows
 
-**The meta-analysis.** Grewal, Kavanoor, Fern, Costley & Barnes, Journal of Marketing, 1997[^ch18-65]. Meta-analysis with moderator analyses. Comparative ads outperformed non-comparative ads on attention, awareness, processing, brand attitudes, purchase intentions and behaviours, but lowered believability and ad liking. Market position, enhanced credibility, message content and type of dependent measure moderated the effects. *Why it matters:* The main evidence base for the effect.
+**The meta-analysis.** Grewal, Kavanoor, Fern, Costley & Barnes, Journal of Marketing, 1997[^ch18-66]. Meta-analysis with moderator analyses. Comparative ads outperformed non-comparative ads on attention, awareness, processing, brand attitudes, purchase intentions and behaviours, but lowered believability and ad liking. Market position, enhanced credibility, message content and type of dependent measure moderated the effects. *Why it matters:* The main evidence base for the effect.
 
 ### By the numbers
 
-- Comparative ads raised attention, brand awareness, purchase intentions and purchase behaviour, but lowered source believability[^ch18-65]
+- Comparative ads raised attention, brand awareness, purchase intentions and purchase behaviour, but lowered source believability[^ch18-66]
 
 ### It works best when
 
-- The sponsor is a new brand comparing itself with an established one[^ch18-65]
-- Credibility is enhanced (moderator in the meta-analysis)[^ch18-65]
+- The sponsor is a new brand comparing itself with an established one[^ch18-66]
+- Credibility is enhanced (moderator in the meta-analysis)[^ch18-66]
 
 ### It weakens or disappears when
 
-- Outcomes are believability of the source and liking for the ad itself[^ch18-65]
+- Outcomes are believability of the source and liking for the ad itself[^ch18-66]
 
 ### Myth vs. reality
 
-- **Myth:** Mentioning a competitor just gives them free publicity. **Reality:** On average, comparative ads improved the sponsor's brand attitudes and purchase intentions relative to non-comparative ads, especially for new brands.[^ch18-65]
+- **Myth:** Mentioning a competitor just gives them free publicity. **Reality:** On average, comparative ads improved the sponsor's brand attitudes and purchase intentions relative to non-comparative ads, especially for new brands.[^ch18-66]
 
 ### Where you'll see it
 
@@ -1362,29 +1370,30 @@ Comparative advertising is lawful in the US and EU if it is truthful, compares l
 [^ch18-37]: Venkatesh, V., & Davis, F. D. (2000). A Theoretical Extension of the Technology Acceptance Model: Four Longitudinal Field Studies. Management Science, 46(2), 186–204. https://doi.org/10.1287/mnsc.46.2.186.11926
 [^ch18-38]: Gefen, D., Karahanna, E., & Straub, D. W. (2003). Trust and TAM in Online Shopping: An Integrated Model1. MIS Quarterly, 27(1), 51–90. https://doi.org/10.2307/30036519
 [^ch18-39]: Aronson, E., & Mills, J. (1959). The effect of severity of initiation on liking for a group. The Journal of Abnormal and Social Psychology, 59(2), 177–181. https://doi.org/10.1037/h0047195
-[^ch18-40]: Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453–460. https://doi.org/10.1016/j.jcps.2011.08.002
-[^ch18-41]: Vaidis, D. C., Sleegers, W. W. A., van Leeuwen, F., DeMarree, K. G., Sætrevik, B., Ross, R. M., Schmidt, K., Protzko, J., Morvinski, C., Ghasemi, O., Roberts, A. J., Stone, J., Bran, A., Gourdon-Kanhukamwe, A., Gunsoy, C., Moussaoui, L. S., Smith, A. R., Nugier, A., Fayant, M.-P. ... Priolo, D. (2024). A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance. Advances in Methods and Practices in Psychological Science, 7(1). https://doi.org/10.1177/25152459231213375
-[^ch18-42]: Cacioppo, J. T., & Petty, R. E. (1979). Effects of message repetition and position on cognitive response, recall, and persuasion. Journal of Personality and Social Psychology, 37(1), 97–109. https://doi.org/10.1037/0022-3514.37.1.97
-[^ch18-43]: Schmidt, S., & Eisend, M. (2015). Advertising Repetition: A Meta-Analysis on Effective Frequency in Advertising. Journal of Advertising, 44(4), 415–428. https://doi.org/10.1080/00913367.2015.1018460
-[^ch18-44]: Montoya, R. M., Horton, R. S., Vevea, J. L., Citkowicz, M., & Lauber, E. A. (2017). A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking. Psychological Bulletin, 143(5), 459–498. https://doi.org/10.1037/bul0000085
-[^ch18-45]: Pechmann, C., & Stewart, D. W. (1988). Advertising Repetition: A Critical Review of Wearin and Wearout. Current Issues and Research in Advertising, 11(1-2), 285–329. https://doi.org/10.1080/01633392.1988.10504936
-[^ch18-46]: Xie, G.-X., & Kronrod, A. (2012). Is the Devil in the Details?. Journal of Advertising, 41(4), 103–117. https://doi.org/10.1080/00913367.2012.10672460
-[^ch18-47]: Olsen, A. L. (2018). Precise performance: Do citizens rely on numerical precision as a cue of confidence?. Journal of Behavioral Public Administration, 1(1). https://doi.org/10.30636/jbpa.11.19
-[^ch18-48]: Yalch, R. F., & Elmore-Yalch, R. (1984). The Effect of Numbers on the Route to Persuasion. Journal of Consumer Research, 11(1), 522. https://doi.org/10.1086/208988
-[^ch18-49]: Guadagno, R. E., Rhoads, K. v. L., & Sagarin, B. J. (2011). Figural Vividness and Persuasion: Capturing the “Elusive” Vividness Effect. Personality and Social Psychology Bulletin, 37(5), 626–638. https://doi.org/10.1177/0146167211399585
-[^ch18-50]: Frey, K. P., & Eagly, A. H. (1993). Vividness can undermine the persuasiveness of messages. Journal of Personality and Social Psychology, 65(1), 32–44. https://doi.org/10.1037/0022-3514.65.1.32
-[^ch18-51]: Blondé, J., & Girandola, F. (2016). Revealing the elusive effects of vividness: a meta-analysis of empirical evidences assessing the effect of vividness on persuasion. Social Influence, 11(2), 111–129. https://doi.org/10.1080/15534510.2016.1157096
-[^ch18-52]: Ahluwalia, R., & Burnkrant, R. E. (2004). Answering Questions about Questions: A Persuasion Knowledge Perspective for Understanding the Effects of Rhetorical Questions. Journal of Consumer Research, 31(1), 26–42. https://doi.org/10.1086/383421
-[^ch18-53]: Lai, L., & Farbrot, A. (2014). What makes you click? The effect of question headlines on readership in computer-mediated communication. Social Influence, 9(4), 289–299. https://doi.org/10.1080/15534510.2013.847859
-[^ch18-54]: Yeo, T. E. D., Chu, T. H., & Li, Q. (2025). How Persuasive Is Personalized Advertising? A Meta-Analytic Review of Experimental Evidence of the Effects of Personalization on Ad Effectiveness. Journal of Advertising Research, 65(4), 616–631. https://doi.org/10.1080/00218499.2025.2467763
-[^ch18-55]: Noar, S. M., Benac, C. N., & Harris, M. S. (2007). Does tailoring matter? Meta-analytic review of tailored print health behavior change interventions. Psychological Bulletin, 133(4), 673–693. https://doi.org/10.1037/0033-2909.133.4.673
-[^ch18-56]: Matz, S. C., Kosinski, M., Nave, G., & Stillwell, D. J. (2017). Psychological targeting as an effective approach to digital mass persuasion. Proceedings of the National Academy of Sciences, 114(48), 12714–12719. https://doi.org/10.1073/pnas.1710966114
-[^ch18-57]: Eckles, D., Gordon, B. R., & Johnson, G. A. (2018). Field studies of psychologically targeted ads face threats to internal validity. Proceedings of the National Academy of Sciences, 115(23). https://doi.org/10.1073/pnas.1805363115
-[^ch18-58]: Bleier, A., & Eisenbeiss, M. (2015). Personalized Online Advertising Effectiveness: The Interplay of What, When, and Where. Marketing Science, 34(5), 669–688. https://doi.org/10.1287/mksc.2015.0930
-[^ch18-59]: Kim, T., Barasz, K., & John, L. K. (2019). Why Am I Seeing This Ad? The Effect of Ad Transparency on Ad Effectiveness. Journal of Consumer Research, 45(5), 906–932. https://doi.org/10.1093/jcr/ucy039
-[^ch18-60]: Tucker, C. E. (2014). Social Networks, Personalized Advertising, and Privacy Controls. Journal of Marketing Research, 51(5), 546–562. https://doi.org/10.1509/jmr.10.0355
-[^ch18-61]: Awad, N. F., & Krishnan, M. S. (2006). The Personalization Privacy Paradox: An Empirical Evaluation of Information Transparency and the Willingness to be Profiled Online for Personalization1. MIS Quarterly, 30(1), 13–28. https://doi.org/10.2307/25148715
-[^ch18-62]: Goldfarb, A., & Tucker, C. E. (2011). Privacy Regulation and Online Advertising. Management Science, 57(1), 57–71. https://doi.org/10.1287/mnsc.1100.1246
-[^ch18-63]: Lull, R. B., & Bushman, B. J. (2015). Do sex and violence sell? A meta-analytic review of the effects of sexual and violent media and ad content on memory, attitudes, and buying intentions.. Psychological Bulletin, 141(5), 1022–1048. https://doi.org/10.1037/bul0000018
-[^ch18-64]: Wirtz, J. G., Sparks, J. V., & Zimbres, T. M. (2018). The effect of exposure to sexual appeals in advertisements on memory, attitude, and purchase intention: a meta-analytic review. International Journal of Advertising, 37(2), 168–198. https://doi.org/10.1080/02650487.2017.1334996
-[^ch18-65]: Grewal, D., Kavanoor, S., Fern, E. F., Costley, C., & Barnes, J. (1997). Comparative versus Noncomparative Advertising: A Meta-Analysis. Journal of Marketing, 61(4), 1–15. https://doi.org/10.1177/002224299706100401
+[^ch18-40]: Inzlicht, M., Shenhav, A., & Olivola, C. Y. (2018). The Effort Paradox: Effort Is Both Costly and Valued. Trends in Cognitive Sciences, 22(4), 337–349. https://doi.org/10.1016/j.tics.2018.01.007
+[^ch18-41]: Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453–460. https://doi.org/10.1016/j.jcps.2011.08.002
+[^ch18-42]: Vaidis, D. C., Sleegers, W. W. A., van Leeuwen, F., DeMarree, K. G., Sætrevik, B., Ross, R. M., Schmidt, K., Protzko, J., Morvinski, C., Ghasemi, O., Roberts, A. J., Stone, J., Bran, A., Gourdon-Kanhukamwe, A., Gunsoy, C., Moussaoui, L. S., Smith, A. R., Nugier, A., Fayant, M.-P. ... Priolo, D. (2024). A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance. Advances in Methods and Practices in Psychological Science, 7(1). https://doi.org/10.1177/25152459231213375
+[^ch18-43]: Cacioppo, J. T., & Petty, R. E. (1979). Effects of message repetition and position on cognitive response, recall, and persuasion. Journal of Personality and Social Psychology, 37(1), 97–109. https://doi.org/10.1037/0022-3514.37.1.97
+[^ch18-44]: Schmidt, S., & Eisend, M. (2015). Advertising Repetition: A Meta-Analysis on Effective Frequency in Advertising. Journal of Advertising, 44(4), 415–428. https://doi.org/10.1080/00913367.2015.1018460
+[^ch18-45]: Montoya, R. M., Horton, R. S., Vevea, J. L., Citkowicz, M., & Lauber, E. A. (2017). A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking. Psychological Bulletin, 143(5), 459–498. https://doi.org/10.1037/bul0000085
+[^ch18-46]: Pechmann, C., & Stewart, D. W. (1988). Advertising Repetition: A Critical Review of Wearin and Wearout. Current Issues and Research in Advertising, 11(1-2), 285–329. https://doi.org/10.1080/01633392.1988.10504936
+[^ch18-47]: Xie, G.-X., & Kronrod, A. (2012). Is the Devil in the Details?. Journal of Advertising, 41(4), 103–117. https://doi.org/10.1080/00913367.2012.10672460
+[^ch18-48]: Olsen, A. L. (2018). Precise performance: Do citizens rely on numerical precision as a cue of confidence?. Journal of Behavioral Public Administration, 1(1). https://doi.org/10.30636/jbpa.11.19
+[^ch18-49]: Yalch, R. F., & Elmore-Yalch, R. (1984). The Effect of Numbers on the Route to Persuasion. Journal of Consumer Research, 11(1), 522. https://doi.org/10.1086/208988
+[^ch18-50]: Guadagno, R. E., Rhoads, K. v. L., & Sagarin, B. J. (2011). Figural Vividness and Persuasion: Capturing the “Elusive” Vividness Effect. Personality and Social Psychology Bulletin, 37(5), 626–638. https://doi.org/10.1177/0146167211399585
+[^ch18-51]: Frey, K. P., & Eagly, A. H. (1993). Vividness can undermine the persuasiveness of messages. Journal of Personality and Social Psychology, 65(1), 32–44. https://doi.org/10.1037/0022-3514.65.1.32
+[^ch18-52]: Blondé, J., & Girandola, F. (2016). Revealing the elusive effects of vividness: a meta-analysis of empirical evidences assessing the effect of vividness on persuasion. Social Influence, 11(2), 111–129. https://doi.org/10.1080/15534510.2016.1157096
+[^ch18-53]: Ahluwalia, R., & Burnkrant, R. E. (2004). Answering Questions about Questions: A Persuasion Knowledge Perspective for Understanding the Effects of Rhetorical Questions. Journal of Consumer Research, 31(1), 26–42. https://doi.org/10.1086/383421
+[^ch18-54]: Lai, L., & Farbrot, A. (2014). What makes you click? The effect of question headlines on readership in computer-mediated communication. Social Influence, 9(4), 289–299. https://doi.org/10.1080/15534510.2013.847859
+[^ch18-55]: Yeo, T. E. D., Chu, T. H., & Li, Q. (2025). How Persuasive Is Personalized Advertising? A Meta-Analytic Review of Experimental Evidence of the Effects of Personalization on Ad Effectiveness. Journal of Advertising Research, 65(4), 616–631. https://doi.org/10.1080/00218499.2025.2467763
+[^ch18-56]: Noar, S. M., Benac, C. N., & Harris, M. S. (2007). Does tailoring matter? Meta-analytic review of tailored print health behavior change interventions. Psychological Bulletin, 133(4), 673–693. https://doi.org/10.1037/0033-2909.133.4.673
+[^ch18-57]: Matz, S. C., Kosinski, M., Nave, G., & Stillwell, D. J. (2017). Psychological targeting as an effective approach to digital mass persuasion. Proceedings of the National Academy of Sciences, 114(48), 12714–12719. https://doi.org/10.1073/pnas.1710966114
+[^ch18-58]: Eckles, D., Gordon, B. R., & Johnson, G. A. (2018). Field studies of psychologically targeted ads face threats to internal validity. Proceedings of the National Academy of Sciences, 115(23). https://doi.org/10.1073/pnas.1805363115
+[^ch18-59]: Bleier, A., & Eisenbeiss, M. (2015). Personalized Online Advertising Effectiveness: The Interplay of What, When, and Where. Marketing Science, 34(5), 669–688. https://doi.org/10.1287/mksc.2015.0930
+[^ch18-60]: Kim, T., Barasz, K., & John, L. K. (2019). Why Am I Seeing This Ad? The Effect of Ad Transparency on Ad Effectiveness. Journal of Consumer Research, 45(5), 906–932. https://doi.org/10.1093/jcr/ucy039
+[^ch18-61]: Tucker, C. E. (2014). Social Networks, Personalized Advertising, and Privacy Controls. Journal of Marketing Research, 51(5), 546–562. https://doi.org/10.1509/jmr.10.0355
+[^ch18-62]: Awad, N. F., & Krishnan, M. S. (2006). The Personalization Privacy Paradox: An Empirical Evaluation of Information Transparency and the Willingness to be Profiled Online for Personalization1. MIS Quarterly, 30(1), 13–28. https://doi.org/10.2307/25148715
+[^ch18-63]: Goldfarb, A., & Tucker, C. E. (2011). Privacy Regulation and Online Advertising. Management Science, 57(1), 57–71. https://doi.org/10.1287/mnsc.1100.1246
+[^ch18-64]: Lull, R. B., & Bushman, B. J. (2015). Do sex and violence sell? A meta-analytic review of the effects of sexual and violent media and ad content on memory, attitudes, and buying intentions.. Psychological Bulletin, 141(5), 1022–1048. https://doi.org/10.1037/bul0000018
+[^ch18-65]: Wirtz, J. G., Sparks, J. V., & Zimbres, T. M. (2018). The effect of exposure to sexual appeals in advertisements on memory, attitude, and purchase intention: a meta-analytic review. International Journal of Advertising, 37(2), 168–198. https://doi.org/10.1080/02650487.2017.1334996
+[^ch18-66]: Grewal, D., Kavanoor, S., Fern, E. F., Costley, C., & Barnes, J. (1997). Comparative versus Noncomparative Advertising: A Meta-Analysis. Journal of Marketing, 61(4), 1–15. https://doi.org/10.1177/002224299706100401

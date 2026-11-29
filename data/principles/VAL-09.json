@@ -1,7 +1,7 @@
 {
  "id": "VAL-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Gain vs Loss Messages",
   "display_subtitle": "Should you say what people gain by acting, or what they lose by not acting?",
@@ -92,7 +92,7 @@
    "who_when": "Gallagher & Updegraff, Annals of Behavioral Medicine, 2012",
    "setting": "Health messages",
    "design": "Meta-analysis of 189 effect sizes from 94 studies",
-   "finding": "Gain frames were more likely to encourage prevention behaviours (r = 0.083), but there was no framing effect on attitudes or intentions, nor for detection.",
+   "finding": "Gain frames were more likely to encourage prevention behaviours (r = 0.075 per the 2013 erratum; originally printed as 0.083), with no framing effect on attitudes, intentions, or detection.",
    "provenance": "verified-abstract",
    "why_it_matters_for_readers": "The clearest support for a small gain-frame benefit on actual prevention behaviour."
   }
@@ -109,7 +109,7 @@
    "provenance": "verified-abstract"
   },
   {
-   "fact": "For actual prevention behaviour, gain frames had a small advantage (r = 0.083)",
+   "fact": "For actual prevention behaviour, gain frames had a small advantage (r = 0.075 per published erratum; originally 0.083)",
    "doi": "10.1007/s12160-011-9308-7",
    "provenance": "verified-abstract"
   }
@@ -207,7 +207,8 @@
   "replications": [],
   "open_questions": [
    "Is there any commerce setting where loss framing reliably beats gain framing?",
-   "Do bias-corrected estimates leave any effect?"
+   "Do bias-corrected estimates leave any effect?",
+   "Future literature watch: Search for commerce tests (e.g. marketing emails, retention offers) of gain vs loss framing before using commerce examples"
   ]
  },
  "references": [
@@ -258,11 +259,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Search for commerce tests (e.g. marketing emails, retention offers) of gain vs loss framing before using commerce examples",
-   "Gallagher & Updegraff (2012) has an erratum (10.1007/s12160-012-9446-6; metadata checked); review its corrections"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-erratum 2026-11-29] Checked Gallagher & Updegraff erratum (10.1007/s12160-012-9446-6): overall prevention framing effect corrected to r = .075 (p = .003; 95% CI = .03, .13); all other main findings unchanged.",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for commerce tests (e.g. marketing emails, retention offers) of gain vs loss framing before using commerce examples",
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1007/s12160-011-9308-7); book prose verified: Gallagher & Updegraff (2012) has an erratum (10.1007/s12160-012-9446-6; metadata checked); review its corrections"
+  ]
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "PRC-10",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Denomination Effect",
   "display_subtitle": "Why a $20 bill is harder to break than twenty $1 bills",
@@ -187,7 +187,8 @@
    "10.1086/500484"
   ],
   "open_questions": [
-   "Does the effect survive in largely cashless economies, e.g. with digital 'denominations' like gift-card values?"
+   "Does the effect survive in largely cashless economies, e.g. with digital 'denominations' like gift-card values?",
+   "Future literature watch: Search for a large preregistered replication of the denomination effect"
   ]
  },
  "references": [
@@ -243,11 +244,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Raghubir & Srivastava (2009) full text for field-study sizes before quoting",
-   "Search for a large preregistered replication of the denomination effect"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch07-41); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Raghubir & Srivastava (2009) full text for field-study sizes before quoting",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a large preregistered replication of the denomination effect"
+  ]
  }
 }

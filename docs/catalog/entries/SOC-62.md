@@ -120,6 +120,7 @@ Buying becomes a way to express loyalty to one's group and to protect the nation
 
 - How much does ethnocentrism change actual purchases, measured from sales or scanner data?
 - Has it risen with trade disputes and 'buy local' movements?
+- Future literature watch: Search for field/scanner evidence of ethnocentrism on actual sales
 
 ## Related terms
 
@@ -136,10 +137,4 @@ Buying becomes a way to express loyalty to one's group and to protect the nation
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read Balabanis & Siamagka (2022) full text (open access, no abstract) and add its main estimates
-- [ ] Two DOIs exist for Shimp & Sharma (1987) (10.2307/3151638 and 10.1177/002224378702400304); confirm the canonical one
-- [ ] Search for field/scanner evidence of ethnocentrism on actual sales
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

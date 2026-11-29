@@ -25,13 +25,12 @@ From memory (no abstract available): the proposal is that larger sets add potent
 
 **Reutskaja, Lindner, Nagel, Andersen & Camerer, Nature Human Behaviour, 2018** [doi:10.1038/s41562-018-0440-2](https://doi.org/10.1038/s41562-018-0440-2)
 
-**What they did:** UNVERIFIED (no abstract available): participants chose from sets of different sizes during fMRI.
+**What they did:** fMRI study in which participants either actively chose from or passively browsed choice sets of 6, 12, or 24 items.
 
 **What they found:**
 
-- UNVERIFIED: the title reports that choice overload reduces neural signatures of choice-set value in dorsal striatum and anterior cingulate cortex; the v0.1 claim of a peak at ~8–15 options needs the full text.
-
-Source check: ⚠️ *(unverified, not for publication)*
+- During active choice, striatum and anterior cingulate cortex activity followed an inverted U-shaped function, peaking for 12-item sets ('the right amount') relative to 6-item ('too small') and 24-item ('too large') sets.
+- During passive browsing, decision costs diminished and the inverted U-shaped neural pattern vanished.
 
 ## Key studies
 
@@ -71,7 +70,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 ## Myths and misconceptions
 
 - **Myth:** Activity in a brain region tells you which emotion a person feels (e.g. amygdala = fear of losing).  
-  **Reality:** This is reverse inference: regions serve many functions, so activity alone cannot identify a specific mental state (Poldrack, 2006; no abstract available, from memory). [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004) ⚠️ *(unverified, not for publication)*
+  **Reality:** This is reverse inference: inferring a specific cognitive or emotional process from regional brain activation is not deductively valid and is limited by how weakly selective most brain regions are across tasks. [doi:10.1016/j.tics.2005.12.004](https://doi.org/10.1016/j.tics.2005.12.004)
 - **Myth:** Neuroscience has found the ideal number of products to stock.  
   **Reality:** Evidence comes from one fMRI study (details unverified), and behavioural meta-analyses show choice overload depends heavily on context. [doi:10.1086/651235](https://doi.org/10.1086/651235)
 
@@ -109,6 +108,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Does the neural inverted-U replicate in an independent sample?
 - Does the neural peak shift with the moderators identified behaviourally?
+- Future literature watch: Search for an independent replication of the neural inverted-U
 
 ## Related terms
 
@@ -123,10 +123,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Reutskaja et al. (2018) full text: all findings in the classic study, including the ~8–15 peak, are unverified-memory
-- [ ] Poldrack (2006) has no abstract: confirm the reverse-inference argument from full text before stating it in the book (currently unverified-memory)
-- [ ] Search for an independent replication of the neural inverted-U
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

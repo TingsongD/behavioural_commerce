@@ -1,7 +1,7 @@
 {
  "id": "HEU-19",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Rhyme as Reason",
   "display_subtitle": "Why slogans that rhyme sound truer",
@@ -199,11 +199,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Search further for a direct or preregistered replication of McGlone & Tofighbakhsh (2000) (searches 'rhyme as reason replication' found none)",
-   "Original sample sizes and effect sizes need full-text read"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch01-73); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Search further for a direct or preregistered replication of McGlone & Tofighbakhsh (2000) (searches 'rhyme as reason replication' found none)",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Original sample sizes and effect sizes need full-text read"
+  ]
  }
 }

@@ -164,9 +164,4 @@ Shoppers see 99-endings so often on sale items that the ending itself may come t
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Troll et al. (2024) full text to see whether quality effects appear for specific moderators (e.g. luxury, high-quality retailers)
-- [ ] Read Schindler & Kibarian (1996) full text for the size of the sales increase before quoting
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

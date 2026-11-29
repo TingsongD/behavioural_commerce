@@ -131,6 +131,7 @@ Negative information is processed more thoroughly, and bad impressions form fast
 
 - Is there a bias-corrected meta-analysis of negativity bias across domains?
 - Do recent critiques (e.g. Unkelbach et al. 2021, explaining negativity dominance without a processing bias) change the mechanism story?
+- Future literature watch: Search for a cross-domain bias-corrected meta-analysis of negativity bias
 
 ## Related terms
 
@@ -149,9 +150,4 @@ Negative information is processed more thoroughly, and bad impressions form fast
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Unkelbach et al. (2021) and Floyd et al. (2014) meta-analysis (no abstracts)
-- [ ] Search for a cross-domain bias-corrected meta-analysis of negativity bias
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

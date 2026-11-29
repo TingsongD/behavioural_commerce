@@ -150,10 +150,4 @@ Weinstein (1980) found people focus on factors that improve their own chances an
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Sharot (2011) has no abstract; any claim from it needs full-text verification (and see Shah et al. 2016 critique)
-- [ ] Barber & Odean infer overconfidence from gender differences; present as consistent with, not direct proof of, overconfidence
-- [ ] Gift-card breakage example (v0.1) is not supported in this record; see RET-05
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

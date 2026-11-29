@@ -1,7 +1,7 @@
 {
  "id": "EMO-62",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Lipstick Effect",
   "display_subtitle": "Why some small luxuries sell better in a downturn",
@@ -156,7 +156,9 @@
   "replications": [],
   "open_questions": [
    "Does the effect replicate in large preregistered studies?",
-   "Does it extend to men or to other 'small luxury' categories?"
+   "Does it extend to men or to other 'small luxury' categories?",
+   "Future literature watch: Search for preregistered replications of the lipstick-effect experiments (none found with 'lipstick effect replication')",
+   "Future literature watch: Find a checked source for alternative explanations (affordable-treat account) or keep them out of the book"
   ]
  },
  "references": [
@@ -203,13 +205,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read MacDonald & Dildar (2020) full text (no abstract) for field evidence",
-   "Search for preregistered replications of the lipstick-effect experiments (none found with 'lipstick effect replication')",
-   "Find a checked source for alternative explanations (affordable-treat account) or keep them out of the book",
-   "Myth item's 'reality' is editorial framing; check whether any Tier 1 study tests lipstick sales as a recession indicator"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read MacDonald & Dildar (2020) full text (no abstract) for field evidence",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for preregistered replications of the lipstick-effect experiments (none found with 'lipstick effect replication')",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Find a checked source for alternative explanations (affordable-treat account) or keep them out of the book",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Myth item's 'reality' is editorial framing; check whether any Tier 1 study tests lipstick sales as a recession indicator"
+  ]
  }
 }

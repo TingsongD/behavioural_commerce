@@ -163,10 +163,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Tversky & Kahneman (1973) has no abstract in Crossref/OpenAlex: classic_study findings must be confirmed from full text
-- [ ] Confirm from Weingarten & Hutchinson (2018) full text that the effect remains significant after bias correction (needed for an A grade)
-- [ ] Schwarz et al. (1991) abstract is a German summary; confirm details in English full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

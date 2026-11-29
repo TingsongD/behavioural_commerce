@@ -110,6 +110,7 @@ Perception depends on attention. Rensink et al. (1997) concluded that observers 
 
 - How often do shoppers miss changed prices or terms in real checkout flows?
 - Who is most susceptible? (Individual-difference results are mixed; see outstanding.)
+- Future literature watch: Search for a Tier 1 study of change blindness for prices or terms in e-commerce
 
 ## Related terms
 
@@ -127,10 +128,4 @@ Perception depends on attention. Rensink et al. (1997) concluded that observers 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Simons & Levin (1998), Bredemeier & Simons (2012) and Simons, Hults & Ding (2024) have no abstracts: read before citing (real-world person-swap study; working memory and individual differences)
-- [ ] Search for a Tier 1 study of change blindness for prices or terms in e-commerce
-- [ ] Do not quote a gorilla-miss percentage unless verified from full text
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

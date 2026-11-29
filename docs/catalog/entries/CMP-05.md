@@ -120,6 +120,7 @@ Cialdini and Schroeder reasoned that legitimising a tiny favour makes refusal ha
 **Open questions:**
 
 - Does the effect hold for online donations and checkout round-ups at scale?
+- Future literature watch: Find a field study of checkout round-up prompts (commerce) to justify commerce examples
 
 ## Related terms
 
@@ -134,10 +135,4 @@ Cialdini and Schroeder reasoned that legitimising a tiny favour makes refusal ha
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Check publication-bias tests in the three meta-analyses
-- [ ] Find a field study of checkout round-up prompts (commerce) to justify commerce examples
-- [ ] [audit 2026-11] stronger_when[0] ("face-to-face requests") downgraded to unverified-memory: Andrews et al. (2008) abstract says mail and pledge studies were excluded to obtain a homogeneous set (r = .18), not that face-to-face requests produce stronger effects. Confirm moderator results in the full text.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

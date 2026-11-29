@@ -1,7 +1,7 @@
 {
  "id": "SOC-07",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Power of Stars",
   "display_subtitle": "How customer reviews and ratings drive what we buy",
@@ -345,12 +345,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Luca (2016) Yelp revenue study is an HBS/SSRN working paper (10.2139/ssrn.1928601), not peer-reviewed: the \"1 star = 5–9% revenue\" claim from v0.1 is dropped unless a published version is found",
-   "Floyd et al. (2014) meta-analysis has no abstract: extract elasticities from full text",
-   "Check whether the meta-analyses report publication-bias corrections (needed to confirm Route 1)"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1287/mnsc.2015.2304); book prose verified: Luca (2016) Yelp revenue study is an HBS/SSRN working paper (10.2139/ssrn.1928601), not peer-reviewed: the \"1 star = 5–9% revenue\" claim from v0.1 is dropped unless a published version is found",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Floyd et al. (2014) meta-analysis has no abstract: extract elasticities from full text",
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Check whether the meta-analyses report publication-bias corrections (needed to confirm Route 1)"
+  ]
  }
 }

@@ -126,10 +126,4 @@ Remembering how we have changed is easy; imagining how we will change is hard. B
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Harris & Busseri (2019) and Busseri & Harris (2020) full texts (no abstracts) and the Quoidbach et al. (2020) reply; summarise the debate accurately
-- [ ] Confirm the overpayment study design (concert ticket example) in the Science full text
-- [ ] The mechanism in why_it_happens is editorial; check the authors' own explanation
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

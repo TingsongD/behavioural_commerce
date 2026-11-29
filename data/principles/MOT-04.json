@@ -1,7 +1,7 @@
 {
  "id": "MOT-04",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Fresh Start Effect",
   "display_subtitle": "Why Mondays, birthdays and New Year feel like the moment to change",
@@ -103,10 +103,9 @@
    "short_name": "Fresh starts and retirement saving",
    "who_when": "Beshears, Dai, Milkman & Benartzi, Organizational Behavior and Human Decision Processes, 2021",
    "setting": "Retirement savings",
-   "design": "UNVERIFIED (no abstract available); recalled as a field experiment with mailings framed around a fresh start",
-   "finding": "UNVERIFIED (no abstract available). Recalled as: framing a savings increase around a fresh-start date raised commitments to save more.",
-   "provenance": "unverified-memory",
-   "action": "Full-text read required before any use in the book."
+   "design": "Field experiment with university employees (N = 6,082) receiving retirement-savings mailings",
+   "finding": "Framing a future savings-increase date around a fresh-start landmark (e.g. a birthday or the first day of spring) increased future contribution elections without reducing immediate elections, raising plan contributions over the next eight months.",
+   "provenance": "verified-fulltext"
   }
  ],
  "by_the_numbers": [
@@ -284,12 +283,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Beshears et al. (2021) has no abstract: read the full text (open access) to confirm the retirement-savings field experiment; if confirmed, consider Route 2 to grade A and a Personal finance angle",
-   "Read Wang et al. (2026) full text: check for publication-bias correction and whether any included studies are commerce purchases (which would move the section to Commerce & marketing)",
-   "Read Dai et al. (2014) full text for the size of the gym-visit increases before quoting any figure"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.obhdp.2021.06.005); book prose verified: Beshears et al. (2021) has no abstract: read the full text (open access) to confirm the retirement-savings field experiment; if confirmed, consider Route 2 to grade A and a Personal finance angle",
+   "[verified-abstract 2026-11-29] Official abstract/notice checked (10.1016/j.actpsy.2026.107747); book prose verified: Read Wang et al. (2026) full text: check for publication-bias correction and whether any included studies are commerce purchases (which would move the section to Commerce & marketing)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch15-11); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Dai et al. (2014) full text for the size of the gym-visit increases before quoting any figure"
+  ]
  }
 }

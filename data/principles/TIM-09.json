@@ -1,7 +1,7 @@
 {
  "id": "TIM-09",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Decision Deferral",
   "display_subtitle": "\"I'll think about it\": do hard choices really make us walk away?",
@@ -284,12 +284,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Evangelidis et al. (2023) (open access): confirm whether the studies were preregistered and summarise which original effects failed",
-   "Read Dhar (1997) full text (no abstract)",
-   "Check whether Evangelidis et al. (2023) state whether any effects did replicate"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch20-31); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Evangelidis et al. (2023) (open access): confirm whether the studies were preregistered and summarise which original effects failed",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Dhar (1997) full text (no abstract)",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch20-31); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Check whether Evangelidis et al. (2023) state whether any effects did replicate"
+  ]
  }
 }

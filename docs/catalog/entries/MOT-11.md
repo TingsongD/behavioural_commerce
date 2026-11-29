@@ -122,6 +122,7 @@ Ryan and Deci argue that humans are naturally inclined to be curious and engaged
 
 - Do SDT-based designs change consumer behaviour (e.g. retention, satisfaction) in field tests?
 - Do intervention effects survive publication-bias correction?
+- Future literature watch: Search for SDT tests with commerce outcomes (none with an abstract found in this pass)
 
 ## Related terms
 
@@ -139,9 +140,4 @@ Ryan and Deci argue that humans are naturally inclined to be curious and engaged
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Ntoumanis et al. (2021) full text: effect sizes and any publication-bias analyses
-- [ ] Search for SDT tests with commerce outcomes (none with an abstract found in this pass)
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

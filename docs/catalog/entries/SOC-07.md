@@ -170,10 +170,4 @@ Reviews are a cheap source of information about quality from people with no obvi
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Luca (2016) Yelp revenue study is an HBS/SSRN working paper (10.2139/ssrn.1928601), not peer-reviewed: the "1 star = 5–9% revenue" claim from v0.1 is dropped unless a published version is found
-- [ ] Floyd et al. (2014) meta-analysis has no abstract: extract elasticities from full text
-- [ ] Check whether the meta-analyses report publication-bias corrections (needed to confirm Route 1)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

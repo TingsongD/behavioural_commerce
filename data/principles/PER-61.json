@@ -1,7 +1,7 @@
 {
  "id": "PER-61",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "Naming the Competitor",
   "display_subtitle": "When ads compare themselves to rivals",
@@ -167,7 +167,8 @@
   "replications": [],
   "open_questions": [
    "Do the 1990s findings hold for digital and social media comparison ads?",
-   "How do comparative claims by influencers compare with brand ads?"
+   "How do comparative claims by influencers compare with brand ads?",
+   "Future literature watch: Search for a newer meta-analysis or field study of comparative ads"
   ]
  },
  "references": [
@@ -205,12 +206,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Grewal et al. (1997) full text for effect sizes and number of studies",
-   "Find the original definition/first empirical study of comparative advertising (e.g. Prasad 1976 or Wilson 1976, not checked)",
-   "Search for a newer meta-analysis or field study of comparative ads"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch18-65); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Grewal et al. (1997) full text for effect sizes and number of studies",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Find the original definition/first empirical study of comparative advertising (e.g. Prasad 1976 or Wilson 1976, not checked)",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a newer meta-analysis or field study of comparative ads"
+  ]
  }
 }

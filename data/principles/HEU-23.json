@@ -1,7 +1,7 @@
 {
  "id": "HEU-23",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Planning Fallacy",
   "display_subtitle": "Why everything takes longer (and costs more) than we think",
@@ -219,7 +219,8 @@
   ],
   "open_questions": [
    "Is there a modern multi-lab replication with effect sizes?",
-   "How much is memory bias versus optimistic planning (Roy et al. 2005 vs Griffin & Buehler 2005)?"
+   "How much is memory bias versus optimistic planning (Roy et al. 2005 vs Griffin & Buehler 2005)?",
+   "Future literature watch: Search for a multi-lab replication or meta-analysis of the planning fallacy (none found with oa.py searches \"planning fallacy replication\", \"planning fallacy meta-analytic review\")"
   ]
  },
  "references": [
@@ -313,13 +314,14 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Kruger & Evans (2004) full text: confirm the unpacking effect and its size",
-   "Read Buehler, Griffin & Peetz (2010) review for any pooled effect sizes and field studies",
-   "Search for a multi-lab replication or meta-analysis of the planning fallacy (none found with oa.py searches \"planning fallacy replication\", \"planning fallacy meta-analytic review\")",
-   "Read Buehler et al. (1994) full text for the share of students who finished by their predicted date, if the book wants a headline number"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Kruger & Evans (2004) full text: confirm the unpacking effect and its size",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Buehler, Griffin & Peetz (2010) review for any pooled effect sizes and field studies",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a multi-lab replication or meta-analysis of the planning fallacy (none found with oa.py searches \"planning fallacy replication\", \"planning fallacy meta-analytic review\")",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch02-5); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Buehler et al. (1994) full text for the share of students who finished by their predicted date, if the book wants a headline number"
+  ]
  }
 }

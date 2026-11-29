@@ -118,6 +118,7 @@ We mentally track costs and benefits until a transaction is 'closed'. When costs
 **Open questions:**
 
 - Has payment depreciation been replicated by independent teams or in large subscription datasets?
+- Future literature watch: Search for independent replications of payment depreciation (e.g. subscription or gym usage data)
 
 ## Related terms
 
@@ -134,10 +135,4 @@ We mentally track costs and benefits until a transaction is 'closed'. When costs
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Soman (2003) full text (no abstract)
-- [ ] Search for independent replications of payment depreciation (e.g. subscription or gym usage data)
-- [ ] Gourville & Soman's gym attendance and billing-frequency findings are often cited from an HBR article; HBR is not Tier 1, do not use
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

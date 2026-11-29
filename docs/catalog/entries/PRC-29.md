@@ -121,6 +121,7 @@ People compare their price with what others paid. When the difference seems arbi
 
 - How do consumers react to surge pricing in real ride-hailing data?
 - Does transparency about pricing rules reduce backlash?
+- Future literature watch: Search for field evidence on surge-pricing backlash (e.g. ride-hailing)
 
 ## Related terms
 
@@ -135,10 +136,4 @@ People compare their price with what others paid. When the difference seems arbi
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Richards et al. (2016) full text (no abstract)
-- [ ] Search for field evidence on surge-pricing backlash (e.g. ride-hailing)
-- [ ] Kahneman, Knetsch & Thaler (1986) cited in v0.1: see PRC-28 outstanding item
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

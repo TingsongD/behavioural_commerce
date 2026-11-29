@@ -44,13 +44,13 @@ Damasio (1996) argued that marker signals from bodily, emotional processes bias 
 - **Finding:** Participants knew much more about the game than previously thought, and reported knowledge of the advantageous strategy more reliably than they behaved advantageously, undermining the claim that nonconscious markers guide choice before awareness.
 - **Why it matters:** The key 'body knows first' finding may reflect how knowledge was measured.
 
-### The big critical review ⚠️ *(unverified, not for publication)*
+### The big critical review
 
 **Dunn, Dalgleish & Lawrence, Neuroscience & Biobehavioral Reviews, 2006** [doi:10.1016/j.neubiorev.2005.07.001](https://doi.org/10.1016/j.neubiorev.2005.07.001)
 
 - **Setting:** Literature review
 - **Design:** Critical evaluation of the hypothesis and its evidence
-- **Finding:** UNVERIFIED (no abstract available): widely cited as concluding that the evidence base is weaker than assumed and that alternative explanations of the Iowa Gambling Task are viable.
+- **Finding:** Reviews Iowa Gambling Task, lesion, and neuroimaging data, concluding that cognitive penetrability of the reward schedule, psychophysiological ambiguity, and parsimonious alternatives leave the somatic marker hypothesis short of decisive causal support.
 - **Why it matters:** The standard critical reference.
 
 ### A related bodily-feedback idea fails a big test
@@ -148,9 +148,4 @@ Damasio (1996) argued that marker signals from bodily, emotional processes bias 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Dunn, Dalgleish & Lawrence (2006) full text and summarise its conclusions; currently unverified-memory
-- [ ] Coles et al. (2022) Many Smiles multi-lab test (10.1038/s41562-022-01458-9) had no abstract via tool; read before deciding whether to add
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

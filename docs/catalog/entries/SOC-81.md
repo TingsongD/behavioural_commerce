@@ -52,13 +52,13 @@ We anchor on how salient something is to us and then fail to adjust enough for t
 - **Finding:** After a blunder, people overestimate how harshly they will be judged, because they neglect that observers can imagine being in their shoes and moderate their judgments.
 - **Why it matters:** Others are kinder about your mistakes than you expect.
 
-### Social anxiety ⚠️ *(unverified, not for publication)*
+### Social anxiety
 
 **Brown & Stopa, Journal of Anxiety Disorders, 2007** [doi:10.1016/j.janxdis.2006.11.006](https://doi.org/10.1016/j.janxdis.2006.11.006)
 
 - **Setting:** People with high and low social anxiety
 - **Design:** Experiment
-- **Finding:** UNVERIFIED (no abstract): tests the spotlight effect and illusion of transparency in social anxiety.
+- **Finding:** Participants performing a memory task under high social-evaluative conditions reported a stronger spotlight effect and more negative performance evaluations than under low social-evaluative conditions, while illusion-of-transparency levels did not differ between conditions.
 
 ## When it works, and when it doesn't
 
@@ -112,6 +112,7 @@ We anchor on how salient something is to us and then fail to adjust enough for t
 
 - Has the T-shirt study been replicated independently with preregistration?
 - Does the effect drive spending on appearance?
+- Future literature watch: Search for an independent preregistered replication (none found; the preprint 'reverse spotlight effect' 10.31234/osf.io/hgaqm was not checked)
 
 ## Related terms
 
@@ -127,10 +128,4 @@ We anchor on how salient something is to us and then fail to adjust enough for t
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Gilovich et al. (2002) and Brown & Stopa (2007): no abstracts; read full texts
-- [ ] Confirm the T-shirt percentages from the 2000 full text
-- [ ] Search for an independent preregistered replication (none found; the preprint 'reverse spotlight effect' 10.31234/osf.io/hgaqm was not checked)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

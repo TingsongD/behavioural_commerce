@@ -53,13 +53,13 @@ Under a standard opt-in form, doing nothing is the easy path, so people who mean
 - **Finding:** Introduced 'enhanced active choice', which requires a choice while highlighting what is lost by the non-preferred option, as an alternative where automatic enrolment is infeasible or unethical.
 - **Why it matters:** A practical middle ground between defaults and doing nothing.
 
-### Active choice in the health record ⚠️ *(unverified, not for publication)*
+### Active choice in the health record
 
 **Patel et al., Journal of General Internal Medicine, 2017** [doi:10.1007/s11606-017-4046-6](https://doi.org/10.1007/s11606-017-4046-6)
 
 - **Setting:** Primary-care clinics
-- **Design:** Active-choice prompt in the electronic health record
-- **Finding:** UNVERIFIED (no abstract available): reported to increase influenza vaccination orders.
+- **Design:** Observational difference-in-differences study across three internal-medicine practices (n = 45,926 patients)
+- **Finding:** Prompting clinicians in the electronic health record to actively 'accept' or 'cancel' an influenza vaccine order raised vaccination order rates by an adjusted 6.6 percentage points relative to control practices.
 - **Why it matters:** Shows the idea in a modern health-system setting.
 
 ## By the numbers
@@ -137,10 +137,4 @@ Under a standard opt-in form, doing nothing is the easy path, so people who mean
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Keller et al. (2011) for field-experiment effect sizes
-- [ ] Read Patel et al. (2017) (no abstract) before using its result
-- [ ] Kessler & Roth (NBER w20378) reportedly found that switching California's organ-donor question to active choice reduced registrations (unverified-memory; NBER working paper, not Tier 1). Check for a peer-reviewed version as a potential counter-example
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

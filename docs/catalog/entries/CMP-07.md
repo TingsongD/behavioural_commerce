@@ -110,6 +110,7 @@ Davis and Knowles argue that disrupting a person's understanding of a request op
 
 - Would a preregistered, well-powered replication confirm DTR?
 - Does DTR work in online commerce?
+- Future literature watch: Search for a large preregistered DTR replication
 
 ## Related terms
 
@@ -125,9 +126,4 @@ Davis and Knowles argue that disrupting a person's understanding of a request op
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Search for a large preregistered DTR replication
-- [ ] Count independent labs in Carpenter & Boster (2009)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

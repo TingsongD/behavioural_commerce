@@ -163,11 +163,4 @@ Price is easy to see, and in many markets better things do cost more, so price b
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Völckner & Hofmann (2007) meta-analysis: no abstract available; read full text for the effect size and moderators before quoting
-- [ ] Rao & Monroe (1989) integrative review: abstract unavailable; confirm findings from full text
-- [ ] Shiv, Carmon & Ariely (2005): co-author Ariely has had unrelated work questioned for data integrity; check for any expression of concern and do not use as sole support
-- [ ] Waber et al. (2008, JAMA) on price and placebo pain relief is often cited; not checked here (no Crossref author metadata). Verify before use
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

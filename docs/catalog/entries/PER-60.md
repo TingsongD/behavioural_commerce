@@ -114,6 +114,7 @@ Sexual cues are emotionally arousing and grab attention, which demands cognitive
 
 - Do the lab null effects on purchase hold in real campaigns with sales data?
 - Does sex appeal work better for product categories where it is relevant (e.g. fragrance)?
+- Future literature watch: Search for field/sales evidence on sexual appeals
 
 ## Related terms
 
@@ -128,9 +129,4 @@ Sexual cues are emotionally arousing and grab attention, which demands cognitive
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding (Phase 3 gap sweep A)
-
-**Outstanding before publication:**
-
-- [ ] Read both meta-analyses for publication-bias analyses and product-relevance moderators
-- [ ] Search for field/sales evidence on sexual appeals
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

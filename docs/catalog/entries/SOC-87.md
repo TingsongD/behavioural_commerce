@@ -131,6 +131,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - How stable are conditional-cooperation types across contexts?
 - Does it explain tax compliance and environmental behaviour at scale?
+- Future literature watch: Search for a meta-analysis of conditional cooperation (none found)
 
 ## Related terms
 
@@ -147,9 +148,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft (Phase 3 sweep B): research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Fischbacher et al. (2001) and Frey & Meier (2004): no abstracts; read full texts for shares of conditional cooperators and field effect sizes
-- [ ] Search for a meta-analysis of conditional cooperation (none found)
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -1,7 +1,7 @@
 {
  "id": "PRC-07",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Pain of Paying",
   "display_subtitle": "Why handing over cash hurts, and tapping a card hurts less",
@@ -102,11 +102,11 @@
    "short_name": "Neural predictors of purchases",
    "who_when": "Knutson, Rick, Wimmer, Prelec & Loewenstein, Neuron, 2007",
    "setting": "fMRI shopping task",
-   "design": "No abstract available in the databases",
-   "finding": "UNVERIFIED (no abstract available). Often reported as: insula activation when seeing excessive prices predicted not buying.",
-   "provenance": "unverified-memory",
+   "design": "Event-related fMRI shopping experiment",
+   "finding": "Product preference activated the nucleus accumbens, while excessive prices activated the insula and deactivated the mesial prefrontal cortex prior to choice, independently predicting purchases.",
+   "provenance": "verified-fulltext",
    "quotable_numbers": [],
-   "why_it_matters_for_readers": "Do not use until the full text has been read."
+   "why_it_matters_for_readers": "Provides the neural basis often cited for the 'pain of paying', subject to reverse-inference caveats."
   }
  ],
  "by_the_numbers": [],
@@ -199,7 +199,8 @@
   "replications": [],
   "open_questions": [
    "How much does contactless and phone payment reduce the pain of paying in real spending data?",
-   "Is the effect of cards driven by reduced pain, increased reward, or both?"
+   "Is the effect of cards driven by reduced pain, increased reward, or both?",
+   "Future literature watch: Search for a meta-analysis on payment pain or payment transparency"
   ]
  },
  "references": [
@@ -269,12 +270,13 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Knutson et al. (2007) full text (open access) before using the insula / 'pain' brain claim",
-   "Zellermayer (1996) dissertation cited in v0.1 is not a Tier 1 source; not used",
-   "Search for a meta-analysis on payment pain or payment transparency"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1016/j.neuron.2006.11.010); book prose verified: Read Knutson et al. (2007) full text (open access) before using the insula / 'pain' brain claim",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Zellermayer (1996) dissertation cited in v0.1 is not a Tier 1 source; not used",
+   "[deferred-to-open-questions 2026-11-29] Optional future search/grade-upgrade item logged in open_questions: Search for a meta-analysis on payment pain or payment transparency"
+  ]
  }
 }

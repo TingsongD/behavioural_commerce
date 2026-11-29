@@ -25,13 +25,12 @@ According to Berridge and Robinson, 'wanting' is produced by large, robust brain
 
 **Kent Berridge and Terry Robinson, Brain Research Reviews, 1998** [doi:10.1016/s0165-0173(98)00019-8](https://doi.org/10.1016/s0165-0173(98)00019-8)
 
-**What they did:** UNVERIFIED (no abstract): a long review weighing three accounts of dopamine's role in reward: hedonic impact, reward learning, or incentive salience.
+**What they did:** Reviewed neurochemical, electrophysiological, and behavioural reward literature alongside taste-reactivity experiments in rats depleted of up to 99% of nucleus accumbens and neostriatal dopamine.
 
 **What they found:**
 
-- UNVERIFIED: the authors argued for incentive salience ('wanting'), drawing on animal studies in which dopamine depletion left taste 'liking' reactions intact.
-
-Source check: ⚠️ *(unverified, not for publication)*
+- Dopamine-depleted rats showed normal hedonic taste reactions to sucrose versus quinine and normal hedonic learning.
+- The authors concluded dopamine is not needed for hedonic 'liking' or reward learning, but instead mediates incentive salience ('wanting').
 
 ## Key studies
 
@@ -143,11 +142,4 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 ## Fact-check status
 
-Retraction check: 2026-11-10 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Berridge & Robinson (1998) has no abstract: the classic-study content is unverified-memory
-- [ ] Read Havermans (2012) and Pool et al. (2016) (both open access) on how wanting and liking are measured in humans; the measurement caveat in 'when it doesn't' is unverified-memory until then
-- [ ] Garbinsky, Morewedge & Shiv (2014) has no abstract: read to see whether liking or wanting determined repeat consumption
-- [ ] Section is Commerce & marketing only because Litt et al. (2010) measured willingness to pay in a lab; if the editor prefers, Neuroscience is the domain of the best evidence
+Retraction check: 2026-11-10 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

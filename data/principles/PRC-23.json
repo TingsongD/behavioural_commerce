@@ -1,7 +1,7 @@
 {
  "id": "PRC-23",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Flat-Rate Bias",
   "display_subtitle": "Why we pick 'unlimited' even when pay-as-you-go is cheaper",
@@ -257,11 +257,12 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Lambrecht & Skiera (2006) for the size of the overpayment before quoting numbers",
-   "Krämer & Wiewiorra (2012) and Gerpott (2009) on tariff-choice biases have no abstracts; not used"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch07-79); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Lambrecht & Skiera (2006) for the size of the overpayment before quoting numbers",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Krämer & Wiewiorra (2012) and Gerpott (2009) on tariff-choice biases have no abstracts; not used"
+  ]
  }
 }

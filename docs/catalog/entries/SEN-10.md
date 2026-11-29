@@ -151,10 +151,4 @@ Shoppers use the products on the shelves as external memory cues, so seeing more
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Underhill, Why We Buy (1999) deliberately dropped as evidence (trade book).
-- [ ] Larson, Bradlow & Fader (2005) exploratory path study (10.1016/j.ijresmar.2005.09.005) has no abstract; read before citing.
-- [ ] Hui et al. (2013, JMR) video-tracking study (10.1509/jmr.12.0065) could be added as further support.
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

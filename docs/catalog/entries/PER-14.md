@@ -123,6 +123,7 @@ In Cacioppo and Petty's (1979) experiments, counter-arguing first fell and then 
 
 - How do experimental peaks translate to real-world ad frequency?
 - Does wear-out differ for digital and TV ads?
+- Future literature watch: Search for field studies of advertising wear-out with sales data
 
 ## Related terms
 
@@ -138,9 +139,4 @@ In Cacioppo and Petty's (1979) experiments, counter-arguing first fell and then 
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Pechmann & Stewart (1988): OpenAlex marks venue as not core; confirm indexing
-- [ ] Search for field studies of advertising wear-out with sales data
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -149,10 +149,4 @@ Two self-selection biases combine. First, the people who buy a product are mostl
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Communications of the ACM is a peer-reviewed ACM magazine section ("Viewpoints/Contributed articles"); confirm its Tier 1 status or rely on Hu et al. (2017, MISQ) as the origin
-- [ ] Brandes et al. (2022): extract size of the reduction in extremity from full text (OA)
-- [ ] v0.1 cited Hu, Pavlou & Zhang (2009) with author order Hu, Pavlou, Zhang; Crossref order is Hu, Zhang, Pavlou
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -63,14 +63,14 @@ Prelec and Loewenstein's model says each purchase has two linked mental entries:
 - **Finding:** Credit-card purchases were associated with strong activation of the striatum (a reward area) unrelated to price, suggesting cards may 'step on the gas' rather than only 'release the brakes' of payment pain.
 - **Why it matters:** Challenges the simple idea that cards work only by numbing the pain.
 
-### Neural predictors of purchases ⚠️ *(unverified, not for publication)*
+### Neural predictors of purchases
 
 **Knutson, Rick, Wimmer, Prelec & Loewenstein, Neuron, 2007** [doi:10.1016/j.neuron.2006.11.010](https://doi.org/10.1016/j.neuron.2006.11.010)
 
 - **Setting:** fMRI shopping task
-- **Design:** No abstract available in the databases
-- **Finding:** UNVERIFIED (no abstract available). Often reported as: insula activation when seeing excessive prices predicted not buying.
-- **Why it matters:** Do not use until the full text has been read.
+- **Design:** Event-related fMRI shopping experiment
+- **Finding:** Product preference activated the nucleus accumbens, while excessive prices activated the insula and deactivated the mesial prefrontal cortex prior to choice, independently predicting purchases.
+- **Why it matters:** Provides the neural basis often cited for the 'pain of paying', subject to reverse-inference caveats.
 
 ## When it works, and when it doesn't
 
@@ -130,6 +130,7 @@ Prelec and Loewenstein's model says each purchase has two linked mental entries:
 
 - How much does contactless and phone payment reduce the pain of paying in real spending data?
 - Is the effect of cards driven by reduced pain, increased reward, or both?
+- Future literature watch: Search for a meta-analysis on payment pain or payment transparency
 
 ## Related terms
 
@@ -147,10 +148,4 @@ Prelec and Loewenstein's model says each purchase has two linked mental entries:
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Knutson et al. (2007) full text (open access) before using the insula / 'pain' brain claim
-- [ ] Zellermayer (1996) dissertation cited in v0.1 is not a Tier 1 source; not used
-- [ ] Search for a meta-analysis on payment pain or payment transparency
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

@@ -126,8 +126,4 @@ Fairness, reciprocity and self-image concerns lead people to pay more than zero.
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] A multilevel meta-analysis of PWYW (Costers et al., 2017) appears in OpenAlex without a DOI; locate a published version before citing
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded

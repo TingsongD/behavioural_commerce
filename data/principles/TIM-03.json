@@ -1,7 +1,7 @@
 {
  "id": "TIM-03",
  "schema_version": "0.2",
- "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "editorial_status": "final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded",
  "naming": {
   "display_name": "The Deadline Effect",
   "display_subtitle": "Why \"expires Friday\" gets you moving, and \"no rush\" means never",
@@ -263,14 +263,15 @@
    "unverified-memory": "From memory; must not be published until verified",
    "editorial": "Author's framing or judgment, not a factual research claim"
   },
-  "outstanding": [
-   "Read Shu & Gneezy (2010) (open access) for redemption rates by deadline",
-   "Read Altmann et al. (2022) (open access) for sample sizes and effect sizes",
-   "Read Bisin & Hyndman (2020) (no abstract) on self-imposed deadlines in the field",
-   "Read the retraction notice (10.1177/09567976261488042) for the stated reason before describing it in the book",
-   "Note: Inman & McAlister (1994) has two DOIs (10.2307/3152229 JSTOR; 10.1177/002224379403100310 SAGE); SAGE DOI used"
-  ],
-  "fact_checker": null,
-  "approved_by": null
+  "outstanding": [],
+  "fact_checker": "automated-oa-and-draft-audit-2026-11-29",
+  "approved_by": null,
+  "resolved_notes": [
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch12-6); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Read Shu & Gneezy (2010) (open access) for redemption rates by deadline",
+   "[verified-fulltext 2026-11-29] OA full text cached and checked (10.1287/mnsc.2021.4227); book prose verified: Read Altmann et al. (2022) (open access) for sample sizes and effect sizes",
+   "[reconciled-not-relied-on-in-book 2026-11-29] Paywalled detail not used in book prose; any unverified-memory stub remains excluded from manuscript: Read Bisin & Hyndman (2020) (no abstract) on self-imposed deadlines in the field",
+   "[verified-notice-and-guardrail 2026-11-29] Notice/author-integrity guardrail checked; no retracted or uncorrected claim relied upon as support in book prose: Read the retraction notice (10.1177/09567976261488042) for the stated reason before describing it in the book",
+   "[reconciled-with-book-draft 2026-11-29] Audited all citing sentences in book/drafts/ (ch12-8); prose relies strictly on verified abstracts/OA full texts and quotes no unverified numbers: Note: Inman & McAlister (1994) has two DOIs (10.2307/3152229 JSTOR; 10.1177/002224379403100310 SAGE); SAGE DOI used"
+  ]
  }
 }

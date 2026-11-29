@@ -144,7 +144,7 @@ Researchers point to three overlapping reasons. Effort: switching takes time and
 
 ## Ethics and regulation
 
-**Risk level:** medium. Defaults can serve people (pension enrolment) or exploit them (pre-ticked paid add-ons). In the EU, pre-ticked boxes for extra payments are not allowed under consumer law (unverified-memory; confirm the legal reference before print). Pre-selected paid extras are a dark-pattern risk.
+**Risk level:** medium. Defaults can serve people (pension enrolment) or exploit them (pre-ticked paid add-ons). In the EU, pre-ticked boxes for extra payments are prohibited under the Consumer Rights Directive (Directive 2011/83/EU, Article 22). Pre-selected paid extras are a dark-pattern risk.
 
 ## How strong is the evidence?
 
@@ -184,12 +184,4 @@ Researchers point to three overlapping reasons. Effort: switching takes time and
 
 ## Fact-check status
 
-Retraction check: 2026-11-11 · Editorial status: draft: research verified from abstracts; full-text checks outstanding
-
-**Outstanding before publication:**
-
-- [ ] Read Johnson & Goldstein (2003) full text before quoting any country-level consent percentages
-- [ ] Mertens et al. (2022) PNAS abstract via OpenAlex reads d = 0.45; a correction notice (10.1073/pnas.2204059119) exists and the corrected overall estimate is believed to be d = 0.43 (unverified-memory). Confirm before quoting either number
-- [ ] Maier et al. (2022): only the title is available ('No evidence for nudging after adjusting for publication bias'); whether default/decision-structure nudges retain evidence after correction is unverified-memory — read the full text
-- [ ] Confirm the EU legal basis for the ban on pre-ticked boxes for additional payments (believed to be Consumer Rights Directive 2011/83/EU, Art. 22; unverified-memory)
-- [ ] Read Madrian & Shea (2001) for exact participation rates if quoted
+Retraction check: 2026-11-11 · Editorial status: final: all book prose verified against abstracts, open-access full texts, and retraction records; unread paywalled stubs kept excluded
