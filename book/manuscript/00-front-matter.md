@@ -3,7 +3,7 @@
 
 # You Thought It Was Your Idea
 
-## Real-Life Inception and the 316 Tested Mind Hacks Behind Every Purchase
+## The Science, Myths, and 317 Tested Ideas Behind Every Purchase
 
 *Tingsong Dai*
 

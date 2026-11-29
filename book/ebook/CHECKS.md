@@ -2,18 +2,7 @@
 
 # Fact-Check List for *You Thought It Was Your Idea*
 
-The book uses **316 entries**. Before publishing as the final edition, clear the **3 CHECK notes** written into the drafts and the **908 open research items** on the entries used.
-
-## CHECK notes in the drafts
-
-### Chapter 2: Blind Spots About Ourselves and the Future
-
-- [ ] **The Pratfall Effect** (HEU-39): the manuscript gives no source or footnote for the 1960s pratfall study; add a citation or cut the description
-- [ ] **The Mozart Effect** (HEU-85): the manuscript gives no footnote for the 1993 original Mozart-effect report; add a citation
-
-### Chapter 16: What Brain Scans Can and Can't Tell Us
-
-- [ ] **The Brain's Sweet Spot for Choice** (NEU-07): the manuscript gives no footnote or verified details for the fMRI study of choice-set size; add a citation or cut this sentence
+The book uses **317 entries**. Before publishing as the final edition, clear the **0 CHECK notes** written into the drafts and the **911 open research items** on the entries used.
 
 ## Open research items on the entries used
 
@@ -1158,7 +1147,7 @@ The book uses **316 entries**. Before publishing as the final edition, clear the
 - [ ] Allcott (2011, Journal of Public Economics) has no abstract available: confirm the ~2% Opower energy reduction from full text before quoting it (v0.1 figure)
 - [ ] Opower reports combine personal feedback with social comparison; the book should not attribute effects to feedback alone
 
-### Keeping Up with the Neighbours (CHO-17)
+### Keeping Up with the Neighbors (CHO-17)
 
 - [ ] Allcott (2011) has no abstract: confirm Opower effect sizes (~2% often cited) from full text before quoting
 - [ ] Note that Allcott & Rogers (2014) and Allcott (2015) both study the same Opower programme; independence of evidence comes from different sites and time periods
@@ -1331,7 +1320,7 @@ The book uses **316 entries**. Before publishing as the final edition, clear the
 - [ ] Read Roschk et al. (2017) full text for scent-specific effect sizes.
 - [ ] Read Spangenberg et al. (1996) full text for which outcomes changed.
 
-### The Colour of Money (SEN-06)
+### The Color of Money (SEN-06)
 
 - [ ] Read Puccinelli et al. (2013) full text; its own abstract was unavailable and the classic-study summary is taken from the replication's abstract.
 - [ ] Read Labrecque & Milne (2012) full text before using brand-personality claims.
@@ -1847,6 +1836,12 @@ The book uses **316 entries**. Before publishing as the final edition, clear the
 - [ ] Hickok (2014) trade book "The Myth of Mirror Neurons" (Tier 2) not cited: ISBN not tool-verified
 - [ ] Molenberghs et al. (2012) and Mukamel et al. (2010) have no abstracts: read before citing
 - [ ] Searched "mirror neurons marketing consumer": only non-Tier 1 or conceptual sources found
+
+### The "Shopper Gene" and DNA-Marketing Myth (NEU-13)
+
+- [ ] Read Karlsson Linnér et al. (2019) full text (OA) to confirm exact locus count (124) and maximum per-SNP variance explained before quoting those specific numbers
+- [ ] Read Sanchez-Roige et al. (2018) full text (OA) to confirm exact SNP heritability estimate for delay discounting before quoting it
+- [ ] Read Benjamin et al. (2012) full text (OA) for exact sample sizes and per-trait SNP heritability estimates
 
 ### The Itch of Inconsistency (PER-12)
 

@@ -101,7 +101,14 @@
    }
   ]
  },
- "myths_and_misconceptions": [],
+ "myths_and_misconceptions": [
+  {
+   "myth": "Splitting a price into small installments boosts spending regardless of how the customer pays.",
+   "reality": "Showing installment prices lowered perceived expensiveness and increased spending with buy-now-pay-later, but did not affect spending with other payment modes.",
+   "doi": "10.1016/j.jretai.2025.01.003",
+   "provenance": "verified-abstract"
+  }
+ ],
  "in_everyday_life": {
   "type": "illustrative examples (not empirical claims)",
   "examples": [

@@ -1,11 +1,11 @@
 # Brief for Chapter Writers
 
-You are writing one chapter of *You Thought It Was Your Idea: Real-Life Inception and the 316 Tested Mind Hacks Behind Every Purchase*, a popular-science ebook for general readers.
+You are writing one chapter of *You Thought It Was Your Idea: The Science, Myths, and 317 Tested Ideas Behind Every Purchase*, a popular-science ebook for general readers.
 
 ## Read first
 
 1. [`STYLE.md`](STYLE.md): voice, evidence wording and citation rules. Follow it strictly.
-2. **The model chapter:** [`drafts/05-ch05-how-prices-get-inside-our-heads.md`](drafts/05-ch05-how-prices-get-inside-our-heads.md). Read at least its opening and the first four sections. Match its voice, its section shape and the "**Try this:**" / "*How sure are we?*" endings.
+2. **The model chapter:** [`drafts/06-ch06-how-price-tags-and-discounts-fool-the-eye.md`](drafts/06-ch06-how-price-tags-and-discounts-fool-the-eye.md). Read at least its opening and the first four sections. Match its voice, its section shape and the "**Try this:**" / "*How sure are we?*" endings.
 3. **Your source:** your chapter's file in [`manuscript/`](manuscript/). It contains only verified material, plus the footnote definitions.
 
 ## Each section follows the pilot's shape

@@ -1,7 +1,7 @@
 {
  "_how_to_edit": "Reorder, retitle, move entry IDs between chapters, or add 'intro' notes. Every admitted entry must appear exactly once; build_book.py warns otherwise. This file is never overwritten by the build.",
  "title": "You Thought It Was Your Idea",
- "subtitle": "Real-Life Inception and the 316 Tested Mind Hacks Behind Every Purchase",
+ "subtitle": "The Science, Myths, and 317 Tested Ideas Behind Every Purchase",
  "author": "Tingsong Dai",
  "parts": [
   {
@@ -41,41 +41,48 @@
      "intro": "",
      "entries": [
       "EMO-80",
-      "HEU-23",
+      "HEU-26",
       "HEU-24",
       "HEU-25",
-      "HEU-26",
-      "HEU-27",
-      "HEU-29",
+      "TIM-80",
+      "HEU-23",
       "HEU-30",
-      "HEU-32",
-      "HEU-33",
-      "HEU-35",
-      "HEU-36",
-      "HEU-37",
-      "HEU-38",
-      "HEU-39",
-      "HEU-40",
-      "HEU-41",
-      "HEU-42",
-      "HEU-43",
-      "HEU-44",
       "HEU-45",
-      "HEU-60",
-      "HEU-61",
-      "HEU-62",
-      "HEU-63",
-      "HEU-80",
-      "HEU-81",
-      "HEU-82",
+      "HEU-37",
+      "HEU-29",
       "HEU-83",
+      "HEU-82",
       "HEU-84",
-      "HEU-85",
-      "TIM-80"
+      "HEU-80",
+      "HEU-81"
      ]
     },
     {
      "id": "ch03",
+     "title": "How We Judge Flaws, Status, and Labels",
+     "intro": "",
+     "entries": [
+      "HEU-35",
+      "HEU-36",
+      "HEU-40",
+      "HEU-39",
+      "HEU-63",
+      "HEU-27",
+      "HEU-61",
+      "HEU-41",
+      "HEU-32",
+      "HEU-33",
+      "HEU-44",
+      "HEU-43",
+      "HEU-42",
+      "HEU-60",
+      "HEU-62",
+      "HEU-38",
+      "HEU-85"
+     ]
+    },
+    {
+     "id": "ch04",
      "title": "Gains, Losses and Risk",
      "intro": "",
      "entries": [
@@ -99,7 +106,7 @@
      ]
     },
     {
-     "id": "ch04",
+     "id": "ch05",
      "title": "Attention and Memory",
      "intro": "",
      "entries": [
@@ -133,43 +140,50 @@
    "title": "Part II: The Price Is the Message",
    "chapters": [
     {
-     "id": "ch05",
-     "title": "How Prices Get Inside Our Heads",
+     "id": "ch06",
+     "title": "How Price Tags and Discounts Fool the Eye",
      "intro": "",
      "entries": [
       "PRC-01",
+      "PRC-32",
       "PRC-02",
-      "PRC-03",
+      "PRC-22",
+      "PRC-60",
       "PRC-04",
-      "PRC-05",
-      "PRC-06",
-      "PRC-07",
-      "PRC-08",
-      "PRC-09",
-      "PRC-10",
-      "PRC-11",
-      "PRC-12",
-      "PRC-13",
-      "PRC-14",
-      "PRC-15",
-      "PRC-16",
-      "PRC-17",
-      "PRC-18",
+      "PRC-31",
+      "PRC-03",
       "PRC-19",
       "PRC-20",
       "PRC-21",
-      "PRC-22",
+      "PRC-05",
+      "PRC-25",
+      "PRC-16",
+      "PRC-17",
+      "PRC-13",
+      "PRC-14",
+      "PRC-15"
+     ]
+    },
+    {
+     "id": "ch07",
+     "title": "Mental Jars, Payment Pain, and Price Fairness",
+     "intro": "",
+     "entries": [
+      "PRC-06",
+      "PRC-10",
+      "PRC-11",
+      "PRC-07",
+      "PRC-08",
+      "PRC-12",
+      "PRC-30",
+      "PRC-61",
+      "PRC-18",
+      "PRC-09",
       "PRC-23",
       "PRC-24",
-      "PRC-25",
-      "PRC-27",
       "PRC-28",
       "PRC-29",
-      "PRC-30",
-      "PRC-31",
-      "PRC-32",
-      "PRC-60",
-      "PRC-61"
+      "PRC-27"
      ]
     }
    ]
@@ -179,7 +193,7 @@
    "title": "Part III: Other People",
    "chapters": [
     {
-     "id": "ch06",
+     "id": "ch08",
      "title": "The Classic Levers of Influence",
      "intro": "",
      "entries": [
@@ -205,7 +219,7 @@
      ]
     },
     {
-     "id": "ch07",
+     "id": "ch09",
      "title": "The Crowd in Your Head",
      "intro": "",
      "entries": [
@@ -213,37 +227,44 @@
       "SOC-02",
       "SOC-03",
       "SOC-04",
+      "SOC-84",
+      "SOC-80",
       "SOC-05",
       "SOC-06",
+      "SOC-10",
       "SOC-07",
       "SOC-08",
       "SOC-09",
-      "SOC-10",
       "SOC-11",
       "SOC-12",
+      "SOC-62",
       "SOC-14",
       "SOC-15",
       "SOC-16",
+      "SOC-24"
+     ]
+    },
+    {
+     "id": "ch10",
+     "title": "Messengers, Observers, and Fairness",
+     "intro": "",
+     "entries": [
       "SOC-17",
       "SOC-18",
       "SOC-19",
+      "SOC-22",
       "SOC-20",
       "SOC-21",
-      "SOC-22",
-      "SOC-23",
-      "SOC-24",
-      "SOC-60",
       "SOC-61",
-      "SOC-62",
-      "SOC-80",
+      "SOC-23",
       "SOC-81",
+      "SOC-88",
       "SOC-82",
       "SOC-83",
-      "SOC-84",
       "SOC-85",
       "SOC-86",
       "SOC-87",
-      "SOC-88"
+      "SOC-60"
      ]
     }
    ]
@@ -253,7 +274,7 @@
    "title": "Part IV: Choices Designed for You",
    "chapters": [
     {
-     "id": "ch08",
+     "id": "ch11",
      "title": "Choice Architecture",
      "intro": "",
      "entries": [
@@ -278,7 +299,7 @@
      ]
     },
     {
-     "id": "ch09",
+     "id": "ch12",
      "title": "Time, Deadlines and Urgency",
      "intro": "",
      "entries": [
@@ -298,7 +319,7 @@
    "title": "Part V: Feelings and Senses",
    "chapters": [
     {
-     "id": "ch10",
+     "id": "ch13",
      "title": "Emotion at the Till",
      "intro": "",
      "entries": [
@@ -323,7 +344,7 @@
      ]
     },
     {
-     "id": "ch11",
+     "id": "ch14",
      "title": "The Senses and the Store",
      "intro": "",
      "entries": [
@@ -349,7 +370,7 @@
    "title": "Part VI: Wanting, Trusting, Coming Back",
    "chapters": [
     {
-     "id": "ch12",
+     "id": "ch15",
      "title": "Motivation, Rewards and Habits",
      "intro": "",
      "entries": [
@@ -381,7 +402,7 @@
      ]
     },
     {
-     "id": "ch13",
+     "id": "ch16",
      "title": "Trust and Risk",
      "intro": "",
      "entries": [
@@ -398,7 +419,7 @@
      ]
     },
     {
-     "id": "ch14",
+     "id": "ch17",
      "title": "Loyalty and Keeping Customers",
      "intro": "",
      "entries": [
@@ -420,7 +441,7 @@
    "title": "Part VII: Persuasion",
    "chapters": [
     {
-     "id": "ch15",
+     "id": "ch18",
      "title": "How Messages Change Minds",
      "intro": "",
      "entries": [
@@ -452,7 +473,7 @@
    "title": "Part VIII: Inside the Shopping Brain",
    "chapters": [
     {
-     "id": "ch16",
+     "id": "ch19",
      "title": "What Brain Scans Can and Can't Tell Us",
      "intro": "",
      "entries": [
@@ -478,13 +499,14 @@
    "title": "Part IX: Myths",
    "chapters": [
     {
-     "id": "ch17",
+     "id": "ch20",
      "title": "Famous Effects That Didn't Hold Up",
      "intro": "",
      "entries": [
       "HEU-28",
       "NEU-09",
       "NEU-10",
+      "NEU-13",
       "PER-12",
       "SOC-13",
       "TIM-04",

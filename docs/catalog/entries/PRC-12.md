@@ -64,6 +64,11 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 - Instalment framing did not change spending when paying by other modes [doi:10.1016/j.jretai.2025.01.003](https://doi.org/10.1016/j.jretai.2025.01.003)
 
+## Myths and misconceptions
+
+- **Myth:** Splitting a price into small installments boosts spending regardless of how the customer pays.  
+  **Reality:** Showing installment prices lowered perceived expensiveness and increased spending with buy-now-pay-later, but did not affect spending with other payment modes. [doi:10.1016/j.jretai.2025.01.003](https://doi.org/10.1016/j.jretai.2025.01.003)
+
 ## In everyday life
 
 *illustrative examples (not empirical claims)*

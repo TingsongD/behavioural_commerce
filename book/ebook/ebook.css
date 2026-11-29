@@ -1,14 +1,23 @@
-/* Reflowable ebook styles: keep simple; Kindle, Apple Books and Google Play override fonts and sizes. */
+/* Reflowable ebook styles: keep simple; Kindle, Apple Books, Kobo and Google Play override fonts and sizes. */
 body { line-height: 1.5; text-align: left; widows: 2; orphans: 2; }
+section.titlepage { text-align: center; margin: 12% 4% 0; }
+h1.title, h1.main { font-size: 2.0em; margin: 0 0 0.45em; line-height: 1.15; page-break-before: auto; break-before: auto; }
+p.subtitle, h1.subtitle { font-size: 1.15em; font-weight: normal; font-style: italic; margin: 0 0 2.2em; line-height: 1.35; page-break-before: auto; break-before: auto; }
+p.author { font-size: 1.15em; font-weight: bold; margin: 0 0 1.4em; }
+p.publisher, p.date { font-size: 0.9em; margin: 0.25em 0; }
 h1 { font-size: 1.6em; margin: 2em 0 0.8em; line-height: 1.2; page-break-before: always; break-before: page; }
-h1.part { font-size: 2em; text-align: center; margin-top: 30%; }
+h1.part { font-size: 1.9em; text-align: center; margin-top: 28%; }
 h2 { font-size: 1.25em; margin: 1.8em 0 0.6em; line-height: 1.25; page-break-after: avoid; break-after: avoid; }
-h3 { font-size: 1.05em; margin: 1.4em 0 0.4em; page-break-after: avoid; }
+h3 { font-size: 1.05em; margin: 1.4em 0 0.4em; page-break-after: avoid; break-after: avoid; }
 p { margin: 0 0 0.8em; }
 blockquote { margin: 1em 1.5em; font-style: italic; }
 ul, ol { margin: 0.4em 0 1em 1.2em; }
-table { border-collapse: collapse; width: 100%; font-size: 0.9em; margin: 1em 0; }
-th, td { border-bottom: 1px solid #999; padding: 0.3em 0.4em; text-align: left; vertical-align: top; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88em; margin: 1.2em 0; page-break-inside: avoid; break-inside: avoid; }
+thead th { border-top: 2px solid #333; border-bottom: 1.5px solid #333; font-weight: bold; }
+th, td { border-bottom: 1px solid #bbb; padding: 0.35em 0.45em; text-align: left; vertical-align: top; }
+figure { margin: 1.4em 0; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+figure img { max-width: 98%; height: auto; background: #ffffff; border: 1px solid #d8dee4; padding: 3px; }
+figcaption { font-size: 0.84em; font-style: italic; color: #555; margin-top: 0.45em; text-align: left; line-height: 1.35; }
 section.footnotes, aside.footnote { font-size: 0.85em; }
 .copyright p { font-size: 0.85em; margin-bottom: 0.6em; }
 .review-notice { border: 1px solid #999; padding: 0.6em 0.8em; margin: 1em 0; }

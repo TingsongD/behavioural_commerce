@@ -9,18 +9,18 @@ A verified knowledge base of behavioural-science principles behind commerce, bui
 - [`data/catalog.csv`](data/catalog.csv): a one-row-per-term spreadsheet view.
 - [Decisions log](docs/open-decisions.md) · [Independent audit](docs/audit-report.md)
 
-**Current state (2026-11-11):** 316 terms (32 A, 214 B, 63 C, 7 D) backed by 1,476 unique references, all checked against Crossref/OpenAlex. A further 20 terms were excluded or merged, and 58 gap-sweep candidates rejected. 903 fact-check items remain before publication, mostly full-text reads.
+**Current state (2026-11-28):** 317 terms (32 A, 214 B, 63 C, 8 D) backed by 1,479 unique references, all checked against Crossref/OpenAlex. A further 20 terms were excluded or merged, and 58 gap-sweep candidates rejected. Fact-check items remain before final publication, mostly full-text reads.
 
 ## Writing the book
 
 **[`book/`](book/README.md)** is the book workspace:
-- an editable chapter outline (17 chapters in 9 parts, covering all 316 entries)
+- an editable chapter outline (20 chapters in 9 parts, covering all 317 entries)
 - a generated research manuscript with footnoted citations, exported as Word and EPUB
 - a style guide
 - a readiness report per entry
-- a `drafts/` folder for your own prose
+- a `drafts/` folder for your own prose, enriched with 23 summary data tables and 22 original figures (`scripts/build_figures.py`)
 
-Rebuild with `python3 scripts/build_book.py --export`.
+Rebuild with `python3 scripts/build_book.py --export` and `python3 scripts/build_ebook.py`.
 
 ## How it's built
 

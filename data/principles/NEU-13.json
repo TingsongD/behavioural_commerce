@@ -1,0 +1,309 @@
+{
+ "id": "NEU-13",
+ "schema_version": "0.2",
+ "editorial_status": "draft: research verified from abstracts; full-text checks outstanding",
+ "naming": {
+  "display_name": "The \"Shopper Gene\" and DNA-Marketing Myth",
+  "display_subtitle": "Can a single genetic variant predict how you trust, take risks, or spend?",
+  "scientific_name": "Candidate-gene (single-SNP) behavioral claims vs. polygenic architecture",
+  "aliases": [
+   "shopper gene",
+   "single-SNP behavioral genetics",
+   "candidate gene marketing",
+   "DNA-personalized marketing",
+   "genoeconomics candidate genes"
+  ],
+  "naming_note": "Reader-facing name first; the scientific name is kept for citations and search."
+ },
+ "classification": {
+  "section": "Replication watchlist",
+  "family": "Consumer neuroscience",
+  "commerce_tag": "adjacent",
+  "related_terms": [
+   {
+    "id": "NEU-09",
+    "name": "Oxytocin and trust",
+    "relationship": "OXTR candidate SNPs (rs53576 and rs2254298) were promoted alongside intranasal oxytocin as a biological predictor of trust, and failed meta-analytic testing."
+   },
+   {
+    "id": "NEU-10",
+    "name": "Mirror neurons in marketing",
+    "relationship": "Another biological discovery stretched far past the evidence into commercial storytelling."
+   },
+   {
+    "id": "VAL-01",
+    "name": "Loss aversion",
+    "relationship": "Risk tolerance and economic preferences are polygenic across hundreds of loci, not controlled by a single risk gene."
+   },
+   {
+    "id": "TIM-01",
+    "name": "Present bias",
+    "relationship": "Delay discounting has been studied via genome-wide association rather than single-gene switches."
+   }
+  ]
+ },
+ "summary": {
+  "one_liner": "Claims that a single genetic variant (SNP) explains how trusting, impulsive, or risk-tolerant a shopper is have failed large replications; economic preferences are shaped by thousands of tiny genetic effects plus environment.",
+  "plain_definition": "Single-nucleotide polymorphisms—SNPs, pronounced 'snips'—are one-letter variations in human DNA. Early studies linked individual candidate SNPs to trust, sociability, impatience, and financial risk-taking, inspiring pitches about DNA-tailored products and 'shopper genes.' Large meta-analyses and genome-wide association studies (GWAS) showed that classic candidate-gene findings rarely hold up: complex economic preferences are massively polygenic, with each individual SNP accounting for a tiny fraction of a percent of behavioral variation.",
+  "technical_definition": "The hypothesis that individual candidate-gene single-nucleotide polymorphisms (SNPs), such as OXTR rs53576 and rs2254298, reliably predict human social or economic preferences; refuted by meta-analyses and genome-wide association studies showing polygenic architecture and high false-discovery rates in underpowered candidate-gene studies.",
+  "word_count_target": 1200
+ },
+ "why_it_happens": {
+  "explanation": "Human behavioral and economic traits follow what Chabris et al. (2015) call the Fourth Law of Behavior Genetics: a typical human behavioral trait is associated with very many genetic variants, each accounting for a very small percentage of behavioral variability. Earlier candidate-gene studies tested a single SNP in small samples, producing dramatically underpowered analyses and high false-discovery rates (Benjamin et al., 2012).",
+  "sources": [
+   "10.1177/0963721415580430",
+   "10.1073/pnas.1120666109"
+  ],
+  "provenance": "verified-abstract"
+ },
+ "classic_study": {
+  "citation_doi": "10.1073/pnas.1120666109",
+  "headline": "Testing the genetic architecture of economic preferences",
+  "who_when": "Daniel J. Benjamin, David Cesarini, Matthijs J. H. M. van der Loos, Christopher T. Dawes, Philipp D. Koellinger, Patrik K. E. Magnusson, Christopher F. Chabris, Dalton Conley, David Laibson, Magnus Johannesson & Peter M. Visscher, PNAS, 2012",
+  "what_they_did": "Analyzed dense single-nucleotide polymorphism (SNP) data alongside economic preferences, political preferences, and educational attainment using SNP-heritability, genome-wide association (GWAS), and prediction analyses.",
+  "what_they_found": [
+   "Dense SNP arrays could in principle explain roughly half of the narrow heritability estimated in twin and family studies.",
+   "Economic and political preferences have a polygenic architecture, with heritable variation spread across many genes of small effect.",
+   "Most published genetic association studies of economic and political traits were dramatically underpowered, implying a high false-discovery rate."
+  ],
+  "provenance": "verified-abstract",
+  "full_text_needed_for": "Exact sample sizes, trait-by-trait SNP heritability percentages, and prediction R-squared values."
+ },
+ "key_studies": [
+  {
+   "doi": "10.1097/ypg.0b013e3283643684",
+   "short_name": "No 'sociability gene' in OXTR SNPs",
+   "who_when": "Bakermans-Kranenburg & van IJzendoorn, Psychiatric Genetics, 2014",
+   "setting": "Meta-analysis of human OXTR genotype studies",
+   "design": "Meta-analyses of 82 pertinent effect sizes across five domains: 48 for OXTR rs53576 (N = 17,559) and 34 for OXTR rs2254298 (N = 13,547)",
+   "finding": "Combined effect sizes for OXTR rs53576 and rs2254298 did not differ from zero in any of the five domains (biology, personality, social behavior, psychopathology, autism) or across all domains combined.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [
+    "82 effect sizes: 48 for OXTR rs53576 (N = 17,559) and 34 for OXTR rs2254298 (N = 13,547)",
+    "Combined effect sizes did not differ from zero in any domain or combined"
+   ],
+   "why_it_matters_for_readers": "Shows that the two most intensively studied 'trust and sociability' SNPs explain essentially none of human social behavior."
+  },
+  {
+   "doi": "10.1177/0963721415580430",
+   "short_name": "The Fourth Law of Behavior Genetics",
+   "who_when": "Chabris, Lee, Cesarini, Benjamin & Laibson, Current Directions in Psychological Science, 2015",
+   "setting": "Conceptual and empirical synthesis of molecular behavior genetics",
+   "design": "Review of molecular DNA association studies across behavioral traits",
+   "finding": "Proposes that a typical human behavioral trait is associated with very many genetic variants, each accounting for a very small percentage of variability—explaining why candidate-gene studies failed to robustly replicate and why extremely large GWAS samples are required.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Explains in one clear law why single-SNP personality or shopping tests cannot work."
+  },
+  {
+   "doi": "10.1177/1745691615600138",
+   "short_name": "Oxytocin genes and trust fail large checks",
+   "who_when": "Nave, Camerer & McCullough, Perspectives on Psychological Science, 2015",
+   "setting": "Critical review of intranasal, plasma, and genetic oxytocin-trust research",
+   "design": "Review across three lines of human oxytocin research",
+   "finding": "Recent large-sample studies failed to find consistent associations between oxytocin-related genetic polymorphisms and human trust.",
+   "provenance": "verified-abstract",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Confirms the genetic failure specifically inside the trust literature."
+  },
+  {
+   "doi": "10.1038/s41588-018-0309-3",
+   "short_name": "Million-person risk-tolerance GWAS",
+   "who_when": "Karlsson Linnér et al., Nature Genetics, 2019",
+   "setting": "Genome-wide association study of risk tolerance and risky behaviors",
+   "design": "GWAS in over 1 million individuals",
+   "finding": "UNVERIFIED (no abstract returned by oa.py): title reports identifying hundreds of loci and shared genetic influences for risk tolerance and risky behaviors across over 1 million individuals.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Illustrates the scale—over one million people—required to detect tiny polygenic risk signals."
+  },
+  {
+   "doi": "10.1038/s41593-017-0032-x",
+   "short_name": "Delay-discounting GWAS",
+   "who_when": "Sanchez-Roige et al., Nature Neuroscience, 2018",
+   "setting": "Genome-wide association study of delay discounting",
+   "design": "GWAS in 23,217 adult research participants of European ancestry",
+   "finding": "UNVERIFIED (no abstract returned by oa.py): genome-wide association study of delay discounting in 23,217 adults.",
+   "provenance": "unverified-memory",
+   "quotable_numbers": [],
+   "why_it_matters_for_readers": "Shows impatience is studied across the whole genome in tens of thousands of people rather than through single candidate genes."
+  }
+ ],
+ "by_the_numbers": [
+  {
+   "fact": "Across 82 effect sizes—48 for OXTR rs53576 (N = 17 559, as printed in the abstract) and 34 for OXTR rs2254298 (N = 13 547)—combined effects on social behavior and related domains did not differ from zero",
+   "doi": "10.1097/ypg.0b013e3283643684",
+   "provenance": "verified-abstract"
+  },
+  {
+   "fact": "Dense SNP arrays could in principle explain roughly half of the narrow heritability estimated by twin studies for economic and political preferences, spread across many variants of small effect",
+   "doi": "10.1073/pnas.1120666109",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "when_it_works_and_when_it_doesnt": {
+  "stronger_when": [],
+  "weaker_or_absent_when": [
+   {
+    "condition": "Single candidate SNPs (such as OXTR rs53576 and rs2254298) are tested in large meta-analyses: combined effects do not differ from zero",
+    "doi": "10.1097/ypg.0b013e3283643684",
+    "provenance": "verified-abstract"
+   },
+   {
+    "condition": "Small-sample genetic association studies of economic preferences suffer from severe underpowering and high false-discovery rates",
+    "doi": "10.1073/pnas.1120666109",
+    "provenance": "verified-abstract"
+   }
+  ]
+ },
+ "myths_and_misconceptions": [
+  {
+   "myth": "A single 'trust gene' or 'risk gene' (SNP) predicts how someone shops, trusts brands, or handles money.",
+   "reality": "Behavioral traits and economic preferences are highly polygenic, with very many genetic variants each accounting for a very small fraction of variability; classic candidate-gene studies largely failed to replicate.",
+   "doi": [
+    "10.1177/0963721415580430",
+    "10.1073/pnas.1120666109"
+   ],
+   "provenance": "verified-abstract"
+  },
+  {
+   "myth": "The OXTR rs53576 or rs2254298 SNP reliably predicts human social behavior or trust.",
+   "reality": "Meta-analyses across 82 effect sizes (N = 17 559 for rs53576; N = 13 547 for rs2254298) found combined effect sizes indistinguishable from zero.",
+   "doi": "10.1097/ypg.0b013e3283643684",
+   "provenance": "verified-abstract"
+  }
+ ],
+ "in_everyday_life": {
+  "type": "illustrative examples (not empirical claims)",
+  "examples": [
+   "Headlines claiming scientists discovered a 'gene for' trust, impulsivity, or financial risk-taking",
+   "Consumer DNA reports offering lifestyle, diet, or personality-tailored shopping recommendations based on a handful of SNPs"
+  ]
+ },
+ "how_businesses_use_it": {
+  "type": "descriptive practice; illustrative unless a study above is cited",
+  "points": [
+   "Direct-to-consumer genetic lifestyle or personality pitches claiming to personalize offers from individual SNPs (unsupported by the polygenic evidence above)"
+  ]
+ },
+ "how_to_protect_yourself": {
+  "type": "author guidance: practical advice, not tested interventions",
+  "tips": [
+   "Treat any product, personality test, or marketing pitch built on one or a few named SNPs as unsubstantiated.",
+   "Remember that even when a trait is partly heritable, thousands of tiny variants plus life context—not one DNA switch—shape real choices."
+  ],
+  "evidence_note": "No study in this record tests whether these tips reduce susceptibility to DNA-marketing claims."
+ },
+ "ethics_and_regulation": {
+  "risk_level": "medium",
+  "note": "Unverified genetic claims sold to consumers raise deceptive-advertising and genetic-privacy concerns.",
+  "provenance": "editorial"
+ },
+ "evidence": {
+  "grade": "D",
+  "grade_route": "Watchlist: large meta-analyses of flagship candidate SNPs (OXTR rs53576, N = 17,559; rs2254298, N = 13,547; Bakermans-Kranenburg & van IJzendoorn, 2014) found zero combined effect, and foundational genoeconomics syntheses (Benjamin et al., 2012; Chabris et al., 2015; Nave et al., 2015) show that single candidate-gene claims for economic and social behavior failed replication due to polygenic architecture and high false-discovery rates.",
+  "grade_for_readers": "The single-gene 'shopper' or 'trust SNP' story did not hold up. Economic traits involve thousands of tiny variants, not one DNA switch.",
+  "grade_history": [
+   {
+    "version": "1.0",
+    "grade": "D",
+    "basis": "Added 2026-11-28 to address SNP and behavioral-genetics claims directly from tool-verified Tier 1 meta-analyses and GWAS syntheses."
+   }
+  ],
+  "meta_analyses": [
+   "10.1097/ypg.0b013e3283643684"
+  ],
+  "replications": [
+   "10.1073/pnas.1120666109",
+   "10.1177/0963721415580430"
+  ],
+  "open_questions": [
+   "How much out-of-sample predictive accuracy can modern genome-wide polygenic scores achieve for real-world financial choices beyond standard demographics?"
+  ]
+ },
+ "references": [
+  {
+   "doi": "10.1073/pnas.1120666109",
+   "apa": "Benjamin, D. J., Cesarini, D., van der Loos, M. J. H. M., Dawes, C. T., Koellinger, P. D., Magnusson, P. K. E., Chabris, C. F., Conley, D., Laibson, D., Johannesson, M., & Visscher, P. M. (2012). The genetic architecture of economic and political preferences. Proceedings of the National Academy of Sciences, 109(21), 8026–8031.",
+   "tier": 1,
+   "role": "origin / genome-wide synthesis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1097/ypg.0b013e3283643684",
+   "apa": "Bakermans-Kranenburg, M. J., & van IJzendoorn, M. H. (2014). A sociability gene? Meta-analysis of oxytocin receptor genotype effects in humans. Psychiatric Genetics, 24(2), 45–51.",
+   "tier": 1,
+   "role": "meta-analysis (candidate SNPs)",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/0963721415580430",
+   "apa": "Chabris, C. F., Lee, J. J., Cesarini, D., Benjamin, D. J., & Laibson, D. I. (2015). The Fourth Law of Behavior Genetics. Current Directions in Psychological Science, 24(4), 304–312.",
+   "tier": 1,
+   "role": "review / synthesis",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1177/1745691615600138",
+   "apa": "Nave, G., Camerer, C., & McCullough, M. (2015). Does Oxytocin Increase Trust in Humans? A Critical Review of Research. Perspectives on Psychological Science, 10(6), 772–789.",
+   "tier": 1,
+   "role": "critical review",
+   "retracted": false,
+   "open_access": false,
+   "verified_by_tool": true
+  },
+  {
+   "doi": "10.1038/s41588-018-0309-3",
+   "apa": "Karlsson Linnér, R., Biroli, P., Kong, E., Meddens, S. F. W., Wedow, R., Fontana, M. A., ... & Beauchamp, J. P. (2019). Genome-wide association analyses of risk tolerance and risky behaviors in over 1 million individuals identify hundreds of loci and shared genetic influences. Nature Genetics, 51(2), 245–257.",
+   "tier": 1,
+   "role": "GWAS (risk tolerance)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  },
+  {
+   "doi": "10.1038/s41593-017-0032-x",
+   "apa": "Sanchez-Roige, S., Fontanillas, P., Elson, S. L., Pandit, A., Schmidt, E. M., Foerster, J. R., Abecasis, G. R., Gray, J. C., de Wit, H., Davis, L. K., MacKillop, J., & Palmer, A. A. (2018). Genome-wide association study of delay discounting in 23,217 adult research participants of European ancestry. Nature Neuroscience, 21(1), 16–18.",
+   "tier": 1,
+   "role": "GWAS (delay discounting)",
+   "retracted": false,
+   "open_access": true,
+   "verified_by_tool": true,
+   "status": "finding unverified (no abstract)"
+  }
+ ],
+ "further_reading_for_readers": [
+  {
+   "doi": "10.1177/0963721415580430",
+   "why": "Accessible, open-access explanation of why single behavioral genes don't exist (the Fourth Law of Behavior Genetics)"
+  },
+  {
+   "doi": "10.1073/pnas.1120666109",
+   "why": "Open-access PNAS study on the polygenic architecture of economic preferences"
+  }
+ ],
+ "verification": {
+  "retraction_checked": "2026-11-28",
+  "metadata_checked_against": "Crossref (authors, year, volume, issue, pages); OpenAlex (retraction flag, core source, OA status)",
+  "provenance_legend": {
+   "verified-abstract": "Checked against the published abstract via Crossref/OpenAlex",
+   "verified-fulltext": "Checked against the full paper",
+   "unverified-memory": "From memory; must not be published until verified",
+   "editorial": "Author's framing or judgment, not a factual research claim"
+  },
+  "outstanding": [
+   "Read Karlsson Linnér et al. (2019) full text (OA) to confirm exact locus count (124) and maximum per-SNP variance explained before quoting those specific numbers",
+   "Read Sanchez-Roige et al. (2018) full text (OA) to confirm exact SNP heritability estimate for delay discounting before quoting it",
+   "Read Benjamin et al. (2012) full text (OA) for exact sample sizes and per-trait SNP heritability estimates"
+  ],
+  "fact_checker": null,
+  "approved_by": null
+ }
+}

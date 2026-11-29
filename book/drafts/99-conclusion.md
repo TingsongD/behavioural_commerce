@@ -4,7 +4,7 @@ Think back to the grocery run in the Introduction: the strawberries just inside 
 
 You have now walked through the experimental record behind every one of those moments, along with more than three hundred other effects tested across labs, supermarket scanners, apps, and auctions. You have also watched a fair number of famous textbook stories shrink, wobble, or collapse when independent teams tested them again with larger samples and preregistered plans.
 
-Nobody can hold 316 behavioral principles in working memory while choosing breakfast cereal, and you shouldn't try. Eight big lessons run through the book, and they boil down to ten practical habits you can carry into any store or checkout screen.
+Nobody can hold 317 behavioral principles in working memory while choosing breakfast cereal, and you shouldn't try. Eight big lessons run through the book, and they boil down to ten practical habits you can carry into any store or checkout screen.
 
 ## The big lessons
 
@@ -50,7 +50,7 @@ Generous return policies make us buy—and, once an item sits in your home and s
 
 ### 8. Many famous "mind hacks" are smaller than their fame
 
-This last lesson may be the most liberating of all. In chapter after chapter, ideas that sounded like laws of nature turned out to be modest, conditional, or mirages. The hotel towel sign, the paper eyes above the honesty box, and the Hawthorne factory studies all lost ground under closer study. Losses often hurt more than equal gains feel good, yet not always by "twice as much." Real-world nudges are smaller than their headlines. A lit-up region on a brain scan is not a direct readout of desire. And Chapter 17 gathered a whole collection of famous claims—from willpower as a battery that runs down to oxytocin sprays and mirror-neuron pitches—that failed when independent labs tested them again.
+This last lesson may be the most liberating of all. In chapter after chapter, ideas that sounded like laws of nature turned out to be modest, conditional, or mirages. The hotel towel sign, the paper eyes above the honesty box, and the Hawthorne factory studies all lost ground under closer study. Losses often hurt more than equal gains feel good, yet not always by "twice as much." Real-world nudges are smaller than their headlines. A lit-up region on a brain scan is not a direct readout of desire. And Chapter 20 gathered a whole collection of famous claims—from willpower as a battery that runs down to oxytocin sprays, mirror-neuron pitches, and single-gene "shopper SNP" tests—that failed when independent labs tested them again.
 
 That realization makes the science more useful, not less. A modest, reliable effect beats a dramatic story that vanishes when you look closely. Be skeptical of any design trick, sales script, or brain-based marketing pitch sold as a miracle.
 
@@ -78,9 +78,20 @@ The chapter checklists added up to well over a hundred questions. Here they are 
 
 10. **Ask what breaking the promise would cost them.** Look the seller up somewhere outside its own site, pay with a method that offers buyer protection, and check the return window before you buy.
 
+### Table C.1: Ten Smart-Shopper Rules Mapped to Checkout Moments
+
+| Shopping Stage | Rules to Apply | Core Habit |
+|---|---|---|
+| **Before Browsing** | Rules 1, 5, 8 | Name your walk-away number first; buy for last month's usage; wait 24 hours if tired, hungry, or upset |
+| **On the Product Page** | Rules 2, 6, 7 | Ignore "was" tags and compare unit prices; read middle reviews & lab tests; separate messenger from claim |
+| **At Checkout** | Rules 3, 4, 9 | Click to the final fee-inclusive total; audit every pre-checked box; distrust countdown clocks & low-stock bars |
+| **Before Paying / After Delivery** | Rule 10 | Ask what breaking the promise costs the seller; verify return shipping terms & set a calendar reminder |
+
 You won't need all ten every time. Most shortcuts serve you well. Save the rules for the moments that matter: the big purchase, the long contract, the subscription that renews itself, and the deal that feels a little too urgent.
 
 ## What we still don't know
+
+![Figure C.1: The evidence profile of all 317 entries across the book's nine parts—32 Strong, 214 Solid with caveats, 63 Mixed, and 8 Didn't hold up.](figures/fig-21-evidence-map-317.png)
 
 A book about honest evidence owes you one final admission: the evidence is far from complete.
 

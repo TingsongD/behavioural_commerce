@@ -219,7 +219,7 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Allcott (2011, Journal of Public Economics) has no abstract available: confirm the ~2% Opower energy reduction from full text before quoting it (v0.1 figure)
 - [ ] Opower reports combine personal feedback with social comparison; the book should not attribute effects to feedback alone
 
-## [CHO-17 Keeping Up with the Neighbours](entries/CHO-17.md)
+## [CHO-17 Keeping Up with the Neighbors](entries/CHO-17.md)
 
 - [ ] Allcott (2011) has no abstract: confirm Opower effect sizes (~2% often cited) from full text before quoting
 - [ ] Note that Allcott & Rogers (2014) and Allcott (2015) both study the same Opower programme; independence of evidence comes from different sites and time periods
@@ -989,6 +989,12 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Molenberghs et al. (2012) and Mukamel et al. (2010) have no abstracts: read before citing
 - [ ] Searched "mirror neurons marketing consumer": only non-Tier 1 or conceptual sources found
 
+## [NEU-13 The "Shopper Gene" and DNA-Marketing Myth](entries/NEU-13.md)
+
+- [ ] Read Karlsson Linnér et al. (2019) full text (OA) to confirm exact locus count (124) and maximum per-SNP variance explained before quoting those specific numbers
+- [ ] Read Sanchez-Roige et al. (2018) full text (OA) to confirm exact SNP heritability estimate for delay discounting before quoting it
+- [ ] Read Benjamin et al. (2012) full text (OA) for exact sample sizes and per-trait SNP heritability estimates
+
 ## [NEU-80 So Close!](entries/NEU-80.md)
 
 - [ ] Number audit: the Kassinove & Schare (2001) abstract says 'One hundred eighty' in words; 180 is correct
@@ -1364,7 +1370,7 @@ Everything a human fact-checker still needs to do before publication, by entry.
 - [ ] Peck & Childers (2006) 'If I touch it I have to have it' (10.1016/j.jbusres.2006.01.014) has no abstract; read before citing for impulse-purchase claims.
 - [ ] Search for preregistered replications of the mere-touch effect.
 
-## [SEN-06 The Colour of Money](entries/SEN-06.md)
+## [SEN-06 The Color of Money](entries/SEN-06.md)
 
 - [ ] Read Puccinelli et al. (2013) full text; its own abstract was unavailable and the classic-study summary is taken from the replication's abstract.
 - [ ] Read Labrecque & Milne (2012) full text before using brand-personality claims.

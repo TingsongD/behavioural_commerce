@@ -2,7 +2,7 @@
 
 # Book Readiness Report
 
-**316 entries** in 17 chapters. **0** have no open fact-check items. Unverified material is left out of the manuscript automatically; the last column shows how much was left out of each entry. Status counts: ready 0, fact-check 285, thin 31.
+**317 entries** in 20 chapters. **0** have no open fact-check items. Unverified material is left out of the manuscript automatically; the last column shows how much was left out of each entry. Status counts: ready 0, fact-check 285, thin 32.
 
 Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in the manuscript, but items remain in the fact-check queue; **thin** = parts were left out as unverified, so the entry may need more research before it can carry a full section.
 
@@ -29,37 +29,37 @@ Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in 
 | Mental Shortcuts | HEU-21 | Confirmation Bias | B | 1 | 0 | fact-check |
 | Mental Shortcuts | HEU-22 | Overconfidence and Optimism | A | 3 | 0 | fact-check |
 | Blind Spots About Ourselves and the Future | EMO-80 | Overestimating How Much It Will Hurt (or Help) | C | 4 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-23 | The Planning Fallacy | B | 4 | 1 | fact-check |
+| Blind Spots About Ourselves and the Future | HEU-26 | The Focusing Illusion | B | 2 | 0 | fact-check |
 | Blind Spots About Ourselves and the Future | HEU-24 | Sunny-Day Shopping | A | 2 | 0 | fact-check |
 | Blind Spots About Ourselves and the Future | HEU-25 | The Hot–Cold Empathy Gap | B | 4 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-26 | The Focusing Illusion | B | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-27 | Scope Insensitivity | C | 5 | 3 | thin |
-| Blind Spots About Ourselves and the Future | HEU-29 | The Curse of Knowledge | B | 3 | 0 | fact-check |
+| Blind Spots About Ourselves and the Future | TIM-80 | The End-of-History Illusion | C | 3 | 2 | thin |
+| Blind Spots About Ourselves and the Future | HEU-23 | The Planning Fallacy | B | 4 | 1 | fact-check |
 | Blind Spots About Ourselves and the Future | HEU-30 | Choice Blindness | B | 3 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-32 | The Snob Effect | B | 3 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-33 | The Veblen Effect | C | 4 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-35 | The Ostrich Effect | B | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-36 | Negativity Bias | B | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-37 | Hindsight Bias | B | 4 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-38 | The Ben Franklin Effect | C | 5 | 3 | thin |
-| Blind Spots About Ourselves and the Future | HEU-39 | The Pratfall Effect | C | 5 | 4 | thin |
-| Blind Spots About Ourselves and the Future | HEU-40 | The Blemishing Effect | C | 3 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-41 | The Need to Be Different | B | 1 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-42 | Familiarity Bias | B | 3 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-43 | The Country-of-Origin Effect | B | 4 | 4 | thin |
-| Blind Spots About Ourselves and the Future | HEU-44 | Brands as Shortcuts | B | 2 | 1 | fact-check |
 | Blind Spots About Ourselves and the Future | HEU-45 | Choice-Supportive Bias | B | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-60 | Touched by Others | B | 4 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-61 | The Sold-Out Option | B | 4 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-62 | Healthy Must Mean Boring | C | 3 | 1 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-63 | Less Is More Convincing | B | 3 | 2 | thin |
+| Blind Spots About Ourselves and the Future | HEU-37 | Hindsight Bias | B | 4 | 1 | fact-check |
+| Blind Spots About Ourselves and the Future | HEU-29 | The Curse of Knowledge | B | 3 | 0 | fact-check |
+| Blind Spots About Ourselves and the Future | HEU-83 | The Bias Blind Spot | B | 2 | 0 | fact-check |
+| Blind Spots About Ourselves and the Future | HEU-82 | The Dunning–Kruger Effect | C | 3 | 2 | thin |
+| Blind Spots About Ourselves and the Future | HEU-84 | Taking Credit, Dodging Blame | B | 3 | 0 | fact-check |
 | Blind Spots About Ourselves and the Future | HEU-80 | The Illusion of Control | C | 3 | 0 | fact-check |
 | Blind Spots About Ourselves and the Future | HEU-81 | The Horoscope Effect | B | 4 | 3 | thin |
-| Blind Spots About Ourselves and the Future | HEU-82 | The Dunning–Kruger Effect | C | 3 | 2 | thin |
-| Blind Spots About Ourselves and the Future | HEU-83 | The Bias Blind Spot | B | 2 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-84 | Taking Credit, Dodging Blame | B | 3 | 0 | fact-check |
-| Blind Spots About Ourselves and the Future | HEU-85 | The Mozart Effect | C | 3 | 2 | thin |
-| Blind Spots About Ourselves and the Future | TIM-80 | The End-of-History Illusion | C | 3 | 2 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-35 | The Ostrich Effect | B | 2 | 0 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-36 | Negativity Bias | B | 2 | 0 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-40 | The Blemishing Effect | C | 3 | 1 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-39 | The Pratfall Effect | C | 5 | 4 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-63 | Less Is More Convincing | B | 3 | 2 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-27 | Scope Insensitivity | C | 5 | 3 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-61 | The Sold-Out Option | B | 4 | 0 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-41 | The Need to Be Different | B | 1 | 0 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-32 | The Snob Effect | B | 3 | 0 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-33 | The Veblen Effect | C | 4 | 0 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-44 | Brands as Shortcuts | B | 2 | 1 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-43 | The Country-of-Origin Effect | B | 4 | 4 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-42 | Familiarity Bias | B | 3 | 0 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-60 | Touched by Others | B | 4 | 1 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-62 | Healthy Must Mean Boring | C | 3 | 1 | fact-check |
+| How We Judge Flaws, Status, and Labels | HEU-38 | The Ben Franklin Effect | C | 5 | 3 | thin |
+| How We Judge Flaws, Status, and Labels | HEU-85 | The Mozart Effect | C | 3 | 2 | thin |
 | Gains, Losses and Risk | VAL-01 | Loss Aversion | B | 4 | 0 | fact-check |
 | Gains, Losses and Risk | VAL-02 | It's All Relative | A | 2 | 0 | fact-check |
 | Gains, Losses and Risk | VAL-03 | The Endowment Effect | C | 3 | 0 | fact-check |
@@ -98,39 +98,39 @@ Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in 
 | Attention and Memory | ATT-20 | It's All About Me | B | 2 | 0 | fact-check |
 | Attention and Memory | ATT-21 | Picture Yourself Using It | B | 2 | 0 | fact-check |
 | Attention and Memory | ATT-22 | Say It Concretely | C | 3 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-01 | Charm Pricing | A | 4 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-02 | Round vs. Precise Prices | B | 3 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-03 | You Get What You Pay For | B | 4 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-04 | The Price in Your Head | A | 3 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-05 | The Thrill of the Deal | B | 3 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-06 | Mental Accounting | A | 3 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-07 | The Pain of Paying | B | 3 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-08 | The Credit Card Effect | C | 5 | 3 | thin |
-| How Prices Get Inside Our Heads | PRC-09 | Use It or Lose It (Payment Depreciation) | B | 3 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-10 | The Denomination Effect | B | 2 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-11 | The Points Illusion | B | 1 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-12 | Pennies a Day | B | 2 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-13 | Split Prices | B | 2 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-14 | Drip Pricing | B | 4 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-15 | Hidden Add-On Prices | A | 2 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-16 | The Power of Free | B | 4 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-17 | The Free-Shipping Threshold | B | 3 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-18 | Bundling | B | 2 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-19 | Relative Savings | B | 5 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-20 | More for the Same | B | 2 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-21 | 'Up To 70% Off' | C | 2 | 2 | thin |
-| How Prices Get Inside Our Heads | PRC-22 | How Prices Look | C | 2 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-23 | The Flat-Rate Bias | A | 2 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-24 | Paying Not to Go to the Gym | B | 2 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-25 | Coupons and Promo Codes | B | 2 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-27 | Pay What You Want | A | 1 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-28 | Price Fairness | B | 3 | 2 | thin |
-| How Prices Get Inside Our Heads | PRC-29 | Surge Pricing Backlash | B | 3 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-30 | Buy Now, Pay Later | B | 2 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-31 | Training Customers to Wait | B | 2 | 1 | fact-check |
-| How Prices Get Inside Our Heads | PRC-32 | What Price Endings Signal | C | 2 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-60 | The Money Illusion | B | 3 | 0 | fact-check |
-| How Prices Get Inside Our Heads | PRC-61 | The Minimum Payment Trap | A | 3 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-01 | Charm Pricing | A | 4 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-32 | What Price Endings Signal | C | 2 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-02 | Round vs. Precise Prices | B | 3 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-22 | How Prices Look | C | 2 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-60 | The Money Illusion | B | 3 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-04 | The Price in Your Head | A | 3 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-31 | Training Customers to Wait | B | 2 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-03 | You Get What You Pay For | B | 4 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-19 | Relative Savings | B | 5 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-20 | More for the Same | B | 2 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-21 | 'Up To 70% Off' | C | 2 | 2 | thin |
+| How Price Tags and Discounts Fool the Eye | PRC-05 | The Thrill of the Deal | B | 3 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-25 | Coupons and Promo Codes | B | 2 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-16 | The Power of Free | B | 4 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-17 | The Free-Shipping Threshold | B | 3 | 1 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-13 | Split Prices | B | 2 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-14 | Drip Pricing | B | 4 | 0 | fact-check |
+| How Price Tags and Discounts Fool the Eye | PRC-15 | Hidden Add-On Prices | A | 2 | 0 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-06 | Mental Accounting | A | 3 | 0 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-10 | The Denomination Effect | B | 2 | 0 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-11 | The Points Illusion | B | 1 | 0 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-07 | The Pain of Paying | B | 3 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-08 | The Credit Card Effect | C | 5 | 3 | thin |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-12 | Pennies a Day | B | 2 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-30 | Buy Now, Pay Later | B | 2 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-61 | The Minimum Payment Trap | A | 3 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-18 | Bundling | B | 2 | 0 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-09 | Use It or Lose It (Payment Depreciation) | B | 3 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-23 | The Flat-Rate Bias | A | 2 | 0 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-24 | Paying Not to Go to the Gym | B | 2 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-28 | Price Fairness | B | 3 | 2 | thin |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-29 | Surge Pricing Backlash | B | 3 | 1 | fact-check |
+| Mental Jars, Payment Pain, and Price Fairness | PRC-27 | Pay What You Want | A | 1 | 0 | fact-check |
 | The Classic Levers of Influence | CMP-01 | Foot in the Door | C | 5 | 0 | fact-check |
 | The Classic Levers of Influence | CMP-02 | Door in the Face | B | 1 | 0 | fact-check |
 | The Classic Levers of Influence | CMP-03 | The Low-Ball | B | 3 | 0 | fact-check |
@@ -154,37 +154,37 @@ Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in 
 | The Crowd in Your Head | SOC-02 | What People Approve Of | C | 3 | 0 | fact-check |
 | The Crowd in Your Head | SOC-03 | The Backfire of "Average" | B | 3 | 0 | fact-check |
 | The Crowd in Your Head | SOC-04 | The Growing Trend | C | 4 | 1 | fact-check |
+| The Crowd in Your Head | SOC-84 | Everyone Else Seems Fine With It | B | 2 | 0 | fact-check |
+| The Crowd in Your Head | SOC-80 | Everyone Thinks Like Me | B | 3 | 1 | fact-check |
 | The Crowd in Your Head | SOC-05 | Going Along with the Group | B | 3 | 1 | fact-check |
 | The Crowd in Your Head | SOC-06 | Following the Crowd | A | 3 | 0 | fact-check |
+| The Crowd in Your Head | SOC-10 | The Wisdom of Crowds | B | 4 | 1 | fact-check |
 | The Crowd in Your Head | SOC-07 | The Power of Stars | A | 3 | 0 | fact-check |
 | The Crowd in Your Head | SOC-08 | Too Good to Be True | B | 3 | 0 | fact-check |
 | The Crowd in Your Head | SOC-09 | The Loud Ones Write Reviews | A | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-10 | The Wisdom of Crowds | B | 4 | 1 | fact-check |
 | The Crowd in Your Head | SOC-11 | Us and Them | B | 5 | 0 | fact-check |
 | The Crowd in Your Head | SOC-12 | Buying Who We Are | B | 5 | 2 | thin |
+| The Crowd in Your Head | SOC-62 | Buy Local, Feel Loyal | B | 3 | 1 | fact-check |
 | The Crowd in Your Head | SOC-14 | Showing Off | A | 2 | 0 | fact-check |
 | The Crowd in Your Head | SOC-15 | Why We Share | B | 2 | 0 | fact-check |
 | The Crowd in Your Head | SOC-16 | Friends Bring Better Customers | A | 2 | 0 | fact-check |
-| The Crowd in Your Head | SOC-17 | The One-Sided Friendship | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-18 | Who Says It Matters | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-19 | The Right Famous Face | B | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-20 | The Sleeper Effect | C | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-21 | The Chameleon Effect | B | 4 | 1 | fact-check |
-| The Crowd in Your Head | SOC-22 | Beautiful Is Good | B | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-23 | Being Watched | C | 5 | 0 | fact-check |
 | The Crowd in Your Head | SOC-24 | The Gift and the Debt | B | 5 | 0 | fact-check |
-| The Crowd in Your Head | SOC-60 | Buy One, Help One | B | 4 | 0 | fact-check |
-| The Crowd in Your Head | SOC-61 | The Product With a Face | B | 3 | 0 | fact-check |
-| The Crowd in Your Head | SOC-62 | Buy Local, Feel Loyal | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-80 | Everyone Thinks Like Me | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-81 | The Spotlight Effect | C | 3 | 2 | thin |
-| The Crowd in Your Head | SOC-82 | Social Loafing | B | 2 | 0 | fact-check |
-| The Crowd in Your Head | SOC-83 | The Bystander Effect | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-84 | Everyone Else Seems Fine With It | B | 2 | 0 | fact-check |
-| The Crowd in Your Head | SOC-85 | Blaming the Person, Not the Situation | B | 3 | 1 | fact-check |
-| The Crowd in Your Head | SOC-86 | Fair Shares | B | 2 | 0 | fact-check |
-| The Crowd in Your Head | SOC-87 | I'll Chip In If You Do | B | 2 | 2 | thin |
-| The Crowd in Your Head | SOC-88 | The Hawthorne Effect | C | 2 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-17 | The One-Sided Friendship | B | 3 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-18 | Who Says It Matters | B | 3 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-19 | The Right Famous Face | B | 3 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-22 | Beautiful Is Good | B | 3 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-20 | The Sleeper Effect | C | 3 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-21 | The Chameleon Effect | B | 4 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-61 | The Product With a Face | B | 3 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-23 | Being Watched | C | 5 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-81 | The Spotlight Effect | C | 3 | 2 | thin |
+| Messengers, Observers, and Fairness | SOC-88 | The Hawthorne Effect | C | 2 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-82 | Social Loafing | B | 2 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-83 | The Bystander Effect | B | 3 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-85 | Blaming the Person, Not the Situation | B | 3 | 1 | fact-check |
+| Messengers, Observers, and Fairness | SOC-86 | Fair Shares | B | 2 | 0 | fact-check |
+| Messengers, Observers, and Fairness | SOC-87 | I'll Chip In If You Do | B | 2 | 2 | thin |
+| Messengers, Observers, and Fairness | SOC-60 | Buy One, Help One | B | 4 | 0 | fact-check |
 | Choice Architecture | CHO-01 | The Power of the Pre-Ticked Box | A | 5 | 0 | fact-check |
 | Choice Architecture | CHO-03 | Make Me Choose | B | 3 | 1 | fact-check |
 | Choice Architecture | CHO-04 | The Hassle Factor | A | 2 | 0 | fact-check |
@@ -200,7 +200,7 @@ Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in 
 | Choice Architecture | CHO-14 | Tying Yourself to the Mast | B | 2 | 0 | fact-check |
 | Choice Architecture | CHO-15 | Audiobooks Only at the Gym | B | 2 | 1 | fact-check |
 | Choice Architecture | CHO-16 | Seeing Your Own Numbers | A | 2 | 0 | fact-check |
-| Choice Architecture | CHO-17 | Keeping Up with the Neighbours | A | 2 | 0 | fact-check |
+| Choice Architecture | CHO-17 | Keeping Up with the Neighbors | A | 2 | 0 | fact-check |
 | Choice Architecture | CHO-18 | Within Arm's Reach | B | 3 | 1 | fact-check |
 | Choice Architecture | CHO-60 | Fewer Products, Same Choice | C | 5 | 0 | fact-check |
 | Time, Deadlines and Urgency | TIM-01 | Present Bias | B | 3 | 0 | fact-check |
@@ -233,7 +233,7 @@ Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in 
 | The Senses and the Store | SEN-03 | Music That Matches | C | 4 | 2 | thin |
 | The Senses and the Store | SEN-04 | Scent Marketing | B | 2 | 0 | fact-check |
 | The Senses and the Store | SEN-05 | The Power of Touch | B | 2 | 0 | fact-check |
-| The Senses and the Store | SEN-06 | The Colour of Money | B | 3 | 1 | fact-check |
+| The Senses and the Store | SEN-06 | The Color of Money | B | 3 | 1 | fact-check |
 | The Senses and the Store | SEN-07 | When the Senses Cross Wires | B | 3 | 1 | fact-check |
 | The Senses and the Store | SEN-08 | Light and Warmth | C | 3 | 1 | fact-check |
 | The Senses and the Store | SEN-09 | Too Busy to Shop | B | 2 | 2 | thin |
@@ -320,6 +320,7 @@ Statuses: **ready** = nothing outstanding; **fact-check** = verified text is in 
 | Famous Effects That Didn't Hold Up | HEU-28 | The Identifiable Victim Effect | D | 4 | 1 | fact-check |
 | Famous Effects That Didn't Hold Up | NEU-09 | The "Trust Hormone" Myth | D | 3 | 2 | thin |
 | Famous Effects That Didn't Hold Up | NEU-10 | The Mirror-Neuron Hype | D | 4 | 0 | fact-check |
+| Famous Effects That Didn't Hold Up | NEU-13 | The "Shopper Gene" and DNA-Marketing Myth | D | 3 | 2 | thin |
 | Famous Effects That Didn't Hold Up | PER-12 | The Itch of Inconsistency | D | 4 | 1 | fact-check |
 | Famous Effects That Didn't Hold Up | SOC-13 | "Be a Voter", Not "Vote" | D | 4 | 0 | fact-check |
 | Famous Effects That Didn't Hold Up | TIM-04 | Near and Far Thinking | D | 2 | 0 | fact-check |

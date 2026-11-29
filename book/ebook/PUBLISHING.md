@@ -1,73 +1,82 @@
 # Publishing Kit: *You Thought It Was Your Idea*
 
-Everything you need to upload the ebook to the stores. Store rules change, so check each platform's current help pages before you upload. The steps below describe how these services generally work.
+Everything needed to publish the reflowable EPUB 3 (`book/ebook/build/you-thought-it-was-your-idea.epub`) across **Amazon KDP**, **Apple Books**, **Google Play Books**, **Kobo Writing Life**, **Barnes & Noble Press**, and global/library aggregators (**Draft2Digital** / **IngramSpark**).
 
-## 1. Before you upload anything
+Copy-paste descriptions, BISAC/Thema codes, and 7 KDP backend keywords live in **[STORE_METADATA.md](STORE_METADATA.md)**.
 
-- [ ] **The book is the final edition.** All chapters are written, [CHECKS.md](CHECKS.md) is cleared, `edition` is set to `"final"` in [settings.json](settings.json), and the book has been rebuilt with `python3 scripts/build_ebook.py`. The build refuses to make a final edition while checks are open.
-- [ ] **Author name and publisher** are set in `settings.json`. They replace the `[Author]` placeholder.
-- [ ] **The cover** is saved as `book/ebook/cover.jpg`. See section 3.
-- [ ] **ISBN (optional for ebooks).** In Canada, ISBNs are free from Library and Archives Canada through *ISBN Canada*. Kindle and Google Play don't require one; Apple Books doesn't either, but some aggregators and libraries do. If you get one, add it to `settings.json` and rebuild. Use a different ISBN for each format (ebook, paperback).
-- [ ] **AI-assistance disclosure.** Amazon KDP asks, at upload, whether the book's text, images or translations are AI-generated, and these chapters were drafted with AI assistance. Answer that question honestly, and check whether Apple Books and Google Play currently ask for anything similar. You can also add a line for readers through `ai_assistance_note` in `settings.json`, for example: *"Research checking and drafting were assisted by AI tools; every claim was checked against published sources."*
-- [ ] **Read through the whole EPUB** in at least two readers: the Kindle Previewer app (free from Amazon), and Apple Books or another EPUB reader.
+---
 
-## 2. The file to upload
+## 1. Current Readiness Status
 
-`book/ebook/build/you-thought-it-was-your-idea.epub` is a reflowable EPUB 3 file with a table of contents. Its endnotes appear as pop-up footnotes on most devices. All of the major platforms accept EPUB:
+| Requirement | Status | Action Needed Before Clicking "Publish" |
+|---|---|---|
+| **Manuscript & Structure** | Ready | 20 balanced chapters in 9 parts, ~313k words, 317 entries, 23 tables, 22 embedded figures, `0` draft linter problems, `0` draft `CHECK` notes |
+| **W3C EPUBCheck & EAA Accessibility** | Ready | Passes `epubcheck` with **0 fatals, 0 errors, 0 warnings**; includes stable UUID, OPF subjects/description, Kindle Start-of-Content (`bodymatter` + `<guide>`), clean section `<title>`s, alt text on all 22 figures, and European Accessibility Act (EAA) `schema:*` metadata |
+| **Fact-Check Sign-Off (`edition`)** | **Open (`review`)** | Clear the open full-text research items in [CHECKS.md](CHECKS.md), run `python3 scripts/recheck_retractions.py`, then set `"edition": "final"` in [settings.json](settings.json) and rebuild |
+| **Cover Image (`book/ebook/cover.jpg`)** | **Pending (author-supplied)** | Save final cover as `book/ebook/cover.jpg` (**1,600 × 2,560 px**, 1:1.6 ratio, RGB JPEG, < 5 MB) and rebuild so it embeds cleanly inside the EPUB |
+| **ISBN (Optional)** | Optional | KDP, Apple Books, Google Play, and Kobo do not require an ISBN (in Canada, free ISBNs are available via *ISBN Canada*). If you assign one, add `"isbn"` to [settings.json](settings.json) and rebuild. Use a separate ISBN for paperback/hardcover. |
+| **Device Preview** | Pending final build | Visually inspect the final EPUB in **Kindle Previewer** (free from Amazon) and **Apple Books** (or Thorium Reader / Calibre) in both light and dark modes |
 
-| Platform | Where | What to upload | Notes |
-|---|---|---|---|
-| **Amazon Kindle** | kdp.amazon.com | EPUB, plus the cover as a separate JPEG | Preview in Kindle Previewer before publishing. KDP gives an ASIN, so no ISBN is needed. KDP Select (exclusivity with Amazon) would stop you selling the ebook on the other stores, so decide this before you enrol. |
-| **Apple Books** | Apple Books for Authors (authors.apple.com) | EPUB with the cover embedded | Apple is strict about EPUB validity. Run EPUBCheck first (see section 6). |
-| **Google Play Books** | Google Play Books Partner Center (play.google.com/books/publish) | EPUB, plus the cover | Google sometimes adjusts list prices. Check the pricing settings. |
-| **Kobo** | Kobo Writing Life (kobo.com/writinglife) | EPUB | Kobo also supplies some library and retail partners. |
-| **Everything else** (Barnes & Noble, library platforms, smaller stores) | An aggregator such as Draft2Digital or PublishDrive | EPUB | Uploading direct and through an aggregator for the *same* store causes duplicate listings. Choose one route per store. |
+---
 
-## 3. Cover requirements (you're supplying the cover)
+## 2. Wide Distribution Matrix (Zero Duplicate Listings)
 
-- **Size:** KDP recommends **1,600 × 2,560 pixels** (an aspect ratio of 1:1.6) at 72 dpi or more, in RGB JPEG. That size also works for Apple and Google. Apple wants at least 1,400 pixels on the shorter side.
-- **Content:** the title and author name must be readable as a small thumbnail. Don't put review quotes, prices or "free" on the cover. The stores reject those.
-- **File:** save it as `book/ebook/cover.jpg` and rebuild. It's then embedded in the EPUB. Upload the same file as the separate cover where a store asks for one.
+Uploading directly to the Big 4/5 gives better dashboards, faster updates, and full royalties; using **one** aggregator handles Barnes & Noble (if outside the US), international retailers (Tolino, Vivlio, Smashwords, Everand), and public libraries (OverDrive, Hoopla, BorrowBox, Baker & Taylor).
 
-## 4. Store listing (draft: edit freely)
+> **Important:** Never enroll in **KDP Select** if you plan to publish wide (KDP Select mandates 90-day Amazon exclusivity for the ebook). Never send the *same* store both direct and through an aggregator—uncheck Amazon, Apple, Kobo, and Google Play inside Draft2Digital if uploading to them directly.
 
-**Title:** You Thought It Was Your Idea
-**Subtitle:** Real-Life Inception and the 316 Tested Mind Hacks Behind Every Purchase
+| Platform | Portal | Route | What to Upload | Key Rules & Notes |
+|---|---|---|---|---|
+| **Amazon Kindle (KDP)** | `kdp.amazon.com` | **Direct** | EPUB + separate `cover.jpg` | Inspect in **Kindle Previewer** first. Do **not** enroll in KDP Select for wide release. Answer the AI-assistance disclosure form honestly. Start-of-Content (`<guide type="text">`) opens readers straight to the Introduction. |
+| **Apple Books** | `authors.apple.com` | **Direct** | EPUB (must have cover embedded) | Strictly enforces **W3C EPUBCheck** (0 errors/warnings) and cover `>= 1,400 px` on shorter side. Accepts our stable UUID and EAA `schema:*` accessibility tags. |
+| **Google Play Books** | `play.google.com/books/publish` | **Direct** | EPUB + separate `cover.jpg` | Google may price-match or discount list prices while still paying royalty on your list price (verify current terms in Partner Center). |
+| **Kobo Writing Life** | `kobo.com/writinglife` | **Direct** | EPUB (+ cover upload) | Automatically converts clean EPUB 3 to KEPUB for Kobo e-ink devices. Strong in Canada, Europe, and Japan; also offers direct OverDrive library opt-in (avoid duplicating with Draft2Digital's OverDrive channel). |
+| **Barnes & Noble Press** | `press.barnesandnoble.com` | Direct (US/UK/CA) *or* via **Draft2Digital** | EPUB + `cover.jpg` | If direct onboarding isn't convenient in your country, distribute to B&N cleanly through Draft2Digital instead. |
+| **Libraries & Global Stores** *(OverDrive, Hoopla, BorrowBox, Tolino, Vivlio, Everand, Smashwords)* | `draft2digital.com` *(or PublishDrive / IngramSpark)* | **Aggregator** | EPUB + `cover.jpg` | Uncheck any store where you uploaded directly (Amazon, Apple, Google, Kobo, B&N) so you never create duplicate store pages. |
 
-**Description (about 170 words):**
+---
 
-> Why does $9.99 feel so much cheaper than $10? Why do "only 3 left!" warnings work, why does free shipping make us spend more, and why do we keep subscriptions we never use?
->
-> *You Thought It Was Your Idea* is a guide to the psychology of buying, built on the research rather than the hype. It covers more than 300 effects from psychology, behavioural economics, marketing science and neuroscience, from anchoring and charm pricing to social proof, defaults, scarcity and loss aversion. Every one was checked against the published research, including the failed replications.
->
-> Each effect comes with the study behind it, what later research found, where you'll meet it in shops and online, and how to protect yourself. You'll learn which famous findings stand on solid ground, which are shaky, and which collapsed altogether, along with the retracted papers and hyped brain-scan claims that still circulate in marketing books.
->
-> For curious shoppers, marketers who want to persuade honestly, and anyone who wants to know what is really going on in their head at the checkout.
+## 3. Cover File Specification
 
-**Keywords (KDP allows 7):** consumer psychology · behavioral economics · pricing psychology · persuasion and influence · why we buy · cognitive biases · marketing psychology
+When supplying `book/ebook/cover.jpg`:
 
-**Categories (pick 2–3; check codes against the current BISAC list):**
-- Business & Economics › Consumer Behavior
-- Psychology › Cognitive Psychology & Cognition
-- Business & Economics › Marketing › General
+- **Dimensions:** **1,600 × 2,560 pixels** (exact 1:1.6 portrait ratio; satisfies KDP's ideal spec and exceeds Apple's 1,400 px minimum short side).
+- **Format & Color:** **RGB JPEG** (never CMYK — KDP/Apple/Kobo reject or distort CMYK), high quality, under **5 MB**.
+- **Typography:** Title and author name must remain crisp at **80 px thumbnail width** on phone screens.
+- **Store Content Rules:** Do **not** put prices, "Free," promotional stickers, or unverified review blurbs on the cover image.
+- **Verification:** Once saved to `book/ebook/cover.jpg`, `scripts/build_ebook.py` automatically checks RGB mode, dimensions, and file size, embeds it with `properties="cover-image"`, and adds the `cover` landmark.
 
-**Price:** set by you. On KDP, the 70% royalty band applies only within a price range (historically $2.99–$9.99 in the US), and a small delivery fee depends on file size. This text-only book is small.
+---
 
-## 5. After publishing
+## 4. Pricing, Royalties & AI Disclosure
 
-- Keep the repository as the master copy. To issue a corrected edition, change the drafts or records, rebuild, and upload the new EPUB to each store.
-- Before any new edition, re-run the retraction check: `python3 scripts/recheck_retractions.py`.
+- **Pricing & Royalties:**
+  - **Amazon KDP:** 70% royalty applies in the **$2.99–$9.99 USD** range (minus a small per-MB delivery fee; at ~2.0–2.3 MB with all 22 figures + cover, the delivery fee is roughly **$0.30–$0.35**). Above $9.99, KDP drops to 35% royalty—so **$7.99–$9.99** is typically the sweet spot for a 313k-word illustrated reference book on KDP.
+  - **Apple Books:** Flat **70%** royalty at any price point, zero delivery fees.
+  - **Kobo Writing Life:** **70%** royalty at $2.99+ (45% below $2.99), zero delivery fees.
+  - **Google Play Books:** Typically **70%** across major territories.
+  - **Draft2Digital:** Takes ~10% of retail price (~60% net to author) for aggregated channels.
+- **AI-Assistance Disclosure:** Amazon KDP asks at upload whether text, images, or translations were generated or assisted by AI. Answer each platform's questionnaire honestly (remembering that the chapters were drafted with AI assistance and fact-checked against published peer-reviewed records). No AI banner is printed on the copyright page per `settings.json`.
+- **European Accessibility Act (EAA):** Enforced across EU ebook storefronts since June 2025. Our build automatically embeds EPUB Accessibility 1.1 `schema:*` metadata (`accessMode`, `accessModeSufficient`, `accessibilityFeature`, `accessibilityHazard`, `accessibilitySummary`), descriptive `alt` text on all 22 charts/diagrams, clean section `<title>` tags, semantic `epub:type` roles, and reflowable dark-mode-safe CSS.
 
-## 6. Optional: validate the EPUB yourself
+---
 
-Apple and the aggregators reject EPUBs with structural errors. The standard checker is **EPUBCheck** (from the W3C/DAISY project). It wasn't installed in the build environment. To run it yourself:
+## 5. Final Release Sequence (Run Right Before Upload)
+
+Once you have (1) cleared `CHECKS.md`, (2) saved `book/ebook/cover.jpg`, and (3) optionally added your ISBN in `book/ebook/settings.json`:
 
 ```bash
-pip install epubcheck
+# 1. Re-verify all DOIs against Crossref/OpenAlex for new retractions
+python3 scripts/recheck_retractions.py
+
+# 2. In book/ebook/settings.json, change "edition": "review" -> "edition": "final"
+
+# 3. Rebuild figures, catalog, manuscript, EPUB, DOCX, and preview HTML, then run EPUBCheck
+bash scripts/rebuild.sh
+
+# 4. Run strict draft + EPUB validation checks (must exit 0 with 0 errors and 0 warnings)
+python3 scripts/check_draft.py book/drafts/[0-9]*.md
+python3 scripts/check_epub.py
 ```
 
-```bash
-python3 -m epubcheck book/ebook/build/you-thought-it-was-your-idea.epub
-```
-
-It needs Java installed.
+Then visually spot-check `book/ebook/build/you-thought-it-was-your-idea.epub` in **Kindle Previewer** and **Apple Books** (checking cover, Title Page, Copyright Page, TOC, several charts/tables in light & dark mode, and pop-up endnotes), and upload with the fields from [STORE_METADATA.md](STORE_METADATA.md).

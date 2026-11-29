@@ -13,7 +13,7 @@
 
 ## What it is
 
-Oxytocin was nicknamed the "trust hormone" after a study in which people given a nasal spray of it trusted strangers with more money. Later, larger and more careful studies did not reliably find the effect, and measuring oxytocin in blood turned out to be flawed. Marketers should not build anything on it.
+Oxytocin was nicknamed the "trust hormone" after a study in which people given a nasal spray of it trusted strangers with more money. Later, larger and more careful studies did not reliably find the effect, measuring oxytocin in blood turned out to be flawed, and meta-analyses of oxytocin-receptor SNPs (rs53576 and rs2254298) found zero combined effect on social behavior. Marketers should not build anything on it.
 
 *Technical definition:* The claim that intranasal administration of the neuropeptide oxytocin increases trusting behaviour (e.g. investor transfers in the trust game), and that oxytocin levels or receptor genes are associated with trust.
 
@@ -44,6 +44,15 @@ Source check: ⚠️ *(unverified, not for publication)*
 - **Finding:** The intranasal finding has not replicated well; plasma oxytocin measures are flawed; large studies failed to find consistent genetic associations with trust.
 - **Why it matters:** The best summary of why the "trust hormone" story collapsed.
 
+### Meta-analysis of OXTR SNPs
+
+**Bakermans-Kranenburg & van IJzendoorn, Psychiatric Genetics, 2014** [doi:10.1097/ypg.0b013e3283643684](https://doi.org/10.1097/ypg.0b013e3283643684)
+
+- **Setting:** Meta-analysis of oxytocin receptor genotypes
+- **Design:** 82 effect sizes across 48 studies of OXTR rs53576 (N = 17,559) and 34 of OXTR rs2254298 (N = 13,547)
+- **Finding:** Combined effect sizes did not differ from zero in any domain (biology, personality, social behavior, psychopathology, autism) or overall.
+- **Why it matters:** Rules out the two most-cited oxytocin-receptor SNPs as predictors of human social behavior.
+
 ### The registered replication ⚠️ *(unverified, not for publication)*
 
 **Declerck, Boone, Pauwels, Vogt & Fehr, Nature Human Behaviour, 2020** [doi:10.1038/s41562-020-0878-x](https://doi.org/10.1038/s41562-020-0878-x)
@@ -53,11 +62,16 @@ Source check: ⚠️ *(unverified, not for publication)*
 - **Finding:** UNVERIFIED (no abstract): reported as finding no effect of oxytocin on trust in a large preregistered sample.
 - **Why it matters:** A co-author of the original study helped test it and (reportedly) found no effect.
 
+## By the numbers
+
+- Meta-analyses of 82 effect sizes for OXTR rs53576 (N = 17 559, as printed in the abstract) and OXTR rs2254298 (N = 13 547) found combined effects indistinguishable from zero [doi:10.1097/ypg.0b013e3283643684](https://doi.org/10.1097/ypg.0b013e3283643684)
+
 ## When it works, and when it doesn't
 
 **Weaker or absent when:**
 
 - Simplest intranasal-oxytocin → trust tests did not replicate well [doi:10.1177/1745691615600138](https://doi.org/10.1177/1745691615600138)
+- OXTR candidate SNPs (rs53576 and rs2254298) show zero combined effect in meta-analysis [doi:10.1097/ypg.0b013e3283643684](https://doi.org/10.1097/ypg.0b013e3283643684)
 
 ## Myths and misconceptions
 
@@ -92,7 +106,7 @@ Source check: ⚠️ *(unverified, not for publication)*
 
 **Grade D: Failed replication or retracted.** The famous finding has not held up. Do not rely on it.
 
-*Basis:* Watchlist: the original finding has not replicated well (Nave et al., 2015, verified) and a registered replication (Declerck et al., 2020) is reported to have failed (abstract unavailable; confirm).
+*Basis:* Watchlist: the original finding has not replicated well (Nave et al., 2015, verified), a meta-analysis of OXTR candidate SNPs found zero effect (Bakermans-Kranenburg & van IJzendoorn, 2014, verified), and a registered replication (Declerck et al., 2020) is reported to have failed (abstract unavailable; confirm).
 
 **Open questions:**
 
@@ -101,11 +115,13 @@ Source check: ⚠️ *(unverified, not for publication)*
 ## Related terms
 
 - [Mirror neurons in marketing](NEU-10.md): Another neuroscience claim over-extended into marketing.
+- [Candidate-gene (single-SNP) behavioral claims](NEU-13.md): Explains why OXTR SNPs (rs53576 and rs2254298) and other single-gene behavioral claims fail.
 
 ## References
 
 - Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., & Fehr, E. (2005). Oxytocin increases trust in humans. Nature, 435(7042), 673–676. [doi:10.1038/nature03701](https://doi.org/10.1038/nature03701) · Tier 1 · origin *(open access, finding unverified (no abstract))*
 - Nave, G., Camerer, C., & McCullough, M. (2015). Does Oxytocin Increase Trust in Humans? A Critical Review of Research. Perspectives on Psychological Science, 10(6), 772–789. [doi:10.1177/1745691615600138](https://doi.org/10.1177/1745691615600138) · Tier 1 · critical review
+- Bakermans-Kranenburg, M. J., & van IJzendoorn, M. H. (2014). A sociability gene? Meta-analysis of oxytocin receptor genotype effects in humans. Psychiatric Genetics, 24(2), 45–51. [doi:10.1097/ypg.0b013e3283643684](https://doi.org/10.1097/ypg.0b013e3283643684) · Tier 1 · meta-analysis (OXTR SNPs)
 - Declerck, C. H., Boone, C., Pauwels, L., Vogt, B., & Fehr, E. (2020). A registered replication study on oxytocin and trust. Nature Human Behaviour, 4(6), 646–655. [doi:10.1038/s41562-020-0878-x](https://doi.org/10.1038/s41562-020-0878-x) · Tier 1 · registered replication *(open access, finding unverified (no abstract))*
 - Walum, H., Waldman, I. D., & Young, L. J. (2016). Statistical and Methodological Considerations for the Interpretation of Intranasal Oxytocin Studies. Biological Psychiatry, 79(3), 251–257. [doi:10.1016/j.biopsych.2015.06.016](https://doi.org/10.1016/j.biopsych.2015.06.016) · Tier 1 · methodological critique *(open access, finding unverified (no abstract))*
 

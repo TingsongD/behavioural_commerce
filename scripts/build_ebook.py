@@ -8,7 +8,7 @@ Inputs: book/ebook/settings.json, data/book/outline.json (part/chapter order),
         book/drafts/00-introduction.md, book/drafts/NN-<chapter id>-*.md, book/drafts/99-conclusion.md,
         data/principles/*.json (glossary and open fact-check items), book/ebook/cover.jpg (optional)
 """
-import glob, json, os, re, subprocess, sys
+import glob, html as html_mod, json, os, re, subprocess, sys, zipfile
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -25,6 +25,168 @@ COMMENT = re.compile(r"<!--(.*?)-->", re.S)
 
 def read(p):
     return open(p, encoding="utf-8").read()
+
+
+def check_cover_file(path):
+    """Verify cover dimensions and color mode against major ebook store rules."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return
+    with Image.open(path) as im:
+        w, h = im.size
+        mode = im.mode
+    size_mb = os.path.getsize(path) / (1024 * 1024)
+    if mode != "RGB":
+        print(f"WARN cover {path} is color mode {mode}; ebook stores require RGB JPEG")
+    if min(w, h) < 1400:
+        print(f"WARN cover {path} is {w}x{h}px; Apple Books requires >=1400px on the shorter side (recommended 1600x2560)")
+    elif (w, h) != (1600, 2560):
+        print(f"NOTE cover {path} is {w}x{h}px (KDP/Apple/Google/Kobo ideal: 1600x2560px, 1:1.6 ratio)")
+    if size_mb > 5.0:
+        print(f"WARN cover {path} is {size_mb:.2f} MB; keep under 5 MB for broad store compatibility")
+
+
+def polish_epub(epub_path, settings, has_cover):
+    """Post-process Pandoc EPUB 3 for KDP, Apple Books, Google Play, Kobo, B&N, and EAA accessibility."""
+    with zipfile.ZipFile(epub_path, "r") as zin:
+        entries = [(info, zin.read(info.filename)) for info in zin.infolist()]
+
+    files = {info.filename: data for info, data in entries}
+    fig_count = 0
+    copyright_href = None
+    intro_href = None
+    cover_href = "text/cover.xhtml" if "EPUB/text/cover.xhtml" in files else None
+
+    # 1. Clean XHTML section titles, semantic epub:type, and duplicate titlepage rights
+    for name in list(files.keys()):
+        if not name.startswith("EPUB/text/") or not name.endswith(".xhtml"):
+            continue
+        txt = files[name].decode("utf-8")
+        fig_count += len(re.findall(r"<figure\b", txt))
+
+        if name == "EPUB/text/title_page.xhtml":
+            # Keep <dc:rights> in content.opf, avoid duplicating copyright line on the title page itself,
+            # and keep a single <h1> on the title page (convert Pandoc's h1.subtitle -> p.subtitle).
+            txt = re.sub(r'\s*<div class="rights">.*?</div>', "", txt, flags=re.S)
+            txt = re.sub(r'<h1 class="subtitle">(.*?)</h1>', r'<p class="subtitle">\1</p>', txt, flags=re.S)
+            files[name] = txt.encode("utf-8")
+            continue
+
+        m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", txt, flags=re.S)
+        if m_h1:
+            plain_title = re.sub(r"<[^>]+>", "", m_h1.group(1)).strip()
+            plain_title = re.sub(r"\s+", " ", plain_title)
+            if plain_title:
+                txt = re.sub(
+                    r"<title>[^<]*</title>",
+                    f"<title>{html_mod.escape(plain_title)}</title>",
+                    txt,
+                    count=1,
+                )
+            rel = name[len("EPUB/"):]
+            if 'id="copyright"' in txt:
+                copyright_href = rel
+                txt = txt.replace('<body epub:type="bodymatter">', '<body epub:type="frontmatter copyright-page">', 1)
+            elif plain_title == "Introduction" and intro_href is None:
+                intro_href = rel
+                txt = txt.replace('<body epub:type="bodymatter">', '<body epub:type="bodymatter introduction">', 1)
+            elif plain_title.startswith("Appendix "):
+                txt = txt.replace('<body epub:type="bodymatter">', '<body epub:type="backmatter appendix">', 1)
+
+        files[name] = txt.encode("utf-8")
+
+    # 2. Enrich EPUB/nav.xhtml landmarks (Start of Content = Introduction for Kindle/Apple/Kobo)
+    if "EPUB/nav.xhtml" in files:
+        nav = files["EPUB/nav.xhtml"].decode("utf-8")
+        lm_items = []
+        if cover_href:
+            lm_items.append(f'    <li>\n      <a href="{cover_href}" epub:type="cover">Cover</a>\n    </li>')
+        lm_items.append('    <li>\n      <a href="text/title_page.xhtml" epub:type="titlepage">Title Page</a>\n    </li>')
+        if copyright_href:
+            lm_items.append(f'    <li>\n      <a href="{copyright_href}" epub:type="copyright-page">Copyright</a>\n    </li>')
+        lm_items.append('    <li>\n      <a href="#toc" epub:type="toc">Table of Contents</a>\n    </li>')
+        if intro_href:
+            lm_items.append(f'    <li>\n      <a href="{intro_href}" epub:type="bodymatter">Start of Content</a>\n    </li>')
+        landmarks_block = (
+            '<nav epub:type="landmarks" id="landmarks" hidden="hidden">\n'
+            '  <ol>\n' + "\n".join(lm_items) + "\n  </ol>\n</nav>"
+        )
+        nav = re.sub(
+            r'<nav epub:type="landmarks"[^>]*>.*?</nav>',
+            landmarks_block,
+            nav,
+            flags=re.S,
+        )
+        files["EPUB/nav.xhtml"] = nav.encode("utf-8")
+
+    # 3. Enrich EPUB/content.opf: schema prefix, EAA accessibility metadata, spine order, and <guide>
+    if "EPUB/content.opf" in files:
+        opf = files["EPUB/content.opf"].decode("utf-8")
+
+        # Ensure schema.org prefix is declared on <package> for EPUB 3.0 + EPUBCheck compatibility
+        if "schema:" not in opf.split("<metadata")[0]:
+            opf = re.sub(
+                r'(prefix="[^"]*)"',
+                r'\1 schema: http://schema.org/"',
+                opf,
+                count=1,
+            )
+
+        # Add EPUB Accessibility 1.1 / European Accessibility Act (EAA) metadata
+        acc_meta = "\n".join([
+            '    <meta property="schema:accessMode">textual</meta>',
+            '    <meta property="schema:accessMode">visual</meta>',
+            '    <meta property="schema:accessModeSufficient">textual</meta>',
+            '    <meta property="schema:accessibilityFeature">structuralNavigation</meta>',
+            '    <meta property="schema:accessibilityFeature">tableOfContents</meta>',
+            '    <meta property="schema:accessibilityFeature">alternativeText</meta>',
+            '    <meta property="schema:accessibilityFeature">readingOrder</meta>',
+            '    <meta property="schema:accessibilityFeature">displayTransformability</meta>',
+            '    <meta property="schema:accessibilityHazard">none</meta>',
+            f'    <meta property="schema:accessibilitySummary">Reflowable EPUB 3 with semantic headings, full table of contents, linked endnotes, structured tables, and descriptive alternative text for all {fig_count} figures.</meta>',
+        ])
+        if "schema:accessMode" not in opf:
+            opf = opf.replace("  </metadata>", acc_meta + "\n  </metadata>", 1)
+
+        # Reorder spine so Copyright appears before Table of Contents (standard trade-ebook front matter)
+        if copyright_href == "text/ch001.xhtml":
+            opf = opf.replace(
+                '    <itemref idref="nav" />\n    <itemref idref="ch001_xhtml" />',
+                '    <itemref idref="ch001_xhtml" />\n    <itemref idref="nav" />',
+                1,
+            )
+
+        # Enrich EPUB 2 <guide> so Kindle opens straight to Start of Content (Introduction)
+        guide_refs = []
+        if cover_href:
+            guide_refs.append(f'    <reference type="cover" title="Cover" href="{cover_href}" />')
+        guide_refs.append('    <reference type="title-page" title="Title Page" href="text/title_page.xhtml" />')
+        if copyright_href:
+            guide_refs.append(f'    <reference type="copyright-page" title="Copyright" href="{copyright_href}" />')
+        guide_refs.append('    <reference type="toc" title="Table of Contents" href="nav.xhtml" />')
+        if intro_href:
+            guide_refs.append(f'    <reference type="text" title="Start of Content" href="{intro_href}" />')
+        guide_block = "  <guide>\n" + "\n".join(guide_refs) + "\n  </guide>"
+        if "<guide>" in opf:
+            opf = re.sub(r"  <guide>.*?</guide>", guide_block, opf, flags=re.S)
+        else:
+            opf = opf.replace("</package>", guide_block + "\n</package>", 1)
+
+        files["EPUB/content.opf"] = opf.encode("utf-8")
+
+    # 4. Rewrite EPUB preserving OCF spec: uncompressed 'mimetype' must be the very first entry
+    tmp_epub = epub_path + ".tmp"
+    with zipfile.ZipFile(tmp_epub, "w") as zout:
+        if "mimetype" in files:
+            zi = zipfile.ZipInfo("mimetype")
+            zi.compress_type = zipfile.ZIP_STORED
+            zout.writestr(zi, files["mimetype"])
+        for info, _ in entries:
+            if info.filename == "mimetype":
+                continue
+            zout.writestr(info.filename, files[info.filename], compress_type=zipfile.ZIP_DEFLATED)
+    os.replace(tmp_epub, epub_path)
 
 
 def main():
@@ -142,7 +304,7 @@ def main():
     for r in sorted((recs[i] for i in ids), key=lambda r: r["naming"]["display_name"].lower()):
         gl.append(f"| {r['naming']['display_name']} | {r['naming'].get('scientific_name', '')} | "
                   f"{(r.get('summary', {}).get('one_liner') or '').replace('|', '/')} |")
-    add("appB", "\n".join(gl))
+    add("appC", "\n".join(gl))
 
     # lint
     allsrc = "\n".join(read(p) for p in pieces)
@@ -193,20 +355,44 @@ def main():
 
     meta = os.path.join(TMP, "metadata.yaml")
     with open(meta, "w") as f:
-        f.write(f"title: {json.dumps(S['title'])}\nsubtitle: {json.dumps(S.get('subtitle', ''))}\n"
-                f"author: {json.dumps(author)}\nlang: {S.get('language', 'en-US')}\ndate: '{year}'\n"
-                f"publisher: {json.dumps(S.get('publisher', ''))}\nrights: {json.dumps(f'Copyright © {year} {author}. All rights reserved.')}\n")
+        if S.get("subtitle"):
+            f.write(
+                "title:\n"
+                "  - type: main\n"
+                f"    text: {json.dumps(S['title'])}\n"
+                "  - type: subtitle\n"
+                f"    text: {json.dumps(S['subtitle'])}\n"
+            )
+        else:
+            f.write(f"title: {json.dumps(S['title'])}\n")
+        f.write(f"author: {json.dumps(author)}\nlang: {S.get('language', 'en-US')}\ndate: '{year}'\n"
+                f"publisher: {json.dumps(S.get('publisher', ''))}\n"
+                f"rights: {json.dumps(f'Copyright © {year} {author}. All rights reserved.')}\n")
+        if S.get("description"):
+            f.write(f"description: {json.dumps(S['description'])}\n")
+        if S.get("subjects"):
+            f.write("subject:\n")
+            for subj in S["subjects"]:
+                f.write(f"  - {json.dumps(subj)}\n")
         if S.get("isbn"):
             f.write(f"identifier:\n  - scheme: ISBN\n    text: {json.dumps(S['isbn'])}\n")
+        elif S.get("uuid"):
+            f.write(f"identifier:\n  - scheme: UUID\n    text: {json.dumps(S['uuid'])}\n")
+
     out = os.path.join(EB, "build", S.get("output_basename", "ebook"))
-    common = ["pandoc", "--metadata-file", meta, "--toc", "--toc-depth=2", "-f", "markdown"] + pieces
+    res_path = os.pathsep.join([EB, DR, TMP])
+    common = ["pandoc", "--metadata-file", meta, "--resource-path", res_path, "--toc", "--toc-depth=2", "-f", "markdown"] + pieces
     epub = common + ["-t", "epub3", "--split-level=1", "--css", os.path.join(EB, "ebook.css"), "-o", out + ".epub"]
     cover = os.path.join(ROOT, S.get("cover_image", ""))
-    if S.get("cover_image") and os.path.exists(cover):
+    has_cover = bool(S.get("cover_image") and os.path.exists(cover))
+    if has_cover:
+        check_cover_file(cover)
         epub += ["--epub-cover-image", cover]
     else:
-        print("NOTE no cover image found at", S.get("cover_image"), "- building without one (stores take the cover as a separate upload)")
+        print("NOTE no cover image found at", S.get("cover_image"),
+              "- building without one (add 1600x2560px RGB JPEG before uploading to Apple Books/KDP/Kobo/Google Play)")
     subprocess.run(epub, check=True)
+    polish_epub(out + ".epub", S, has_cover)
     subprocess.run(common + ["-t", "docx", "-o", out + ".docx"], check=True)
     # single-file HTML preview for reading in a browser (not for upload)
     subprocess.run(common + ["-t", "html5", "-s", "--embed-resources", "--css", os.path.join(EB, "ebook.css"),

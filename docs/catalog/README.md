@@ -5,7 +5,7 @@
 
 Every term below passed the [curation plan](../curation-plan.md) gate: defined in a peer-reviewed journal or scholarly book, tested in at least one peer-reviewed study, and not resting on retracted work. Each reference was checked against Crossref/OpenAlex.
 
-**316 terms** · **1476 unique references** · grades: A = 32, B = 214, C = 63, D = 7 · **908 fact-check items outstanding** ([queue](fact-check-queue.md))
+**317 terms** · **1481 unique references** · grades: A = 32, B = 214, C = 63, D = 8 · **911 fact-check items outstanding** ([queue](fact-check-queue.md))
 
 Grades: **A** strong · **B** solid but context-dependent · **C** mixed or contested · **D** failed replication or retracted.
 
@@ -19,7 +19,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 - [Public policy & prosocial](#public-policy--prosocial) (12)
 - [Neuroscience](#neuroscience) (13)
 - [General / lab psychology](#general--lab-psychology) (43)
-- [Replication watchlist](#replication-watchlist) (7)
+- [Replication watchlist](#replication-watchlist) (8)
 
 ## Commerce & marketing
 
@@ -159,7 +159,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [The Backfire of "Average"](entries/SOC-03.md) | Boomerang effect of normative feedback | B | Tell people the average, and those already doing better than average may drift back toward it. |
 | [The Blemishing Effect](entries/HEU-40.md) | Blemishing effect | C | Adding one small negative to an otherwise glowing product description can make people like the product more, when they are not thinking too hard. |
 | [The Chameleon Effect](entries/SOC-21.md) | Behavioural mimicry (chameleon effect) | B | We unconsciously copy each other's gestures, and when someone subtly copies us we like them more, unless we notice. |
-| [The Colour of Money](entries/SEN-06.md) | Colour effects in marketing | B | Colour changes how stimulated or calm a shop feels, and red price tags may whisper 'bargain', at least to some shoppers. |
+| [The Color of Money](entries/SEN-06.md) | Colour effects in marketing | B | Colour changes how stimulated or calm a shop feels, and red price tags may whisper 'bargain', at least to some shoppers. |
 | [The Consistency Trap](entries/INF-02.md) | Commitment and consistency | B | Once we've said yes, or made a small promise, we like to act in line with it. |
 | [The Contrast Effect](entries/INF-08.md) | Contrast effect (perceptual contrast principle) | A | We judge things against whatever we just saw, so an ordinary option can look great after a bad one, and worse after a great one. |
 | [The Country-of-Origin Effect](entries/HEU-43.md) | Country-of-origin effect | B | Where a product comes from, or seems to come from, changes how good we think it is and whether we buy it. |
@@ -286,7 +286,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | [Feeling Safe, Taking Risks](entries/MOT-82.md) | Risk compensation | C | The idea that people 'use up' extra safety by taking more risks: sometimes true, often overstated. |
 | [I'll Chip In If You Do](entries/SOC-87.md) | Conditional cooperation | B | Many people are happy to contribute to the common good, but only if they believe others are doing their share. |
 | [Keep It Simple](entries/CHO-10.md) | Simplification | B | Cutting jargon and clutter from a letter can get thousands more people to claim money they're owed, but it can't fix everything. |
-| [Keeping Up with the Neighbours](entries/CHO-17.md) | Social comparison feedback | A | Telling households they use more energy than their neighbours makes many cut back, but telling low users they're below average can make them use more. |
+| [Keeping Up with the Neighbors](entries/CHO-17.md) | Social comparison feedback | A | Telling households they use more energy than their neighbours makes many cut back, but telling low users they're below average can make them use more. |
 | [Living Up to a Label](entries/CMP-08.md) | Labelling technique (social labelling) | C | Tell someone they're a certain kind of person, and they may start acting like one. |
 | [Make Me Choose](entries/CHO-03.md) | Active choice | B | Sometimes the best nudge is no default at all, just a form that won't let you skip the question. |
 | [Scope Insensitivity](entries/HEU-27.md) | Scope insensitivity | C | How much we care, or will pay, barely changes with how much is at stake. |
@@ -367,6 +367,7 @@ See also: [Excluded terms](excluded.md) · [Replication watchlist](watchlist.md)
 | ["Be a Voter", Not "Vote"](entries/SOC-13.md) | Noun versus verb identity labelling | D | Asking people to "be a voter" instead of "vote" was reported to raise turnout by 11–14 points; large field replications found no effect. |
 | [Decision Deferral](entries/TIM-09.md) | Choice deferral under decision conflict | D | The classic finding that a difficult trade-off makes people put off choosing did not hold up in 40 large replications. |
 | [Near and Far Thinking](entries/TIM-04.md) | Construal level theory (temporal construal) | D | A hugely influential theory says distance makes us think abstractly; a 27-country registered replication found little support. |
+| [The "Shopper Gene" and DNA-Marketing Myth](entries/NEU-13.md) | Candidate-gene (single-SNP) behavioral claims vs. polygenic architecture | D | Claims that a single genetic variant (SNP) explains how trusting, impulsive, or risk-tolerant a shopper is have failed large replications; economic preferences are shaped by thousands of tiny genetic effects plus environment. |
 | [The "Trust Hormone" Myth](entries/NEU-09.md) | Oxytocin and trust | D | A famous 2005 study claimed that sniffing oxytocin increases trust, but the finding has not replicated well. |
 | [The Identifiable Victim Effect](entries/HEU-28.md) | Identifiable victim effect | D | The textbook claim that one named, pictured victim draws far more help than statistics is much weaker than once thought. |
 | [The Itch of Inconsistency](entries/PER-12.md) | Cognitive dissonance | D | We dislike holding beliefs that clash with our actions, so we're said to change our attitudes to match what we've done, but the most famous experimental test failed a 39-lab replication. |

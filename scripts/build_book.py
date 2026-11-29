@@ -201,7 +201,7 @@ def main():
             L += [f"# Chapter {n}: {ch['title']}", ""]
             if ch.get("intro"):
                 L += [ch["intro"], ""]
-            if ch["id"] == "ch16":
+            if ch["id"] == "ch19":
                 L += ["> **A caution about brain scans.** Seeing a brain region light up doesn't prove a particular thought or feeling "
                       "is happening: the same region does many jobs. Treat brain-based marketing claims with care.", ""]
             for i in ch["entries"]:
@@ -213,7 +213,7 @@ def main():
                 out = as_list(r.get("verification", {}).get("outstanding"))
                 ready_rows.append((ch["title"], i, r["naming"].get("display_name"), (r["evidence"].get("grade") or "?")[:1],
                                    len(out), len(unv)))
-            if ch["id"] == "ch17":
+            if ch["id"] == "ch20":
                 wp = os.path.join(ROOT, "data/watchlist.json")
                 if os.path.exists(wp):
                     L += ["## More famous findings that didn't hold up", ""]
