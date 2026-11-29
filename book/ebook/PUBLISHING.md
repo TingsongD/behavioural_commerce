@@ -1,6 +1,6 @@
-# Publishing Kit: *You Thought It Was Your Idea*
+# Publishing Kit: *Hijacking Free Will*
 
-Everything needed to publish the reflowable EPUB 3 (`book/ebook/build/you-thought-it-was-your-idea.epub`) across **Amazon KDP**, **Apple Books**, **Google Play Books**, **Kobo Writing Life**, **Barnes & Noble Press**, and global/library aggregators (**Draft2Digital** / **IngramSpark**).
+Everything needed to publish the reflowable EPUB 3 (`book/ebook/build/hijacking-free-will.epub`) across **Amazon KDP**, **Apple Books**, **Google Play Books**, **Kobo Writing Life**, **Barnes & Noble Press**, and global/library aggregators (**Draft2Digital** / **IngramSpark**).
 
 Copy-paste descriptions, BISAC/Thema codes, and 7 KDP backend keywords live in **[STORE_METADATA.md](STORE_METADATA.md)**.
 
@@ -79,4 +79,4 @@ python3 scripts/check_draft.py book/drafts/[0-9]*.md
 python3 scripts/check_epub.py
 ```
 
-Then visually spot-check `book/ebook/build/you-thought-it-was-your-idea.epub` in **Kindle Previewer** and **Apple Books** (checking cover, Title Page, Copyright Page, TOC, several charts/tables in light & dark mode, and pop-up endnotes), and upload with the fields from [STORE_METADATA.md](STORE_METADATA.md).
+Then visually spot-check `book/ebook/build/hijacking-free-will.epub` in **Kindle Previewer** and **Apple Books** (checking cover, Title Page, Copyright Page, TOC, several charts/tables in light & dark mode, and pop-up endnotes), and upload with the fields from [STORE_METADATA.md](STORE_METADATA.md).

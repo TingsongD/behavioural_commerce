@@ -15,7 +15,7 @@ Everything needed to turn the verified catalog into a consumer book.
 | [`READINESS.md`](READINESS.md) | Each entry's status (fact-check or thin) and how many items are open | No. It's generated |
 | [`metadata.yaml`](metadata.yaml) | Title, subtitle and author used by the exports | Yes |
 
-## The ebook: *You Thought It Was Your Idea*
+## The ebook: *Hijacking Free Will*
 
 The publishable ebook is assembled from the chapter drafts by `python3 scripts/build_ebook.py`, into `book/ebook/build/`:
 - the EPUB 3 file for Kindle, Apple Books, Google Play, Kobo and aggregators
@@ -55,7 +55,7 @@ To work in Word or Google Docs instead, open `build/manuscript.docx`, or import 
 
 ## Current state (2026-11-29)
 
-**The ebook *You Thought It Was Your Idea: The Science, Myths, and 317 Tested Ideas Behind Every Purchase* by Tingsong Dai is built in `"final"` edition mode (`0` draft CHECK notes, `0` open research items in [`ebook/CHECKS.md`](ebook/CHECKS.md), W3C EPUBCheck PASS with 0 errors and 0 warnings).**
+**The ebook *Hijacking Free Will: The Science, Myths, and 317 Hidden Triggers Behind Every Purchase* by Tingsong Dai is built in `"final"` edition mode (`0` draft CHECK notes, `0` open research items in [`ebook/CHECKS.md`](ebook/CHECKS.md), W3C EPUBCheck PASS with 0 errors and 0 warnings).**
 
 - **Contents:** an introduction, 20 balanced chapters in 9 parts (after splitting the former ~29k-word Chapters 2, 5, and 7), a conclusion, and three appendices: how the evidence was checked; persuasion, ethics and the law; glossary.
 - **Size & visual apparatus:** about 313,000 words across 26 EPUB sections covering all 317 effects (including candidate-SNP behavioral genetics in Chapter 20), enriched with **23 structured data/synthesis tables** and **22 original charts and schematics** (`book/ebook/figures/`).

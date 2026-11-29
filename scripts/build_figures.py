@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate all 22 publication-grade, e-ink- and dark-mode-safe figures for
-*You Thought It Was Your Idea* into book/ebook/figures/.
+*Hijacking Free Will* into book/ebook/figures/.
 
 Usage:
   /usr/bin/python3 scripts/build_figures.py   # or python3 if matplotlib is installed

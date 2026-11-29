@@ -1,7 +1,7 @@
 {
  "_note": "Edit these, then run: python3 scripts/build_ebook.py. Set edition to \"final\" only after every entry used in the book has cleared the fact-check list (book/ebook/CHECKS.md).",
- "title": "You Thought It Was Your Idea",
- "subtitle": "The Science, Myths, and 317 Tested Ideas Behind Every Purchase",
+ "title": "Hijacking Free Will",
+ "subtitle": "The Science, Myths, and 317 Hidden Triggers Behind Every Purchase",
  "author": "Tingsong Dai",
  "publisher": "Tingsong Dai",
  "year": 2026,
@@ -10,8 +10,8 @@
  "uuid": "urn:uuid:7b4e9c2a-5f81-4d3e-9a1c-6e2b8f4d0a93",
  "isbn": "",
  "cover_image": "book/ebook/cover.jpg",
- "output_basename": "you-thought-it-was-your-idea",
- "description": "Why does $9.99 feel cheaper than $10? Why do 'only 3 left!' warnings work, why does free shipping push us to spend more, and why do we keep subscriptions we never use? Across twenty chapters with 23 summary tables and 22 original charts, You Thought It Was Your Idea examines 317 effects and myths from psychology, behavioral economics, marketing science, and neuroscience—every one checked against the published research, including failed replications, retracted classics, hyped brain-scan pitches, and 'shopper gene' DNA myths.",
+ "output_basename": "hijacking-free-will",
+ "description": "Why does $9.99 feel cheaper than $10? Why do 'only 3 left!' warnings work, why does free shipping push us to spend more, and why do we keep subscriptions we never use? Across twenty chapters with 23 summary tables and 22 original charts, Hijacking Free Will examines 317 hidden triggers and myths from psychology, behavioral economics, marketing science, and neuroscience—every one checked against the published research, including failed replications, retracted classics, hyped brain-scan pitches, and 'shopper gene' DNA myths.",
  "subjects": [
   "BUSINESS & ECONOMICS / Consumer Behavior",
   "PSYCHOLOGY / Cognitive Psychology & Cognition",

@@ -1,6 +1,6 @@
 # Brief for Chapter Writers
 
-You are writing one chapter of *You Thought It Was Your Idea: The Science, Myths, and 317 Tested Ideas Behind Every Purchase*, a popular-science ebook for general readers.
+You are writing one chapter of *Hijacking Free Will: The Science, Myths, and 317 Hidden Triggers Behind Every Purchase*, a popular-science ebook for general readers.
 
 ## Read first
 
