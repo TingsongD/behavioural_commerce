@@ -821,6 +821,8 @@ def build_cover_pdf(page_count, paper_type, settings):
 </html>"""
 
     html_path = os.path.join(TMP_DIR, "cover_6x9.html")
+    raw_pdf = os.path.join(TMP_DIR, "cover_6x9_raw.pdf")
+    flat_png = os.path.join(TMP_DIR, "cover_6x9_300dpi.png")
     pdf_path = os.path.join(OUT_DIR, "hijacking-free-will-cover-6x9.pdf")
     preview_png = os.path.join(OUT_DIR, "cover-preview-6x9.png")
     open(html_path, "w", encoding="utf-8").write(cover_html)
@@ -831,24 +833,87 @@ def build_cover_pdf(page_count, paper_type, settings):
         "--no-sandbox",
         "--disable-gpu",
         "--no-pdf-header-footer",
-        f"--print-to-pdf={pdf_path}",
+        f"--print-to-pdf={raw_pdf}",
         f"file://{html_path}",
     ]
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # Render crisp 150 DPI flat preview PNG directly from the final PDF
+    # Flatten completely at 300 DPI (eliminates all Chrome/Skia transparency, SMask, Group, Pattern, Shading, and Tag trees)
     subprocess.run(
-        ["pdftoppm", "-png", "-r", "150", "-singlefile", pdf_path, os.path.splitext(preview_png)[0]],
+        ["pdftoppm", "-png", "-r", "300", "-singlefile", raw_pdf, os.path.splitext(flat_png)[0]],
         check=True,
     )
+
+    # Exact KDP cover size in points (72 pt/in) and exact 300 DPI pixel canvas
+    exact_w_in = bleed + trim_w + (page_count * thickness) + trim_w + bleed
+    exact_h_in = bleed + trim_h + bleed
+    w_pt = exact_w_in * 72.0
+    h_pt = exact_h_in * 72.0
+    bleed_pt = bleed * 72.0  # 9.00 pt
+
+    px_w = int(round(exact_w_in * 300.0))
+    px_h = int(round(exact_h_in * 300.0))
+
+    im_flat = Image.open(flat_png).convert("RGB")
+    if im_flat.size != (px_w, px_h):
+        im_flat = im_flat.resize((px_w, px_h), Image.LANCZOS)
+
+    # Save crisp 150 DPI flat preview PNG
+    im_flat.resize((px_w // 2, px_h // 2), Image.LANCZOS).save(preview_png, "PNG", optimize=True)
+
+    # Encode as high-quality baseline (non-progressive) RGB JPEG for universal PDF 1.4 /DCTDecode KDP RIP compatibility
+    jpg_buf = io.BytesIO()
+    im_flat.save(jpg_buf, "JPEG", quality=96, subsampling=0, progressive=False, optimize=True)
+    jpg_bytes = jpg_buf.getvalue()
+
+    # Write a clean, minimal, 100% opaque single-page PDF 1.4 with exact MediaBox/CropBox/BleedBox/TrimBox
+    content_stream = f"q\n{w_pt:.4f} 0 0 {h_pt:.4f} 0 0 cm\n/Im0 Do\nQ\n".encode("ascii")
+    box_full = f"[0 0 {w_pt:.4f} {h_pt:.4f}]"
+    box_trim = f"[{bleed_pt:.4f} {bleed_pt:.4f} {w_pt - bleed_pt:.4f} {h_pt - bleed_pt:.4f}]"
+
+    objs = [
+        b"1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n",
+        b"2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n",
+        (
+            f"3 0 obj\n<< /Type /Page /Parent 2 0 R "
+            f"/MediaBox {box_full} /CropBox {box_full} /BleedBox {box_full} /TrimBox {box_trim} "
+            f"/Resources << /XObject << /Im0 4 0 R >> /ProcSet [/PDF /ImageC] >> "
+            f"/Contents 5 0 R >>\nendobj\n"
+        ).encode("ascii"),
+        (
+            f"4 0 obj\n<< /Type /XObject /Subtype /Image /Width {px_w} /Height {px_h} "
+            f"/ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length {len(jpg_bytes)} >>\nstream\n"
+        ).encode("ascii") + jpg_bytes + b"\nendstream\nendobj\n",
+        (
+            f"5 0 obj\n<< /Length {len(content_stream)} >>\nstream\n"
+        ).encode("ascii") + content_stream + b"endstream\nendobj\n",
+        (
+            f"6 0 obj\n<< /Title ({settings['title']} - KDP 6x9 Paperback Cover) "
+            f"/Author ({settings['author']}) /Creator (build_paperback.py) >>\nendobj\n"
+        ).encode("ascii"),
+    ]
+
+    out = bytearray(b"%PDF-1.4\n%\xe2\xe3\xcf\xd3\n")
+    offsets = [0]
+    for obj in objs:
+        offsets.append(len(out))
+        out.extend(obj)
+    xref_pos = len(out)
+    out.extend(f"xref\n0 {len(objs) + 1}\n0000000000 65535 f \n".encode("ascii"))
+    for off in offsets[1:]:
+        out.extend(f"{off:010d} 00000 n \n".encode("ascii"))
+    out.extend(
+        f"trailer\n<< /Size {len(objs) + 1} /Root 1 0 R /Info 6 0 R >>\nstartxref\n{xref_pos}\n%%EOF\n".encode("ascii")
+    )
+    open(pdf_path, "wb").write(out)
 
     return pdf_path, preview_png, {
         "trim_in": "6.0 x 9.0",
         "paper": paper_type,
         "page_count": page_count,
-        "spine_width_in": spine_w,
-        "full_width_in": full_w,
-        "full_height_in": full_h,
+        "spine_width_in": round(page_count * thickness, 4),
+        "full_width_in": round(exact_w_in, 4),
+        "full_height_in": round(exact_h_in, 4),
     }
 
 
